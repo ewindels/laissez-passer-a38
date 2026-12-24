@@ -132,21 +132,19 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| Exécution |  |  |  |  |
-| › Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale |  | 8 803 340 000 | 8 803 340 000 |  |
-| + |  | 8 551 757 522 | 8 551 757 522 |  |
-| ›› Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des |  | 500 000 000 | 500 000 000 |  |
-| + |  | 480 447 080 | 480 447 080 |  |
-| ›› exonérations de cotisations sur les heures supplémentaires |  |  |  |  |
-| ›› Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de |  | 190 000 000 | 190 000 000 |  |
-| + |  | 181 951 805 | 181 951 805 |  |
-| ›› l’exonération de cotisations sociales sur les services à la personne |  |  |  |  |
-| › Total | 9 493 340 000 9 219 596 494 | 9 493 340 000 | 9 493 340 000 9 214 156 407 | 0 +5 440 087 |
-| + |  | 9 214 156 407 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale | Prévision LFI |  | 8 803 340 000 | 8 803 340 000 |  |
+| + | Exécution |  | 8 551 757 522 | 8 551 757 522 |  |
+| › Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des | Prévision LFI |  | 500 000 000 | 500 000 000 |  |
+| + | Exécution |  | 480 447 080 | 480 447 080 |  |
+| + exonérations de cotisations sur les heures supplémentaires |  |  |  |  |  |
+| › Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de | Prévision LFI |  | 190 000 000 | 190 000 000 |  |
+| + | Exécution |  | 181 951 805 | 181 951 805 |  |
+| + l’exonération de cotisations sociales sur les services à la personne |  |  |  |  |  |
+| Total | Prévision LFI | 9 493 340 000 9 219 596 494 | 9 493 340 000 | 9 493 340 000 9 214 156 407 | 0 +5 440 087 |
+| + | Exécution |  | 9 214 156 407 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

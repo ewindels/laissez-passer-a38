@@ -134,23 +134,23 @@ La première section ne comporte plus, à partir de 2014, que les « Avances aux
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 450 000 | 500 000 | 500 000 | -50 000 |
-| + | 420 116 | 360 786 | 361 146 | \+58 970 |
-| Prêts et avances pour le logement des agents de l'État |  | 500 000 | 500 000 |  |
-| + |  | 360 786 | 361 146 |  |
-| Section : Prêts pour le développement économique et social | 18 868 000 | 1 310 000 000 | 1 310 000 000 | -1 291 132 000 |
-| + | 14 903 928 | 1 015 100 000 | 1 116 750 000 | -1 101 846 072 |
-| Prêts pour le développement économique et social |  | 310 000 000 | 310 000 000 |  |
-| + |  | 114 500 000 | 114 500 000 |  |
-| Prêts à la filière automobile |  | 0 | 0 |  |
-| + |  | -99 400 000 | 2 250 000 |  |
-| Prêts aux petites et moyennes entreprises |  | 1 000 000 000 | 1 000 000 000 |  |
-| + |  | 1 000 000 000 | 1 000 000 000 |  |
-| Total | 19 318 000 | 1 310 500 000 | 1 310 500 000 | -1 291 182 000 |
-| + | 15 324 044 | 1 015 460 786 | 1 117 111 146 | -1 101 787 102 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 450 000 | 500 000 | 500 000 | -50 000 |
+| + | Exécution | 420 116 | 360 786 | 361 146 | \+58 970 |
+| Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 500 000 | 500 000 |  |
+| + | Exécution |  | 360 786 | 361 146 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 18 868 000 | 1 310 000 000 | 1 310 000 000 | -1 291 132 000 |
+| + | Exécution | 14 903 928 | 1 015 100 000 | 1 116 750 000 | -1 101 846 072 |
+| Prêts pour le développement économique et social | Prévision LFI |  | 310 000 000 | 310 000 000 |  |
+| + | Exécution |  | 114 500 000 | 114 500 000 |  |
+| Prêts à la filière automobile | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | -99 400 000 | 2 250 000 |  |
+| Prêts aux petites et moyennes entreprises | Prévision LFI |  | 1 000 000 000 | 1 000 000 000 |  |
+| + | Exécution |  | 1 000 000 000 | 1 000 000 000 |  |
+| Total | Prévision LFI | 19 318 000 | 1 310 500 000 | 1 310 500 000 | -1 291 182 000 |
+| + | Exécution | 15 324 044 | 1 015 460 786 | 1 117 111 146 | -1 101 787 102 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -372,32 +372,32 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 02 – Avances aux agents de l'État pour | 30 000 | 30 000 |
-| + l'amélioration de l'habitat | 12 487 | 12 487 |
-| 04 – Avances aux agents de l'État à | 300 000 | 300 000 |
-| + l'étranger pour la prise en location d'un logement | 312 808 | 312 808 |
-| Total des AE prévues en LFI | 330 000 | 330 000 |
-| Total des AE consommées | 325 295 | 325 295 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 02 – Avances aux agents de l'État pour | Prévision LFI 2013 | 30 000 | 30 000 |
+| + l'amélioration de l'habitat | Consommation 2013 | 12 487 | 12 487 |
+| 04 – Avances aux agents de l'État à | Prévision LFI 2013 | 300 000 | 300 000 |
+| + l'étranger pour la prise en location d'un logement | Consommation 2013 | 312 808 | 312 808 |
+| Total des AE prévues en LFI |  | 330 000 | 330 000 |
+| Total des AE consommées |  | 325 295 | 325 295 |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t433 pages=19 -->
+<!-- tableau id=p019-t433 pages=19 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 02 – Avances aux agents de l'État pour | 30 000 | 30 000 |
-| + l'amélioration de l'habitat | 16 329 | 16 329 |
-| 04 – Avances aux agents de l'État à | 300 000 | 300 000 |
-| + l'étranger pour la prise en location d'un logement | 312 808 | 312 808 |
-| Total des CP prévus en LFI | 330 000 | 330 000 |
-| Total des CP consommés | 329 137 | 329 137 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 02 – Avances aux agents de l'État pour | Prévision LFI 2013 | 30 000 | 30 000 |
+| + l'amélioration de l'habitat | Consommation 2013 | 16 329 | 16 329 |
+| 04 – Avances aux agents de l'État à | Prévision LFI 2013 | 300 000 | 300 000 |
+| + l'étranger pour la prise en location d'un logement | Consommation 2013 | 312 808 | 312 808 |
+| Total des CP prévus en LFI |  | 330 000 | 330 000 |
+| Total des CP consommés |  | 329 137 | 329 137 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -1425,52 +1425,52 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p055-t255 pages=55 -->
+<!-- tableau id=p055-t255 pages=55 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Prêts verts(nouveau) | 340 000 000 | 340 000 000 |
-| + | 340 000 000 |  |
-| 02 – Prêts à l'industrialisation(nouveau) | 270 000 000 | 270 000 000 |
-| + | 270 000 000 |  |
-| 03 – Prêts à la robotisation(nouveau) | 300 000 000 | 300 000 000 |
-| + | 300 000 000 |  |
-| 04 – Prêts aux usages et technologies du numérique(nouveau) | 50 000 000 | 50 000 000 |
-| + | 50 000 000 |  |
-| 05 – Prêts aux projets territoriaux intégrés pour la transition | 40 000 000 | 40 000 000 |
-| + | 40 000 000 |  |
-| énergétique(nouveau) |  |  |
-| Total des AE prévues en LFI | 1 000 000 000 | 1 000 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des AE ouvertes | 1 000 000 000 |  |
-| Total des AE consommées | 1 000 000 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Prêts verts(nouveau) | Prévision LFI 2014 | 340 000 000 | 340 000 000 |
+| + | Consommation 2014 | 340 000 000 |  |
+| 02 – Prêts à l'industrialisation(nouveau) | Prévision LFI 2014 | 270 000 000 | 270 000 000 |
+| + | Consommation 2014 | 270 000 000 |  |
+| 03 – Prêts à la robotisation(nouveau) | Prévision LFI 2014 | 300 000 000 | 300 000 000 |
+| + | Consommation 2014 | 300 000 000 |  |
+| 04 – Prêts aux usages et technologies du numérique(nouveau) | Prévision LFI 2014 | 50 000 000 | 50 000 000 |
+| + | Consommation 2014 | 50 000 000 |  |
+| 05 – Prêts aux projets territoriaux intégrés pour la transition | Prévision LFI 2014 | 40 000 000 | 40 000 000 |
+| + | Consommation 2014 | 40 000 000 |  |
+| + énergétique(nouveau) |  |  |  |
+| Total des AE prévues en LFI |  | 1 000 000 000 | 1 000 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des AE ouvertes |  | 1 000 000 000 |  |
+| Total des AE consommées |  | 1 000 000 000 |  |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p055-t537 pages=55 -->
+<!-- tableau id=p055-t537 pages=55 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Prêts verts(nouveau) | 340 000 000 | 340 000 000 |
-| + | 340 000 000 |  |
-| 02 – Prêts à l'industrialisation(nouveau) | 270 000 000 | 270 000 000 |
-| + | 270 000 000 |  |
-| 03 – Prêts à la robotisation(nouveau) | 300 000 000 | 300 000 000 |
-| + | 300 000 000 |  |
-| 04 – Prêts aux usages et technologies du numérique(nouveau) | 50 000 000 | 50 000 000 |
-| + | 50 000 000 |  |
-| 05 – Prêts aux projets territoriaux intégrés pour la transition | 40 000 000 | 40 000 000 |
-| + | 40 000 000 |  |
-| énergétique(nouveau) |  |  |
-| Total des CP prévus en LFI | 1 000 000 000 | 1 000 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des CP ouverts | 1 000 000 000 |  |
-| Total des CP consommés | 1 000 000 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Prêts verts(nouveau) | Prévision LFI 2014 | 340 000 000 | 340 000 000 |
+| + | Consommation 2014 | 340 000 000 |  |
+| 02 – Prêts à l'industrialisation(nouveau) | Prévision LFI 2014 | 270 000 000 | 270 000 000 |
+| + | Consommation 2014 | 270 000 000 |  |
+| 03 – Prêts à la robotisation(nouveau) | Prévision LFI 2014 | 300 000 000 | 300 000 000 |
+| + | Consommation 2014 | 300 000 000 |  |
+| 04 – Prêts aux usages et technologies du numérique(nouveau) | Prévision LFI 2014 | 50 000 000 | 50 000 000 |
+| + | Consommation 2014 | 50 000 000 |  |
+| 05 – Prêts aux projets territoriaux intégrés pour la transition | Prévision LFI 2014 | 40 000 000 | 40 000 000 |
+| + | Consommation 2014 | 40 000 000 |  |
+| + énergétique(nouveau) |  |  |  |
+| Total des CP prévus en LFI |  | 1 000 000 000 | 1 000 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des CP ouverts |  | 1 000 000 000 |  |
+| Total des CP consommés |  | 1 000 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1502,27 +1502,27 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p057-t224 pages=57 -->
+<!-- tableau id=p057-t224 pages=57 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prêts verts(nouveau) |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| + |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| 02 – Prêts à l'industrialisation(nouveau) |  | 270 000 000 | 270 000 000 |  | 270 000 000 | 270 000 000 |
-| + |  | 270 000 000 | 270 000 000 |  | 270 000 000 | 270 000 000 |
-| 03 – Prêts à la robotisation(nouveau) |  | 300 000 000 | 300 000 000 |  | 300 000 000 | 300 000 000 |
-| + |  | 300 000 000 | 300 000 000 |  | 300 000 000 | 300 000 000 |
-| 04 – Prêts aux usages et technologies du numérique(nouveau) |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| + |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| 05 – Prêts aux projets territoriaux intégrés pour la transition |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
-| + |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
-| énergétique(nouveau) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
-| Total des crédits consommés |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
-| Crédits ouverts - crédits consommés |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prêts verts(nouveau) | Prévision LFI |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| + | Consommation |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| 02 – Prêts à l'industrialisation(nouveau) | Prévision LFI |  | 270 000 000 | 270 000 000 |  | 270 000 000 | 270 000 000 |
+| + | Consommation |  | 270 000 000 | 270 000 000 |  | 270 000 000 | 270 000 000 |
+| 03 – Prêts à la robotisation(nouveau) | Prévision LFI |  | 300 000 000 | 300 000 000 |  | 300 000 000 | 300 000 000 |
+| + | Consommation |  | 300 000 000 | 300 000 000 |  | 300 000 000 | 300 000 000 |
+| 04 – Prêts aux usages et technologies du numérique(nouveau) | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| + | Consommation |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| 05 – Prêts aux projets territoriaux intégrés pour la transition | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| + | Consommation |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| + énergétique(nouveau) |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
+| Total des crédits consommés |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
+| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

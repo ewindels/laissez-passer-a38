@@ -130,17 +130,15 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Exploitation des services nationaux de transport conventionnés |  | 187 700 000 | 187 700 000 |  |
-| + |  | 260 200 000 | 225 200 000 |  |
-| › Matériel roulant des services nationaux de transport conventionnés |  | 92 300 000 | 92 300 000 |  |
-| + |  | 99 800 000 | 99 800 000 |  |
-| Total | 280 000 000 325 005 935 | 280 000 000 | 280 000 000 325 000 000 | 0 +5 935 |
-| + |  | 360 000 000 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 187 700 000 | 187 700 000 |  |
+| + | Exécution |  | 260 200 000 | 225 200 000 |  |
+| › Matériel roulant des services nationaux de transport conventionnés | Prévision LFI |  | 92 300 000 | 92 300 000 |  |
+| + | Exécution |  | 99 800 000 | 99 800 000 |  |
+| Total | Prévision LFI | 280 000 000 325 005 935 | 280 000 000 | 280 000 000 325 000 000 | 0 +5 935 |
+| + | Exécution |  | 360 000 000 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

@@ -122,23 +122,23 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 180 Presse | 278 646 122 | 272 212 721 | 278 646 122 | 272 212 721 |
-| + | 330 969 571 | 263 864 291 | 253 420 750 | 263 725 707 |
-| › 01 Abonnement de l’État à l’AFP | 107 795 977 | 109 412 916 | 107 795 977 | 109 412 916 |
-| + | 107 795 945 | 109 412 883 | 107 795 945 | 109 412 883 |
-| › 02 Aides à la presse | 170 850 145 | 162 799 805 | 170 850 145 | 162 799 805 |
-| + | 223 173 626 | 154 451 408 | 145 624 805 | 154 312 824 |
-| 116 Chaîne française d’information internationale | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
-| + | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
-| › 01 Chaîne d’information internationale | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
-| + | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
-| 115 Audiovisuel extérieur |  | 159 191 844 |  | 159 191 844 |
-| + |  | 155 457 489 |  | 155 457 489 |
-| › 01 Audiovisuel extérieur |  | 159 191 844 |  | 159 191 844 |
-| + |  | 155 457 489 |  | 155 457 489 |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 180 Presse | Prévision LFI y.c. FDC et ADP | 278 646 122 | 272 212 721 | 278 646 122 | 272 212 721 |
+| + | Consommation | 330 969 571 | 263 864 291 | 253 420 750 | 263 725 707 |
+| › 01 Abonnement de l’État à l’AFP | Prévision LFI y.c. FDC et ADP | 107 795 977 | 109 412 916 | 107 795 977 | 109 412 916 |
+| + | Consommation | 107 795 945 | 109 412 883 | 107 795 945 | 109 412 883 |
+| › 02 Aides à la presse | Prévision LFI y.c. FDC et ADP | 170 850 145 | 162 799 805 | 170 850 145 | 162 799 805 |
+| + | Consommation | 223 173 626 | 154 451 408 | 145 624 805 | 154 312 824 |
+| 116 Chaîne française d’information internationale | Prévision LFI y.c. FDC et ADP | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
+| + | Consommation | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
+| › 01 Chaîne d’information internationale | Prévision LFI y.c. FDC et ADP | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
+| + | Consommation | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
+| 115 Audiovisuel extérieur | Prévision LFI y.c. FDC et ADP |  | 159 191 844 |  | 159 191 844 |
+| + | Consommation |  | 155 457 489 |  | 155 457 489 |
+| › 01 Audiovisuel extérieur | Prévision LFI y.c. FDC et ADP |  | 159 191 844 |  | 159 191 844 |
+| + | Consommation |  | 155 457 489 |  | 155 457 489 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -146,32 +146,32 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 180 / Presse | 278 646 122 | 272 212 721 | 278 646 122 | 272 212 721 |
-| + | 330 969 571 | 263 864 291 | 253 420 750 | 263 725 707 |
-| Titre 3. Dépenses de fonctionnement | 107 795 977 | 109 412 916 | 107 795 977 | 109 412 916 |
-| + | 107 795 945 | 109 412 883 | 107 795 945 | 109 412 883 |
-| Titre 6. Dépenses d’intervention | 170 850 145 | 162 799 805 | 170 850 145 | 162 799 805 |
-| + | 222 439 271 | 154 128 878 | 145 052 394 | 153 901 361 |
-| Titre 7. Dépenses d’opérations financières | 734 355 | 322 530 | 572 411 | 411 463 |
-| 116 / Chaîne française d’information internationale | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
-| + | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
-| › Titre 6. Dépenses d’intervention | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
-| + | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
-| 115 / Audiovisuel extérieur |  | 159 191 844 |  | 159 191 844 |
-| + |  | 155 457 489 |  | 155 457 489 |
-| › Titre 6. Dépenses d’intervention |  | 159 191 844 |  | 159 191 844 |
-| + |  | 155 457 489 |  | 155 457 489 |
-| Totaux des crédits prévus | 343 646 122 | 500 946 683 | 343 646 122 | 500 946 683 |
-| Totaux des crédits consommés | 393 969 571 | 488 863 898 | 316 420 750 | 488 725 314 |
-| Dont : |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement | 107 795 977 | 109 412 916 | 107 795 977 | 109 412 916 |
-| + | 107 795 945 | 109 412 883 | 107 795 945 | 109 412 883 |
-| Titre 6. Dépenses d’intervention | 235 850 145 | 391 533 767 | 235 850 145 | 391 533 767 |
-| + | 285 439 271 | 379 128 485 | 208 052 394 | 378 900 968 |
-| Titre 7. Dépenses d’opérations financières | 734 355 | 322 530 | 572 411 | 411 463 |
+<!-- tableau id=p009-t226 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 180 / Presse | Prévision LFI y.c. FDC et ADP | 278 646 122 | 272 212 721 | 278 646 122 | 272 212 721 |
+| + | Consommation | 330 969 571 | 263 864 291 | 253 420 750 | 263 725 707 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 107 795 977 | 109 412 916 | 107 795 977 | 109 412 916 |
+| + | Consommation | 107 795 945 | 109 412 883 | 107 795 945 | 109 412 883 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 170 850 145 | 162 799 805 | 170 850 145 | 162 799 805 |
+| + | Consommation | 222 439 271 | 154 128 878 | 145 052 394 | 153 901 361 |
+| Titre 7. Dépenses d’opérations financières |  | 734 355 | 322 530 | 572 411 | 411 463 |
+| 116 / Chaîne française d’information internationale | Prévision LFI y.c. FDC et ADP | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
+| + | Consommation | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 65 000 000 | 69 542 118 | 65 000 000 | 69 542 118 |
+| + | Consommation | 63 000 000 | 69 542 118 | 63 000 000 | 69 542 118 |
+| 115 / Audiovisuel extérieur | Prévision LFI y.c. FDC et ADP |  | 159 191 844 |  | 159 191 844 |
+| + | Consommation |  | 155 457 489 |  | 155 457 489 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 159 191 844 |  | 159 191 844 |
+| + | Consommation |  | 155 457 489 |  | 155 457 489 |
+| Totaux des crédits prévus |  | 343 646 122 | 500 946 683 | 343 646 122 | 500 946 683 |
+| Totaux des crédits consommés |  | 393 969 571 | 488 863 898 | 316 420 750 | 488 725 314 |
+| Dont : |  |  |  |  |  |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 107 795 977 | 109 412 916 | 107 795 977 | 109 412 916 |
+| + | Consommation | 107 795 945 | 109 412 883 | 107 795 945 | 109 412 883 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 235 850 145 | 391 533 767 | 235 850 145 | 391 533 767 |
+| + | Consommation | 285 439 271 | 379 128 485 | 208 052 394 | 378 900 968 |
+| Titre 7. Dépenses d’opérations financières |  | 734 355 | 322 530 | 572 411 | 411 463 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -251,38 +251,38 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p014-t254 pages=14 -->
+<!-- tableau id=p014-t254 pages=14 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abonnement de l’État à l’AFP | 109 412 916 |  |  | 109 412 916 | 109 412 916 |
-| + |  | 109 412 883 |  |  | 109 412 883 |  |
-| 02 | Aides à la presse |  | 162 799 805 |  | 162 799 805 | 162 799 805 |
-| + |  |  | 154 128 878 | 322 530 | 154 451 408 |  |
-| Totaux des AE prévues en LFI |  | 109 412 916 | 162 799 805 |  | 272 212 721 | 272 212 721 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -7 467 701 |  |  | -7 467 701 |  |
-| Totaux des AE ouvertes |  | 264 745 020 |  |  | 264 745 020 |  |
-| Totaux des AE consommées |  | 109 412 883 | 154 128 878 | 322 530 | 263 864 291 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Abonnement de l’État à l’AFP | Prévision LFI 2007 | 109 412 916 |  |  | 109 412 916 | 109 412 916 |
+| + |  | Consommation 2007 | 109 412 883 |  |  | 109 412 883 |  |
+| 02 | Aides à la presse | Prévision LFI 2007 |  | 162 799 805 |  | 162 799 805 | 162 799 805 |
+| + |  | Consommation 2007 |  | 154 128 878 | 322 530 | 154 451 408 |  |
+| Totaux des AE prévues en LFI |  |  | 109 412 916 | 162 799 805 |  | 272 212 721 | 272 212 721 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -7 467 701 |  |  | -7 467 701 |  |
+| Totaux des AE ouvertes |  |  | 264 745 020 |  |  | 264 745 020 |  |
+| Totaux des AE consommées |  |  | 109 412 883 | 154 128 878 | 322 530 | 263 864 291 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p014-t462 pages=14 -->
+<!-- tableau id=p014-t462 pages=14 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abonnement de l’État à l’AFP | 109 412 916 |  |  | 109 412 916 | 109 412 916 |
-| + |  | 109 412 883 |  |  | 109 412 883 |  |
-| 02 | Aides à la presse |  | 162 799 805 |  | 162 799 805 | 162 799 805 |
-| + |  |  | 153 901 361 | 411 463 | 154 312 824 |  |
-| Totaux des CP prévus en LFI |  | 109 412 916 | 162 799 805 |  | 272 212 721 | 272 212 721 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -3 099 457 |  |  | -3 099 457 |  |
-| Totaux des CP ouverts |  | 269 113 264 |  |  | 269 113 264 |  |
-| Totaux des CP consommés |  | 109 412 883 | 153 901 361 | 411 463 | 263 725 707 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Abonnement de l’État à l’AFP | Prévision LFI 2007 | 109 412 916 |  |  | 109 412 916 | 109 412 916 |
+| + |  | Consommation 2007 | 109 412 883 |  |  | 109 412 883 |  |
+| 02 | Aides à la presse | Prévision LFI 2007 |  | 162 799 805 |  | 162 799 805 | 162 799 805 |
+| + |  | Consommation 2007 |  | 153 901 361 | 411 463 | 154 312 824 |  |
+| Totaux des CP prévus en LFI |  |  | 109 412 916 | 162 799 805 |  | 272 212 721 | 272 212 721 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -3 099 457 |  |  | -3 099 457 |  |
+| Totaux des CP ouverts |  |  | 269 113 264 |  |  | 269 113 264 |  |
+| Totaux des CP consommés |  |  | 109 412 883 | 153 901 361 | 411 463 | 263 725 707 |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -292,36 +292,32 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p015-t255 pages=15 -->
+<!-- tableau id=p015-t255 pages=15 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Abonnement de l’État à l’AFP | 107 795 977 |  |  | 107 795 977 | 107 795 977 |
-| + |  | 107 795 945 |  |  |  | 107 795 945 |
-| 02 | Aides à la presse |  | 170 850 145 |  | 170 850 145 | 170 850 145 |
-| + |  |  | 222 439 271 | 734 355 |  | 223 173 626 |
-| Totaux des AE prévues en LFI |  | 107 795 977 | 170 850 145 |  | 278 646 122 | 278 646 122 |
-| Totaux des AE consommées |  | 107 795 945 | 222 439 271 | 734 355 |  | 330 969 571 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Abonnement de l’État à l’AFP | Prévision LFI 2006 | 107 795 977 |  |  | 107 795 977 | 107 795 977 |
+| + |  | Consommation 2006 | 107 795 945 |  |  |  | 107 795 945 |
+| 02 | Aides à la presse | Prévision LFI 2006 |  | 170 850 145 |  | 170 850 145 | 170 850 145 |
+| + |  | Consommation 2006 |  | 222 439 271 | 734 355 |  | 223 173 626 |
+| Totaux des AE prévues en LFI |  |  | 107 795 977 | 170 850 145 |  | 278 646 122 | 278 646 122 |
+| Totaux des AE consommées |  |  | 107 795 945 | 222 439 271 | 734 355 |  | 330 969 571 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p015-t425 pages=15 -->
+<!-- tableau id=p015-t425 pages=15 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Abonnement de l’État à l’AFP | 107 795 977 |  |  | 107 795 977 | 107 795 977 |
-| + |  | 107 795 945 |  |  |  | 107 795 945 |
-| 02 | Aides à la presse |  | 170 850 145 |  | 170 850 145 | 170 850 145 |
-| + |  |  | 145 052 394 | 572 411 |  | 145 624 805 |
-| Totaux des CP prévus en LFI |  | 107 795 977 | 170 850 145 |  | 278 646 122 | 278 646 122 |
-| Totaux des CP consommés |  | 107 795 945 | 145 052 394 | 572 411 |  | 253 420 750 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Abonnement de l’État à l’AFP | Prévision LFI 2006 | 107 795 977 |  |  | 107 795 977 | 107 795 977 |
+| + |  | Consommation 2006 | 107 795 945 |  |  |  | 107 795 945 |
+| 02 | Aides à la presse | Prévision LFI 2006 |  | 170 850 145 |  | 170 850 145 | 170 850 145 |
+| + |  | Consommation 2006 |  | 145 052 394 | 572 411 |  | 145 624 805 |
+| Totaux des CP prévus en LFI |  |  | 107 795 977 | 170 850 145 |  | 278 646 122 | 278 646 122 |
+| Totaux des CP consommés |  |  | 107 795 945 | 145 052 394 | 572 411 |  | 253 420 750 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -690,20 +686,20 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p030-t221 pages=30 -->
+<!-- tableau id=p030-t221 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abonnement de l’État à l’AFP |  | 109 412 916 | 109 412 916 |  | 109 412 916 | 109 412 916 |
-| + |  |  | 109 412 883 | 109 412 883 |  | 109 412 883 | 109 412 883 |
-| 02 | Aides à la presse |  | 162 799 805 | 162 799 805 |  | 162 799 805 | 162 799 805 |
-| + |  |  | 154 451 408 | 154 451 408 |  | 154 312 824 | 154 312 824 |
-| Totaux des crédits prévus en LFI |  |  | 272 212 721 | 272 212 721 |  | 272 212 721 | 272 212 721 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -7 467 701 | -7 467 701 | 0 | -3 099 457 | -3 099 457 |
-| Totaux des crédits ouverts |  | 0 | 264 745 020 | 264 745 020 | 0 | 269 113 264 | 269 113 264 |
-| Totaux des crédits consommés |  |  | 263 864 291 | 263 864 291 |  | 263 725 707 | 263 725 707 |
-| Crédits consommés - crédits ouverts |  | 0 | -880 729 | -880 729 | 0 | -5 387 557 | -5 387 557 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Abonnement de l’État à l’AFP | Prévision LFI |  | 109 412 916 | 109 412 916 |  | 109 412 916 | 109 412 916 |
+| + |  | Consommation |  | 109 412 883 | 109 412 883 |  | 109 412 883 | 109 412 883 |
+| 02 | Aides à la presse | Prévision LFI |  | 162 799 805 | 162 799 805 |  | 162 799 805 | 162 799 805 |
+| + |  | Consommation |  | 154 451 408 | 154 451 408 |  | 154 312 824 | 154 312 824 |
+| Totaux des crédits prévus en LFI |  |  |  | 272 212 721 | 272 212 721 |  | 272 212 721 | 272 212 721 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -7 467 701 | -7 467 701 | 0 | -3 099 457 | -3 099 457 |
+| Totaux des crédits ouverts |  |  | 0 | 264 745 020 | 264 745 020 | 0 | 269 113 264 | 269 113 264 |
+| Totaux des crédits consommés |  |  |  | 263 864 291 | 263 864 291 |  | 263 725 707 | 263 725 707 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -880 729 | -880 729 | 0 | -5 387 557 | -5 387 557 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

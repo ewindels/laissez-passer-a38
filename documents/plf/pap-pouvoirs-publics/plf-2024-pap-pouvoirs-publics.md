@@ -71,39 +71,39 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p007-t250 pages=7 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 501 – Présidence de la République | 110 459 700 |  |  | 110 459 700 |  |  |
-| + | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
-| 01 – Présidence de la République | 110 459 700 |  |  | 110 459 700 |  |  |
-| + | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
-| 511 – Assemblée nationale | 571 005 584 |  |  | 571 005 584 |  |  |
-| + | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
-| 01 – Assemblée nationale | 571 005 584 |  |  | 571 005 584 |  |  |
-| + | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
-| 521 – Sénat | 346 294 600 |  |  | 346 294 600 |  |  |
-| + | 353 470 900 | \+2,07 % |  | 353 470 900 | \+2,07 % |  |
-| 01 – Sénat | 334 687 700 |  |  | 334 687 700 |  |  |
-| + | 341 864 000 | \+2,14 % |  | 341 864 000 | \+2,14 % |  |
-| 02 – Jardin du Luxembourg | 11 606 900 |  |  | 11 606 900 |  |  |
-| + | 11 606 900 |  |  | 11 606 900 |  |  |
-| 541 – La Chaîne parlementaire | 34 495 822 |  |  | 34 495 822 |  |  |
-| + | 35 245 822 | \+2,17 % |  | 35 245 822 | \+2,17 % |  |
-| 01 – La Chaîne parlementaire - Assemblée nationale | 16 847 822 |  |  | 16 847 822 |  |  |
-| + | 17 597 822 | \+4,45 % |  | 17 597 822 | \+4,45 % |  |
-| 02 – Public Sénat | 17 648 000 |  |  | 17 648 000 |  |  |
-| + | 17 648 000 |  |  | 17 648 000 |  |  |
-| 531 – Conseil constitutionnel | 13 295 000 |  |  | 13 295 000 |  |  |
-| + | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
-| 01 – Conseil constitutionnel | 13 295 000 |  |  | 13 295 000 |  |  |
-| + | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
-| 533 – Cour de justice de la République | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| 01 – Cour de justice de la République | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| Totaux | 1 076 534 706 |  |  | 1 076 534 706 |  |  |
-| + | 1 137 842 143 | \+5,69 % |  | 1 137 842 143 | \+5,69 % |  |
+<!-- tableau id=p007-t250 pages=7 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 501 – Présidence de la République | LFI 2023 | 110 459 700 |  |  | 110 459 700 |  |  |
+| + | PLF 2024 | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
+| 01 – Présidence de la République | LFI 2023 | 110 459 700 |  |  | 110 459 700 |  |  |
+| + | PLF 2024 | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
+| 511 – Assemblée nationale | LFI 2023 | 571 005 584 |  |  | 571 005 584 |  |  |
+| + | PLF 2024 | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
+| 01 – Assemblée nationale | LFI 2023 | 571 005 584 |  |  | 571 005 584 |  |  |
+| + | PLF 2024 | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
+| 521 – Sénat | LFI 2023 | 346 294 600 |  |  | 346 294 600 |  |  |
+| + | PLF 2024 | 353 470 900 | \+2,07 % |  | 353 470 900 | \+2,07 % |  |
+| 01 – Sénat | LFI 2023 | 334 687 700 |  |  | 334 687 700 |  |  |
+| + | PLF 2024 | 341 864 000 | \+2,14 % |  | 341 864 000 | \+2,14 % |  |
+| 02 – Jardin du Luxembourg | LFI 2023 | 11 606 900 |  |  | 11 606 900 |  |  |
+| + | PLF 2024 | 11 606 900 |  |  | 11 606 900 |  |  |
+| 541 – La Chaîne parlementaire | LFI 2023 | 34 495 822 |  |  | 34 495 822 |  |  |
+| + | PLF 2024 | 35 245 822 | \+2,17 % |  | 35 245 822 | \+2,17 % |  |
+| 01 – La Chaîne parlementaire - Assemblée nationale | LFI 2023 | 16 847 822 |  |  | 16 847 822 |  |  |
+| + | PLF 2024 | 17 597 822 | \+4,45 % |  | 17 597 822 | \+4,45 % |  |
+| 02 – Public Sénat | LFI 2023 | 17 648 000 |  |  | 17 648 000 |  |  |
+| + | PLF 2024 | 17 648 000 |  |  | 17 648 000 |  |  |
+| 531 – Conseil constitutionnel | LFI 2023 | 13 295 000 |  |  | 13 295 000 |  |  |
+| + | PLF 2024 | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
+| 01 – Conseil constitutionnel | LFI 2023 | 13 295 000 |  |  | 13 295 000 |  |  |
+| + | PLF 2024 | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
+| 533 – Cour de justice de la République | LFI 2023 | 984 000 |  |  | 984 000 |  |  |
+| + | PLF 2024 | 984 000 |  |  | 984 000 |  |  |
+| 01 – Cour de justice de la République | LFI 2023 | 984 000 |  |  | 984 000 |  |  |
+| + | PLF 2024 | 984 000 |  |  | 984 000 |  |  |
+| Totaux | LFI 2023 | 1 076 534 706 |  |  | 1 076 534 706 |  |  |
+| + | PLF 2024 | 1 137 842 143 | \+5,69 % |  | 1 137 842 143 | \+5,69 % |  |
 <!-- /tableau -->
 
 <!-- p. 8 -->
@@ -111,61 +111,61 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p008-t194 pages=8 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 501 – Présidence de la République | 110 459 700 |  |  | 110 459 700 |  |  |
-| + | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
-| + | 125 015 129 | \+2,00 % |  | 125 015 129 | \+2,00 % |  |
-| + | 127 265 401 | \+1,80 % |  | 127 265 401 | \+1,80 % |  |
-| › Titre 1 – Dotations des pouvoirs publics | 110 459 700 |  |  | 110 459 700 |  |  |
-| + | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
-| + | 125 015 129 | \+2,00 % |  | 125 015 129 | \+2,00 % |  |
-| + | 127 265 401 | \+1,80 % |  | 127 265 401 | \+1,80 % |  |
-| 511 – Assemblée nationale | 571 005 584 |  |  | 571 005 584 |  |  |
-| + | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
-| + | 614 751 724 | \+1,17 % |  | 614 751 724 | \+1,17 % |  |
-| + | 625 509 880 | \+1,75 % |  | 625 509 880 | \+1,75 % |  |
-| › Titre 1 – Dotations des pouvoirs publics | 571 005 584 |  |  | 571 005 584 |  |  |
-| + | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
-| + | 614 751 724 | \+1,17 % |  | 614 751 724 | \+1,17 % |  |
-| + | 625 509 880 | \+1,75 % |  | 625 509 880 | \+1,75 % |  |
-| 521 – Sénat | 346 294 600 |  |  | 346 294 600 |  |  |
-| + | 353 470 900 | \+2,07 % |  | 353 470 900 | \+2,07 % |  |
-| + | 353 470 900 |  |  | 353 470 900 |  |  |
-| + | 353 470 900 |  |  | 353 470 900 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 346 294 600 |  |  | 346 294 600 |  |  |
-| + | 353 470 900 | \+2,07 % |  | 353 470 900 | \+2,07 % |  |
-| + | 353 470 900 |  |  | 353 470 900 |  |  |
-| + | 353 470 900 |  |  | 353 470 900 |  |  |
-| 541 – La Chaîne parlementaire | 34 495 822 |  |  | 34 495 822 |  |  |
-| + | 35 245 822 | \+2,17 % |  | 35 245 822 | \+2,17 % |  |
-| + | 35 245 822 |  |  | 35 245 822 |  |  |
-| + | 35 245 822 |  |  | 35 245 822 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 34 495 822 |  |  | 34 495 822 |  |  |
-| + | 35 245 822 | \+2,17 % |  | 35 245 822 | \+2,17 % |  |
-| + | 35 245 822 |  |  | 35 245 822 |  |  |
-| + | 35 245 822 |  |  | 35 245 822 |  |  |
-| 531 – Conseil constitutionnel | 13 295 000 |  |  | 13 295 000 |  |  |
-| + | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
-| + | 14 940 000 | -16,68 % |  | 14 940 000 | -16,68 % |  |
-| + | 15 836 000 | \+6,00 % |  | 15 836 000 | \+6,00 % |  |
-| › Titre 1 – Dotations des pouvoirs publics | 13 295 000 |  |  | 13 295 000 |  |  |
-| + | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
-| + | 14 940 000 | -16,68 % |  | 14 940 000 | -16,68 % |  |
-| + | 15 836 000 | \+6,00 % |  | 15 836 000 | \+6,00 % |  |
-| 533 – Cour de justice de la République | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| + | 984 000 |  |  | 984 000 |  |  |
-| Totaux | 1 076 534 706 |  |  | 1 076 534 706 |  |  |
-| + | 1 137 842 143 | \+5,69 % |  | 1 137 842 143 | \+5,69 % |  |
-| + | 1 144 407 575 | \+0,58 % |  | 1 144 407 575 | \+0,58 % |  |
-| + | 1 158 312 003 | \+1,21 % |  | 1 158 312 003 | \+1,21 % |  |
+<!-- tableau id=p008-t194 pages=8 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 501 – Présidence de la République | LFI 2023 | 110 459 700 |  |  | 110 459 700 |  |  |
+| + | PLF 2024 | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
+| + | Prévision indicative 2025 | 125 015 129 | \+2,00 % |  | 125 015 129 | \+2,00 % |  |
+| + | Prévision indicative 2026 | 127 265 401 | \+1,80 % |  | 127 265 401 | \+1,80 % |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2023 | 110 459 700 |  |  | 110 459 700 |  |  |
+| + | PLF 2024 | 122 563 852 | \+10,96 % |  | 122 563 852 | \+10,96 % |  |
+| + | Prévision indicative 2025 | 125 015 129 | \+2,00 % |  | 125 015 129 | \+2,00 % |  |
+| + | Prévision indicative 2026 | 127 265 401 | \+1,80 % |  | 127 265 401 | \+1,80 % |  |
+| 511 – Assemblée nationale | LFI 2023 | 571 005 584 |  |  | 571 005 584 |  |  |
+| + | PLF 2024 | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
+| + | Prévision indicative 2025 | 614 751 724 | \+1,17 % |  | 614 751 724 | \+1,17 % |  |
+| + | Prévision indicative 2026 | 625 509 880 | \+1,75 % |  | 625 509 880 | \+1,75 % |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2023 | 571 005 584 |  |  | 571 005 584 |  |  |
+| + | PLF 2024 | 607 647 569 | \+6,42 % |  | 607 647 569 | \+6,42 % |  |
+| + | Prévision indicative 2025 | 614 751 724 | \+1,17 % |  | 614 751 724 | \+1,17 % |  |
+| + | Prévision indicative 2026 | 625 509 880 | \+1,75 % |  | 625 509 880 | \+1,75 % |  |
+| 521 – Sénat | LFI 2023 | 346 294 600 |  |  | 346 294 600 |  |  |
+| + | PLF 2024 | 353 470 900 | \+2,07 % |  | 353 470 900 | \+2,07 % |  |
+| + | Prévision indicative 2025 | 353 470 900 |  |  | 353 470 900 |  |  |
+| + | Prévision indicative 2026 | 353 470 900 |  |  | 353 470 900 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2023 | 346 294 600 |  |  | 346 294 600 |  |  |
+| + | PLF 2024 | 353 470 900 | \+2,07 % |  | 353 470 900 | \+2,07 % |  |
+| + | Prévision indicative 2025 | 353 470 900 |  |  | 353 470 900 |  |  |
+| + | Prévision indicative 2026 | 353 470 900 |  |  | 353 470 900 |  |  |
+| 541 – La Chaîne parlementaire | LFI 2023 | 34 495 822 |  |  | 34 495 822 |  |  |
+| + | PLF 2024 | 35 245 822 | \+2,17 % |  | 35 245 822 | \+2,17 % |  |
+| + | Prévision indicative 2025 | 35 245 822 |  |  | 35 245 822 |  |  |
+| + | Prévision indicative 2026 | 35 245 822 |  |  | 35 245 822 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2023 | 34 495 822 |  |  | 34 495 822 |  |  |
+| + | PLF 2024 | 35 245 822 | \+2,17 % |  | 35 245 822 | \+2,17 % |  |
+| + | Prévision indicative 2025 | 35 245 822 |  |  | 35 245 822 |  |  |
+| + | Prévision indicative 2026 | 35 245 822 |  |  | 35 245 822 |  |  |
+| 531 – Conseil constitutionnel | LFI 2023 | 13 295 000 |  |  | 13 295 000 |  |  |
+| + | PLF 2024 | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
+| + | Prévision indicative 2025 | 14 940 000 | -16,68 % |  | 14 940 000 | -16,68 % |  |
+| + | Prévision indicative 2026 | 15 836 000 | \+6,00 % |  | 15 836 000 | \+6,00 % |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2023 | 13 295 000 |  |  | 13 295 000 |  |  |
+| + | PLF 2024 | 17 930 000 | \+34,86 % |  | 17 930 000 | \+34,86 % |  |
+| + | Prévision indicative 2025 | 14 940 000 | -16,68 % |  | 14 940 000 | -16,68 % |  |
+| + | Prévision indicative 2026 | 15 836 000 | \+6,00 % |  | 15 836 000 | \+6,00 % |  |
+| 533 – Cour de justice de la République | LFI 2023 | 984 000 |  |  | 984 000 |  |  |
+| + | PLF 2024 | 984 000 |  |  | 984 000 |  |  |
+| + | Prévision indicative 2025 | 984 000 |  |  | 984 000 |  |  |
+| + | Prévision indicative 2026 | 984 000 |  |  | 984 000 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2023 | 984 000 |  |  | 984 000 |  |  |
+| + | PLF 2024 | 984 000 |  |  | 984 000 |  |  |
+| + | Prévision indicative 2025 | 984 000 |  |  | 984 000 |  |  |
+| + | Prévision indicative 2026 | 984 000 |  |  | 984 000 |  |  |
+| Totaux | LFI 2023 | 1 076 534 706 |  |  | 1 076 534 706 |  |  |
+| + | PLF 2024 | 1 137 842 143 | \+5,69 % |  | 1 137 842 143 | \+5,69 % |  |
+| + | Prévision indicative 2025 | 1 144 407 575 | \+0,58 % |  | 1 144 407 575 | \+0,58 % |  |
+| + | Prévision indicative 2026 | 1 158 312 003 | \+1,21 % |  | 1 158 312 003 | \+1,21 % |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->

@@ -674,46 +674,46 @@ Il convient enfin de noter qu’un nouvel indicateur a été introduit en loi de
 
 ### 2018 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t255 pages=30 -->
+<!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 50 200 000 | 179 630 641 | 4 600 000 | 130 200 000 | 364 630 641 | 364 630 641 |
-| + | 22 359 435 | 145 170 735 | 6 255 468 | 39 539 322 | 213 324 960 |  |
-| 12 – Contrôles réglementaires, audits, expertises et diagnostics | 22 400 000 | 1 600 000 |  |  | 24 000 000 | 24 000 000 |
-| + | 20 916 425 | 977 907 |  |  | 21 894 332 |  |
-| 13 – Maintenance à la charge du propriétaire | 43 200 000 | 4 800 000 |  |  | 48 000 000 | 48 000 000 |
-| + | 42 416 785 | 4 529 094 |  |  | 46 945 879 |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 32 000 000 | 56 000 000 |  |  | 88 000 000 | 88 000 000 |
-| + | 21 153 771 | 59 231 762 |  |  | 80 385 533 |  |
-| Total des AE prévues en LFI | 147 800 000 | 242 030 641 | 4 600 000 | 130 200 000 | 524 630 641 | 524 630 641 |
-| Ouvertures par voie de FDC et ADP | \+15 239 561 |  |  |  | \+15 239 561 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+422 046 268 |  |  |  | \+422 046 268 |  |
-| Total des AE ouvertes | 961 916 470 |  |  |  | 961 916 470 |  |
-| Total des AE consommées | 106 846 416 | 209 909 498 | 6 255 468 | 39 539 322 | 362 550 704 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2018 | 50 200 000 | 179 630 641 | 4 600 000 | 130 200 000 | 364 630 641 | 364 630 641 |
+| + | Consommation 2018 | 22 359 435 | 145 170 735 | 6 255 468 | 39 539 322 | 213 324 960 |  |
+| 12 – Contrôles réglementaires, audits, expertises et diagnostics | Prévision LFI 2018 | 22 400 000 | 1 600 000 |  |  | 24 000 000 | 24 000 000 |
+| + | Consommation 2018 | 20 916 425 | 977 907 |  |  | 21 894 332 |  |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2018 | 43 200 000 | 4 800 000 |  |  | 48 000 000 | 48 000 000 |
+| + | Consommation 2018 | 42 416 785 | 4 529 094 |  |  | 46 945 879 |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2018 | 32 000 000 | 56 000 000 |  |  | 88 000 000 | 88 000 000 |
+| + | Consommation 2018 | 21 153 771 | 59 231 762 |  |  | 80 385 533 |  |
+| Total des AE prévues en LFI |  | 147 800 000 | 242 030 641 | 4 600 000 | 130 200 000 | 524 630 641 | 524 630 641 |
+| Ouvertures par voie de FDC et ADP |  | \+15 239 561 |  |  |  | \+15 239 561 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+422 046 268 |  |  |  | \+422 046 268 |  |
+| Total des AE ouvertes |  | 961 916 470 |  |  |  | 961 916 470 |  |
+| Total des AE consommées |  | 106 846 416 | 209 909 498 | 6 255 468 | 39 539 322 | 362 550 704 |  |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t520 pages=30 -->
+<!-- tableau id=p030-t520 pages=30 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 57 400 000 | 229 700 000 | 4 400 000 | 130 200 000 | 421 700 000 | 421 700 000 |
-| + | 46 736 136 | 227 262 284 | 5 673 190 | 40 223 644 | 319 895 254 |  |
-| 12 – Contrôles réglementaires, audits, expertises et diagnostics | 22 400 000 | 1 600 000 |  |  | 24 000 000 | 24 000 000 |
-| + | 21 237 130 | 738 647 |  |  | 21 975 777 |  |
-| 13 – Maintenance à la charge du propriétaire | 43 200 000 | 4 800 000 |  |  | 48 000 000 | 48 000 000 |
-| + | 39 432 351 | 3 569 267 |  |  | 43 001 618 |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 32 000 000 | 56 000 000 |  |  | 88 000 000 | 88 000 000 |
-| + | 49 290 399 | 46 463 911 |  |  | 95 754 310 |  |
-| Total des CP prévus en LFI | 155 000 000 | 292 100 000 | 4 400 000 | 130 200 000 | 581 700 000 | 581 700 000 |
-| Ouvertures par voie de FDC et ADP | \+15 239 561 |  |  |  | \+15 239 561 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+734 030 761 |  |  |  | \+734 030 761 |  |
-| Total des CP ouverts | 1 330 970 322 |  |  |  | 1 330 970 322 |  |
-| Total des CP consommés | 156 696 016 | 278 034 109 | 5 673 190 | 40 223 644 | 480 626 959 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2018 | 57 400 000 | 229 700 000 | 4 400 000 | 130 200 000 | 421 700 000 | 421 700 000 |
+| + | Consommation 2018 | 46 736 136 | 227 262 284 | 5 673 190 | 40 223 644 | 319 895 254 |  |
+| 12 – Contrôles réglementaires, audits, expertises et diagnostics | Prévision LFI 2018 | 22 400 000 | 1 600 000 |  |  | 24 000 000 | 24 000 000 |
+| + | Consommation 2018 | 21 237 130 | 738 647 |  |  | 21 975 777 |  |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2018 | 43 200 000 | 4 800 000 |  |  | 48 000 000 | 48 000 000 |
+| + | Consommation 2018 | 39 432 351 | 3 569 267 |  |  | 43 001 618 |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2018 | 32 000 000 | 56 000 000 |  |  | 88 000 000 | 88 000 000 |
+| + | Consommation 2018 | 49 290 399 | 46 463 911 |  |  | 95 754 310 |  |
+| Total des CP prévus en LFI |  | 155 000 000 | 292 100 000 | 4 400 000 | 130 200 000 | 581 700 000 | 581 700 000 |
+| Ouvertures par voie de FDC et ADP |  | \+15 239 561 |  |  |  | \+15 239 561 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+734 030 761 |  |  |  | \+734 030 761 |  |
+| Total des CP ouverts |  | 1 330 970 322 |  |  |  | 1 330 970 322 |  |
+| Total des CP consommés |  | 156 696 016 | 278 034 109 | 5 673 190 | 40 223 644 | 480 626 959 |  |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -723,40 +723,40 @@ Il convient enfin de noter qu’un nouvel indicateur a été introduit en loi de
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p031-t255 pages=31 -->
+<!-- tableau id=p031-t255 pages=31 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 67 597 000 | 278 406 000 | 10 288 000 | 13 306 000 | 369 597 000 | 369 597 000 |
-| + | 73 083 585 | 182 611 519 | 11 527 265 | 85 215 000 |  | 352 437 369 |
-| 12 – Contrôles réglementaires, audits, expertises et diagnostics | 21 892 000 | 1 702 000 |  |  | 23 594 000 | 23 594 000 |
-| + | 14 740 759 | 36 543 |  |  |  | 14 777 302 |
-| 13 – Maintenance à la charge du propriétaire | 54 622 000 | 7 556 000 |  |  | 62 178 000 | 62 178 000 |
-| + | 15 593 927 | 125 400 |  | 1 556 182 |  | 17 275 509 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 22 001 000 | 56 246 000 |  |  | 78 247 000 | 78 247 000 |
-| + | 53 349 151 | 34 923 684 |  |  |  | 88 272 835 |
-| Total des AE prévues en LFI | 166 112 000 | 343 910 000 | 10 288 000 | 13 306 000 | 533 616 000 | 533 616 000 |
-| Total des AE consommées | 156 767 422 | 217 697 146 | 11 527 265 | 86 771 182 |  | 472 763 015 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2017 | 67 597 000 | 278 406 000 | 10 288 000 | 13 306 000 | 369 597 000 | 369 597 000 |
+| + | Consommation 2017 | 73 083 585 | 182 611 519 | 11 527 265 | 85 215 000 |  | 352 437 369 |
+| 12 – Contrôles réglementaires, audits, expertises et diagnostics | Prévision LFI 2017 | 21 892 000 | 1 702 000 |  |  | 23 594 000 | 23 594 000 |
+| + | Consommation 2017 | 14 740 759 | 36 543 |  |  |  | 14 777 302 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2017 | 54 622 000 | 7 556 000 |  |  | 62 178 000 | 62 178 000 |
+| + | Consommation 2017 | 15 593 927 | 125 400 |  | 1 556 182 |  | 17 275 509 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2017 | 22 001 000 | 56 246 000 |  |  | 78 247 000 | 78 247 000 |
+| + | Consommation 2017 | 53 349 151 | 34 923 684 |  |  |  | 88 272 835 |
+| Total des AE prévues en LFI |  | 166 112 000 | 343 910 000 | 10 288 000 | 13 306 000 | 533 616 000 | 533 616 000 |
+| Total des AE consommées |  | 156 767 422 | 217 697 146 | 11 527 265 | 86 771 182 |  | 472 763 015 |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t474 pages=31 -->
+<!-- tableau id=p031-t474 pages=31 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 55 705 000 | 284 034 000 | 9 335 000 | 12 108 000 | 361 182 000 | 361 182 000 |
-| + | 62 590 371 | 121 040 356 | 11 459 364 | 85 315 000 |  | 280 405 091 |
-| 12 – Contrôles réglementaires, audits, expertises et diagnostics | 13 846 000 | 1 177 000 |  |  | 15 023 000 | 15 023 000 |
-| + | 12 724 410 | 211 921 |  |  |  | 12 936 331 |
-| 13 – Maintenance à la charge du propriétaire | 49 679 000 | 9 641 000 |  |  | 59 320 000 | 59 320 000 |
-| + | 12 761 652 | 196 923 |  | 1 556 182 |  | 14 514 757 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 27 757 000 | 61 718 000 |  |  | 89 475 000 | 89 475 000 |
-| + | 24 859 181 | 22 049 533 |  |  |  | 46 908 714 |
-| Total des CP prévus en LFI | 146 987 000 | 356 570 000 | 9 335 000 | 12 108 000 | 525 000 000 | 525 000 000 |
-| Total des CP consommés | 112 935 614 | 143 498 733 | 11 459 364 | 86 871 182 |  | 354 764 893 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2017 | 55 705 000 | 284 034 000 | 9 335 000 | 12 108 000 | 361 182 000 | 361 182 000 |
+| + | Consommation 2017 | 62 590 371 | 121 040 356 | 11 459 364 | 85 315 000 |  | 280 405 091 |
+| 12 – Contrôles réglementaires, audits, expertises et diagnostics | Prévision LFI 2017 | 13 846 000 | 1 177 000 |  |  | 15 023 000 | 15 023 000 |
+| + | Consommation 2017 | 12 724 410 | 211 921 |  |  |  | 12 936 331 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2017 | 49 679 000 | 9 641 000 |  |  | 59 320 000 | 59 320 000 |
+| + | Consommation 2017 | 12 761 652 | 196 923 |  | 1 556 182 |  | 14 514 757 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2017 | 27 757 000 | 61 718 000 |  |  | 89 475 000 | 89 475 000 |
+| + | Consommation 2017 | 24 859 181 | 22 049 533 |  |  |  | 46 908 714 |
+| Total des CP prévus en LFI |  | 146 987 000 | 356 570 000 | 9 335 000 | 12 108 000 | 525 000 000 | 525 000 000 |
+| Total des CP consommés |  | 112 935 614 | 143 498 733 | 11 459 364 | 86 871 182 |  | 354 764 893 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -864,24 +864,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p034-t224 pages=34 -->
+<!-- tableau id=p034-t224 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et |  | 364 630 641 | 364 630 641 |  | 421 700 000 | 421 700 000 |
-| + cessions |  | 213 324 960 | 213 324 960 |  | 319 895 254 | 319 895 254 |
-| 12 – Contrôles réglementaires, audits, |  | 24 000 000 | 24 000 000 |  | 24 000 000 | 24 000 000 |
-| + expertises et diagnostics |  | 21 894 332 | 21 894 332 |  | 21 975 777 | 21 975 777 |
-| 13 – Maintenance à la charge du |  | 48 000 000 | 48 000 000 |  | 48 000 000 | 48 000 000 |
-| + propriétaire |  | 46 945 879 | 46 945 879 |  | 43 001 618 | 43 001 618 |
-| 14 – Gros entretien, réhabilitation, mise |  | 88 000 000 | 88 000 000 |  | 88 000 000 | 88 000 000 |
-| + en conformité et remise en état |  | 80 385 533 | 80 385 533 |  | 95 754 310 | 95 754 310 |
-| Total des crédits prévus en LFI |  | 524 630 641 | 524 630 641 |  | 581 700 000 | 581 700 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+437 285 829 | \+437 285 829 | 0 | \+749 270 322 | \+749 270 322 |
-| Total des crédits ouverts | 0 | 961 916 470 | 961 916 470 | 0 | 1 330 970 322 | 1 330 970 322 |
-| Total des crédits consommés |  | 362 550 704 | 362 550 704 |  | 480 626 959 | 480 626 959 |
-| Crédits ouverts - crédits consommés | 0 | \+599 365 766 | \+599 365 766 | 0 | \+850 343 363 | \+850 343 363 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et | Prévision LFI |  | 364 630 641 | 364 630 641 |  | 421 700 000 | 421 700 000 |
+| + cessions | Consommation |  | 213 324 960 | 213 324 960 |  | 319 895 254 | 319 895 254 |
+| 12 – Contrôles réglementaires, audits, | Prévision LFI |  | 24 000 000 | 24 000 000 |  | 24 000 000 | 24 000 000 |
+| + expertises et diagnostics | Consommation |  | 21 894 332 | 21 894 332 |  | 21 975 777 | 21 975 777 |
+| 13 – Maintenance à la charge du | Prévision LFI |  | 48 000 000 | 48 000 000 |  | 48 000 000 | 48 000 000 |
+| + propriétaire | Consommation |  | 46 945 879 | 46 945 879 |  | 43 001 618 | 43 001 618 |
+| 14 – Gros entretien, réhabilitation, mise | Prévision LFI |  | 88 000 000 | 88 000 000 |  | 88 000 000 | 88 000 000 |
+| + en conformité et remise en état | Consommation |  | 80 385 533 | 80 385 533 |  | 95 754 310 | 95 754 310 |
+| Total des crédits prévus en LFI |  |  | 524 630 641 | 524 630 641 |  | 581 700 000 | 581 700 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+437 285 829 | \+437 285 829 | 0 | \+749 270 322 | \+749 270 322 |
+| Total des crédits ouverts |  | 0 | 961 916 470 | 961 916 470 | 0 | 1 330 970 322 | 1 330 970 322 |
+| Total des crédits consommés |  |  | 362 550 704 | 362 550 704 |  | 480 626 959 | 480 626 959 |
+| Crédits ouverts - crédits consommés |  | 0 | \+599 365 766 | \+599 365 766 | 0 | \+850 343 363 | \+850 343 363 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -304,39 +304,39 @@ Apprécié à partir des résultats des médaillés dans les championnats du mon
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 219 – Sport | 600 625 019 |  |  | 700 262 145 |  |  |
-| + | 760 102 002 | \+26,55 % | 15 000 | 760 073 339 | \+8,54 % | 15 000 |
-| 01 – Promotion du sport pour le plus grand nombre | 224 914 418 |  |  | 324 914 418 |  |  |
-| + | 334 470 465 | \+48,71 % | 15 000 | 334 381 817 | \+2,91 % | 15 000 |
-| 02 – Développement du sport de haut niveau | 299 108 836 |  |  | 298 745 962 |  |  |
-| + | 343 670 823 | \+14,90 % |  | 343 579 660 | \+15,01 % |  |
-| 03 – Prévention par le sport et protection des sportifs | 28 317 523 |  |  | 28 317 523 |  |  |
-| + | 33 815 037 | \+19,41 % |  | 33 868 300 | \+19,60 % |  |
-| 04 – Promotion des métiers du sport | 48 284 242 |  |  | 48 284 242 |  |  |
-| + | 48 145 677 | -0,29 % |  | 48 243 562 | -0,08 % |  |
-| 163 – Jeunesse et vie associative | 837 070 841 |  | 17 500 000 | 837 070 841 |  | 17 500 000 |
-| + | 901 070 841 | \+7,65 % | 17 500 000 | 901 070 841 | \+7,65 % | 17 500 000 |
-| 01 – Développement de la vie associative | 52 685 813 |  | 17 500 000 | 52 685 813 |  | 17 500 000 |
-| + | 57 883 313 | \+9,87 % | 17 500 000 | 57 883 313 | \+9,87 % | 17 500 000 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 125 541 484 |  |  | 125 541 484 |  |  |
-| + | 164 343 984 | \+30,91 % |  | 164 343 984 | \+30,91 % |  |
-| 04 – Développement du service civique | 518 796 356 |  |  | 518 796 356 |  |  |
-| + | 518 796 356 |  |  | 518 796 356 |  |  |
-| 06 – Service National Universel | 140 047 188 |  |  | 140 047 188 |  |  |
-| + | 160 047 188 | \+14,28 % |  | 160 047 188 | \+14,28 % |  |
-| 350 – Jeux olympiques et paralympiques 2024 | 81 360 000 |  |  | 294 860 000 |  |  |
-| + | 42 910 000 | -47,26 % |  | 133 650 000 | -54,67 % |  |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 81 300 000 |  |  | 269 800 000 |  |  |
-| + | 42 760 000 | -47,40 % |  | 103 500 000 | -61,64 % |  |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  | 25 000 000 |  |  |
-| + |  |  |  | 30 000 000 | \+20,00 % |  |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | 60 000 |  |  | 60 000 |  |  |
-| + | 150 000 | \+150,00 % |  | 150 000 | \+150,00 % |  |
-| Totaux | 1 519 055 860 |  | 17 500 000 | 1 832 192 986 |  | 17 500 000 |
-| + | 1 704 082 843 | \+12,18 % | 17 515 000 | 1 794 794 180 | -2,04 % | 17 515 000 |
+<!-- tableau id=p012-t250 pages=12 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 219 – Sport | LFI 2023 | 600 625 019 |  |  | 700 262 145 |  |  |
+| + | PLF 2024 | 760 102 002 | \+26,55 % | 15 000 | 760 073 339 | \+8,54 % | 15 000 |
+| 01 – Promotion du sport pour le plus grand nombre | LFI 2023 | 224 914 418 |  |  | 324 914 418 |  |  |
+| + | PLF 2024 | 334 470 465 | \+48,71 % | 15 000 | 334 381 817 | \+2,91 % | 15 000 |
+| 02 – Développement du sport de haut niveau | LFI 2023 | 299 108 836 |  |  | 298 745 962 |  |  |
+| + | PLF 2024 | 343 670 823 | \+14,90 % |  | 343 579 660 | \+15,01 % |  |
+| 03 – Prévention par le sport et protection des sportifs | LFI 2023 | 28 317 523 |  |  | 28 317 523 |  |  |
+| + | PLF 2024 | 33 815 037 | \+19,41 % |  | 33 868 300 | \+19,60 % |  |
+| 04 – Promotion des métiers du sport | LFI 2023 | 48 284 242 |  |  | 48 284 242 |  |  |
+| + | PLF 2024 | 48 145 677 | -0,29 % |  | 48 243 562 | -0,08 % |  |
+| 163 – Jeunesse et vie associative | LFI 2023 | 837 070 841 |  | 17 500 000 | 837 070 841 |  | 17 500 000 |
+| + | PLF 2024 | 901 070 841 | \+7,65 % | 17 500 000 | 901 070 841 | \+7,65 % | 17 500 000 |
+| 01 – Développement de la vie associative | LFI 2023 | 52 685 813 |  | 17 500 000 | 52 685 813 |  | 17 500 000 |
+| + | PLF 2024 | 57 883 313 | \+9,87 % | 17 500 000 | 57 883 313 | \+9,87 % | 17 500 000 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | LFI 2023 | 125 541 484 |  |  | 125 541 484 |  |  |
+| + | PLF 2024 | 164 343 984 | \+30,91 % |  | 164 343 984 | \+30,91 % |  |
+| 04 – Développement du service civique | LFI 2023 | 518 796 356 |  |  | 518 796 356 |  |  |
+| + | PLF 2024 | 518 796 356 |  |  | 518 796 356 |  |  |
+| 06 – Service National Universel | LFI 2023 | 140 047 188 |  |  | 140 047 188 |  |  |
+| + | PLF 2024 | 160 047 188 | \+14,28 % |  | 160 047 188 | \+14,28 % |  |
+| 350 – Jeux olympiques et paralympiques 2024 | LFI 2023 | 81 360 000 |  |  | 294 860 000 |  |  |
+| + | PLF 2024 | 42 910 000 | -47,26 % |  | 133 650 000 | -54,67 % |  |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | LFI 2023 | 81 300 000 |  |  | 269 800 000 |  |  |
+| + | PLF 2024 | 42 760 000 | -47,40 % |  | 103 500 000 | -61,64 % |  |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | LFI 2023 |  |  |  | 25 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 30 000 000 | \+20,00 % |  |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | LFI 2023 | 60 000 |  |  | 60 000 |  |  |
+| + | PLF 2024 | 150 000 | \+150,00 % |  | 150 000 | \+150,00 % |  |
+| Totaux | LFI 2023 | 1 519 055 860 |  | 17 500 000 | 1 832 192 986 |  | 17 500 000 |
+| + | PLF 2024 | 1 704 082 843 | \+12,18 % | 17 515 000 | 1 794 794 180 | -2,04 % | 17 515 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -1012,40 +1012,40 @@ La réforme des diplômes en cours et la logique de rationalisation des certific
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t265 pages=34 -->
+<!-- tableau id=p034-t265 pages=34 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 695 310 | 7 520 819 | 0 | 177 698 289 | 0 | 224 914 418 | 0 |
-| + | 39 001 800 | 9 400 200 | 0 | 286 068 465 | 0 | 334 470 465 | 15 000 |
-| 02 – Développement du sport de haut niveau | 58 902 721 | 40 960 151 | 0 | 195 545 964 | 3 700 000 | 299 108 836 | 0 |
-| + | 60 885 281 | 43 349 222 | 4 700 000 | 234 736 320 | 0 | 343 670 823 | 0 |
-| 03 – Prévention par le sport et protection des sportifs | 6 402 470 | 805 169 | 0 | 21 109 884 | 0 | 28 317 523 | 0 |
-| + | 7 665 692 | 805 169 | 0 | 25 344 176 | 0 | 33 815 037 | 0 |
-| 04 – Promotion des métiers du sport | 23 048 891 | 22 093 398 | 0 | 3 141 953 | 0 | 48 284 242 | 0 |
-| + | 21 935 275 | 22 512 566 | 0 | 3 697 836 | 0 | 48 145 677 | 0 |
-| Totaux | 128 049 392 | 71 379 537 | 0 | 397 496 090 | 3 700 000 | 600 625 019 | 0 |
-| + | 129 488 048 | 76 067 157 | 4 700 000 | 549 846 797 | 0 | 760 102 002 | 15 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | LFI 2023 | 39 695 310 | 7 520 819 | 0 | 177 698 289 | 0 | 224 914 418 | 0 |
+| + | PLF 2024 | 39 001 800 | 9 400 200 | 0 | 286 068 465 | 0 | 334 470 465 | 15 000 |
+| 02 – Développement du sport de haut niveau | LFI 2023 | 58 902 721 | 40 960 151 | 0 | 195 545 964 | 3 700 000 | 299 108 836 | 0 |
+| + | PLF 2024 | 60 885 281 | 43 349 222 | 4 700 000 | 234 736 320 | 0 | 343 670 823 | 0 |
+| 03 – Prévention par le sport et protection des sportifs | LFI 2023 | 6 402 470 | 805 169 | 0 | 21 109 884 | 0 | 28 317 523 | 0 |
+| + | PLF 2024 | 7 665 692 | 805 169 | 0 | 25 344 176 | 0 | 33 815 037 | 0 |
+| 04 – Promotion des métiers du sport | LFI 2023 | 23 048 891 | 22 093 398 | 0 | 3 141 953 | 0 | 48 284 242 | 0 |
+| + | PLF 2024 | 21 935 275 | 22 512 566 | 0 | 3 697 836 | 0 | 48 145 677 | 0 |
+| Totaux | LFI 2023 | 128 049 392 | 71 379 537 | 0 | 397 496 090 | 3 700 000 | 600 625 019 | 0 |
+| + | PLF 2024 | 129 488 048 | 76 067 157 | 4 700 000 | 549 846 797 | 0 | 760 102 002 | 15 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p034-t465 pages=34 -->
+<!-- tableau id=p034-t465 pages=34 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 695 310 | 7 520 819 | 0 | 277 698 289 | 0 | 324 914 418 | 0 |
-| + | 39 001 800 | 9 300 200 | 0 | 286 079 817 | 0 | 334 381 817 | 15 000 |
-| 02 – Développement du sport de haut niveau | 58 902 721 | 40 960 151 | 2 107 493 | 191 403 597 | 5 372 000 | 298 745 962 | 0 |
-| + | 60 885 281 | 43 286 722 | 8 160 904 | 230 593 953 | 652 800 | 343 579 660 | 0 |
-| 03 – Prévention par le sport et protection des sportifs | 6 402 470 | 805 169 | 0 | 21 109 884 | 0 | 28 317 523 | 0 |
-| + | 7 665 692 | 805 169 | 0 | 25 397 439 | 0 | 33 868 300 | 0 |
-| 04 – Promotion des métiers du sport | 23 048 891 | 22 093 398 | 0 | 3 141 953 | 0 | 48 284 242 | 0 |
-| + | 21 935 275 | 22 512 566 | 0 | 3 795 721 | 0 | 48 243 562 | 0 |
-| Totaux | 128 049 392 | 71 379 537 | 2 107 493 | 493 353 723 | 5 372 000 | 700 262 145 | 0 |
-| + | 129 488 048 | 75 904 657 | 8 160 904 | 545 866 930 | 652 800 | 760 073 339 | 15 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | LFI 2023 | 39 695 310 | 7 520 819 | 0 | 277 698 289 | 0 | 324 914 418 | 0 |
+| + | PLF 2024 | 39 001 800 | 9 300 200 | 0 | 286 079 817 | 0 | 334 381 817 | 15 000 |
+| 02 – Développement du sport de haut niveau | LFI 2023 | 58 902 721 | 40 960 151 | 2 107 493 | 191 403 597 | 5 372 000 | 298 745 962 | 0 |
+| + | PLF 2024 | 60 885 281 | 43 286 722 | 8 160 904 | 230 593 953 | 652 800 | 343 579 660 | 0 |
+| 03 – Prévention par le sport et protection des sportifs | LFI 2023 | 6 402 470 | 805 169 | 0 | 21 109 884 | 0 | 28 317 523 | 0 |
+| + | PLF 2024 | 7 665 692 | 805 169 | 0 | 25 397 439 | 0 | 33 868 300 | 0 |
+| 04 – Promotion des métiers du sport | LFI 2023 | 23 048 891 | 22 093 398 | 0 | 3 141 953 | 0 | 48 284 242 | 0 |
+| + | PLF 2024 | 21 935 275 | 22 512 566 | 0 | 3 795 721 | 0 | 48 243 562 | 0 |
+| Totaux | LFI 2023 | 128 049 392 | 71 379 537 | 2 107 493 | 493 353 723 | 5 372 000 | 700 262 145 | 0 |
+| + | PLF 2024 | 129 488 048 | 75 904 657 | 8 160 904 | 545 866 930 | 652 800 | 760 073 339 | 15 000 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1084,46 +1084,46 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p035-t633 pages=35-36 -->
+<!-- tableau id=p035-t633 pages=35-36 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 128 049 392 |  | 128 049 392 |  |
-| + | 129 488 048 |  | 129 488 048 |  |
-| 21 – Rémunérations d’activité | 77 256 732 |  | 77 256 732 |  |
-| + | 78 711 533 |  | 78 711 533 |  |
-| 22 – Cotisations et contributions sociales | 50 457 176 |  | 50 457 176 |  |
-| + | 50 518 990 |  | 50 518 990 |  |
-| 23 – Prestations sociales et allocations diverses | 335 484 |  | 335 484 |  |
-| + | 257 525 |  | 257 525 |  |
-| 3 – Dépenses de fonctionnement | 71 379 537 |  | 71 379 537 |  |
-| + | 76 067 157 |  | 75 904 657 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 17 551 894 |  | 17 551 894 |  |
-| + | 20 999 074 |  | 20 836 574 |  |
-| 32 – Subventions pour charges de service public | 53 827 643 |  | 53 827 643 |  |
-| + | 55 068 083 |  | 55 068 083 |  |
-| 5 – Dépenses d’investissement |  |  | 2 107 493 |  |
-| + | 4 700 000 |  | 8 160 904 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État |  |  | 2 107 493 |  |
-| + |  |  | 3 460 904 |  |
-| 53 – Subventions pour charges d'investissement | 4 700 000 |  | 4 700 000 |  |
-| 6 – Dépenses d’intervention | 397 496 090 |  | 493 353 723 |  |
-| + | 549 846 797 | 15 000 | 545 866 930 | 15 000 |
-| 61 – Transferts aux ménages | 4 558 661 |  | 4 558 661 |  |
-| + | 27 250 000 |  | 27 250 000 |  |
-| 62 – Transferts aux entreprises | 271 914 |  | 329 547 |  |
-| + | 271 914 |  | 329 547 |  |
-| 63 – Transferts aux collectivités territoriales | 68 171 719 |  | 68 171 719 |  |
-| + | 74 507 075 |  | 74 507 075 |  |
-| 64 – Transferts aux autres collectivités | 324 493 796 |  | 420 293 796 |  |
-| + | 447 817 808 | 15 000 | 443 780 308 | 15 000 |
-| 7 – Dépenses d’opérations financières | 3 700 000 |  | 5 372 000 |  |
-| + |  |  | 652 800 |  |
-| 72 – Dotations en fonds propres | 3 700 000 |  | 5 372 000 |  |
-| + |  |  | 652 800 |  |
-| Totaux | 600 625 019 |  | 700 262 145 |  |
-| + | 760 102 002 | 15 000 | 760 073 339 | 15 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2023 | 128 049 392 |  | 128 049 392 |  |
+| + | PLF 2024 | 129 488 048 |  | 129 488 048 |  |
+| 21 – Rémunérations d’activité | LFI 2023 | 77 256 732 |  | 77 256 732 |  |
+| + | PLF 2024 | 78 711 533 |  | 78 711 533 |  |
+| 22 – Cotisations et contributions sociales | LFI 2023 | 50 457 176 |  | 50 457 176 |  |
+| + | PLF 2024 | 50 518 990 |  | 50 518 990 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2023 | 335 484 |  | 335 484 |  |
+| + | PLF 2024 | 257 525 |  | 257 525 |  |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 71 379 537 |  | 71 379 537 |  |
+| + | PLF 2024 | 76 067 157 |  | 75 904 657 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 17 551 894 |  | 17 551 894 |  |
+| + | PLF 2024 | 20 999 074 |  | 20 836 574 |  |
+| 32 – Subventions pour charges de service public | LFI 2023 | 53 827 643 |  | 53 827 643 |  |
+| + | PLF 2024 | 55 068 083 |  | 55 068 083 |  |
+| 5 – Dépenses d’investissement | LFI 2023 |  |  | 2 107 493 |  |
+| + | PLF 2024 | 4 700 000 |  | 8 160 904 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2023 |  |  | 2 107 493 |  |
+| + | PLF 2024 |  |  | 3 460 904 |  |
+| 53 – Subventions pour charges d'investissement | PLF 2024 | 4 700 000 |  | 4 700 000 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 397 496 090 |  | 493 353 723 |  |
+| + | PLF 2024 | 549 846 797 | 15 000 | 545 866 930 | 15 000 |
+| 61 – Transferts aux ménages | LFI 2023 | 4 558 661 |  | 4 558 661 |  |
+| + | PLF 2024 | 27 250 000 |  | 27 250 000 |  |
+| 62 – Transferts aux entreprises | LFI 2023 | 271 914 |  | 329 547 |  |
+| + | PLF 2024 | 271 914 |  | 329 547 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 | 68 171 719 |  | 68 171 719 |  |
+| + | PLF 2024 | 74 507 075 |  | 74 507 075 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 324 493 796 |  | 420 293 796 |  |
+| + | PLF 2024 | 447 817 808 | 15 000 | 443 780 308 | 15 000 |
+| 7 – Dépenses d’opérations financières | LFI 2023 | 3 700 000 |  | 5 372 000 |  |
+| + | PLF 2024 |  |  | 652 800 |  |
+| 72 – Dotations en fonds propres | LFI 2023 | 3 700 000 |  | 5 372 000 |  |
+| + | PLF 2024 |  |  | 652 800 |  |
+| Totaux | LFI 2023 | 600 625 019 |  | 700 262 145 |  |
+| + | PLF 2024 | 760 102 002 | 15 000 | 760 073 339 | 15 000 |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -3225,40 +3225,40 @@ La cible est maintenue en 2024. Une mobilisation accrue des services déconcentr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p098-t265 pages=98 -->
+<!-- tableau id=p098-t265 pages=98 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 0 | 1 557 804 | 51 128 009 | 52 685 813 | 17 500 000 |
-| + | 0 | 4 215 304 | 53 668 009 | 57 883 313 | 17 500 000 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 0 | 1 795 750 | 123 745 734 | 125 541 484 | 0 |
-| + | 0 | 1 795 750 | 162 548 234 | 164 343 984 | 0 |
-| 04 – Développement du service civique | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
-| + | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
-| 06 – Service National Universel | 35 952 981 | 104 094 207 | 0 | 140 047 188 | 0 |
-| + | 40 952 981 | 119 094 207 | 0 | 160 047 188 | 0 |
-| Totaux | 35 952 981 | 626 244 117 | 174 873 743 | 837 070 841 | 17 500 000 |
-| + | 40 952 981 | 643 901 617 | 216 216 243 | 901 070 841 | 17 500 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | LFI 2023 | 0 | 1 557 804 | 51 128 009 | 52 685 813 | 17 500 000 |
+| + | PLF 2024 | 0 | 4 215 304 | 53 668 009 | 57 883 313 | 17 500 000 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | LFI 2023 | 0 | 1 795 750 | 123 745 734 | 125 541 484 | 0 |
+| + | PLF 2024 | 0 | 1 795 750 | 162 548 234 | 164 343 984 | 0 |
+| 04 – Développement du service civique | LFI 2023 | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
+| + | PLF 2024 | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
+| 06 – Service National Universel | LFI 2023 | 35 952 981 | 104 094 207 | 0 | 140 047 188 | 0 |
+| + | PLF 2024 | 40 952 981 | 119 094 207 | 0 | 160 047 188 | 0 |
+| Totaux | LFI 2023 | 35 952 981 | 626 244 117 | 174 873 743 | 837 070 841 | 17 500 000 |
+| + | PLF 2024 | 40 952 981 | 643 901 617 | 216 216 243 | 901 070 841 | 17 500 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p098-t465 pages=98 -->
+<!-- tableau id=p098-t465 pages=98 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 0 | 1 557 804 | 51 128 009 | 52 685 813 | 17 500 000 |
-| + | 0 | 4 215 304 | 53 668 009 | 57 883 313 | 17 500 000 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 0 | 1 795 750 | 123 745 734 | 125 541 484 | 0 |
-| + | 0 | 1 795 750 | 162 548 234 | 164 343 984 | 0 |
-| 04 – Développement du service civique | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
-| + | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
-| 06 – Service National Universel | 35 952 981 | 104 094 207 | 0 | 140 047 188 | 0 |
-| + | 40 952 981 | 119 094 207 | 0 | 160 047 188 | 0 |
-| Totaux | 35 952 981 | 626 244 117 | 174 873 743 | 837 070 841 | 17 500 000 |
-| + | 40 952 981 | 643 901 617 | 216 216 243 | 901 070 841 | 17 500 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | LFI 2023 | 0 | 1 557 804 | 51 128 009 | 52 685 813 | 17 500 000 |
+| + | PLF 2024 | 0 | 4 215 304 | 53 668 009 | 57 883 313 | 17 500 000 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | LFI 2023 | 0 | 1 795 750 | 123 745 734 | 125 541 484 | 0 |
+| + | PLF 2024 | 0 | 1 795 750 | 162 548 234 | 164 343 984 | 0 |
+| 04 – Développement du service civique | LFI 2023 | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
+| + | PLF 2024 | 0 | 518 796 356 | 0 | 518 796 356 | 0 |
+| 06 – Service National Universel | LFI 2023 | 35 952 981 | 104 094 207 | 0 | 140 047 188 | 0 |
+| + | PLF 2024 | 40 952 981 | 119 094 207 | 0 | 160 047 188 | 0 |
+| Totaux | LFI 2023 | 35 952 981 | 626 244 117 | 174 873 743 | 837 070 841 | 17 500 000 |
+| + | PLF 2024 | 40 952 981 | 643 901 617 | 216 216 243 | 901 070 841 | 17 500 000 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -3266,54 +3266,54 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p099-t227 pages=99 -->
+<!-- tableau id=p099-t227 pages=99 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 35 952 981 |  | 35 952 981 |  |
-| + | 40 952 981 |  | 40 952 981 |  |
-| + | 56 230 000 |  | 56 230 000 |  |
-| + | 70 287 500 |  | 70 287 500 |  |
-| 3 - Dépenses de fonctionnement | 626 244 117 |  | 626 244 117 |  |
-| + | 643 901 617 |  | 643 901 617 |  |
-| + | 694 951 910 |  | 694 951 910 |  |
-| + | 735 652 410 |  | 735 652 410 |  |
-| 6 - Dépenses d’intervention | 174 873 743 | 17 500 000 | 174 873 743 | 17 500 000 |
-| + | 216 216 243 | 17 500 000 | 216 216 243 | 17 500 000 |
-| + | 204 548 601 | 17 500 000 | 204 548 601 | 17 500 000 |
-| + | 206 704 462 | 17 500 000 | 206 704 462 | 17 500 000 |
-| Totaux | 837 070 841 | 17 500 000 | 837 070 841 | 17 500 000 |
-| + | 901 070 841 | 17 500 000 | 901 070 841 | 17 500 000 |
-| + | 955 730 511 | 17 500 000 | 955 730 511 | 17 500 000 |
-| + | 1 012 644 372 | 17 500 000 | 1 012 644 372 | 17 500 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2023 | 35 952 981 |  | 35 952 981 |  |
+| + | PLF 2024 | 40 952 981 |  | 40 952 981 |  |
+| + | Prévision indicative 2025 | 56 230 000 |  | 56 230 000 |  |
+| + | Prévision indicative 2026 | 70 287 500 |  | 70 287 500 |  |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 626 244 117 |  | 626 244 117 |  |
+| + | PLF 2024 | 643 901 617 |  | 643 901 617 |  |
+| + | Prévision indicative 2025 | 694 951 910 |  | 694 951 910 |  |
+| + | Prévision indicative 2026 | 735 652 410 |  | 735 652 410 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 174 873 743 | 17 500 000 | 174 873 743 | 17 500 000 |
+| + | PLF 2024 | 216 216 243 | 17 500 000 | 216 216 243 | 17 500 000 |
+| + | Prévision indicative 2025 | 204 548 601 | 17 500 000 | 204 548 601 | 17 500 000 |
+| + | Prévision indicative 2026 | 206 704 462 | 17 500 000 | 206 704 462 | 17 500 000 |
+| Totaux | LFI 2023 | 837 070 841 | 17 500 000 | 837 070 841 | 17 500 000 |
+| + | PLF 2024 | 901 070 841 | 17 500 000 | 901 070 841 | 17 500 000 |
+| + | Prévision indicative 2025 | 955 730 511 | 17 500 000 | 955 730 511 | 17 500 000 |
+| + | Prévision indicative 2026 | 1 012 644 372 | 17 500 000 | 1 012 644 372 | 17 500 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p099-t558 pages=99-100 -->
+<!-- tableau id=p099-t558 pages=99-100 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 35 952 981 |  | 35 952 981 |  |
-| + | 40 952 981 |  | 40 952 981 |  |
-| 21 – Rémunérations d’activité | 35 952 981 |  | 35 952 981 |  |
-| + | 40 952 981 |  | 40 952 981 |  |
-| 3 – Dépenses de fonctionnement | 626 244 117 |  | 626 244 117 |  |
-| + | 643 901 617 |  | 643 901 617 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 107 447 761 |  | 107 447 761 |  |
-| + | 125 105 261 |  | 125 105 261 |  |
-| 32 – Subventions pour charges de service public | 518 796 356 |  | 518 796 356 |  |
-| + | 518 796 356 |  | 518 796 356 |  |
-| 6 – Dépenses d’intervention | 174 873 743 | 17 500 000 | 174 873 743 | 17 500 000 |
-| + | 216 216 243 | 17 500 000 | 216 216 243 | 17 500 000 |
-| 63 – Transferts aux collectivités territoriales | 835 282 |  | 835 282 |  |
-| + | 835 282 |  | 835 282 |  |
-| 64 – Transferts aux autres collectivités | 174 038 461 | 17 500 000 | 174 038 461 | 17 500 000 |
-| + | 215 380 961 | 17 500 000 | 215 380 961 | 17 500 000 |
-| Totaux | 837 070 841 | 17 500 000 | 837 070 841 | 17 500 000 |
-| + | 901 070 841 | 17 500 000 | 901 070 841 | 17 500 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2023 | 35 952 981 |  | 35 952 981 |  |
+| + | PLF 2024 | 40 952 981 |  | 40 952 981 |  |
+| 21 – Rémunérations d’activité | LFI 2023 | 35 952 981 |  | 35 952 981 |  |
+| + | PLF 2024 | 40 952 981 |  | 40 952 981 |  |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 626 244 117 |  | 626 244 117 |  |
+| + | PLF 2024 | 643 901 617 |  | 643 901 617 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 107 447 761 |  | 107 447 761 |  |
+| + | PLF 2024 | 125 105 261 |  | 125 105 261 |  |
+| 32 – Subventions pour charges de service public | LFI 2023 | 518 796 356 |  | 518 796 356 |  |
+| + | PLF 2024 | 518 796 356 |  | 518 796 356 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 174 873 743 | 17 500 000 | 174 873 743 | 17 500 000 |
+| + | PLF 2024 | 216 216 243 | 17 500 000 | 216 216 243 | 17 500 000 |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 | 835 282 |  | 835 282 |  |
+| + | PLF 2024 | 835 282 |  | 835 282 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 174 038 461 | 17 500 000 | 174 038 461 | 17 500 000 |
+| + | PLF 2024 | 215 380 961 | 17 500 000 | 215 380 961 | 17 500 000 |
+| Totaux | LFI 2023 | 837 070 841 | 17 500 000 | 837 070 841 | 17 500 000 |
+| + | PLF 2024 | 901 070 841 | 17 500 000 | 901 070 841 | 17 500 000 |
 <!-- /tableau -->
 
 <!-- p. 100 -->
@@ -4547,36 +4547,36 @@ Toutefois, une dizaine de ces ouvrages ont connu une augmentation de leur budget
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p138-t265 pages=138 -->
+<!-- tableau id=p138-t265 pages=138 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 18 500 000 | 62 800 000 | 81 300 000 | 0 |
-| + | 18 500 000 | 24 260 000 | 42 760 000 | 0 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | 0 | 60 000 | 60 000 | 0 |
-| + | 0 | 150 000 | 150 000 | 0 |
-| Totaux | 18 500 000 | 62 860 000 | 81 360 000 | 0 |
-| + | 18 500 000 | 24 410 000 | 42 910 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | LFI 2023 | 18 500 000 | 62 800 000 | 81 300 000 | 0 |
+| + | PLF 2024 | 18 500 000 | 24 260 000 | 42 760 000 | 0 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | LFI 2023 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | LFI 2023 | 0 | 60 000 | 60 000 | 0 |
+| + | PLF 2024 | 0 | 150 000 | 150 000 | 0 |
+| Totaux | LFI 2023 | 18 500 000 | 62 860 000 | 81 360 000 | 0 |
+| + | PLF 2024 | 18 500 000 | 24 410 000 | 42 910 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p138-t444 pages=138 -->
+<!-- tableau id=p138-t444 pages=138 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 18 500 000 | 251 300 000 | 269 800 000 | 0 |
-| + | 18 500 000 | 85 000 000 | 103 500 000 | 0 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques | 0 | 25 000 000 | 25 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | 0 | 60 000 | 60 000 | 0 |
-| + | 0 | 150 000 | 150 000 | 0 |
-| Totaux | 18 500 000 | 276 360 000 | 294 860 000 | 0 |
-| + | 18 500 000 | 115 150 000 | 133 650 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | LFI 2023 | 18 500 000 | 251 300 000 | 269 800 000 | 0 |
+| + | PLF 2024 | 18 500 000 | 85 000 000 | 103 500 000 | 0 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | LFI 2023 | 0 | 25 000 000 | 25 000 000 | 0 |
+| + | PLF 2024 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | LFI 2023 | 0 | 60 000 | 60 000 | 0 |
+| + | PLF 2024 | 0 | 150 000 | 150 000 | 0 |
+| Totaux | LFI 2023 | 18 500 000 | 276 360 000 | 294 860 000 | 0 |
+| + | PLF 2024 | 18 500 000 | 115 150 000 | 133 650 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 139 -->
@@ -4602,25 +4602,25 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p139-t520 pages=139 -->
+<!-- tableau id=p139-t520 pages=139 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 18 500 000 |  | 18 500 000 |  |
-| + | 18 500 000 |  | 18 500 000 |  |
-| 32 – Subventions pour charges de service public | 18 500 000 |  | 18 500 000 |  |
-| + | 18 500 000 |  | 18 500 000 |  |
-| 6 – Dépenses d’intervention | 62 860 000 |  | 276 360 000 |  |
-| + | 24 410 000 |  | 115 150 000 |  |
-| 62 – Transferts aux entreprises | 5 971 974 |  | 23 717 215 |  |
-| + | 2 393 197 |  | 8 186 879 |  |
-| 63 – Transferts aux collectivités territoriales | 15 976 028 |  | 63 929 292 |  |
-| + | 6 989 402 |  | 22 554 996 |  |
-| 64 – Transferts aux autres collectivités | 40 911 998 |  | 188 713 493 |  |
-| + | 15 027 401 |  | 84 408 125 |  |
-| Totaux | 81 360 000 |  | 294 860 000 |  |
-| + | 42 910 000 |  | 133 650 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 18 500 000 |  | 18 500 000 |  |
+| + | PLF 2024 | 18 500 000 |  | 18 500 000 |  |
+| 32 – Subventions pour charges de service public | LFI 2023 | 18 500 000 |  | 18 500 000 |  |
+| + | PLF 2024 | 18 500 000 |  | 18 500 000 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 62 860 000 |  | 276 360 000 |  |
+| + | PLF 2024 | 24 410 000 |  | 115 150 000 |  |
+| 62 – Transferts aux entreprises | LFI 2023 | 5 971 974 |  | 23 717 215 |  |
+| + | PLF 2024 | 2 393 197 |  | 8 186 879 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 | 15 976 028 |  | 63 929 292 |  |
+| + | PLF 2024 | 6 989 402 |  | 22 554 996 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 40 911 998 |  | 188 713 493 |  |
+| + | PLF 2024 | 15 027 401 |  | 84 408 125 |  |
+| Totaux | LFI 2023 | 81 360 000 |  | 294 860 000 |  |
+| + | PLF 2024 | 42 910 000 |  | 133 650 000 |  |
 <!-- /tableau -->
 
 <!-- p. 141 -->

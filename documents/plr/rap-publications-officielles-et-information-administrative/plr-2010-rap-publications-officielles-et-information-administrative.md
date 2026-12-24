@@ -455,29 +455,29 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p018-t242 pages=18 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 623 Edition et diffusion | 100 667 911 | 101 033 168 | 100 949 911 | 99 593 426 |
-| + | 66 235 913 | 99 028 028 | 59 958 902 | 87 906 828 |
-| › 01 Diffusion légale (nouveau) | 41 647 111 | 38 244 663 | 41 647 111 | 38 244 663 |
-| + | 16 498 960 | 30 714 095 | 14 487 383 | 29 323 861 |
-| › 02 Edition et information administratives (nouveau) | 59 020 800 | 62 788 505 | 59 302 800 | 61 348 763 |
-| + | 49 736 953 | 68 313 933 | 45 471 519 | 58 582 967 |
-| 624 Pilotage et activités de développement des publications | 94 046 332 | 98 394 255 | 95 071 848 | 93 272 779 |
-| + | 111 402 854 | 89 985 856 | 109 325 361 | 83 306 734 |
-| › 01 Pilotage, modernisation et activités numériques (nouveau) | 65 023 955 | 81 077 569 | 66 500 971 | 75 886 093 |
-| + | 95 099 422 | 74 273 042 | 92 960 544 | 68 732 846 |
-| › 02 Promotion et distribution des publications (nouveau) | 29 022 377 | 17 316 686 | 28 570 877 | 17 386 686 |
-| + | 16 303 432 | 15 712 814 | 16 364 817 | 14 573 888 |
-| 621 Accès au droit, publications officielles et annonces légales (supprimé) (ancien) | 144 553 462 |  | 135 257 898 |  |
-| › 01 Intégration et édition des données (ancien) | 54 839 086 |  | 53 704 520 |  |
-| › 02 Diffusion des données (ancien) | 49 801 409 |  | 43 171 121 |  |
-| › 03 Soutien technique, administratif et commercial (ancien) | 39 912 967 |  | 38 382 257 |  |
-| 622 Édition publique et information administrative (supprimé) (ancien) | 33 085 305 |  | 34 026 364 |  |
-| › 01 Edition, diffusion, documentation (ancien) | 22 333 151 |  | 21 863 951 |  |
-| › 02 Renseignement administratif (ancien) | 6 210 064 |  | 7 500 804 |  |
-| › 03 Soutien (ancien) | 4 542 090 |  | 4 661 609 |  |
+<!-- tableau id=p018-t242 pages=18 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 623 Edition et diffusion | Prévision LFI y.c. FDC et ADP | 100 667 911 | 101 033 168 | 100 949 911 | 99 593 426 |
+| + | Consommation | 66 235 913 | 99 028 028 | 59 958 902 | 87 906 828 |
+| › 01 Diffusion légale (nouveau) | Prévision LFI y.c. FDC et ADP | 41 647 111 | 38 244 663 | 41 647 111 | 38 244 663 |
+| + | Consommation | 16 498 960 | 30 714 095 | 14 487 383 | 29 323 861 |
+| › 02 Edition et information administratives (nouveau) | Prévision LFI y.c. FDC et ADP | 59 020 800 | 62 788 505 | 59 302 800 | 61 348 763 |
+| + | Consommation | 49 736 953 | 68 313 933 | 45 471 519 | 58 582 967 |
+| 624 Pilotage et activités de développement des publications | Prévision LFI y.c. FDC et ADP | 94 046 332 | 98 394 255 | 95 071 848 | 93 272 779 |
+| + | Consommation | 111 402 854 | 89 985 856 | 109 325 361 | 83 306 734 |
+| › 01 Pilotage, modernisation et activités numériques (nouveau) | Prévision LFI y.c. FDC et ADP | 65 023 955 | 81 077 569 | 66 500 971 | 75 886 093 |
+| + | Consommation | 95 099 422 | 74 273 042 | 92 960 544 | 68 732 846 |
+| › 02 Promotion et distribution des publications (nouveau) | Prévision LFI y.c. FDC et ADP | 29 022 377 | 17 316 686 | 28 570 877 | 17 386 686 |
+| + | Consommation | 16 303 432 | 15 712 814 | 16 364 817 | 14 573 888 |
+| 621 Accès au droit, publications officielles et annonces légales (supprimé) (ancien) |  | 144 553 462 |  | 135 257 898 |  |
+| › 01 Intégration et édition des données (ancien) |  | 54 839 086 |  | 53 704 520 |  |
+| › 02 Diffusion des données (ancien) |  | 49 801 409 |  | 43 171 121 |  |
+| › 03 Soutien technique, administratif et commercial (ancien) |  | 39 912 967 |  | 38 382 257 |  |
+| 622 Édition publique et information administrative (supprimé) (ancien) |  | 33 085 305 |  | 34 026 364 |  |
+| › 01 Edition, diffusion, documentation (ancien) |  | 22 333 151 |  | 21 863 951 |  |
+| › 02 Renseignement administratif (ancien) |  | 6 210 064 |  | 7 500 804 |  |
+| › 03 Soutien (ancien) |  | 4 542 090 |  | 4 661 609 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->

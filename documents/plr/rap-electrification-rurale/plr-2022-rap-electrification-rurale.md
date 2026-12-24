@@ -209,17 +209,17 @@ Les modifications réglementaires prises dans le cadre du décret n° 2020-1561
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t250 pages=11 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 793 - Électrification rurale |  | 353 500 000 | 353 500 000 |  |
-| + |  | 367 911 929 | 344 849 479 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou |  | 6 500 000 | 6 500 000 |  |
-| + |  | 24 800 184 | 2 871 768 |  |
-| de production de proximité dans les zones non interconnectées |  |  |  |  |
-| Total et solde | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
-| + | 377 925 615 | 392 712 112 | 347 721 247 | \+30 204 368 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+476 613 787 |
+<!-- tableau id=p011-t250 pages=11 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 793 - Électrification rurale | Prévision LFI |  | 353 500 000 | 353 500 000 |  |
+| + | Exécution |  | 367 911 929 | 344 849 479 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | Prévision LFI |  | 6 500 000 | 6 500 000 |  |
+| + | Exécution |  | 24 800 184 | 2 871 768 |  |
+| + de production de proximité dans les zones non interconnectées |  |  |  |  |  |
+| Total et solde | Prévision LFI | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
+| + | Exécution | 377 925 615 | 392 712 112 | 347 721 247 | \+30 204 368 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+476 613 787 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -290,42 +290,42 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 353 500 000 | 353 500 000 | 353 500 000 | 353 500 000 |
-| + | 335 028 924 | 367 911 929 | 342 205 609 | 344 849 479 |
-| 03 – Renforcement des réseaux | 164 000 000 | 170 000 000 | 164 000 000 | 170 000 000 |
-| + | 167 398 245 | 182 499 877 | 159 646 084 | 170 260 275 |
-| 04 – Extension des réseaux | 42 000 000 | 33 000 000 | 42 000 000 | 33 000 000 |
-| + | 28 157 548 | 24 891 607 | 33 977 713 | 26 583 186 |
-| 05 – Enfouissement et pose en façade | 41 700 000 | 40 000 000 | 41 700 000 | 40 000 000 |
-| + | 41 685 013 | 39 761 271 | 37 240 304 | 41 574 201 |
-| 06 – Sécurisation des fils nus (hors faible section) | 0 | 0 | 0 | 0 |
-| + | 818 092 | -206 044 | 45 752 319 | 21 557 086 |
-| 07 – Sécurisation des fils nus de faible section | 0 | 0 | 0 | 0 |
-| + | -166 941 | -114 447 | 48 610 696 | 24 407 623 |
-| 08 – Fonctionnement | 300 000 | 300 000 | 300 000 | 300 000 |
-| + | 157 293 | 458 509 | 241 236 | 505 962 |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 500 000 | 500 000 | 500 000 | 500 000 |
-| + | 0 | 612 000 | 25 912 | 122 400 |
-| 10 – Intempéries | 7 000 000 | 12 700 000 | 7 000 000 | 12 700 000 |
-| + | 0 | 18 415 181 | 6 481 412 | 15 046 264 |
-| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | 98 000 000 | 97 000 000 | 98 000 000 | 97 000 000 |
-| + | 96 979 675 | 101 593 976 | 10 229 932 | 44 792 481 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
-| + | 601 268 | 24 800 184 | 2 546 262 | 2 871 768 |
-| proximité dans les zones non interconnectées |  |  |  |  |
-| 02 – Sites isolés | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | -1 547 | 617 597 | 427 361 | 553 640 |
-| 03 – Installations de proximité en zone non interconnectée | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
-| + | 570 983 | 5 418 982 | 2 025 598 | 1 579 264 |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 500 000 | 500 000 | 500 000 |
-| + | 31 832 | 133 452 | 93 303 | 538 076 |
-| 07 – Transition énergétique | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 0 | 17 787 554 | 0 | 200 788 |
-| 08 – Appel à projets innovants | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 0 | 842 600 | 0 | 0 |
+<!-- tableau id=p014-t250 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | Prévision LFI y.c. FdC et AdP | 353 500 000 | 353 500 000 | 353 500 000 | 353 500 000 |
+| + | Consommation | 335 028 924 | 367 911 929 | 342 205 609 | 344 849 479 |
+| 03 – Renforcement des réseaux | Prévision LFI y.c. FdC et AdP | 164 000 000 | 170 000 000 | 164 000 000 | 170 000 000 |
+| + | Consommation | 167 398 245 | 182 499 877 | 159 646 084 | 170 260 275 |
+| 04 – Extension des réseaux | Prévision LFI y.c. FdC et AdP | 42 000 000 | 33 000 000 | 42 000 000 | 33 000 000 |
+| + | Consommation | 28 157 548 | 24 891 607 | 33 977 713 | 26 583 186 |
+| 05 – Enfouissement et pose en façade | Prévision LFI y.c. FdC et AdP | 41 700 000 | 40 000 000 | 41 700 000 | 40 000 000 |
+| + | Consommation | 41 685 013 | 39 761 271 | 37 240 304 | 41 574 201 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 818 092 | -206 044 | 45 752 319 | 21 557 086 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | -166 941 | -114 447 | 48 610 696 | 24 407 623 |
+| 08 – Fonctionnement | Prévision LFI y.c. FdC et AdP | 300 000 | 300 000 | 300 000 | 300 000 |
+| + | Consommation | 157 293 | 458 509 | 241 236 | 505 962 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI y.c. FdC et AdP | 500 000 | 500 000 | 500 000 | 500 000 |
+| + | Consommation | 0 | 612 000 | 25 912 | 122 400 |
+| 10 – Intempéries | Prévision LFI y.c. FdC et AdP | 7 000 000 | 12 700 000 | 7 000 000 | 12 700 000 |
+| + | Consommation | 0 | 18 415 181 | 6 481 412 | 15 046 264 |
+| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI y.c. FdC et AdP | 98 000 000 | 97 000 000 | 98 000 000 | 97 000 000 |
+| + | Consommation | 96 979 675 | 101 593 976 | 10 229 932 | 44 792 481 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | Prévision LFI y.c. FdC et AdP | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
+| + | Consommation | 601 268 | 24 800 184 | 2 546 262 | 2 871 768 |
+| + proximité dans les zones non interconnectées |  |  |  |  |  |
+| 02 – Sites isolés | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | -1 547 | 617 597 | 427 361 | 553 640 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI y.c. FdC et AdP | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation | 570 983 | 5 418 982 | 2 025 598 | 1 579 264 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI y.c. FdC et AdP | 500 000 | 500 000 | 500 000 | 500 000 |
+| + | Consommation | 31 832 | 133 452 | 93 303 | 538 076 |
+| 07 – Transition énergétique | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | 0 | 17 787 554 | 0 | 200 788 |
+| 08 – Appel à projets innovants | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | 0 | 842 600 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -333,26 +333,26 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 353 500 000 | 353 500 000 | 353 500 000 | 353 500 000 |
-| + | 335 028 924 | 367 911 929 | 342 205 609 | 344 849 479 |
-| › Titre 3. Dépenses de fonctionnement | 300 000 | 300 000 | 300 000 | 300 000 |
-| + | 157 293 | 458 509 | 241 236 | 505 962 |
-| › Titre 6. Dépenses d’intervention | 353 200 000 | 353 200 000 | 353 200 000 | 353 200 000 |
-| + | 334 871 631 | 367 453 420 | 341 964 373 | 344 343 517 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
-| + | 601 268 | 24 800 184 | 2 546 262 | 2 871 768 |
-| proximité dans les zones non interconnectées |  |  |  |  |
-| › Titre 6. Dépenses d’intervention | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
-| + | 601 268 | 24 800 184 | 2 546 262 | 2 871 768 |
-| Total | 360 000 000 | 360 000 000 | 360 000 000 | 360 000 000 |
-| + | 335 630 193 | 392 712 112 | 344 751 870 | 347 721 247 |
-| Titre 3. Dépenses de fonctionnement | 300 000 | 300 000 | 300 000 | 300 000 |
-| + | 157 293 | 458 509 | 241 236 | 505 962 |
-| Titre 6. Dépenses d’intervention | 359 700 000 | 359 700 000 | 359 700 000 | 359 700 000 |
-| + | 335 472 899 | 392 253 603 | 344 510 634 | 347 215 285 |
+<!-- tableau id=p015-t250 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | Prévision LFI y.c. FdC et AdP | 353 500 000 | 353 500 000 | 353 500 000 | 353 500 000 |
+| + | Consommation | 335 028 924 | 367 911 929 | 342 205 609 | 344 849 479 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 300 000 | 300 000 | 300 000 | 300 000 |
+| + | Consommation | 157 293 | 458 509 | 241 236 | 505 962 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 353 200 000 | 353 200 000 | 353 200 000 | 353 200 000 |
+| + | Consommation | 334 871 631 | 367 453 420 | 341 964 373 | 344 343 517 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | Prévision LFI y.c. FdC et AdP | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
+| + | Consommation | 601 268 | 24 800 184 | 2 546 262 | 2 871 768 |
+| proximité dans les zones non interconnectées |  |  |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
+| + | Consommation | 601 268 | 24 800 184 | 2 546 262 | 2 871 768 |
+| Total | Prévision LFI y.c. FdC et AdP | 360 000 000 | 360 000 000 | 360 000 000 | 360 000 000 |
+| + | Consommation | 335 630 193 | 392 712 112 | 344 751 870 | 347 721 247 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 300 000 | 300 000 | 300 000 | 300 000 |
+| + | Consommation | 157 293 | 458 509 | 241 236 | 505 962 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 359 700 000 | 359 700 000 | 359 700 000 | 359 700 000 |
+| + | Consommation | 335 472 899 | 392 253 603 | 344 510 634 | 347 215 285 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -464,66 +464,66 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t263 pages=22 -->
+<!-- tableau id=p022-t263 pages=22 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 170 000 000 | 170 000 000 | 170 000 000 |
-| + |  | 182 499 877 | 182 499 877 |  |
-| 04 – Extension des réseaux |  | 33 000 000 | 33 000 000 | 33 000 000 |
-| + |  | 24 891 607 | 24 891 607 |  |
-| 05 – Enfouissement et pose en façade |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  | 39 761 271 | 39 761 271 |  |
-| 06 – Sécurisation des fils nus (hors faible section) |  |  | 0 | 0 |
-| + |  | -206 044 | -206 044 |  |
-| 07 – Sécurisation des fils nus de faible section |  |  | 0 | 0 |
-| + |  | -114 447 | -114 447 |  |
-| 08 – Fonctionnement | 300 000 |  | 300 000 | 300 000 |
-| + | 458 509 |  | 458 509 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  | 500 000 | 500 000 | 500 000 |
-| + |  | 612 000 | 612 000 |  |
-| 10 – Intempéries |  | 12 700 000 | 12 700 000 | 12 700 000 |
-| + |  | 18 415 181 | 18 415 181 |  |
-| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) |  | 97 000 000 | 97 000 000 | 97 000 000 |
-| + |  | 101 593 976 | 101 593 976 |  |
-| Total des AE prévues en LFI | 300 000 | 353 200 000 | 353 500 000 | 353 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +26 658 009 (hors titre 2) |  |  | \+26 658 009 |  |
-| Total des AE ouvertes 380 158 009 (hors titre 2) |  |  | 380 158 009 |  |
-| Total des AE consommées | 458 509 | 367 453 420 | 367 911 929 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2022 |  | 170 000 000 | 170 000 000 | 170 000 000 |
+| + | Consommation 2022 |  | 182 499 877 | 182 499 877 |  |
+| 04 – Extension des réseaux | Prévision LFI 2022 |  | 33 000 000 | 33 000 000 | 33 000 000 |
+| + | Consommation 2022 |  | 24 891 607 | 24 891 607 |  |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2022 |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + | Consommation 2022 |  | 39 761 271 | 39 761 271 |  |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2022 |  |  | 0 | 0 |
+| + | Consommation 2022 |  | -206 044 | -206 044 |  |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2022 |  |  | 0 | 0 |
+| + | Consommation 2022 |  | -114 447 | -114 447 |  |
+| 08 – Fonctionnement | Prévision LFI 2022 | 300 000 |  | 300 000 | 300 000 |
+| + | Consommation 2022 | 458 509 |  | 458 509 |  |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2022 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2022 |  | 612 000 | 612 000 |  |
+| 10 – Intempéries | Prévision LFI 2022 |  | 12 700 000 | 12 700 000 | 12 700 000 |
+| + | Consommation 2022 |  | 18 415 181 | 18 415 181 |  |
+| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2022 |  | 97 000 000 | 97 000 000 | 97 000 000 |
+| + | Consommation 2022 |  | 101 593 976 | 101 593 976 |  |
+| Total des AE prévues en LFI |  | 300 000 | 353 200 000 | 353 500 000 | 353 500 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +26 658 009 (hors titre 2) |  |  |  | \+26 658 009 |  |
+| Total des AE ouvertes 380 158 009 (hors titre 2) |  |  |  | 380 158 009 |  |
+| Total des AE consommées |  | 458 509 | 367 453 420 | 367 911 929 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p022-t623 pages=22-23 -->
+<!-- tableau id=p022-t623 pages=22-23 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 170 000 000 | 170 000 000 | 170 000 000 |
-| + |  | 170 260 275 | 170 260 275 |  |
-| 04 – Extension des réseaux |  | 33 000 000 | 33 000 000 | 33 000 000 |
-| + |  | 26 583 186 | 26 583 186 |  |
-| 05 – Enfouissement et pose en façade |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  | 41 574 201 | 41 574 201 |  |
-| 06 – Sécurisation des fils nus (hors faible section) |  |  | 0 | 0 |
-| + |  | 21 557 086 | 21 557 086 |  |
-| 07 – Sécurisation des fils nus de faible section |  |  | 0 | 0 |
-| + |  | 24 407 623 | 24 407 623 |  |
-| 08 – Fonctionnement | 300 000 |  | 300 000 | 300 000 |
-| + | 505 962 |  | 505 962 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  | 500 000 | 500 000 | 500 000 |
-| + |  | 122 400 | 122 400 |  |
-| 10 – Intempéries |  | 12 700 000 | 12 700 000 | 12 700 000 |
-| + |  | 15 046 264 | 15 046 264 |  |
-| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) |  | 97 000 000 | 97 000 000 | 97 000 000 |
-| + |  | 44 792 481 | 44 792 481 |  |
-| Total des CP prévus en LFI 300 000 353 200 000 |  |  | 353 500 000 | 353 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+344 301 523 (hors titre 2) |  | \+344 301 523 |  |
-| Total des CP ouverts | 697 801 523 (hors titre 2) |  | 697 801 523 |  |
-| Total des CP consommés 505 962 344 343 517 |  |  | 344 849 479 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2022 |  | 170 000 000 | 170 000 000 | 170 000 000 |
+| + | Consommation 2022 |  | 170 260 275 | 170 260 275 |  |
+| 04 – Extension des réseaux | Prévision LFI 2022 |  | 33 000 000 | 33 000 000 | 33 000 000 |
+| + | Consommation 2022 |  | 26 583 186 | 26 583 186 |  |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2022 |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + | Consommation 2022 |  | 41 574 201 | 41 574 201 |  |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2022 |  |  | 0 | 0 |
+| + | Consommation 2022 |  | 21 557 086 | 21 557 086 |  |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2022 |  |  | 0 | 0 |
+| + | Consommation 2022 |  | 24 407 623 | 24 407 623 |  |
+| 08 – Fonctionnement | Prévision LFI 2022 | 300 000 |  | 300 000 | 300 000 |
+| + | Consommation 2022 | 505 962 |  | 505 962 |  |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2022 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2022 |  | 122 400 | 122 400 |  |
+| 10 – Intempéries | Prévision LFI 2022 |  | 12 700 000 | 12 700 000 | 12 700 000 |
+| + | Consommation 2022 |  | 15 046 264 | 15 046 264 |  |
+| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2022 |  | 97 000 000 | 97 000 000 | 97 000 000 |
+| + | Consommation 2022 |  | 44 792 481 | 44 792 481 |  |
+| Total des CP prévus en LFI 300 000 353 200 000 |  |  |  | 353 500 000 | 353 500 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+344 301 523 (hors titre 2) |  | \+344 301 523 |  |
+| Total des CP ouverts |  | 697 801 523 (hors titre 2) |  | 697 801 523 |  |
+| Total des CP consommés 505 962 344 343 517 |  |  |  | 344 849 479 |  |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -533,31 +533,31 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p023-t453 pages=23 -->
+<!-- tableau id=p023-t453 pages=23 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 164 000 000 | 164 000 000 | 164 000 000 |
-| + |  | 167 398 245 |  | 167 398 245 |
-| 04 – Extension des réseaux |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  | 28 157 548 |  | 28 157 548 |
-| 05 – Enfouissement et pose en façade |  | 41 700 000 | 41 700 000 | 41 700 000 |
-| + |  | 41 685 013 |  | 41 685 013 |
-| 06 – Sécurisation des fils nus (hors faible section) |  |  | 0 | 0 |
-| + |  | 818 092 |  | 818 092 |
-| 07 – Sécurisation des fils nus de faible section |  |  | 0 | 0 |
-| + |  | -166 941 |  | -166 941 |
-| 08 – Fonctionnement | 300 000 |  | 300 000 | 300 000 |
-| + | 157 293 |  |  | 157 293 |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  | 500 000 | 500 000 | 500 000 |
-| + |  |  |  | 0 |
-| 10 – Intempéries |  | 7 000 000 | 7 000 000 | 7 000 000 |
-| + |  |  |  | 0 |
-| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) |  | 98 000 000 | 98 000 000 | 98 000 000 |
-| + |  | 96 979 675 |  | 96 979 675 |
-| Total des AE prévues en LFI 300 000 353 200 000 |  |  | 353 500 000 | 353 500 000 |
-| Total des AE consommées 157 293 334 871 631 |  |  |  | 335 028 924 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2021 |  | 164 000 000 | 164 000 000 | 164 000 000 |
+| + | Consommation 2021 |  | 167 398 245 |  | 167 398 245 |
+| 04 – Extension des réseaux | Prévision LFI 2021 |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2021 |  | 28 157 548 |  | 28 157 548 |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2021 |  | 41 700 000 | 41 700 000 | 41 700 000 |
+| + | Consommation 2021 |  | 41 685 013 |  | 41 685 013 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 818 092 |  | 818 092 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  | -166 941 |  | -166 941 |
+| 08 – Fonctionnement | Prévision LFI 2021 | 300 000 |  | 300 000 | 300 000 |
+| + | Consommation 2021 | 157 293 |  |  | 157 293 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2021 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2021 |  |  |  | 0 |
+| 10 – Intempéries | Prévision LFI 2021 |  | 7 000 000 | 7 000 000 | 7 000 000 |
+| + | Consommation 2021 |  |  |  | 0 |
+| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2021 |  | 98 000 000 | 98 000 000 | 98 000 000 |
+| + | Consommation 2021 |  | 96 979 675 |  | 96 979 675 |
+| Total des AE prévues en LFI 300 000 353 200 000 |  |  |  | 353 500 000 | 353 500 000 |
+| Total des AE consommées 157 293 334 871 631 |  |  |  |  | 335 028 924 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -565,31 +565,31 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p024-t178 pages=24 -->
+<!-- tableau id=p024-t178 pages=24 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 164 000 000 | 164 000 000 | 164 000 000 |
-| + |  | 159 646 084 |  | 159 646 084 |
-| 04 – Extension des réseaux |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  | 33 977 713 |  | 33 977 713 |
-| 05 – Enfouissement et pose en façade |  | 41 700 000 | 41 700 000 | 41 700 000 |
-| + |  | 37 240 304 |  | 37 240 304 |
-| 06 – Sécurisation des fils nus (hors faible section) |  |  | 0 | 0 |
-| + |  | 45 752 319 |  | 45 752 319 |
-| 07 – Sécurisation des fils nus de faible section |  |  | 0 | 0 |
-| + |  | 48 610 696 |  | 48 610 696 |
-| 08 – Fonctionnement | 300 000 |  | 300 000 | 300 000 |
-| + | 241 236 |  |  | 241 236 |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  | 500 000 | 500 000 | 500 000 |
-| + |  | 25 912 |  | 25 912 |
-| 10 – Intempéries |  | 7 000 000 | 7 000 000 | 7 000 000 |
-| + |  | 6 481 412 |  | 6 481 412 |
-| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) |  | 98 000 000 | 98 000 000 | 98 000 000 |
-| + |  | 10 229 932 |  | 10 229 932 |
-| Total des CP prévus en LFI 300 000 353 200 000 |  |  | 353 500 000 | 353 500 000 |
-| Total des CP consommés 241 236 341 964 373 |  |  |  | 342 205 609 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2021 |  | 164 000 000 | 164 000 000 | 164 000 000 |
+| + | Consommation 2021 |  | 159 646 084 |  | 159 646 084 |
+| 04 – Extension des réseaux | Prévision LFI 2021 |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2021 |  | 33 977 713 |  | 33 977 713 |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2021 |  | 41 700 000 | 41 700 000 | 41 700 000 |
+| + | Consommation 2021 |  | 37 240 304 |  | 37 240 304 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 45 752 319 |  | 45 752 319 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 48 610 696 |  | 48 610 696 |
+| 08 – Fonctionnement | Prévision LFI 2021 | 300 000 |  | 300 000 | 300 000 |
+| + | Consommation 2021 | 241 236 |  |  | 241 236 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2021 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2021 |  | 25 912 |  | 25 912 |
+| 10 – Intempéries | Prévision LFI 2021 |  | 7 000 000 | 7 000 000 | 7 000 000 |
+| + | Consommation 2021 |  | 6 481 412 |  | 6 481 412 |
+| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2021 |  | 98 000 000 | 98 000 000 | 98 000 000 |
+| + | Consommation 2021 |  | 10 229 932 |  | 10 229 932 |
+| Total des CP prévus en LFI 300 000 353 200 000 |  |  |  | 353 500 000 | 353 500 000 |
+| Total des CP consommés 241 236 341 964 373 |  |  |  |  | 342 205 609 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -646,34 +646,34 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p026-t258 pages=26 -->
+<!-- tableau id=p026-t258 pages=26 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 170 000 000 | 170 000 000 |  | 170 000 000 | 170 000 000 |
-| + |  | 182 499 877 | 182 499 877 |  | 170 260 275 | 170 260 275 |
-| 04 – Extension des réseaux |  | 33 000 000 | 33 000 000 |  | 33 000 000 | 33 000 000 |
-| + |  | 24 891 607 | 24 891 607 |  | 26 583 186 | 26 583 186 |
-| 05 – Enfouissement et pose en façade |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
-| + |  | 39 761 271 | 39 761 271 |  | 41 574 201 | 41 574 201 |
-| 06 – Sécurisation des fils nus (hors faible section) |  |  | 0 |  |  | 0 |
-| + |  | -206 044 | -206 044 |  | 21 557 086 | 21 557 086 |
-| 07 – Sécurisation des fils nus de faible section |  |  | 0 |  |  | 0 |
-| + |  | -114 447 | -114 447 |  | 24 407 623 | 24 407 623 |
-| 08 – Fonctionnement |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
-| + |  | 458 509 | 458 509 |  | 505 962 | 505 962 |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| + |  | 612 000 | 612 000 |  | 122 400 | 122 400 |
-| 10 – Intempéries |  | 12 700 000 | 12 700 000 |  | 12 700 000 | 12 700 000 |
-| + |  | 18 415 181 | 18 415 181 |  | 15 046 264 | 15 046 264 |
-| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) |  | 97 000 000 | 97 000 000 |  | 97 000 000 | 97 000 000 |
-| + |  | 101 593 976 | 101 593 976 |  | 44 792 481 | 44 792 481 |
-| Total des crédits prévus en LFI * | 0 | 353 500 000 | 353 500 000 | 0 | 353 500 000 | 353 500 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+26 658 009 | \+26 658 009 |  | \+344 301 523 | \+344 301 523 |
-| Total des crédits ouverts | 0 | 380 158 009 | 380 158 009 | 0 | 697 801 523 | 697 801 523 |
-| Total des crédits consommés | 0 | 367 911 929 | 367 911 929 | 0 | 344 849 479 | 344 849 479 |
-| Crédits ouverts - crédits consommés |  | \+12 246 080 | \+12 246 080 |  | \+352 952 044 | \+352 952 044 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI |  | 170 000 000 | 170 000 000 |  | 170 000 000 | 170 000 000 |
+| + | Consommation |  | 182 499 877 | 182 499 877 |  | 170 260 275 | 170 260 275 |
+| 04 – Extension des réseaux | Prévision LFI |  | 33 000 000 | 33 000 000 |  | 33 000 000 | 33 000 000 |
+| + | Consommation |  | 24 891 607 | 24 891 607 |  | 26 583 186 | 26 583 186 |
+| 05 – Enfouissement et pose en façade | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| + | Consommation |  | 39 761 271 | 39 761 271 |  | 41 574 201 | 41 574 201 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -206 044 | -206 044 |  | 21 557 086 | 21 557 086 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -114 447 | -114 447 |  | 24 407 623 | 24 407 623 |
+| 08 – Fonctionnement | Prévision LFI |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
+| + | Consommation |  | 458 509 | 458 509 |  | 505 962 | 505 962 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation |  | 612 000 | 612 000 |  | 122 400 | 122 400 |
+| 10 – Intempéries | Prévision LFI |  | 12 700 000 | 12 700 000 |  | 12 700 000 | 12 700 000 |
+| + | Consommation |  | 18 415 181 | 18 415 181 |  | 15 046 264 | 15 046 264 |
+| 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI |  | 97 000 000 | 97 000 000 |  | 97 000 000 | 97 000 000 |
+| + | Consommation |  | 101 593 976 | 101 593 976 |  | 44 792 481 | 44 792 481 |
+| Total des crédits prévus en LFI * |  | 0 | 353 500 000 | 353 500 000 | 0 | 353 500 000 | 353 500 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+26 658 009 | \+26 658 009 |  | \+344 301 523 | \+344 301 523 |
+| Total des crédits ouverts |  | 0 | 380 158 009 | 380 158 009 | 0 | 697 801 523 | 697 801 523 |
+| Total des crédits consommés |  | 0 | 367 911 929 | 367 911 929 | 0 | 344 849 479 | 344 849 479 |
+| Crédits ouverts - crédits consommés |  |  | \+12 246 080 | \+12 246 080 |  | \+352 952 044 | \+352 952 044 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1088,58 +1088,58 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t263 pages=39 -->
+<!-- tableau id=p039-t263 pages=39 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 – Sites isolés | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 617 597 | 617 597 |  |
-| 03 – Installations de proximité en zone non interconnectée | 3 000 000 | 3 000 000 | 3 000 000 |
-| + | 5 418 982 | 5 418 982 |  |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 500 000 | 500 000 |
-| + | 133 452 | 133 452 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  | 0 |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  | 0 |  |
-| 07 – Transition énergétique | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 17 787 554 | 17 787 554 |  |
-| 08 – Appel à projets innovants | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 842 600 | 842 600 |  |
-| Total des AE prévues en LFI | 6 500 000 | 6 500 000 | 6 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+24 325 016 | \+24 325 016 |  |
-| Total des AE ouvertes | 30 825 016 | 30 825 016 |  |
-| Total des AE consommées | 24 800 184 | 24 800 184 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI 2022 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2022 | 617 597 | 617 597 |  |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2022 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2022 | 5 418 982 | 5 418 982 |  |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2022 | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2022 | 133 452 | 133 452 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 |  | 0 |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 |  | 0 |  |
+| 07 – Transition énergétique | Prévision LFI 2022 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2022 | 17 787 554 | 17 787 554 |  |
+| 08 – Appel à projets innovants | Prévision LFI 2022 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2022 | 842 600 | 842 600 |  |
+| Total des AE prévues en LFI |  | 6 500 000 | 6 500 000 | 6 500 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+24 325 016 | \+24 325 016 |  |
+| Total des AE ouvertes |  | 30 825 016 | 30 825 016 |  |
+| Total des AE consommées |  | 24 800 184 | 24 800 184 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p039-t622 pages=39-40 -->
+<!-- tableau id=p039-t622 pages=39-40 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 – Sites isolés | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 553 640 | 553 640 |  |
-| 03 – Installations de proximité en zone non interconnectée | 3 000 000 | 3 000 000 | 3 000 000 |
-| + | 1 579 264 | 1 579 264 |  |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 500 000 | 500 000 |
-| + | 538 076 | 538 076 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  | 0 |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  | 0 |  |
-| 07 – Transition énergétique | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 200 788 | 200 788 |  |
-| 08 – Appel à projets innovants | 1 000 000 | 1 000 000 | 1 000 000 |
-| + |  | 0 |  |
-| Total des CP prévus en LFI 6 500 000 |  | 6 500 000 | 6 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +26 327 911 |  | \+26 327 911 |  |
-| Total des CP ouverts 32 827 911 |  | 32 827 911 |  |
-| Total des CP consommés 2 871 768 |  | 2 871 768 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI 2022 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2022 | 553 640 | 553 640 |  |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2022 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2022 | 1 579 264 | 1 579 264 |  |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2022 | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2022 | 538 076 | 538 076 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 |  | 0 |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 |  | 0 |  |
+| 07 – Transition énergétique | Prévision LFI 2022 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2022 | 200 788 | 200 788 |  |
+| 08 – Appel à projets innovants | Prévision LFI 2022 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2022 |  | 0 |  |
+| Total des CP prévus en LFI 6 500 000 |  |  | 6 500 000 | 6 500 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +26 327 911 |  |  | \+26 327 911 |  |
+| Total des CP ouverts 32 827 911 |  |  | 32 827 911 |  |
+| Total des CP consommés 2 871 768 |  |  | 2 871 768 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1149,22 +1149,22 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p040-t410 pages=40 -->
+<!-- tableau id=p040-t410 pages=40 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 -1 547 |  | 1 000 000 | 1 000 000 -1 547 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 570 983 |  | 3 000 000 | 3 000 000 570 983 |
-| 04 – Maîtrise de la demande d'énergie 500 000 31 832 |  | 500 000 | 500 000 31 832 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  |  | 0 |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  |  | 0 |
-| 07 – Transition énergétique 1 000 000 |  | 1 000 000 | 1 000 000 0 |
-| 08 – Appel à projets innovants 1 000 000 |  | 1 000 000 | 1 000 000 0 |
-| Total des AE prévues en LFI 6 500 000 |  | 6 500 000 | 6 500 000 |
-| Total des AE consommées 601 268 |  |  | 601 268 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 02 – Sites isolés 1 000 000 -1 547 |  |  | 1 000 000 | 1 000 000 -1 547 |
+| 03 – Installations de proximité en zone non interconnectée 3 000 000 570 983 |  |  | 3 000 000 | 3 000 000 570 983 |
+| 04 – Maîtrise de la demande d'énergie 500 000 31 832 |  |  | 500 000 | 500 000 31 832 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| 07 – Transition énergétique 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
+| 08 – Appel à projets innovants 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
+| Total des AE prévues en LFI 6 500 000 |  |  | 6 500 000 | 6 500 000 |
+| Total des AE consommées 601 268 |  |  |  | 601 268 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1172,22 +1172,22 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p041-t164 pages=41 -->
+<!-- tableau id=p041-t164 pages=41 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 427 361 |  | 1 000 000 | 1 000 000 427 361 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 2 025 598 |  | 3 000 000 | 3 000 000 2 025 598 |
-| 04 – Maîtrise de la demande d'énergie 500 000 93 303 |  | 500 000 | 500 000 93 303 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  |  | 0 |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
-| + |  |  | 0 |
-| 07 – Transition énergétique 1 000 000 |  | 1 000 000 | 1 000 000 0 |
-| 08 – Appel à projets innovants 1 000 000 |  | 1 000 000 | 1 000 000 0 |
-| Total des CP prévus en LFI 6 500 000 |  | 6 500 000 | 6 500 000 |
-| Total des CP consommés 2 546 262 |  |  | 2 546 262 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 02 – Sites isolés 1 000 000 427 361 |  |  | 1 000 000 | 1 000 000 427 361 |
+| 03 – Installations de proximité en zone non interconnectée 3 000 000 2 025 598 |  |  | 3 000 000 | 3 000 000 2 025 598 |
+| 04 – Maîtrise de la demande d'énergie 500 000 93 303 |  |  | 500 000 | 500 000 93 303 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| 07 – Transition énergétique 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
+| 08 – Appel à projets innovants 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
+| Total des CP prévus en LFI 6 500 000 |  |  | 6 500 000 | 6 500 000 |
+| Total des CP consommés 2 546 262 |  |  |  | 2 546 262 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1242,31 +1242,31 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p043-t258 pages=43 -->
+<!-- tableau id=p043-t258 pages=43 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sites isolés |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 617 597 | 617 597 |  | 553 640 | 553 640 |
-| 03 – Installations de proximité en zone non interconnectée |  | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + |  | 5 418 982 | 5 418 982 |  | 1 579 264 | 1 579 264 |
-| 04 – Maîtrise de la demande d'énergie |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| + |  | 133 452 | 133 452 |  | 538 076 | 538 076 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| antérieurs au 1er janvier 2013) |  |  |  |  |  |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| 07 – Transition énergétique |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 17 787 554 | 17 787 554 |  | 200 788 | 200 788 |
-| 08 – Appel à projets innovants |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 842 600 | 842 600 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 6 500 000 | 6 500 000 | 0 | 6 500 000 | 6 500 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+24 325 016 | \+24 325 016 |  | \+26 327 911 | \+26 327 911 |
-| Total des crédits ouverts | 0 | 30 825 016 | 30 825 016 | 0 | 32 827 911 | 32 827 911 |
-| Total des crédits consommés | 0 | 24 800 184 | 24 800 184 | 0 | 2 871 768 | 2 871 768 |
-| Crédits ouverts - crédits consommés |  | \+6 024 832 | \+6 024 832 |  | \+29 956 143 | \+29 956 143 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation |  | 617 597 | 617 597 |  | 553 640 | 553 640 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI |  | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | Consommation |  | 5 418 982 | 5 418 982 |  | 1 579 264 | 1 579 264 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation |  | 133 452 | 133 452 |  | 538 076 | 538 076 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| + antérieurs au 1er janvier 2013) |  |  |  |  |  |  |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 07 – Transition énergétique | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation |  | 17 787 554 | 17 787 554 |  | 200 788 | 200 788 |
+| 08 – Appel à projets innovants | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation |  | 842 600 | 842 600 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 6 500 000 | 6 500 000 | 0 | 6 500 000 | 6 500 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+24 325 016 | \+24 325 016 |  | \+26 327 911 | \+26 327 911 |
+| Total des crédits ouverts |  | 0 | 30 825 016 | 30 825 016 | 0 | 32 827 911 | 32 827 911 |
+| Total des crédits consommés |  | 0 | 24 800 184 | 24 800 184 | 0 | 2 871 768 | 2 871 768 |
+| Crédits ouverts - crédits consommés |  |  | \+6 024 832 | \+6 024 832 |  | \+29 956 143 | \+29 956 143 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

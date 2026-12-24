@@ -176,38 +176,38 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p010-t240 pages=10 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 365 695 818 |  |  | 4 365 695 818 |  |  |
-| + | 4 182 014 643 | -4,21 % |  | 4 182 014 643 | -4,21 % |  |
-| 03 – Régime de retraite du personnel de la SNCF | 3 464 399 821 |  |  | 3 464 399 821 |  |  |
-| + | 3 266 531 142 | -5,71 % |  | 3 266 531 142 | -5,71 % |  |
-| 04 – Régime de retraite du personnel de la RATP | 886 500 000 |  |  | 886 500 000 |  |  |
-| + | 902 493 070 | \+1,80 % |  | 902 493 070 | \+1,80 % |  |
-| 05 – Autres régimes | 14 795 997 |  |  | 14 795 997 |  |  |
-| + | 12 990 431 | -12,20 % |  | 12 990 431 | -12,20 % |  |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 787 337 160 |  |  | 787 337 160 |  |  |
-| + | 778 862 981 | -1,08 % |  | 778 862 981 | -1,08 % |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 787 337 160 |  |  | 787 337 160 |  |  |
-| + | 778 862 981 | -1,08 % |  | 778 862 981 | -1,08 % |  |
-| 195 – Régimes de retraite des mines, de la SEITA, et divers | 1 075 655 467 |  |  | 1 075 655 467 |  |  |
-| + | 1 034 139 621 | -3,86 % |  | 1 034 139 621 | -3,86 % |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | 920 407 980 |  |  | 920 407 980 |  |  |
-| + | 875 065 659 | -4,93 % |  | 875 065 659 | -4,93 % |  |
-| dans les mines |  |  |  |  |  |  |
-| 02 – Régime de retraite de la SEITA | 129 449 070 |  |  | 129 449 070 |  |  |
-| + | 130 696 638 | \+0,96 % |  | 130 696 638 | \+0,96 % |  |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 723 261 |  |  | 723 261 |  |  |
-| + | 641 298 | -11,33 % |  | 641 298 | -11,33 % |  |
-| 05 – Caisse de retraites du personnel de la | 4 911 774 |  |  | 4 911 774 |  |  |
-| + Comédie Française | 4 933 796 | \+0,45 % |  | 4 933 796 | \+0,45 % |  |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 20 103 382 |  |  | 20 103 382 |  |  |
-| + | 22 740 230 | \+13,12 % |  | 22 740 230 | \+13,12 % |  |
-| 07 – Versements liés à la liquidation de l'ORTF | 60 000 |  |  | 60 000 |  |  |
-| + | 62 000 | \+3,33 % |  | 62 000 | \+3,33 % |  |
-| Totaux | 6 228 688 445 |  |  | 6 228 688 445 |  |  |
-| + | 5 995 017 245 | -3,75 % |  | 5 995 017 245 | -3,75 % |  |
+<!-- tableau id=p010-t240 pages=10 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | LFI 2024 | 4 365 695 818 |  |  | 4 365 695 818 |  |  |
+| + | PLF 2025 | 4 182 014 643 | -4,21 % |  | 4 182 014 643 | -4,21 % |  |
+| 03 – Régime de retraite du personnel de la SNCF | LFI 2024 | 3 464 399 821 |  |  | 3 464 399 821 |  |  |
+| + | PLF 2025 | 3 266 531 142 | -5,71 % |  | 3 266 531 142 | -5,71 % |  |
+| 04 – Régime de retraite du personnel de la RATP | LFI 2024 | 886 500 000 |  |  | 886 500 000 |  |  |
+| + | PLF 2025 | 902 493 070 | \+1,80 % |  | 902 493 070 | \+1,80 % |  |
+| 05 – Autres régimes | LFI 2024 | 14 795 997 |  |  | 14 795 997 |  |  |
+| + | PLF 2025 | 12 990 431 | -12,20 % |  | 12 990 431 | -12,20 % |  |
+| 197 – Régimes de retraite et de sécurité sociale des marins | LFI 2024 | 787 337 160 |  |  | 787 337 160 |  |  |
+| + | PLF 2025 | 778 862 981 | -1,08 % |  | 778 862 981 | -1,08 % |  |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2024 | 787 337 160 |  |  | 787 337 160 |  |  |
+| + | PLF 2025 | 778 862 981 | -1,08 % |  | 778 862 981 | -1,08 % |  |
+| 195 – Régimes de retraite des mines, de la SEITA, et divers | LFI 2024 | 1 075 655 467 |  |  | 1 075 655 467 |  |  |
+| + | PLF 2025 | 1 034 139 621 | -3,86 % |  | 1 034 139 621 | -3,86 % |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | LFI 2024 | 920 407 980 |  |  | 920 407 980 |  |  |
+| + | PLF 2025 | 875 065 659 | -4,93 % |  | 875 065 659 | -4,93 % |  |
+| + dans les mines |  |  |  |  |  |  |  |
+| 02 – Régime de retraite de la SEITA | LFI 2024 | 129 449 070 |  |  | 129 449 070 |  |  |
+| + | PLF 2025 | 130 696 638 | \+0,96 % |  | 130 696 638 | \+0,96 % |  |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2024 | 723 261 |  |  | 723 261 |  |  |
+| + | PLF 2025 | 641 298 | -11,33 % |  | 641 298 | -11,33 % |  |
+| 05 – Caisse de retraites du personnel de la | LFI 2024 | 4 911 774 |  |  | 4 911 774 |  |  |
+| + Comédie Française | PLF 2025 | 4 933 796 | \+0,45 % |  | 4 933 796 | \+0,45 % |  |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2024 | 20 103 382 |  |  | 20 103 382 |  |  |
+| + | PLF 2025 | 22 740 230 | \+13,12 % |  | 22 740 230 | \+13,12 % |  |
+| 07 – Versements liés à la liquidation de l'ORTF | LFI 2024 | 60 000 |  |  | 60 000 |  |  |
+| + | PLF 2025 | 62 000 | \+3,33 % |  | 62 000 | \+3,33 % |  |
+| Totaux | LFI 2024 | 6 228 688 445 |  |  | 6 228 688 445 |  |  |
+| + | PLF 2025 | 5 995 017 245 | -3,75 % |  | 5 995 017 245 | -3,75 % |  |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -215,49 +215,45 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p011-t169 pages=11 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 365 695 818 |  |  | 4 365 695 818 |  |  |
-| + | 4 182 014 643 | -4,21 % |  | 4 182 014 643 | -4,21 % |  |
-| + | 4 180 362 559 | -0,04 % |  | 4 180 362 559 | -0,04 % |  |
-| + | 4 197 153 234 | \+0,40 % |  | 4 197 153 234 | \+0,40 % |  |
-| › Titre 6 – Dépenses d’intervention | 4 365 695 818 |  |  | 4 365 695 818 |  |  |
-| + | 4 182 014 643 | -4,21 % |  | 4 182 014 643 | -4,21 % |  |
-| + | 4 180 362 559 | -0,04 % |  | 4 180 362 559 | -0,04 % |  |
-| + | 4 197 153 234 | \+0,40 % |  | 4 197 153 234 | \+0,40 % |  |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 787 337 160 |  |  | 787 337 160 |  |  |
-| + | 778 862 981 | -1,08 % |  | 778 862 981 | -1,08 % |  |
-| + | 812 857 509 | \+4,36 % |  | 812 857 509 | \+4,36 % |  |
-| + | 808 370 500 | -0,55 % |  | 808 370 500 | -0,55 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 12 995 065 |  |  | 12 995 065 |  |  |
-| + | 12 995 065 |  |  | 12 995 065 |  |  |
-| + | 12 995 065 |  |  | 12 995 065 |  |  |
-| + | 12 995 065 |  |  | 12 995 065 |  |  |
-| › Titre 6 – Dépenses d’intervention | 774 342 095 |  |  | 774 342 095 |  |  |
-| + | 765 867 916 | -1,09 % |  | 765 867 916 | -1,09 % |  |
-| + | 799 862 444 | \+4,44 % |  | 799 862 444 | \+4,44 % |  |
-| + | 795 375 435 | -0,56 % |  | 795 375 435 | -0,56 % |  |
-| 195 – Régimes de retraite des mines, de la SEITA, et divers | 1 075 655 467 |  |  | 1 075 655 467 |  |  |
-| + | 1 034 139 621 | -3,86 % |  | 1 034 139 621 | -3,86 % |  |
-| + | 999 259 834 | -3,37 % |  | 999 259 834 | -3,37 % |  |
-| + | 963 331 442 | -3,60 % |  | 963 331 442 | -3,60 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 4 911 774 |  |  | 4 911 774 |  |  |
-| + | 4 933 796 | \+0,45 % |  | 4 933 796 | \+0,45 % |  |
-| + | 5 065 416 | \+2,67 % |  | 5 065 416 | \+2,67 % |  |
-| + | 5 199 556 | \+2,65 % |  | 5 199 556 | \+2,65 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 070 743 693 |  |  | 1 070 743 693 |  |  |
-| + | 1 029 205 825 | -3,88 % |  | 1 029 205 825 | -3,88 % |  |
-| + | 994 194 418 | -3,40 % |  | 994 194 418 | -3,40 % |  |
-| + | 958 131 886 | -3,63 % |  | 958 131 886 | -3,63 % |  |
-| Totaux | 6 228 688 445 |  |  | 6 228 688 445 |  |  |
-| + | 5 995 017 245 | -3,75 % |  | 5 995 017 245 | -3,75 % |  |
-| + | 5 992 479 902 | -0,04 % |  | 5 992 479 902 | -0,04 % |  |
-| + | 5 968 855 176 | -0,39 % |  | 5 968 855 176 | -0,39 % |  |
+<!-- tableau id=p011-t169 pages=11 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | LFI 2024 | 4 365 695 818 |  |  | 4 365 695 818 |  |  |
+| + | PLF 2025 | 4 182 014 643 | -4,21 % |  | 4 182 014 643 | -4,21 % |  |
+| + | Prévision indicative 2026 | 4 180 362 559 | -0,04 % |  | 4 180 362 559 | -0,04 % |  |
+| + | Prévision indicative 2027 | 4 197 153 234 | \+0,40 % |  | 4 197 153 234 | \+0,40 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 4 365 695 818 |  |  | 4 365 695 818 |  |  |
+| + | PLF 2025 | 4 182 014 643 | -4,21 % |  | 4 182 014 643 | -4,21 % |  |
+| + | Prévision indicative 2026 | 4 180 362 559 | -0,04 % |  | 4 180 362 559 | -0,04 % |  |
+| + | Prévision indicative 2027 | 4 197 153 234 | \+0,40 % |  | 4 197 153 234 | \+0,40 % |  |
+| 197 – Régimes de retraite et de sécurité sociale des marins | LFI 2024 | 787 337 160 |  |  | 787 337 160 |  |  |
+| + | PLF 2025 | 778 862 981 | -1,08 % |  | 778 862 981 | -1,08 % |  |
+| + | Prévision indicative 2026 | 812 857 509 | \+4,36 % |  | 812 857 509 | \+4,36 % |  |
+| + | Prévision indicative 2027 | 808 370 500 | -0,55 % |  | 808 370 500 | -0,55 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 12 995 065 |  |  | 12 995 065 |  |  |
+| + | PLF 2025 | 12 995 065 |  |  | 12 995 065 |  |  |
+| + | Prévision indicative 2026 | 12 995 065 |  |  | 12 995 065 |  |  |
+| + | Prévision indicative 2027 | 12 995 065 |  |  | 12 995 065 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 774 342 095 |  |  | 774 342 095 |  |  |
+| + | PLF 2025 | 765 867 916 | -1,09 % |  | 765 867 916 | -1,09 % |  |
+| + | Prévision indicative 2026 | 799 862 444 | \+4,44 % |  | 799 862 444 | \+4,44 % |  |
+| + | Prévision indicative 2027 | 795 375 435 | -0,56 % |  | 795 375 435 | -0,56 % |  |
+| 195 – Régimes de retraite des mines, de la SEITA, et divers | LFI 2024 | 1 075 655 467 |  |  | 1 075 655 467 |  |  |
+| + | PLF 2025 | 1 034 139 621 | -3,86 % |  | 1 034 139 621 | -3,86 % |  |
+| + | Prévision indicative 2026 | 999 259 834 | -3,37 % |  | 999 259 834 | -3,37 % |  |
+| + | Prévision indicative 2027 | 963 331 442 | -3,60 % |  | 963 331 442 | -3,60 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 4 911 774 |  |  | 4 911 774 |  |  |
+| + | PLF 2025 | 4 933 796 | \+0,45 % |  | 4 933 796 | \+0,45 % |  |
+| + | Prévision indicative 2026 | 5 065 416 | \+2,67 % |  | 5 065 416 | \+2,67 % |  |
+| + | Prévision indicative 2027 | 5 199 556 | \+2,65 % |  | 5 199 556 | \+2,65 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 1 070 743 693 |  |  | 1 070 743 693 |  |  |
+| + | PLF 2025 | 1 029 205 825 | -3,88 % |  | 1 029 205 825 | -3,88 % |  |
+| + | Prévision indicative 2026 | 994 194 418 | -3,40 % |  | 994 194 418 | -3,40 % |  |
+| + | Prévision indicative 2027 | 958 131 886 | -3,63 % |  | 958 131 886 | -3,63 % |  |
+| Totaux | LFI 2024 | 6 228 688 445 |  |  | 6 228 688 445 |  |  |
+| + | PLF 2025 | 5 995 017 245 | -3,75 % |  | 5 995 017 245 | -3,75 % |  |
+| + | Prévision indicative 2026 | 5 992 479 902 | -0,04 % |  | 5 992 479 902 | -0,04 % |  |
+| + | Prévision indicative 2027 | 5 968 855 176 | -0,39 % |  | 5 968 855 176 | -0,39 % |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -515,36 +511,36 @@ Les cibles sont définies sur la base de la COG de la caisse.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t266 pages=19 -->
+<!-- tableau id=p019-t266 pages=19 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 464 399 821 | 0 |
-| + | 3 266 531 142 | 0 |
-| 04 – Régime de retraite du personnel de la RATP | 886 500 000 | 0 |
-| + | 902 493 070 | 0 |
-| 05 – Autres régimes | 14 795 997 | 0 |
-| + | 12 990 431 | 0 |
-| Totaux | 4 365 695 818 | 0 |
-| + | 4 182 014 643 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | LFI 2024 | 3 464 399 821 | 0 |
+| + | PLF 2025 | 3 266 531 142 | 0 |
+| 04 – Régime de retraite du personnel de la RATP | LFI 2024 | 886 500 000 | 0 |
+| + | PLF 2025 | 902 493 070 | 0 |
+| 05 – Autres régimes | LFI 2024 | 14 795 997 | 0 |
+| + | PLF 2025 | 12 990 431 | 0 |
+| Totaux | LFI 2024 | 4 365 695 818 | 0 |
+| + | PLF 2025 | 4 182 014 643 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p019-t441 pages=19 -->
+<!-- tableau id=p019-t441 pages=19 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 464 399 821 | 0 |
-| + | 3 266 531 142 | 0 |
-| 04 – Régime de retraite du personnel de la RATP | 886 500 000 | 0 |
-| + | 902 493 070 | 0 |
-| 05 – Autres régimes | 14 795 997 | 0 |
-| + | 12 990 431 | 0 |
-| Totaux | 4 365 695 818 | 0 |
-| + | 4 182 014 643 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | LFI 2024 | 3 464 399 821 | 0 |
+| + | PLF 2025 | 3 266 531 142 | 0 |
+| 04 – Régime de retraite du personnel de la RATP | LFI 2024 | 886 500 000 | 0 |
+| + | PLF 2025 | 902 493 070 | 0 |
+| 05 – Autres régimes | LFI 2024 | 14 795 997 | 0 |
+| + | PLF 2025 | 12 990 431 | 0 |
+| Totaux | LFI 2024 | 4 365 695 818 | 0 |
+| + | PLF 2025 | 4 182 014 643 | 0 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -552,40 +548,36 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p020-t236 pages=20 -->
+<!-- tableau id=p020-t236 pages=20 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 6 - Dépenses d’intervention | 4 365 695 818 |  | 4 365 695 818 |  |
-| + | 4 182 014 643 |  | 4 182 014 643 |  |
-| + | 4 180 362 559 |  | 4 180 362 559 |  |
-| + | 4 197 153 234 |  | 4 197 153 234 |  |
-| Totaux | 4 365 695 818 |  | 4 365 695 818 |  |
-| + | 4 182 014 643 |  | 4 182 014 643 |  |
-| + | 4 180 362 559 |  | 4 180 362 559 |  |
-| + | 4 197 153 234 |  | 4 197 153 234 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2024 | 4 365 695 818 |  | 4 365 695 818 |  |
+| + | PLF 2025 | 4 182 014 643 |  | 4 182 014 643 |  |
+| + | Prévision indicative 2026 | 4 180 362 559 |  | 4 180 362 559 |  |
+| + | Prévision indicative 2027 | 4 197 153 234 |  | 4 197 153 234 |  |
+| Totaux | LFI 2024 | 4 365 695 818 |  | 4 365 695 818 |  |
+| + | PLF 2025 | 4 182 014 643 |  | 4 182 014 643 |  |
+| + | Prévision indicative 2026 | 4 180 362 559 |  | 4 180 362 559 |  |
+| + | Prévision indicative 2027 | 4 197 153 234 |  | 4 197 153 234 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p020-t511 pages=20 -->
+<!-- tableau id=p020-t511 pages=20 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 4 365 695 818 |  | 4 365 695 818 |  |
-| + | 4 182 014 643 |  | 4 182 014 643 |  |
-| 61 – Transferts aux ménages | 14 795 997 |  | 14 795 997 |  |
-| + | 12 990 431 |  | 12 990 431 |  |
-| 64 – Transferts aux autres collectivités | 4 350 899 821 |  | 4 350 899 821 |  |
-| + | 4 169 024 212 |  | 4 169 024 212 |  |
-| Totaux | 4 365 695 818 |  | 4 365 695 818 |  |
-| + | 4 182 014 643 |  | 4 182 014 643 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2024 | 4 365 695 818 |  | 4 365 695 818 |  |
+| + | PLF 2025 | 4 182 014 643 |  | 4 182 014 643 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 14 795 997 |  | 14 795 997 |  |
+| + | PLF 2025 | 12 990 431 |  | 12 990 431 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 4 350 899 821 |  | 4 350 899 821 |  |
+| + | PLF 2025 | 4 169 024 212 |  | 4 169 024 212 |  |
+| Totaux | LFI 2024 | 4 365 695 818 |  | 4 365 695 818 |  |
+| + | PLF 2025 | 4 182 014 643 |  | 4 182 014 643 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -1063,27 +1055,23 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p033-t599 pages=33 -->
+<!-- tableau id=p033-t599 pages=33 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 12 995 065 |  | 12 995 065 |  |
-| + | 12 995 065 |  | 12 995 065 |  |
-| + | 12 995 065 |  | 12 995 065 |  |
-| + | 12 995 065 |  | 12 995 065 |  |
-| 6 - Dépenses d’intervention | 774 342 095 |  | 774 342 095 |  |
-| + | 765 867 916 |  | 765 867 916 |  |
-| + | 799 862 444 |  | 799 862 444 |  |
-| + | 795 375 435 |  | 795 375 435 |  |
-| Totaux | 787 337 160 |  | 787 337 160 |  |
-| + | 778 862 981 |  | 778 862 981 |  |
-| + | 812 857 509 |  | 812 857 509 |  |
-| + | 808 370 500 |  | 808 370 500 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 12 995 065 |  | 12 995 065 |  |
+| + | PLF 2025 | 12 995 065 |  | 12 995 065 |  |
+| + | Prévision indicative 2026 | 12 995 065 |  | 12 995 065 |  |
+| + | Prévision indicative 2027 | 12 995 065 |  | 12 995 065 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 774 342 095 |  | 774 342 095 |  |
+| + | PLF 2025 | 765 867 916 |  | 765 867 916 |  |
+| + | Prévision indicative 2026 | 799 862 444 |  | 799 862 444 |  |
+| + | Prévision indicative 2027 | 795 375 435 |  | 795 375 435 |  |
+| Totaux | LFI 2024 | 787 337 160 |  | 787 337 160 |  |
+| + | PLF 2025 | 778 862 981 |  | 778 862 981 |  |
+| + | Prévision indicative 2026 | 812 857 509 |  | 812 857 509 |  |
+| + | Prévision indicative 2027 | 808 370 500 |  | 808 370 500 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1091,23 +1079,23 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p034-t157 pages=34 -->
+<!-- tableau id=p034-t157 pages=34 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 12 995 065 |  | 12 995 065 |  |
-| + | 12 995 065 |  | 12 995 065 |  |
-| 32 – Subventions pour charges de service public | 12 995 065 |  | 12 995 065 |  |
-| + | 12 995 065 |  | 12 995 065 |  |
-| 6 – Dépenses d’intervention | 774 342 095 |  | 774 342 095 |  |
-| + | 765 867 916 |  | 765 867 916 |  |
-| 61 – Transferts aux ménages | 769 276 095 |  | 769 276 095 |  |
-| + | 760 877 916 |  | 760 877 916 |  |
-| 64 – Transferts aux autres collectivités | 5 066 000 |  | 5 066 000 |  |
-| + | 4 990 000 |  | 4 990 000 |  |
-| Totaux | 787 337 160 |  | 787 337 160 |  |
-| + | 778 862 981 |  | 778 862 981 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 12 995 065 |  | 12 995 065 |  |
+| + | PLF 2025 | 12 995 065 |  | 12 995 065 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 12 995 065 |  | 12 995 065 |  |
+| + | PLF 2025 | 12 995 065 |  | 12 995 065 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 774 342 095 |  | 774 342 095 |  |
+| + | PLF 2025 | 765 867 916 |  | 765 867 916 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 769 276 095 |  | 769 276 095 |  |
+| + | PLF 2025 | 760 877 916 |  | 760 877 916 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 5 066 000 |  | 5 066 000 |  |
+| + | PLF 2025 | 4 990 000 |  | 4 990 000 |  |
+| Totaux | LFI 2024 | 787 337 160 |  | 787 337 160 |  |
+| + | PLF 2025 | 778 862 981 |  | 778 862 981 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1665,48 +1653,48 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p052-t266 pages=52 -->
+<!-- tableau id=p052-t266 pages=52 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 0 | 920 407 980 | 920 407 980 | 0 |
-| + | 0 | 875 065 659 | 875 065 659 | 0 |
-| 02 – Régime de retraite de la SEITA | 0 | 129 449 070 | 129 449 070 | 0 |
-| + | 0 | 130 696 638 | 130 696 638 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 0 | 723 261 | 723 261 | 0 |
-| + | 0 | 641 298 | 641 298 | 0 |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 4 911 774 | 0 | 4 911 774 | 0 |
-| + | 4 933 796 | 0 | 4 933 796 | 0 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 0 | 20 103 382 | 20 103 382 | 0 |
-| + | 0 | 22 740 230 | 22 740 230 | 0 |
-| 07 – Versements liés à la liquidation de l'ORTF | 0 | 60 000 | 60 000 | 0 |
-| + | 0 | 62 000 | 62 000 | 0 |
-| Totaux | 4 911 774 | 1 070 743 693 | 1 075 655 467 | 0 |
-| + | 4 933 796 | 1 029 205 825 | 1 034 139 621 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2024 | 0 | 920 407 980 | 920 407 980 | 0 |
+| + | PLF 2025 | 0 | 875 065 659 | 875 065 659 | 0 |
+| 02 – Régime de retraite de la SEITA | LFI 2024 | 0 | 129 449 070 | 129 449 070 | 0 |
+| + | PLF 2025 | 0 | 130 696 638 | 130 696 638 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2024 | 0 | 723 261 | 723 261 | 0 |
+| + | PLF 2025 | 0 | 641 298 | 641 298 | 0 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | LFI 2024 | 4 911 774 | 0 | 4 911 774 | 0 |
+| + | PLF 2025 | 4 933 796 | 0 | 4 933 796 | 0 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2024 | 0 | 20 103 382 | 20 103 382 | 0 |
+| + | PLF 2025 | 0 | 22 740 230 | 22 740 230 | 0 |
+| 07 – Versements liés à la liquidation de l'ORTF | LFI 2024 | 0 | 60 000 | 60 000 | 0 |
+| + | PLF 2025 | 0 | 62 000 | 62 000 | 0 |
+| Totaux | LFI 2024 | 4 911 774 | 1 070 743 693 | 1 075 655 467 | 0 |
+| + | PLF 2025 | 4 933 796 | 1 029 205 825 | 1 034 139 621 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p052-t507 pages=52 -->
+<!-- tableau id=p052-t507 pages=52 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 0 | 920 407 980 | 920 407 980 | 0 |
-| + | 0 | 875 065 659 | 875 065 659 | 0 |
-| 02 – Régime de retraite de la SEITA | 0 | 129 449 070 | 129 449 070 | 0 |
-| + | 0 | 130 696 638 | 130 696 638 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 0 | 723 261 | 723 261 | 0 |
-| + | 0 | 641 298 | 641 298 | 0 |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 4 911 774 | 0 | 4 911 774 | 0 |
-| + | 4 933 796 | 0 | 4 933 796 | 0 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 0 | 20 103 382 | 20 103 382 | 0 |
-| + | 0 | 22 740 230 | 22 740 230 | 0 |
-| 07 – Versements liés à la liquidation de l'ORTF | 0 | 60 000 | 60 000 | 0 |
-| + | 0 | 62 000 | 62 000 | 0 |
-| Totaux | 4 911 774 | 1 070 743 693 | 1 075 655 467 | 0 |
-| + | 4 933 796 | 1 029 205 825 | 1 034 139 621 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2024 | 0 | 920 407 980 | 920 407 980 | 0 |
+| + | PLF 2025 | 0 | 875 065 659 | 875 065 659 | 0 |
+| 02 – Régime de retraite de la SEITA | LFI 2024 | 0 | 129 449 070 | 129 449 070 | 0 |
+| + | PLF 2025 | 0 | 130 696 638 | 130 696 638 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2024 | 0 | 723 261 | 723 261 | 0 |
+| + | PLF 2025 | 0 | 641 298 | 641 298 | 0 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | LFI 2024 | 4 911 774 | 0 | 4 911 774 | 0 |
+| + | PLF 2025 | 4 933 796 | 0 | 4 933 796 | 0 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2024 | 0 | 20 103 382 | 20 103 382 | 0 |
+| + | PLF 2025 | 0 | 22 740 230 | 22 740 230 | 0 |
+| 07 – Versements liés à la liquidation de l'ORTF | LFI 2024 | 0 | 60 000 | 60 000 | 0 |
+| + | PLF 2025 | 0 | 62 000 | 62 000 | 0 |
+| Totaux | LFI 2024 | 4 911 774 | 1 070 743 693 | 1 075 655 467 | 0 |
+| + | PLF 2025 | 4 933 796 | 1 029 205 825 | 1 034 139 621 | 0 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1714,48 +1702,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p053-t157 pages=53 -->
+<!-- tableau id=p053-t157 pages=53 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 4 911 774 |  | 4 911 774 |  |
-| + | 4 933 796 |  | 4 933 796 |  |
-| + | 5 065 416 |  | 5 065 416 |  |
-| + | 5 199 556 |  | 5 199 556 |  |
-| 6 - Dépenses d’intervention | 1 070 743 693 |  | 1 070 743 693 |  |
-| + | 1 029 205 825 |  | 1 029 205 825 |  |
-| + | 994 194 418 |  | 994 194 418 |  |
-| + | 958 131 886 |  | 958 131 886 |  |
-| Totaux | 1 075 655 467 |  | 1 075 655 467 |  |
-| + | 1 034 139 621 |  | 1 034 139 621 |  |
-| + | 999 259 834 |  | 999 259 834 |  |
-| + | 963 331 442 |  | 963 331 442 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 4 911 774 |  | 4 911 774 |  |
+| + | PLF 2025 | 4 933 796 |  | 4 933 796 |  |
+| + | Prévision indicative 2026 | 5 065 416 |  | 5 065 416 |  |
+| + | Prévision indicative 2027 | 5 199 556 |  | 5 199 556 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 1 070 743 693 |  | 1 070 743 693 |  |
+| + | PLF 2025 | 1 029 205 825 |  | 1 029 205 825 |  |
+| + | Prévision indicative 2026 | 994 194 418 |  | 994 194 418 |  |
+| + | Prévision indicative 2027 | 958 131 886 |  | 958 131 886 |  |
+| Totaux | LFI 2024 | 1 075 655 467 |  | 1 075 655 467 |  |
+| + | PLF 2025 | 1 034 139 621 |  | 1 034 139 621 |  |
+| + | Prévision indicative 2026 | 999 259 834 |  | 999 259 834 |  |
+| + | Prévision indicative 2027 | 963 331 442 |  | 963 331 442 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p053-t470 pages=53 -->
+<!-- tableau id=p053-t470 pages=53 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 4 911 774 |  | 4 911 774 |  |
-| + | 4 933 796 |  | 4 933 796 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 4 911 774 |  | 4 911 774 |  |
-| + | 4 933 796 |  | 4 933 796 |  |
-| 6 – Dépenses d’intervention | 1 070 743 693 |  | 1 070 743 693 |  |
-| + | 1 029 205 825 |  | 1 029 205 825 |  |
-| 61 – Transferts aux ménages | 20 163 382 |  | 20 163 382 |  |
-| + | 22 802 230 |  | 22 802 230 |  |
-| 64 – Transferts aux autres collectivités | 1 050 580 311 |  | 1 050 580 311 |  |
-| + | 1 006 403 595 |  | 1 006 403 595 |  |
-| Totaux | 1 075 655 467 |  | 1 075 655 467 |  |
-| + | 1 034 139 621 |  | 1 034 139 621 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 4 911 774 |  | 4 911 774 |  |
+| + | PLF 2025 | 4 933 796 |  | 4 933 796 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 4 911 774 |  | 4 911 774 |  |
+| + | PLF 2025 | 4 933 796 |  | 4 933 796 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 1 070 743 693 |  | 1 070 743 693 |  |
+| + | PLF 2025 | 1 029 205 825 |  | 1 029 205 825 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 20 163 382 |  | 20 163 382 |  |
+| + | PLF 2025 | 22 802 230 |  | 22 802 230 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 1 050 580 311 |  | 1 050 580 311 |  |
+| + | PLF 2025 | 1 006 403 595 |  | 1 006 403 595 |  |
+| Totaux | LFI 2024 | 1 075 655 467 |  | 1 075 655 467 |  |
+| + | PLF 2025 | 1 034 139 621 |  | 1 034 139 621 |  |
 <!-- /tableau -->
 
 <!-- p. 54 -->

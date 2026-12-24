@@ -283,36 +283,36 @@ Source des données : Direction générale du Trésor.
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Section / Programme 2027 2028 2029 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la |  | 9 000 000 000 | 9 000 000 000 |  |
-| + |  | 9 000 000 000 | 9 000 000 000 |  |
-| + politique agricole commune |  | 9 000 000 000 | 9 000 000 000 |  |
-| 823 - Avances à des organismes distincts de l'État et gérant des services publics |  | 360 000 000 | 360 000 000 |  |
-| + |  | 210 000 000 | 210 000 000 |  |
-| + |  | 210 000 000 | 210 000 000 |  |
-| 824 - Prêts et avances à des services de l'État |  | 30 000 000 | 30 000 000 |  |
-| + |  | 115 000 000 | 115 000 000 |  |
-| + |  | 145 000 000 | 145 000 000 |  |
-| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des |  | 15 000 000 | 15 000 000 |  |
-| + |  | 15 000 000 | 15 000 000 |  |
-| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  | 15 000 000 | 15 000 000 |  |
-| 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + covid-19 |  | 0 | 0 |  |
-| 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens |  | 10 000 000 | 10 000 000 |  |
-| + |  | 10 000 000 | 10 000 000 |  |
-| + |  | 5 000 000 | 5 000 000 |  |
-| Total | 10 020 862 156 | 9 415 000 000 | 9 415 000 000 | \+605 862 156 |
-| + | 9 825 219 859 | 9 350 000 000 | 9 350 000 000 | \+475 219 859 |
-| + | 10 007 517 117 | 9 375 000 000 | 9 375 000 000 | \+632 517 117 |
+<!-- tableau id=p012-t239 pages=12 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la | 2027 |  | 9 000 000 000 | 9 000 000 000 |  |
+| + | 2028 |  | 9 000 000 000 | 9 000 000 000 |  |
+| + politique agricole commune | 2029 |  | 9 000 000 000 | 9 000 000 000 |  |
+| 823 - Avances à des organismes distincts de l'État et gérant des services publics | 2027 |  | 360 000 000 | 360 000 000 |  |
+| + | 2028 |  | 210 000 000 | 210 000 000 |  |
+| + | 2029 |  | 210 000 000 | 210 000 000 |  |
+| 824 - Prêts et avances à des services de l'État | 2027 |  | 30 000 000 | 30 000 000 |  |
+| + | 2028 |  | 115 000 000 | 115 000 000 |  |
+| + | 2029 |  | 145 000 000 | 145 000 000 |  |
+| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | 2027 |  | 15 000 000 | 15 000 000 |  |
+| + | 2028 |  | 15 000 000 | 15 000 000 |  |
+| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 2029 |  | 15 000 000 | 15 000 000 |  |
+| 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
+| 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
+| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + covid-19 | 2029 |  | 0 | 0 |  |
+| 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 2027 |  | 10 000 000 | 10 000 000 |  |
+| + | 2028 |  | 10 000 000 | 10 000 000 |  |
+| + | 2029 |  | 5 000 000 | 5 000 000 |  |
+| Total | 2027 | 10 020 862 156 | 9 415 000 000 | 9 415 000 000 | \+605 862 156 |
+| + | 2028 | 9 825 219 859 | 9 350 000 000 | 9 350 000 000 | \+475 219 859 |
+| + | 2029 | 10 007 517 117 | 9 375 000 000 | 9 375 000 000 | \+632 517 117 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -483,35 +483,35 @@ Le montant total de remboursement par FranceAgriMer attendu en 2029 s’élève 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p018-t262 pages=18 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| communautaires de la politique agricole commune |  |  |  |  |  |  |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| commune |  |  |  |  |  |  |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 |  |  | 210 000 000 |  |  |
-| + | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 |  |  | 210 000 000 |  |  |
-| + | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
-| 824 – Prêts et avances à des services de l'État | 30 000 000 |  |  | 30 000 000 |  |  |
-| + | 30 000 000 |  |  | 30 000 000 |  |  |
-| 01 – Prêts et avances au budget annexe « | 30 000 000 |  |  | 30 000 000 |  |  |
-| + Contrôle et exploitation aériens » | 30 000 000 |  |  | 30 000 000 |  |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| iatrogènes et des infections nosocomiales |  |  |  |  |  |  |
-| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 40 000 000 |  |  | 40 000 000 |  |  |
-| + | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 40 000 000 |  |  | 40 000 000 |  |  |
-| + | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
-| Totaux | 9 295 000 000 |  |  | 9 295 000 000 |  |  |
-| + | 9 415 000 000 | \+1,29 % |  | 9 415 000 000 | \+1,29 % |  |
+<!-- tableau id=p018-t262 pages=18 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2026 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | PLF 2027 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + communautaires de la politique agricole commune |  |  |  |  |  |  |  |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole | LFI 2026 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | PLF 2027 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + commune |  |  |  |  |  |  |  |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2026 | 210 000 000 |  |  | 210 000 000 |  |  |
+| + | PLF 2027 | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2026 | 210 000 000 |  |  | 210 000 000 |  |  |
+| + | PLF 2027 | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
+| 824 – Prêts et avances à des services de l'État | LFI 2026 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | PLF 2027 | 30 000 000 |  |  | 30 000 000 |  |  |
+| 01 – Prêts et avances au budget annexe « | LFI 2026 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + Contrôle et exploitation aériens » | PLF 2027 | 30 000 000 |  |  | 30 000 000 |  |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2027 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + iatrogènes et des infections nosocomiales |  |  |  |  |  |  |  |
+| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |  |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2027 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | LFI 2026 | 40 000 000 |  |  | 40 000 000 |  |  |
+| + | PLF 2027 | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2026 | 40 000 000 |  |  | 40 000 000 |  |  |
+| + | PLF 2027 | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
+| Totaux | LFI 2026 | 9 295 000 000 |  |  | 9 295 000 000 |  |  |
+| + | PLF 2027 | 9 415 000 000 | \+1,29 % |  | 9 415 000 000 | \+1,29 % |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -519,57 +519,53 @@ Le montant total de remboursement par FranceAgriMer attendu en 2029 s’élève 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p019-t169 pages=19 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + communautaires de la politique agricole commune | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| + | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 |  |  | 210 000 000 |  |  |
-| + | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
-| + | 210 000 000 | -41,67 % |  | 210 000 000 | -41,67 % |  |
-| + | 210 000 000 |  |  | 210 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 210 000 000 |  |  | 210 000 000 |  |  |
-| + | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
-| + | 210 000 000 | -41,67 % |  | 210 000 000 | -41,67 % |  |
-| + | 210 000 000 |  |  | 210 000 000 |  |  |
-| 824 – Prêts et avances à des services de l'État | 30 000 000 |  |  | 30 000 000 |  |  |
-| + | 30 000 000 |  |  | 30 000 000 |  |  |
-| + | 115 000 000 | \+283,33 % |  | 115 000 000 | \+283,33 % |  |
-| + | 145 000 000 | \+26,09 % |  | 145 000 000 | \+26,09 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 30 000 000 |  |  | 30 000 000 |  |  |
-| + | 30 000 000 |  |  | 30 000 000 |  |  |
-| + | 115 000 000 | \+283,33 % |  | 115 000 000 | \+283,33 % |  |
-| + | 145 000 000 | \+26,09 % |  | 145 000 000 | \+26,09 % |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales | 15 000 000 |  |  | 15 000 000 |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 |  |  | 15 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 40 000 000 |  |  | 40 000 000 |  |  |
-| + | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
-| + | 10 000 000 |  |  | 10 000 000 |  |  |
-| + | 5 000 000 | -50,00 % |  | 5 000 000 | -50,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 40 000 000 |  |  | 40 000 000 |  |  |
-| + | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
-| + | 10 000 000 |  |  | 10 000 000 |  |  |
-| + | 5 000 000 | -50,00 % |  | 5 000 000 | -50,00 % |  |
-| Totaux | 9 295 000 000 |  |  | 9 295 000 000 |  |  |
-| + | 9 415 000 000 | \+1,29 % |  | 9 415 000 000 | \+1,29 % |  |
-| + | 9 350 000 000 | -0,69 % |  | 9 350 000 000 | -0,69 % |  |
-| + | 9 375 000 000 | \+0,27 % |  | 9 375 000 000 | \+0,27 % |  |
+<!-- tableau id=p019-t169 pages=19 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2026 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | PLF 2027 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + communautaires de la politique agricole commune | Prévision indicative 2028 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | Prévision indicative 2029 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | PLF 2027 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | Prévision indicative 2028 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | Prévision indicative 2029 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2026 | 210 000 000 |  |  | 210 000 000 |  |  |
+| + | PLF 2027 | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
+| + | Prévision indicative 2028 | 210 000 000 | -41,67 % |  | 210 000 000 | -41,67 % |  |
+| + | Prévision indicative 2029 | 210 000 000 |  |  | 210 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 210 000 000 |  |  | 210 000 000 |  |  |
+| + | PLF 2027 | 360 000 000 | \+71,43 % |  | 360 000 000 | \+71,43 % |  |
+| + | Prévision indicative 2028 | 210 000 000 | -41,67 % |  | 210 000 000 | -41,67 % |  |
+| + | Prévision indicative 2029 | 210 000 000 |  |  | 210 000 000 |  |  |
+| 824 – Prêts et avances à des services de l'État | LFI 2026 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | PLF 2027 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | Prévision indicative 2028 | 115 000 000 | \+283,33 % |  | 115 000 000 | \+283,33 % |  |
+| + | Prévision indicative 2029 | 145 000 000 | \+26,09 % |  | 145 000 000 | \+26,09 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | PLF 2027 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | Prévision indicative 2028 | 115 000 000 | \+283,33 % |  | 115 000 000 | \+283,33 % |  |
+| + | Prévision indicative 2029 | 145 000 000 | \+26,09 % |  | 145 000 000 | \+26,09 % |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2027 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + iatrogènes et des infections nosocomiales | Prévision indicative 2028 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision indicative 2029 | 15 000 000 |  |  | 15 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2027 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2028 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2029 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | LFI 2026 | 40 000 000 |  |  | 40 000 000 |  |  |
+| + | PLF 2027 | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
+| + | Prévision indicative 2028 | 10 000 000 |  |  | 10 000 000 |  |  |
+| + | Prévision indicative 2029 | 5 000 000 | -50,00 % |  | 5 000 000 | -50,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 40 000 000 |  |  | 40 000 000 |  |  |
+| + | PLF 2027 | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
+| + | Prévision indicative 2028 | 10 000 000 |  |  | 10 000 000 |  |  |
+| + | Prévision indicative 2029 | 5 000 000 | -50,00 % |  | 5 000 000 | -50,00 % |  |
+| Totaux | LFI 2026 | 9 295 000 000 |  |  | 9 295 000 000 |  |  |
+| + | PLF 2027 | 9 415 000 000 | \+1,29 % |  | 9 415 000 000 | \+1,29 % |  |
+| + | Prévision indicative 2028 | 9 350 000 000 | -0,69 % |  | 9 350 000 000 | -0,69 % |  |
+| + | Prévision indicative 2029 | 9 375 000 000 | \+0,27 % |  | 9 375 000 000 | \+0,27 % |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -675,38 +671,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p024-t236 pages=24 -->
+<!-- tableau id=p024-t236 pages=24 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 9 000 000 000 |  | 9 000 000 000 |  |
-| + | 9 000 000 000 |  | 9 000 000 000 |  |
-| + | 9 000 000 000 |  | 9 000 000 000 |  |
-| + | 9 000 000 000 |  | 9 000 000 000 |  |
-| Totaux | 9 000 000 000 |  | 9 000 000 000 |  |
-| + | 9 000 000 000 |  | 9 000 000 000 |  |
-| + | 9 000 000 000 |  | 9 000 000 000 |  |
-| + | 9 000 000 000 |  | 9 000 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 9 000 000 000 |  | 9 000 000 000 |  |
+| + | PLF 2027 | 9 000 000 000 |  | 9 000 000 000 |  |
+| + | Prévision indicative 2028 | 9 000 000 000 |  | 9 000 000 000 |  |
+| + | Prévision indicative 2029 | 9 000 000 000 |  | 9 000 000 000 |  |
+| Totaux | LFI 2026 | 9 000 000 000 |  | 9 000 000 000 |  |
+| + | PLF 2027 | 9 000 000 000 |  | 9 000 000 000 |  |
+| + | Prévision indicative 2028 | 9 000 000 000 |  | 9 000 000 000 |  |
+| + | Prévision indicative 2029 | 9 000 000 000 |  | 9 000 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p024-t511 pages=24 -->
+<!-- tableau id=p024-t511 pages=24 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
-| + | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
-| 71 – Prêts et avances | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
-| + | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
-| Totaux | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
-| + | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2026 | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
+| Totaux | LFI 2026 | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 | 9 000 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -856,38 +848,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p032-t236 pages=32 -->
+<!-- tableau id=p032-t236 pages=32 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 210 000 000 |  | 210 000 000 |  |
-| + | 360 000 000 |  | 360 000 000 |  |
-| + | 210 000 000 |  | 210 000 000 |  |
-| + | 210 000 000 |  | 210 000 000 |  |
-| Totaux | 210 000 000 |  | 210 000 000 |  |
-| + | 360 000 000 |  | 360 000 000 |  |
-| + | 210 000 000 |  | 210 000 000 |  |
-| + | 210 000 000 |  | 210 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 210 000 000 |  | 210 000 000 |  |
+| + | PLF 2027 | 360 000 000 |  | 360 000 000 |  |
+| + | Prévision indicative 2028 | 210 000 000 |  | 210 000 000 |  |
+| + | Prévision indicative 2029 | 210 000 000 |  | 210 000 000 |  |
+| Totaux | LFI 2026 | 210 000 000 |  | 210 000 000 |  |
+| + | PLF 2027 | 360 000 000 |  | 360 000 000 |  |
+| + | Prévision indicative 2028 | 210 000 000 |  | 210 000 000 |  |
+| + | Prévision indicative 2029 | 210 000 000 |  | 210 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p032-t511 pages=32 -->
+<!-- tableau id=p032-t511 pages=32 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 210 000 000 | 0 | 210 000 000 | 0 |
-| + | 360 000 000 | 0 | 360 000 000 | 0 |
-| 71 – Prêts et avances | 210 000 000 | 0 | 210 000 000 | 0 |
-| + | 360 000 000 | 0 | 360 000 000 | 0 |
-| Totaux | 210 000 000 | 0 | 210 000 000 | 0 |
-| + | 360 000 000 | 0 | 360 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 210 000 000 | 0 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 | 360 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2026 | 210 000 000 | 0 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 | 360 000 000 | 0 |
+| Totaux | LFI 2026 | 210 000 000 | 0 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 | 360 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1053,38 +1041,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p040-t236 pages=40 -->
+<!-- tableau id=p040-t236 pages=40 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 30 000 000 |  | 30 000 000 |  |
-| + | 30 000 000 |  | 30 000 000 |  |
-| + | 115 000 000 |  | 115 000 000 |  |
-| + | 145 000 000 |  | 145 000 000 |  |
-| Totaux | 30 000 000 |  | 30 000 000 |  |
-| + | 30 000 000 |  | 30 000 000 |  |
-| + | 115 000 000 |  | 115 000 000 |  |
-| + | 145 000 000 |  | 145 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 30 000 000 |  | 30 000 000 |  |
+| + | PLF 2027 | 30 000 000 |  | 30 000 000 |  |
+| + | Prévision indicative 2028 | 115 000 000 |  | 115 000 000 |  |
+| + | Prévision indicative 2029 | 145 000 000 |  | 145 000 000 |  |
+| Totaux | LFI 2026 | 30 000 000 |  | 30 000 000 |  |
+| + | PLF 2027 | 30 000 000 |  | 30 000 000 |  |
+| + | Prévision indicative 2028 | 115 000 000 |  | 115 000 000 |  |
+| + | Prévision indicative 2029 | 145 000 000 |  | 145 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p040-t511 pages=40 -->
+<!-- tableau id=p040-t511 pages=40 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 30 000 000 | 0 | 30 000 000 | 0 |
-| + | 30 000 000 | 0 | 30 000 000 | 0 |
-| 71 – Prêts et avances | 30 000 000 | 0 | 30 000 000 | 0 |
-| + | 30 000 000 | 0 | 30 000 000 | 0 |
-| Totaux | 30 000 000 | 0 | 30 000 000 | 0 |
-| + | 30 000 000 | 0 | 30 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 30 000 000 | 0 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 | 30 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2026 | 30 000 000 | 0 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 | 30 000 000 | 0 |
+| Totaux | LFI 2026 | 30 000 000 | 0 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 | 30 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1244,38 +1228,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p048-t236 pages=48 -->
+<!-- tableau id=p048-t236 pages=48 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 15 000 000 |  | 15 000 000 |  |
-| + | 15 000 000 |  | 15 000 000 |  |
-| + | 15 000 000 |  | 15 000 000 |  |
-| + | 15 000 000 |  | 15 000 000 |  |
-| Totaux | 15 000 000 |  | 15 000 000 |  |
-| + | 15 000 000 |  | 15 000 000 |  |
-| + | 15 000 000 |  | 15 000 000 |  |
-| + | 15 000 000 |  | 15 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 15 000 000 |  | 15 000 000 |  |
+| + | PLF 2027 | 15 000 000 |  | 15 000 000 |  |
+| + | Prévision indicative 2028 | 15 000 000 |  | 15 000 000 |  |
+| + | Prévision indicative 2029 | 15 000 000 |  | 15 000 000 |  |
+| Totaux | LFI 2026 | 15 000 000 |  | 15 000 000 |  |
+| + | PLF 2027 | 15 000 000 |  | 15 000 000 |  |
+| + | Prévision indicative 2028 | 15 000 000 |  | 15 000 000 |  |
+| + | Prévision indicative 2029 | 15 000 000 |  | 15 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p048-t511 pages=48 -->
+<!-- tableau id=p048-t511 pages=48 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 15 000 000 | 0 | 15 000 000 | 0 |
-| + | 15 000 000 | 0 | 15 000 000 | 0 |
-| 71 – Prêts et avances | 15 000 000 | 0 | 15 000 000 | 0 |
-| + | 15 000 000 | 0 | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 | 15 000 000 | 0 |
-| + | 15 000 000 | 0 | 15 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 15 000 000 | 0 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 | 15 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2026 | 15 000 000 | 0 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 | 15 000 000 | 0 |
+| Totaux | LFI 2026 | 15 000 000 | 0 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -1961,38 +1941,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p083-t236 pages=83 -->
+<!-- tableau id=p083-t236 pages=83 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 40 000 000 |  | 40 000 000 |  |
-| + | 10 000 000 |  | 10 000 000 |  |
-| + | 10 000 000 |  | 10 000 000 |  |
-| + | 5 000 000 |  | 5 000 000 |  |
-| Totaux | 40 000 000 |  | 40 000 000 |  |
-| + | 10 000 000 |  | 10 000 000 |  |
-| + | 10 000 000 |  | 10 000 000 |  |
-| + | 5 000 000 |  | 5 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 40 000 000 |  | 40 000 000 |  |
+| + | PLF 2027 | 10 000 000 |  | 10 000 000 |  |
+| + | Prévision indicative 2028 | 10 000 000 |  | 10 000 000 |  |
+| + | Prévision indicative 2029 | 5 000 000 |  | 5 000 000 |  |
+| Totaux | LFI 2026 | 40 000 000 |  | 40 000 000 |  |
+| + | PLF 2027 | 10 000 000 |  | 10 000 000 |  |
+| + | Prévision indicative 2028 | 10 000 000 |  | 10 000 000 |  |
+| + | Prévision indicative 2029 | 5 000 000 |  | 5 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p083-t511 pages=83 -->
+<!-- tableau id=p083-t511 pages=83 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 40 000 000 | 0 | 40 000 000 | 0 |
-| + | 10 000 000 | 0 | 10 000 000 | 0 |
-| 71 – Prêts et avances | 40 000 000 | 0 | 40 000 000 | 0 |
-| + | 10 000 000 | 0 | 10 000 000 | 0 |
-| Totaux | 40 000 000 | 0 | 40 000 000 | 0 |
-| + | 10 000 000 | 0 | 10 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 40 000 000 | 0 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 | 10 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2026 | 40 000 000 | 0 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 | 10 000 000 | 0 |
+| Totaux | LFI 2026 | 40 000 000 | 0 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 | 10 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 84 -->

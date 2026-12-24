@@ -137,25 +137,25 @@ La troisième section comporte une unique action : « Prêts à la société con
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 80 000 | 250 000 | 250 000 | -170 000 |
-| + | 31 863 | 87 359 | 87 359 | -55 496 |
-| Prêts et avances pour le logement des agents de l'État |  | 250 000 | 250 000 |  |
-| + |  | 87 359 | 87 359 |  |
-| Section : Prêts pour le développement économique et social | 25 000 000 | 200 000 000 | 200 000 000 | -175 000 000 |
-| + | 36 325 257 | 92 536 000 | 67 536 000 | -31 210 743 |
-| Prêts pour le développement économique et social |  | 100 000 000 | 100 000 000 |  |
-| + |  | 92 536 000 | 67 536 000 |  |
-| Prêts à Bpifrance pour le développement du crédit-export vers l'Iran |  | 100 000 000 | 100 000 000 |  |
-| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 0 | 1 700 000 000 |  | 0 |
-| + |  | 1 700 000 000 | 0 | 0 |
-| Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport |  | 1 700 000 000 |  |  |
-| Paris-Charles de Gaulle |  | 1 700 000 000 | 0 |  |
-| Total | 25 080 000 | 1 900 250 000 | 200 250 000 | -175 170 000 |
-| + | 36 357 120 | 1 792 623 359 | 67 623 359 | -31 266 239 |
-| Solde cumulé du compte depuis sa création |  |  |  | -2 546 412 128 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 80 000 | 250 000 | 250 000 | -170 000 |
+| + | Exécution | 31 863 | 87 359 | 87 359 | -55 496 |
+| Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 250 000 | 250 000 |  |
+| + | Exécution |  | 87 359 | 87 359 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 25 000 000 | 200 000 000 | 200 000 000 | -175 000 000 |
+| + | Exécution | 36 325 257 | 92 536 000 | 67 536 000 | -31 210 743 |
+| Prêts pour le développement économique et social | Prévision LFI |  | 100 000 000 | 100 000 000 |  |
+| + | Exécution |  | 92 536 000 | 67 536 000 |  |
+| Prêts à Bpifrance pour le développement du crédit-export vers l'Iran |  |  | 100 000 000 | 100 000 000 |  |
+| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI | 0 | 1 700 000 000 |  | 0 |
+| + | Exécution |  | 1 700 000 000 | 0 | 0 |
+| Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport |  |  | 1 700 000 000 |  |  |
+| Paris-Charles de Gaulle |  |  | 1 700 000 000 | 0 |  |
+| Total | Prévision LFI | 25 080 000 | 1 900 250 000 | 200 250 000 | -175 170 000 |
+| + | Exécution | 36 357 120 | 1 792 623 359 | 67 623 359 | -31 266 239 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -2 546 412 128 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

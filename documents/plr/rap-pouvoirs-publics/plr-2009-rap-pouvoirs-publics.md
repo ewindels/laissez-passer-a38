@@ -84,24 +84,24 @@ Récapitulation des crédits 8
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION
 
-<!-- tableau id=p008-t244 pages=8 -->
-| Numéro et intitulé de la dotation Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2008 | Autorisations d’engagement › 2009 | Crédits de paiement › 2008 | Crédits de paiement › 2009 |
-| --- | --- | --- | --- | --- |
-| 501 Présidence de la République | 100 792 140 | 112 335 666 | 100 792 140 | 112 335 666 |
-| + | 109 992 140 | 112 335 666 | 109 992 140 | 112 335 666 |
-| 511 Assemblée nationale | 533 910 000 | 533 910 000 | 533 910 000 | 533 910 000 |
-| + | 533 910 000 | 533 910 000 | 533 910 000 | 533 910 000 |
-| 521 Sénat | 327 694 000 | 327 694 000 | 327 694 000 | 327 694 000 |
-| + | 327 694 000 | 327 694 000 | 327 694 000 | 322 282 151 |
-| 541 La chaîne parlementaire | 28 595 000 | 30 735 000 | 28 595 000 | 30 735 000 |
-| + | 28 595 000 | 30 735 000 | 28 595 000 | 30 735 000 |
-| 542 Indemnités des représentants français au Parlement européen | 8 034 650 | 4 745 974 | 8 034 650 | 4 745 974 |
-| + | 8 034 650 | 4 745 974 | 8 034 650 | 4 745 974 |
-| 531 Conseil constitutionnel | 7 752 473 | 12 460 000 | 7 752 473 | 12 460 000 |
-| + | 7 752 473 | 12 460 000 | 7 752 473 | 12 460 000 |
-| 532 Haute Cour (libellé modifié) | 0 | 0 | 0 | 0 |
-| 533 Cour de justice de la République | 874 443 | 845 080 | 874 443 | 845 080 |
-| + | 784 443 | 770 080 | 708 529 | 731 583 |
+<!-- tableau id=p008-t244 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé de la dotation |  | Autorisations d’engagement › 2008 | Autorisations d’engagement › 2009 | Crédits de paiement › 2008 | Crédits de paiement › 2009 |
+| --- | --- | --- | --- | --- | --- |
+| 501 Présidence de la République | Prévision LFI y.c. FDC et ADP | 100 792 140 | 112 335 666 | 100 792 140 | 112 335 666 |
+| + | Consommation | 109 992 140 | 112 335 666 | 109 992 140 | 112 335 666 |
+| 511 Assemblée nationale | Prévision LFI y.c. FDC et ADP | 533 910 000 | 533 910 000 | 533 910 000 | 533 910 000 |
+| + | Consommation | 533 910 000 | 533 910 000 | 533 910 000 | 533 910 000 |
+| 521 Sénat | Prévision LFI y.c. FDC et ADP | 327 694 000 | 327 694 000 | 327 694 000 | 327 694 000 |
+| + | Consommation | 327 694 000 | 327 694 000 | 327 694 000 | 322 282 151 |
+| 541 La chaîne parlementaire | Prévision LFI y.c. FDC et ADP | 28 595 000 | 30 735 000 | 28 595 000 | 30 735 000 |
+| + | Consommation | 28 595 000 | 30 735 000 | 28 595 000 | 30 735 000 |
+| 542 Indemnités des représentants français au Parlement européen | Prévision LFI y.c. FDC et ADP | 8 034 650 | 4 745 974 | 8 034 650 | 4 745 974 |
+| + | Consommation | 8 034 650 | 4 745 974 | 8 034 650 | 4 745 974 |
+| 531 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 7 752 473 | 12 460 000 | 7 752 473 | 12 460 000 |
+| + | Consommation | 7 752 473 | 12 460 000 | 7 752 473 | 12 460 000 |
+| 532 Haute Cour (libellé modifié) |  | 0 | 0 | 0 | 0 |
+| 533 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 874 443 | 845 080 | 874 443 | 845 080 |
+| + | Consommation | 784 443 | 770 080 | 708 529 | 731 583 |
 <!-- /tableau -->
 
 La consommation de crédits de la dotation du Sénat n'est pas égale en 2009 à la prévision du fait du reversement au cours de cet exercice de 5 411 849 € au titre de l'exercice précédent.

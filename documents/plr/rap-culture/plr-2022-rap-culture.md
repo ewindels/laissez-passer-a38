@@ -378,47 +378,47 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 175 – Patrimoines | 1 011 892 665 | 1 034 666 547 | 1 019 581 538 | 1 022 229 648 |
-| + | 1 391 538 595 | 1 122 119 194 | 1 395 280 170 | 1 096 811 700 |
-| 01 – Monuments Historiques et patrimoine monumental | 426 885 662 | 449 352 401 | 435 571 998 | 432 741 738 |
-| + | 671 424 991 | 485 417 619 | 687 231 646 | 479 387 282 |
-| 02 – Architecture et sites patrimoniaux | 32 576 588 | 35 105 088 | 32 676 588 | 35 105 088 |
-| + | 30 010 781 | 34 187 854 | 30 729 938 | 33 139 956 |
-| 03 – Patrimoine des musées de France | 359 508 095 | 368 727 936 | 363 610 632 | 364 484 220 |
-| + | 496 522 906 | 391 995 017 | 495 920 682 | 383 876 576 |
-| 04 – Patrimoine archivistique | 40 174 248 | 26 024 248 | 34 974 248 | 34 574 248 |
-| + | 37 551 236 | 42 386 213 | 24 504 443 | 32 668 029 |
-| 08 – Acquisition et enrichissement des collections publiques | 9 775 311 | 9 775 311 | 9 775 311 | 9 775 311 |
-| + | 9 495 427 | 9 535 308 | 9 528 616 | 9 338 516 |
-| 09 – Patrimoine archéologique | 142 972 761 | 145 681 563 | 142 972 761 | 145 549 043 |
-| + | 146 533 254 | 158 597 183 | 147 364 846 | 158 401 342 |
-| 131 – Création | 884 686 888 | 922 132 976 | 860 887 775 | 915 233 863 |
-| + | 1 081 831 797 | 962 158 999 | 1 044 459 497 | 960 283 304 |
-| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | 749 940 791 | 782 351 849 | 725 690 787 | 758 101 846 |
-| + | 895 010 512 | 783 475 047 | 852 846 333 | 767 852 332 |
-| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | 89 726 937 | 89 761 967 | 90 177 828 | 107 112 857 |
-| + | 101 017 855 | 77 879 662 | 105 852 813 | 91 583 602 |
-| 06 – Soutien à l'emploi et structurations des professions | 45 019 160 | 50 019 160 | 45 019 160 | 50 019 160 |
-| + | 85 803 430 | 100 804 290 | 85 760 350 | 100 847 370 |
-| 361 – Transmission des savoirs et démocratisation de la culture | 584 266 863 | 759 077 824 | 579 377 061 | 750 620 542 |
-| + | 645 927 174 | 760 180 732 | 651 952 264 | 769 748 130 |
-| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | 247 353 693 | 260 329 428 | 242 985 090 | 264 260 825 |
-| + | 244 013 131 | 252 455 253 | 249 075 327 | 270 654 320 |
-| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | 220 180 506 | 381 174 454 | 220 353 805 | 369 347 753 |
-| + | 263 098 327 | 395 079 289 | 263 915 254 | 386 300 351 |
-| 03 – Langue française et langues de France | 3 224 338 | 4 224 338 | 3 224 338 | 4 224 338 |
-| + | 4 284 506 | 4 094 283 | 4 208 138 | 4 095 803 |
-| 04 – Recherche culturelle et culture scientifique et technique | 113 508 326 | 113 349 604 | 112 813 828 | 112 787 626 |
-| + | 134 531 210 | 108 551 907 | 134 753 545 | 108 697 656 |
-| 224 – Soutien aux politiques du ministère de la culture | 755 627 291 | 777 340 443 | 751 873 112 | 776 413 994 |
-| + | 746 236 951 | 786 375 205 | 743 329 701 | 784 178 894 |
-| 06 – Action culturelle internationale | 7 385 969 | 7 385 969 | 7 385 969 | 7 385 969 |
-| + | 6 864 994 | 7 365 284 | 6 856 282 | 7 262 888 |
-| 07 – Fonctions de soutien du ministère | 748 241 322 | 769 954 474 | 744 487 143 | 769 028 025 |
-| + | 739 371 957 | 779 009 921 | 736 473 419 | 776 916 005 |
+<!-- tableau id=p015-t250 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 175 – Patrimoines | Prévision LFI y.c. FdC et AdP | 1 011 892 665 | 1 034 666 547 | 1 019 581 538 | 1 022 229 648 |
+| + | Consommation | 1 391 538 595 | 1 122 119 194 | 1 395 280 170 | 1 096 811 700 |
+| 01 – Monuments Historiques et patrimoine monumental | Prévision LFI y.c. FdC et AdP | 426 885 662 | 449 352 401 | 435 571 998 | 432 741 738 |
+| + | Consommation | 671 424 991 | 485 417 619 | 687 231 646 | 479 387 282 |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI y.c. FdC et AdP | 32 576 588 | 35 105 088 | 32 676 588 | 35 105 088 |
+| + | Consommation | 30 010 781 | 34 187 854 | 30 729 938 | 33 139 956 |
+| 03 – Patrimoine des musées de France | Prévision LFI y.c. FdC et AdP | 359 508 095 | 368 727 936 | 363 610 632 | 364 484 220 |
+| + | Consommation | 496 522 906 | 391 995 017 | 495 920 682 | 383 876 576 |
+| 04 – Patrimoine archivistique | Prévision LFI y.c. FdC et AdP | 40 174 248 | 26 024 248 | 34 974 248 | 34 574 248 |
+| + | Consommation | 37 551 236 | 42 386 213 | 24 504 443 | 32 668 029 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI y.c. FdC et AdP | 9 775 311 | 9 775 311 | 9 775 311 | 9 775 311 |
+| + | Consommation | 9 495 427 | 9 535 308 | 9 528 616 | 9 338 516 |
+| 09 – Patrimoine archéologique | Prévision LFI y.c. FdC et AdP | 142 972 761 | 145 681 563 | 142 972 761 | 145 549 043 |
+| + | Consommation | 146 533 254 | 158 597 183 | 147 364 846 | 158 401 342 |
+| 131 – Création | Prévision LFI y.c. FdC et AdP | 884 686 888 | 922 132 976 | 860 887 775 | 915 233 863 |
+| + | Consommation | 1 081 831 797 | 962 158 999 | 1 044 459 497 | 960 283 304 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI y.c. FdC et AdP | 749 940 791 | 782 351 849 | 725 690 787 | 758 101 846 |
+| + | Consommation | 895 010 512 | 783 475 047 | 852 846 333 | 767 852 332 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | Prévision LFI y.c. FdC et AdP | 89 726 937 | 89 761 967 | 90 177 828 | 107 112 857 |
+| + | Consommation | 101 017 855 | 77 879 662 | 105 852 813 | 91 583 602 |
+| 06 – Soutien à l'emploi et structurations des professions | Prévision LFI y.c. FdC et AdP | 45 019 160 | 50 019 160 | 45 019 160 | 50 019 160 |
+| + | Consommation | 85 803 430 | 100 804 290 | 85 760 350 | 100 847 370 |
+| 361 – Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FdC et AdP | 584 266 863 | 759 077 824 | 579 377 061 | 750 620 542 |
+| + | Consommation | 645 927 174 | 760 180 732 | 651 952 264 | 769 748 130 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI y.c. FdC et AdP | 247 353 693 | 260 329 428 | 242 985 090 | 264 260 825 |
+| + | Consommation | 244 013 131 | 252 455 253 | 249 075 327 | 270 654 320 |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI y.c. FdC et AdP | 220 180 506 | 381 174 454 | 220 353 805 | 369 347 753 |
+| + | Consommation | 263 098 327 | 395 079 289 | 263 915 254 | 386 300 351 |
+| 03 – Langue française et langues de France | Prévision LFI y.c. FdC et AdP | 3 224 338 | 4 224 338 | 3 224 338 | 4 224 338 |
+| + | Consommation | 4 284 506 | 4 094 283 | 4 208 138 | 4 095 803 |
+| 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI y.c. FdC et AdP | 113 508 326 | 113 349 604 | 112 813 828 | 112 787 626 |
+| + | Consommation | 134 531 210 | 108 551 907 | 134 753 545 | 108 697 656 |
+| 224 – Soutien aux politiques du ministère de la culture | Prévision LFI y.c. FdC et AdP | 755 627 291 | 777 340 443 | 751 873 112 | 776 413 994 |
+| + | Consommation | 746 236 951 | 786 375 205 | 743 329 701 | 784 178 894 |
+| 06 – Action culturelle internationale | Prévision LFI y.c. FdC et AdP | 7 385 969 | 7 385 969 | 7 385 969 | 7 385 969 |
+| + | Consommation | 6 864 994 | 7 365 284 | 6 856 282 | 7 262 888 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI y.c. FdC et AdP | 748 241 322 | 769 954 474 | 744 487 143 | 769 028 025 |
+| + | Consommation | 739 371 957 | 779 009 921 | 736 473 419 | 776 916 005 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -426,71 +426,71 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t250 pages=16-17 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 175 – Patrimoines | 1 011 892 665 | 1 034 666 547 | 1 019 581 538 | 1 022 229 648 |
-| + | 1 391 538 595 | 1 122 119 194 | 1 395 280 170 | 1 096 811 700 |
-| › Titre 1. Dotations des pouvoirs publics | 0 | 0 | 0 | 0 |
-| + | 0 | 355 521 | 0 | 355 521 |
-| › Titre 3. Dépenses de fonctionnement | 512 605 314 | 519 904 443 | 515 457 074 | 522 623 683 |
-| + | 730 557 648 | 584 741 312 | 721 979 169 | 578 335 691 |
-| › Titre 5. Dépenses d’investissement | 135 889 944 | 121 839 945 | 118 166 833 | 112 369 833 |
-| + | 89 869 765 | 106 341 895 | 102 931 331 | 92 208 027 |
-| › Titre 6. Dépenses d’intervention | 293 065 468 | 296 843 968 | 291 925 692 | 295 704 193 |
-| + | 285 919 688 | 279 101 802 | 260 543 187 | 263 751 006 |
-| › Titre 7. Dépenses d’opérations financières | 70 331 939 | 96 078 191 | 94 031 939 | 91 531 939 |
-| + | 285 191 493 | 151 578 663 | 309 826 484 | 162 161 455 |
-| 131 – Création | 884 686 888 | 922 132 976 | 860 887 775 | 915 233 863 |
-| + | 1 081 831 797 | 962 158 999 | 1 044 459 497 | 960 283 304 |
-| › Titre 3. Dépenses de fonctionnement | 273 830 701 | 282 669 169 | 273 081 591 | 281 920 059 |
-| + | 324 337 117 | 278 205 718 | 323 898 422 | 286 032 945 |
-| › Titre 5. Dépenses d’investissement | 53 107 000 | 53 316 839 | 33 957 000 | 51 066 839 |
-| + | 13 551 870 | 28 132 495 | 18 423 789 | 5 541 149 |
-| › Titre 6. Dépenses d’intervention | 540 623 187 | 568 293 187 | 536 723 184 | 564 393 184 |
-| + | 659 128 406 | 627 141 554 | 660 827 965 | 625 729 978 |
-| › Titre 7. Dépenses d’opérations financières | 17 126 000 | 17 853 781 | 17 126 000 | 17 853 781 |
-| + | 84 814 405 | 28 679 232 | 41 309 320 | 42 979 232 |
-| 361 – Transmission des savoirs et démocratisation de la culture | 584 266 863 | 759 077 824 | 579 377 061 | 750 620 542 |
-| + | 645 927 174 | 760 180 732 | 651 952 264 | 769 748 130 |
-| › Titre 3. Dépenses de fonctionnement | 250 924 960 | 250 221 739 | 250 230 462 | 249 659 761 |
-| + | 250 893 890 | 254 435 231 | 249 783 750 | 254 884 652 |
-| › Titre 5. Dépenses d’investissement | 8 100 294 | 23 048 309 | 5 484 151 | 16 732 166 |
-| + | 4 007 357 | 1 773 297 | 7 894 656 | 17 505 099 |
-| › Titre 6. Dépenses d’intervention | 314 196 838 | 474 690 786 | 312 617 677 | 473 111 625 |
-| + | 331 642 684 | 484 644 856 | 355 254 617 | 475 548 815 |
-| › Titre 7. Dépenses d’opérations financières | 11 044 771 | 11 116 990 | 11 044 771 | 11 116 990 |
-| + | 59 383 242 | 19 327 349 | 39 019 242 | 21 809 564 |
-| 224 – Soutien aux politiques du ministère de la culture | 755 627 291 | 777 340 443 | 751 873 112 | 776 413 994 |
-| + | 746 236 951 | 786 375 205 | 743 329 701 | 784 178 894 |
-| Titre 2. Dépenses de personnel | 665 213 470 | 683 272 805 | 665 213 470 | 683 272 805 |
-| + | 659 817 548 | 691 887 744 | 659 817 548 | 691 887 744 |
-| Autres dépenses : | 90 413 821 | 94 067 638 | 86 659 642 | 93 141 189 |
-| + | 86 419 403 | 94 487 461 | 83 512 153 | 92 291 150 |
-| Titre 3. Dépenses de fonctionnement | 72 422 009 | 76 075 826 | 68 667 830 | 75 149 377 |
-| + | 74 948 706 | 80 190 295 | 70 905 551 | 78 032 429 |
-| Titre 5. Dépenses d’investissement | 10 605 843 | 10 605 843 | 10 605 843 | 10 605 843 |
-| + | 801 992 | 2 963 195 | 2 015 178 | 2 961 038 |
-| Titre 6. Dépenses d’intervention | 7 385 969 | 7 385 969 | 7 385 969 | 7 385 969 |
-| + | 7 650 705 | 10 436 821 | 7 573 424 | 10 400 533 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 3 018 000 | 897 150 | 3 018 000 | 897 150 |
-| Total | 3 236 473 707 | 3 493 217 790 | 3 211 719 486 | 3 464 498 047 |
-| + | 3 865 534 517 | 3 630 834 130 | 3 835 021 632 | 3 611 022 027 |
-| Titre 2. Dépenses de personnel | 665 213 470 | 683 272 805 | 665 213 470 | 683 272 805 |
-| + | 659 817 548 | 691 887 744 | 659 817 548 | 691 887 744 |
-| Autres dépenses : | 2 571 260 237 | 2 809 944 985 | 2 546 506 016 | 2 781 225 242 |
-| + | 3 205 716 969 | 2 938 946 387 | 3 175 204 084 | 2 919 134 284 |
-| › Titre 1. Dotations des pouvoirs publics | 0 | 0 | 0 | 0 |
-| + | 0 | 355 521 | 0 | 355 521 |
-| › Titre 3. Dépenses de fonctionnement | 1 109 782 984 | 1 128 871 177 | 1 107 436 957 | 1 129 352 880 |
-| + | 1 380 737 362 | 1 197 572 557 | 1 366 566 892 | 1 197 285 717 |
-| › Titre 5. Dépenses d’investissement | 207 703 081 | 208 810 936 | 168 213 827 | 190 774 681 |
-| + | 108 230 984 | 139 210 882 | 131 264 953 | 118 215 313 |
-| › Titre 6. Dépenses d’intervention | 1 155 271 462 | 1 347 213 910 | 1 148 652 522 | 1 340 594 971 |
-| + | 1 284 341 483 | 1 401 325 033 | 1 284 199 193 | 1 375 430 332 |
-| › Titre 7. Dépenses d’opérations financières | 98 502 710 | 125 048 962 | 122 202 710 | 120 502 710 |
-| + | 432 407 140 | 200 482 394 | 393 173 046 | 227 847 401 |
+<!-- tableau id=p016-t250 pages=16-17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 175 – Patrimoines | Prévision LFI y.c. FdC et AdP | 1 011 892 665 | 1 034 666 547 | 1 019 581 538 | 1 022 229 648 |
+| + | Consommation | 1 391 538 595 | 1 122 119 194 | 1 395 280 170 | 1 096 811 700 |
+| › Titre 1. Dotations des pouvoirs publics | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 355 521 | 0 | 355 521 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 512 605 314 | 519 904 443 | 515 457 074 | 522 623 683 |
+| + | Consommation | 730 557 648 | 584 741 312 | 721 979 169 | 578 335 691 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 135 889 944 | 121 839 945 | 118 166 833 | 112 369 833 |
+| + | Consommation | 89 869 765 | 106 341 895 | 102 931 331 | 92 208 027 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 293 065 468 | 296 843 968 | 291 925 692 | 295 704 193 |
+| + | Consommation | 285 919 688 | 279 101 802 | 260 543 187 | 263 751 006 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 70 331 939 | 96 078 191 | 94 031 939 | 91 531 939 |
+| + | Consommation | 285 191 493 | 151 578 663 | 309 826 484 | 162 161 455 |
+| 131 – Création | Prévision LFI y.c. FdC et AdP | 884 686 888 | 922 132 976 | 860 887 775 | 915 233 863 |
+| + | Consommation | 1 081 831 797 | 962 158 999 | 1 044 459 497 | 960 283 304 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 273 830 701 | 282 669 169 | 273 081 591 | 281 920 059 |
+| + | Consommation | 324 337 117 | 278 205 718 | 323 898 422 | 286 032 945 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 53 107 000 | 53 316 839 | 33 957 000 | 51 066 839 |
+| + | Consommation | 13 551 870 | 28 132 495 | 18 423 789 | 5 541 149 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 540 623 187 | 568 293 187 | 536 723 184 | 564 393 184 |
+| + | Consommation | 659 128 406 | 627 141 554 | 660 827 965 | 625 729 978 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 17 126 000 | 17 853 781 | 17 126 000 | 17 853 781 |
+| + | Consommation | 84 814 405 | 28 679 232 | 41 309 320 | 42 979 232 |
+| 361 – Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FdC et AdP | 584 266 863 | 759 077 824 | 579 377 061 | 750 620 542 |
+| + | Consommation | 645 927 174 | 760 180 732 | 651 952 264 | 769 748 130 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 250 924 960 | 250 221 739 | 250 230 462 | 249 659 761 |
+| + | Consommation | 250 893 890 | 254 435 231 | 249 783 750 | 254 884 652 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 8 100 294 | 23 048 309 | 5 484 151 | 16 732 166 |
+| + | Consommation | 4 007 357 | 1 773 297 | 7 894 656 | 17 505 099 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 314 196 838 | 474 690 786 | 312 617 677 | 473 111 625 |
+| + | Consommation | 331 642 684 | 484 644 856 | 355 254 617 | 475 548 815 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 11 044 771 | 11 116 990 | 11 044 771 | 11 116 990 |
+| + | Consommation | 59 383 242 | 19 327 349 | 39 019 242 | 21 809 564 |
+| 224 – Soutien aux politiques du ministère de la culture | Prévision LFI y.c. FdC et AdP | 755 627 291 | 777 340 443 | 751 873 112 | 776 413 994 |
+| + | Consommation | 746 236 951 | 786 375 205 | 743 329 701 | 784 178 894 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 665 213 470 | 683 272 805 | 665 213 470 | 683 272 805 |
+| + | Consommation | 659 817 548 | 691 887 744 | 659 817 548 | 691 887 744 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 90 413 821 | 94 067 638 | 86 659 642 | 93 141 189 |
+| + | Consommation | 86 419 403 | 94 487 461 | 83 512 153 | 92 291 150 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 72 422 009 | 76 075 826 | 68 667 830 | 75 149 377 |
+| + | Consommation | 74 948 706 | 80 190 295 | 70 905 551 | 78 032 429 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 10 605 843 | 10 605 843 | 10 605 843 | 10 605 843 |
+| + | Consommation | 801 992 | 2 963 195 | 2 015 178 | 2 961 038 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 7 385 969 | 7 385 969 | 7 385 969 | 7 385 969 |
+| + | Consommation | 7 650 705 | 10 436 821 | 7 573 424 | 10 400 533 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 018 000 | 897 150 | 3 018 000 | 897 150 |
+| Total | Prévision LFI y.c. FdC et AdP | 3 236 473 707 | 3 493 217 790 | 3 211 719 486 | 3 464 498 047 |
+| + | Consommation | 3 865 534 517 | 3 630 834 130 | 3 835 021 632 | 3 611 022 027 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 665 213 470 | 683 272 805 | 665 213 470 | 683 272 805 |
+| + | Consommation | 659 817 548 | 691 887 744 | 659 817 548 | 691 887 744 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 2 571 260 237 | 2 809 944 985 | 2 546 506 016 | 2 781 225 242 |
+| + | Consommation | 3 205 716 969 | 2 938 946 387 | 3 175 204 084 | 2 919 134 284 |
+| › Titre 1. Dotations des pouvoirs publics | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 355 521 | 0 | 355 521 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 109 782 984 | 1 128 871 177 | 1 107 436 957 | 1 129 352 880 |
+| + | Consommation | 1 380 737 362 | 1 197 572 557 | 1 366 566 892 | 1 197 285 717 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 207 703 081 | 208 810 936 | 168 213 827 | 190 774 681 |
+| + | Consommation | 108 230 984 | 139 210 882 | 131 264 953 | 118 215 313 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 155 271 462 | 1 347 213 910 | 1 148 652 522 | 1 340 594 971 |
+| + | Consommation | 1 284 341 483 | 1 401 325 033 | 1 284 199 193 | 1 375 430 332 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 98 502 710 | 125 048 962 | 122 202 710 | 120 502 710 |
+| + | Consommation | 432 407 140 | 200 482 394 | 393 173 046 | 227 847 401 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -984,54 +984,54 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t263 pages=31 -->
+<!-- tableau id=p031-t263 pages=31 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 1 Dotations des pouvoirs publics | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Monuments Historiques et patrimoine monumental |  | 103 227 629 | 105 901 074 | 175 448 303 | 64 775 395 | 449 352 401 | 449 352 401 |
-| + | 355 521 | 120 760 513 | 73 028 081 | 168 867 508 | 122 405 996 | 485 417 619 |  |
-| 02 – Architecture et sites patrimoniaux |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
-| + |  | 22 164 772 |  | 11 265 971 | 757 111 | 34 187 854 |  |
-| 03 – Patrimoine des musées de |  | 298 124 990 | 9 259 249 | 35 579 959 | 25 763 738 | 368 727 936 | 368 727 936 |
-| France |  | 324 840 048 | 9 365 438 | 34 748 682 | 23 040 849 | 391 995 017 |  |
-| 04 – Patrimoine archivistique |  | 13 411 024 | 4 133 174 | 8 480 050 |  | 26 024 248 | 26 024 248 |
-| + |  | 16 020 782 | 16 746 647 | 9 618 784 |  | 42 386 213 |  |
-| 08 – Acquisition et enrichissement des collections publiques |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
-| + |  | 76 633 | 2 931 637 | 2 624 331 | 3 902 707 | 9 535 308 |  |
-| 09 – Patrimoine archéologique |  | 87 373 025 |  | 56 708 538 | 1 600 000 | 145 681 563 | 145 681 563 |
-| + |  | 100 878 564 | 4 270 093 | 51 976 526 | 1 472 000 | 158 597 183 |  |
-| Total des AE prévues en LFI | 0 | 519 904 443 | 121 839 945 | 296 843 968 | 96 078 191 | 1 034 666 547 | 1 034 666 547 |
-| Ouvertures / annulations +92 516 826 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+92 516 826 |  |
-| Ouvertures / annulations +107 694 174 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+107 694 174 |  |
-| Total des AE ouvertes 1 234 877 547 (hors titre 2) |  |  |  |  |  | 1 234 877 547 |  |
-| Total des AE consommées | 355 521 | 584 741 312 | 106 341 895 | 279 101 802 | 151 578 663 | 1 122 119 194 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Monuments Historiques et patrimoine monumental | Prévision LFI 2022 |  | 103 227 629 | 105 901 074 | 175 448 303 | 64 775 395 | 449 352 401 | 449 352 401 |
+| + | Consommation 2022 | 355 521 | 120 760 513 | 73 028 081 | 168 867 508 | 122 405 996 | 485 417 619 |  |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI 2022 |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
+| + | Consommation 2022 |  | 22 164 772 |  | 11 265 971 | 757 111 | 34 187 854 |  |
+| 03 – Patrimoine des musées de |  |  | 298 124 990 | 9 259 249 | 35 579 959 | 25 763 738 | 368 727 936 | 368 727 936 |
+| France |  |  | 324 840 048 | 9 365 438 | 34 748 682 | 23 040 849 | 391 995 017 |  |
+| 04 – Patrimoine archivistique | Prévision LFI 2022 |  | 13 411 024 | 4 133 174 | 8 480 050 |  | 26 024 248 | 26 024 248 |
+| + | Consommation 2022 |  | 16 020 782 | 16 746 647 | 9 618 784 |  | 42 386 213 |  |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2022 |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
+| + | Consommation 2022 |  | 76 633 | 2 931 637 | 2 624 331 | 3 902 707 | 9 535 308 |  |
+| 09 – Patrimoine archéologique | Prévision LFI 2022 |  | 87 373 025 |  | 56 708 538 | 1 600 000 | 145 681 563 | 145 681 563 |
+| + | Consommation 2022 |  | 100 878 564 | 4 270 093 | 51 976 526 | 1 472 000 | 158 597 183 |  |
+| Total des AE prévues en LFI |  | 0 | 519 904 443 | 121 839 945 | 296 843 968 | 96 078 191 | 1 034 666 547 | 1 034 666 547 |
+| Ouvertures / annulations +92 516 826 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+92 516 826 |  |
+| Ouvertures / annulations +107 694 174 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+107 694 174 |  |
+| Total des AE ouvertes 1 234 877 547 (hors titre 2) |  |  |  |  |  |  | 1 234 877 547 |  |
+| Total des AE consommées |  | 355 521 | 584 741 312 | 106 341 895 | 279 101 802 | 151 578 663 | 1 122 119 194 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t574 pages=31-32 -->
+<!-- tableau id=p031-t574 pages=31-32 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 1 Dotations des pouvoirs publics | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Monuments Historiques et patrimoine monumental |  | 103 179 389 | 87 678 426 | 174 308 528 | 67 575 395 | 432 741 738 | 432 741 738 |
-| + | 355 521 | 120 638 670 | 68 144 852 | 160 038 215 | 130 210 024 | 479 387 282 |  |
-| 02 – Architecture et sites patrimoniaux |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
-| + |  | 21 074 029 |  | 11 308 816 | 757 111 | 33 139 956 |  |
-| 03 – Patrimoine des musées de |  | 301 024 990 | 9 461 785 | 35 579 959 | 18 417 486 | 364 484 220 | 364 484 220 |
-| France |  | 320 344 071 | 7 807 188 | 29 905 704 | 25 819 613 | 383 876 576 |  |
-| 04 – Patrimoine archivistique |  | 13 411 024 | 12 683 174 | 8 480 050 |  | 34 574 248 | 34 574 248 |
-| + |  | 14 752 474 | 10 067 578 | 7 847 977 |  | 32 668 029 |  |
-| 08 – Acquisition et enrichissement des collections publiques |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
-| + |  | 73 673 | 2 737 804 | 2 624 331 | 3 902 707 | 9 338 516 |  |
-| 09 – Patrimoine archéologique |  | 87 240 505 |  | 56 708 538 | 1 600 000 | 145 549 043 | 145 549 043 |
-| + |  | 101 452 774 | 3 450 605 | 52 025 963 | 1 472 000 | 158 401 342 |  |
-| Total des CP prévus en LFI | 0 | 522 623 683 | 112 369 833 | 295 704 193 | 91 531 939 | 1 022 229 648 | 1 022 229 648 |
-| Ouvertures / annulations +96 369 020 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+96 369 020 |  |
-| Ouvertures / annulations +51 979 103 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+51 979 103 |  |
-| Total des CP ouverts 1 170 577 771 (hors titre 2) |  |  |  |  |  | 1 170 577 771 |  |
-| Total des CP consommés | 355 521 | 578 335 691 | 92 208 027 | 263 751 006 | 162 161 455 | 1 096 811 700 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Monuments Historiques et patrimoine monumental | Prévision LFI 2022 |  | 103 179 389 | 87 678 426 | 174 308 528 | 67 575 395 | 432 741 738 | 432 741 738 |
+| + | Consommation 2022 | 355 521 | 120 638 670 | 68 144 852 | 160 038 215 | 130 210 024 | 479 387 282 |  |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI 2022 |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
+| + | Consommation 2022 |  | 21 074 029 |  | 11 308 816 | 757 111 | 33 139 956 |  |
+| 03 – Patrimoine des musées de |  |  | 301 024 990 | 9 461 785 | 35 579 959 | 18 417 486 | 364 484 220 | 364 484 220 |
+| France |  |  | 320 344 071 | 7 807 188 | 29 905 704 | 25 819 613 | 383 876 576 |  |
+| 04 – Patrimoine archivistique | Prévision LFI 2022 |  | 13 411 024 | 12 683 174 | 8 480 050 |  | 34 574 248 | 34 574 248 |
+| + | Consommation 2022 |  | 14 752 474 | 10 067 578 | 7 847 977 |  | 32 668 029 |  |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2022 |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
+| + | Consommation 2022 |  | 73 673 | 2 737 804 | 2 624 331 | 3 902 707 | 9 338 516 |  |
+| 09 – Patrimoine archéologique | Prévision LFI 2022 |  | 87 240 505 |  | 56 708 538 | 1 600 000 | 145 549 043 | 145 549 043 |
+| + | Consommation 2022 |  | 101 452 774 | 3 450 605 | 52 025 963 | 1 472 000 | 158 401 342 |  |
+| Total des CP prévus en LFI |  | 0 | 522 623 683 | 112 369 833 | 295 704 193 | 91 531 939 | 1 022 229 648 | 1 022 229 648 |
+| Ouvertures / annulations +96 369 020 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+96 369 020 |  |
+| Ouvertures / annulations +51 979 103 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+51 979 103 |  |
+| Total des CP ouverts 1 170 577 771 (hors titre 2) |  |  |  |  |  |  | 1 170 577 771 |  |
+| Total des CP consommés |  | 355 521 | 578 335 691 | 92 208 027 | 263 751 006 | 162 161 455 | 1 096 811 700 |  |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1041,48 +1041,48 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p032-t368 pages=32 -->
+<!-- tableau id=p032-t368 pages=32 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Monuments Historiques et patrimoine monumental | 99 910 890 | 101 901 074 | 174 548 303 | 47 375 395 | 423 735 662 | 426 885 662 |
-| + | 178 572 895 | 65 167 864 | 178 392 879 | 249 291 353 |  | 671 424 991 |
-| 02 – Architecture et sites patrimoniaux | 17 717 775 |  | 13 823 500 | 685 313 | 32 226 588 | 32 576 588 |
-| + | 19 624 775 |  | 9 328 895 | 1 057 111 |  | 30 010 781 |
-| 03 – Patrimoine des musées de France | 296 851 402 | 9 259 248 | 35 579 959 | 17 417 486 | 359 108 095 | 359 508 095 |
-| + | 428 438 853 | 6 485 995 | 32 522 974 | 29 075 084 |  | 496 522 906 |
-| 04 – Patrimoine archivistique | 13 411 024 | 17 433 174 | 8 480 050 |  | 39 324 248 | 40 174 248 |
-| + | 12 748 665 | 14 622 836 | 10 179 735 |  |  | 37 551 236 |
-| 08 – Acquisition et enrichissement des collections publiques | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
-| + | 108 734 | 2 253 959 | 2 836 789 | 4 295 945 |  | 9 495 427 |
-| 09 – Patrimoine archéologique | 84 664 223 |  | 56 708 538 | 1 600 000 | 142 972 761 | 142 972 761 |
-| + | 91 063 726 | 1 339 111 | 52 658 417 | 1 472 000 |  | 146 533 254 |
-| Total des AE prévues en LFI 512 605 314 131 139 944 293 065 468 70 331 939 |  |  |  |  | 1 007 142 665 | 1 011 892 665 |
-| Total des AE consommées 730 557 648 89 869 765 285 919 688 285 191 493 |  |  |  |  |  | 1 391 538 595 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Monuments Historiques et patrimoine monumental | Prévision LFI 2021 | 99 910 890 | 101 901 074 | 174 548 303 | 47 375 395 | 423 735 662 | 426 885 662 |
+| + | Consommation 2021 | 178 572 895 | 65 167 864 | 178 392 879 | 249 291 353 |  | 671 424 991 |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI 2021 | 17 717 775 |  | 13 823 500 | 685 313 | 32 226 588 | 32 576 588 |
+| + | Consommation 2021 | 19 624 775 |  | 9 328 895 | 1 057 111 |  | 30 010 781 |
+| 03 – Patrimoine des musées de France | Prévision LFI 2021 | 296 851 402 | 9 259 248 | 35 579 959 | 17 417 486 | 359 108 095 | 359 508 095 |
+| + | Consommation 2021 | 428 438 853 | 6 485 995 | 32 522 974 | 29 075 084 |  | 496 522 906 |
+| 04 – Patrimoine archivistique | Prévision LFI 2021 | 13 411 024 | 17 433 174 | 8 480 050 |  | 39 324 248 | 40 174 248 |
+| + | Consommation 2021 | 12 748 665 | 14 622 836 | 10 179 735 |  |  | 37 551 236 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2021 | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
+| + | Consommation 2021 | 108 734 | 2 253 959 | 2 836 789 | 4 295 945 |  | 9 495 427 |
+| 09 – Patrimoine archéologique | Prévision LFI 2021 | 84 664 223 |  | 56 708 538 | 1 600 000 | 142 972 761 | 142 972 761 |
+| + | Consommation 2021 | 91 063 726 | 1 339 111 | 52 658 417 | 1 472 000 |  | 146 533 254 |
+| Total des AE prévues en LFI 512 605 314 131 139 944 293 065 468 70 331 939 |  |  |  |  |  | 1 007 142 665 | 1 011 892 665 |
+| Total des AE consommées 730 557 648 89 869 765 285 919 688 285 191 493 |  |  |  |  |  |  | 1 391 538 595 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p032-t623 pages=32-33 -->
+<!-- tableau id=p032-t623 pages=32-33 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Monuments Historiques et patrimoine monumental | 99 862 650 | 86 675 426 | 173 408 527 | 70 075 395 | 430 021 998 | 435 571 998 |
-| + | 173 104 524 | 83 976 063 | 152 659 245 | 277 491 815 |  | 687 231 646 |
-| 02 – Architecture et sites patrimoniaux | 17 717 775 |  | 13 823 500 | 685 313 | 32 226 588 | 32 676 588 |
-| + | 20 593 293 |  | 9 079 534 | 1 057 111 |  | 30 729 938 |
-| 03 – Patrimoine des musées de France | 299 751 402 | 9 461 785 | 35 579 959 | 18 417 486 | 363 210 632 | 363 610 632 |
-| + | 423 841 579 | 11 907 204 | 34 662 286 | 25 509 613 |  | 495 920 682 |
-| 04 – Patrimoine archivistique | 13 411 024 | 12 233 174 | 8 480 050 |  | 34 124 248 | 34 974 248 |
-| + | 14 484 305 | 2 518 745 | 7 501 393 |  |  | 24 504 443 |
-| 08 – Acquisition et enrichissement des collections publiques | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
-| + | 112 168 | 2 251 127 | 2 869 376 | 4 295 945 |  | 9 528 616 |
-| 09 – Patrimoine archéologique | 84 664 223 |  | 56 708 538 | 1 600 000 | 142 972 761 | 142 972 761 |
-| + | 89 843 300 | 2 278 192 | 53 771 354 | 1 472 000 |  | 147 364 846 |
-| Total des CP prévus en LFI | 515 457 074 | 110 916 833 | 291 925 692 | 94 031 939 | 1 012 331 538 | 1 019 581 538 |
-| Total des CP consommés | 721 979 169 | 102 931 331 | 260 543 187 | 309 826 484 |  | 1 395 280 170 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Monuments Historiques et patrimoine monumental | Prévision LFI 2021 | 99 862 650 | 86 675 426 | 173 408 527 | 70 075 395 | 430 021 998 | 435 571 998 |
+| + | Consommation 2021 | 173 104 524 | 83 976 063 | 152 659 245 | 277 491 815 |  | 687 231 646 |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI 2021 | 17 717 775 |  | 13 823 500 | 685 313 | 32 226 588 | 32 676 588 |
+| + | Consommation 2021 | 20 593 293 |  | 9 079 534 | 1 057 111 |  | 30 729 938 |
+| 03 – Patrimoine des musées de France | Prévision LFI 2021 | 299 751 402 | 9 461 785 | 35 579 959 | 18 417 486 | 363 210 632 | 363 610 632 |
+| + | Consommation 2021 | 423 841 579 | 11 907 204 | 34 662 286 | 25 509 613 |  | 495 920 682 |
+| 04 – Patrimoine archivistique | Prévision LFI 2021 | 13 411 024 | 12 233 174 | 8 480 050 |  | 34 124 248 | 34 974 248 |
+| + | Consommation 2021 | 14 484 305 | 2 518 745 | 7 501 393 |  |  | 24 504 443 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2021 | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
+| + | Consommation 2021 | 112 168 | 2 251 127 | 2 869 376 | 4 295 945 |  | 9 528 616 |
+| 09 – Patrimoine archéologique | Prévision LFI 2021 | 84 664 223 |  | 56 708 538 | 1 600 000 | 142 972 761 | 142 972 761 |
+| + | Consommation 2021 | 89 843 300 | 2 278 192 | 53 771 354 | 1 472 000 |  | 147 364 846 |
+| Total des CP prévus en LFI |  | 515 457 074 | 110 916 833 | 291 925 692 | 94 031 939 | 1 012 331 538 | 1 019 581 538 |
+| Total des CP consommés |  | 721 979 169 | 102 931 331 | 260 543 187 | 309 826 484 |  | 1 395 280 170 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1339,28 +1339,28 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p039-t258 pages=39 -->
+<!-- tableau id=p039-t258 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Monuments Historiques et patrimoine monumental |  | 449 352 401 | 449 352 401 |  | 432 741 738 | 432 741 738 |
-| + |  | 485 417 619 | 485 417 619 |  | 479 387 282 | 479 387 282 |
-| 02 – Architecture et sites patrimoniaux |  | 35 105 088 | 35 105 088 |  | 35 105 088 | 35 105 088 |
-| + |  | 34 187 854 | 34 187 854 |  | 33 139 956 | 33 139 956 |
-| 03 – Patrimoine des musées de France |  | 368 727 936 | 368 727 936 |  | 364 484 220 | 364 484 220 |
-| + |  | 391 995 017 | 391 995 017 |  | 383 876 576 | 383 876 576 |
-| 04 – Patrimoine archivistique |  | 26 024 248 | 26 024 248 |  | 34 574 248 | 34 574 248 |
-| + |  | 42 386 213 | 42 386 213 |  | 32 668 029 | 32 668 029 |
-| 08 – Acquisition et enrichissement des collections publiques |  | 9 775 311 | 9 775 311 |  | 9 775 311 | 9 775 311 |
-| + |  | 9 535 308 | 9 535 308 |  | 9 338 516 | 9 338 516 |
-| 09 – Patrimoine archéologique |  | 145 681 563 | 145 681 563 |  | 145 549 043 | 145 549 043 |
-| + |  | 158 597 183 | 158 597 183 |  | 158 401 342 | 158 401 342 |
-| Total des crédits prévus en LFI * | 0 | 1 034 666 547 | 1 034 666 547 | 0 | 1 022 229 648 | 1 022 229 648 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+200 211 000 | \+200 211 000 |  | \+148 348 123 | \+148 348 123 |
-| Total des crédits ouverts | 0 | 1 234 877 547 | 1 234 877 547 | 0 | 1 170 577 771 | 1 170 577 771 |
-| Total des crédits consommés | 0 | 1 122 119 194 | 1 122 119 194 | 0 | 1 096 811 700 | 1 096 811 700 |
-| Crédits ouverts - crédits consommés |  | \+112 758 353 | \+112 758 353 |  | \+73 766 071 | \+73 766 071 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Monuments Historiques et patrimoine monumental | Prévision LFI |  | 449 352 401 | 449 352 401 |  | 432 741 738 | 432 741 738 |
+| + | Consommation |  | 485 417 619 | 485 417 619 |  | 479 387 282 | 479 387 282 |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI |  | 35 105 088 | 35 105 088 |  | 35 105 088 | 35 105 088 |
+| + | Consommation |  | 34 187 854 | 34 187 854 |  | 33 139 956 | 33 139 956 |
+| 03 – Patrimoine des musées de France | Prévision LFI |  | 368 727 936 | 368 727 936 |  | 364 484 220 | 364 484 220 |
+| + | Consommation |  | 391 995 017 | 391 995 017 |  | 383 876 576 | 383 876 576 |
+| 04 – Patrimoine archivistique | Prévision LFI |  | 26 024 248 | 26 024 248 |  | 34 574 248 | 34 574 248 |
+| + | Consommation |  | 42 386 213 | 42 386 213 |  | 32 668 029 | 32 668 029 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI |  | 9 775 311 | 9 775 311 |  | 9 775 311 | 9 775 311 |
+| + | Consommation |  | 9 535 308 | 9 535 308 |  | 9 338 516 | 9 338 516 |
+| 09 – Patrimoine archéologique | Prévision LFI |  | 145 681 563 | 145 681 563 |  | 145 549 043 | 145 549 043 |
+| + | Consommation |  | 158 597 183 | 158 597 183 |  | 158 401 342 | 158 401 342 |
+| Total des crédits prévus en LFI * |  | 0 | 1 034 666 547 | 1 034 666 547 | 0 | 1 022 229 648 | 1 022 229 648 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+200 211 000 | \+200 211 000 |  | \+148 348 123 | \+148 348 123 |
+| Total des crédits ouverts |  | 0 | 1 234 877 547 | 1 234 877 547 | 0 | 1 170 577 771 | 1 170 577 771 |
+| Total des crédits consommés |  | 0 | 1 122 119 194 | 1 122 119 194 | 0 | 1 096 811 700 | 1 096 811 700 |
+| Crédits ouverts - crédits consommés |  |  | \+112 758 353 | \+112 758 353 |  | \+73 766 071 | \+73 766 071 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2784,24 +2784,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p076-t568 pages=76 unite="(en milliers d'euros)" -->
+<!-- tableau id=p076-t568 pages=76 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collections | 2 349 | 530 | 582 | 0 | 0 | 121 | 155 | 3 000 | 3 086 |
-| + | 2 162 | 568 | 419 | 0 | 0 | 74 | 116 | 2 803 | 2 696 |
-| Enseignement, services communs et | 1 048 | 434 | 456 | 0 | 0 | 0 | 0 | 1 482 | 1 504 |
-| + | 1 053 | 463 | 495 | 0 | 0 | 0 | 0 | 1 516 | 1 548 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 3 778 | 5 122 | 5 148 | 0 | 0 | 425 | 734 | 9 325 | 9 660 |
-| + | 4 039 | 5 086 | 5 898 | 0 | 0 | 537 | 716 | 9 662 | 10 653 |
-| Programmation / production culturelle | 2 216 | 2 898 | 2 648 | 0 | 0 | 3 | 3 | 5 117 | 4 867 |
-| + | 2 242 | 2 785 | 2 401 | 0 | 0 | 0 | 0 | 5 027 | 4 643 |
-| Publics | 623 | 6 237 | 3 340 | 0 | 0 | 0 | 0 | 6 860 | 3 963 |
-| + | 623 | 4 918 | 3 533 | 0 | 0 | 0 | 1 | 5 541 | 4 156 |
-| Total | 10 015 | 15 220 | 12 173 | 0 | 0 | 549 | 892 | 25 785 | 23 080 |
-| + | 10 119 | 13 820 | 12 745 | 0 | 0 | 610 | 832 | 24 550 | 23 696 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Collections | Budget initial | 2 349 | 530 | 582 | 0 | 0 | 121 | 155 | 3 000 | 3 086 |
+| + | Compte financier * | 2 162 | 568 | 419 | 0 | 0 | 74 | 116 | 2 803 | 2 696 |
+| Enseignement, services communs et | Budget initial | 1 048 | 434 | 456 | 0 | 0 | 0 | 0 | 1 482 | 1 504 |
+| + | Compte financier * | 1 053 | 463 | 495 | 0 | 0 | 0 | 0 | 1 516 | 1 548 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 3 778 | 5 122 | 5 148 | 0 | 0 | 425 | 734 | 9 325 | 9 660 |
+| + | Compte financier * | 4 039 | 5 086 | 5 898 | 0 | 0 | 537 | 716 | 9 662 | 10 653 |
+| Programmation / production culturelle | Budget initial | 2 216 | 2 898 | 2 648 | 0 | 0 | 3 | 3 | 5 117 | 4 867 |
+| + | Compte financier * | 2 242 | 2 785 | 2 401 | 0 | 0 | 0 | 0 | 5 027 | 4 643 |
+| Publics | Budget initial | 623 | 6 237 | 3 340 | 0 | 0 | 0 | 0 | 6 860 | 3 963 |
+| + | Compte financier * | 623 | 4 918 | 3 533 | 0 | 0 | 0 | 1 | 5 541 | 4 156 |
+| Total | Budget initial | 10 015 | 15 220 | 12 173 | 0 | 0 | 549 | 892 | 25 785 | 23 080 |
+| + | Compte financier * | 10 119 | 13 820 | 12 745 | 0 | 0 | 610 | 832 | 24 550 | 23 696 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3124,22 +3124,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p084-t394 pages=84 unite="(en milliers d'euros)" -->
+<!-- tableau id=p084-t394 pages=84 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Connaissance du patrimoine et diffusion | 6 904 | 10 571 | 11 959 | 0 | 0 | 190 | 266 | 17 665 | 19 128 |
-| + | 5 758 | 9 974 | 8 852 | 0 | 0 | 168 | 152 | 15 900 | 14 762 |
-| culturelle |  |  |  |  |  |  |  |  |  |
-| Fonctions de soutien | 24 633 | 14 832 | 15 401 | 0 | 0 | 929 | 1 541 | 40 393 | 41 575 |
-| + | 26 385 | 14 364 | 13 187 | 0 | 0 | 1 454 | 1 410 | 42 204 | 40 983 |
-| Patrimoine | 9 249 | 22 630 | 22 310 | 0 | 0 | 49 237 | 128 163 | 81 115 | 159 722 |
-| + | 6 072 | 19 488 | 22 205 | 0 | 0 | 66 749 | 116 916 | 92 309 | 145 194 |
-| Publics | 45 155 | 12 794 | 12 876 | 0 | 0 | 6 396 | 3 896 | 64 346 | 61 927 |
-| + | 50 441 | 17 091 | 15 293 | 0 | 0 | 2 408 | 3 193 | 69 940 | 68 927 |
-| Total | 85 941 | 60 827 | 62 546 | 0 | 0 | 56 752 | 133 866 | 203 520 | 282 353 |
-| + | 88 656 | 60 917 | 59 538 | 0 | 0 | 70 779 | 121 672 | 220 352 | 269 866 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance du patrimoine et diffusion | Budget initial | 6 904 | 10 571 | 11 959 | 0 | 0 | 190 | 266 | 17 665 | 19 128 |
+| + | Compte financier * | 5 758 | 9 974 | 8 852 | 0 | 0 | 168 | 152 | 15 900 | 14 762 |
+| + culturelle |  |  |  |  |  |  |  |  |  |  |
+| Fonctions de soutien | Budget initial | 24 633 | 14 832 | 15 401 | 0 | 0 | 929 | 1 541 | 40 393 | 41 575 |
+| + | Compte financier * | 26 385 | 14 364 | 13 187 | 0 | 0 | 1 454 | 1 410 | 42 204 | 40 983 |
+| Patrimoine | Budget initial | 9 249 | 22 630 | 22 310 | 0 | 0 | 49 237 | 128 163 | 81 115 | 159 722 |
+| + | Compte financier * | 6 072 | 19 488 | 22 205 | 0 | 0 | 66 749 | 116 916 | 92 309 | 145 194 |
+| Publics | Budget initial | 45 155 | 12 794 | 12 876 | 0 | 0 | 6 396 | 3 896 | 64 346 | 61 927 |
+| + | Compte financier * | 50 441 | 17 091 | 15 293 | 0 | 0 | 2 408 | 3 193 | 69 940 | 68 927 |
+| Total | Budget initial | 85 941 | 60 827 | 62 546 | 0 | 0 | 56 752 | 133 866 | 203 520 | 282 353 |
+| + | Compte financier * | 88 656 | 60 917 | 59 538 | 0 | 0 | 70 779 | 121 672 | 220 352 | 269 866 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3463,23 +3463,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p092-t384 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t384 pages=92 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 11 906 | 28 352 | 25 035 | 0 | 0 | 14 716 | 16 898 | 54 973 | 53 838 |
-| + | 12 239 | 29 875 | 26 136 | 0 | 0 | 4 039 | 14 334 | 46 152 | 52 709 |
-| Collections/recherches | 11 674 | 2 312 | 2 394 | 0 | 0 | 3 221 | 3 221 | 17 207 | 17 289 |
-| + | 11 640 | 2 294 | 2 309 | 0 | 0 | 4 399 | 4 396 | 18 332 | 18 345 |
-| Programmation / production | 11 135 | 14 848 | 14 382 | 0 | 0 | 199 | 199 | 26 181 | 25 716 |
-| + | 11 142 | 13 227 | 13 135 | 0 | 0 | 183 | 204 | 24 551 | 24 481 |
-| Public | 15 233 | 3 820 | 3 912 | 0 | 0 | 0 | 0 | 19 053 | 19 145 |
-| + | 15 222 | 3 471 | 3 315 | 0 | 0 | 78 | 78 | 18 772 | 18 615 |
-| Support | 14 707 | 6 531 | 6 677 | 0 | 0 | 789 | 880 | 22 027 | 22 264 |
-| + | 14 235 | 6 053 | 6 246 | 0 | 0 | 635 | 657 | 20 923 | 21 138 |
-| Total | 64 655 | 55 862 | 52 399 | 0 | 0 | 18 924 | 21 197 | 139 441 | 138 252 |
-| + | 64 478 | 54 919 | 51 141 | 0 | 0 | 9 334 | 19 670 | 128 731 | 135 288 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 11 906 | 28 352 | 25 035 | 0 | 0 | 14 716 | 16 898 | 54 973 | 53 838 |
+| + | Compte financier * | 12 239 | 29 875 | 26 136 | 0 | 0 | 4 039 | 14 334 | 46 152 | 52 709 |
+| Collections/recherches | Budget initial | 11 674 | 2 312 | 2 394 | 0 | 0 | 3 221 | 3 221 | 17 207 | 17 289 |
+| + | Compte financier * | 11 640 | 2 294 | 2 309 | 0 | 0 | 4 399 | 4 396 | 18 332 | 18 345 |
+| Programmation / production | Budget initial | 11 135 | 14 848 | 14 382 | 0 | 0 | 199 | 199 | 26 181 | 25 716 |
+| + | Compte financier * | 11 142 | 13 227 | 13 135 | 0 | 0 | 183 | 204 | 24 551 | 24 481 |
+| Public | Budget initial | 15 233 | 3 820 | 3 912 | 0 | 0 | 0 | 0 | 19 053 | 19 145 |
+| + | Compte financier * | 15 222 | 3 471 | 3 315 | 0 | 0 | 78 | 78 | 18 772 | 18 615 |
+| Support | Budget initial | 14 707 | 6 531 | 6 677 | 0 | 0 | 789 | 880 | 22 027 | 22 264 |
+| + | Compte financier * | 14 235 | 6 053 | 6 246 | 0 | 0 | 635 | 657 | 20 923 | 21 138 |
+| Total | Budget initial | 64 655 | 55 862 | 52 399 | 0 | 0 | 18 924 | 21 197 | 139 441 | 138 252 |
+| + | Compte financier * | 64 478 | 54 919 | 51 141 | 0 | 0 | 9 334 | 19 670 | 128 731 | 135 288 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3774,28 +3774,28 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p099-t394 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t394 pages=99 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 1 091 | 3 653 | 3 854 | 0 | 0 | 5 212 | 3 719 | 9 956 | 8 665 |
-| + | 1 092 | 3 342 | 3 415 | 0 | 0 | 3 323 | 2 364 | 7 757 | 6 872 |
-| Collections / Activités scientifiques et de | 6 207 | 2 889 | 2 856 | 0 | 0 | 1 561 | 1 645 | 10 657 | 10 708 |
-| + | 6 210 | 2 665 | 2 560 | 0 | 0 | 1 609 | 1 780 | 10 484 | 10 551 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Dépenses Communes | 0 | 12 527 | 13 750 | 0 | 0 | 250 | 250 | 12 777 | 14 000 |
-| + | 0 | 12 602 | 13 440 | 0 | 0 | 272 | 242 | 12 874 | 13 682 |
-| Echanges de marchandises | 0 | 1 200 | 1 205 | 0 | 0 | 0 | 0 | 1 200 | 1 205 |
-| + | 0 | 1 150 | 1 002 | 0 | 0 | 0 | 0 | 1 150 | 1 002 |
-| Fonctions supports | 5 280 | 4 354 | 4 257 | 0 | 0 | 1 255 | 1 364 | 10 889 | 10 900 |
-| + | 5 283 | 4 078 | 4 051 | 0 | 0 | 980 | 1 005 | 10 341 | 10 338 |
-| Programmation / | 2 523 | 6 141 | 6 094 | 0 | 0 | 597 | 654 | 9 261 | 9 271 |
-| Production culturelle | 2 525 | 6 505 | 6 588 | 0 | 0 | 785 | 856 | 9 815 | 9 969 |
-| Publics | 2 605 | 2 058 | 2 143 | 0 | 0 | 98 | 98 | 4 761 | 4 847 |
-| + | 2 607 | 2 219 | 2 292 | 0 | 0 | 103 | 108 | 4 929 | 5 007 |
-| Total | 17 706 | 32 821 | 34 160 | 0 | 0 | 8 973 | 7 730 | 59 500 | 59 596 |
-| + | 17 716 | 32 562 | 33 349 | 0 | 0 | 7 072 | 6 355 | 57 350 | 57 420 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 1 091 | 3 653 | 3 854 | 0 | 0 | 5 212 | 3 719 | 9 956 | 8 665 |
+| + | Compte financier * | 1 092 | 3 342 | 3 415 | 0 | 0 | 3 323 | 2 364 | 7 757 | 6 872 |
+| Collections / Activités scientifiques et de | Budget initial | 6 207 | 2 889 | 2 856 | 0 | 0 | 1 561 | 1 645 | 10 657 | 10 708 |
+| + | Compte financier * | 6 210 | 2 665 | 2 560 | 0 | 0 | 1 609 | 1 780 | 10 484 | 10 551 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Dépenses Communes | Budget initial | 0 | 12 527 | 13 750 | 0 | 0 | 250 | 250 | 12 777 | 14 000 |
+| + | Compte financier * | 0 | 12 602 | 13 440 | 0 | 0 | 272 | 242 | 12 874 | 13 682 |
+| Echanges de marchandises | Budget initial | 0 | 1 200 | 1 205 | 0 | 0 | 0 | 0 | 1 200 | 1 205 |
+| + | Compte financier * | 0 | 1 150 | 1 002 | 0 | 0 | 0 | 0 | 1 150 | 1 002 |
+| Fonctions supports | Budget initial | 5 280 | 4 354 | 4 257 | 0 | 0 | 1 255 | 1 364 | 10 889 | 10 900 |
+| + | Compte financier * | 5 283 | 4 078 | 4 051 | 0 | 0 | 980 | 1 005 | 10 341 | 10 338 |
+| Programmation / |  | 2 523 | 6 141 | 6 094 | 0 | 0 | 597 | 654 | 9 261 | 9 271 |
+| Production culturelle |  | 2 525 | 6 505 | 6 588 | 0 | 0 | 785 | 856 | 9 815 | 9 969 |
+| Publics | Budget initial | 2 605 | 2 058 | 2 143 | 0 | 0 | 98 | 98 | 4 761 | 4 847 |
+| + | Compte financier * | 2 607 | 2 219 | 2 292 | 0 | 0 | 103 | 108 | 4 929 | 5 007 |
+| Total | Budget initial | 17 706 | 32 821 | 34 160 | 0 | 0 | 8 973 | 7 730 | 59 500 | 59 596 |
+| + | Compte financier * | 17 716 | 32 562 | 33 349 | 0 | 0 | 7 072 | 6 355 | 57 350 | 57 420 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4138,22 +4138,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p107-t394 pages=107 unite="(en milliers d'euros)" -->
+<!-- tableau id=p107-t394 pages=107 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Connaissance du patrimoine et diffusion | 1 696 | 6 779 | 7 020 | 0 | 0 | 357 | 357 | 8 832 | 9 074 |
-| + | 1 704 | 9 893 | 9 738 | 0 | 0 | 234 | 203 | 11 831 | 11 645 |
-| culturelle |  |  |  |  |  |  |  |  |  |
-| Fonctions de soutien | 10 213 | 8 664 | 8 867 | 0 | 0 | 2 991 | 3 475 | 21 868 | 22 555 |
-| + | 10 348 | 6 870 | 7 138 | 0 | 0 | 1 172 | 1 258 | 18 390 | 18 744 |
-| Patrimoines | 15 265 | 16 609 | 18 321 | 0 | 0 | 50 005 | 52 111 | 81 880 | 85 697 |
-| + | 15 941 | 20 169 | 19 186 | 0 | 0 | 52 956 | 43 208 | 89 066 | 78 334 |
-| Publics | 30 830 | 6 259 | 8 264 | 0 | 0 | 559 | 579 | 37 649 | 39 674 |
-| + | 32 742 | 6 513 | 7 450 | 0 | 0 | 1 843 | 223 | 41 098 | 40 415 |
-| Total | 58 004 | 38 311 | 42 473 | 0 | 0 | 53 913 | 56 522 | 150 229 | 156 999 |
-| + | 60 735 | 43 445 | 43 512 | 0 | 0 | 56 206 | 44 891 | 160 386 | 149 138 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance du patrimoine et diffusion | Budget initial | 1 696 | 6 779 | 7 020 | 0 | 0 | 357 | 357 | 8 832 | 9 074 |
+| + | Compte financier * | 1 704 | 9 893 | 9 738 | 0 | 0 | 234 | 203 | 11 831 | 11 645 |
+| + culturelle |  |  |  |  |  |  |  |  |  |  |
+| Fonctions de soutien | Budget initial | 10 213 | 8 664 | 8 867 | 0 | 0 | 2 991 | 3 475 | 21 868 | 22 555 |
+| + | Compte financier * | 10 348 | 6 870 | 7 138 | 0 | 0 | 1 172 | 1 258 | 18 390 | 18 744 |
+| Patrimoines | Budget initial | 15 265 | 16 609 | 18 321 | 0 | 0 | 50 005 | 52 111 | 81 880 | 85 697 |
+| + | Compte financier * | 15 941 | 20 169 | 19 186 | 0 | 0 | 52 956 | 43 208 | 89 066 | 78 334 |
+| Publics | Budget initial | 30 830 | 6 259 | 8 264 | 0 | 0 | 559 | 579 | 37 649 | 39 674 |
+| + | Compte financier * | 32 742 | 6 513 | 7 450 | 0 | 0 | 1 843 | 223 | 41 098 | 40 415 |
+| Total | Budget initial | 58 004 | 38 311 | 42 473 | 0 | 0 | 53 913 | 56 522 | 150 229 | 156 999 |
+| + | Compte financier * | 60 735 | 43 445 | 43 512 | 0 | 0 | 56 206 | 44 891 | 160 386 | 149 138 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4424,20 +4424,20 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p113-t394 pages=113 unite="(en milliers d'euros)" -->
+<!-- tableau id=p113-t394 pages=113 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction de soutien | 1 150 | 720 | 920 | 0 | 0 | 50 | 50 | 1 920 | 2 120 |
-| + | 1 186 | 475 | 682 | 0 | 0 | 124 | 67 | 1 785 | 1 936 |
-| Information du public et des donateurs et mise | 900 | 1 550 | 1 550 | 0 | 0 | 0 | 0 | 2 450 | 2 450 |
-| + | 530 | 2 048 | 1 063 | 0 | 0 | 0 | 0 | 2 578 | 1 593 |
-| en valeur du chantier et des savoir-faire |  |  |  |  |  |  |  |  |  |
-| Patrimoines | 1 880 | 6 565 | 7 447 | 0 | 0 | 203 150 | 85 803 | 211 595 | 95 130 |
-| + | 1 372 | 5 483 | 5 495 | 0 | 0 | 188 155 | 88 393 | 195 009 | 95 260 |
-| Total | 3 930 | 8 835 | 9 917 | 0 | 0 | 203 200 | 85 853 | 215 965 | 99 700 |
-| + | 3 088 | 8 005 | 7 240 | 0 | 0 | 188 278 | 88 461 | 199 372 | 98 789 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonction de soutien | Budget initial | 1 150 | 720 | 920 | 0 | 0 | 50 | 50 | 1 920 | 2 120 |
+| + | Compte financier * | 1 186 | 475 | 682 | 0 | 0 | 124 | 67 | 1 785 | 1 936 |
+| Information du public et des donateurs et mise | Budget initial | 900 | 1 550 | 1 550 | 0 | 0 | 0 | 0 | 2 450 | 2 450 |
+| + | Compte financier * | 530 | 2 048 | 1 063 | 0 | 0 | 0 | 0 | 2 578 | 1 593 |
+| + en valeur du chantier et des savoir-faire |  |  |  |  |  |  |  |  |  |  |
+| Patrimoines | Budget initial | 1 880 | 6 565 | 7 447 | 0 | 0 | 203 150 | 85 803 | 211 595 | 95 130 |
+| + | Compte financier * | 1 372 | 5 483 | 5 495 | 0 | 0 | 188 155 | 88 393 | 195 009 | 95 260 |
+| Total | Budget initial | 3 930 | 8 835 | 9 917 | 0 | 0 | 203 200 | 85 853 | 215 965 | 99 700 |
+| + | Compte financier * | 3 088 | 8 005 | 7 240 | 0 | 0 | 188 278 | 88 461 | 199 372 | 98 789 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4704,21 +4704,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p119-t384 pages=119 unite="(en milliers d'euros)" -->
+<!-- tableau id=p119-t384 pages=119 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement du site | 0 | 495 | 495 | 0 | 0 | 0 | 0 | 495 | 495 |
-| + | 0 | 437 | 321 | 0 | 0 | 0 | 0 | 437 | 321 |
-| Fonctions support | 1 085 | 851 | 851 | 0 | 0 | 0 | 0 | 1 936 | 1 936 |
-| + | 941 | 999 | 959 | 0 | 0 | 0 | 0 | 1 940 | 1 901 |
-| Gestion des ouvrages | 0 | 2 637 | 2 637 | 0 | 0 | 536 | 536 | 3 173 | 3 173 |
-| RCM et des installations d'accueil du public | 0 | 30 938 | 3 072 | 0 | 0 | 11 743 | 11 743 | 42 681 | 14 815 |
-| Sécurité et sûreté du site | 0 | 241 | 241 | 0 | 0 | 0 | 0 | 241 | 241 |
-| + | 0 | 422 | 155 | 0 | 0 | 0 | 0 | 422 | 155 |
-| Total | 1 085 | 4 224 | 4 224 | 0 | 0 | 536 | 536 | 5 845 | 5 845 |
-| + | 941 | 32 796 | 4 507 | 0 | 0 | 11 743 | 11 743 | 45 480 | 17 191 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement du site | Budget initial | 0 | 495 | 495 | 0 | 0 | 0 | 0 | 495 | 495 |
+| + | Compte financier * | 0 | 437 | 321 | 0 | 0 | 0 | 0 | 437 | 321 |
+| Fonctions support | Budget initial | 1 085 | 851 | 851 | 0 | 0 | 0 | 0 | 1 936 | 1 936 |
+| + | Compte financier * | 941 | 999 | 959 | 0 | 0 | 0 | 0 | 1 940 | 1 901 |
+| Gestion des ouvrages |  | 0 | 2 637 | 2 637 | 0 | 0 | 536 | 536 | 3 173 | 3 173 |
+| RCM et des installations d'accueil du public |  | 0 | 30 938 | 3 072 | 0 | 0 | 11 743 | 11 743 | 42 681 | 14 815 |
+| Sécurité et sûreté du site | Budget initial | 0 | 241 | 241 | 0 | 0 | 0 | 0 | 241 | 241 |
+| + | Compte financier * | 0 | 422 | 155 | 0 | 0 | 0 | 0 | 422 | 155 |
+| Total | Budget initial | 1 085 | 4 224 | 4 224 | 0 | 0 | 536 | 536 | 5 845 | 5 845 |
+| + | Compte financier * | 941 | 32 796 | 4 507 | 0 | 0 | 11 743 | 11 743 | 45 480 | 17 191 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5019,24 +5019,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p126-t384 pages=126 unite="(en milliers d'euros)" -->
+<!-- tableau id=p126-t384 pages=126 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments | 0 | 2 346 | 2 282 | 0 | 0 | 20 669 | 17 020 | 23 015 | 19 302 |
-| + | 0 | 2 470 | 2 346 | 0 | 0 | 19 618 | 17 052 | 22 088 | 19 398 |
-| Collections / activités scientifiques et de | 0 | 512 | 506 | 0 | 0 | 2 016 | 1 564 | 2 528 | 2 070 |
-| + | 0 | 506 | 633 | 0 | 0 | 1 408 | 872 | 1 915 | 1 505 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 681 | 1 311 | 1 259 | 0 | 0 | 267 | 295 | 2 259 | 2 235 |
-| + | 520 | 1 287 | 1 241 | 0 | 0 | 59 | 252 | 1 866 | 2 013 |
-| Programmation / | 0 | 1 418 | 1 373 | 0 | 0 | 0 | 0 | 1 418 | 1 373 |
-| Production culturelle | 0 | 1 516 | 1 399 | 0 | 0 | 0 | 0 | 1 516 | 1 399 |
-| Publics | 0 | 1 626 | 1 550 | 0 | 0 | 120 | 82 | 1 746 | 1 632 |
-| + | 0 | 1 509 | 1 425 | 0 | 0 | 89 | 78 | 1 598 | 1 502 |
-| Total | 681 | 7 213 | 6 970 | 0 | 0 | 23 073 | 18 961 | 30 966 | 26 612 |
-| + | 520 | 7 288 | 7 044 | 0 | 0 | 21 174 | 18 253 | 28 983 | 25 817 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | Budget initial | 0 | 2 346 | 2 282 | 0 | 0 | 20 669 | 17 020 | 23 015 | 19 302 |
+| + | Compte financier * | 0 | 2 470 | 2 346 | 0 | 0 | 19 618 | 17 052 | 22 088 | 19 398 |
+| Collections / activités scientifiques et de | Budget initial | 0 | 512 | 506 | 0 | 0 | 2 016 | 1 564 | 2 528 | 2 070 |
+| + | Compte financier * | 0 | 506 | 633 | 0 | 0 | 1 408 | 872 | 1 915 | 1 505 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 681 | 1 311 | 1 259 | 0 | 0 | 267 | 295 | 2 259 | 2 235 |
+| + | Compte financier * | 520 | 1 287 | 1 241 | 0 | 0 | 59 | 252 | 1 866 | 2 013 |
+| Programmation / |  | 0 | 1 418 | 1 373 | 0 | 0 | 0 | 0 | 1 418 | 1 373 |
+| Production culturelle |  | 0 | 1 516 | 1 399 | 0 | 0 | 0 | 0 | 1 516 | 1 399 |
+| Publics | Budget initial | 0 | 1 626 | 1 550 | 0 | 0 | 120 | 82 | 1 746 | 1 632 |
+| + | Compte financier * | 0 | 1 509 | 1 425 | 0 | 0 | 89 | 78 | 1 598 | 1 502 |
+| Total | Budget initial | 681 | 7 213 | 6 970 | 0 | 0 | 23 073 | 18 961 | 30 966 | 26 612 |
+| + | Compte financier * | 520 | 7 288 | 7 044 | 0 | 0 | 21 174 | 18 253 | 28 983 | 25 817 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5353,22 +5353,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p133-t568 pages=133 unite="(en milliers d'euros)" -->
+<!-- tableau id=p133-t568 pages=133 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonctions support | 40 730 | 27 175 | 29 912 | 0 | 0 | 7 495 | 7 050 | 75 400 | 77 693 |
-| + | 40 830 | 23 894 | 26 889 | 0 | 0 | 5 898 | 3 555 | 70 622 | 71 274 |
-| Intervention d'archéologie | 54 906 | 42 766 | 41 116 | 0 | 0 | 0 | 0 | 97 672 | 96 022 |
-| + | 60 651 | 42 642 | 39 104 | 0 | 0 | 0 | 0 | 103 293 | 99 755 |
-| préventive |  |  |  |  |  |  |  |  |  |
-| Recherche et activités scientifiques | 9 637 | 828 | 828 | 0 | 0 | 0 | 0 | 10 466 | 10 466 |
-| + | 10 299 | 967 | 938 | 0 | 0 | 0 | 0 | 11 266 | 11 238 |
-| Valorisation et diffusion culturelle | 1 236 | 371 | 371 | 0 | 0 | 0 | 0 | 1 607 | 1 607 |
-| + | 1 189 | 426 | 417 | 0 | 0 | 0 | 0 | 1 615 | 1 607 |
-| Total | 106 510 | 71 141 | 72 228 | 0 | 0 | 7 495 | 7 050 | 185 145 | 185 788 |
-| + | 112 970 | 67 928 | 67 349 | 0 | 0 | 5 898 | 3 555 | 186 796 | 183 874 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonctions support | Budget initial | 40 730 | 27 175 | 29 912 | 0 | 0 | 7 495 | 7 050 | 75 400 | 77 693 |
+| + | Compte financier * | 40 830 | 23 894 | 26 889 | 0 | 0 | 5 898 | 3 555 | 70 622 | 71 274 |
+| Intervention d'archéologie | Budget initial | 54 906 | 42 766 | 41 116 | 0 | 0 | 0 | 0 | 97 672 | 96 022 |
+| + | Compte financier * | 60 651 | 42 642 | 39 104 | 0 | 0 | 0 | 0 | 103 293 | 99 755 |
+| + préventive |  |  |  |  |  |  |  |  |  |  |
+| Recherche et activités scientifiques | Budget initial | 9 637 | 828 | 828 | 0 | 0 | 0 | 0 | 10 466 | 10 466 |
+| + | Compte financier * | 10 299 | 967 | 938 | 0 | 0 | 0 | 0 | 11 266 | 11 238 |
+| Valorisation et diffusion culturelle | Budget initial | 1 236 | 371 | 371 | 0 | 0 | 0 | 0 | 1 607 | 1 607 |
+| + | Compte financier * | 1 189 | 426 | 417 | 0 | 0 | 0 | 0 | 1 615 | 1 607 |
+| Total | Budget initial | 106 510 | 71 141 | 72 228 | 0 | 0 | 7 495 | 7 050 | 185 145 | 185 788 |
+| + | Compte financier * | 112 970 | 67 928 | 67 349 | 0 | 0 | 5 898 | 3 555 | 186 796 | 183 874 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5779,24 +5779,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p143-t141 pages=143 unite="(en milliers d'euros)" -->
+<!-- tableau id=p143-t141 pages=143 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 525 | 5 472 | 5 681 | 0 | 0 | 867 | 1 846 | 6 863 | 8 051 |
-| + | 574 | 2 937 | 5 607 | 0 | 0 | 874 | 1 211 | 4 384 | 7 391 |
-| Collections / Activités scientifiques et de | 510 | 685 | 693 | 0 | 0 | 467 | 432 | 1 662 | 1 635 |
-| + | 536 | 689 | 711 | 0 | 0 | 92 | 91 | 1 317 | 1 338 |
-| rechercheBâtiments et domaines |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 2 333 | 2 208 | 2 283 | 0 | 0 | 240 | 240 | 4 781 | 4 855 |
-| + | 2 114 | 2 063 | 2 034 | 0 | 0 | 185 | 186 | 4 362 | 4 334 |
-| Programmation / | 1 592 | 5 568 | 5 315 | 0 | 0 | 98 | 98 | 7 258 | 7 005 |
-| Production culturelle | 1 528 | 4 815 | 4 677 | 0 | 0 | 118 | 127 | 6 462 | 6 333 |
-| Publics | 680 | 1 926 | 3 335 | 0 | 0 | 181 | 253 | 2 787 | 4 268 |
-| + | 656 | 1 920 | 3 228 | 0 | 0 | 156 | 186 | 2 732 | 4 070 |
-| Total | 5 639 | 15 859 | 17 307 | 0 | 0 | 1 853 | 2 868 | 23 351 | 25 815 |
-| + | 5 408 | 12 424 | 16 257 | 0 | 0 | 1 425 | 1 801 | 19 257 | 23 466 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 525 | 5 472 | 5 681 | 0 | 0 | 867 | 1 846 | 6 863 | 8 051 |
+| + | Compte financier * | 574 | 2 937 | 5 607 | 0 | 0 | 874 | 1 211 | 4 384 | 7 391 |
+| Collections / Activités scientifiques et de | Budget initial | 510 | 685 | 693 | 0 | 0 | 467 | 432 | 1 662 | 1 635 |
+| + | Compte financier * | 536 | 689 | 711 | 0 | 0 | 92 | 91 | 1 317 | 1 338 |
+| + rechercheBâtiments et domaines |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 2 333 | 2 208 | 2 283 | 0 | 0 | 240 | 240 | 4 781 | 4 855 |
+| + | Compte financier * | 2 114 | 2 063 | 2 034 | 0 | 0 | 185 | 186 | 4 362 | 4 334 |
+| Programmation / |  | 1 592 | 5 568 | 5 315 | 0 | 0 | 98 | 98 | 7 258 | 7 005 |
+| Production culturelle |  | 1 528 | 4 815 | 4 677 | 0 | 0 | 118 | 127 | 6 462 | 6 333 |
+| Publics | Budget initial | 680 | 1 926 | 3 335 | 0 | 0 | 181 | 253 | 2 787 | 4 268 |
+| + | Compte financier * | 656 | 1 920 | 3 228 | 0 | 0 | 156 | 186 | 2 732 | 4 070 |
+| Total | Budget initial | 5 639 | 15 859 | 17 307 | 0 | 0 | 1 853 | 2 868 | 23 351 | 25 815 |
+| + | Compte financier * | 5 408 | 12 424 | 16 257 | 0 | 0 | 1 425 | 1 801 | 19 257 | 23 466 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6088,23 +6088,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p149-t384 pages=149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p149-t384 pages=149 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 2 254 | 12 472 | 10 903 | 0 | 0 | 18 367 | 11 262 | 33 093 | 24 419 |
-| + | 2 823 | 10 861 | 9 889 | 0 | 0 | 2 570 | 2 925 | 16 254 | 15 637 |
-| Collections / Recherche | 5 077 | 1 441 | 1 441 | 0 | 0 | 4 383 | 3 599 | 10 900 | 10 116 |
-| + | 5 457 | 1 423 | 1 324 | 0 | 0 | 2 704 | 3 014 | 9 584 | 9 795 |
-| Fonctions support | 8 403 | 4 342 | 4 323 | 0 | 0 | 2 395 | 2 285 | 15 140 | 15 010 |
-| + | 9 171 | 5 165 | 4 494 | 0 | 0 | 1 398 | 1 227 | 15 734 | 14 892 |
-| Programmation / | 1 838 | 7 023 | 7 011 | 0 | 0 | 202 | 202 | 9 063 | 9 051 |
-| Production culturelle | 1 690 | 7 662 | 7 044 | 0 | 0 | 281 | 217 | 9 633 | 8 951 |
-| Publics | 22 428 | 2 322 | 2 322 | 0 | 0 | 53 | 53 | 24 803 | 24 803 |
-| + | 22 026 | 2 607 | 2 601 | 0 | 0 | 160 | 76 | 24 793 | 24 703 |
-| Total | 40 000 | 27 600 | 26 000 | 0 | 0 | 25 400 | 17 400 | 93 000 | 83 400 |
-| + | 41 167 | 27 719 | 25 352 | 0 | 0 | 7 112 | 7 459 | 75 998 | 73 978 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 2 254 | 12 472 | 10 903 | 0 | 0 | 18 367 | 11 262 | 33 093 | 24 419 |
+| + | Compte financier * | 2 823 | 10 861 | 9 889 | 0 | 0 | 2 570 | 2 925 | 16 254 | 15 637 |
+| Collections / Recherche | Budget initial | 5 077 | 1 441 | 1 441 | 0 | 0 | 4 383 | 3 599 | 10 900 | 10 116 |
+| + | Compte financier * | 5 457 | 1 423 | 1 324 | 0 | 0 | 2 704 | 3 014 | 9 584 | 9 795 |
+| Fonctions support | Budget initial | 8 403 | 4 342 | 4 323 | 0 | 0 | 2 395 | 2 285 | 15 140 | 15 010 |
+| + | Compte financier * | 9 171 | 5 165 | 4 494 | 0 | 0 | 1 398 | 1 227 | 15 734 | 14 892 |
+| Programmation / |  | 1 838 | 7 023 | 7 011 | 0 | 0 | 202 | 202 | 9 063 | 9 051 |
+| Production culturelle |  | 1 690 | 7 662 | 7 044 | 0 | 0 | 281 | 217 | 9 633 | 8 951 |
+| Publics | Budget initial | 22 428 | 2 322 | 2 322 | 0 | 0 | 53 | 53 | 24 803 | 24 803 |
+| + | Compte financier * | 22 026 | 2 607 | 2 601 | 0 | 0 | 160 | 76 | 24 793 | 24 703 |
+| Total | Budget initial | 40 000 | 27 600 | 26 000 | 0 | 0 | 25 400 | 17 400 | 93 000 | 83 400 |
+| + | Compte financier * | 41 167 | 27 719 | 25 352 | 0 | 0 | 7 112 | 7 459 | 75 998 | 73 978 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6430,24 +6430,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p156-t568 pages=156 unite="(en milliers d'euros)" -->
+<!-- tableau id=p156-t568 pages=156 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 22 827 | 40 431 | 0 | 0 | 60 536 | 39 045 | 83 363 | 79 476 |
-| + | 0 | 33 659 | 40 600 | 0 | 0 | 49 896 | 31 648 | 83 555 | 72 248 |
-| Collections / activités scientifiques et de | 0 | 8 890 | 8 786 | 0 | 0 | 8 626 | 9 535 | 17 516 | 18 322 |
-| + | 0 | 7 883 | 7 933 | 0 | 0 | 18 579 | 16 561 | 26 461 | 24 494 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 125 077 | 11 462 | 10 911 | 0 | 0 | 1 839 | 1 803 | 138 378 | 137 791 |
-| + | 125 983 | 10 861 | 9 741 | 0 | 0 | 1 200 | 1 218 | 138 044 | 136 942 |
-| Programmation / production culturelle | 0 | 5 194 | 5 384 | 0 | 0 | 105 | 538 | 5 299 | 5 921 |
-| + | 0 | 5 569 | 5 587 | 0 | 0 | 118 | 114 | 5 687 | 5 701 |
-| Publics | 0 | 14 150 | 13 705 | 0 | 0 | 2 939 | 990 | 17 089 | 14 695 |
-| + | 0 | 13 522 | 14 244 | 0 | 0 | 434 | 680 | 13 956 | 14 924 |
-| Total | 125 077 | 62 523 | 79 217 | 0 | 0 | 74 045 | 51 911 | 261 645 | 256 206 |
-| + | 125 983 | 71 493 | 78 105 | 0 | 0 | 70 227 | 50 221 | 267 703 | 254 308 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 22 827 | 40 431 | 0 | 0 | 60 536 | 39 045 | 83 363 | 79 476 |
+| + | Compte financier * | 0 | 33 659 | 40 600 | 0 | 0 | 49 896 | 31 648 | 83 555 | 72 248 |
+| Collections / activités scientifiques et de | Budget initial | 0 | 8 890 | 8 786 | 0 | 0 | 8 626 | 9 535 | 17 516 | 18 322 |
+| + | Compte financier * | 0 | 7 883 | 7 933 | 0 | 0 | 18 579 | 16 561 | 26 461 | 24 494 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 125 077 | 11 462 | 10 911 | 0 | 0 | 1 839 | 1 803 | 138 378 | 137 791 |
+| + | Compte financier * | 125 983 | 10 861 | 9 741 | 0 | 0 | 1 200 | 1 218 | 138 044 | 136 942 |
+| Programmation / production culturelle | Budget initial | 0 | 5 194 | 5 384 | 0 | 0 | 105 | 538 | 5 299 | 5 921 |
+| + | Compte financier * | 0 | 5 569 | 5 587 | 0 | 0 | 118 | 114 | 5 687 | 5 701 |
+| Publics | Budget initial | 0 | 14 150 | 13 705 | 0 | 0 | 2 939 | 990 | 17 089 | 14 695 |
+| + | Compte financier * | 0 | 13 522 | 14 244 | 0 | 0 | 434 | 680 | 13 956 | 14 924 |
+| Total | Budget initial | 125 077 | 62 523 | 79 217 | 0 | 0 | 74 045 | 51 911 | 261 645 | 256 206 |
+| + | Compte financier * | 125 983 | 71 493 | 78 105 | 0 | 0 | 70 227 | 50 221 | 267 703 | 254 308 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6716,26 +6716,26 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p162-t568 pages=162 unite="(en milliers d'euros)" -->
+<!-- tableau id=p162-t568 pages=162 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 1 431 | 1 635 | 0 | 0 | 5 353 | 2 859 | 6 784 | 4 494 |
-| + | 0 | 1 727 | 1 887 | 0 | 0 | 5 305 | 1 699 | 7 033 | 3 586 |
-| Collections / Activités scientifiques et de | 0 | 154 | 154 | 0 | 0 | 940 | 940 | 1 094 | 1 094 |
-| + | 0 | 122 | 171 | 0 | 0 | 1 764 | 1 770 | 1 885 | 1 941 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 2 363 | 901 | 948 | 0 | 0 | 112 | 242 | 3 376 | 3 553 |
-| + | 2 446 | 1 133 | 1 090 | 0 | 0 | 310 | 167 | 3 889 | 3 703 |
-| Productions commerciales | 0 | 100 | 100 | 0 | 0 | 50 | 50 | 150 | 150 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Programmation / | 0 | 1 127 | 1 187 | 0 | 0 | 25 | 25 | 1 152 | 1 212 |
-| Production culturelle | 0 | 1 859 | 1 921 | 0 | 0 | 31 | 31 | 1 891 | 1 952 |
-| Publics | 0 | 915 | 819 | 0 | 0 | 50 | 53 | 965 | 872 |
-| + | 0 | 371 | 377 | 0 | 0 | 2 | 2 | 373 | 379 |
-| Total | 2 363 | 4 627 | 4 842 | 0 | 0 | 6 530 | 4 169 | 13 520 | 11 374 |
-| + | 2 446 | 5 213 | 5 445 | 0 | 0 | 7 412 | 3 670 | 15 071 | 11 561 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 1 431 | 1 635 | 0 | 0 | 5 353 | 2 859 | 6 784 | 4 494 |
+| + | Compte financier * | 0 | 1 727 | 1 887 | 0 | 0 | 5 305 | 1 699 | 7 033 | 3 586 |
+| Collections / Activités scientifiques et de | Budget initial | 0 | 154 | 154 | 0 | 0 | 940 | 940 | 1 094 | 1 094 |
+| + | Compte financier * | 0 | 122 | 171 | 0 | 0 | 1 764 | 1 770 | 1 885 | 1 941 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 2 363 | 901 | 948 | 0 | 0 | 112 | 242 | 3 376 | 3 553 |
+| + | Compte financier * | 2 446 | 1 133 | 1 090 | 0 | 0 | 310 | 167 | 3 889 | 3 703 |
+| Productions commerciales | Budget initial | 0 | 100 | 100 | 0 | 0 | 50 | 50 | 150 | 150 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Programmation / |  | 0 | 1 127 | 1 187 | 0 | 0 | 25 | 25 | 1 152 | 1 212 |
+| Production culturelle |  | 0 | 1 859 | 1 921 | 0 | 0 | 31 | 31 | 1 891 | 1 952 |
+| Publics | Budget initial | 0 | 915 | 819 | 0 | 0 | 50 | 53 | 965 | 872 |
+| + | Compte financier * | 0 | 371 | 377 | 0 | 0 | 2 | 2 | 373 | 379 |
+| Total | Budget initial | 2 363 | 4 627 | 4 842 | 0 | 0 | 6 530 | 4 169 | 13 520 | 11 374 |
+| + | Compte financier * | 2 446 | 5 213 | 5 445 | 0 | 0 | 7 412 | 3 670 | 15 071 | 11 561 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6967,23 +6967,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p167-t568 pages=167 unite="(en milliers d'euros)" -->
+<!-- tableau id=p167-t568 pages=167 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 176 | 200 | 200 | 0 | 0 | 95 | 95 | 471 | 471 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Collection / Recherche | 35 | 100 | 100 | 0 | 0 | 10 | 10 | 145 | 145 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonction support | 49 | 100 | 100 | 0 | 0 | 25 | 25 | 174 | 174 |
-| + | 339 | 690 | 583 | 0 | 0 | 87 | 48 | 1 116 | 970 |
-| Programmation | 15 | 180 | 180 | 0 | 0 | 0 | 0 | 195 | 195 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Publics | 40 | 120 | 120 | 0 | 0 | 0 | 0 | 160 | 160 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total | 315 | 700 | 700 | 0 | 0 | 130 | 130 | 1 145 | 1 145 |
-| + | 339 | 690 | 583 | 0 | 0 | 87 | 48 | 1 116 | 970 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 176 | 200 | 200 | 0 | 0 | 95 | 95 | 471 | 471 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Collection / Recherche | Budget initial | 35 | 100 | 100 | 0 | 0 | 10 | 10 | 145 | 145 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonction support | Budget initial | 49 | 100 | 100 | 0 | 0 | 25 | 25 | 174 | 174 |
+| + | Compte financier * | 339 | 690 | 583 | 0 | 0 | 87 | 48 | 1 116 | 970 |
+| Programmation | Budget initial | 15 | 180 | 180 | 0 | 0 | 0 | 0 | 195 | 195 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Publics | Budget initial | 40 | 120 | 120 | 0 | 0 | 0 | 0 | 160 | 160 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 315 | 700 | 700 | 0 | 0 | 130 | 130 | 1 145 | 1 145 |
+| + | Compte financier * | 339 | 690 | 583 | 0 | 0 | 87 | 48 | 1 116 | 970 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7225,24 +7225,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p172-t568 pages=172 unite="(en milliers d'euros)" -->
+<!-- tableau id=p172-t568 pages=172 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 3 533 | 2 587 | 0 | 0 | 1 118 | 1 587 | 4 650 | 4 174 |
-| + | 0 | 4 390 | 2 607 | 0 | 0 | 332 | 506 | 4 722 | 3 113 |
-| Collections / Activités scientifiques et de | 0 | 972 | 1 124 | 0 | 0 | 637 | 492 | 1 608 | 1 616 |
-| + | 0 | 652 | 744 | 0 | 0 | 259 | 237 | 911 | 982 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 3 754 | 1 464 | 1 404 | 0 | 0 | 58 | 58 | 5 276 | 5 216 |
-| + | 3 745 | 1 281 | 1 027 | 0 | 0 | 108 | 59 | 5 134 | 4 831 |
-| Programmation / | 0 | 2 316 | 2 333 | 0 | 0 | 0 | 0 | 2 316 | 2 333 |
-| Production culturelle | 0 | 2 729 | 2 418 | 0 | 0 | 0 | 0 | 2 729 | 2 418 |
-| Publics | 0 | 1 514 | 1 536 | 0 | 0 | 20 | 20 | 1 534 | 1 556 |
-| + | 0 | 1 405 | 1 347 | 0 | 0 | 7 | 4 | 1 412 | 1 351 |
-| Total | 3 754 | 9 798 | 8 984 | 0 | 0 | 1 832 | 2 157 | 15 384 | 14 895 |
-| + | 3 745 | 10 456 | 8 144 | 0 | 0 | 706 | 806 | 14 907 | 12 695 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 3 533 | 2 587 | 0 | 0 | 1 118 | 1 587 | 4 650 | 4 174 |
+| + | Compte financier * | 0 | 4 390 | 2 607 | 0 | 0 | 332 | 506 | 4 722 | 3 113 |
+| Collections / Activités scientifiques et de | Budget initial | 0 | 972 | 1 124 | 0 | 0 | 637 | 492 | 1 608 | 1 616 |
+| + | Compte financier * | 0 | 652 | 744 | 0 | 0 | 259 | 237 | 911 | 982 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 3 754 | 1 464 | 1 404 | 0 | 0 | 58 | 58 | 5 276 | 5 216 |
+| + | Compte financier * | 3 745 | 1 281 | 1 027 | 0 | 0 | 108 | 59 | 5 134 | 4 831 |
+| Programmation / |  | 0 | 2 316 | 2 333 | 0 | 0 | 0 | 0 | 2 316 | 2 333 |
+| Production culturelle |  | 0 | 2 729 | 2 418 | 0 | 0 | 0 | 0 | 2 729 | 2 418 |
+| Publics | Budget initial | 0 | 1 514 | 1 536 | 0 | 0 | 20 | 20 | 1 534 | 1 556 |
+| + | Compte financier * | 0 | 1 405 | 1 347 | 0 | 0 | 7 | 4 | 1 412 | 1 351 |
+| Total | Budget initial | 3 754 | 9 798 | 8 984 | 0 | 0 | 1 832 | 2 157 | 15 384 | 14 895 |
+| + | Compte financier * | 3 745 | 10 456 | 8 144 | 0 | 0 | 706 | 806 | 14 907 | 12 695 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7742,25 +7742,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p184-t384 pages=184 unite="(en milliers d'euros)" -->
+<!-- tableau id=p184-t384 pages=184 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 2 940 | 841 | 779 | 0 | 0 | 105 | 105 | 3 886 | 3 824 |
-| + | 2 266 | 988 | 1 064 | 0 | 0 | 96 | 214 | 3 350 | 3 544 |
-| Aquarium | 110 | 354 | 361 | 0 | 0 | 55 | 105 | 519 | 576 |
-| + | 145 | 308 | 278 | 0 | 0 | 51 | 74 | 505 | 497 |
-| Bâtiment | 300 | 2 282 | 2 509 | 0 | 0 | 1 579 | 5 148 | 4 161 | 7 957 |
-| + | 385 | 2 410 | 3 101 | 0 | 0 | 762 | 2 354 | 3 557 | 5 841 |
-| Musée | 950 | 303 | 264 | 0 | 0 | 2 040 | 1 720 | 3 293 | 2 934 |
-| + | 1 210 | 198 | 184 | 0 | 0 | 2 050 | 513 | 3 458 | 1 908 |
-| Programmation | 230 | 1 823 | 1 812 | 0 | 0 | 0 | 0 | 2 053 | 2 042 |
-| + | 283 | 1 699 | 1 806 | 0 | 0 | 0 | 0 | 1 981 | 2 088 |
-| Ressources et pédagogie | 870 | 2 302 | 1 022 | 0 | 0 | 0 | 0 | 3 172 | 1 892 |
-| + | 1 167 | 2 293 | 897 | 0 | 0 | 0 | 0 | 3 460 | 2 064 |
-| Total | 5 400 | 7 905 | 6 747 | 0 | 0 | 3 779 | 7 078 | 17 084 | 19 225 |
-| + | 5 456 | 7 896 | 7 330 | 0 | 0 | 2 959 | 3 155 | 16 311 | 15 941 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial | 2 940 | 841 | 779 | 0 | 0 | 105 | 105 | 3 886 | 3 824 |
+| + | Compte financier * | 2 266 | 988 | 1 064 | 0 | 0 | 96 | 214 | 3 350 | 3 544 |
+| Aquarium | Budget initial | 110 | 354 | 361 | 0 | 0 | 55 | 105 | 519 | 576 |
+| + | Compte financier * | 145 | 308 | 278 | 0 | 0 | 51 | 74 | 505 | 497 |
+| Bâtiment | Budget initial | 300 | 2 282 | 2 509 | 0 | 0 | 1 579 | 5 148 | 4 161 | 7 957 |
+| + | Compte financier * | 385 | 2 410 | 3 101 | 0 | 0 | 762 | 2 354 | 3 557 | 5 841 |
+| Musée | Budget initial | 950 | 303 | 264 | 0 | 0 | 2 040 | 1 720 | 3 293 | 2 934 |
+| + | Compte financier * | 1 210 | 198 | 184 | 0 | 0 | 2 050 | 513 | 3 458 | 1 908 |
+| Programmation | Budget initial | 230 | 1 823 | 1 812 | 0 | 0 | 0 | 0 | 2 053 | 2 042 |
+| + | Compte financier * | 283 | 1 699 | 1 806 | 0 | 0 | 0 | 0 | 1 981 | 2 088 |
+| Ressources et pédagogie | Budget initial | 870 | 2 302 | 1 022 | 0 | 0 | 0 | 0 | 3 172 | 1 892 |
+| + | Compte financier * | 1 167 | 2 293 | 897 | 0 | 0 | 0 | 0 | 3 460 | 2 064 |
+| Total | Budget initial | 5 400 | 7 905 | 6 747 | 0 | 0 | 3 779 | 7 078 | 17 084 | 19 225 |
+| + | Compte financier * | 5 456 | 7 896 | 7 330 | 0 | 0 | 2 959 | 3 155 | 16 311 | 15 941 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -8310,42 +8310,42 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p199-t263 pages=199 -->
+<!-- tableau id=p199-t263 pages=199 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 258 853 451 | 48 099 839 | 460 932 559 | 14 466 000 | 782 351 849 | 782 351 849 |
-| + et à la diffusion du spectacle vivant | 264 323 953 | 27 078 367 | 465 039 057 | 27 033 670 | 783 475 047 |  |
-| 02 – Soutien à la création, à la production | 23 415 718 | 5 217 000 | 57 341 468 | 3 387 781 | 89 361 967 | 89 761 967 |
-| + et à la diffusion des arts visuels | 12 529 828 | 1 054 128 | 62 650 145 | 1 645 562 | 77 879 662 |  |
-| 06 – Soutien à l'emploi et structurations |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
-| + des professions | 1 351 938 |  | 99 452 352 |  | 100 804 290 |  |
-| Total des AE prévues en LFI | 282 269 169 | 53 316 839 | 568 293 187 | 17 853 781 | 921 732 976 | 922 132 976 |
-| Ouvertures / annulations par FdC et AdP +94 253 (hors titre 2) |  |  |  |  | \+94 253 |  |
-| Ouvertures / annulations +59 348 659 (hors titre 2) hors FdC et AdP |  |  |  |  | \+59 348 659 |  |
-| Total des AE ouvertes 981 175 888 (hors titre 2) |  |  |  |  | 981 175 888 |  |
-| Total des AE consommées | 278 205 718 | 28 132 495 | 627 141 554 | 28 679 232 | 962 158 999 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2022 | 258 853 451 | 48 099 839 | 460 932 559 | 14 466 000 | 782 351 849 | 782 351 849 |
+| + et à la diffusion du spectacle vivant | Consommation 2022 | 264 323 953 | 27 078 367 | 465 039 057 | 27 033 670 | 783 475 047 |  |
+| 02 – Soutien à la création, à la production | Prévision LFI 2022 | 23 415 718 | 5 217 000 | 57 341 468 | 3 387 781 | 89 361 967 | 89 761 967 |
+| + et à la diffusion des arts visuels | Consommation 2022 | 12 529 828 | 1 054 128 | 62 650 145 | 1 645 562 | 77 879 662 |  |
+| 06 – Soutien à l'emploi et structurations | Prévision LFI 2022 |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
+| + des professions | Consommation 2022 | 1 351 938 |  | 99 452 352 |  | 100 804 290 |  |
+| Total des AE prévues en LFI |  | 282 269 169 | 53 316 839 | 568 293 187 | 17 853 781 | 921 732 976 | 922 132 976 |
+| Ouvertures / annulations par FdC et AdP +94 253 (hors titre 2) |  |  |  |  |  | \+94 253 |  |
+| Ouvertures / annulations +59 348 659 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+59 348 659 |  |
+| Total des AE ouvertes 981 175 888 (hors titre 2) |  |  |  |  |  | 981 175 888 |  |
+| Total des AE consommées |  | 278 205 718 | 28 132 495 | 627 141 554 | 28 679 232 | 962 158 999 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p199-t502 pages=199 -->
+<!-- tableau id=p199-t502 pages=199 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 258 853 451 | 25 849 839 | 458 932 556 | 14 466 000 | 758 101 846 | 758 101 846 |
-| + et à la diffusion du spectacle vivant | 264 382 573 | 5 185 602 | 462 850 487 | 35 433 670 | 767 852 332 |  |
-| 02 – Soutien à la création, à la production | 22 666 608 | 25 217 000 | 55 441 468 | 3 387 781 | 106 712 857 | 107 112 857 |
-| + et à la diffusion des arts visuels | 20 255 354 | 355 547 | 63 427 139 | 7 545 562 | 91 583 602 |  |
-| 06 – Soutien à l'emploi et structurations |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
-| + des professions | 1 395 018 |  | 99 452 352 |  | 100 847 370 |  |
-| Total des CP prévus en LFI | 281 520 059 | 51 066 839 | 564 393 184 | 17 853 781 | 914 833 863 | 915 233 863 |
-| Ouvertures / annulations par FdC et AdP +94 253 (hors titre 2) |  |  |  |  | \+94 253 |  |
-| Ouvertures / annulations +67 507 529 (hors titre 2) hors FdC et AdP |  |  |  |  | \+67 507 529 |  |
-| Total des CP ouverts 982 435 645 (hors titre 2) |  |  |  |  | 982 435 645 |  |
-| Total des CP consommés | 286 032 945 | 5 541 149 | 625 729 978 | 42 979 232 | 960 283 304 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2022 | 258 853 451 | 25 849 839 | 458 932 556 | 14 466 000 | 758 101 846 | 758 101 846 |
+| + et à la diffusion du spectacle vivant | Consommation 2022 | 264 382 573 | 5 185 602 | 462 850 487 | 35 433 670 | 767 852 332 |  |
+| 02 – Soutien à la création, à la production | Prévision LFI 2022 | 22 666 608 | 25 217 000 | 55 441 468 | 3 387 781 | 106 712 857 | 107 112 857 |
+| + et à la diffusion des arts visuels | Consommation 2022 | 20 255 354 | 355 547 | 63 427 139 | 7 545 562 | 91 583 602 |  |
+| 06 – Soutien à l'emploi et structurations | Prévision LFI 2022 |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
+| + des professions | Consommation 2022 | 1 395 018 |  | 99 452 352 |  | 100 847 370 |  |
+| Total des CP prévus en LFI |  | 281 520 059 | 51 066 839 | 564 393 184 | 17 853 781 | 914 833 863 | 915 233 863 |
+| Ouvertures / annulations par FdC et AdP +94 253 (hors titre 2) |  |  |  |  |  | \+94 253 |  |
+| Ouvertures / annulations +67 507 529 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+67 507 529 |  |
+| Total des CP ouverts 982 435 645 (hors titre 2) |  |  |  |  |  | 982 435 645 |  |
+| Total des CP consommés |  | 286 032 945 | 5 541 149 | 625 729 978 | 42 979 232 | 960 283 304 |  |
 <!-- /tableau -->
 
 <!-- p. 200 -->
@@ -8355,36 +8355,36 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p200-t189 pages=200 -->
+<!-- tableau id=p200-t189 pages=200 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 256 872 231 | 38 640 000 | 440 262 560 | 14 166 000 | 749 940 791 | 749 940 791 |
-| + et à la diffusion du spectacle vivant | 295 719 944 | 238 704 | 519 279 419 | 79 772 445 |  | 895 010 512 |
-| 02 – Soutien à la création, à la production | 16 758 470 | 14 467 000 | 55 341 467 | 2 960 000 | 89 526 937 | 89 726 937 |
-| + et à la diffusion des arts visuels | 28 168 725 | 13 313 166 | 54 494 005 | 5 041 960 |  | 101 017 855 |
-| 06 – Soutien à l'emploi et structurations |  |  | 45 019 160 |  | 45 019 160 | 45 019 160 |
-| + des professions | 448 448 |  | 85 354 982 |  |  | 85 803 430 |
-| Total des AE prévues en LFI 273 630 701 53 107 000 540 623 187 17 126 000 |  |  |  |  | 884 486 888 | 884 686 888 |
-| Total des AE consommées 324 337 117 13 551 870 659 128 406 84 814 405 |  |  |  |  |  | 1 081 831 797 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2021 | 256 872 231 | 38 640 000 | 440 262 560 | 14 166 000 | 749 940 791 | 749 940 791 |
+| + et à la diffusion du spectacle vivant | Consommation 2021 | 295 719 944 | 238 704 | 519 279 419 | 79 772 445 |  | 895 010 512 |
+| 02 – Soutien à la création, à la production | Prévision LFI 2021 | 16 758 470 | 14 467 000 | 55 341 467 | 2 960 000 | 89 526 937 | 89 726 937 |
+| + et à la diffusion des arts visuels | Consommation 2021 | 28 168 725 | 13 313 166 | 54 494 005 | 5 041 960 |  | 101 017 855 |
+| 06 – Soutien à l'emploi et structurations | Prévision LFI 2021 |  |  | 45 019 160 |  | 45 019 160 | 45 019 160 |
+| + des professions | Consommation 2021 | 448 448 |  | 85 354 982 |  |  | 85 803 430 |
+| Total des AE prévues en LFI 273 630 701 53 107 000 540 623 187 17 126 000 |  |  |  |  |  | 884 486 888 | 884 686 888 |
+| Total des AE consommées 324 337 117 13 551 870 659 128 406 84 814 405 |  |  |  |  |  |  | 1 081 831 797 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p200-t380 pages=200 -->
+<!-- tableau id=p200-t380 pages=200 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 256 872 231 | 16 390 000 | 438 262 556 | 14 166 000 | 725 690 787 | 725 690 787 |
-| + et à la diffusion du spectacle vivant | 295 797 524 | 293 865 | 520 487 584 | 36 267 360 |  | 852 846 333 |
-| 02 – Soutien à la création, à la production | 16 009 360 | 17 567 000 | 53 441 468 | 2 960 000 | 89 977 828 | 90 177 828 |
-| + et à la diffusion des arts visuels | 27 695 530 | 18 129 924 | 54 985 399 | 5 041 960 |  | 105 852 813 |
-| 06 – Soutien à l'emploi et structurations |  |  | 45 019 160 |  | 45 019 160 | 45 019 160 |
-| + des professions | 405 368 |  | 85 354 982 |  |  | 85 760 350 |
-| Total des CP prévus en LFI 272 881 591 33 957 000 536 723 184 17 126 000 |  |  |  |  | 860 687 775 | 860 887 775 |
-| Total des CP consommés 323 898 422 18 423 789 660 827 965 41 309 320 |  |  |  |  |  | 1 044 459 497 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2021 | 256 872 231 | 16 390 000 | 438 262 556 | 14 166 000 | 725 690 787 | 725 690 787 |
+| + et à la diffusion du spectacle vivant | Consommation 2021 | 295 797 524 | 293 865 | 520 487 584 | 36 267 360 |  | 852 846 333 |
+| 02 – Soutien à la création, à la production | Prévision LFI 2021 | 16 009 360 | 17 567 000 | 53 441 468 | 2 960 000 | 89 977 828 | 90 177 828 |
+| + et à la diffusion des arts visuels | Consommation 2021 | 27 695 530 | 18 129 924 | 54 985 399 | 5 041 960 |  | 105 852 813 |
+| 06 – Soutien à l'emploi et structurations | Prévision LFI 2021 |  |  | 45 019 160 |  | 45 019 160 | 45 019 160 |
+| + des professions | Consommation 2021 | 405 368 |  | 85 354 982 |  |  | 85 760 350 |
+| Total des CP prévus en LFI 272 881 591 33 957 000 536 723 184 17 126 000 |  |  |  |  |  | 860 687 775 | 860 887 775 |
+| Total des CP consommés 323 898 422 18 423 789 660 827 965 41 309 320 |  |  |  |  |  |  | 1 044 459 497 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8598,22 +8598,22 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p207-t258 pages=207 -->
+<!-- tableau id=p207-t258 pages=207 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production |  | 782 351 849 | 782 351 849 |  | 758 101 846 | 758 101 846 |
-| + et à la diffusion du spectacle vivant |  | 783 475 047 | 783 475 047 |  | 767 852 332 | 767 852 332 |
-| 02 – Soutien à la création, à la production |  | 89 361 967 | 89 761 967 |  | 106 712 857 | 107 112 857 |
-| + et à la diffusion des arts visuels |  | 77 879 662 | 77 879 662 |  | 91 583 602 | 91 583 602 |
-| 06 – Soutien à l'emploi et structurations |  | 50 019 160 | 50 019 160 |  | 50 019 160 | 50 019 160 |
-| + des professions |  | 100 804 290 | 100 804 290 |  | 100 847 370 | 100 847 370 |
-| Total des crédits prévus en LFI * | 0 | 921 732 976 | 921 732 976 | 0 | 914 833 863 | 914 833 863 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+59 442 912 | \+59 442 912 |  | \+67 601 782 | \+67 601 782 |
-| Total des crédits ouverts | 0 | 981 175 888 | 981 175 888 | 0 | 982 435 645 | 982 435 645 |
-| Total des crédits consommés | 0 | 962 158 999 | 962 158 999 | 0 | 960 283 304 | 960 283 304 |
-| Crédits ouverts - crédits consommés |  | \+19 016 889 | \+19 016 889 |  | \+22 152 341 | \+22 152 341 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI |  | 782 351 849 | 782 351 849 |  | 758 101 846 | 758 101 846 |
+| + et à la diffusion du spectacle vivant | Consommation |  | 783 475 047 | 783 475 047 |  | 767 852 332 | 767 852 332 |
+| 02 – Soutien à la création, à la production | Prévision LFI |  | 89 361 967 | 89 761 967 |  | 106 712 857 | 107 112 857 |
+| + et à la diffusion des arts visuels | Consommation |  | 77 879 662 | 77 879 662 |  | 91 583 602 | 91 583 602 |
+| 06 – Soutien à l'emploi et structurations | Prévision LFI |  | 50 019 160 | 50 019 160 |  | 50 019 160 | 50 019 160 |
+| + des professions | Consommation |  | 100 804 290 | 100 804 290 |  | 100 847 370 | 100 847 370 |
+| Total des crédits prévus en LFI * |  | 0 | 921 732 976 | 921 732 976 | 0 | 914 833 863 | 914 833 863 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+59 442 912 | \+59 442 912 |  | \+67 601 782 | \+67 601 782 |
+| Total des crédits ouverts |  | 0 | 981 175 888 | 981 175 888 | 0 | 982 435 645 | 982 435 645 |
+| Total des crédits consommés |  | 0 | 962 158 999 | 962 158 999 | 0 | 960 283 304 | 960 283 304 |
+| Crédits ouverts - crédits consommés |  |  | \+19 016 889 | \+19 016 889 |  | \+22 152 341 | \+22 152 341 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -9872,39 +9872,39 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p234-t478 pages=234 -->
+<!-- tableau id=p234-t478 pages=234 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFR - Académie de France à Rome | 0 | 47 | 0 | 0 | 0 | 0 |
-| + | 0 | 47 | 0 | 0 | 0 | 0 |
-| + | 0 | 46 | 3 | 0 | 0 | 0 |
-| CND - Centre national de la danse | 0 | 99 | 10 | 2 | 2 | 0 |
-| + | 0 | 99 | 1 | 0 | 1 | 0 |
-| + | 0 | 99 | 11 | 3 | 0 | 0 |
-| EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris | 0 | 465 | 52 | 7 | 5 | 0 |
-| + | 0 | 481 | 0 | 0 | 0 | 0 |
-| + | 0 | 488 | 36 | 14 | 0 | 0 |
-| CNAP - Centre national des arts plastiques | 51 | 21 | 5 | 1 | 4 | 0 |
-| + | 51 | 20 | 0 | 0 | 0 | 0 |
-| + | 49 | 21 | 2 | 1 | 1 | 0 |
-| Comédie Française | 0 | 390 | 42 | 0 | 2 | 0 |
-| + | 0 | 399 | 0 | 0 | 0 | 0 |
-| + | 0 | 399 | 57 | 0 | 0 | 0 |
-| Ensemble intercontemporain | 0 | 43 | 1 | 0 | 0 | 0 |
-| + | 0 | 46 | 2 | 0 | 2 | 0 |
-| + | 0 | 43 | 3 | 0 | 0 | 0 |
-| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | 0 | 207 | 0 | 0 | 0 | 0 |
-| + | 0 | 206 | 0 | 0 | 0 | 0 |
-| + | 0 | 206 | 0 | 0 | 0 | 0 |
-| EPCCSL - Etablissement public Cité de la céramique - Sèvres et Limoges | 185 | 45 | 9 | 0 | 0 | 0 |
-| + | 190 | 45 | 10 | 0 | 10 | 0 |
-| + | 184 | 40 | 9 | 0 | 0 | 0 |
-| Opéra comique | 0 | 94 | 5 | 5 | 0 | 0 |
-| + | 0 | 92 | 0 | 0 | 0 | 0 |
-| + | 0 | 90 | 74 | 6 | 0 | 0 |
-| Opéra national de Paris | 0 | 1 432 | 55 | 52 | 3 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFR - Académie de France à Rome | Réalisation 2021 | 0 | 47 | 0 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 47 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 46 | 3 | 0 | 0 | 0 |
+| CND - Centre national de la danse | Réalisation 2021 | 0 | 99 | 10 | 2 | 2 | 0 |
+| + | Prévision 2022 | 0 | 99 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2022 | 0 | 99 | 11 | 3 | 0 | 0 |
+| EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris | Réalisation 2021 | 0 | 465 | 52 | 7 | 5 | 0 |
+| + | Prévision 2022 | 0 | 481 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 488 | 36 | 14 | 0 | 0 |
+| CNAP - Centre national des arts plastiques | Réalisation 2021 | 51 | 21 | 5 | 1 | 4 | 0 |
+| + | Prévision 2022 | 51 | 20 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 49 | 21 | 2 | 1 | 1 | 0 |
+| Comédie Française | Réalisation 2021 | 0 | 390 | 42 | 0 | 2 | 0 |
+| + | Prévision 2022 | 0 | 399 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 399 | 57 | 0 | 0 | 0 |
+| Ensemble intercontemporain | Réalisation 2021 | 0 | 43 | 1 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 46 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2022 | 0 | 43 | 3 | 0 | 0 | 0 |
+| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | Réalisation 2021 | 0 | 207 | 0 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 206 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 206 | 0 | 0 | 0 | 0 |
+| EPCCSL - Etablissement public Cité de la céramique - Sèvres et Limoges | Réalisation 2021 | 185 | 45 | 9 | 0 | 0 | 0 |
+| + | Prévision 2022 | 190 | 45 | 10 | 0 | 10 | 0 |
+| + | Réalisation 2022 | 184 | 40 | 9 | 0 | 0 | 0 |
+| Opéra comique | Réalisation 2021 | 0 | 94 | 5 | 5 | 0 | 0 |
+| + | Prévision 2022 | 0 | 92 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 90 | 74 | 6 | 0 | 0 |
+| Opéra national de Paris |  | 0 | 1 432 | 55 | 52 | 3 | 0 |
 <!-- /tableau -->
 
 <!-- p. 235 -->
@@ -10154,22 +10154,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p240-t568 pages=240 unite="(en milliers d'euros)" -->
+<!-- tableau id=p240-t568 pages=240 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des pensionnaires et des | 0 | 1 871 | 1 288 | 0 | 0 | 0 | 0 | 1 871 | 1 288 |
-| + | 0 | 1 852 | 1 323 | 0 | 0 | 0 | 0 | 1 852 | 1 323 |
-| résidents |  |  |  |  |  |  |  |  |  |
-| Activités culturelles | 698 | 928 | 1 088 | 0 | 0 | 0 | 0 | 1 625 | 1 785 |
-| + | 679 | 1 085 | 1 079 | 0 | 0 | 0 | 0 | 1 764 | 1 758 |
-| Patrimoine | 622 | 1 039 | 1 039 | 0 | 0 | 1 992 | 2 365 | 3 652 | 4 025 |
-| + | 612 | 1 529 | 1 218 | 0 | 0 | 1 898 | 1 521 | 4 039 | 3 352 |
-| Support | 1 559 | 818 | 818 | 0 | 0 | 50 | 50 | 2 427 | 2 427 |
-| + | 1 671 | 828 | 784 | 0 | 0 | 134 | 27 | 2 634 | 2 483 |
-| Total | 2 879 | 4 655 | 4 232 | 0 | 0 | 2 042 | 2 415 | 9 575 | 9 525 |
-| + | 2 963 | 5 294 | 4 404 | 0 | 0 | 2 032 | 1 548 | 10 288 | 8 915 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil des pensionnaires et des | Budget initial | 0 | 1 871 | 1 288 | 0 | 0 | 0 | 0 | 1 871 | 1 288 |
+| + | Compte financier * | 0 | 1 852 | 1 323 | 0 | 0 | 0 | 0 | 1 852 | 1 323 |
+| + résidents |  |  |  |  |  |  |  |  |  |  |
+| Activités culturelles | Budget initial | 698 | 928 | 1 088 | 0 | 0 | 0 | 0 | 1 625 | 1 785 |
+| + | Compte financier * | 679 | 1 085 | 1 079 | 0 | 0 | 0 | 0 | 1 764 | 1 758 |
+| Patrimoine | Budget initial | 622 | 1 039 | 1 039 | 0 | 0 | 1 992 | 2 365 | 3 652 | 4 025 |
+| + | Compte financier * | 612 | 1 529 | 1 218 | 0 | 0 | 1 898 | 1 521 | 4 039 | 3 352 |
+| Support | Budget initial | 1 559 | 818 | 818 | 0 | 0 | 50 | 50 | 2 427 | 2 427 |
+| + | Compte financier * | 1 671 | 828 | 784 | 0 | 0 | 134 | 27 | 2 634 | 2 483 |
+| Total | Budget initial | 2 879 | 4 655 | 4 232 | 0 | 0 | 2 042 | 2 415 | 9 575 | 9 525 |
+| + | Compte financier * | 2 963 | 5 294 | 4 404 | 0 | 0 | 2 032 | 1 548 | 10 288 | 8 915 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10424,25 +10424,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p245-t568 pages=245 unite="(en milliers d'euros)" -->
+<!-- tableau id=p245-t568 pages=245 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 024 | 1 046 | 1 000 | 0 | 0 | 85 | 105 | 2 155 | 2 129 |
-| + | 1 027 | 1 193 | 1 144 | 0 | 0 | 72 | 90 | 2 292 | 2 261 |
-| Education artistique et culturelle - Médiation | 250 | 178 | 212 | 0 | 0 | 0 | 0 | 427 | 462 |
-| + | 250 | 262 | 245 | 0 | 0 | 0 | 0 | 512 | 495 |
-| Fonctions supports | 3 081 | 1 809 | 1 967 | 0 | 0 | 597 | 1 161 | 5 487 | 6 208 |
-| + | 2 992 | 1 597 | 1 755 | 0 | 0 | 434 | 437 | 5 024 | 5 184 |
-| Patrimoine culturel | 1 083 | 229 | 257 | 0 | 0 | 35 | 35 | 1 347 | 1 376 |
-| + | 1 033 | 250 | 298 | 0 | 0 | 41 | 37 | 1 323 | 1 368 |
-| Services aux professionnels | 1 542 | 399 | 402 | 0 | 0 | 0 | 0 | 1 941 | 1 944 |
-| + | 1 419 | 377 | 354 | 0 | 0 | 0 | 0 | 1 796 | 1 772 |
-| Valorisation culturelle et commerciale | 19 | 10 | 8 | 0 | 0 | 0 | 0 | 29 | 27 |
-| + | 16 | 46 | 38 | 0 | 0 | 0 | 0 | 62 | 54 |
-| Total | 6 999 | 3 670 | 3 847 | 0 | 0 | 717 | 1 301 | 11 386 | 12 146 |
-| + | 6 736 | 3 726 | 3 834 | 0 | 0 | 547 | 564 | 11 009 | 11 134 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 024 | 1 046 | 1 000 | 0 | 0 | 85 | 105 | 2 155 | 2 129 |
+| + | Compte financier * | 1 027 | 1 193 | 1 144 | 0 | 0 | 72 | 90 | 2 292 | 2 261 |
+| Education artistique et culturelle - Médiation | Budget initial | 250 | 178 | 212 | 0 | 0 | 0 | 0 | 427 | 462 |
+| + | Compte financier * | 250 | 262 | 245 | 0 | 0 | 0 | 0 | 512 | 495 |
+| Fonctions supports | Budget initial | 3 081 | 1 809 | 1 967 | 0 | 0 | 597 | 1 161 | 5 487 | 6 208 |
+| + | Compte financier * | 2 992 | 1 597 | 1 755 | 0 | 0 | 434 | 437 | 5 024 | 5 184 |
+| Patrimoine culturel | Budget initial | 1 083 | 229 | 257 | 0 | 0 | 35 | 35 | 1 347 | 1 376 |
+| + | Compte financier * | 1 033 | 250 | 298 | 0 | 0 | 41 | 37 | 1 323 | 1 368 |
+| Services aux professionnels | Budget initial | 1 542 | 399 | 402 | 0 | 0 | 0 | 0 | 1 941 | 1 944 |
+| + | Compte financier * | 1 419 | 377 | 354 | 0 | 0 | 0 | 0 | 1 796 | 1 772 |
+| Valorisation culturelle et commerciale | Budget initial | 19 | 10 | 8 | 0 | 0 | 0 | 0 | 29 | 27 |
+| + | Compte financier * | 16 | 46 | 38 | 0 | 0 | 0 | 0 | 62 | 54 |
+| Total | Budget initial | 6 999 | 3 670 | 3 847 | 0 | 0 | 717 | 1 301 | 11 386 | 12 146 |
+| + | Compte financier * | 6 736 | 3 726 | 3 834 | 0 | 0 | 547 | 564 | 11 009 | 11 134 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10739,26 +10739,26 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p251-t568 pages=251 unite="(en milliers d'euros)" -->
+<!-- tableau id=p251-t568 pages=251 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Concerts et spectacles | 22 388 | 17 447 | 17 447 | 0 | 0 | 140 | 140 | 39 975 | 39 975 |
-| + | 23 696 | 14 716 | 13 879 | 0 | 0 | 116 | 156 | 38 528 | 37 731 |
-| Éditions, informations et | 2 032 | 853 | 853 | 0 | 0 | 227 | 227 | 3 112 | 3 112 |
-| Ressources numériques | 2 037 | 1 000 | 894 | 0 | 0 | 256 | 131 | 3 292 | 3 061 |
-| Éducation artistique et culturelle - Médiation | 8 620 | 5 355 | 5 239 | 0 | 0 | 45 | 45 | 14 020 | 13 904 |
-| + | 8 862 | 4 196 | 5 122 | 0 | 0 | 120 | 118 | 13 179 | 14 102 |
-| Fonctions support | 11 884 | 17 866 | 23 670 | 0 | 0 | 1 491 | 18 111 | 31 241 | 53 665 |
-| + (TOM) | 12 050 | 18 348 | 23 978 | 0 | 0 | 5 583 | 15 929 | 35 981 | 51 957 |
-| Musées et expositions temporaires | 4 764 | 2 296 | 2 442 | 0 | 0 | 247 | 247 | 7 307 | 7 453 |
-| + | 4 950 | 2 382 | 2 412 | 0 | 0 | 308 | 322 | 7 640 | 7 685 |
-| Valorisation culturelle et commerciale | 912 | 568 | 568 | 0 | 0 | 0 | 0 | 1 480 | 1 480 |
-| + | 902 | 467 | 500 | 0 | 0 | 0 | 0 | 1 369 | 1 402 |
-| Valorisation culturelle et commerciale v |  |  |  |  |  |  |  |  |  |
-| Total | 50 600 | 44 385 | 50 219 | 0 | 0 | 2 150 | 18 770 | 97 135 | 119 589 |
-| + | 52 497 | 41 110 | 46 785 | 0 | 0 | 6 383 | 16 656 | 99 989 | 115 938 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Concerts et spectacles | Budget initial | 22 388 | 17 447 | 17 447 | 0 | 0 | 140 | 140 | 39 975 | 39 975 |
+| + | Compte financier * | 23 696 | 14 716 | 13 879 | 0 | 0 | 116 | 156 | 38 528 | 37 731 |
+| Éditions, informations et |  | 2 032 | 853 | 853 | 0 | 0 | 227 | 227 | 3 112 | 3 112 |
+| Ressources numériques |  | 2 037 | 1 000 | 894 | 0 | 0 | 256 | 131 | 3 292 | 3 061 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 8 620 | 5 355 | 5 239 | 0 | 0 | 45 | 45 | 14 020 | 13 904 |
+| + | Compte financier * | 8 862 | 4 196 | 5 122 | 0 | 0 | 120 | 118 | 13 179 | 14 102 |
+| Fonctions support | Budget initial | 11 884 | 17 866 | 23 670 | 0 | 0 | 1 491 | 18 111 | 31 241 | 53 665 |
+| + (TOM) | Compte financier * | 12 050 | 18 348 | 23 978 | 0 | 0 | 5 583 | 15 929 | 35 981 | 51 957 |
+| Musées et expositions temporaires | Budget initial | 4 764 | 2 296 | 2 442 | 0 | 0 | 247 | 247 | 7 307 | 7 453 |
+| + | Compte financier * | 4 950 | 2 382 | 2 412 | 0 | 0 | 308 | 322 | 7 640 | 7 685 |
+| Valorisation culturelle et commerciale | Budget initial | 912 | 568 | 568 | 0 | 0 | 0 | 0 | 1 480 | 1 480 |
+| + | Compte financier * | 902 | 467 | 500 | 0 | 0 | 0 | 0 | 1 369 | 1 402 |
+| + Valorisation culturelle et commerciale v |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 50 600 | 44 385 | 50 219 | 0 | 0 | 2 150 | 18 770 | 97 135 | 119 589 |
+| + | Compte financier * | 52 497 | 41 110 | 46 785 | 0 | 0 | 6 383 | 16 656 | 99 989 | 115 938 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11049,24 +11049,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p257-t568 pages=257 unite="(en milliers d'euros)" -->
+<!-- tableau id=p257-t568 pages=257 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments | 0 | 707 | 3 683 | 0 | 0 | 83 | 83 | 790 | 3 766 |
-| + | 0 | 818 | 3 555 | 0 | 0 | 5 | 5 | 823 | 3 559 |
-| Collections / Activités scientifiques et de | 931 | 1 911 | 2 359 | 0 | 0 | 3 532 | 3 802 | 6 374 | 7 092 |
-| + | 862 | 1 917 | 2 563 | 0 | 0 | 3 845 | 3 727 | 6 624 | 7 152 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 281 | 812 | 818 | 0 | 0 | 466 | 363 | 1 559 | 1 462 |
-| + | 260 | 773 | 772 | 0 | 0 | 616 | 219 | 1 649 | 1 251 |
-| Programmation / | 61 | 197 | 197 | 0 | 0 | 0 | 0 | 258 | 258 |
-| Diffusion culturelle | 57 | 462 | 467 | 0 | 0 | 0 | 0 | 519 | 524 |
-| Soutien à la création et aux professionnels | 154 | 406 | 406 | 5 648 | 5 648 | 0 | 0 | 6 208 | 6 208 |
-| + | 143 | 310 | 327 | 6 720 | 6 720 | 0 | 0 | 7 173 | 7 189 |
-| Total | 1 428 | 4 032 | 7 463 | 5 648 | 5 648 | 4 081 | 4 248 | 15 190 | 18 788 |
-| + | 1 322 | 4 280 | 7 683 | 6 720 | 6 720 | 4 466 | 3 951 | 16 787 | 19 676 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | Budget initial | 0 | 707 | 3 683 | 0 | 0 | 83 | 83 | 790 | 3 766 |
+| + | Compte financier * | 0 | 818 | 3 555 | 0 | 0 | 5 | 5 | 823 | 3 559 |
+| Collections / Activités scientifiques et de | Budget initial | 931 | 1 911 | 2 359 | 0 | 0 | 3 532 | 3 802 | 6 374 | 7 092 |
+| + | Compte financier * | 862 | 1 917 | 2 563 | 0 | 0 | 3 845 | 3 727 | 6 624 | 7 152 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 281 | 812 | 818 | 0 | 0 | 466 | 363 | 1 559 | 1 462 |
+| + | Compte financier * | 260 | 773 | 772 | 0 | 0 | 616 | 219 | 1 649 | 1 251 |
+| Programmation / |  | 61 | 197 | 197 | 0 | 0 | 0 | 0 | 258 | 258 |
+| Diffusion culturelle |  | 57 | 462 | 467 | 0 | 0 | 0 | 0 | 519 | 524 |
+| Soutien à la création et aux professionnels | Budget initial | 154 | 406 | 406 | 5 648 | 5 648 | 0 | 0 | 6 208 | 6 208 |
+| + | Compte financier * | 143 | 310 | 327 | 6 720 | 6 720 | 0 | 0 | 7 173 | 7 189 |
+| Total | Budget initial | 1 428 | 4 032 | 7 463 | 5 648 | 5 648 | 4 081 | 4 248 | 15 190 | 18 788 |
+| + | Compte financier * | 1 322 | 4 280 | 7 683 | 6 720 | 6 720 | 4 466 | 3 951 | 16 787 | 19 676 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11329,21 +11329,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p263-t141 pages=263 unite="(en milliers d'euros)" -->
+<!-- tableau id=p263-t141 pages=263 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 2 866 | 3 099 | 3 099 | 0 | 0 | 0 | 0 | 5 965 | 5 965 |
-| + | 2 936 | 2 691 | 2 811 | 0 | 0 | 0 | 0 | 5 627 | 5 747 |
-| Éducation artistique et culturelle - Médiation | 113 | 20 | 20 | 0 | 0 | 0 | 0 | 133 | 133 |
-| + | 102 | 27 | 23 | 0 | 0 | 0 | 0 | 129 | 124 |
-| Théâtre en ordre de marche | 27 130 | 4 598 | 4 598 | 0 | 0 | 3 315 | 3 611 | 35 044 | 35 340 |
-| + | 26 140 | 4 736 | 4 633 | 0 | 0 | 2 776 | 1 886 | 33 652 | 32 659 |
-| Valorisation culturelle et commerciale | 532 | 323 | 323 | 0 | 0 | 0 | 0 | 855 | 855 |
-| + | 486 | 477 | 478 | 0 | 0 | 0 | 0 | 963 | 963 |
-| Total | 30 641 | 8 041 | 8 041 | 0 | 0 | 3 315 | 3 611 | 41 996 | 42 293 |
-| + | 29 663 | 7 932 | 7 945 | 0 | 0 | 2 776 | 1 886 | 40 371 | 39 494 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 2 866 | 3 099 | 3 099 | 0 | 0 | 0 | 0 | 5 965 | 5 965 |
+| + | Compte financier * | 2 936 | 2 691 | 2 811 | 0 | 0 | 0 | 0 | 5 627 | 5 747 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 113 | 20 | 20 | 0 | 0 | 0 | 0 | 133 | 133 |
+| + | Compte financier * | 102 | 27 | 23 | 0 | 0 | 0 | 0 | 129 | 124 |
+| Théâtre en ordre de marche | Budget initial | 27 130 | 4 598 | 4 598 | 0 | 0 | 3 315 | 3 611 | 35 044 | 35 340 |
+| + | Compte financier * | 26 140 | 4 736 | 4 633 | 0 | 0 | 2 776 | 1 886 | 33 652 | 32 659 |
+| Valorisation culturelle et commerciale | Budget initial | 532 | 323 | 323 | 0 | 0 | 0 | 0 | 855 | 855 |
+| + | Compte financier * | 486 | 477 | 478 | 0 | 0 | 0 | 0 | 963 | 963 |
+| Total | Budget initial | 30 641 | 8 041 | 8 041 | 0 | 0 | 3 315 | 3 611 | 41 996 | 42 293 |
+| + | Compte financier * | 29 663 | 7 932 | 7 945 | 0 | 0 | 2 776 | 1 886 | 40 371 | 39 494 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11743,23 +11743,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p271-t568 pages=271 unite="(en milliers d'euros)" -->
+<!-- tableau id=p271-t568 pages=271 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 0 | 14 208 | 14 208 | 0 | 0 | 0 | 0 | 14 208 | 14 208 |
-| + | 0 | 13 682 | 14 568 | 0 | 0 | 0 | 0 | 13 682 | 14 568 |
-| Éducation artistique et culturelle - Médiation | 0 | 3 367 | 3 367 | 0 | 0 | 75 | 105 | 3 442 | 3 472 |
-| + | 0 | 3 617 | 3 709 | 0 | 0 | 418 | 491 | 4 034 | 4 200 |
-| Exploitation et valorisation du site | 0 | 14 446 | 7 546 | 0 | 0 | 16 714 | 17 634 | 31 160 | 25 180 |
-| + | 0 | 16 702 | 7 086 | 0 | 0 | 10 149 | 9 746 | 26 851 | 16 832 |
-| Fonctions support | 13 400 | 2 751 | 2 777 | 0 | 0 | 891 | 1 266 | 17 042 | 17 443 |
-| + | 13 900 | 3 262 | 2 621 | 0 | 0 | 391 | 641 | 17 553 | 17 162 |
-| Valorisation culturelle | 0 | 1 177 | 1 177 | 0 | 0 | 0 | 0 | 1 177 | 1 177 |
-| + | 0 | 1 114 | 1 140 | 0 | 0 | 24 | 5 | 1 137 | 1 146 |
-| Total | 13 400 | 35 947 | 29 074 | 0 | 0 | 17 680 | 19 005 | 67 027 | 61 479 |
-| + | 13 900 | 38 376 | 29 125 | 0 | 0 | 10 982 | 10 884 | 63 258 | 53 909 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 0 | 14 208 | 14 208 | 0 | 0 | 0 | 0 | 14 208 | 14 208 |
+| + | Compte financier * | 0 | 13 682 | 14 568 | 0 | 0 | 0 | 0 | 13 682 | 14 568 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 0 | 3 367 | 3 367 | 0 | 0 | 75 | 105 | 3 442 | 3 472 |
+| + | Compte financier * | 0 | 3 617 | 3 709 | 0 | 0 | 418 | 491 | 4 034 | 4 200 |
+| Exploitation et valorisation du site | Budget initial | 0 | 14 446 | 7 546 | 0 | 0 | 16 714 | 17 634 | 31 160 | 25 180 |
+| + | Compte financier * | 0 | 16 702 | 7 086 | 0 | 0 | 10 149 | 9 746 | 26 851 | 16 832 |
+| Fonctions support | Budget initial | 13 400 | 2 751 | 2 777 | 0 | 0 | 891 | 1 266 | 17 042 | 17 443 |
+| + | Compte financier * | 13 900 | 3 262 | 2 621 | 0 | 0 | 391 | 641 | 17 553 | 17 162 |
+| Valorisation culturelle | Budget initial | 0 | 1 177 | 1 177 | 0 | 0 | 0 | 0 | 1 177 | 1 177 |
+| + | Compte financier * | 0 | 1 114 | 1 140 | 0 | 0 | 24 | 5 | 1 137 | 1 146 |
+| Total | Budget initial | 13 400 | 35 947 | 29 074 | 0 | 0 | 17 680 | 19 005 | 67 027 | 61 479 |
+| + | Compte financier * | 13 900 | 38 376 | 29 125 | 0 | 0 | 10 982 | 10 884 | 63 258 | 53 909 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12028,26 +12028,26 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p277-t568 pages=277 unite="(en milliers d'euros)" -->
+<!-- tableau id=p277-t568 pages=277 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 1 427 | 1 427 | 0 | 0 | 597 | 578 | 2 024 | 2 005 |
-| + | 0 | 1 376 | 1 157 | 0 | 0 | 444 | 295 | 1 820 | 1 452 |
-| Collection | 0 | 208 | 255 | 0 | 0 | 167 | 220 | 375 | 474 |
-| + | 0 | 196 | 246 | 0 | 0 | 193 | 190 | 389 | 437 |
-| Fonctions support | 3 308 | 814 | 878 | 0 | 0 | 278 | 260 | 4 400 | 4 446 |
-| + | 2 838 | 857 | 683 | 0 | 0 | 132 | 133 | 3 828 | 3 654 |
-| Production culturelle | 0 | 436 | 449 | 0 | 0 | 0 | 0 | 436 | 449 |
-| + | 0 | 456 | 534 | 0 | 0 | 0 | 0 | 456 | 534 |
-| Production et commercialisation de | 0 | 809 | 840 | 0 | 0 | 140 | 204 | 949 | 1 044 |
-| + | 0 | 809 | 852 | 0 | 0 | 195 | 81 | 1 004 | 932 |
-| porcelaine |  |  |  |  |  |  |  |  |  |
-| Publics | 0 | 401 | 323 | 0 | 0 | 0 | 9 | 401 | 332 |
-| + | 0 | 351 | 266 | 0 | 0 | 0 | 0 | 351 | 266 |
-| Total | 3 308 | 4 095 | 4 172 | 0 | 0 | 1 183 | 1 271 | 8 585 | 8 751 |
-| + | 2 838 | 4 046 | 3 738 | 0 | 0 | 964 | 698 | 7 848 | 7 275 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 1 427 | 1 427 | 0 | 0 | 597 | 578 | 2 024 | 2 005 |
+| + | Compte financier * | 0 | 1 376 | 1 157 | 0 | 0 | 444 | 295 | 1 820 | 1 452 |
+| Collection | Budget initial | 0 | 208 | 255 | 0 | 0 | 167 | 220 | 375 | 474 |
+| + | Compte financier * | 0 | 196 | 246 | 0 | 0 | 193 | 190 | 389 | 437 |
+| Fonctions support | Budget initial | 3 308 | 814 | 878 | 0 | 0 | 278 | 260 | 4 400 | 4 446 |
+| + | Compte financier * | 2 838 | 857 | 683 | 0 | 0 | 132 | 133 | 3 828 | 3 654 |
+| Production culturelle | Budget initial | 0 | 436 | 449 | 0 | 0 | 0 | 0 | 436 | 449 |
+| + | Compte financier * | 0 | 456 | 534 | 0 | 0 | 0 | 0 | 456 | 534 |
+| Production et commercialisation de | Budget initial | 0 | 809 | 840 | 0 | 0 | 140 | 204 | 949 | 1 044 |
+| + | Compte financier * | 0 | 809 | 852 | 0 | 0 | 195 | 81 | 1 004 | 932 |
+| + porcelaine |  |  |  |  |  |  |  |  |  |  |
+| Publics | Budget initial | 0 | 401 | 323 | 0 | 0 | 0 | 9 | 401 | 332 |
+| + | Compte financier * | 0 | 351 | 266 | 0 | 0 | 0 | 0 | 351 | 266 |
+| Total | Budget initial | 3 308 | 4 095 | 4 172 | 0 | 0 | 1 183 | 1 271 | 8 585 | 8 751 |
+| + | Compte financier * | 2 838 | 4 046 | 3 738 | 0 | 0 | 964 | 698 | 7 848 | 7 275 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12322,23 +12322,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p283-t384 pages=283 unite="(en milliers d'euros)" -->
+<!-- tableau id=p283-t384 pages=283 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiment / Monuments historiques | 0 | 0 | 0 | 0 | 0 | 1 448 | 1 956 | 1 448 | 1 956 |
-| + | 0 | 0 | 0 | 0 | 0 | 1 528 | 1 592 | 1 528 | 1 592 |
-| Dépenses artistiques | 5 384 | 5 248 | 5 248 | 0 | 0 | 0 | 0 | 10 632 | 10 632 |
-| + | 5 390 | 4 929 | 5 003 | 0 | 0 | 0 | 0 | 10 319 | 10 392 |
-| Education artistique et culturelle | 336 | 310 | 310 | 0 | 0 | 0 | 0 | 646 | 646 |
-| + | 259 | 363 | 363 | 0 | 0 | 0 | 0 | 622 | 622 |
-| Théâtre en ordre de marche | 7 138 | 2 785 | 2 646 | 0 | 0 | 288 | 488 | 10 211 | 10 272 |
-| + | 7 110 | 2 870 | 2 669 | 0 | 0 | 337 | 340 | 10 317 | 10 119 |
-| Valorisation culturelle et commerciale | 0 | 83 | 83 | 0 | 0 | 0 | 0 | 83 | 83 |
-| + | 18 | 70 | 66 | 0 | 0 | 0 | 0 | 88 | 84 |
-| Total | 12 857 | 8 426 | 8 287 | 0 | 0 | 1 736 | 2 444 | 23 019 | 23 588 |
-| + | 12 777 | 8 233 | 8 101 | 0 | 0 | 1 865 | 1 932 | 22 875 | 22 810 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiment / Monuments historiques | Budget initial | 0 | 0 | 0 | 0 | 0 | 1 448 | 1 956 | 1 448 | 1 956 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 1 528 | 1 592 | 1 528 | 1 592 |
+| Dépenses artistiques | Budget initial | 5 384 | 5 248 | 5 248 | 0 | 0 | 0 | 0 | 10 632 | 10 632 |
+| + | Compte financier * | 5 390 | 4 929 | 5 003 | 0 | 0 | 0 | 0 | 10 319 | 10 392 |
+| Education artistique et culturelle | Budget initial | 336 | 310 | 310 | 0 | 0 | 0 | 0 | 646 | 646 |
+| + | Compte financier * | 259 | 363 | 363 | 0 | 0 | 0 | 0 | 622 | 622 |
+| Théâtre en ordre de marche | Budget initial | 7 138 | 2 785 | 2 646 | 0 | 0 | 288 | 488 | 10 211 | 10 272 |
+| + | Compte financier * | 7 110 | 2 870 | 2 669 | 0 | 0 | 337 | 340 | 10 317 | 10 119 |
+| Valorisation culturelle et commerciale | Budget initial | 0 | 83 | 83 | 0 | 0 | 0 | 0 | 83 | 83 |
+| + | Compte financier * | 18 | 70 | 66 | 0 | 0 | 0 | 0 | 88 | 84 |
+| Total | Budget initial | 12 857 | 8 426 | 8 287 | 0 | 0 | 1 736 | 2 444 | 23 019 | 23 588 |
+| + | Compte financier * | 12 777 | 8 233 | 8 101 | 0 | 0 | 1 865 | 1 932 | 22 875 | 22 810 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12626,23 +12626,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p289-t384 pages=289 unite="(en milliers d'euros)" -->
+<!-- tableau id=p289-t384 pages=289 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 39 093 | 16 887 | 16 340 | 0 | 0 | 0 | 0 | 55 981 | 55 433 |
-| + | 38 288 | 15 946 | 15 639 | 0 | 0 | 0 | 0 | 54 234 | 53 927 |
-| Éducation artistique et culturelle - Médiation | 2 004 | 1 271 | 1 271 | 0 | 0 | 0 | 0 | 3 275 | 3 275 |
-| + | 1 930 | 1 327 | 1 347 | 0 | 0 | 0 | 0 | 3 257 | 3 277 |
-| Monuments historiques | 0 | 0 | 0 | 0 | 0 | 10 150 | 4 820 | 10 150 | 4 820 |
-| + | 0 | 0 | 0 | 0 | 0 | 9 723 | 3 589 | 9 723 | 3 589 |
-| Théâtre en ordre de marche | 112 832 | 22 392 | 26 974 | 0 | 0 | 29 417 | 21 402 | 164 641 | 161 207 |
-| + | 113 505 | 20 140 | 25 694 | 0 | 0 | 38 912 | 11 638 | 172 557 | 150 837 |
-| Valorisation culturelle et commerciale | 5 | 6 045 | 5 902 | 0 | 0 | 0 | 0 | 6 050 | 5 907 |
-| + | 70 | 7 224 | 6 088 | 0 | 0 | 0 | 7 | 7 294 | 6 166 |
-| Total | 153 933 | 46 596 | 50 487 | 0 | 0 | 39 567 | 26 222 | 240 096 | 230 642 |
-| + | 153 793 | 44 637 | 48 769 | 0 | 0 | 48 635 | 15 234 | 247 065 | 217 796 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 39 093 | 16 887 | 16 340 | 0 | 0 | 0 | 0 | 55 981 | 55 433 |
+| + | Compte financier * | 38 288 | 15 946 | 15 639 | 0 | 0 | 0 | 0 | 54 234 | 53 927 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 2 004 | 1 271 | 1 271 | 0 | 0 | 0 | 0 | 3 275 | 3 275 |
+| + | Compte financier * | 1 930 | 1 327 | 1 347 | 0 | 0 | 0 | 0 | 3 257 | 3 277 |
+| Monuments historiques | Budget initial | 0 | 0 | 0 | 0 | 0 | 10 150 | 4 820 | 10 150 | 4 820 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 9 723 | 3 589 | 9 723 | 3 589 |
+| Théâtre en ordre de marche | Budget initial | 112 832 | 22 392 | 26 974 | 0 | 0 | 29 417 | 21 402 | 164 641 | 161 207 |
+| + | Compte financier * | 113 505 | 20 140 | 25 694 | 0 | 0 | 38 912 | 11 638 | 172 557 | 150 837 |
+| Valorisation culturelle et commerciale | Budget initial | 5 | 6 045 | 5 902 | 0 | 0 | 0 | 0 | 6 050 | 5 907 |
+| + | Compte financier * | 70 | 7 224 | 6 088 | 0 | 0 | 0 | 7 | 7 294 | 6 166 |
+| Total | Budget initial | 153 933 | 46 596 | 50 487 | 0 | 0 | 39 567 | 26 222 | 240 096 | 230 642 |
+| + | Compte financier * | 153 793 | 44 637 | 48 769 | 0 | 0 | 48 635 | 15 234 | 247 065 | 217 796 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12924,23 +12924,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p295-t384 pages=295 unite="(en milliers d'euros)" -->
+<!-- tableau id=p295-t384 pages=295 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiment monuments historiques (MH) | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
-| + | 0 | 0 | 0 | 0 | 0 | 6 | 6 | 6 | 6 |
-| Dépenses artistiques | 1 300 | 5 163 | 5 167 | 0 | 0 | 0 | 0 | 6 463 | 6 467 |
-| + | 959 | 4 791 | 4 777 | 0 | 0 | 0 | 0 | 5 750 | 5 736 |
-| Éducation artistique et culturelle – Médiation | 39 | 195 | 197 | 0 | 0 | 0 | 0 | 234 | 236 |
-| + | 34 | 199 | 158 | 0 | 0 | 0 | 0 | 232 | 192 |
-| Théâtre en ordre de marche | 9 100 | 3 203 | 3 243 | 0 | 0 | 694 | 7 694 | 12 996 | 20 036 |
-| + | 9 897 | 3 246 | 2 694 | 0 | 0 | 42 316 | 2 760 | 55 459 | 15 351 |
-| Valorisation culturelle et commerciale | 0 | 583 | 583 | 0 | 0 | 0 | 0 | 583 | 583 |
-| + | 27 | 484 | 320 | 0 | 0 | 0 | 0 | 511 | 346 |
-| Total | 10 439 | 9 155 | 9 200 | 0 | 0 | 694 | 7 694 | 20 287 | 27 333 |
-| + | 10 916 | 8 720 | 7 949 | 0 | 0 | 42 322 | 2 766 | 61 958 | 21 631 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiment monuments historiques (MH) | Budget initial | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 6 | 6 | 6 | 6 |
+| Dépenses artistiques | Budget initial | 1 300 | 5 163 | 5 167 | 0 | 0 | 0 | 0 | 6 463 | 6 467 |
+| + | Compte financier * | 959 | 4 791 | 4 777 | 0 | 0 | 0 | 0 | 5 750 | 5 736 |
+| Éducation artistique et culturelle – Médiation | Budget initial | 39 | 195 | 197 | 0 | 0 | 0 | 0 | 234 | 236 |
+| + | Compte financier * | 34 | 199 | 158 | 0 | 0 | 0 | 0 | 232 | 192 |
+| Théâtre en ordre de marche | Budget initial | 9 100 | 3 203 | 3 243 | 0 | 0 | 694 | 7 694 | 12 996 | 20 036 |
+| + | Compte financier * | 9 897 | 3 246 | 2 694 | 0 | 0 | 42 316 | 2 760 | 55 459 | 15 351 |
+| Valorisation culturelle et commerciale | Budget initial | 0 | 583 | 583 | 0 | 0 | 0 | 0 | 583 | 583 |
+| + | Compte financier * | 27 | 484 | 320 | 0 | 0 | 0 | 0 | 511 | 346 |
+| Total | Budget initial | 10 439 | 9 155 | 9 200 | 0 | 0 | 694 | 7 694 | 20 287 | 27 333 |
+| + | Compte financier * | 10 916 | 8 720 | 7 949 | 0 | 0 | 42 322 | 2 766 | 61 958 | 21 631 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -13179,19 +13179,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p300-t394 pages=300 unite="(en milliers d'euros)" -->
+<!-- tableau id=p300-t394 pages=300 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 445 | 2 348 | 2 348 | 0 | 0 | 0 | 0 | 3 793 | 3 793 |
-| + | 1 700 | 2 090 | 2 003 | 0 | 0 | 0 | 0 | 3 791 | 3 703 |
-| Education artistique et culturelle - Médiation | 415 | 114 | 114 | 0 | 0 | 0 | 0 | 529 | 529 |
-| + | 395 | 81 | 77 | 0 | 0 | 0 | 0 | 476 | 471 |
-| Théâtre en ordre de marche | 6 430 | 1 665 | 1 665 | 0 | 0 | 936 | 991 | 9 031 | 9 086 |
-| + | 6 645 | 1 776 | 1 773 | 0 | 0 | 757 | 614 | 9 178 | 9 032 |
-| Total | 8 290 | 4 127 | 4 127 | 0 | 0 | 936 | 991 | 13 353 | 13 408 |
-| + | 8 740 | 3 947 | 3 853 | 0 | 0 | 757 | 614 | 13 445 | 13 207 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 445 | 2 348 | 2 348 | 0 | 0 | 0 | 0 | 3 793 | 3 793 |
+| + | Compte financier * | 1 700 | 2 090 | 2 003 | 0 | 0 | 0 | 0 | 3 791 | 3 703 |
+| Education artistique et culturelle - Médiation | Budget initial | 415 | 114 | 114 | 0 | 0 | 0 | 0 | 529 | 529 |
+| + | Compte financier * | 395 | 81 | 77 | 0 | 0 | 0 | 0 | 476 | 471 |
+| Théâtre en ordre de marche | Budget initial | 6 430 | 1 665 | 1 665 | 0 | 0 | 936 | 991 | 9 031 | 9 086 |
+| + | Compte financier * | 6 645 | 1 776 | 1 773 | 0 | 0 | 757 | 614 | 9 178 | 9 032 |
+| Total | Budget initial | 8 290 | 4 127 | 4 127 | 0 | 0 | 936 | 991 | 13 353 | 13 408 |
+| + | Compte financier * | 8 740 | 3 947 | 3 853 | 0 | 0 | 757 | 614 | 13 445 | 13 207 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -13422,21 +13422,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p304-t648 pages=304 unite="(en milliers d'euros)" -->
+<!-- tableau id=p304-t648 pages=304 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 2 189 | 4 135 | 4 135 | 0 | 0 | 0 | 0 | 6 324 | 6 324 |
-| + | 2 372 | 4 457 | 5 102 | 0 | 0 | 0 | 0 | 6 829 | 7 474 |
-| Education artistique et culturelle | 0 | 300 | 300 | 0 | 0 | 0 | 0 | 300 | 300 |
-| + | 44 | 305 | 287 | 0 | 0 | 0 | 0 | 349 | 332 |
-| Théâtre en ordre de marche | 8 400 | 2 252 | 2 252 | 0 | 0 | 427 | 427 | 11 079 | 11 079 |
-| + | 8 896 | 2 433 | 2 622 | 0 | 0 | 933 | 1 452 | 12 262 | 12 970 |
-| Valorisation culturelle et commerciale | 0 | 115 | 115 | 0 | 0 | 0 | 0 | 115 | 115 |
-| + | 21 | 80 | 75 | 0 | 0 | 0 | 0 | 101 | 96 |
-| Total | 10 589 | 6 802 | 6 802 | 0 | 0 | 427 | 427 | 17 818 | 17 818 |
-| + | 11 333 | 7 274 | 8 086 | 0 | 0 | 933 | 1 452 | 19 541 | 20 871 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 2 189 | 4 135 | 4 135 | 0 | 0 | 0 | 0 | 6 324 | 6 324 |
+| + | Compte financier * | 2 372 | 4 457 | 5 102 | 0 | 0 | 0 | 0 | 6 829 | 7 474 |
+| Education artistique et culturelle | Budget initial | 0 | 300 | 300 | 0 | 0 | 0 | 0 | 300 | 300 |
+| + | Compte financier * | 44 | 305 | 287 | 0 | 0 | 0 | 0 | 349 | 332 |
+| Théâtre en ordre de marche | Budget initial | 8 400 | 2 252 | 2 252 | 0 | 0 | 427 | 427 | 11 079 | 11 079 |
+| + | Compte financier * | 8 896 | 2 433 | 2 622 | 0 | 0 | 933 | 1 452 | 12 262 | 12 970 |
+| Valorisation culturelle et commerciale | Budget initial | 0 | 115 | 115 | 0 | 0 | 0 | 0 | 115 | 115 |
+| + | Compte financier * | 21 | 80 | 75 | 0 | 0 | 0 | 0 | 101 | 96 |
+| Total | Budget initial | 10 589 | 6 802 | 6 802 | 0 | 0 | 427 | 427 | 17 818 | 17 818 |
+| + | Compte financier * | 11 333 | 7 274 | 8 086 | 0 | 0 | 933 | 1 452 | 19 541 | 20 871 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -13689,27 +13689,27 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p309-t568 pages=309 unite="(en milliers d'euros)" -->
+<!-- tableau id=p309-t568 pages=309 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 437 | 2 374 | 2 525 | 0 | 0 | 202 | 202 | 4 012 | 4 163 |
-| + | 2 010 | 2 424 | 2 798 | 0 | 0 | 606 | 200 | 5 040 | 5 008 |
-| Education artistique et culturelle - Médiation | 191 | 326 | 326 | 0 | 0 | 0 | 0 | 517 | 517 |
-| + | 127 | 203 | 191 | 0 | 0 | 0 | 0 | 330 | 317 |
-| Enseignement, services communs et | 217 | 216 | 216 | 0 | 0 | 110 | 110 | 543 | 543 |
-| + | 134 | 316 | 319 | 77 | 77 | 267 | 206 | 794 | 736 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 532 | 39 | 39 | 0 | 0 | 0 | 0 | 571 | 571 |
-| + | 369 | 35 | 32 | 0 | 0 | 1 | 0 | 404 | 401 |
-| Théâtre en ordre de marche ou Fonctions | 5 815 | 1 718 | 1 883 | 0 | 0 | 614 | 1 644 | 8 147 | 9 342 |
-| + | 6 164 | 1 740 | 1 654 | 0 | 0 | 794 | 1 549 | 8 699 | 9 367 |
-| support |  |  |  |  |  |  |  |  |  |
-| Valorisation culturelle et commerciale | 14 | 83 | 83 | 0 | 0 | 0 | 0 | 97 | 97 |
-| + | 0 | 66 | 113 | 0 | 0 | 0 | 0 | 66 | 113 |
-| Total | 8 206 | 4 755 | 5 071 | 0 | 0 | 926 | 1 956 | 13 888 | 15 233 |
-| + | 8 802 | 4 785 | 5 106 | 77 | 77 | 1 668 | 1 956 | 15 333 | 15 942 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 437 | 2 374 | 2 525 | 0 | 0 | 202 | 202 | 4 012 | 4 163 |
+| + | Compte financier * | 2 010 | 2 424 | 2 798 | 0 | 0 | 606 | 200 | 5 040 | 5 008 |
+| Education artistique et culturelle - Médiation | Budget initial | 191 | 326 | 326 | 0 | 0 | 0 | 0 | 517 | 517 |
+| + | Compte financier * | 127 | 203 | 191 | 0 | 0 | 0 | 0 | 330 | 317 |
+| Enseignement, services communs et | Budget initial | 217 | 216 | 216 | 0 | 0 | 110 | 110 | 543 | 543 |
+| + | Compte financier * | 134 | 316 | 319 | 77 | 77 | 267 | 206 | 794 | 736 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 532 | 39 | 39 | 0 | 0 | 0 | 0 | 571 | 571 |
+| + | Compte financier * | 369 | 35 | 32 | 0 | 0 | 1 | 0 | 404 | 401 |
+| Théâtre en ordre de marche ou Fonctions | Budget initial | 5 815 | 1 718 | 1 883 | 0 | 0 | 614 | 1 644 | 8 147 | 9 342 |
+| + | Compte financier * | 6 164 | 1 740 | 1 654 | 0 | 0 | 794 | 1 549 | 8 699 | 9 367 |
+| + support |  |  |  |  |  |  |  |  |  |  |
+| Valorisation culturelle et commerciale | Budget initial | 14 | 83 | 83 | 0 | 0 | 0 | 0 | 97 | 97 |
+| + | Compte financier * | 0 | 66 | 113 | 0 | 0 | 0 | 0 | 66 | 113 |
+| Total | Budget initial | 8 206 | 4 755 | 5 071 | 0 | 0 | 926 | 1 956 | 13 888 | 15 233 |
+| + | Compte financier * | 8 802 | 4 785 | 5 106 | 77 | 77 | 1 668 | 1 956 | 15 333 | 15 942 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -13944,23 +13944,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p314-t568 pages=314 unite="(en milliers d'euros)" -->
+<!-- tableau id=p314-t568 pages=314 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 1 765 | 2 748 | 0 | 0 | 620 | 424 | 2 385 | 3 172 |
-| + | 0 | 1 898 | 2 790 | 0 | 0 | 399 | 118 | 2 297 | 2 908 |
-| Collections | 0 | 1 924 | 1 774 | 0 | 0 | 1 410 | 1 206 | 3 334 | 2 980 |
-| + | 0 | 2 242 | 1 748 | 0 | 0 | 2 089 | 1 328 | 4 331 | 3 076 |
-| Fonctions supports | 0 | 1 170 | 1 020 | 0 | 0 | 290 | 290 | 1 460 | 1 310 |
-| + | 8 | 1 504 | 1 367 | 0 | 0 | 56 | 10 | 1 568 | 1 385 |
-| Production | 0 | 220 | 220 | 0 | 0 | 750 | 480 | 970 | 700 |
-| + | 0 | 297 | 254 | 0 | 0 | 511 | 324 | 808 | 578 |
-| Publics/programmation culturelle | 0 | 820 | 870 | 0 | 0 | 0 | 0 | 820 | 870 |
-| + | 0 | 1 351 | 1 172 | 0 | 0 | 0 | 0 | 1 351 | 1 172 |
-| Total | 0 | 5 899 | 6 632 | 0 | 0 | 3 070 | 2 400 | 8 969 | 9 032 |
-| + | 8 | 7 292 | 7 331 | 0 | 0 | 3 055 | 1 780 | 10 355 | 9 119 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 1 765 | 2 748 | 0 | 0 | 620 | 424 | 2 385 | 3 172 |
+| + | Compte financier * | 0 | 1 898 | 2 790 | 0 | 0 | 399 | 118 | 2 297 | 2 908 |
+| Collections | Budget initial | 0 | 1 924 | 1 774 | 0 | 0 | 1 410 | 1 206 | 3 334 | 2 980 |
+| + | Compte financier * | 0 | 2 242 | 1 748 | 0 | 0 | 2 089 | 1 328 | 4 331 | 3 076 |
+| Fonctions supports | Budget initial | 0 | 1 170 | 1 020 | 0 | 0 | 290 | 290 | 1 460 | 1 310 |
+| + | Compte financier * | 8 | 1 504 | 1 367 | 0 | 0 | 56 | 10 | 1 568 | 1 385 |
+| Production | Budget initial | 0 | 220 | 220 | 0 | 0 | 750 | 480 | 970 | 700 |
+| + | Compte financier * | 0 | 297 | 254 | 0 | 0 | 511 | 324 | 808 | 578 |
+| Publics/programmation culturelle | Budget initial | 0 | 820 | 870 | 0 | 0 | 0 | 0 | 820 | 870 |
+| + | Compte financier * | 0 | 1 351 | 1 172 | 0 | 0 | 0 | 0 | 1 351 | 1 172 |
+| Total | Budget initial | 0 | 5 899 | 6 632 | 0 | 0 | 3 070 | 2 400 | 8 969 | 9 032 |
+| + | Compte financier * | 8 | 7 292 | 7 331 | 0 | 0 | 3 055 | 1 780 | 10 355 | 9 119 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -14490,46 +14490,46 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p330-t263 pages=330 -->
+<!-- tableau id=p330-t263 pages=330 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | 139 663 523 | 5 797 169 | 103 599 936 | 9 468 800 | 258 529 428 | 260 329 428 |
-| + d'enseignement supérieur et insertion professionnelle | 145 776 940 | 1 410 000 | 91 389 322 | 13 878 991 | 252 455 253 |  |
-| 02 – Soutien à la démocratisation et à | 4 000 000 | 15 000 000 | 362 174 454 |  | 381 174 454 | 381 174 454 |
-| + l'éducation artistique et culturelle | 9 294 845 | 57 420 | 385 727 024 |  | 395 079 289 |  |
-| 03 – Langue française et langues de |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France | 389 518 |  | 3 704 765 |  | 4 094 283 |  |
-| 04 – Recherche culturelle et culture | 105 628 216 | 451 140 | 4 692 058 | 1 648 190 | 112 419 604 | 113 349 604 |
-| + scientifique et technique | 98 973 928 | 305 877 | 3 823 745 | 5 448 358 | 108 551 907 |  |
-| Total des AE prévues en LFI | 249 291 739 | 21 248 309 | 474 690 786 | 11 116 990 | 756 347 824 | 759 077 824 |
-| Ouvertures / annulations par FdC et AdP +8 168 366 (hors titre 2) |  |  |  |  | \+8 168 366 |  |
-| Ouvertures / annulations +16 255 257 (hors titre 2) hors FdC et AdP |  |  |  |  | \+16 255 257 |  |
-| Total des AE ouvertes 780 771 447 (hors titre 2) |  |  |  |  | 780 771 447 |  |
-| Total des AE consommées | 254 435 231 | 1 773 297 | 484 644 856 | 19 327 349 | 760 180 732 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements | Prévision LFI 2022 | 139 663 523 | 5 797 169 | 103 599 936 | 9 468 800 | 258 529 428 | 260 329 428 |
+| + d'enseignement supérieur et insertion professionnelle | Consommation 2022 | 145 776 940 | 1 410 000 | 91 389 322 | 13 878 991 | 252 455 253 |  |
+| 02 – Soutien à la démocratisation et à | Prévision LFI 2022 | 4 000 000 | 15 000 000 | 362 174 454 |  | 381 174 454 | 381 174 454 |
+| + l'éducation artistique et culturelle | Consommation 2022 | 9 294 845 | 57 420 | 385 727 024 |  | 395 079 289 |  |
+| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| France |  | 389 518 |  | 3 704 765 |  | 4 094 283 |  |
+| 04 – Recherche culturelle et culture | Prévision LFI 2022 | 105 628 216 | 451 140 | 4 692 058 | 1 648 190 | 112 419 604 | 113 349 604 |
+| + scientifique et technique | Consommation 2022 | 98 973 928 | 305 877 | 3 823 745 | 5 448 358 | 108 551 907 |  |
+| Total des AE prévues en LFI |  | 249 291 739 | 21 248 309 | 474 690 786 | 11 116 990 | 756 347 824 | 759 077 824 |
+| Ouvertures / annulations par FdC et AdP +8 168 366 (hors titre 2) |  |  |  |  |  | \+8 168 366 |  |
+| Ouvertures / annulations +16 255 257 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+16 255 257 |  |
+| Total des AE ouvertes 780 771 447 (hors titre 2) |  |  |  |  |  | 780 771 447 |  |
+| Total des AE consommées |  | 254 435 231 | 1 773 297 | 484 644 856 | 19 327 349 | 760 180 732 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p330-t531 pages=330 -->
+<!-- tableau id=p330-t531 pages=330 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | 139 663 523 | 11 481 026 | 101 847 476 | 9 468 800 | 262 460 825 | 264 260 825 |
-| + d'enseignement supérieur et insertion professionnelle | 145 955 229 | 17 132 177 | 91 205 708 | 16 361 206 | 270 654 320 |  |
-| 02 – Soutien à la démocratisation et à | 4 000 000 | 3 000 000 | 362 347 753 |  | 369 347 753 | 369 347 753 |
-| + l'éducation artistique et culturelle | 9 434 093 | 57 420 | 376 808 838 |  | 386 300 351 |  |
-| 03 – Langue française et langues de |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France | 391 039 |  | 3 704 764 |  | 4 095 803 |  |
-| 04 – Recherche culturelle et culture | 105 066 238 | 451 140 | 4 692 058 | 1 648 190 | 111 857 626 | 112 787 626 |
-| + scientifique et technique | 99 104 291 | 315 502 | 3 829 505 | 5 448 358 | 108 697 656 |  |
-| Total des CP prévus en LFI | 248 729 761 | 14 932 166 | 473 111 625 | 11 116 990 | 747 890 542 | 750 620 542 |
-| Ouvertures / annulations par FdC et AdP +9 888 366 (hors titre 2) |  |  |  |  | \+9 888 366 |  |
-| Ouvertures / annulations +13 194 387 (hors titre 2) hors FdC et AdP |  |  |  |  | \+13 194 387 |  |
-| Total des CP ouverts 770 973 295 (hors titre 2) |  |  |  |  | 770 973 295 |  |
-| Total des CP consommés | 254 884 652 | 17 505 099 | 475 548 815 | 21 809 564 | 769 748 130 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements | Prévision LFI 2022 | 139 663 523 | 11 481 026 | 101 847 476 | 9 468 800 | 262 460 825 | 264 260 825 |
+| + d'enseignement supérieur et insertion professionnelle | Consommation 2022 | 145 955 229 | 17 132 177 | 91 205 708 | 16 361 206 | 270 654 320 |  |
+| 02 – Soutien à la démocratisation et à | Prévision LFI 2022 | 4 000 000 | 3 000 000 | 362 347 753 |  | 369 347 753 | 369 347 753 |
+| + l'éducation artistique et culturelle | Consommation 2022 | 9 434 093 | 57 420 | 376 808 838 |  | 386 300 351 |  |
+| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| France |  | 391 039 |  | 3 704 764 |  | 4 095 803 |  |
+| 04 – Recherche culturelle et culture | Prévision LFI 2022 | 105 066 238 | 451 140 | 4 692 058 | 1 648 190 | 111 857 626 | 112 787 626 |
+| + scientifique et technique | Consommation 2022 | 99 104 291 | 315 502 | 3 829 505 | 5 448 358 | 108 697 656 |  |
+| Total des CP prévus en LFI |  | 248 729 761 | 14 932 166 | 473 111 625 | 11 116 990 | 747 890 542 | 750 620 542 |
+| Ouvertures / annulations par FdC et AdP +9 888 366 (hors titre 2) |  |  |  |  |  | \+9 888 366 |  |
+| Ouvertures / annulations +13 194 387 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+13 194 387 |  |
+| Total des CP ouverts 770 973 295 (hors titre 2) |  |  |  |  |  | 770 973 295 |  |
+| Total des CP consommés |  | 254 884 652 | 17 505 099 | 475 548 815 | 21 809 564 | 769 748 130 |  |
 <!-- /tableau -->
 
 <!-- p. 331 -->
@@ -14539,40 +14539,40 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p331-t189 pages=331 -->
+<!-- tableau id=p331-t189 pages=331 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | 139 760 007 | 5 797 169 | 90 099 936 | 9 896 581 | 245 553 693 | 247 353 693 |
-| + d'enseignement supérieur et insertion professionnelle | 140 368 382 | 3 221 232 | 69 078 989 | 31 344 528 |  | 244 013 131 |
-| 02 – Soutien à la démocratisation et à | 4 000 000 |  | 216 180 506 |  | 220 180 506 | 220 180 506 |
-| + l'éducation artistique et culturelle | 8 777 710 | 57 420 | 254 163 197 | 100 000 |  | 263 098 327 |
-| 03 – Langue française et langues de |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
-| + France | 310 390 |  | 3 974 116 |  |  | 4 284 506 |
-| 04 – Recherche culturelle et culture | 106 234 953 | 503 125 | 4 692 058 | 1 148 190 | 112 578 326 | 113 508 326 |
-| + scientifique et technique | 101 437 409 | 728 705 | 4 426 381 | 27 938 714 |  | 134 531 210 |
-| Total des AE prévues en LFI 249 994 960 6 300 294 314 196 838 11 044 771 |  |  |  |  | 581 536 863 | 584 266 863 |
-| Total des AE consommées 250 893 890 4 007 357 331 642 684 59 383 242 |  |  |  |  |  | 645 927 174 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements | Prévision LFI 2021 | 139 760 007 | 5 797 169 | 90 099 936 | 9 896 581 | 245 553 693 | 247 353 693 |
+| + d'enseignement supérieur et insertion professionnelle | Consommation 2021 | 140 368 382 | 3 221 232 | 69 078 989 | 31 344 528 |  | 244 013 131 |
+| 02 – Soutien à la démocratisation et à | Prévision LFI 2021 | 4 000 000 |  | 216 180 506 |  | 220 180 506 | 220 180 506 |
+| + l'éducation artistique et culturelle | Consommation 2021 | 8 777 710 | 57 420 | 254 163 197 | 100 000 |  | 263 098 327 |
+| 03 – Langue française et langues de | Prévision LFI 2021 |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
+| + France | Consommation 2021 | 310 390 |  | 3 974 116 |  |  | 4 284 506 |
+| 04 – Recherche culturelle et culture | Prévision LFI 2021 | 106 234 953 | 503 125 | 4 692 058 | 1 148 190 | 112 578 326 | 113 508 326 |
+| + scientifique et technique | Consommation 2021 | 101 437 409 | 728 705 | 4 426 381 | 27 938 714 |  | 134 531 210 |
+| Total des AE prévues en LFI 249 994 960 6 300 294 314 196 838 11 044 771 |  |  |  |  |  | 581 536 863 | 584 266 863 |
+| Total des AE consommées 250 893 890 4 007 357 331 642 684 59 383 242 |  |  |  |  |  |  | 645 927 174 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p331-t409 pages=331 -->
+<!-- tableau id=p331-t409 pages=331 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | 139 760 007 | 3 181 026 | 88 347 476 | 9 896 581 | 241 185 090 | 242 985 090 |
-| + d'enseignement supérieur et insertion professionnelle | 140 234 189 | 6 237 855 | 91 622 755 | 10 980 528 |  | 249 075 327 |
-| 02 – Soutien à la démocratisation et à | 4 000 000 |  | 216 353 805 |  | 220 353 805 | 220 353 805 |
-| + l'éducation artistique et culturelle | 8 774 449 |  | 255 040 805 | 100 000 |  | 263 915 254 |
-| 03 – Langue française et langues de |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
-| + France | 227 522 |  | 3 980 616 |  |  | 4 208 138 |
-| 04 – Recherche culturelle et culture | 105 540 455 | 503 125 | 4 692 058 | 1 148 190 | 111 883 828 | 112 813 828 |
-| + scientifique et technique | 100 547 590 | 1 656 801 | 4 610 440 | 27 938 714 |  | 134 753 545 |
-| Total des CP prévus en LFI 249 300 462 3 684 151 312 617 677 11 044 771 |  |  |  |  | 576 647 061 | 579 377 061 |
-| Total des CP consommés 249 783 750 7 894 656 355 254 617 39 019 242 |  |  |  |  |  | 651 952 264 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements | Prévision LFI 2021 | 139 760 007 | 3 181 026 | 88 347 476 | 9 896 581 | 241 185 090 | 242 985 090 |
+| + d'enseignement supérieur et insertion professionnelle | Consommation 2021 | 140 234 189 | 6 237 855 | 91 622 755 | 10 980 528 |  | 249 075 327 |
+| 02 – Soutien à la démocratisation et à | Prévision LFI 2021 | 4 000 000 |  | 216 353 805 |  | 220 353 805 | 220 353 805 |
+| + l'éducation artistique et culturelle | Consommation 2021 | 8 774 449 |  | 255 040 805 | 100 000 |  | 263 915 254 |
+| 03 – Langue française et langues de | Prévision LFI 2021 |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
+| + France | Consommation 2021 | 227 522 |  | 3 980 616 |  |  | 4 208 138 |
+| 04 – Recherche culturelle et culture | Prévision LFI 2021 | 105 540 455 | 503 125 | 4 692 058 | 1 148 190 | 111 883 828 | 112 813 828 |
+| + scientifique et technique | Consommation 2021 | 100 547 590 | 1 656 801 | 4 610 440 | 27 938 714 |  | 134 753 545 |
+| Total des CP prévus en LFI 249 300 462 3 684 151 312 617 677 11 044 771 |  |  |  |  |  | 576 647 061 | 579 377 061 |
+| Total des CP consommés 249 783 750 7 894 656 355 254 617 39 019 242 |  |  |  |  |  |  | 651 952 264 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -14745,24 +14745,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p335-t258 pages=335 -->
+<!-- tableau id=p335-t258 pages=335 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements |  | 258 529 428 | 260 329 428 |  | 262 460 825 | 264 260 825 |
-| + d'enseignement supérieur et insertion professionnelle |  | 252 455 253 | 252 455 253 |  | 270 654 320 | 270 654 320 |
-| 02 – Soutien à la démocratisation et à |  | 381 174 454 | 381 174 454 |  | 369 347 753 | 369 347 753 |
-| + l'éducation artistique et culturelle |  | 395 079 289 | 395 079 289 |  | 386 300 351 | 386 300 351 |
-| 03 – Langue française et langues de |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 4 094 283 | 4 094 283 |  | 4 095 803 | 4 095 803 |
-| 04 – Recherche culturelle et culture |  | 112 419 604 | 113 349 604 |  | 111 857 626 | 112 787 626 |
-| + scientifique et technique |  | 108 551 907 | 108 551 907 |  | 108 697 656 | 108 697 656 |
-| Total des crédits prévus en LFI * | 0 | 756 347 824 | 756 347 824 | 0 | 747 890 542 | 747 890 542 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+24 423 623 | \+24 423 623 |  | \+23 082 753 | \+23 082 753 |
-| Total des crédits ouverts | 0 | 780 771 447 | 780 771 447 | 0 | 770 973 295 | 770 973 295 |
-| Total des crédits consommés | 0 | 760 180 732 | 760 180 732 | 0 | 769 748 130 | 769 748 130 |
-| Crédits ouverts - crédits consommés |  | \+20 590 715 | \+20 590 715 |  | \+1 225 165 | \+1 225 165 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements | Prévision LFI |  | 258 529 428 | 260 329 428 |  | 262 460 825 | 264 260 825 |
+| + d'enseignement supérieur et insertion professionnelle | Consommation |  | 252 455 253 | 252 455 253 |  | 270 654 320 | 270 654 320 |
+| 02 – Soutien à la démocratisation et à | Prévision LFI |  | 381 174 454 | 381 174 454 |  | 369 347 753 | 369 347 753 |
+| + l'éducation artistique et culturelle | Consommation |  | 395 079 289 | 395 079 289 |  | 386 300 351 | 386 300 351 |
+| 03 – Langue française et langues de |  |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| France |  |  | 4 094 283 | 4 094 283 |  | 4 095 803 | 4 095 803 |
+| 04 – Recherche culturelle et culture | Prévision LFI |  | 112 419 604 | 113 349 604 |  | 111 857 626 | 112 787 626 |
+| + scientifique et technique | Consommation |  | 108 551 907 | 108 551 907 |  | 108 697 656 | 108 697 656 |
+| Total des crédits prévus en LFI * |  | 0 | 756 347 824 | 756 347 824 | 0 | 747 890 542 | 747 890 542 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+24 423 623 | \+24 423 623 |  | \+23 082 753 | \+23 082 753 |
+| Total des crédits ouverts |  | 0 | 780 771 447 | 780 771 447 | 0 | 770 973 295 | 770 973 295 |
+| Total des crédits consommés |  | 0 | 760 180 732 | 760 180 732 | 0 | 769 748 130 | 769 748 130 |
+| Crédits ouverts - crédits consommés |  |  | \+20 590 715 | \+20 590 715 |  | \+1 225 165 | \+1 225 165 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -16214,21 +16214,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p375-t568 pages=375 unite="(en milliers d'euros)" -->
+<!-- tableau id=p375-t568 pages=375 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 1 318 | 546 | 588 | 195 | 195 | 41 | 41 | 2 100 | 2 141 |
-| + | 1 297 | 767 | 768 | 218 | 218 | 54 | 53 | 2 335 | 2 336 |
-| Recherche | 34 | 68 | 68 | 0 | 0 | 0 | 0 | 102 | 102 |
-| + | 25 | 40 | 40 | 0 | 0 | 0 | 0 | 64 | 64 |
-| Support | 1 274 | 889 | 955 | 0 | 0 | 57 | 57 | 2 220 | 2 286 |
-| + | 1 319 | 603 | 912 | 0 | 0 | 89 | 44 | 2 011 | 2 275 |
-| Valorisation et diffusion culturelle | 2 | 44 | 51 | 0 | 0 | 0 | 0 | 46 | 53 |
-| + | 9 | 48 | 46 | 0 | 0 | 0 | 0 | 56 | 54 |
-| Total | 2 628 | 1 547 | 1 661 | 195 | 195 | 98 | 98 | 4 467 | 4 581 |
-| + | 2 649 | 1 458 | 1 765 | 218 | 218 | 142 | 98 | 4 467 | 4 730 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial | 1 318 | 546 | 588 | 195 | 195 | 41 | 41 | 2 100 | 2 141 |
+| + | Compte financier * | 1 297 | 767 | 768 | 218 | 218 | 54 | 53 | 2 335 | 2 336 |
+| Recherche | Budget initial | 34 | 68 | 68 | 0 | 0 | 0 | 0 | 102 | 102 |
+| + | Compte financier * | 25 | 40 | 40 | 0 | 0 | 0 | 0 | 64 | 64 |
+| Support | Budget initial | 1 274 | 889 | 955 | 0 | 0 | 57 | 57 | 2 220 | 2 286 |
+| + | Compte financier * | 1 319 | 603 | 912 | 0 | 0 | 89 | 44 | 2 011 | 2 275 |
+| Valorisation et diffusion culturelle | Budget initial | 2 | 44 | 51 | 0 | 0 | 0 | 0 | 46 | 53 |
+| + | Compte financier * | 9 | 48 | 46 | 0 | 0 | 0 | 0 | 56 | 54 |
+| Total | Budget initial | 2 628 | 1 547 | 1 661 | 195 | 195 | 98 | 98 | 4 467 | 4 581 |
+| + | Compte financier * | 2 649 | 1 458 | 1 765 | 218 | 218 | 142 | 98 | 4 467 | 4 730 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -16503,22 +16503,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p381-t141 pages=381 unite="(en milliers d'euros)" -->
+<!-- tableau id=p381-t141 pages=381 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et | 7 806 | 1 118 | 1 062 | 0 | 0 | 590 | 752 | 9 514 | 9 621 |
-| + | 7 687 | 1 296 | 1 294 | 0 | 0 | 428 | 774 | 9 411 | 9 756 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 4 292 | 1 849 | 1 757 | 0 | 0 | 1 389 | 8 219 | 7 530 | 14 268 |
-| + | 4 849 | 1 854 | 1 822 | 0 | 0 | 201 | 4 823 | 6 904 | 11 493 |
-| Recherche | 7 | 49 | 47 | 0 | 0 | 0 | 0 | 56 | 54 |
-| + | 6 | 34 | 64 | 0 | 0 | 0 | 0 | 40 | 71 |
-| Valorisation et diffusion culturelle | 0 | 48 | 46 | 0 | 0 | 0 | 0 | 48 | 46 |
-| + | 0 | 68 | 49 | 0 | 0 | 0 | 0 | 68 | 49 |
-| Total | 12 105 | 3 064 | 2 911 | 0 | 0 | 1 979 | 8 971 | 17 148 | 23 988 |
-| + | 12 542 | 3 250 | 3 229 | 0 | 0 | 629 | 5 597 | 16 422 | 21 368 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et | Budget initial | 7 806 | 1 118 | 1 062 | 0 | 0 | 590 | 752 | 9 514 | 9 621 |
+| + | Compte financier * | 7 687 | 1 296 | 1 294 | 0 | 0 | 428 | 774 | 9 411 | 9 756 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 4 292 | 1 849 | 1 757 | 0 | 0 | 1 389 | 8 219 | 7 530 | 14 268 |
+| + | Compte financier * | 4 849 | 1 854 | 1 822 | 0 | 0 | 201 | 4 823 | 6 904 | 11 493 |
+| Recherche | Budget initial | 7 | 49 | 47 | 0 | 0 | 0 | 0 | 56 | 54 |
+| + | Compte financier * | 6 | 34 | 64 | 0 | 0 | 0 | 0 | 40 | 71 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 48 | 46 | 0 | 0 | 0 | 0 | 48 | 46 |
+| + | Compte financier * | 0 | 68 | 49 | 0 | 0 | 0 | 0 | 68 | 49 |
+| Total | Budget initial | 12 105 | 3 064 | 2 911 | 0 | 0 | 1 979 | 8 971 | 17 148 | 23 988 |
+| + | Compte financier * | 12 542 | 3 250 | 3 229 | 0 | 0 | 629 | 5 597 | 16 422 | 21 368 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -16820,22 +16820,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p387-t384 pages=387 unite="(en milliers d'euros)" -->
+<!-- tableau id=p387-t384 pages=387 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et | 16 711 | 1 615 | 1 605 | 0 | 0 | 1 348 | 1 582 | 19 674 | 19 898 |
-| + | 16 098 | 1 630 | 1 613 | 0 | 0 | 991 | 1 199 | 18 718 | 18 910 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 5 410 | 9 474 | 6 547 | 0 | 0 | 5 668 | 8 462 | 20 552 | 20 419 |
-| + | 5 371 | 9 332 | 6 229 | 0 | 0 | 4 660 | 5 676 | 19 362 | 17 275 |
-| Recherche | 30 | 60 | 60 | 0 | 0 | 0 | 0 | 90 | 90 |
-| + | 9 | 40 | 24 | 0 | 0 | 0 | 0 | 48 | 32 |
-| Valorisation et diffusion culturelle | 0 | 793 | 807 | 0 | 0 | 0 | 0 | 793 | 807 |
-| + | 0 | 654 | 665 | 0 | 0 | 84 | 84 | 737 | 749 |
-| Total | 22 151 | 11 942 | 9 019 | 0 | 0 | 7 016 | 10 044 | 41 109 | 41 214 |
-| + | 21 477 | 11 655 | 8 531 | 0 | 0 | 5 734 | 6 959 | 38 866 | 36 966 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et | Budget initial | 16 711 | 1 615 | 1 605 | 0 | 0 | 1 348 | 1 582 | 19 674 | 19 898 |
+| + | Compte financier * | 16 098 | 1 630 | 1 613 | 0 | 0 | 991 | 1 199 | 18 718 | 18 910 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 5 410 | 9 474 | 6 547 | 0 | 0 | 5 668 | 8 462 | 20 552 | 20 419 |
+| + | Compte financier * | 5 371 | 9 332 | 6 229 | 0 | 0 | 4 660 | 5 676 | 19 362 | 17 275 |
+| Recherche | Budget initial | 30 | 60 | 60 | 0 | 0 | 0 | 0 | 90 | 90 |
+| + | Compte financier * | 9 | 40 | 24 | 0 | 0 | 0 | 0 | 48 | 32 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 793 | 807 | 0 | 0 | 0 | 0 | 793 | 807 |
+| + | Compte financier * | 0 | 654 | 665 | 0 | 0 | 84 | 84 | 737 | 749 |
+| Total | Budget initial | 22 151 | 11 942 | 9 019 | 0 | 0 | 7 016 | 10 044 | 41 109 | 41 214 |
+| + | Compte financier * | 21 477 | 11 655 | 8 531 | 0 | 0 | 5 734 | 6 959 | 38 866 | 36 966 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17078,22 +17078,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p392-t568 pages=392 unite="(en milliers d'euros)" -->
+<!-- tableau id=p392-t568 pages=392 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 0 | 439 | 459 | 0 | 0 | 210 | 180 | 649 | 639 |
-| + | 0 | 800 | 824 | 0 | 0 | 145 | 35 | 945 | 860 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 3 968 | 1 912 | 2 238 | 0 | 0 | 140 | 839 | 6 019 | 7 045 |
-| + | 3 796 | 1 841 | 2 393 | 0 | 0 | 252 | 982 | 5 890 | 7 171 |
-| Recherche | 0 | 83 | 99 | 0 | 0 | 0 | 0 | 83 | 99 |
-| + | 0 | 123 | 105 | 0 | 0 | 0 | 0 | 123 | 105 |
-| Valorisation et diffusion culturelle | 0 | 140 | 442 | 0 | 0 | 0 | 0 | 140 | 442 |
-| + | 0 | 118 | 477 | 0 | 0 | 0 | 0 | 118 | 477 |
-| Total | 3 968 | 2 573 | 3 238 | 0 | 0 | 350 | 1 019 | 6 891 | 8 225 |
-| + | 3 796 | 2 883 | 3 800 | 0 | 0 | 397 | 1 017 | 7 076 | 8 613 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et | Budget initial | 0 | 439 | 459 | 0 | 0 | 210 | 180 | 649 | 639 |
+| + | Compte financier * | 0 | 800 | 824 | 0 | 0 | 145 | 35 | 945 | 860 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 3 968 | 1 912 | 2 238 | 0 | 0 | 140 | 839 | 6 019 | 7 045 |
+| + | Compte financier * | 3 796 | 1 841 | 2 393 | 0 | 0 | 252 | 982 | 5 890 | 7 171 |
+| Recherche | Budget initial | 0 | 83 | 99 | 0 | 0 | 0 | 0 | 83 | 99 |
+| + | Compte financier * | 0 | 123 | 105 | 0 | 0 | 0 | 0 | 123 | 105 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 140 | 442 | 0 | 0 | 0 | 0 | 140 | 442 |
+| + | Compte financier * | 0 | 118 | 477 | 0 | 0 | 0 | 0 | 118 | 477 |
+| Total | Budget initial | 3 968 | 2 573 | 3 238 | 0 | 0 | 350 | 1 019 | 6 891 | 8 225 |
+| + | Compte financier * | 3 796 | 2 883 | 3 800 | 0 | 0 | 397 | 1 017 | 7 076 | 8 613 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17404,22 +17404,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p399-t394 pages=399 unite="(en milliers d'euros)" -->
+<!-- tableau id=p399-t394 pages=399 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 19 506 | 11 260 | 10 246 | 0 | 0 | 2 301 | 2 247 | 33 067 | 32 000 |
-| + | 18 922 | 10 804 | 11 063 | 0 | 0 | 1 211 | 1 476 | 30 937 | 31 461 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 9 497 | 15 686 | 17 383 | 0 | 0 | 17 995 | 31 224 | 43 178 | 58 104 |
-| + | 10 341 | 19 445 | 19 806 | 951 | 951 | 18 349 | 26 898 | 49 085 | 57 995 |
-| Recherche | 2 408 | 3 508 | 3 276 | 0 | 0 | 281 | 270 | 6 196 | 5 954 |
-| + | 2 191 | 3 429 | 3 501 | 0 | 0 | 305 | 306 | 5 925 | 5 998 |
-| Valorisation et diffusion culturelle | 977 | 1 770 | 1 817 | 0 | 0 | 14 | 32 | 2 762 | 2 826 |
-| + | 1 154 | 2 573 | 2 594 | 0 | 0 | 321 | 328 | 4 048 | 4 077 |
-| Total | 32 387 | 32 225 | 32 724 | 0 | 0 | 20 591 | 33 774 | 85 203 | 98 884 |
-| + | 32 608 | 36 250 | 36 964 | 951 | 951 | 20 186 | 29 008 | 89 996 | 99 531 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et | Budget initial | 19 506 | 11 260 | 10 246 | 0 | 0 | 2 301 | 2 247 | 33 067 | 32 000 |
+| + | Compte financier * | 18 922 | 10 804 | 11 063 | 0 | 0 | 1 211 | 1 476 | 30 937 | 31 461 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 9 497 | 15 686 | 17 383 | 0 | 0 | 17 995 | 31 224 | 43 178 | 58 104 |
+| + | Compte financier * | 10 341 | 19 445 | 19 806 | 951 | 951 | 18 349 | 26 898 | 49 085 | 57 995 |
+| Recherche | Budget initial | 2 408 | 3 508 | 3 276 | 0 | 0 | 281 | 270 | 6 196 | 5 954 |
+| + | Compte financier * | 2 191 | 3 429 | 3 501 | 0 | 0 | 305 | 306 | 5 925 | 5 998 |
+| Valorisation et diffusion culturelle | Budget initial | 977 | 1 770 | 1 817 | 0 | 0 | 14 | 32 | 2 762 | 2 826 |
+| + | Compte financier * | 1 154 | 2 573 | 2 594 | 0 | 0 | 321 | 328 | 4 048 | 4 077 |
+| Total | Budget initial | 32 387 | 32 225 | 32 724 | 0 | 0 | 20 591 | 33 774 | 85 203 | 98 884 |
+| + | Compte financier * | 32 608 | 36 250 | 36 964 | 951 | 951 | 20 186 | 29 008 | 89 996 | 99 531 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17710,22 +17710,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p405-t394 pages=405 unite="(en milliers d'euros)" -->
+<!-- tableau id=p405-t394 pages=405 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 3 882 | 2 494 | 2 457 | 0 | 0 | 837 | 880 | 7 213 | 7 219 |
-| + | 3 779 | 1 959 | 1 859 | 0 | 0 | 697 | 848 | 6 435 | 6 486 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 1 740 | 3 393 | 3 472 | 0 | 0 | 2 126 | 2 297 | 7 259 | 7 509 |
-| + | 1 571 | 3 418 | 3 571 | 0 | 0 | 2 220 | 2 113 | 7 208 | 7 254 |
-| Recherche | 99 | 897 | 923 | 0 | 0 | 10 | 10 | 1 006 | 1 032 |
-| + | 129 | 903 | 934 | 0 | 0 | 34 | 48 | 1 066 | 1 112 |
-| Valorisation et diffusion culturelle | 634 | 1 119 | 1 126 | 0 | 0 | 66 | 66 | 1 819 | 1 826 |
-| + | 564 | 1 284 | 1 242 | 0 | 0 | 29 | 27 | 1 877 | 1 833 |
-| Total | 6 355 | 7 903 | 7 977 | 0 | 0 | 3 039 | 3 253 | 17 297 | 17 586 |
-| + | 6 043 | 7 564 | 7 606 | 0 | 0 | 2 980 | 3 036 | 16 586 | 16 685 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et | Budget initial | 3 882 | 2 494 | 2 457 | 0 | 0 | 837 | 880 | 7 213 | 7 219 |
+| + | Compte financier * | 3 779 | 1 959 | 1 859 | 0 | 0 | 697 | 848 | 6 435 | 6 486 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 1 740 | 3 393 | 3 472 | 0 | 0 | 2 126 | 2 297 | 7 259 | 7 509 |
+| + | Compte financier * | 1 571 | 3 418 | 3 571 | 0 | 0 | 2 220 | 2 113 | 7 208 | 7 254 |
+| Recherche | Budget initial | 99 | 897 | 923 | 0 | 0 | 10 | 10 | 1 006 | 1 032 |
+| + | Compte financier * | 129 | 903 | 934 | 0 | 0 | 34 | 48 | 1 066 | 1 112 |
+| Valorisation et diffusion culturelle | Budget initial | 634 | 1 119 | 1 126 | 0 | 0 | 66 | 66 | 1 819 | 1 826 |
+| + | Compte financier * | 564 | 1 284 | 1 242 | 0 | 0 | 29 | 27 | 1 877 | 1 833 |
+| Total | Budget initial | 6 355 | 7 903 | 7 977 | 0 | 0 | 3 039 | 3 253 | 17 297 | 17 586 |
+| + | Compte financier * | 6 043 | 7 564 | 7 606 | 0 | 0 | 2 980 | 3 036 | 16 586 | 16 685 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17995,22 +17995,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p410-t568 pages=410 unite="(en milliers d'euros)" -->
+<!-- tableau id=p410-t568 pages=410 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 5 241 | 807 | 857 | 0 | 0 | 374 | 374 | 6 422 | 6 472 |
-| + | 5 086 | 993 | 1 014 | 0 | 0 | 143 | 150 | 6 222 | 6 250 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 3 803 | 1 782 | 1 781 | 0 | 0 | 1 271 | 2 032 | 6 856 | 7 615 |
-| + | 3 674 | 1 807 | 1 846 | 0 | 0 | 494 | 1 316 | 5 975 | 6 836 |
-| Recherche | 700 | 574 | 579 | 0 | 0 | 20 | 20 | 1 294 | 1 299 |
-| + | 715 | 478 | 429 | 0 | 0 | 28 | 27 | 1 222 | 1 172 |
-| Valorisation et diffusion culturelle | 0 | 312 | 315 | 0 | 0 | 0 | 10 | 312 | 325 |
-| + | 0 | 228 | 217 | 0 | 0 | 3 | 13 | 231 | 230 |
-| Total | 9 744 | 3 475 | 3 532 | 0 | 0 | 1 665 | 2 435 | 14 884 | 15 712 |
-| + | 9 476 | 3 507 | 3 506 | 0 | 0 | 668 | 1 506 | 13 651 | 14 488 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et | Budget initial | 5 241 | 807 | 857 | 0 | 0 | 374 | 374 | 6 422 | 6 472 |
+| + | Compte financier * | 5 086 | 993 | 1 014 | 0 | 0 | 143 | 150 | 6 222 | 6 250 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 3 803 | 1 782 | 1 781 | 0 | 0 | 1 271 | 2 032 | 6 856 | 7 615 |
+| + | Compte financier * | 3 674 | 1 807 | 1 846 | 0 | 0 | 494 | 1 316 | 5 975 | 6 836 |
+| Recherche | Budget initial | 700 | 574 | 579 | 0 | 0 | 20 | 20 | 1 294 | 1 299 |
+| + | Compte financier * | 715 | 478 | 429 | 0 | 0 | 28 | 27 | 1 222 | 1 172 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 312 | 315 | 0 | 0 | 0 | 10 | 312 | 325 |
+| + | Compte financier * | 0 | 228 | 217 | 0 | 0 | 3 | 13 | 231 | 230 |
+| Total | Budget initial | 9 744 | 3 475 | 3 532 | 0 | 0 | 1 665 | 2 435 | 14 884 | 15 712 |
+| + | Compte financier * | 9 476 | 3 507 | 3 506 | 0 | 0 | 668 | 1 506 | 13 651 | 14 488 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -18275,21 +18275,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p416-t141 pages=416 unite="(en milliers d'euros)" -->
+<!-- tableau id=p416-t141 pages=416 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement et pédagogie | 4 662 | 1 185 | 1 185 | 0 | 0 | 449 | 449 | 6 296 | 6 296 |
-| + | 0 | 1 083 | 1 117 | 0 | 0 | 243 | 251 | 1 326 | 1 368 |
-| Fonctions supports | 907 | 2 916 | 2 886 | 0 | 0 | 365 | 2 682 | 4 188 | 6 475 |
-| + | 6 415 | 3 042 | 2 991 | 0 | 0 | 642 | 2 274 | 10 100 | 11 680 |
-| Recherche | 19 | 46 | 46 | 0 | 0 | 0 | 0 | 65 | 65 |
-| + | 0 | 29 | 29 | 0 | 0 | 0 | 0 | 29 | 29 |
-| Valorisation et développement culturel | 1 163 | 1 404 | 1 354 | 0 | 0 | 394 | 463 | 2 961 | 2 980 |
-| + | 0 | 1 392 | 1 214 | 0 | 0 | 323 | 346 | 1 715 | 1 561 |
-| Total | 6 751 | 5 551 | 5 471 | 0 | 0 | 1 208 | 3 594 | 13 510 | 15 816 |
-| + | 6 415 | 5 547 | 5 351 | 0 | 0 | 1 208 | 2 871 | 13 170 | 14 638 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement et pédagogie | Budget initial | 4 662 | 1 185 | 1 185 | 0 | 0 | 449 | 449 | 6 296 | 6 296 |
+| + | Compte financier * | 0 | 1 083 | 1 117 | 0 | 0 | 243 | 251 | 1 326 | 1 368 |
+| Fonctions supports | Budget initial | 907 | 2 916 | 2 886 | 0 | 0 | 365 | 2 682 | 4 188 | 6 475 |
+| + | Compte financier * | 6 415 | 3 042 | 2 991 | 0 | 0 | 642 | 2 274 | 10 100 | 11 680 |
+| Recherche | Budget initial | 19 | 46 | 46 | 0 | 0 | 0 | 0 | 65 | 65 |
+| + | Compte financier * | 0 | 29 | 29 | 0 | 0 | 0 | 0 | 29 | 29 |
+| Valorisation et développement culturel | Budget initial | 1 163 | 1 404 | 1 354 | 0 | 0 | 394 | 463 | 2 961 | 2 980 |
+| + | Compte financier * | 0 | 1 392 | 1 214 | 0 | 0 | 323 | 346 | 1 715 | 1 561 |
+| Total | Budget initial | 6 751 | 5 551 | 5 471 | 0 | 0 | 1 208 | 3 594 | 13 510 | 15 816 |
+| + | Compte financier * | 6 415 | 5 547 | 5 351 | 0 | 0 | 1 208 | 2 871 | 13 170 | 14 638 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -18562,22 +18562,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p421-t568 pages=421 unite="(en milliers d'euros)" -->
+<!-- tableau id=p421-t568 pages=421 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 3 929 | 425 | 435 | 155 | 155 | 112 | 151 | 4 621 | 4 669 |
-| + | 3 703 | 512 | 534 | 125 | 125 | 151 | 173 | 4 490 | 4 534 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 1 533 | 712 | 1 010 | 0 | 0 | 344 | 1 863 | 2 590 | 4 407 |
-| + | 1 528 | 739 | 1 001 | 0 | 0 | 717 | 1 354 | 2 984 | 3 883 |
-| Recherche | 260 | 249 | 249 | 0 | 0 | 0 | 200 | 509 | 709 |
-| + | 294 | 200 | 162 | 0 | 0 | 0 | 0 | 494 | 456 |
-| Valorisation et diffusion culturelle | 296 | 154 | 154 | 0 | 0 | 0 | 0 | 450 | 450 |
-| + | 353 | 152 | 136 | 0 | 0 | 0 | 0 | 504 | 488 |
-| Total | 6 018 | 1 541 | 1 848 | 155 | 155 | 456 | 2 214 | 8 170 | 10 235 |
-| + | 5 877 | 1 602 | 1 832 | 125 | 125 | 868 | 1 527 | 8 472 | 9 361 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et | Budget initial | 3 929 | 425 | 435 | 155 | 155 | 112 | 151 | 4 621 | 4 669 |
+| + | Compte financier * | 3 703 | 512 | 534 | 125 | 125 | 151 | 173 | 4 490 | 4 534 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 1 533 | 712 | 1 010 | 0 | 0 | 344 | 1 863 | 2 590 | 4 407 |
+| + | Compte financier * | 1 528 | 739 | 1 001 | 0 | 0 | 717 | 1 354 | 2 984 | 3 883 |
+| Recherche | Budget initial | 260 | 249 | 249 | 0 | 0 | 0 | 200 | 509 | 709 |
+| + | Compte financier * | 294 | 200 | 162 | 0 | 0 | 0 | 0 | 494 | 456 |
+| Valorisation et diffusion culturelle | Budget initial | 296 | 154 | 154 | 0 | 0 | 0 | 0 | 450 | 450 |
+| + | Compte financier * | 353 | 152 | 136 | 0 | 0 | 0 | 0 | 504 | 488 |
+| Total | Budget initial | 6 018 | 1 541 | 1 848 | 155 | 155 | 456 | 2 214 | 8 170 | 10 235 |
+| + | Compte financier * | 5 877 | 1 602 | 1 832 | 125 | 125 | 868 | 1 527 | 8 472 | 9 361 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -18825,23 +18825,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p426-t568 pages=426 unite="(en milliers d'euros)" -->
+<!-- tableau id=p426-t568 pages=426 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et | 2 788 | 1 227 | 1 227 | 0 | 0 | 240 | 240 | 4 255 | 4 255 |
-| + | 2 633 | 1 269 | 1 245 | 0 | 0 | 268 | 261 | 4 170 | 4 140 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 4 869 | 1 525 | 2 760 | 0 | 0 | 365 | 365 | 6 759 | 7 994 |
-| + | 5 007 | 1 436 | 2 763 | 0 | 0 | 177 | 164 | 6 620 | 7 933 |
-| Recherche | 26 | 19 | 19 | 0 | 0 | 0 | 0 | 45 | 45 |
-| + | 10 | 4 | 4 | 0 | 0 | 0 | 0 | 15 | 14 |
-| Valorisation et diffusion culturelles | 170 | 105 | 105 | 0 | 0 | 0 | 0 | 274 | 274 |
-| + | 111 | 74 | 76 | 0 | 0 | 0 | 0 | 185 | 187 |
-| Démocratisation |  |  |  |  |  |  |  |  |  |
-| Total | 7 853 | 2 876 | 4 110 | 0 | 0 | 605 | 605 | 11 334 | 12 569 |
-| + | 7 761 | 2 783 | 4 088 | 0 | 0 | 445 | 425 | 10 989 | 12 274 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et | Budget initial | 2 788 | 1 227 | 1 227 | 0 | 0 | 240 | 240 | 4 255 | 4 255 |
+| + | Compte financier * | 2 633 | 1 269 | 1 245 | 0 | 0 | 268 | 261 | 4 170 | 4 140 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 4 869 | 1 525 | 2 760 | 0 | 0 | 365 | 365 | 6 759 | 7 994 |
+| + | Compte financier * | 5 007 | 1 436 | 2 763 | 0 | 0 | 177 | 164 | 6 620 | 7 933 |
+| Recherche | Budget initial | 26 | 19 | 19 | 0 | 0 | 0 | 0 | 45 | 45 |
+| + | Compte financier * | 10 | 4 | 4 | 0 | 0 | 0 | 0 | 15 | 14 |
+| Valorisation et diffusion culturelles | Budget initial | 170 | 105 | 105 | 0 | 0 | 0 | 0 | 274 | 274 |
+| + | Compte financier * | 111 | 74 | 76 | 0 | 0 | 0 | 0 | 185 | 187 |
+| + Démocratisation |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 7 853 | 2 876 | 4 110 | 0 | 0 | 605 | 605 | 11 334 | 12 569 |
+| + | Compte financier * | 7 761 | 2 783 | 4 088 | 0 | 0 | 445 | 425 | 10 989 | 12 274 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -19098,22 +19098,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p432-t394 pages=432 unite="(en milliers d'euros)" -->
+<!-- tableau id=p432-t394 pages=432 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 1 202 | 1 361 | 1 363 | 0 | 0 | 190 | 190 | 2 752 | 2 754 |
-| + | 1 212 | 1 240 | 1 169 | 0 | 0 | 98 | 139 | 2 550 | 2 521 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 4 356 | 1 055 | 2 052 | 0 | 0 | 124 | 209 | 5 534 | 6 616 |
-| + | 4 158 | 968 | 1 976 | 0 | 0 | 164 | 67 | 5 290 | 6 200 |
-| Recherche | 0 | 51 | 51 | 0 | 0 | 0 | 0 | 51 | 51 |
-| + | 0 | 44 | 43 | 0 | 0 | 0 | 0 | 44 | 43 |
-| Valorisation et diffusion culturelle | 0 | 85 | 85 | 0 | 0 | 40 | 40 | 125 | 125 |
-| + | 0 | 61 | 79 | 0 | 0 | 7 | 11 | 68 | 90 |
-| Total | 5 558 | 2 551 | 3 550 | 0 | 0 | 353 | 438 | 8 462 | 9 546 |
-| + | 5 370 | 2 313 | 3 267 | 0 | 0 | 269 | 217 | 7 952 | 8 854 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et | Budget initial | 1 202 | 1 361 | 1 363 | 0 | 0 | 190 | 190 | 2 752 | 2 754 |
+| + | Compte financier * | 1 212 | 1 240 | 1 169 | 0 | 0 | 98 | 139 | 2 550 | 2 521 |
+| + pédagogiques |  |  |  |  |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 4 356 | 1 055 | 2 052 | 0 | 0 | 124 | 209 | 5 534 | 6 616 |
+| + | Compte financier * | 4 158 | 968 | 1 976 | 0 | 0 | 164 | 67 | 5 290 | 6 200 |
+| Recherche | Budget initial | 0 | 51 | 51 | 0 | 0 | 0 | 0 | 51 | 51 |
+| + | Compte financier * | 0 | 44 | 43 | 0 | 0 | 0 | 0 | 44 | 43 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 85 | 85 | 0 | 0 | 40 | 40 | 125 | 125 |
+| + | Compte financier * | 0 | 61 | 79 | 0 | 0 | 7 | 11 | 68 | 90 |
+| Total | Budget initial | 5 558 | 2 551 | 3 550 | 0 | 0 | 353 | 438 | 8 462 | 9 546 |
+| + | Compte financier * | 5 370 | 2 313 | 3 267 | 0 | 0 | 269 | 217 | 7 952 | 8 854 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -19379,24 +19379,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p438-t384 pages=438 unite="(en milliers d'euros)" -->
+<!-- tableau id=p438-t384 pages=438 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 35 052 | 21 775 | 0 | 0 | 29 119 | 16 721 | 64 171 | 38 495 |
-| + | 0 | 21 989 | 20 491 | 0 | 0 | 4 638 | 3 995 | 26 627 | 24 485 |
-| Collections / Activités scientifiques et de | 0 | 716 | 783 | 0 | 0 | 90 | 281 | 806 | 1 063 |
-| + | 0 | 742 | 896 | 0 | 0 | 70 | 66 | 812 | 962 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 70 271 | 9 935 | 10 338 | 0 | 0 | 965 | 709 | 81 171 | 81 317 |
-| + | 72 261 | 9 612 | 9 682 | 0 | 0 | 1 247 | 519 | 83 119 | 82 462 |
-| Programmation/ | 0 | 11 661 | 11 956 | 0 | 0 | 7 957 | 4 226 | 19 618 | 16 182 |
-| Production culturelle et scientifique | 0 | 9 354 | 10 340 | 0 | 0 | 11 051 | 3 874 | 20 405 | 14 214 |
-| Publics | 0 | 4 590 | 4 016 | 0 | 0 | 556 | 579 | 5 145 | 4 595 |
-| + | 0 | 5 422 | 5 752 | 0 | 0 | 353 | 384 | 5 775 | 6 135 |
-| Total | 70 271 | 61 954 | 48 867 | 0 | 0 | 38 686 | 22 515 | 170 911 | 141 653 |
-| + | 72 261 | 47 119 | 47 160 | 0 | 0 | 17 358 | 8 837 | 136 738 | 128 258 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 35 052 | 21 775 | 0 | 0 | 29 119 | 16 721 | 64 171 | 38 495 |
+| + | Compte financier * | 0 | 21 989 | 20 491 | 0 | 0 | 4 638 | 3 995 | 26 627 | 24 485 |
+| Collections / Activités scientifiques et de | Budget initial | 0 | 716 | 783 | 0 | 0 | 90 | 281 | 806 | 1 063 |
+| + | Compte financier * | 0 | 742 | 896 | 0 | 0 | 70 | 66 | 812 | 962 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 70 271 | 9 935 | 10 338 | 0 | 0 | 965 | 709 | 81 171 | 81 317 |
+| + | Compte financier * | 72 261 | 9 612 | 9 682 | 0 | 0 | 1 247 | 519 | 83 119 | 82 462 |
+| Programmation/ |  | 0 | 11 661 | 11 956 | 0 | 0 | 7 957 | 4 226 | 19 618 | 16 182 |
+| Production culturelle et scientifique |  | 0 | 9 354 | 10 340 | 0 | 0 | 11 051 | 3 874 | 20 405 | 14 214 |
+| Publics | Budget initial | 0 | 4 590 | 4 016 | 0 | 0 | 556 | 579 | 5 145 | 4 595 |
+| + | Compte financier * | 0 | 5 422 | 5 752 | 0 | 0 | 353 | 384 | 5 775 | 6 135 |
+| Total | Budget initial | 70 271 | 61 954 | 48 867 | 0 | 0 | 38 686 | 22 515 | 170 911 | 141 653 |
+| + | Compte financier * | 72 261 | 47 119 | 47 160 | 0 | 0 | 17 358 | 8 837 | 136 738 | 128 258 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -19821,38 +19821,38 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p450-t263 pages=450 -->
+<!-- tableau id=p450-t263 pages=450 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
-| + |  | 711 001 |  | 6 654 283 |  | 7 365 284 |  |
-| 07 – Fonctions de soutien du ministère | 683 272 805 | 76 075 826 | 10 605 843 |  |  | 769 954 474 | 769 954 474 |
-| + | 691 887 744 | 79 479 294 | 2 963 195 | 3 782 538 | 897 150 | 779 009 921 |  |
-| Total des AE prévues en LFI | 683 272 805 | 76 075 826 | 10 605 843 | 7 385 969 | 0 | 777 340 443 | 777 340 443 |
-| Ouvertures / annulations +27 417 +1 769 834 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+1 797 251 |  |
-| Ouvertures / annulations +9 638 241 +681 732 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+10 319 973 |  |
-| Total des AE ouvertes 692 938 463 96 519 205 (hors titre 2) |  |  |  |  |  | 789 457 668 |  |
-| Total des AE consommées | 691 887 744 | 80 190 295 | 2 963 195 | 10 436 821 | 897 150 | 786 375 205 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI 2022 |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Consommation 2022 |  | 711 001 |  | 6 654 283 |  | 7 365 284 |  |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2022 | 683 272 805 | 76 075 826 | 10 605 843 |  |  | 769 954 474 | 769 954 474 |
+| + | Consommation 2022 | 691 887 744 | 79 479 294 | 2 963 195 | 3 782 538 | 897 150 | 779 009 921 |  |
+| Total des AE prévues en LFI |  | 683 272 805 | 76 075 826 | 10 605 843 | 7 385 969 | 0 | 777 340 443 | 777 340 443 |
+| Ouvertures / annulations +27 417 +1 769 834 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+1 797 251 |  |
+| Ouvertures / annulations +9 638 241 +681 732 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+10 319 973 |  |
+| Total des AE ouvertes 692 938 463 96 519 205 (hors titre 2) |  |  |  |  |  |  | 789 457 668 |  |
+| Total des AE consommées |  | 691 887 744 | 80 190 295 | 2 963 195 | 10 436 821 | 897 150 | 786 375 205 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p450-t488 pages=450 -->
+<!-- tableau id=p450-t488 pages=450 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
-| + |  | 613 705 |  | 6 649 183 |  | 7 262 888 |  |
-| 07 – Fonctions de soutien du ministère | 683 272 805 | 74 149 377 | 10 605 843 |  |  | 768 028 025 | 769 028 025 |
-| + | 691 887 744 | 77 418 723 | 2 961 038 | 3 751 351 | 897 150 | 776 916 005 |  |
-| Total des CP prévus en LFI | 683 272 805 | 74 149 377 | 10 605 843 | 7 385 969 | 0 | 775 413 994 | 776 413 994 |
-| Ouvertures / annulations +27 417 +1 769 834 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+1 797 251 |  |
-| Ouvertures / annulations +9 638 241 +1 121 778 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+10 760 019 |  |
-| Total des CP ouverts 692 938 463 95 032 801 (hors titre 2) |  |  |  |  |  | 787 971 264 |  |
-| Total des CP consommés | 691 887 744 | 78 032 429 | 2 961 038 | 10 400 533 | 897 150 | 784 178 894 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI 2022 |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Consommation 2022 |  | 613 705 |  | 6 649 183 |  | 7 262 888 |  |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2022 | 683 272 805 | 74 149 377 | 10 605 843 |  |  | 768 028 025 | 769 028 025 |
+| + | Consommation 2022 | 691 887 744 | 77 418 723 | 2 961 038 | 3 751 351 | 897 150 | 776 916 005 |  |
+| Total des CP prévus en LFI |  | 683 272 805 | 74 149 377 | 10 605 843 | 7 385 969 | 0 | 775 413 994 | 776 413 994 |
+| Ouvertures / annulations +27 417 +1 769 834 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+1 797 251 |  |
+| Ouvertures / annulations +9 638 241 +1 121 778 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+10 760 019 |  |
+| Total des CP ouverts 692 938 463 95 032 801 (hors titre 2) |  |  |  |  |  |  | 787 971 264 |  |
+| Total des CP consommés |  | 691 887 744 | 78 032 429 | 2 961 038 | 10 400 533 | 897 150 | 784 178 894 |  |
 <!-- /tableau -->
 
 <!-- p. 451 -->
@@ -19862,32 +19862,32 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p451-t189 pages=451 -->
+<!-- tableau id=p451-t189 pages=451 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
-| + |  | 74 273 |  | 6 790 720 |  |  | 6 864 994 |
-| 07 – Fonctions de soutien du ministère | 665 213 470 | 72 062 009 | 10 605 843 |  |  | 747 881 322 | 748 241 322 |
-| + | 659 817 548 | 74 874 433 | 801 992 | 859 985 | 3 018 000 |  | 739 371 957 |
-| Total des AE prévues en LFI 665 213 470 72 062 009 10 605 843 7 385 969 0 |  |  |  |  |  | 755 267 291 | 755 627 291 |
-| Total des AE consommées 659 817 548 74 948 706 801 992 7 650 705 3 018 000 |  |  |  |  |  |  | 746 236 951 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI 2021 |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Consommation 2021 |  | 74 273 |  | 6 790 720 |  |  | 6 864 994 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2021 | 665 213 470 | 72 062 009 | 10 605 843 |  |  | 747 881 322 | 748 241 322 |
+| + | Consommation 2021 | 659 817 548 | 74 874 433 | 801 992 | 859 985 | 3 018 000 |  | 739 371 957 |
+| Total des AE prévues en LFI 665 213 470 72 062 009 10 605 843 7 385 969 0 |  |  |  |  |  |  | 755 267 291 | 755 627 291 |
+| Total des AE consommées 659 817 548 74 948 706 801 992 7 650 705 3 018 000 |  |  |  |  |  |  |  | 746 236 951 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p451-t358 pages=451 -->
+<!-- tableau id=p451-t358 pages=451 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
-| + |  | 67 761 |  | 6 788 520 |  |  | 6 856 282 |
-| 07 – Fonctions de soutien du ministère | 665 213 470 | 68 307 830 | 10 605 843 |  |  | 744 127 143 | 744 487 143 |
-| + | 659 817 548 | 70 837 790 | 2 015 178 | 784 904 | 3 018 000 |  | 736 473 419 |
-| Total des CP prévus en LFI 665 213 470 68 307 830 10 605 843 7 385 969 0 |  |  |  |  |  | 751 513 112 | 751 873 112 |
-| Total des CP consommés 659 817 548 70 905 551 2 015 178 7 573 424 3 018 000 |  |  |  |  |  |  | 743 329 701 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI 2021 |  |  |  | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Consommation 2021 |  | 67 761 |  | 6 788 520 |  |  | 6 856 282 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2021 | 665 213 470 | 68 307 830 | 10 605 843 |  |  | 744 127 143 | 744 487 143 |
+| + | Consommation 2021 | 659 817 548 | 70 837 790 | 2 015 178 | 784 904 | 3 018 000 |  | 736 473 419 |
+| Total des CP prévus en LFI 665 213 470 68 307 830 10 605 843 7 385 969 0 |  |  |  |  |  |  | 751 513 112 | 751 873 112 |
+| Total des CP consommés 659 817 548 70 905 551 2 015 178 7 573 424 3 018 000 |  |  |  |  |  |  |  | 743 329 701 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -20096,20 +20096,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p456-t258 pages=456 -->
+<!-- tableau id=p456-t258 pages=456 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  | 7 385 969 | 7 385 969 |  | 7 385 969 | 7 385 969 |
-| + |  | 7 365 284 | 7 365 284 |  | 7 262 888 | 7 262 888 |
-| 07 – Fonctions de soutien du ministère | 683 272 805 | 86 681 669 | 769 954 474 | 683 272 805 | 84 755 220 | 769 028 025 |
-| + | 691 887 744 | 87 122 177 | 779 009 921 | 691 887 744 | 85 028 262 | 776 916 005 |
-| Total des crédits prévus en LFI * | 683 272 805 | 94 067 638 | 777 340 443 | 683 272 805 | 92 141 189 | 775 413 994 |
-| Ouvertures / annulations y.c. FdC et AdP | \+9 665 658 | \+2 451 567 | \+12 117 225 | \+9 665 658 | \+2 891 612 | \+12 557 270 |
-| Total des crédits ouverts | 692 938 463 | 96 519 205 | 789 457 668 | 692 938 463 | 95 032 801 | 787 971 264 |
-| Total des crédits consommés | 691 887 744 | 94 487 461 | 786 375 205 | 691 887 744 | 92 291 150 | 784 178 894 |
-| Crédits ouverts - crédits consommés | \+1 050 719 | \+2 031 743 | \+3 082 463 | \+1 050 719 | \+2 741 651 | \+3 792 371 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI |  | 7 385 969 | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Consommation |  | 7 365 284 | 7 365 284 |  | 7 262 888 | 7 262 888 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI | 683 272 805 | 86 681 669 | 769 954 474 | 683 272 805 | 84 755 220 | 769 028 025 |
+| + | Consommation | 691 887 744 | 87 122 177 | 779 009 921 | 691 887 744 | 85 028 262 | 776 916 005 |
+| Total des crédits prévus en LFI * |  | 683 272 805 | 94 067 638 | 777 340 443 | 683 272 805 | 92 141 189 | 775 413 994 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+9 665 658 | \+2 451 567 | \+12 117 225 | \+9 665 658 | \+2 891 612 | \+12 557 270 |
+| Total des crédits ouverts |  | 692 938 463 | 96 519 205 | 789 457 668 | 692 938 463 | 95 032 801 | 787 971 264 |
+| Total des crédits consommés |  | 691 887 744 | 94 487 461 | 786 375 205 | 691 887 744 | 92 291 150 | 784 178 894 |
+| Crédits ouverts - crédits consommés |  | \+1 050 719 | \+2 031 743 | \+3 082 463 | \+1 050 719 | \+2 741 651 | \+3 792 371 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -21245,17 +21245,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p482-t189 pages=482 -->
+<!-- tableau id=p482-t189 pages=482 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | 0 | 119 | 2 | 0 | 2 | 0 |
-| + | 0 | 125 | 4 | 0 | 4 | 0 |
-| + | 0 | 120 | 1 | 0 | 0 | 0 |
-| Total | 0 | 119 | 2 | 0 | 2 | 0 |
-| + | 0 | 125 | 4 | 0 | 4 | 0 |
-| + | 0 | 120 | 1 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | Réalisation 2021 | 0 | 119 | 2 | 0 | 2 | 0 |
+| + | Prévision 2022 | 0 | 125 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2022 | 0 | 120 | 1 | 0 | 0 | 0 |
+| Total | Réalisation 2021 | 0 | 119 | 2 | 0 | 2 | 0 |
+| + | Prévision 2022 | 0 | 125 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2022 | 0 | 120 | 1 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2022 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->

@@ -207,41 +207,41 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t242 pages=11 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
-| + | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
-| › 01 Dette négociable | 44 718 000 000 | 47 917 000 000 | 44 718 000 000 | 47 917 000 000 |
-| + | 46 254 428 052 | 46 301 707 519 | 46 254 428 052 | 46 301 707 519 |
-| › 02 Dette non négociable | 3 000 000 | 1 000 000 | 3 000 000 | 1 000 000 |
-| + | 1 157 917 | 1 010 320 | 1 157 917 | 1 010 320 |
-| › 03 Trésorerie de l’Etat | 661 000 000 | 855 000 000 | 661 000 000 | 855 000 000 |
-| 114 Appels en garantie de l’État (crédits évaluatifs) | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
-| + | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
-| › 01 Agriculture et environnement | 1 100 000 | 1 100 000 | 1 100 000 | 1 100 000 |
-| › 02 Soutien au domaine social, logement, santé | 28 800 000 | 6 900 000 | 28 800 000 | 6 900 000 |
-| + | 27 292 221 | 5 100 000 | 27 292 221 | 5 100 000 |
-| › 03 Financement des entreprises et industrie | 0 | 10 000 000 | 0 | 10 000 000 |
-| + | 10 000 000 |  | 10 000 000 |  |
-| › 04 Développement international de l’économie française | 122 500 000 | 130 500 000 | 122 500 000 | 130 500 000 |
-| + | 99 600 000 | 116 400 000 | 99 600 000 | 116 400 000 |
-| › 05 Autres garanties | 74 900 000 | 40 900 000 | 74 900 000 | 40 900 000 |
-| + | 461 750 209 | 284 296 | 461 750 209 | 284 296 |
-| 145 Épargne | 1 121 513 783 | 773 776 591 | 1 121 513 783 | 773 776 591 |
-| + | 696 968 389 | 653 776 592 | 696 968 389 | 653 776 592 |
-| › 01 Épargne logement | 1 116 535 993 | 769 469 091 | 1 116 535 993 | 769 469 091 |
-| + | 692 640 632 | 650 133 061 | 692 640 632 | 650 133 061 |
-| › 02 Instruments de financement du logement | 4 977 790 | 4 307 500 | 4 977 790 | 4 307 500 |
-| + | 4 327 757 | 3 643 531 | 4 327 757 | 3 643 531 |
-| 168 Majoration de rentes | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
-| + | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
-| › 01 Participation de l’État aux majorations de rentes viagères | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
-| + | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
-| 336 Dotation en capital du Mécanisme européen de stabilité (nouveau) |  | 6 523 488 000 |  | 6 523 488 000 |
-| › 01 Dotation en capital du Mécanisme européen de stabilité (nouveau) |  | 6 523 488 000 |  | 6 523 488 000 |
-| 339 Recapitalisation de Dexia (nouveau) |  | 2 585 000 000 |  | 2 585 000 000 |
-| › 01 Recapitalisation de Dexia (nouveau) |  | 2 585 000 000 |  | 2 585 000 000 |
+<!-- tableau id=p011-t242 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
+| + | Consommation | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
+| › 01 Dette négociable | Prévision LFI y.c. FDC et ADP | 44 718 000 000 | 47 917 000 000 | 44 718 000 000 | 47 917 000 000 |
+| + | Consommation | 46 254 428 052 | 46 301 707 519 | 46 254 428 052 | 46 301 707 519 |
+| › 02 Dette non négociable | Prévision LFI y.c. FDC et ADP | 3 000 000 | 1 000 000 | 3 000 000 | 1 000 000 |
+| + | Consommation | 1 157 917 | 1 010 320 | 1 157 917 | 1 010 320 |
+| › 03 Trésorerie de l’Etat |  | 661 000 000 | 855 000 000 | 661 000 000 | 855 000 000 |
+| 114 Appels en garantie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
+| + | Consommation | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
+| › 01 Agriculture et environnement |  | 1 100 000 | 1 100 000 | 1 100 000 | 1 100 000 |
+| › 02 Soutien au domaine social, logement, santé | Prévision LFI y.c. FDC et ADP | 28 800 000 | 6 900 000 | 28 800 000 | 6 900 000 |
+| + | Consommation | 27 292 221 | 5 100 000 | 27 292 221 | 5 100 000 |
+| › 03 Financement des entreprises et industrie | Prévision LFI y.c. FDC et ADP | 0 | 10 000 000 | 0 | 10 000 000 |
+| + | Consommation | 10 000 000 |  | 10 000 000 |  |
+| › 04 Développement international de l’économie française | Prévision LFI y.c. FDC et ADP | 122 500 000 | 130 500 000 | 122 500 000 | 130 500 000 |
+| + | Consommation | 99 600 000 | 116 400 000 | 99 600 000 | 116 400 000 |
+| › 05 Autres garanties | Prévision LFI y.c. FDC et ADP | 74 900 000 | 40 900 000 | 74 900 000 | 40 900 000 |
+| + | Consommation | 461 750 209 | 284 296 | 461 750 209 | 284 296 |
+| 145 Épargne | Prévision LFI y.c. FDC et ADP | 1 121 513 783 | 773 776 591 | 1 121 513 783 | 773 776 591 |
+| + | Consommation | 696 968 389 | 653 776 592 | 696 968 389 | 653 776 592 |
+| › 01 Épargne logement | Prévision LFI y.c. FDC et ADP | 1 116 535 993 | 769 469 091 | 1 116 535 993 | 769 469 091 |
+| + | Consommation | 692 640 632 | 650 133 061 | 692 640 632 | 650 133 061 |
+| › 02 Instruments de financement du logement | Prévision LFI y.c. FDC et ADP | 4 977 790 | 4 307 500 | 4 977 790 | 4 307 500 |
+| + | Consommation | 4 327 757 | 3 643 531 | 4 327 757 | 3 643 531 |
+| 168 Majoration de rentes | Prévision LFI y.c. FDC et ADP | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
+| + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
+| › 01 Participation de l’État aux majorations de rentes viagères | Prévision LFI y.c. FDC et ADP | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
+| + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
+| 336 Dotation en capital du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 |  | 6 523 488 000 |
+| › 01 Dotation en capital du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 |  | 6 523 488 000 |
+| 339 Recapitalisation de Dexia (nouveau) |  |  | 2 585 000 000 |  | 2 585 000 000 |
+| › 01 Recapitalisation de Dexia (nouveau) |  |  | 2 585 000 000 |  | 2 585 000 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -249,40 +249,40 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 117 / Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
-| + | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
-| › Titre 4. Charges de la dette de l’État | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
-| + | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
-| 114 / Appels en garantie de l’État (crédits évaluatifs) | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
-| + | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
-| › Titre 6. Dépenses d’intervention | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
-| + | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
-| 145 / Épargne | 1 121 513 783 | 773 776 591 | 1 121 513 783 | 773 776 591 |
-| + | 696 968 389 | 653 776 592 | 696 968 389 | 653 776 592 |
-| › Titre 3. Dépenses de fonctionnement | 2 944 034 | 2 622 500 | 2 944 034 | 2 622 500 |
-| + | 2 478 337 | 2 096 210 | 2 478 337 | 2 096 210 |
-| › Titre 6. Dépenses d’intervention | 1 118 569 749 | 771 154 091 | 1 118 569 749 | 771 154 091 |
-| + | 694 490 052 | 651 680 382 | 694 490 052 | 651 680 382 |
-| 168 / Majoration de rentes | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
-| + | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
-| › Titre 6. Dépenses d’intervention | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
-| + | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
-| 336 / Dotation en capital du Mécanisme européen de stabilité (nouveau) |  | 6 523 488 000 |  | 6 523 488 000 |
-| › Titre 3. Dépenses de fonctionnement |  | 6 523 488 000 |  | 6 523 488 000 |
-| 339 / Recapitalisation de Dexia (nouveau) |  | 2 585 000 000 |  | 2 585 000 000 |
-| › Titre 3. Dépenses de fonctionnement |  | 2 585 000 000 |  | 2 585 000 000 |
-| Total des crédits prévus | 46 925 908 084 | 49 921 176 591 | 46 925 824 631 | 49 921 176 591 |
-| Total des crédits consommés | 47 745 919 745 | 56 370 051 556 | 47 745 919 745 | 56 370 051 556 |
-| Dont : |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement | 2 944 034 | 2 622 500 | 2 944 034 | 2 622 500 |
-| + | 2 478 337 | 9 110 584 210 | 2 478 337 | 9 110 584 210 |
-| Titre 4. Charges de la dette de l’État | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
-| + | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
-| Titre 6. Dépenses d’intervention | 1 540 964 050 | 1 145 554 091 | 1 540 880 597 | 1 145 554 091 |
-| + | 1 487 855 439 | 956 749 507 | 1 487 855 439 | 956 749 507 |
+<!-- tableau id=p012-t242 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 117 / Charge de la dette et trésorerie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
+| + | Consommation | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
+| › Titre 4. Charges de la dette de l’État | Prévision LFI y.c. FDC et ADP | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
+| + | Consommation | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
+| 114 / Appels en garantie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
+| + | Consommation | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
+| + | Consommation | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
+| 145 / Épargne | Prévision LFI y.c. FDC et ADP | 1 121 513 783 | 773 776 591 | 1 121 513 783 | 773 776 591 |
+| + | Consommation | 696 968 389 | 653 776 592 | 696 968 389 | 653 776 592 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 2 944 034 | 2 622 500 | 2 944 034 | 2 622 500 |
+| + | Consommation | 2 478 337 | 2 096 210 | 2 478 337 | 2 096 210 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 118 569 749 | 771 154 091 | 1 118 569 749 | 771 154 091 |
+| + | Consommation | 694 490 052 | 651 680 382 | 694 490 052 | 651 680 382 |
+| 168 / Majoration de rentes | Prévision LFI y.c. FDC et ADP | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
+| + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
+| + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
+| 336 / Dotation en capital du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 |  | 6 523 488 000 |
+| › Titre 3. Dépenses de fonctionnement |  |  | 6 523 488 000 |  | 6 523 488 000 |
+| 339 / Recapitalisation de Dexia (nouveau) |  |  | 2 585 000 000 |  | 2 585 000 000 |
+| › Titre 3. Dépenses de fonctionnement |  |  | 2 585 000 000 |  | 2 585 000 000 |
+| Total des crédits prévus |  | 46 925 908 084 | 49 921 176 591 | 46 925 824 631 | 49 921 176 591 |
+| Total des crédits consommés |  | 47 745 919 745 | 56 370 051 556 | 47 745 919 745 | 56 370 051 556 |
+| Dont : |  |  |  |  |  |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 2 944 034 | 2 622 500 | 2 944 034 | 2 622 500 |
+| + | Consommation | 2 478 337 | 9 110 584 210 | 2 478 337 | 9 110 584 210 |
+| Titre 4. Charges de la dette de l’État | Prévision LFI y.c. FDC et ADP | 45 382 000 000 | 48 773 000 000 | 45 382 000 000 | 48 773 000 000 |
+| + | Consommation | 46 255 585 969 | 46 302 717 839 | 46 255 585 969 | 46 302 717 839 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 540 964 050 | 1 145 554 091 | 1 540 880 597 | 1 145 554 091 |
+| + | Consommation | 1 487 855 439 | 956 749 507 | 1 487 855 439 | 956 749 507 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -717,40 +717,40 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p025-t254 pages=25 -->
+<!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Dette négociable | 47 917 000 000 | 47 917 000 000 |
-| + |  | 46 301 707 519 |  |
-| 02 | Dette non négociable | 1 000 000 | 1 000 000 |
-| + |  | 1 010 320 |  |
-| 03 | Trésorerie de l’Etat | 855 000 000 | 855 000 000 |
-| Total des AE prévues en LFI |  | 48 773 000 000 | 48 773 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 414 000 000 |  |
-| Total des AE ouvertes |  | 46 359 000 000 |  |
-| Total des AE consommées |  | 46 302 717 839 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Dette négociable | Prévision LFI 2012 | 47 917 000 000 | 47 917 000 000 |
+| + |  | Consommation 2012 | 46 301 707 519 |  |
+| 02 | Dette non négociable | Prévision LFI 2012 | 1 000 000 | 1 000 000 |
+| + |  | Consommation 2012 | 1 010 320 |  |
+| 03 | Trésorerie de l’Etat |  | 855 000 000 | 855 000 000 |
+| Total des AE prévues en LFI |  |  | 48 773 000 000 | 48 773 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 414 000 000 |  |
+| Total des AE ouvertes |  |  | 46 359 000 000 |  |
+| Total des AE consommées |  |  | 46 302 717 839 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p025-t486 pages=25 -->
+<!-- tableau id=p025-t486 pages=25 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Dette négociable | 47 917 000 000 | 47 917 000 000 |
-| + |  | 46 301 707 519 |  |
-| 02 | Dette non négociable | 1 000 000 | 1 000 000 |
-| + |  | 1 010 320 |  |
-| 03 | Trésorerie de l’Etat | 855 000 000 | 855 000 000 |
-| Total des CP prévus en LFI |  | 48 773 000 000 | 48 773 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 414 000 000 |  |
-| Total des CP ouverts |  | 46 359 000 000 |  |
-| Total des CP consommés |  | 46 302 717 839 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Dette négociable | Prévision LFI 2012 | 47 917 000 000 | 47 917 000 000 |
+| + |  | Consommation 2012 | 46 301 707 519 |  |
+| 02 | Dette non négociable | Prévision LFI 2012 | 1 000 000 | 1 000 000 |
+| + |  | Consommation 2012 | 1 010 320 |  |
+| 03 | Trésorerie de l’Etat |  | 855 000 000 | 855 000 000 |
+| Total des CP prévus en LFI |  |  | 48 773 000 000 | 48 773 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 414 000 000 |  |
+| Total des CP ouverts |  |  | 46 359 000 000 |  |
+| Total des CP consommés |  |  | 46 302 717 839 |  |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -760,34 +760,34 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p026-t255 pages=26 -->
+<!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Dette négociable | 44 718 000 000 | 44 718 000 000 |
-| + |  | 46 254 428 052 | 46 254 428 052 |
-| 02 | Dette non négociable | 3 000 000 | 3 000 000 |
-| + |  | 1 157 917 | 1 157 917 |
-| 03 | Trésorerie de l’Etat | 661 000 000 | 661 000 000 |
-| Total des AE prévues en LFI |  | 45 382 000 000 | 45 382 000 000 |
-| Total des AE consommées |  | 46 255 585 969 | 46 255 585 969 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Dette négociable | Prévision LFI 2011 | 44 718 000 000 | 44 718 000 000 |
+| + |  | Consommation 2011 | 46 254 428 052 | 46 254 428 052 |
+| 02 | Dette non négociable | Prévision LFI 2011 | 3 000 000 | 3 000 000 |
+| + |  | Consommation 2011 | 1 157 917 | 1 157 917 |
+| 03 | Trésorerie de l’Etat |  | 661 000 000 | 661 000 000 |
+| Total des AE prévues en LFI |  |  | 45 382 000 000 | 45 382 000 000 |
+| Total des AE consommées |  |  | 46 255 585 969 | 46 255 585 969 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t441 pages=26 -->
+<!-- tableau id=p026-t441 pages=26 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Dette négociable | 44 718 000 000 | 44 718 000 000 |
-| + |  | 46 254 428 052 | 46 254 428 052 |
-| 02 | Dette non négociable | 3 000 000 | 3 000 000 |
-| + |  | 1 157 917 | 1 157 917 |
-| 03 | Trésorerie de l’Etat | 661 000 000 | 661 000 000 |
-| Total des CP prévus en LFI |  | 45 382 000 000 | 45 382 000 000 |
-| Total des CP consommés |  | 46 255 585 969 | 46 255 585 969 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Dette négociable | Prévision LFI 2011 | 44 718 000 000 | 44 718 000 000 |
+| + |  | Consommation 2011 | 46 254 428 052 | 46 254 428 052 |
+| 02 | Dette non négociable | Prévision LFI 2011 | 3 000 000 | 3 000 000 |
+| + |  | Consommation 2011 | 1 157 917 | 1 157 917 |
+| 03 | Trésorerie de l’Etat |  | 661 000 000 | 661 000 000 |
+| Total des CP prévus en LFI |  |  | 45 382 000 000 | 45 382 000 000 |
+| Total des CP consommés |  |  | 46 255 585 969 | 46 255 585 969 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -865,21 +865,21 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p030-t221 pages=30 -->
+<!-- tableau id=p030-t221 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Dette négociable |  | 47 917 000 000 | 47 917 000 000 |  | 47 917 000 000 | 47 917 000 000 |
-| + |  |  | 46 301 707 519 | 46 301 707 519 |  | 46 301 707 519 | 46 301 707 519 |
-| 02 | Dette non négociable |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  |  | 1 010 320 | 1 010 320 |  | 1 010 320 | 1 010 320 |
-| 03 | Trésorerie de l’Etat |  | 855 000 000 | 855 000 000 |  | 855 000 000 | 855 000 000 |
-| Total des crédits prévus en LFI |  |  | 48 773 000 000 | 48 773 000 000 |  | 48 773 000 000 | 48 773 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -2 414 000 000 | -2 414 000 000 |  | -2 414 000 000 | -2 414 000 000 |
-| Total des crédits ouverts |  |  | 46 359 000 000 | 46 359 000 000 |  | 46 359 000 000 | 46 359 000 000 |
-| Total des crédits consommés |  |  | 46 302 717 839 | 46 302 717 839 |  | 46 302 717 839 | 46 302 717 839 |
-| Crédits ouverts - crédits consommés |  |  | \+56 282 161 | \+56 282 161 |  | \+56 282 161 | \+56 282 161 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Dette négociable | Prévision LFI |  | 47 917 000 000 | 47 917 000 000 |  | 47 917 000 000 | 47 917 000 000 |
+| + |  | Consommation |  | 46 301 707 519 | 46 301 707 519 |  | 46 301 707 519 | 46 301 707 519 |
+| 02 | Dette non négociable | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + |  | Consommation |  | 1 010 320 | 1 010 320 |  | 1 010 320 | 1 010 320 |
+| 03 | Trésorerie de l’Etat |  |  | 855 000 000 | 855 000 000 |  | 855 000 000 | 855 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 48 773 000 000 | 48 773 000 000 |  | 48 773 000 000 | 48 773 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -2 414 000 000 | -2 414 000 000 |  | -2 414 000 000 | -2 414 000 000 |
+| Total des crédits ouverts |  |  |  | 46 359 000 000 | 46 359 000 000 |  | 46 359 000 000 | 46 359 000 000 |
+| Total des crédits consommés |  |  |  | 46 302 717 839 | 46 302 717 839 |  | 46 302 717 839 | 46 302 717 839 |
+| Crédits ouverts - crédits consommés |  |  |  | \+56 282 161 | \+56 282 161 |  | \+56 282 161 | \+56 282 161 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI Le programme 117 « Charge de la dette et trésorerie de l’État » fonctionne en miroir avec la première section du compte de commerce « Gestion de la dette et de la trésorerie de l’État » (les dépenses du programme constituent une recette pour cette section du compte de commerce et viennent équilibrer cette dernière). La présentation ici faite est avant tout analytique. La présentation technique des éléments détaillés constitutifs de ces dépenses figure dans le document consacré au compte de commerce.
@@ -2691,38 +2691,38 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p082-t254 pages=82 -->
+<!-- tableau id=p082-t254 pages=82 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Épargne logement | 800 000 | 768 669 091 | 769 469 091 | 769 469 091 |
-| + |  | 551 578 | 649 581 483 | 650 133 061 |  |
-| 02 | Instruments de financement du logement | 1 822 500 | 2 485 000 | 4 307 500 | 4 307 500 |
-| + |  | 1 544 632 | 2 098 899 | 3 643 531 |  |
-| Total des AE prévues en LFI |  | 2 622 500 | 771 154 091 | 773 776 591 | 773 776 591 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -120 000 000 |  | -120 000 000 |  |
-| Total des AE ouvertes |  | 653 776 591 |  | 653 776 591 |  |
-| Total des AE consommées |  | 2 096 210 | 651 680 382 | 653 776 592 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Épargne logement | Prévision LFI 2012 | 800 000 | 768 669 091 | 769 469 091 | 769 469 091 |
+| + |  | Consommation 2012 | 551 578 | 649 581 483 | 650 133 061 |  |
+| 02 | Instruments de financement du logement | Prévision LFI 2012 | 1 822 500 | 2 485 000 | 4 307 500 | 4 307 500 |
+| + |  | Consommation 2012 | 1 544 632 | 2 098 899 | 3 643 531 |  |
+| Total des AE prévues en LFI |  |  | 2 622 500 | 771 154 091 | 773 776 591 | 773 776 591 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -120 000 000 |  | -120 000 000 |  |
+| Total des AE ouvertes |  |  | 653 776 591 |  | 653 776 591 |  |
+| Total des AE consommées |  |  | 2 096 210 | 651 680 382 | 653 776 592 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p082-t456 pages=82 -->
+<!-- tableau id=p082-t456 pages=82 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Épargne logement | 800 000 | 768 669 091 | 769 469 091 | 769 469 091 |
-| + |  | 551 578 | 649 581 483 | 650 133 061 |  |
-| 02 | Instruments de financement du logement | 1 822 500 | 2 485 000 | 4 307 500 | 4 307 500 |
-| + |  | 1 544 632 | 2 098 899 | 3 643 531 |  |
-| Total des CP prévus en LFI |  | 2 622 500 | 771 154 091 | 773 776 591 | 773 776 591 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -120 000 000 |  | -120 000 000 |  |
-| Total des CP ouverts |  | 653 776 591 |  | 653 776 591 |  |
-| Total des CP consommés |  | 2 096 210 | 651 680 382 | 653 776 592 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Épargne logement | Prévision LFI 2012 | 800 000 | 768 669 091 | 769 469 091 | 769 469 091 |
+| + |  | Consommation 2012 | 551 578 | 649 581 483 | 650 133 061 |  |
+| 02 | Instruments de financement du logement | Prévision LFI 2012 | 1 822 500 | 2 485 000 | 4 307 500 | 4 307 500 |
+| + |  | Consommation 2012 | 1 544 632 | 2 098 899 | 3 643 531 |  |
+| Total des CP prévus en LFI |  |  | 2 622 500 | 771 154 091 | 773 776 591 | 773 776 591 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -120 000 000 |  | -120 000 000 |  |
+| Total des CP ouverts |  |  | 653 776 591 |  | 653 776 591 |  |
+| Total des CP consommés |  |  | 2 096 210 | 651 680 382 | 653 776 592 |  |
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -2732,36 +2732,32 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p083-t255 pages=83 -->
+<!-- tableau id=p083-t255 pages=83 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| 01 | Épargne logement | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
-| + |  | 640 632 | 692 000 000 |  | 692 640 632 |
-| 02 | Instruments de financement du logement | 2 077 790 | 2 900 000 | 4 977 790 | 4 977 790 |
-| + |  | 1 837 705 | 2 490 052 |  | 4 327 757 |
-| Total des AE prévues en LFI |  | 2 944 034 | 1 118 569 749 | 1 121 513 783 | 1 121 513 783 |
-| Total des AE consommées |  | 2 478 337 | 694 490 052 |  | 696 968 389 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Épargne logement | Prévision LFI 2011 | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
+| + |  | Consommation 2011 | 640 632 | 692 000 000 |  | 692 640 632 |
+| 02 | Instruments de financement du logement | Prévision LFI 2011 | 2 077 790 | 2 900 000 | 4 977 790 | 4 977 790 |
+| + |  | Consommation 2011 | 1 837 705 | 2 490 052 |  | 4 327 757 |
+| Total des AE prévues en LFI |  |  | 2 944 034 | 1 118 569 749 | 1 121 513 783 | 1 121 513 783 |
+| Total des AE consommées |  |  | 2 478 337 | 694 490 052 |  | 696 968 389 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p083-t418 pages=83 -->
+<!-- tableau id=p083-t418 pages=83 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| 01 | Épargne logement | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
-| + |  | 640 632 | 692 000 000 |  | 692 640 632 |
-| 02 | Instruments de financement du logement | 2 077 790 | 2 900 000 | 4 977 790 | 4 977 790 |
-| + |  | 1 837 705 | 2 490 052 |  | 4 327 757 |
-| Total des CP prévus en LFI |  | 2 944 034 | 1 118 569 749 | 1 121 513 783 | 1 121 513 783 |
-| Total des CP consommés |  | 2 478 337 | 694 490 052 |  | 696 968 389 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Épargne logement | Prévision LFI 2011 | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
+| + |  | Consommation 2011 | 640 632 | 692 000 000 |  | 692 640 632 |
+| 02 | Instruments de financement du logement | Prévision LFI 2011 | 2 077 790 | 2 900 000 | 4 977 790 | 4 977 790 |
+| + |  | Consommation 2011 | 1 837 705 | 2 490 052 |  | 4 327 757 |
+| Total des CP prévus en LFI |  |  | 2 944 034 | 1 118 569 749 | 1 121 513 783 | 1 121 513 783 |
+| Total des CP consommés |  |  | 2 478 337 | 694 490 052 |  | 696 968 389 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3000,20 +2996,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p091-t221 pages=91 -->
+<!-- tableau id=p091-t221 pages=91 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Épargne logement |  | 769 469 091 | 769 469 091 |  | 769 469 091 | 769 469 091 |
-| + |  |  | 650 133 061 | 650 133 061 |  | 650 133 061 | 650 133 061 |
-| 02 | Instruments de financement du logement |  | 4 307 500 | 4 307 500 |  | 4 307 500 | 4 307 500 |
-| + |  |  | 3 643 531 | 3 643 531 |  | 3 643 531 | 3 643 531 |
-| Total des crédits prévus en LFI |  |  | 773 776 591 | 773 776 591 |  | 773 776 591 | 773 776 591 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -120 000 000 | -120 000 000 |  | -120 000 000 | -120 000 000 |
-| Total des crédits ouverts |  |  | 653 776 591 | 653 776 591 |  | 653 776 591 | 653 776 591 |
-| Total des crédits consommés |  |  | 653 776 592 | 653 776 592 |  | 653 776 592 | 653 776 592 |
-| Crédits ouverts - crédits consommés |  |  | -1 | -1 |  | -1 | -1 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Épargne logement | Prévision LFI |  | 769 469 091 | 769 469 091 |  | 769 469 091 | 769 469 091 |
+| + |  | Consommation |  | 650 133 061 | 650 133 061 |  | 650 133 061 | 650 133 061 |
+| 02 | Instruments de financement du logement | Prévision LFI |  | 4 307 500 | 4 307 500 |  | 4 307 500 | 4 307 500 |
+| + |  | Consommation |  | 3 643 531 | 3 643 531 |  | 3 643 531 | 3 643 531 |
+| Total des crédits prévus en LFI |  |  |  | 773 776 591 | 773 776 591 |  | 773 776 591 | 773 776 591 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -120 000 000 | -120 000 000 |  | -120 000 000 | -120 000 000 |
+| Total des crédits ouverts |  |  |  | 653 776 591 | 653 776 591 |  | 653 776 591 | 653 776 591 |
+| Total des crédits consommés |  |  |  | 653 776 592 | 653 776 592 |  | 653 776 592 | 653 776 592 |
+| Crédits ouverts - crédits consommés |  |  |  | -1 | -1 |  | -1 | -1 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

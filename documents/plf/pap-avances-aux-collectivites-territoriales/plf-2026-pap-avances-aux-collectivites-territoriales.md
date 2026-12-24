@@ -243,34 +243,34 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| collectivités régies par l’article 74 de la |  |  |  |  |  |  |
-| Constitution |  |  |  |  |  |  |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| 05 – Avances aux collectivités régies par les articles 74 et 76 de la Constitution | 200 000 000 |  |  | 200 000 000 |  |  |
-| + | 200 000 000 |  |  | 200 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
-| + | 135 395 446 995 | \+0,98 % |  | 135 395 446 995 | \+0,98 % |  |
-| communes, établissements et divers organismes |  |  |  |  |  |  |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, | 126 692 420 243 |  |  | 126 692 420 243 |  |  |
-| + | 127 958 708 802 | \+1,00 % |  | 127 958 708 802 | \+1,00 % |  |
-| communes, établissements et divers organismes |  |  |  |  |  |  |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les | 5 083 000 000 |  |  | 5 083 000 000 |  |  |
-| + | 5 083 000 000 |  |  | 5 083 000 000 |  |  |
-| produits énergétiques |  |  |  |  |  |  |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés | 1 198 499 690 |  |  | 1 198 499 690 |  |  |
-| + | 1 240 072 045 | \+3,47 % |  | 1 240 072 045 | \+3,47 % |  |
-| bâties |  |  |  |  |  |  |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises | 1 113 666 148 |  |  | 1 113 666 148 |  |  |
-| + | 1 113 666 148 |  |  | 1 113 666 148 |  |  |
-| (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |  |  |  |
-| Totaux | 134 293 586 081 |  |  | 134 293 586 081 |  |  |
-| + | 135 601 446 995 | \+0,97 % |  | 135 601 446 995 | \+0,97 % |  |
+<!-- tableau id=p013-t239 pages=13 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2025 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | PLF 2026 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + collectivités régies par l’article 74 de la |  |  |  |  |  |  |  |
+| + Constitution |  |  |  |  |  |  |  |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | PLF 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
+| 05 – Avances aux collectivités régies par les articles 74 et 76 de la Constitution | LFI 2025 | 200 000 000 |  |  | 200 000 000 |  |  |
+| + | PLF 2026 | 200 000 000 |  |  | 200 000 000 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2025 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
+| + | PLF 2026 | 135 395 446 995 | \+0,98 % |  | 135 395 446 995 | \+0,98 % |  |
+| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2025 | 126 692 420 243 |  |  | 126 692 420 243 |  |  |
+| + | PLF 2026 | 127 958 708 802 | \+1,00 % |  | 127 958 708 802 | \+1,00 % |  |
+| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les | LFI 2025 | 5 083 000 000 |  |  | 5 083 000 000 |  |  |
+| + | PLF 2026 | 5 083 000 000 |  |  | 5 083 000 000 |  |  |
+| + produits énergétiques |  |  |  |  |  |  |  |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés | LFI 2025 | 1 198 499 690 |  |  | 1 198 499 690 |  |  |
+| + | PLF 2026 | 1 240 072 045 | \+3,47 % |  | 1 240 072 045 | \+3,47 % |  |
+| + bâties |  |  |  |  |  |  |  |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises | LFI 2025 | 1 113 666 148 |  |  | 1 113 666 148 |  |  |
+| + | PLF 2026 | 1 113 666 148 |  |  | 1 113 666 148 |  |  |
+| + (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |  |  |  |  |
+| Totaux | LFI 2025 | 134 293 586 081 |  |  | 134 293 586 081 |  |  |
+| + | PLF 2026 | 135 601 446 995 | \+0,97 % |  | 135 601 446 995 | \+0,97 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -357,32 +357,32 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t266 pages=19 -->
+<!-- tableau id=p019-t266 pages=19 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | 6 000 000 | 0 |
-| + | 6 000 000 | 0 |
-| 05 – Avances aux collectivités régies par les articles 74 et 76 de la Constitution | 200 000 000 | 0 |
-| + | 200 000 000 | 0 |
-| Totaux | 206 000 000 | 0 |
-| + | 206 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2025 | 6 000 000 | 0 |
+| + | PLF 2026 | 6 000 000 | 0 |
+| 05 – Avances aux collectivités régies par les articles 74 et 76 de la Constitution | LFI 2025 | 200 000 000 | 0 |
+| + | PLF 2026 | 200 000 000 | 0 |
+| Totaux | LFI 2025 | 206 000 000 | 0 |
+| + | PLF 2026 | 206 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p019-t420 pages=19 -->
+<!-- tableau id=p019-t420 pages=19 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | 6 000 000 | 0 |
-| + | 6 000 000 | 0 |
-| 05 – Avances aux collectivités régies par les articles 74 et 76 de la Constitution | 200 000 000 | 0 |
-| + | 200 000 000 | 0 |
-| Totaux | 206 000 000 | 0 |
-| + | 206 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2025 | 6 000 000 | 0 |
+| + | PLF 2026 | 6 000 000 | 0 |
+| 05 – Avances aux collectivités régies par les articles 74 et 76 de la Constitution | LFI 2025 | 200 000 000 | 0 |
+| + | PLF 2026 | 200 000 000 | 0 |
+| Totaux | LFI 2025 | 206 000 000 | 0 |
+| + | PLF 2026 | 206 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -390,38 +390,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p020-t236 pages=20 -->
+<!-- tableau id=p020-t236 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 206 000 000 |  | 206 000 000 |  |
-| + | 206 000 000 |  | 206 000 000 |  |
-| + | 106 000 000 |  | 106 000 000 |  |
-| + | 56 000 000 |  | 56 000 000 |  |
-| Totaux | 206 000 000 |  | 206 000 000 |  |
-| + | 206 000 000 |  | 206 000 000 |  |
-| + | 106 000 000 |  | 106 000 000 |  |
-| + | 56 000 000 |  | 56 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2025 | 206 000 000 |  | 206 000 000 |  |
+| + | PLF 2026 | 206 000 000 |  | 206 000 000 |  |
+| + | Prévision indicative 2027 | 106 000 000 |  | 106 000 000 |  |
+| + | Prévision indicative 2028 | 56 000 000 |  | 56 000 000 |  |
+| Totaux | LFI 2025 | 206 000 000 |  | 206 000 000 |  |
+| + | PLF 2026 | 206 000 000 |  | 206 000 000 |  |
+| + | Prévision indicative 2027 | 106 000 000 |  | 106 000 000 |  |
+| + | Prévision indicative 2028 | 56 000 000 |  | 56 000 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p020-t511 pages=20 -->
+<!-- tableau id=p020-t511 pages=20 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 206 000 000 | 0 | 206 000 000 | 0 |
-| + | 206 000 000 | 0 | 206 000 000 | 0 |
-| 71 – Prêts et avances | 206 000 000 | 0 | 206 000 000 | 0 |
-| + | 206 000 000 | 0 | 206 000 000 | 0 |
-| Totaux | 206 000 000 | 0 | 206 000 000 | 0 |
-| + | 206 000 000 | 0 | 206 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2025 | 206 000 000 | 0 | 206 000 000 | 0 |
+| + | PLF 2026 | 206 000 000 | 0 | 206 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2025 | 206 000 000 | 0 | 206 000 000 | 0 |
+| + | PLF 2026 | 206 000 000 | 0 | 206 000 000 | 0 |
+| Totaux | LFI 2025 | 206 000 000 | 0 | 206 000 000 | 0 |
+| + | PLF 2026 | 206 000 000 | 0 | 206 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -694,42 +690,42 @@ L’automatisation, engagée depuis 2022, du versement des avances aux collectiv
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p032-t266 pages=32 -->
+<!-- tableau id=p032-t266 pages=32 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 126 692 420 243 | 0 |
-| + | 127 958 708 802 | 0 |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | 5 083 000 000 | 0 |
-| + | 5 083 000 000 | 0 |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | 1 198 499 690 | 0 |
-| + | 1 240 072 045 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | 1 113 666 148 | 0 |
-| + | 1 113 666 148 | 0 |
-| consommation sur les produits énergétiques (TICPE) |  |  |
-| Totaux | 134 087 586 081 | 0 |
-| + | 135 395 446 995 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2025 | 126 692 420 243 | 0 |
+| + | PLF 2026 | 127 958 708 802 | 0 |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | LFI 2025 | 5 083 000 000 | 0 |
+| + | PLF 2026 | 5 083 000 000 | 0 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2025 | 1 198 499 690 | 0 |
+| + | PLF 2026 | 1 240 072 045 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2025 | 1 113 666 148 | 0 |
+| + | PLF 2026 | 1 113 666 148 | 0 |
+| + consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Totaux | LFI 2025 | 134 087 586 081 | 0 |
+| + | PLF 2026 | 135 395 446 995 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p032-t471 pages=32 -->
+<!-- tableau id=p032-t471 pages=32 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 126 692 420 243 | 0 |
-| + | 127 958 708 802 | 0 |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | 5 083 000 000 | 0 |
-| + | 5 083 000 000 | 0 |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | 1 198 499 690 | 0 |
-| + | 1 240 072 045 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | 1 113 666 148 | 0 |
-| + | 1 113 666 148 | 0 |
-| consommation sur les produits énergétiques (TICPE) |  |  |
-| Totaux | 134 087 586 081 | 0 |
-| + | 135 395 446 995 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2025 | 126 692 420 243 | 0 |
+| + | PLF 2026 | 127 958 708 802 | 0 |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | LFI 2025 | 5 083 000 000 | 0 |
+| + | PLF 2026 | 5 083 000 000 | 0 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2025 | 1 198 499 690 | 0 |
+| + | PLF 2026 | 1 240 072 045 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2025 | 1 113 666 148 | 0 |
+| + | PLF 2026 | 1 113 666 148 | 0 |
+| + consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Totaux | LFI 2025 | 134 087 586 081 | 0 |
+| + | PLF 2026 | 135 395 446 995 | 0 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -737,38 +733,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p033-t236 pages=33 -->
+<!-- tableau id=p033-t236 pages=33 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 134 087 586 081 |  | 134 087 586 081 |  |
-| + | 135 395 446 995 |  | 135 395 446 995 |  |
-| + | 135 395 446 995 |  | 135 395 446 995 |  |
-| + | 135 395 446 995 |  | 135 395 446 995 |  |
-| Totaux | 134 087 586 081 |  | 134 087 586 081 |  |
-| + | 135 395 446 995 |  | 135 395 446 995 |  |
-| + | 135 395 446 995 |  | 135 395 446 995 |  |
-| + | 135 395 446 995 |  | 135 395 446 995 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
+| + | PLF 2026 | 135 395 446 995 |  | 135 395 446 995 |  |
+| + | Prévision indicative 2027 | 135 395 446 995 |  | 135 395 446 995 |  |
+| + | Prévision indicative 2028 | 135 395 446 995 |  | 135 395 446 995 |  |
+| Totaux | LFI 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
+| + | PLF 2026 | 135 395 446 995 |  | 135 395 446 995 |  |
+| + | Prévision indicative 2027 | 135 395 446 995 |  | 135 395 446 995 |  |
+| + | Prévision indicative 2028 | 135 395 446 995 |  | 135 395 446 995 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p033-t511 pages=33 -->
+<!-- tableau id=p033-t511 pages=33 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 134 087 586 081 | 0 | 134 087 586 081 | 0 |
-| + | 135 395 446 995 | 0 | 135 395 446 995 | 0 |
-| 71 – Prêts et avances | 134 087 586 081 | 0 | 134 087 586 081 | 0 |
-| + | 135 395 446 995 | 0 | 135 395 446 995 | 0 |
-| Totaux | 134 087 586 081 | 0 | 134 087 586 081 | 0 |
-| + | 135 395 446 995 | 0 | 135 395 446 995 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2025 | 134 087 586 081 | 0 | 134 087 586 081 | 0 |
+| + | PLF 2026 | 135 395 446 995 | 0 | 135 395 446 995 | 0 |
+| 71 – Prêts et avances | LFI 2025 | 134 087 586 081 | 0 | 134 087 586 081 | 0 |
+| + | PLF 2026 | 135 395 446 995 | 0 | 135 395 446 995 | 0 |
+| Totaux | LFI 2025 | 134 087 586 081 | 0 | 134 087 586 081 | 0 |
+| + | PLF 2026 | 135 395 446 995 | 0 | 135 395 446 995 | 0 |
 <!-- /tableau -->
 
 <!-- p. 34 -->

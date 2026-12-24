@@ -367,71 +367,69 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t239 pages=14-15 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |
-| › Consommation |  |  |  |  |
-| › 102 – Accès et retour à l'emploi | 4 537 137 922 | 7 586 866 323 | 4 339 807 139 | 7 593 175 317 |
-| + | 2 910 353 242 | 7 062 038 783 | 3 809 796 151 | 7 049 360 036 |
-| › 01 – Indemnisation des demandeurs d'emploi | 0 | 1 725 706 838 | 0 | 1 725 706 838 |
-| + | 0 | 1 680 351 866 | 0 | 1 680 351 866 |
-| › 02 – Structures de mise en oeuvre de la politique de l'emploi | 4 537 137 922 | 2 251 917 737 | 4 309 036 548 | 2 257 239 408 |
-| + | 2 912 488 124 | 2 166 866 390 | 3 792 106 430 | 2 112 132 004 |
-| › 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 0 | 2 527 822 553 | 30 770 591 | 2 525 858 616 |
-| + | -2 134 882 | 2 270 339 051 | 17 689 720 | 2 277 639 569 |
-| › 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | 0 | 1 081 419 195 | 0 | 1 084 370 455 |
-| + | 0 | 944 481 475 | 0 | 979 236 597 |
-| › 103 – Accompagnement des mutations économiques et développement de l'emploi | 7 140 622 659 | 15 344 906 927 | 6 297 233 654 | 15 188 732 364 |
-| + | 6 666 773 219 | 12 809 862 771 | 6 377 422 848 | 13 569 520 569 |
-| › 01 – Développement des compétences par l'alternance | 1 116 627 907 | 5 964 822 716 | 951 545 179 | 5 561 546 925 |
-| + | 564 555 065 | 5 409 047 940 | 413 286 803 | 5 684 726 762 |
-| › 02 – Formation professionnelle des demandeurs d'emploi | 1 000 000 | 1 957 403 862 | 1 000 000 | 2 422 974 552 |
-| + | 681 612 | 1 076 923 916 | 648 862 | 1 931 751 839 |
-| › 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | 3 638 634 752 | 557 955 138 | 3 642 039 252 | 542 578 277 |
-| + | 3 804 117 857 | 399 808 803 | 3 804 198 099 | 353 433 628 |
-| › 04 – Financement des structures de la formation professionnelle et de l'emploi | 2 384 360 000 | 2 673 651 221 | 1 702 649 223 | 2 666 313 157 |
-| + | 2 297 418 686 | 1 798 748 965 | 2 159 289 084 | 1 646 081 288 |
-| › 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | 0 | 4 191 073 990 | 0 | 3 995 319 453 |
-| + | 0 | 4 125 333 147 | 0 | 3 953 527 051 |
-| › 111 – Amélioration de la qualité de l'emploi et des relations du travail | 73 747 840 | 184 617 840 | 110 456 293 | 110 036 293 |
-| + | 57 557 145 | 172 557 617 | 89 258 741 | 98 515 391 |
-| › 01 – Santé et sécurité au travail | 23 730 000 | 27 050 000 | 24 030 000 | 26 750 000 |
-| + | 23 723 302 | 24 685 904 | 24 241 917 | 24 653 141 |
-| › 02 – Qualité et effectivité du droit | 18 532 243 | 16 572 243 | 18 532 243 | 16 572 243 |
-| + | 10 201 215 | 11 575 356 | 9 222 483 | 9 817 923 |
-| › 03 – Dialogue social et démocratie sociale | 7 655 597 | 140 995 597 | 43 914 050 | 66 714 050 |
-| + | 11 455 418 | 136 247 574 | 44 113 383 | 63 581 395 |
-| › 06 – Renforcement de la prévention en santé au travail | 23 830 000 | 0 | 23 980 000 | 0 |
-| + | 12 177 209 | 48 782 | 11 680 957 | 462 933 |
-| › 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | 697 930 253 | 712 305 241 | 692 394 041 | 711 032 576 |
-| + | 694 820 255 | 714 362 479 | 695 248 321 | 714 697 175 |
-| › 01 – Soutien au plan d'investissement dans les compétences | 12 699 384 | 12 716 335 | 12 699 384 | 12 716 335 |
-| + | 8 125 294 | 10 433 892 | 10 521 214 | 10 023 479 |
-| › 07 – Fonds social européen - Assistance technique | 11 320 000 | 11 992 000 | 11 320 000 | 11 992 000 |
-| + | 12 614 079 | 13 481 538 | 14 240 939 | 12 692 838 |
-| › 08 – Fonctionnement des services | 2 588 993 | 2 588 993 | 2 806 472 | 2 806 472 |
-| + | 3 204 597 | 3 952 573 | 3 155 086 | 3 956 455 |
-| › 09 – Systèmes d'information | 43 909 677 | 41 946 730 | 39 407 643 | 41 708 243 |
-| + | 46 314 134 | 43 534 427 | 41 274 334 | 44 883 481 |
-| › 11 – Communication | 9 719 906 | 10 269 906 | 9 792 413 | 10 342 413 |
-| + | 7 877 111 | 5 662 372 | 7 438 023 | 6 006 363 |
-| › 12 – Etudes, statistiques évaluation et recherche | 8 146 925 | 8 646 925 | 7 752 003 | 8 252 003 |
-| + | 5 481 008 | 6 491 140 | 6 958 590 | 5 298 567 |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |
-| › Consommation |  |  |  |  |
-| › 13 – Politique des ressources humaines | 28 647 124 | 28 586 697 | 27 717 882 | 27 657 455 |
-| + | 26 638 466 | 28 294 955 | 27 094 568 | 29 324 489 |
-| › 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 70 837 317 | 68 055 815 | 70 837 317 | 68 055 815 |
-| + | 72 624 337 | 71 189 771 | 72 624 337 | 71 189 771 |
-| › 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | 93 853 338 | 102 878 915 | 93 853 338 | 102 878 915 |
-| + | 97 964 997 | 103 722 393 | 97 964 997 | 103 722 393 |
-| › 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | 330 124 554 | 333 290 038 | 330 124 554 | 333 290 038 |
-| + | 320 756 366 | 337 891 872 | 320 756 366 | 337 891 872 |
-| › 17 – Personnels de statistiques, études et recherche | 20 739 946 | 20 338 706 | 20 739 946 | 20 338 706 |
-| + | 22 391 106 | 22 437 925 | 22 391 106 | 22 437 925 |
-| › 18 – Personnels transversaux et de soutien | 65 343 089 | 70 994 181 | 65 343 089 | 70 994 181 |
-| + | 70 828 762 | 67 269 621 | 70 828 762 | 67 269 541 |
+<!-- tableau id=p014-t239 pages=14-15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | Prévision LFI y.c. FdC et AdP | 4 537 137 922 | 7 586 866 323 | 4 339 807 139 | 7 593 175 317 |
+| + | Consommation | 2 910 353 242 | 7 062 038 783 | 3 809 796 151 | 7 049 360 036 |
+| › 01 – Indemnisation des demandeurs d'emploi | Prévision LFI y.c. FdC et AdP | 0 | 1 725 706 838 | 0 | 1 725 706 838 |
+| + | Consommation | 0 | 1 680 351 866 | 0 | 1 680 351 866 |
+| › 02 – Structures de mise en oeuvre de la politique de l'emploi | Prévision LFI y.c. FdC et AdP | 4 537 137 922 | 2 251 917 737 | 4 309 036 548 | 2 257 239 408 |
+| + | Consommation | 2 912 488 124 | 2 166 866 390 | 3 792 106 430 | 2 112 132 004 |
+| › 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Prévision LFI y.c. FdC et AdP | 0 | 2 527 822 553 | 30 770 591 | 2 525 858 616 |
+| + | Consommation | -2 134 882 | 2 270 339 051 | 17 689 720 | 2 277 639 569 |
+| › 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | Prévision LFI y.c. FdC et AdP | 0 | 1 081 419 195 | 0 | 1 084 370 455 |
+| + | Consommation | 0 | 944 481 475 | 0 | 979 236 597 |
+| › 103 – Accompagnement des mutations économiques et développement de l'emploi | Prévision LFI y.c. FdC et AdP | 7 140 622 659 | 15 344 906 927 | 6 297 233 654 | 15 188 732 364 |
+| + | Consommation | 6 666 773 219 | 12 809 862 771 | 6 377 422 848 | 13 569 520 569 |
+| › 01 – Développement des compétences par l'alternance | Prévision LFI y.c. FdC et AdP | 1 116 627 907 | 5 964 822 716 | 951 545 179 | 5 561 546 925 |
+| + | Consommation | 564 555 065 | 5 409 047 940 | 413 286 803 | 5 684 726 762 |
+| › 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 957 403 862 | 1 000 000 | 2 422 974 552 |
+| + | Consommation | 681 612 | 1 076 923 916 | 648 862 | 1 931 751 839 |
+| › 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI y.c. FdC et AdP | 3 638 634 752 | 557 955 138 | 3 642 039 252 | 542 578 277 |
+| + | Consommation | 3 804 117 857 | 399 808 803 | 3 804 198 099 | 353 433 628 |
+| › 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI y.c. FdC et AdP | 2 384 360 000 | 2 673 651 221 | 1 702 649 223 | 2 666 313 157 |
+| + | Consommation | 2 297 418 686 | 1 798 748 965 | 2 159 289 084 | 1 646 081 288 |
+| › 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | Prévision LFI y.c. FdC et AdP | 0 | 4 191 073 990 | 0 | 3 995 319 453 |
+| + | Consommation | 0 | 4 125 333 147 | 0 | 3 953 527 051 |
+| › 111 – Amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI y.c. FdC et AdP | 73 747 840 | 184 617 840 | 110 456 293 | 110 036 293 |
+| + | Consommation | 57 557 145 | 172 557 617 | 89 258 741 | 98 515 391 |
+| › 01 – Santé et sécurité au travail | Prévision LFI y.c. FdC et AdP | 23 730 000 | 27 050 000 | 24 030 000 | 26 750 000 |
+| + | Consommation | 23 723 302 | 24 685 904 | 24 241 917 | 24 653 141 |
+| › 02 – Qualité et effectivité du droit | Prévision LFI y.c. FdC et AdP | 18 532 243 | 16 572 243 | 18 532 243 | 16 572 243 |
+| + | Consommation | 10 201 215 | 11 575 356 | 9 222 483 | 9 817 923 |
+| › 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FdC et AdP | 7 655 597 | 140 995 597 | 43 914 050 | 66 714 050 |
+| + | Consommation | 11 455 418 | 136 247 574 | 44 113 383 | 63 581 395 |
+| › 06 – Renforcement de la prévention en santé au travail | Prévision LFI y.c. FdC et AdP | 23 830 000 | 0 | 23 980 000 | 0 |
+| + | Consommation | 12 177 209 | 48 782 | 11 680 957 | 462 933 |
+| › 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | Prévision LFI y.c. FdC et AdP | 697 930 253 | 712 305 241 | 692 394 041 | 711 032 576 |
+| + | Consommation | 694 820 255 | 714 362 479 | 695 248 321 | 714 697 175 |
+| › 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI y.c. FdC et AdP | 12 699 384 | 12 716 335 | 12 699 384 | 12 716 335 |
+| + | Consommation | 8 125 294 | 10 433 892 | 10 521 214 | 10 023 479 |
+| › 07 – Fonds social européen - Assistance technique | Prévision LFI y.c. FdC et AdP | 11 320 000 | 11 992 000 | 11 320 000 | 11 992 000 |
+| + | Consommation | 12 614 079 | 13 481 538 | 14 240 939 | 12 692 838 |
+| › 08 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP | 2 588 993 | 2 588 993 | 2 806 472 | 2 806 472 |
+| + | Consommation | 3 204 597 | 3 952 573 | 3 155 086 | 3 956 455 |
+| › 09 – Systèmes d'information | Prévision LFI y.c. FdC et AdP | 43 909 677 | 41 946 730 | 39 407 643 | 41 708 243 |
+| + | Consommation | 46 314 134 | 43 534 427 | 41 274 334 | 44 883 481 |
+| › 11 – Communication | Prévision LFI y.c. FdC et AdP | 9 719 906 | 10 269 906 | 9 792 413 | 10 342 413 |
+| + | Consommation | 7 877 111 | 5 662 372 | 7 438 023 | 6 006 363 |
+| › 12 – Etudes, statistiques évaluation et recherche | Prévision LFI y.c. FdC et AdP | 8 146 925 | 8 646 925 | 7 752 003 | 8 252 003 |
+| + | Consommation | 5 481 008 | 6 491 140 | 6 958 590 | 5 298 567 |
+| Prévision LFI y.c. FdC et AdP |  |  |  |  |  |
+| › Consommation |  |  |  |  |  |
+| › 13 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP | 28 647 124 | 28 586 697 | 27 717 882 | 27 657 455 |
+| + | Consommation | 26 638 466 | 28 294 955 | 27 094 568 | 29 324 489 |
+| › 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI y.c. FdC et AdP | 70 837 317 | 68 055 815 | 70 837 317 | 68 055 815 |
+| + | Consommation | 72 624 337 | 71 189 771 | 72 624 337 | 71 189 771 |
+| › 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI y.c. FdC et AdP | 93 853 338 | 102 878 915 | 93 853 338 | 102 878 915 |
+| + | Consommation | 97 964 997 | 103 722 393 | 97 964 997 | 103 722 393 |
+| › 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI y.c. FdC et AdP | 330 124 554 | 333 290 038 | 330 124 554 | 333 290 038 |
+| + | Consommation | 320 756 366 | 337 891 872 | 320 756 366 | 337 891 872 |
+| › 17 – Personnels de statistiques, études et recherche | Prévision LFI y.c. FdC et AdP | 20 739 946 | 20 338 706 | 20 739 946 | 20 338 706 |
+| + | Consommation | 22 391 106 | 22 437 925 | 22 391 106 | 22 437 925 |
+| › 18 – Personnels transversaux et de soutien | Prévision LFI y.c. FdC et AdP | 65 343 089 | 70 994 181 | 65 343 089 | 70 994 181 |
+| + | Consommation | 70 828 762 | 67 269 621 | 70 828 762 | 67 269 541 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -442,61 +440,61 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t239 pages=16-17 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 102 – Accès et retour à l'emploi | 4 537 137 922 | 7 586 866 323 | 4 339 807 139 | 7 593 175 317 |
-| + | 2 910 353 242 | 7 062 038 783 | 3 809 796 151 | 7 049 360 036 |
-| › Titre 3. Dépenses de fonctionnement | 149 620 923 | 1 483 005 786 | 149 620 923 | 1 483 005 786 |
-| + | 154 964 933 | 1 444 226 265 | 156 901 874 | 1 446 361 379 |
-| › Titre 5. Dépenses d’investissement | 19 051 322 | 26 080 500 | 28 789 322 | 26 080 500 |
-| + | 0 | 24 646 072 | 0 | 24 646 072 |
-| › Titre 6. Dépenses d’intervention | 4 368 465 677 | 6 077 780 037 | 4 161 396 894 | 6 084 089 031 |
-| + | 2 730 877 053 | 5 593 166 446 | 3 621 133 926 | 5 570 086 952 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 24 511 256 | 0 | 31 760 351 | 8 265 633 |
-| 103 – Accompagnement des mutations économiques et développement de l'emploi | 7 140 622 659 | 15 344 906 927 | 6 297 233 654 | 15 188 732 364 |
-| + | 6 666 773 219 | 12 809 862 771 | 6 377 422 848 | 13 569 520 569 |
-| › Titre 3. Dépenses de fonctionnement | 4 500 000 | 2 622 943 938 | 4 500 000 | 2 622 943 938 |
-| + | 162 296 831 | 1 766 640 118 | 144 275 306 | 1 789 077 720 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 3 908 427 | 3 002 223 | 3 908 427 | 2 990 844 |
-| › Titre 6. Dépenses d’intervention | 7 136 122 659 | 12 721 962 989 | 6 292 733 654 | 12 565 788 426 |
-| + | 6 497 925 204 | 11 039 972 658 | 6 228 643 516 | 11 774 657 005 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 2 642 758 | 247 772 | 595 600 | 2 795 000 |
-| 111 – Amélioration de la qualité de l'emploi et des relations du travail | 73 747 840 | 184 617 840 | 110 456 293 | 110 036 293 |
-| + | 57 557 145 | 172 557 617 | 89 258 741 | 98 515 391 |
-| › Titre 3. Dépenses de fonctionnement | 32 103 648 | 50 223 648 | 34 362 101 | 48 282 101 |
-| + | 42 678 702 | 48 962 028 | 42 825 331 | 47 153 479 |
-| › Titre 6. Dépenses d’intervention | 41 644 192 | 134 394 192 | 76 094 192 | 61 754 192 |
-| + | 14 878 443 | 123 595 589 | 46 433 410 | 51 361 913 |
-| 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | 697 930 253 | 712 305 241 | 692 394 041 | 711 032 576 |
-| + | 694 820 255 | 714 362 479 | 695 248 321 | 714 697 175 |
-| Titre 2. Dépenses de personnel | 586 277 628 | 601 125 990 | 586 277 628 | 601 125 990 |
-| + | 588 719 487 | 607 174 999 | 588 719 487 | 607 174 999 |
-| Autres dépenses : | 111 652 625 | 111 179 251 | 106 116 413 | 109 906 586 |
-| + | 106 100 768 | 107 187 480 | 106 528 835 | 107 522 176 |
-| Titre 3. Dépenses de fonctionnement | 110 209 812 | 109 375 038 | 104 819 693 | 108 102 399 |
-| + | 105 499 247 | 105 269 027 | 105 566 210 | 105 935 159 |
-| Titre 5. Dépenses d’investissement | 1 249 507 | 1 610 907 | 1 103 440 | 1 610 907 |
-| + | 0 | 0 | 0 | 0 |
-| Titre 6. Dépenses d’intervention | 193 306 | 193 306 | 193 280 | 193 280 |
-| + | 601 522 | 1 918 453 | 962 624 | 1 587 018 |
-| Total | 12 449 438 674 | 23 828 696 331 | 11 439 891 127 | 23 602 976 550 |
-| + | 10 329 503 861 | 20 758 821 649 | 10 971 726 061 | 21 432 093 172 |
-| Titre 2. Dépenses de personnel | 586 277 628 | 601 125 990 | 586 277 628 | 601 125 990 |
-| + | 588 719 487 | 607 174 999 | 588 719 487 | 607 174 999 |
-| Autres dépenses : | 11 863 161 046 | 23 227 570 341 | 10 853 613 499 | 23 001 850 560 |
-| + | 9 740 784 375 | 20 151 646 650 | 10 383 006 575 | 20 824 918 173 |
-| › Titre 3. Dépenses de fonctionnement | 296 434 383 | 4 265 548 410 | 293 302 717 | 4 262 334 224 |
-| + | 465 439 712 | 3 365 097 438 | 449 568 720 | 3 388 527 737 |
-| › Titre 5. Dépenses d’investissement | 20 300 829 | 27 691 407 | 29 892 762 | 27 691 407 |
-| + | 3 908 427 | 27 648 295 | 3 908 427 | 27 636 916 |
-| › Titre 6. Dépenses d’intervention | 11 546 425 834 | 18 934 330 524 | 10 530 418 020 | 18 711 824 929 |
-| + | 9 244 282 221 | 16 758 653 146 | 9 897 173 476 | 17 397 692 888 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 27 154 014 | 247 772 | 32 355 951 | 11 060 633 |
+<!-- tableau id=p016-t239 pages=16-17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | Prévision LFI y.c. FdC et AdP | 4 537 137 922 | 7 586 866 323 | 4 339 807 139 | 7 593 175 317 |
+| + | Consommation | 2 910 353 242 | 7 062 038 783 | 3 809 796 151 | 7 049 360 036 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 149 620 923 | 1 483 005 786 | 149 620 923 | 1 483 005 786 |
+| + | Consommation | 154 964 933 | 1 444 226 265 | 156 901 874 | 1 446 361 379 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 19 051 322 | 26 080 500 | 28 789 322 | 26 080 500 |
+| + | Consommation | 0 | 24 646 072 | 0 | 24 646 072 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 368 465 677 | 6 077 780 037 | 4 161 396 894 | 6 084 089 031 |
+| + | Consommation | 2 730 877 053 | 5 593 166 446 | 3 621 133 926 | 5 570 086 952 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 24 511 256 | 0 | 31 760 351 | 8 265 633 |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | Prévision LFI y.c. FdC et AdP | 7 140 622 659 | 15 344 906 927 | 6 297 233 654 | 15 188 732 364 |
+| + | Consommation | 6 666 773 219 | 12 809 862 771 | 6 377 422 848 | 13 569 520 569 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 4 500 000 | 2 622 943 938 | 4 500 000 | 2 622 943 938 |
+| + | Consommation | 162 296 831 | 1 766 640 118 | 144 275 306 | 1 789 077 720 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 908 427 | 3 002 223 | 3 908 427 | 2 990 844 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 7 136 122 659 | 12 721 962 989 | 6 292 733 654 | 12 565 788 426 |
+| + | Consommation | 6 497 925 204 | 11 039 972 658 | 6 228 643 516 | 11 774 657 005 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 2 642 758 | 247 772 | 595 600 | 2 795 000 |
+| 111 – Amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI y.c. FdC et AdP | 73 747 840 | 184 617 840 | 110 456 293 | 110 036 293 |
+| + | Consommation | 57 557 145 | 172 557 617 | 89 258 741 | 98 515 391 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 32 103 648 | 50 223 648 | 34 362 101 | 48 282 101 |
+| + | Consommation | 42 678 702 | 48 962 028 | 42 825 331 | 47 153 479 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 41 644 192 | 134 394 192 | 76 094 192 | 61 754 192 |
+| + | Consommation | 14 878 443 | 123 595 589 | 46 433 410 | 51 361 913 |
+| 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | Prévision LFI y.c. FdC et AdP | 697 930 253 | 712 305 241 | 692 394 041 | 711 032 576 |
+| + | Consommation | 694 820 255 | 714 362 479 | 695 248 321 | 714 697 175 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 586 277 628 | 601 125 990 | 586 277 628 | 601 125 990 |
+| + | Consommation | 588 719 487 | 607 174 999 | 588 719 487 | 607 174 999 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 111 652 625 | 111 179 251 | 106 116 413 | 109 906 586 |
+| + | Consommation | 106 100 768 | 107 187 480 | 106 528 835 | 107 522 176 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 110 209 812 | 109 375 038 | 104 819 693 | 108 102 399 |
+| + | Consommation | 105 499 247 | 105 269 027 | 105 566 210 | 105 935 159 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 1 249 507 | 1 610 907 | 1 103 440 | 1 610 907 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 193 306 | 193 306 | 193 280 | 193 280 |
+| + | Consommation | 601 522 | 1 918 453 | 962 624 | 1 587 018 |
+| Total | Prévision LFI y.c. FdC et AdP | 12 449 438 674 | 23 828 696 331 | 11 439 891 127 | 23 602 976 550 |
+| + | Consommation | 10 329 503 861 | 20 758 821 649 | 10 971 726 061 | 21 432 093 172 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 586 277 628 | 601 125 990 | 586 277 628 | 601 125 990 |
+| + | Consommation | 588 719 487 | 607 174 999 | 588 719 487 | 607 174 999 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 11 863 161 046 | 23 227 570 341 | 10 853 613 499 | 23 001 850 560 |
+| + | Consommation | 9 740 784 375 | 20 151 646 650 | 10 383 006 575 | 20 824 918 173 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 296 434 383 | 4 265 548 410 | 293 302 717 | 4 262 334 224 |
+| + | Consommation | 465 439 712 | 3 365 097 438 | 449 568 720 | 3 388 527 737 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 20 300 829 | 27 691 407 | 29 892 762 | 27 691 407 |
+| + | Consommation | 3 908 427 | 27 648 295 | 3 908 427 | 27 636 916 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 11 546 425 834 | 18 934 330 524 | 10 530 418 020 | 18 711 824 929 |
+| + | Consommation | 9 244 282 221 | 16 758 653 146 | 9 897 173 476 | 17 397 692 888 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 27 154 014 | 247 772 | 32 355 951 | 11 060 633 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1206,44 +1204,44 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p037-t244 pages=37 -->
+<!-- tableau id=p037-t244 pages=37 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs |  |  | 1 725 706 838 |  | 1 725 706 838 | 1 725 706 838 |
-| + d'emploi | 541 |  | 1 680 351 326 |  | 1 680 351 866 |  |
-| 02 – Structures de mise en oeuvre de la | 1 411 836 908 | 23 967 895 | 816 112 934 |  | 2 251 917 737 | 2 251 917 737 |
-| + politique de l'emploi | 1 376 075 140 | 22 649 660 | 768 141 591 |  | 2 166 866 390 |  |
-| › 02.01 – Financement du service public | 1 350 446 848 |  | 816 112 934 |  | 2 166 559 782 | 2 166 559 782 |
-| + de l'emploi | 1 316 451 713 |  | 737 437 292 |  | 2 053 889 006 |  |
-| › 02.02 – Financement des organismes | 61 390 060 | 23 967 895 |  |  | 85 357 955 | 85 357 955 |
-| + supports de la politique de l'emploi | 59 623 427 | 22 649 660 | 30 704 298 |  | 112 977 385 |  |
-| 03 – Accompagnement des personnes | 2 182 199 |  | 2 475 640 354 |  | 2 477 822 553 | 2 527 822 553 |
-| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 1 063 758 |  | 2 269 275 293 |  | 2 270 339 051 |  |
-| › 03.01 – Insertion dans l'emploi au moyen |  |  | 400 620 525 |  | 400 620 525 | 400 620 525 |
-| + de contrats aidés |  |  | 334 725 774 |  | 334 725 774 |  |
-| › 03.02 – Insertion par l'activité |  |  | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
-| + économique |  |  | 1 369 265 446 |  | 1 369 265 446 |  |
-| › 03.03 – Exonérations liées à l'insertion |  |  | 17 325 542 |  | 17 325 542 | 17 325 542 |
-| + par l'activité économique |  |  | 15 031 359 |  | 15 031 359 |  |
-| › 03.04 – Inclusion dans l'emploi des |  |  | 470 385 924 |  | 470 385 924 | 520 385 924 |
-| + personnes en situation de handicap | 1 063 758 |  | 468 169 849 |  | 469 233 606 |  |
-| › 03.05 – Autres structures d'insertion dans | 2 182 199 |  | 77 446 453 |  | 79 628 652 | 79 628 652 |
-| + l'emploi |  |  | 72 100 526 |  | 72 100 526 |  |
-| › 03.06 – Exonérations liées aux structures |  |  | 9 253 935 |  | 9 253 935 | 9 253 935 |
-| + agréées |  |  | 9 982 339 |  | 9 982 339 |  |
-| 04 – Insertion des jeunes sur le marché | 68 986 679 | 2 112 605 | 1 010 319 911 |  | 1 081 419 195 | 1 081 419 195 |
-| + du travail- Contrat d'engagement jeunes (CEJ) | 67 086 827 | 1 996 412 | 875 398 237 |  | 944 481 475 |  |
-| › 04.01 – Dispositifs mis en œuvre pour |  |  | 964 014 286 |  | 964 014 286 | 964 014 286 |
-| + l'emploi des jeunes par le service public de l'emploi |  |  | 843 881 021 |  | 843 881 021 |  |
-| › 04.02 – Structures d'accompagnement | 68 986 679 | 2 112 605 | 46 305 625 |  | 117 404 909 | 117 404 909 |
-| + des jeunes vers l'emploi | 67 086 827 | 1 996 412 | 31 517 216 |  | 100 600 454 |  |
-| Total des AE prévues en LFI 1 483 005 786 26 080 500 6 027 780 037 0 |  |  |  |  | 7 536 866 323 | 7 586 866 323 |
-| Ouvertures / annulations par FdC et AdP |  | \+15 000 000 (hors titre 2) |  |  | \+15 000 000 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -384 181 923 (hors titre 2) |  |  | -384 181 923 |  |
-| Total des AE ouvertes |  | 7 167 684 400 (hors titre 2) |  |  | 7 167 684 400 |  |
-| Total des AE consommées 1 444 226 265 24 646 072 5 593 166 446 0 |  |  |  |  | 7 062 038 783 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs | Prévision LFI 2024 |  |  | 1 725 706 838 |  | 1 725 706 838 | 1 725 706 838 |
+| + d'emploi | Consommation 2024 | 541 |  | 1 680 351 326 |  | 1 680 351 866 |  |
+| 02 – Structures de mise en oeuvre de la | Prévision LFI 2024 | 1 411 836 908 | 23 967 895 | 816 112 934 |  | 2 251 917 737 | 2 251 917 737 |
+| + politique de l'emploi | Consommation 2024 | 1 376 075 140 | 22 649 660 | 768 141 591 |  | 2 166 866 390 |  |
+| › 02.01 – Financement du service public | Prévision LFI 2024 | 1 350 446 848 |  | 816 112 934 |  | 2 166 559 782 | 2 166 559 782 |
+| + de l'emploi | Consommation 2024 | 1 316 451 713 |  | 737 437 292 |  | 2 053 889 006 |  |
+| › 02.02 – Financement des organismes | Prévision LFI 2024 | 61 390 060 | 23 967 895 |  |  | 85 357 955 | 85 357 955 |
+| + supports de la politique de l'emploi | Consommation 2024 | 59 623 427 | 22 649 660 | 30 704 298 |  | 112 977 385 |  |
+| 03 – Accompagnement des personnes | Prévision LFI 2024 | 2 182 199 |  | 2 475 640 354 |  | 2 477 822 553 | 2 527 822 553 |
+| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Consommation 2024 | 1 063 758 |  | 2 269 275 293 |  | 2 270 339 051 |  |
+| › 03.01 – Insertion dans l'emploi au moyen | Prévision LFI 2024 |  |  | 400 620 525 |  | 400 620 525 | 400 620 525 |
+| + de contrats aidés | Consommation 2024 |  |  | 334 725 774 |  | 334 725 774 |  |
+| › 03.02 – Insertion par l'activité | Prévision LFI 2024 |  |  | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
+| + économique | Consommation 2024 |  |  | 1 369 265 446 |  | 1 369 265 446 |  |
+| › 03.03 – Exonérations liées à l'insertion | Prévision LFI 2024 |  |  | 17 325 542 |  | 17 325 542 | 17 325 542 |
+| + par l'activité économique | Consommation 2024 |  |  | 15 031 359 |  | 15 031 359 |  |
+| › 03.04 – Inclusion dans l'emploi des | Prévision LFI 2024 |  |  | 470 385 924 |  | 470 385 924 | 520 385 924 |
+| + personnes en situation de handicap | Consommation 2024 | 1 063 758 |  | 468 169 849 |  | 469 233 606 |  |
+| › 03.05 – Autres structures d'insertion dans | Prévision LFI 2024 | 2 182 199 |  | 77 446 453 |  | 79 628 652 | 79 628 652 |
+| + l'emploi | Consommation 2024 |  |  | 72 100 526 |  | 72 100 526 |  |
+| › 03.06 – Exonérations liées aux structures | Prévision LFI 2024 |  |  | 9 253 935 |  | 9 253 935 | 9 253 935 |
+| + agréées | Consommation 2024 |  |  | 9 982 339 |  | 9 982 339 |  |
+| 04 – Insertion des jeunes sur le marché | Prévision LFI 2024 | 68 986 679 | 2 112 605 | 1 010 319 911 |  | 1 081 419 195 | 1 081 419 195 |
+| + du travail- Contrat d'engagement jeunes (CEJ) | Consommation 2024 | 67 086 827 | 1 996 412 | 875 398 237 |  | 944 481 475 |  |
+| › 04.01 – Dispositifs mis en œuvre pour | Prévision LFI 2024 |  |  | 964 014 286 |  | 964 014 286 | 964 014 286 |
+| + l'emploi des jeunes par le service public de l'emploi | Consommation 2024 |  |  | 843 881 021 |  | 843 881 021 |  |
+| › 04.02 – Structures d'accompagnement | Prévision LFI 2024 | 68 986 679 | 2 112 605 | 46 305 625 |  | 117 404 909 | 117 404 909 |
+| + des jeunes vers l'emploi | Consommation 2024 | 67 086 827 | 1 996 412 | 31 517 216 |  | 100 600 454 |  |
+| Total des AE prévues en LFI 1 483 005 786 26 080 500 6 027 780 037 0 |  |  |  |  |  | 7 536 866 323 | 7 586 866 323 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+15 000 000 (hors titre 2) |  |  | \+15 000 000 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -384 181 923 (hors titre 2) |  |  | -384 181 923 |  |
+| Total des AE ouvertes |  |  | 7 167 684 400 (hors titre 2) |  |  | 7 167 684 400 |  |
+| Total des AE consommées 1 444 226 265 24 646 072 5 593 166 446 0 |  |  |  |  |  | 7 062 038 783 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1251,44 +1249,44 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p038-t136 pages=38 -->
+<!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs |  |  | 1 725 706 838 |  | 1 725 706 838 | 1 725 706 838 |
-| + d'emploi | 541 |  | 1 680 351 326 |  | 1 680 351 866 |  |
-| 02 – Structures de mise en oeuvre de la | 1 411 836 908 | 23 967 895 | 821 434 605 |  | 2 257 239 408 | 2 257 239 408 |
-| + politique de l'emploi | 1 378 132 531 | 22 649 660 | 711 349 813 |  | 2 112 132 004 |  |
-| › 02.01 – Financement du service public | 1 350 446 848 |  | 821 434 605 |  | 2 171 881 453 | 2 171 881 453 |
-| + de l'emploi | 1 318 509 105 |  | 689 419 106 |  | 2 007 928 210 |  |
-| › 02.02 – Financement des organismes | 61 390 060 | 23 967 895 |  |  | 85 357 955 | 85 357 955 |
-| + supports de la politique de l'emploi | 59 623 427 | 22 649 660 | 21 930 707 |  | 104 203 794 |  |
-| 03 – Accompagnement des personnes | 2 182 199 |  | 2 473 676 417 |  | 2 475 858 616 | 2 525 858 616 |
-| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 1 236 022 |  | 2 276 403 548 |  | 2 277 639 569 |  |
-| › 03.01 – Insertion dans l'emploi au moyen |  |  | 398 656 588 |  | 398 656 588 | 398 656 588 |
-| + de contrats aidés |  |  | 312 942 222 |  | 312 942 222 |  |
-| › 03.02 – Insertion par l'activité |  |  | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
-| + économique |  |  | 1 369 689 141 |  | 1 369 689 141 |  |
-| › 03.03 – Exonérations liées à l'insertion |  |  | 17 325 542 |  | 17 325 542 | 17 325 542 |
-| + par l'activité économique |  |  | 15 031 359 |  | 15 031 359 |  |
-| › 03.04 – Inclusion dans l'emploi des |  |  | 470 385 924 |  | 470 385 924 | 520 385 924 |
-| + personnes en situation de handicap | 1 236 022 |  | 504 570 339 |  | 505 806 361 |  |
-| › 03.05 – Autres structures d'insertion dans | 2 182 199 |  | 77 446 453 |  | 79 628 652 | 79 628 652 |
-| + l'emploi |  |  | 64 188 147 |  | 64 188 147 |  |
-| › 03.06 – Exonérations liées aux structures |  |  | 9 253 935 |  | 9 253 935 | 9 253 935 |
-| + agréées |  |  | 9 982 339 |  | 9 982 339 |  |
-| 04 – Insertion des jeunes sur le marché | 68 986 679 | 2 112 605 | 1 013 271 171 |  | 1 084 370 455 | 1 084 370 455 |
-| + du travail- Contrat d'engagement jeunes (CEJ) | 66 992 285 | 1 996 412 | 901 982 266 | 8 265 633 | 979 236 597 |  |
-| › 04.01 – Dispositifs mis en œuvre pour |  |  | 964 014 286 |  | 964 014 286 | 964 014 286 |
-| + l'emploi des jeunes par le service public de l'emploi |  |  | 859 107 215 |  | 859 107 215 |  |
-| › 04.02 – Structures d'accompagnement | 68 986 679 | 2 112 605 | 49 256 885 |  | 120 356 169 | 120 356 169 |
-| + des jeunes vers l'emploi | 66 992 285 | 1 996 412 | 42 875 051 | 8 265 633 | 120 129 381 |  |
-| Total des CP prévus en LFI 1 483 005 786 26 080 500 6 034 089 031 0 |  |  |  |  | 7 543 175 317 | 7 593 175 317 |
-| Ouvertures / annulations par FdC et AdP |  | \+15 000 000 (hors titre 2) |  |  | \+15 000 000 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -432 084 496 (hors titre 2) |  |  | -432 084 496 |  |
-| Total des CP ouverts |  | 7 126 090 821 (hors titre 2) |  |  | 7 126 090 821 |  |
-| Total des CP consommés 1 446 361 379 24 646 072 5 570 086 952 8 265 633 |  |  |  |  | 7 049 360 036 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs | Prévision LFI 2024 |  |  | 1 725 706 838 |  | 1 725 706 838 | 1 725 706 838 |
+| + d'emploi | Consommation 2024 | 541 |  | 1 680 351 326 |  | 1 680 351 866 |  |
+| 02 – Structures de mise en oeuvre de la | Prévision LFI 2024 | 1 411 836 908 | 23 967 895 | 821 434 605 |  | 2 257 239 408 | 2 257 239 408 |
+| + politique de l'emploi | Consommation 2024 | 1 378 132 531 | 22 649 660 | 711 349 813 |  | 2 112 132 004 |  |
+| › 02.01 – Financement du service public | Prévision LFI 2024 | 1 350 446 848 |  | 821 434 605 |  | 2 171 881 453 | 2 171 881 453 |
+| + de l'emploi | Consommation 2024 | 1 318 509 105 |  | 689 419 106 |  | 2 007 928 210 |  |
+| › 02.02 – Financement des organismes | Prévision LFI 2024 | 61 390 060 | 23 967 895 |  |  | 85 357 955 | 85 357 955 |
+| + supports de la politique de l'emploi | Consommation 2024 | 59 623 427 | 22 649 660 | 21 930 707 |  | 104 203 794 |  |
+| 03 – Accompagnement des personnes | Prévision LFI 2024 | 2 182 199 |  | 2 473 676 417 |  | 2 475 858 616 | 2 525 858 616 |
+| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Consommation 2024 | 1 236 022 |  | 2 276 403 548 |  | 2 277 639 569 |  |
+| › 03.01 – Insertion dans l'emploi au moyen | Prévision LFI 2024 |  |  | 398 656 588 |  | 398 656 588 | 398 656 588 |
+| + de contrats aidés | Consommation 2024 |  |  | 312 942 222 |  | 312 942 222 |  |
+| › 03.02 – Insertion par l'activité | Prévision LFI 2024 |  |  | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
+| + économique | Consommation 2024 |  |  | 1 369 689 141 |  | 1 369 689 141 |  |
+| › 03.03 – Exonérations liées à l'insertion | Prévision LFI 2024 |  |  | 17 325 542 |  | 17 325 542 | 17 325 542 |
+| + par l'activité économique | Consommation 2024 |  |  | 15 031 359 |  | 15 031 359 |  |
+| › 03.04 – Inclusion dans l'emploi des | Prévision LFI 2024 |  |  | 470 385 924 |  | 470 385 924 | 520 385 924 |
+| + personnes en situation de handicap | Consommation 2024 | 1 236 022 |  | 504 570 339 |  | 505 806 361 |  |
+| › 03.05 – Autres structures d'insertion dans | Prévision LFI 2024 | 2 182 199 |  | 77 446 453 |  | 79 628 652 | 79 628 652 |
+| + l'emploi | Consommation 2024 |  |  | 64 188 147 |  | 64 188 147 |  |
+| › 03.06 – Exonérations liées aux structures | Prévision LFI 2024 |  |  | 9 253 935 |  | 9 253 935 | 9 253 935 |
+| + agréées | Consommation 2024 |  |  | 9 982 339 |  | 9 982 339 |  |
+| 04 – Insertion des jeunes sur le marché | Prévision LFI 2024 | 68 986 679 | 2 112 605 | 1 013 271 171 |  | 1 084 370 455 | 1 084 370 455 |
+| + du travail- Contrat d'engagement jeunes (CEJ) | Consommation 2024 | 66 992 285 | 1 996 412 | 901 982 266 | 8 265 633 | 979 236 597 |  |
+| › 04.01 – Dispositifs mis en œuvre pour | Prévision LFI 2024 |  |  | 964 014 286 |  | 964 014 286 | 964 014 286 |
+| + l'emploi des jeunes par le service public de l'emploi | Consommation 2024 |  |  | 859 107 215 |  | 859 107 215 |  |
+| › 04.02 – Structures d'accompagnement | Prévision LFI 2024 | 68 986 679 | 2 112 605 | 49 256 885 |  | 120 356 169 | 120 356 169 |
+| + des jeunes vers l'emploi | Consommation 2024 | 66 992 285 | 1 996 412 | 42 875 051 | 8 265 633 | 120 129 381 |  |
+| Total des CP prévus en LFI 1 483 005 786 26 080 500 6 034 089 031 0 |  |  |  |  |  | 7 543 175 317 | 7 593 175 317 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+15 000 000 (hors titre 2) |  |  | \+15 000 000 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -432 084 496 (hors titre 2) |  |  | -432 084 496 |  |
+| Total des CP ouverts |  |  | 7 126 090 821 (hors titre 2) |  |  | 7 126 090 821 |  |
+| Total des CP consommés 1 446 361 379 24 646 072 5 570 086 952 8 265 633 |  |  |  |  |  | 7 049 360 036 |  |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1298,41 +1296,41 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t175 pages=39 -->
+<!-- tableau id=p039-t175 pages=39 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs |  |  |  |  | 0 | 0 |
-| + d'emploi |  |  |  |  |  | 0 |
-| 02 – Structures de mise en oeuvre de la | 149 620 923 | 19 051 322 | 4 368 465 677 |  | 4 537 137 922 | 4 537 137 922 |
-| + politique de l'emploi | 154 964 933 |  | 2 733 011 935 | 24 511 256 |  | 2 912 488 124 |
-| › 02.01 – Financement du service public | 63 000 000 | 17 000 000 | 686 374 414 |  | 766 374 414 | 766 374 414 |
-| + de l'emploi | 61 614 618 |  | -656 176 840 | 17 765 000 |  | -576 797 222 |
-| › 02.02 – Financement des organismes | 86 620 923 | 2 051 322 | 3 682 091 263 |  | 3 770 763 508 | 3 770 763 508 |
-| + supports de la politique de l'emploi | 93 350 315 |  | 3 389 188 774 | 6 746 256 |  | 3 489 285 345 |
-| 03 – Accompagnement des personnes |  |  |  |  | 0 | 0 |
-| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi |  |  |  |  |  | 0 |
-| › 03.01 – Insertion dans l'emploi au moyen |  |  |  |  | 0 | 0 |
-| + de contrats aidés |  |  |  |  |  | 0 |
-| › 03.02 – Insertion par l'activité |  |  |  |  | 0 | 0 |
-| + économique |  |  |  |  |  | 0 |
-| › 03.03 – Exonérations liées à l'insertion |  |  |  |  | 0 | 0 |
-| + par l'activité économique |  |  |  |  |  | 0 |
-| › 03.04 – Inclusion dans l'emploi des |  |  |  |  | 0 | 0 |
-| + personnes en situation de handicap |  |  |  |  |  | 0 |
-| › 03.05 – Autres structures d'insertion dans |  |  |  |  | 0 | 0 |
-| + l'emploi |  |  |  |  |  | 0 |
-| › 03.06 – Exonérations liées aux structures |  |  |  |  | 0 | 0 |
-| + agréées |  |  |  |  |  | 0 |
-| 04 – Insertion des jeunes sur le marché |  |  |  |  | 0 | 0 |
-| + du travail- Contrat d'engagement jeunes (CEJ) |  |  |  |  |  | 0 |
-| › 04.01 – Dispositifs mis en œuvre pour |  |  |  |  | 0 | 0 |
-| + l'emploi des jeunes par le service public de l'emploi |  |  |  |  |  | 0 |
-| › 04.02 – Structures d'accompagnement |  |  |  |  | 0 | 0 |
-| + des jeunes vers l'emploi |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 149 620 923 19 051 322 4 368 465 677 0 |  |  |  |  | 4 537 137 922 | 4 537 137 922 |
-| Total des AE consommées 154 964 933 0 2 733 011 935 24 511 256 |  |  |  |  |  | 2 912 488 124 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + d'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| 02 – Structures de mise en oeuvre de la | Prévision LFI 2023 | 149 620 923 | 19 051 322 | 4 368 465 677 |  | 4 537 137 922 | 4 537 137 922 |
+| + politique de l'emploi | Consommation 2023 | 154 964 933 |  | 2 733 011 935 | 24 511 256 |  | 2 912 488 124 |
+| › 02.01 – Financement du service public | Prévision LFI 2023 | 63 000 000 | 17 000 000 | 686 374 414 |  | 766 374 414 | 766 374 414 |
+| + de l'emploi | Consommation 2023 | 61 614 618 |  | -656 176 840 | 17 765 000 |  | -576 797 222 |
+| › 02.02 – Financement des organismes | Prévision LFI 2023 | 86 620 923 | 2 051 322 | 3 682 091 263 |  | 3 770 763 508 | 3 770 763 508 |
+| + supports de la politique de l'emploi | Consommation 2023 | 93 350 315 |  | 3 389 188 774 | 6 746 256 |  | 3 489 285 345 |
+| 03 – Accompagnement des personnes | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.01 – Insertion dans l'emploi au moyen | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + de contrats aidés | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.02 – Insertion par l'activité | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + économique | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.03 – Exonérations liées à l'insertion | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + par l'activité économique | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.04 – Inclusion dans l'emploi des | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + personnes en situation de handicap | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.05 – Autres structures d'insertion dans | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.06 – Exonérations liées aux structures | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + agréées | Consommation 2023 |  |  |  |  |  | 0 |
+| 04 – Insertion des jeunes sur le marché | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + du travail- Contrat d'engagement jeunes (CEJ) | Consommation 2023 |  |  |  |  |  | 0 |
+| › 04.01 – Dispositifs mis en œuvre pour | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + l'emploi des jeunes par le service public de l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| › 04.02 – Structures d'accompagnement | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + des jeunes vers l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| Total des AE prévues en LFI 149 620 923 19 051 322 4 368 465 677 0 |  |  |  |  |  | 4 537 137 922 | 4 537 137 922 |
+| Total des AE consommées 154 964 933 0 2 733 011 935 24 511 256 |  |  |  |  |  |  | 2 912 488 124 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1340,41 +1338,41 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p040-t136 pages=40 -->
+<!-- tableau id=p040-t136 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs |  |  |  |  | 0 | 0 |
-| + d'emploi |  |  |  |  |  | 0 |
-| 02 – Structures de mise en oeuvre de la | 149 620 923 | 19 051 322 | 4 140 364 303 |  | 4 309 036 548 | 4 309 036 548 |
-| + politique de l'emploi | 156 901 874 |  | 3 610 693 301 | 24 511 256 |  | 3 792 106 430 |
-| › 02.01 – Financement du service public | 63 000 000 | 17 000 000 | 447 741 384 |  | 527 741 384 | 527 741 384 |
-| + de l'emploi | 61 614 618 |  | 259 593 076 | 17 765 000 |  | 338 972 694 |
-| › 02.02 – Financement des organismes | 86 620 923 | 2 051 322 | 3 692 622 919 |  | 3 781 295 164 | 3 781 295 164 |
-| + supports de la politique de l'emploi | 95 287 256 |  | 3 351 100 225 | 6 746 256 |  | 3 453 133 736 |
-| 03 – Accompagnement des personnes |  |  |  |  | 0 | 0 |
-| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi |  |  |  |  |  | 0 |
-| › 03.01 – Insertion dans l'emploi au moyen |  |  |  |  | 0 | 0 |
-| + de contrats aidés |  |  |  |  |  | 0 |
-| › 03.02 – Insertion par l'activité |  |  |  |  | 0 | 0 |
-| + économique |  |  |  |  |  | 0 |
-| › 03.03 – Exonérations liées à l'insertion |  |  |  |  | 0 | 0 |
-| + par l'activité économique |  |  |  |  |  | 0 |
-| › 03.04 – Inclusion dans l'emploi des |  |  |  |  | 0 | 0 |
-| + personnes en situation de handicap |  |  |  |  |  | 0 |
-| › 03.05 – Autres structures d'insertion dans |  |  |  |  | 0 | 0 |
-| + l'emploi |  |  |  |  |  | 0 |
-| › 03.06 – Exonérations liées aux structures |  |  |  |  | 0 | 0 |
-| + agréées |  |  |  |  |  | 0 |
-| 04 – Insertion des jeunes sur le marché |  |  |  |  | 0 | 0 |
-| + du travail- Contrat d'engagement jeunes (CEJ) |  |  |  |  |  | 0 |
-| › 04.01 – Dispositifs mis en œuvre pour |  |  |  |  | 0 | 0 |
-| + l'emploi des jeunes par le service public de l'emploi |  |  |  |  |  | 0 |
-| › 04.02 – Structures d'accompagnement |  |  |  |  | 0 | 0 |
-| + des jeunes vers l'emploi |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 149 620 923 19 051 322 4 140 364 303 0 |  |  |  |  | 4 309 036 548 | 4 309 036 548 |
-| Total des CP consommés 156 901 874 0 3 610 693 301 24 511 256 |  |  |  |  |  | 3 792 106 430 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + d'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| 02 – Structures de mise en oeuvre de la | Prévision LFI 2023 | 149 620 923 | 19 051 322 | 4 140 364 303 |  | 4 309 036 548 | 4 309 036 548 |
+| + politique de l'emploi | Consommation 2023 | 156 901 874 |  | 3 610 693 301 | 24 511 256 |  | 3 792 106 430 |
+| › 02.01 – Financement du service public | Prévision LFI 2023 | 63 000 000 | 17 000 000 | 447 741 384 |  | 527 741 384 | 527 741 384 |
+| + de l'emploi | Consommation 2023 | 61 614 618 |  | 259 593 076 | 17 765 000 |  | 338 972 694 |
+| › 02.02 – Financement des organismes | Prévision LFI 2023 | 86 620 923 | 2 051 322 | 3 692 622 919 |  | 3 781 295 164 | 3 781 295 164 |
+| + supports de la politique de l'emploi | Consommation 2023 | 95 287 256 |  | 3 351 100 225 | 6 746 256 |  | 3 453 133 736 |
+| 03 – Accompagnement des personnes | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.01 – Insertion dans l'emploi au moyen | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + de contrats aidés | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.02 – Insertion par l'activité | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + économique | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.03 – Exonérations liées à l'insertion | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + par l'activité économique | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.04 – Inclusion dans l'emploi des | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + personnes en situation de handicap | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.05 – Autres structures d'insertion dans | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.06 – Exonérations liées aux structures | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + agréées | Consommation 2023 |  |  |  |  |  | 0 |
+| 04 – Insertion des jeunes sur le marché | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + du travail- Contrat d'engagement jeunes (CEJ) | Consommation 2023 |  |  |  |  |  | 0 |
+| › 04.01 – Dispositifs mis en œuvre pour | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + l'emploi des jeunes par le service public de l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| › 04.02 – Structures d'accompagnement | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + des jeunes vers l'emploi | Consommation 2023 |  |  |  |  |  | 0 |
+| Total des CP prévus en LFI 149 620 923 19 051 322 4 140 364 303 0 |  |  |  |  |  | 4 309 036 548 | 4 309 036 548 |
+| Total des CP consommés 156 901 874 0 3 610 693 301 24 511 256 |  |  |  |  |  |  | 3 792 106 430 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1537,49 +1535,47 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p044-t254 pages=44 -->
+<!-- tableau id=p044-t254 pages=44 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |
-| 01 – Indemnisation des demandeurs d'emploi |  | 1 725 706 838 | 1 725 706 838 |  | 1 725 706 838 | 1 725 706 838 |
-| + |  | 1 680 351 866 | 1 680 351 866 |  | 1 680 351 866 | 1 680 351 866 |
-| 02 – Structures de mise en oeuvre de la politique de l'emploi |  | 2 251 917 737 | 2 251 917 737 |  | 2 257 239 408 | 2 257 239 408 |
-| + |  | 2 166 866 390 | 2 166 866 390 |  | 2 112 132 004 | 2 112 132 004 |
-| › 02.01 – Financement du service public de l'emploi |  | 2 166 559 782 | 2 166 559 782 |  | 2 171 881 453 | 2 171 881 453 |
-| + |  | 2 053 889 006 | 2 053 889 006 |  | 2 007 928 210 | 2 007 928 210 |
-| › 02.02 – Financement des organismes supports de la politique de l'emploi |  | 85 357 955 | 85 357 955 |  | 85 357 955 | 85 357 955 |
-| + |  | 112 977 385 | 112 977 385 |  | 104 203 794 | 104 203 794 |
-| 03 – Accompagnement des personnes les plus éloignées du marché du travail- |  | 2 477 822 553 | 2 527 822 553 |  | 2 475 858 616 | 2 525 858 616 |
-| + |  | 2 270 339 051 | 2 270 339 051 |  | 2 277 639 569 | 2 277 639 569 |
-| Fonds d'inclusion dans l'emploi |  |  |  |  |  |  |
-| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés |  | 400 620 525 | 400 620 525 |  | 398 656 588 | 398 656 588 |
-| + |  | 334 725 774 | 334 725 774 |  | 312 942 222 | 312 942 222 |
-| › 03.02 – Insertion par l'activité économique |  | 1 500 607 975 | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
-| + |  | 1 369 265 446 | 1 369 265 446 |  | 1 369 689 141 | 1 369 689 141 |
-| › 03.03 – Exonérations liées à l'insertion par l'activité économique |  | 17 325 542 | 17 325 542 |  | 17 325 542 | 17 325 542 |
-| + |  | 15 031 359 | 15 031 359 |  | 15 031 359 | 15 031 359 |
-| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap |  | 470 385 924 | 520 385 924 |  | 470 385 924 | 520 385 924 |
-| + |  | 469 233 606 | 469 233 606 |  | 505 806 361 | 505 806 361 |
-| › 03.05 – Autres structures d'insertion dans l'emploi |  | 79 628 652 | 79 628 652 |  | 79 628 652 | 79 628 652 |
-| + |  | 72 100 526 | 72 100 526 |  | 64 188 147 | 64 188 147 |
-| › 03.06 – Exonérations liées aux structures agréées |  | 9 253 935 | 9 253 935 |  | 9 253 935 | 9 253 935 |
-| + |  | 9 982 339 | 9 982 339 |  | 9 982 339 | 9 982 339 |
-| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes |  | 1 081 419 195 | 1 081 419 195 |  | 1 084 370 455 | 1 084 370 455 |
-| + |  | 944 481 475 | 944 481 475 |  | 979 236 597 | 979 236 597 |
-| (CEJ) |  |  |  |  |  |  |
-| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public |  | 964 014 286 | 964 014 286 |  | 964 014 286 | 964 014 286 |
-| + |  | 843 881 021 | 843 881 021 |  | 859 107 215 | 859 107 215 |
-| › de l'emploi |  |  |  |  |  |  |
-| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi |  | 117 404 909 | 117 404 909 |  | 120 356 169 | 120 356 169 |
-| + |  | 100 600 454 | 100 600 454 |  | 120 129 381 | 120 129 381 |
-| Total des crédits prévus en LFI * | 0 | 7 536 866 323 | 7 536 866 323 | 0 | 7 543 175 317 | 7 543 175 317 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -369 181 923 | -369 181 923 |  | -417 084 496 | -417 084 496 |
-| Total des crédits ouverts | 0 | 7 167 684 400 | 7 167 684 400 | 0 | 7 126 090 821 | 7 126 090 821 |
-| Total des crédits consommés | 0 | 7 062 038 783 | 7 062 038 783 | 0 | 7 049 360 036 | 7 049 360 036 |
-| Crédits ouverts - crédits consommés |  | \+105 645 617 | \+105 645 617 |  | \+76 730 785 | \+76 730 785 |
+| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs d'emploi | Prévision LFI |  | 1 725 706 838 | 1 725 706 838 |  | 1 725 706 838 | 1 725 706 838 |
+| + | Consommation |  | 1 680 351 866 | 1 680 351 866 |  | 1 680 351 866 | 1 680 351 866 |
+| 02 – Structures de mise en oeuvre de la politique de l'emploi | Prévision LFI |  | 2 251 917 737 | 2 251 917 737 |  | 2 257 239 408 | 2 257 239 408 |
+| + | Consommation |  | 2 166 866 390 | 2 166 866 390 |  | 2 112 132 004 | 2 112 132 004 |
+| › 02.01 – Financement du service public de l'emploi | Prévision LFI |  | 2 166 559 782 | 2 166 559 782 |  | 2 171 881 453 | 2 171 881 453 |
+| + | Consommation |  | 2 053 889 006 | 2 053 889 006 |  | 2 007 928 210 | 2 007 928 210 |
+| › 02.02 – Financement des organismes supports de la politique de l'emploi | Prévision LFI |  | 85 357 955 | 85 357 955 |  | 85 357 955 | 85 357 955 |
+| + | Consommation |  | 112 977 385 | 112 977 385 |  | 104 203 794 | 104 203 794 |
+| 03 – Accompagnement des personnes les plus éloignées du marché du travail- | Prévision LFI |  | 2 477 822 553 | 2 527 822 553 |  | 2 475 858 616 | 2 525 858 616 |
+| + | Consommation |  | 2 270 339 051 | 2 270 339 051 |  | 2 277 639 569 | 2 277 639 569 |
+| Fonds d'inclusion dans l'emploi |  |  |  |  |  |  |  |
+| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI |  | 400 620 525 | 400 620 525 |  | 398 656 588 | 398 656 588 |
+| + | Consommation |  | 334 725 774 | 334 725 774 |  | 312 942 222 | 312 942 222 |
+| › 03.02 – Insertion par l'activité économique | Prévision LFI |  | 1 500 607 975 | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
+| + | Consommation |  | 1 369 265 446 | 1 369 265 446 |  | 1 369 689 141 | 1 369 689 141 |
+| › 03.03 – Exonérations liées à l'insertion par l'activité économique | Prévision LFI |  | 17 325 542 | 17 325 542 |  | 17 325 542 | 17 325 542 |
+| + | Consommation |  | 15 031 359 | 15 031 359 |  | 15 031 359 | 15 031 359 |
+| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | Prévision LFI |  | 470 385 924 | 520 385 924 |  | 470 385 924 | 520 385 924 |
+| + | Consommation |  | 469 233 606 | 469 233 606 |  | 505 806 361 | 505 806 361 |
+| › 03.05 – Autres structures d'insertion dans l'emploi | Prévision LFI |  | 79 628 652 | 79 628 652 |  | 79 628 652 | 79 628 652 |
+| + | Consommation |  | 72 100 526 | 72 100 526 |  | 64 188 147 | 64 188 147 |
+| › 03.06 – Exonérations liées aux structures agréées | Prévision LFI |  | 9 253 935 | 9 253 935 |  | 9 253 935 | 9 253 935 |
+| + | Consommation |  | 9 982 339 | 9 982 339 |  | 9 982 339 | 9 982 339 |
+| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes | Prévision LFI |  | 1 081 419 195 | 1 081 419 195 |  | 1 084 370 455 | 1 084 370 455 |
+| + | Consommation |  | 944 481 475 | 944 481 475 |  | 979 236 597 | 979 236 597 |
+| (CEJ) |  |  |  |  |  |  |  |
+| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public | Prévision LFI |  | 964 014 286 | 964 014 286 |  | 964 014 286 | 964 014 286 |
+| + | Consommation |  | 843 881 021 | 843 881 021 |  | 859 107 215 | 859 107 215 |
+| + de l'emploi |  |  |  |  |  |  |  |
+| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | Prévision LFI |  | 117 404 909 | 117 404 909 |  | 120 356 169 | 120 356 169 |
+| + | Consommation |  | 100 600 454 | 100 600 454 |  | 120 129 381 | 120 129 381 |
+| Total des crédits prévus en LFI * |  | 0 | 7 536 866 323 | 7 536 866 323 | 0 | 7 543 175 317 | 7 543 175 317 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -369 181 923 | -369 181 923 |  | -417 084 496 | -417 084 496 |
+| Total des crédits ouverts |  | 0 | 7 167 684 400 | 7 167 684 400 | 0 | 7 126 090 821 | 7 126 090 821 |
+| Total des crédits consommés |  | 0 | 7 062 038 783 | 7 062 038 783 | 0 | 7 049 360 036 | 7 049 360 036 |
+| Crédits ouverts - crédits consommés |  |  | \+105 645 617 | \+105 645 617 |  | \+76 730 785 | \+76 730 785 |
 
 * hors FdC et AdP pour les montants de la LFI Les crédits consommés sur le programme 102 s’établissent à 7 062 M€ en AE et 7 049 M€ en CP, soit une sous-exécution de 475 M€ en AE (-6,3 %) et 494 M€ en CP (-6,5 %) par rapport à la LFI 2024 et de 106 M€ en AE (-1,5 %) et 77 M€ en CP (-1,1 %) par rapport aux crédits ouverts.
 <!-- /tableau -->
@@ -1872,19 +1868,17 @@ Cette dépense constitue un transfert aux ménages.
 
 #### ACTION 02 – Structures de mise en oeuvre de la politique de l'emploi
 
-<!-- tableau id=p052-t499 pages=52 -->
+<!-- tableau id=p052-t499 pages=52 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Structures de mise en oeuvre de la politique de l'emploi
 
-| Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |
-| › Réalisation |  |  |  |  |  |  |
-| › 02 – Structures de mise en oeuvre de |  | 2 251 917 737 | 2 251 917 737 |  | 2 257 239 408 | 2 257 239 408 |
-| + la politique de l'emploi |  | 2 166 866 390 | 2 166 866 390 |  | 2 112 132 004 | 2 112 132 004 |
-| ›› 02.01 – Financement du service public |  | 2 166 559 782 | 2 166 559 782 |  | 2 171 881 453 | 2 171 881 453 |
-| + de l'emploi |  | 2 053 889 006 | 2 053 889 006 |  | 2 007 928 210 | 2 007 928 210 |
-| ›› 02.02 – Financement des organismes |  | 85 357 955 | 85 357 955 |  | 85 357 955 | 85 357 955 |
-| + supports de la politique de l'emploi |  | 112 977 385 | 112 977 385 |  | 104 203 794 | 104 203 794 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Structures de mise en oeuvre de | Prévision LFI y.c. FdC et AdP |  | 2 251 917 737 | 2 251 917 737 |  | 2 257 239 408 | 2 257 239 408 |
+| + la politique de l'emploi | Réalisation |  | 2 166 866 390 | 2 166 866 390 |  | 2 112 132 004 | 2 112 132 004 |
+| › 02.01 – Financement du service public | Prévision LFI y.c. FdC et AdP |  | 2 166 559 782 | 2 166 559 782 |  | 2 171 881 453 | 2 171 881 453 |
+| + de l'emploi | Réalisation |  | 2 053 889 006 | 2 053 889 006 |  | 2 007 928 210 | 2 007 928 210 |
+| › 02.02 – Financement des organismes | Prévision LFI y.c. FdC et AdP |  | 85 357 955 | 85 357 955 |  | 85 357 955 | 85 357 955 |
+| + supports de la politique de l'emploi | Réalisation |  | 112 977 385 | 112 977 385 |  | 104 203 794 | 104 203 794 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -2073,25 +2067,25 @@ En LFI 2024, la dotation investissement du GIP Plateforme de l’inclusion s’�
 
 #### ACTION 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi
 
-<!-- tableau id=p058-t518 pages=58 -->
+<!-- tableau id=p058-t518 pages=58 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Accompagnement des |  | 2 527 822 553 | 2 527 822 553 |  | 2 525 858 616 | 2 525 858 616 |
-| + personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi |  | 2 270 339 051 | 2 270 339 051 |  | 2 277 639 569 | 2 277 639 569 |
-| › 03.01 – Insertion dans l'emploi au |  | 400 620 525 | 400 620 525 |  | 398 656 588 | 398 656 588 |
-| + moyen de contrats aidés |  | 334 725 774 | 334 725 774 |  | 312 942 222 | 312 942 222 |
-| › 03.02 – Insertion par l'activité |  | 1 500 607 975 | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
-| + économique |  | 1 369 265 446 | 1 369 265 446 |  | 1 369 689 141 | 1 369 689 141 |
-| › 03.03 – Exonérations liées à l'insertion |  | 17 325 542 | 17 325 542 |  | 17 325 542 | 17 325 542 |
-| + par l'activité économique |  | 15 031 359 | 15 031 359 |  | 15 031 359 | 15 031 359 |
-| › 03.04 – Inclusion dans l'emploi des |  | 520 385 924 | 520 385 924 |  | 520 385 924 | 520 385 924 |
-| + personnes en situation de handicap |  | 469 233 606 | 469 233 606 |  | 505 806 361 | 505 806 361 |
-| › 03.05 – Autres structures d'insertion |  | 79 628 652 | 79 628 652 |  | 79 628 652 | 79 628 652 |
-| + dans l'emploi |  | 72 100 526 | 72 100 526 |  | 64 188 147 | 64 188 147 |
-| › 03.06 – Exonérations liées aux |  | 9 253 935 | 9 253 935 |  | 9 253 935 | 9 253 935 |
-| + structures agréées |  | 9 982 339 | 9 982 339 |  | 9 982 339 | 9 982 339 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Accompagnement des | Prévision LFI y.c. FdC et AdP |  | 2 527 822 553 | 2 527 822 553 |  | 2 525 858 616 | 2 525 858 616 |
+| + personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Réalisation |  | 2 270 339 051 | 2 270 339 051 |  | 2 277 639 569 | 2 277 639 569 |
+| › 03.01 – Insertion dans l'emploi au | Prévision LFI y.c. FdC et AdP |  | 400 620 525 | 400 620 525 |  | 398 656 588 | 398 656 588 |
+| + moyen de contrats aidés | Réalisation |  | 334 725 774 | 334 725 774 |  | 312 942 222 | 312 942 222 |
+| › 03.02 – Insertion par l'activité | Prévision LFI y.c. FdC et AdP |  | 1 500 607 975 | 1 500 607 975 |  | 1 500 607 975 | 1 500 607 975 |
+| + économique | Réalisation |  | 1 369 265 446 | 1 369 265 446 |  | 1 369 689 141 | 1 369 689 141 |
+| › 03.03 – Exonérations liées à l'insertion | Prévision LFI y.c. FdC et AdP |  | 17 325 542 | 17 325 542 |  | 17 325 542 | 17 325 542 |
+| + par l'activité économique | Réalisation |  | 15 031 359 | 15 031 359 |  | 15 031 359 | 15 031 359 |
+| › 03.04 – Inclusion dans l'emploi des | Prévision LFI y.c. FdC et AdP |  | 520 385 924 | 520 385 924 |  | 520 385 924 | 520 385 924 |
+| + personnes en situation de handicap | Réalisation |  | 469 233 606 | 469 233 606 |  | 505 806 361 | 505 806 361 |
+| › 03.05 – Autres structures d'insertion | Prévision LFI y.c. FdC et AdP |  | 79 628 652 | 79 628 652 |  | 79 628 652 | 79 628 652 |
+| + dans l'emploi | Réalisation |  | 72 100 526 | 72 100 526 |  | 64 188 147 | 64 188 147 |
+| › 03.06 – Exonérations liées aux | Prévision LFI y.c. FdC et AdP |  | 9 253 935 | 9 253 935 |  | 9 253 935 | 9 253 935 |
+| + structures agréées | Réalisation |  | 9 982 339 | 9 982 339 |  | 9 982 339 | 9 982 339 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -2534,17 +2528,17 @@ Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 
 #### ACTION 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ)
 
-<!-- tableau id=p073-t471 pages=73 -->
+<!-- tableau id=p073-t471 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ)
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Insertion des jeunes sur le |  | 1 081 419 195 | 1 081 419 195 |  | 1 084 370 455 | 1 084 370 455 |
-| + marché du travail- Contrat d'engagement jeunes (CEJ) |  | 944 481 475 | 944 481 475 |  | 979 236 597 | 979 236 597 |
-| › 04.01 – Dispositifs mis en œuvre pour |  | 964 014 286 | 964 014 286 |  | 964 014 286 | 964 014 286 |
-| + l'emploi des jeunes par le service public de l'emploi |  | 843 881 021 | 843 881 021 |  | 859 107 215 | 859 107 215 |
-| › 04.02 – Structures d'accompagnement |  | 117 404 909 | 117 404 909 |  | 120 356 169 | 120 356 169 |
-| + des jeunes vers l'emploi |  | 100 600 454 | 100 600 454 |  | 120 129 381 | 120 129 381 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Insertion des jeunes sur le | Prévision LFI y.c. FdC et AdP |  | 1 081 419 195 | 1 081 419 195 |  | 1 084 370 455 | 1 084 370 455 |
+| + marché du travail- Contrat d'engagement jeunes (CEJ) | Réalisation |  | 944 481 475 | 944 481 475 |  | 979 236 597 | 979 236 597 |
+| › 04.01 – Dispositifs mis en œuvre pour | Prévision LFI y.c. FdC et AdP |  | 964 014 286 | 964 014 286 |  | 964 014 286 | 964 014 286 |
+| + l'emploi des jeunes par le service public de l'emploi | Réalisation |  | 843 881 021 | 843 881 021 |  | 859 107 215 | 859 107 215 |
+| › 04.02 – Structures d'accompagnement | Prévision LFI y.c. FdC et AdP |  | 117 404 909 | 117 404 909 |  | 120 356 169 | 120 356 169 |
+| + des jeunes vers l'emploi | Réalisation |  | 100 600 454 | 100 600 454 |  | 120 129 381 | 120 129 381 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3329,19 +3323,19 @@ Le niveau de trésorerie est de 3,4 M€ fin 2024 contre 2,7 M€ fin 2023, soit
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p095-t385 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t385 pages=95 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Construire et déployer à l’échelle nationale des | 2 720 | 0 | 0 | 8 100 | 10 820 |
-| + | 2 585 | 0 | 0 | 7 200 | 9 785 |
-| services numériques publics |  |  |  |  |  |
-| (patrimoine commun) pour faciliter les parcours des personnes en insertion, le travail des acteurs de l'insertion et l'engagement des employeurs |  |  |  |  |  |
-| Fonctions supports | 680 | 1 000 | 0 | 0 | 1 680 |
-| + | 646 | 1 213 | 0 | 0 | 1 859 |
-| Total | 3 400 | 1 000 | 0 | 8 100 | 12 500 |
-| + | 3 231 | 1 213 | 0 | 7 200 | 11 644 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Construire et déployer à l’échelle nationale des | Budget initial | 2 720 | 0 | 0 | 8 100 | 10 820 |
+| + | Compte financier * | 2 585 | 0 | 0 | 7 200 | 9 785 |
+| + services numériques publics |  |  |  |  |  |  |
+| + (patrimoine commun) pour faciliter les parcours des personnes en insertion, le travail des acteurs de l'insertion et l'engagement des employeurs |  |  |  |  |  |  |
+| Fonctions supports | Budget initial | 680 | 1 000 | 0 | 0 | 1 680 |
+| + | Compte financier * | 646 | 1 213 | 0 | 0 | 1 859 |
+| Total | Budget initial | 3 400 | 1 000 | 0 | 8 100 | 12 500 |
+| + | Compte financier * | 3 231 | 1 213 | 0 | 7 200 | 11 644 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4241,71 +4235,71 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p121-t244 pages=121-122 -->
+<!-- tableau id=p121-t244 pages=121-122 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des compétences par l'alternance | 373 951 |  | 5 964 448 765 |  | 5 964 822 716 | 5 964 822 716 |
-| + | 4 248 993 |  | 5 404 798 947 |  | 5 409 047 940 |  |
-| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | 373 951 |  | 69 614 332 |  | 69 988 283 | 69 988 283 |
-| + | 4 248 993 |  | 4 336 626 |  | 8 585 619 |  |
-| › 01.02 – Aides aux employeurs d'apprentis |  |  | 3 894 951 502 |  | 3 894 951 502 | 3 894 951 502 |
-| + |  |  | 3 805 251 641 |  | 3 805 251 641 |  |
-| › 01.03 – Exonérations liées à l'apprentissage |  |  | 1 696 854 099 |  | 1 696 854 099 | 1 696 854 099 |
-| + |  |  | 1 546 653 333 |  | 1 546 653 333 |  |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  | 303 028 832 |  | 303 028 832 | 303 028 832 |
-| + |  |  | 48 557 346 |  | 48 557 346 |  |
-| › d'une formation continue |  |  |  |  |  |  |
-| 02 – Formation professionnelle des demandeurs d'emploi | 113 243 862 |  | 1 044 160 000 |  | 1 157 403 862 | 1 957 403 862 |
-| + | 387 676 286 | 1 999 228 | 689 247 630 | -1 999 228 | 1 076 923 916 |  |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | 110 000 000 |  | 897 660 000 |  | 1 007 660 000 | 1 807 660 000 |
-| + | 337 676 286 | 1 999 228 | 645 870 162 | -1 999 228 | 983 546 448 |  |
-| › marché du travail |  |  |  |  |  |  |
-| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 500 000 |  | 500 000 | 500 000 |
-| + |  |  | 500 000 |  | 500 000 |  |
-| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | 3 243 862 |  | 146 000 000 |  | 149 243 862 | 149 243 862 |
-| + | 50 000 000 |  | 42 877 468 |  | 92 877 468 |  |
-| 03 – Anticipation et accompagnement des conséquences des mutations |  |  | 557 955 138 |  | 557 955 138 | 557 955 138 |
-| + | 7 655 169 | 39 995 | 392 113 640 |  | 399 808 803 |  |
-| économiques sur l'emploi |  |  |  |  |  |  |
-| › 03.01 – Activité partielle |  |  | 225 882 687 |  | 225 882 687 | 225 882 687 |
-| + |  |  | 162 435 037 |  | 162 435 037 |  |
-| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
-| + | 135 513 |  | 5 041 164 |  | 5 176 677 |  |
-| › sectorielles et accompagnement des licenciements |  |  |  |  |  |  |
-| › 03.03 – Anticipation des besoins en compétences |  |  | 50 355 029 |  | 50 355 029 | 50 355 029 |
-| + | 1 119 729 | 39 995 | 32 128 575 |  | 33 288 298 |  |
-| › 03.04 – Evaluation et certification des compétences |  |  | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 2 015 495 |  | 84 781 716 |  | 86 797 211 |  |
-| › 03.05 – Formation des salariés |  |  | 273 417 422 |  | 273 417 422 | 273 417 422 |
-| + | 4 384 432 |  | 107 727 148 |  | 112 111 580 |  |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi | 2 509 326 125 |  | 164 325 096 |  | 2 673 651 221 | 2 673 651 221 |
-| + | 1 366 769 697 | 963 000 | 428 769 268 | 2 247 000 | 1 798 748 965 |  |
-| 05 – Actions pour favoriser la mise en activité professionnelle des |  |  | 4 191 073 990 |  | 4 191 073 990 | 4 191 073 990 |
-| + | 289 973 |  | 4 125 043 174 |  | 4 125 333 147 |  |
-| demandeurs d'emploi |  |  |  |  |  |  |
-| › 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  | 68 500 000 |  | 68 500 000 | 68 500 000 |
-| + |  |  | 40 107 403 |  | 40 107 403 |  |
-| › 05.02 – Exonérations TEPA |  |  | 970 089 984 |  | 970 089 984 | 970 089 984 |
-| + |  |  | 844 421 185 |  | 844 421 185 |  |
-| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois |  |  | 73 590 292 |  | 73 590 292 | 73 590 292 |
-| + |  |  | 88 852 211 |  | 88 852 211 |  |
-| › de zones géographiques en difficulté |  |  |  |  |  |  |
-| › 05.04 – Emplois francs |  |  | 273 872 800 |  | 273 872 800 | 273 872 800 |
-| + |  |  | 269 181 827 |  | 269 181 827 |  |
-| › 05.05 – Mesures d'accompagnement à la création d'entreprises |  |  | 27 500 000 |  | 27 500 000 | 27 500 000 |
-| + | 289 973 |  | 21 604 267 |  | 21 894 240 |  |
-| › 05.06 – Exonérations de soutien à la création d'entreprise |  |  | 452 759 141 |  | 452 759 141 | 452 759 141 |
-| + |  |  | 407 921 465 |  | 407 921 465 |  |
-| › 05.07 – Mesures pour favoriser le recrutement par des particuliers |  |  | 2 324 761 773 |  | 2 324 761 773 | 2 324 761 773 |
-| + |  |  | 2 452 954 816 |  | 2 452 954 816 |  |
-| › employeurs |  |  |  |  |  |  |
-| Total des AE prévues en LFI 2 622 943 938 0 11 921 962 989 0 |  |  |  |  | 14 544 906 927 | 15 344 906 927 |
-| Ouvertures / annulations par FdC et AdP |  | \+550 010 665 (hors titre 2) |  |  | \+550 010 665 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -910 085 906 (hors titre 2) |  |  | -910 085 906 |  |
-| Total des AE ouvertes |  | 14 184 831 686 (hors titre 2) |  |  | 14 184 831 686 |  |
-| Total des AE consommées 1 766 640 118 3 002 223 11 039 972 658 247 772 |  |  |  |  | 12 809 862 771 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des compétences par l'alternance | Prévision LFI 2024 | 373 951 |  | 5 964 448 765 |  | 5 964 822 716 | 5 964 822 716 |
+| + | Consommation 2024 | 4 248 993 |  | 5 404 798 947 |  | 5 409 047 940 |  |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | Prévision LFI 2024 | 373 951 |  | 69 614 332 |  | 69 988 283 | 69 988 283 |
+| + | Consommation 2024 | 4 248 993 |  | 4 336 626 |  | 8 585 619 |  |
+| › 01.02 – Aides aux employeurs d'apprentis | Prévision LFI 2024 |  |  | 3 894 951 502 |  | 3 894 951 502 | 3 894 951 502 |
+| + | Consommation 2024 |  |  | 3 805 251 641 |  | 3 805 251 641 |  |
+| › 01.03 – Exonérations liées à l'apprentissage | Prévision LFI 2024 |  |  | 1 696 854 099 |  | 1 696 854 099 | 1 696 854 099 |
+| + | Consommation 2024 |  |  | 1 546 653 333 |  | 1 546 653 333 |  |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre | Prévision LFI 2024 |  |  | 303 028 832 |  | 303 028 832 | 303 028 832 |
+| + | Consommation 2024 |  |  | 48 557 346 |  | 48 557 346 |  |
+| + d'une formation continue |  |  |  |  |  |  |  |
+| 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI 2024 | 113 243 862 |  | 1 044 160 000 |  | 1 157 403 862 | 1 957 403 862 |
+| + | Consommation 2024 | 387 676 286 | 1 999 228 | 689 247 630 | -1 999 228 | 1 076 923 916 |  |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | Prévision LFI 2024 | 110 000 000 |  | 897 660 000 |  | 1 007 660 000 | 1 807 660 000 |
+| + | Consommation 2024 | 337 676 286 | 1 999 228 | 645 870 162 | -1 999 228 | 983 546 448 |  |
+| + marché du travail |  |  |  |  |  |  |  |
+| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques | Prévision LFI 2024 |  |  | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation 2024 |  |  | 500 000 |  | 500 000 |  |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | Prévision LFI 2024 | 3 243 862 |  | 146 000 000 |  | 149 243 862 | 149 243 862 |
+| + | Consommation 2024 | 50 000 000 |  | 42 877 468 |  | 92 877 468 |  |
+| 03 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2024 |  |  | 557 955 138 |  | 557 955 138 | 557 955 138 |
+| + | Consommation 2024 | 7 655 169 | 39 995 | 392 113 640 |  | 399 808 803 |  |
+| économiques sur l'emploi |  |  |  |  |  |  |  |
+| › 03.01 – Activité partielle | Prévision LFI 2024 |  |  | 225 882 687 |  | 225 882 687 | 225 882 687 |
+| + | Consommation 2024 |  |  | 162 435 037 |  | 162 435 037 |  |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et | Prévision LFI 2024 |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
+| + | Consommation 2024 | 135 513 |  | 5 041 164 |  | 5 176 677 |  |
+| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI 2024 |  |  | 50 355 029 |  | 50 355 029 | 50 355 029 |
+| + | Consommation 2024 | 1 119 729 | 39 995 | 32 128 575 |  | 33 288 298 |  |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI 2024 |  |  | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | Consommation 2024 | 2 015 495 |  | 84 781 716 |  | 86 797 211 |  |
+| › 03.05 – Formation des salariés | Prévision LFI 2024 |  |  | 273 417 422 |  | 273 417 422 | 273 417 422 |
+| + | Consommation 2024 | 4 384 432 |  | 107 727 148 |  | 112 111 580 |  |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI 2024 | 2 509 326 125 |  | 164 325 096 |  | 2 673 651 221 | 2 673 651 221 |
+| + | Consommation 2024 | 1 366 769 697 | 963 000 | 428 769 268 | 2 247 000 | 1 798 748 965 |  |
+| 05 – Actions pour favoriser la mise en activité professionnelle des | Prévision LFI 2024 |  |  | 4 191 073 990 |  | 4 191 073 990 | 4 191 073 990 |
+| + | Consommation 2024 | 289 973 |  | 4 125 043 174 |  | 4 125 333 147 |  |
+| demandeurs d'emploi |  |  |  |  |  |  |  |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2024 |  |  | 68 500 000 |  | 68 500 000 | 68 500 000 |
+| + | Consommation 2024 |  |  | 40 107 403 |  | 40 107 403 |  |
+| › 05.02 – Exonérations TEPA | Prévision LFI 2024 |  |  | 970 089 984 |  | 970 089 984 | 970 089 984 |
+| + | Consommation 2024 |  |  | 844 421 185 |  | 844 421 185 |  |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois | Prévision LFI 2024 |  |  | 73 590 292 |  | 73 590 292 | 73 590 292 |
+| + | Consommation 2024 |  |  | 88 852 211 |  | 88 852 211 |  |
+| + de zones géographiques en difficulté |  |  |  |  |  |  |  |
+| › 05.04 – Emplois francs | Prévision LFI 2024 |  |  | 273 872 800 |  | 273 872 800 | 273 872 800 |
+| + | Consommation 2024 |  |  | 269 181 827 |  | 269 181 827 |  |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2024 |  |  | 27 500 000 |  | 27 500 000 | 27 500 000 |
+| + | Consommation 2024 | 289 973 |  | 21 604 267 |  | 21 894 240 |  |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2024 |  |  | 452 759 141 |  | 452 759 141 | 452 759 141 |
+| + | Consommation 2024 |  |  | 407 921 465 |  | 407 921 465 |  |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers | Prévision LFI 2024 |  |  | 2 324 761 773 |  | 2 324 761 773 | 2 324 761 773 |
+| + | Consommation 2024 |  |  | 2 452 954 816 |  | 2 452 954 816 |  |
+| + employeurs |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 2 622 943 938 0 11 921 962 989 0 |  |  |  |  |  | 14 544 906 927 | 15 344 906 927 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+550 010 665 (hors titre 2) |  |  | \+550 010 665 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -910 085 906 (hors titre 2) |  |  | -910 085 906 |  |
+| Total des AE ouvertes |  |  | 14 184 831 686 (hors titre 2) |  |  | 14 184 831 686 |  |
+| Total des AE consommées 1 766 640 118 3 002 223 11 039 972 658 247 772 |  |  |  |  |  | 12 809 862 771 |  |
 <!-- /tableau -->
 
 <!-- p. 122 -->
@@ -4313,71 +4307,71 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p122-t380 pages=122-123 -->
+<!-- tableau id=p122-t380 pages=122-123 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des compétences par l'alternance | 373 951 |  | 5 561 172 974 |  | 5 561 546 925 | 5 561 546 925 |
-| + | 2 749 785 |  | 5 681 976 978 |  | 5 684 726 762 |  |
-| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | 373 951 |  | 72 074 166 |  | 72 448 117 | 72 448 117 |
-| + | 2 749 785 |  | 3 246 663 |  | 5 996 448 |  |
-| › 01.02 – Aides aux employeurs d'apprentis |  |  | 3 519 118 760 |  | 3 519 118 760 | 3 519 118 760 |
-| + |  |  | 3 973 377 288 |  | 3 973 377 288 |  |
-| › 01.03 – Exonérations liées à l'apprentissage |  |  | 1 696 854 099 |  | 1 696 854 099 | 1 696 854 099 |
-| + |  |  | 1 546 653 333 |  | 1 546 653 333 |  |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  | 273 125 949 |  | 273 125 949 | 273 125 949 |
-| + |  |  | 158 699 693 |  | 158 699 693 |  |
-| › d'une formation continue |  |  |  |  |  |  |
-| 02 – Formation professionnelle des demandeurs d'emploi | 113 243 862 |  | 1 429 730 690 |  | 1 542 974 552 | 2 422 974 552 |
-| + | 417 518 961 | 1 999 228 | 1 509 438 651 | 2 795 000 | 1 931 751 839 |  |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | 110 000 000 |  | 1 285 000 549 |  | 1 395 000 549 | 2 275 000 549 |
-| + | 345 710 778 | 1 999 228 | 1 465 364 016 | 2 795 000 | 1 815 869 022 |  |
-| › marché du travail |  |  |  |  |  |  |
-| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 27 996 808 |  | 27 996 808 | 27 996 808 |
-| + |  |  | 486 773 |  | 486 773 |  |
-| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | 3 243 862 |  | 116 733 333 |  | 119 977 195 | 119 977 195 |
-| + | 71 808 182 |  | 43 587 863 |  | 115 396 045 |  |
-| 03 – Anticipation et accompagnement des conséquences des mutations |  |  | 542 578 277 |  | 542 578 277 | 542 578 277 |
-| + | 4 018 432 | 28 616 | 349 386 580 |  | 353 433 628 |  |
-| économiques sur l'emploi |  |  |  |  |  |  |
-| 03.01 – Activité partielle |  |  | 225 882 687 |  | 225 882 687 | 225 882 687 |
-| + |  |  | 162 435 037 |  | 162 435 037 |  |
-| 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
-| + |  |  | 6 338 313 |  | 6 338 313 |  |
-| sectorielles et accompagnement des licenciements |  |  |  |  |  |  |
-| 03.03 – Anticipation des besoins en compétences |  |  | 50 305 590 |  | 50 305 590 | 50 305 590 |
-| + | 1 872 397 | 28 616 | 35 771 647 |  | 37 672 659 |  |
-| 03.04 – Evaluation et certification des compétences |  |  | 19 090 000 |  | 19 090 000 | 19 090 000 |
-| + | 28 859 |  | 21 933 375 |  | 21 962 235 |  |
-| 03.05 – Formation des salariés |  |  | 245 000 000 |  | 245 000 000 | 245 000 000 |
-| + | 2 117 176 |  | 122 908 209 |  | 125 025 385 |  |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi | 2 509 326 125 |  | 156 987 032 |  | 2 666 313 157 | 2 666 313 157 |
-| + | 1 364 480 570 | 963 000 | 280 637 718 |  | 1 646 081 288 |  |
-| 05 – Actions pour favoriser la mise en activité professionnelle des |  |  | 3 995 319 453 |  | 3 995 319 453 | 3 995 319 453 |
-| + | 309 973 |  | 3 953 217 078 |  | 3 953 527 051 |  |
-| demandeurs d'emploi |  |  |  |  |  |  |
-| 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  | 44 368 359 |  | 44 368 359 | 44 368 359 |
-| + |  |  | 38 859 648 |  | 38 859 648 |  |
-| 05.02 – Exonérations TEPA |  |  | 970 089 984 |  | 970 089 984 | 970 089 984 |
-| + |  |  | 844 421 185 |  | 844 421 185 |  |
-| 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois |  |  | 73 590 291 |  | 73 590 291 | 73 590 291 |
-| + |  |  | 88 852 211 |  | 88 852 211 |  |
-| de zones géographiques en difficulté |  |  |  |  |  |  |
-| 05.04 – Emplois francs |  |  | 104 049 905 |  | 104 049 905 | 104 049 905 |
-| + |  |  | 107 361 883 |  | 107 361 883 |  |
-| 05.05 – Mesures d'accompagnement à la création d'entreprises |  |  | 25 700 000 |  | 25 700 000 | 25 700 000 |
-| + | 309 973 |  | 19 983 883 |  | 20 293 856 |  |
-| 05.06 – Exonérations de soutien à la création d'entreprise |  |  | 452 759 141 |  | 452 759 141 | 452 759 141 |
-| + |  |  | 407 921 465 |  | 407 921 465 |  |
-| 05.07 – Mesures pour favoriser le recrutement par des particuliers |  |  | 2 324 761 773 |  | 2 324 761 773 | 2 324 761 773 |
-| + |  |  | 2 445 816 804 |  | 2 445 816 804 |  |
-| employeurs |  |  |  |  |  |  |
-| Total des CP prévus en LFI 2 622 943 938 0 11 685 788 426 0 |  |  |  |  | 14 308 732 364 | 15 188 732 364 |
-| Ouvertures / annulations par FdC et AdP |  | \+281 506 670 (hors titre 2) |  |  | \+281 506 670 |  |
-| Ouvertures / annulations hors FdC et AdP |  | \+391 409 241 (hors titre 2) |  |  | \+391 409 241 |  |
-| Total des CP ouverts |  | 14 981 648 275 (hors titre 2) |  |  | 14 981 648 275 |  |
-| Total des CP consommés 1 789 077 720 2 990 844 11 774 657 005 2 795 000 |  |  |  |  | 13 569 520 569 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des compétences par l'alternance | Prévision LFI 2024 | 373 951 |  | 5 561 172 974 |  | 5 561 546 925 | 5 561 546 925 |
+| + | Consommation 2024 | 2 749 785 |  | 5 681 976 978 |  | 5 684 726 762 |  |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | Prévision LFI 2024 | 373 951 |  | 72 074 166 |  | 72 448 117 | 72 448 117 |
+| + | Consommation 2024 | 2 749 785 |  | 3 246 663 |  | 5 996 448 |  |
+| › 01.02 – Aides aux employeurs d'apprentis | Prévision LFI 2024 |  |  | 3 519 118 760 |  | 3 519 118 760 | 3 519 118 760 |
+| + | Consommation 2024 |  |  | 3 973 377 288 |  | 3 973 377 288 |  |
+| › 01.03 – Exonérations liées à l'apprentissage | Prévision LFI 2024 |  |  | 1 696 854 099 |  | 1 696 854 099 | 1 696 854 099 |
+| + | Consommation 2024 |  |  | 1 546 653 333 |  | 1 546 653 333 |  |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre | Prévision LFI 2024 |  |  | 273 125 949 |  | 273 125 949 | 273 125 949 |
+| + | Consommation 2024 |  |  | 158 699 693 |  | 158 699 693 |  |
+| + d'une formation continue |  |  |  |  |  |  |  |
+| 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI 2024 | 113 243 862 |  | 1 429 730 690 |  | 1 542 974 552 | 2 422 974 552 |
+| + | Consommation 2024 | 417 518 961 | 1 999 228 | 1 509 438 651 | 2 795 000 | 1 931 751 839 |  |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | Prévision LFI 2024 | 110 000 000 |  | 1 285 000 549 |  | 1 395 000 549 | 2 275 000 549 |
+| + | Consommation 2024 | 345 710 778 | 1 999 228 | 1 465 364 016 | 2 795 000 | 1 815 869 022 |  |
+| + marché du travail |  |  |  |  |  |  |  |
+| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques | Prévision LFI 2024 |  |  | 27 996 808 |  | 27 996 808 | 27 996 808 |
+| + | Consommation 2024 |  |  | 486 773 |  | 486 773 |  |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | Prévision LFI 2024 | 3 243 862 |  | 116 733 333 |  | 119 977 195 | 119 977 195 |
+| + | Consommation 2024 | 71 808 182 |  | 43 587 863 |  | 115 396 045 |  |
+| 03 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2024 |  |  | 542 578 277 |  | 542 578 277 | 542 578 277 |
+| + | Consommation 2024 | 4 018 432 | 28 616 | 349 386 580 |  | 353 433 628 |  |
+| + économiques sur l'emploi |  |  |  |  |  |  |  |
+| 03.01 – Activité partielle | Prévision LFI 2024 |  |  | 225 882 687 |  | 225 882 687 | 225 882 687 |
+| + | Consommation 2024 |  |  | 162 435 037 |  | 162 435 037 |  |
+| 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et | Prévision LFI 2024 |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
+| + | Consommation 2024 |  |  | 6 338 313 |  | 6 338 313 |  |
+| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
+| 03.03 – Anticipation des besoins en compétences | Prévision LFI 2024 |  |  | 50 305 590 |  | 50 305 590 | 50 305 590 |
+| + | Consommation 2024 | 1 872 397 | 28 616 | 35 771 647 |  | 37 672 659 |  |
+| 03.04 – Evaluation et certification des compétences | Prévision LFI 2024 |  |  | 19 090 000 |  | 19 090 000 | 19 090 000 |
+| + | Consommation 2024 | 28 859 |  | 21 933 375 |  | 21 962 235 |  |
+| 03.05 – Formation des salariés | Prévision LFI 2024 |  |  | 245 000 000 |  | 245 000 000 | 245 000 000 |
+| + | Consommation 2024 | 2 117 176 |  | 122 908 209 |  | 125 025 385 |  |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI 2024 | 2 509 326 125 |  | 156 987 032 |  | 2 666 313 157 | 2 666 313 157 |
+| + | Consommation 2024 | 1 364 480 570 | 963 000 | 280 637 718 |  | 1 646 081 288 |  |
+| 05 – Actions pour favoriser la mise en activité professionnelle des | Prévision LFI 2024 |  |  | 3 995 319 453 |  | 3 995 319 453 | 3 995 319 453 |
+| + | Consommation 2024 | 309 973 |  | 3 953 217 078 |  | 3 953 527 051 |  |
+| + demandeurs d'emploi |  |  |  |  |  |  |  |
+| 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2024 |  |  | 44 368 359 |  | 44 368 359 | 44 368 359 |
+| + | Consommation 2024 |  |  | 38 859 648 |  | 38 859 648 |  |
+| 05.02 – Exonérations TEPA | Prévision LFI 2024 |  |  | 970 089 984 |  | 970 089 984 | 970 089 984 |
+| + | Consommation 2024 |  |  | 844 421 185 |  | 844 421 185 |  |
+| 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois | Prévision LFI 2024 |  |  | 73 590 291 |  | 73 590 291 | 73 590 291 |
+| + | Consommation 2024 |  |  | 88 852 211 |  | 88 852 211 |  |
+| + de zones géographiques en difficulté |  |  |  |  |  |  |  |
+| 05.04 – Emplois francs | Prévision LFI 2024 |  |  | 104 049 905 |  | 104 049 905 | 104 049 905 |
+| + | Consommation 2024 |  |  | 107 361 883 |  | 107 361 883 |  |
+| 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2024 |  |  | 25 700 000 |  | 25 700 000 | 25 700 000 |
+| + | Consommation 2024 | 309 973 |  | 19 983 883 |  | 20 293 856 |  |
+| 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2024 |  |  | 452 759 141 |  | 452 759 141 | 452 759 141 |
+| + | Consommation 2024 |  |  | 407 921 465 |  | 407 921 465 |  |
+| 05.07 – Mesures pour favoriser le recrutement par des particuliers | Prévision LFI 2024 |  |  | 2 324 761 773 |  | 2 324 761 773 | 2 324 761 773 |
+| + | Consommation 2024 |  |  | 2 445 816 804 |  | 2 445 816 804 |  |
+| + employeurs |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 2 622 943 938 0 11 685 788 426 0 |  |  |  |  |  | 14 308 732 364 | 15 188 732 364 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+281 506 670 (hors titre 2) |  |  | \+281 506 670 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | \+391 409 241 (hors titre 2) |  |  | \+391 409 241 |  |
+| Total des CP ouverts |  |  | 14 981 648 275 (hors titre 2) |  |  | 14 981 648 275 |  |
+| Total des CP consommés 1 789 077 720 2 990 844 11 774 657 005 2 795 000 |  |  |  |  |  | 13 569 520 569 |  |
 <!-- /tableau -->
 
 <!-- p. 123 -->
@@ -4390,67 +4384,67 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p124-t175 pages=124-125 -->
+<!-- tableau id=p124-t175 pages=124-125 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des compétences par l'alternance |  |  | 1 116 627 907 |  | 1 116 627 907 | 1 116 627 907 |
-| + | 14 594 619 |  | 549 960 445 |  |  | 564 555 065 |
-| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage |  |  | 702 049 533 |  | 702 049 533 | 702 049 533 |
-| + | 1 259 871 |  | 206 295 026 |  |  | 207 554 897 |
-| › 01.02 – Aides aux employeurs d'apprentis |  |  | 414 578 374 |  | 414 578 374 | 414 578 374 |
-| + | 13 334 748 |  | 343 665 419 |  |  | 357 000 168 |
-| › 01.03 – Exonérations liées à l'apprentissage |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › d'une formation continue |  |  |  |  |  |  |
-| 02 – Formation professionnelle des demandeurs d'emploi |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + | 42 825 |  | 638 788 |  |  | 681 612 |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › marché du travail |  |  |  |  |  |  |
-| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + | 42 825 |  | 638 788 |  |  | 681 612 |
-| › 02.05 – Formation des demandeurs d'emploi aux compétences clés |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| 03 – Anticipation et accompagnement des conséquences des mutations | 4 500 000 |  | 3 634 134 752 |  | 3 638 634 752 | 3 638 634 752 |
-| + | 3 391 872 |  | 3 800 725 985 |  |  | 3 804 117 857 |
-| économiques sur l'emploi |  |  |  |  |  |  |
-| › 03.01 – Activité partielle |  |  | 3 121 261 699 |  | 3 121 261 699 | 3 121 261 699 |
-| + |  |  | 3 395 145 206 |  |  | 3 395 145 206 |
-| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et | 4 500 000 |  | 512 873 053 |  | 517 373 053 | 517 373 053 |
-| + | 2 191 872 |  | 405 580 779 |  |  | 407 772 651 |
-| › sectorielles et accompagnement des licenciements |  |  |  |  |  |  |
-| › 03.03 – Anticipation des besoins en compétences |  |  |  |  | 0 | 0 |
-| + | 1 200 000 |  |  |  |  | 1 200 000 |
-| › 03.04 – Evaluation et certification des compétences |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 03.05 – Formation des salariés |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi |  |  | 1 584 360 000 |  | 1 584 360 000 | 2 384 360 000 |
-| + | 144 267 515 | 3 908 427 | 2 146 599 986 | 2 642 758 |  | 2 297 418 686 |
-| 05 – Actions pour favoriser la mise en activité professionnelle des |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| demandeurs d'emploi |  |  |  |  |  |  |
-| › 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.02 – Exonérations TEPA |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › de zones géographiques en difficulté |  |  |  |  |  |  |
-| › 05.04 – Emplois francs |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.05 – Mesures d'accompagnement à la création d'entreprises |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.06 – Exonérations de soutien à la création d'entreprise |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.07 – Mesures pour favoriser le |  |  |  |  | 0 | 0 |
-| + recrutement par des particuliers employeurs |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 4 500 000 0 6 336 122 659 0 |  |  |  |  | 6 340 622 659 | 7 140 622 659 |
-| Total des AE consommées 162 296 831 3 908 427 6 497 925 204 2 642 758 |  |  |  |  |  | 6 666 773 219 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des compétences par l'alternance | Prévision LFI 2023 |  |  | 1 116 627 907 |  | 1 116 627 907 | 1 116 627 907 |
+| + | Consommation 2023 | 14 594 619 |  | 549 960 445 |  |  | 564 555 065 |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | Prévision LFI 2023 |  |  | 702 049 533 |  | 702 049 533 | 702 049 533 |
+| + | Consommation 2023 | 1 259 871 |  | 206 295 026 |  |  | 207 554 897 |
+| › 01.02 – Aides aux employeurs d'apprentis | Prévision LFI 2023 |  |  | 414 578 374 |  | 414 578 374 | 414 578 374 |
+| + | Consommation 2023 | 13 334 748 |  | 343 665 419 |  |  | 357 000 168 |
+| › 01.03 – Exonérations liées à l'apprentissage | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + d'une formation continue |  |  |  |  |  |  |  |
+| 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI 2023 |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2023 | 42 825 |  | 638 788 |  |  | 681 612 |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + marché du travail |  |  |  |  |  |  |  |
+| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques | Prévision LFI 2023 |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2023 | 42 825 |  | 638 788 |  |  | 681 612 |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| 03 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2023 | 4 500 000 |  | 3 634 134 752 |  | 3 638 634 752 | 3 638 634 752 |
+| + | Consommation 2023 | 3 391 872 |  | 3 800 725 985 |  |  | 3 804 117 857 |
+| économiques sur l'emploi |  |  |  |  |  |  |  |
+| › 03.01 – Activité partielle | Prévision LFI 2023 |  |  | 3 121 261 699 |  | 3 121 261 699 | 3 121 261 699 |
+| + | Consommation 2023 |  |  | 3 395 145 206 |  |  | 3 395 145 206 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et | Prévision LFI 2023 | 4 500 000 |  | 512 873 053 |  | 517 373 053 | 517 373 053 |
+| + | Consommation 2023 | 2 191 872 |  | 405 580 779 |  |  | 407 772 651 |
+| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 | 1 200 000 |  |  |  |  | 1 200 000 |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.05 – Formation des salariés | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI 2023 |  |  | 1 584 360 000 |  | 1 584 360 000 | 2 384 360 000 |
+| + | Consommation 2023 | 144 267 515 | 3 908 427 | 2 146 599 986 | 2 642 758 |  | 2 297 418 686 |
+| 05 – Actions pour favoriser la mise en activité professionnelle des | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| demandeurs d'emploi |  |  |  |  |  |  |  |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.02 – Exonérations TEPA | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + de zones géographiques en difficulté |  |  |  |  |  |  |  |
+| › 05.04 – Emplois francs | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.07 – Mesures pour favoriser le | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + recrutement par des particuliers employeurs | Consommation 2023 |  |  |  |  |  | 0 |
+| Total des AE prévues en LFI 4 500 000 0 6 336 122 659 0 |  |  |  |  |  | 6 340 622 659 | 7 140 622 659 |
+| Total des AE consommées 162 296 831 3 908 427 6 497 925 204 2 642 758 |  |  |  |  |  |  | 6 666 773 219 |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -4458,68 +4452,68 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p125-t266 pages=125-126 -->
+<!-- tableau id=p125-t266 pages=125-126 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des compétences par l'alternance |  |  | 951 545 179 |  | 951 545 179 | 951 545 179 |
-| + | 3 250 609 |  | 410 036 195 |  |  | 413 286 803 |
-| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage |  |  | 532 966 805 |  | 532 966 805 | 532 966 805 |
-| + | 3 216 676 |  | 171 341 439 |  |  | 174 558 116 |
-| › 01.02 – Aides aux employeurs d'apprentis |  |  | 418 578 374 |  | 418 578 374 | 418 578 374 |
-| + | 33 932 |  | 238 694 756 |  |  | 238 728 688 |
-| › 01.03 – Exonérations liées à l'apprentissage |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › d'une formation continue |  |  |  |  |  |  |
-| 02 – Formation professionnelle des demandeurs d'emploi |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + | 58 584 |  | 590 278 |  |  | 648 862 |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › marché du travail |  |  |  |  |  |  |
-| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + | 58 584 |  | 590 278 |  |  | 648 862 |
-| › 02.05 – Formation des demandeurs d'emploi aux compétences clés |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| 03 – Anticipation et accompagnement des conséquences des mutations | 4 500 000 |  | 3 637 539 252 |  | 3 642 039 252 | 3 642 039 252 |
-| + | 3 231 169 |  | 3 800 966 930 |  |  | 3 804 198 099 |
-| économiques sur l'emploi |  |  |  |  |  |  |
-| › 03.01 – Activité partielle |  |  | 3 121 261 699 |  | 3 121 261 699 | 3 121 261 699 |
-| + |  |  | 3 395 145 206 |  |  | 3 395 145 206 |
-| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et | 4 500 000 |  | 516 277 553 |  | 520 777 553 | 520 777 553 |
-| + | 3 231 169 |  | 405 713 509 |  |  | 408 944 678 |
-| › sectorielles et accompagnement des licenciements |  |  |  |  |  |  |
-| › 03.03 – Anticipation des besoins en compétences |  |  |  |  | 0 | 0 |
-| + |  |  | 108 215 |  |  | 108 215 |
-| › 03.04 – Evaluation et certification des compétences |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 03.05 – Formation des salariés |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi |  |  | 1 302 649 223 |  | 1 302 649 223 | 1 702 649 223 |
-| + | 137 734 944 | 3 908 427 | 2 017 050 113 | 595 600 |  | 2 159 289 084 |
-| 05 – Actions pour favoriser la mise en activité professionnelle des |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| demandeurs d'emploi |  |  |  |  |  |  |
-| › 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.02 – Exonérations TEPA |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › de zones géographiques en difficulté |  |  |  |  |  |  |
-| › 05.04 – Emplois francs |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.05 – Mesures d'accompagnement à la création d'entreprises |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.06 – Exonérations de soutien à la création d'entreprise |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › 05.07 – Mesures pour favoriser le recrutement par des particuliers |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  | 0 |
-| › employeurs |  |  |  |  |  |  |
-| Total des CP prévus en LFI 4 500 000 0 5 892 733 654 0 |  |  |  |  | 5 897 233 654 | 6 297 233 654 |
-| Total des CP consommés 144 275 306 3 908 427 6 228 643 516 595 600 |  |  |  |  |  | 6 377 422 848 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des compétences par l'alternance | Prévision LFI 2023 |  |  | 951 545 179 |  | 951 545 179 | 951 545 179 |
+| + | Consommation 2023 | 3 250 609 |  | 410 036 195 |  |  | 413 286 803 |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | Prévision LFI 2023 |  |  | 532 966 805 |  | 532 966 805 | 532 966 805 |
+| + | Consommation 2023 | 3 216 676 |  | 171 341 439 |  |  | 174 558 116 |
+| › 01.02 – Aides aux employeurs d'apprentis | Prévision LFI 2023 |  |  | 418 578 374 |  | 418 578 374 | 418 578 374 |
+| + | Consommation 2023 | 33 932 |  | 238 694 756 |  |  | 238 728 688 |
+| › 01.03 – Exonérations liées à l'apprentissage | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + d'une formation continue |  |  |  |  |  |  |  |
+| 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI 2023 |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2023 | 58 584 |  | 590 278 |  |  | 648 862 |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + marché du travail |  |  |  |  |  |  |  |
+| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques | Prévision LFI 2023 |  |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2023 | 58 584 |  | 590 278 |  |  | 648 862 |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| 03 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2023 | 4 500 000 |  | 3 637 539 252 |  | 3 642 039 252 | 3 642 039 252 |
+| + | Consommation 2023 | 3 231 169 |  | 3 800 966 930 |  |  | 3 804 198 099 |
+| économiques sur l'emploi |  |  |  |  |  |  |  |
+| › 03.01 – Activité partielle | Prévision LFI 2023 |  |  | 3 121 261 699 |  | 3 121 261 699 | 3 121 261 699 |
+| + | Consommation 2023 |  |  | 3 395 145 206 |  |  | 3 395 145 206 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et | Prévision LFI 2023 | 4 500 000 |  | 516 277 553 |  | 520 777 553 | 520 777 553 |
+| + | Consommation 2023 | 3 231 169 |  | 405 713 509 |  |  | 408 944 678 |
+| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 108 215 |  |  | 108 215 |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 03.05 – Formation des salariés | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI 2023 |  |  | 1 302 649 223 |  | 1 302 649 223 | 1 702 649 223 |
+| + | Consommation 2023 | 137 734 944 | 3 908 427 | 2 017 050 113 | 595 600 |  | 2 159 289 084 |
+| 05 – Actions pour favoriser la mise en activité professionnelle des | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| demandeurs d'emploi |  |  |  |  |  |  |  |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.02 – Exonérations TEPA | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + de zones géographiques en difficulté |  |  |  |  |  |  |  |
+| › 05.04 – Emplois francs | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  |  | 0 |
+| + employeurs |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 4 500 000 0 5 892 733 654 0 |  |  |  |  |  | 5 897 233 654 | 6 297 233 654 |
+| Total des CP consommés 144 275 306 3 908 427 6 228 643 516 595 600 |  |  |  |  |  |  | 6 377 422 848 |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -5065,21 +5059,21 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Développement des compétences par l'alternance
 
-<!-- tableau id=p140-t195 pages=140 -->
+<!-- tableau id=p140-t195 pages=140 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Développement des compétences par l'alternance
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des |  | 5 964 822 716 | 5 964 822 716 |  | 5 561 546 925 | 5 561 546 925 |
-| + compétences par l'alternance |  | 5 409 047 940 | 5 409 047 940 |  | 5 684 726 762 | 5 684 726 762 |
-| › 01.01 – Dispositifs de soutien au |  | 69 988 283 | 69 988 283 |  | 72 448 117 | 72 448 117 |
-| + déploiement de l'apprentissage |  | 8 585 619 | 8 585 619 |  | 5 996 448 | 5 996 448 |
-| › 01.02 – Aides aux employeurs |  | 3 894 951 502 | 3 894 951 502 |  | 3 519 118 760 | 3 519 118 760 |
-| + d'apprentis |  | 3 805 251 641 | 3 805 251 641 |  | 3 973 377 288 | 3 973 377 288 |
-| › 01.03 – Exonérations liées à |  | 1 696 854 099 | 1 696 854 099 |  | 1 696 854 099 | 1 696 854 099 |
-| + l'apprentissage |  | 1 546 653 333 | 1 546 653 333 |  | 1 546 653 333 | 1 546 653 333 |
-| › 01.04 – Financement des contrats de |  | 303 028 832 | 303 028 832 |  | 273 125 949 | 273 125 949 |
-| + professionnalisation dans le cadre d'une formation continue |  | 48 557 346 | 48 557 346 |  | 158 699 693 | 158 699 693 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des | Prévision LFI y.c. FdC et AdP |  | 5 964 822 716 | 5 964 822 716 |  | 5 561 546 925 | 5 561 546 925 |
+| + compétences par l'alternance | Réalisation |  | 5 409 047 940 | 5 409 047 940 |  | 5 684 726 762 | 5 684 726 762 |
+| › 01.01 – Dispositifs de soutien au | Prévision LFI y.c. FdC et AdP |  | 69 988 283 | 69 988 283 |  | 72 448 117 | 72 448 117 |
+| + déploiement de l'apprentissage | Réalisation |  | 8 585 619 | 8 585 619 |  | 5 996 448 | 5 996 448 |
+| › 01.02 – Aides aux employeurs | Prévision LFI y.c. FdC et AdP |  | 3 894 951 502 | 3 894 951 502 |  | 3 519 118 760 | 3 519 118 760 |
+| + d'apprentis | Réalisation |  | 3 805 251 641 | 3 805 251 641 |  | 3 973 377 288 | 3 973 377 288 |
+| › 01.03 – Exonérations liées à | Prévision LFI y.c. FdC et AdP |  | 1 696 854 099 | 1 696 854 099 |  | 1 696 854 099 | 1 696 854 099 |
+| + l'apprentissage | Réalisation |  | 1 546 653 333 | 1 546 653 333 |  | 1 546 653 333 | 1 546 653 333 |
+| › 01.04 – Financement des contrats de | Prévision LFI y.c. FdC et AdP |  | 303 028 832 | 303 028 832 |  | 273 125 949 | 273 125 949 |
+| + professionnalisation dans le cadre d'une formation continue | Réalisation |  | 48 557 346 | 48 557 346 |  | 158 699 693 | 158 699 693 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -5314,19 +5308,19 @@ Le nombre d’entrées en contrat de professionnalisation seniors est de 3 437 (
 
 #### ACTION 02 – Formation professionnelle des demandeurs d'emploi
 
-<!-- tableau id=p147-t533 pages=147 -->
+<!-- tableau id=p147-t533 pages=147 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Formation professionnelle des demandeurs d'emploi
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Formation professionnelle des |  | 1 957 403 862 | 1 957 403 862 |  | 2 422 974 552 | 2 422 974 552 |
-| + demandeurs d'emploi |  | 1 076 923 916 | 1 076 923 916 |  | 1 931 751 839 | 1 931 751 839 |
-| › 02.01 – Formation des demandeurs |  | 1 807 660 000 | 1 807 660 000 |  | 2 275 000 549 | 2 275 000 549 |
-| + d'emploi aux métiers recrutant sur le marché du travail |  | 983 546 448 | 983 546 448 |  | 1 815 869 022 | 1 815 869 022 |
-| › 02.03 – Formation des demandeurs |  | 500 000 | 500 000 |  | 27 996 808 | 27 996 808 |
-| + d'emploi aux compétences numériques |  | 500 000 | 500 000 |  | 486 773 | 486 773 |
-| › 02.05 – Formation des demandeurs |  | 149 243 862 | 149 243 862 |  | 119 977 195 | 119 977 195 |
-| + d'emploi aux compétences clés |  | 92 877 468 | 92 877 468 |  | 115 396 045 | 115 396 045 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Formation professionnelle des | Prévision LFI y.c. FdC et AdP |  | 1 957 403 862 | 1 957 403 862 |  | 2 422 974 552 | 2 422 974 552 |
+| + demandeurs d'emploi | Réalisation |  | 1 076 923 916 | 1 076 923 916 |  | 1 931 751 839 | 1 931 751 839 |
+| › 02.01 – Formation des demandeurs | Prévision LFI y.c. FdC et AdP |  | 1 807 660 000 | 1 807 660 000 |  | 2 275 000 549 | 2 275 000 549 |
+| + d'emploi aux métiers recrutant sur le marché du travail | Réalisation |  | 983 546 448 | 983 546 448 |  | 1 815 869 022 | 1 815 869 022 |
+| › 02.03 – Formation des demandeurs | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 27 996 808 | 27 996 808 |
+| + d'emploi aux compétences numériques | Réalisation |  | 500 000 | 500 000 |  | 486 773 | 486 773 |
+| › 02.05 – Formation des demandeurs | Prévision LFI y.c. FdC et AdP |  | 149 243 862 | 149 243 862 |  | 119 977 195 | 119 977 195 |
+| + d'emploi aux compétences clés | Réalisation |  | 92 877 468 | 92 877 468 |  | 115 396 045 | 115 396 045 |
 <!-- /tableau -->
 
 <!-- p. 148 -->
@@ -7419,30 +7413,30 @@ TRESORERIE
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p207-t177 pages=207 unite="(en milliers d'euros)" -->
+<!-- tableau id=p207-t177 pages=207 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| ANIM / Animer la | 0 | 0 | 0 | 0 | 0 |
-| Communauté des clubs et des entreprises en France | 177 | 15 | 0 | 0 | 192 |
-| ATI / Activités transverses internes et support | 0 | 0 | 0 | 0 | 0 |
-| + | 278 | 2 407 | 0 | 0 | 2 685 |
-| COMM / Faire connaître l'engagement des | 0 | 0 | 0 | 0 | 0 |
-| + | 106 | 458 | 0 | 0 | 564 |
-| entreprises |  |  |  |  |  |
-| DEV / Développer la communauté des | 0 | 0 | 0 | 0 | 0 |
-| + | 318 | 150 | 0 | 0 | 467 |
-| entreprises engagées en |  |  |  |  |  |
-| France |  |  |  |  |  |
-| FSO / Soutenir des opérateurs nationaux et | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 854 | 0 | 0 | 854 |
-| locaux |  |  |  |  |  |
-| PROG / Concevoir et proposer des programmes, | 0 | 0 | 0 | 0 | 0 |
-| + | 197 | 451 | 0 | 395 | 1 043 |
-| opérations et services aux entreprises |  |  |  |  |  |
-| Total | 0 | 0 | 0 | 0 | 0 |
-| + | 1 077 | 4 334 | 0 | 395 | 5 805 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ANIM / Animer la |  | 0 | 0 | 0 | 0 | 0 |
+| Communauté des clubs et des entreprises en France |  | 177 | 15 | 0 | 0 | 192 |
+| ATI / Activités transverses internes et support | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 278 | 2 407 | 0 | 0 | 2 685 |
+| COMM / Faire connaître l'engagement des | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 106 | 458 | 0 | 0 | 564 |
+| + entreprises |  |  |  |  |  |  |
+| DEV / Développer la communauté des | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 318 | 150 | 0 | 0 | 467 |
+| + entreprises engagées en |  |  |  |  |  |  |
+| + France |  |  |  |  |  |  |
+| FSO / Soutenir des opérateurs nationaux et | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 854 | 0 | 0 | 854 |
+| + locaux |  |  |  |  |  |  |
+| PROG / Concevoir et proposer des programmes, | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 197 | 451 | 0 | 395 | 1 043 |
+| + opérations et services aux entreprises |  |  |  |  |  |  |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 1 077 | 4 334 | 0 | 395 | 5 805 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7749,50 +7743,50 @@ Notons que la transposition de la directive européenne dite de « transparence 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p218-t244 pages=218 -->
+<!-- tableau id=p218-t244 pages=218 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail | 19 500 000 | 7 550 000 | 27 050 000 | 27 050 000 |
-| + | 21 336 986 | 3 348 919 | 24 685 904 |  |
-| 02 – Qualité et effectivité du droit | 242 101 | 16 330 142 | 16 572 243 | 16 572 243 |
-| + | 733 874 | 10 841 482 | 11 575 356 |  |
-| 03 – Dialogue social et démocratie sociale | 30 481 547 | 110 514 050 | 140 995 597 | 140 995 597 |
-| + | 26 851 386 | 109 396 188 | 136 247 574 |  |
-| 04 – Lutte contre le travail illégal |  |  | 0 | 0 |
-| + |  |  | 0 |  |
-| 06 – Renforcement de la prévention en santé au travail |  |  | 0 | 0 |
-| + | 39 782 | 9 000 | 48 782 |  |
-| Total des AE prévues en LFI 50 223 648 134 394 192 |  |  | 184 617 840 | 184 617 840 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -9 381 258 (hors titre 2) |  | -9 381 258 |  |
-| Total des AE ouvertes | 175 236 582 (hors titre 2) |  | 175 236 582 |  |
-| Total des AE consommées 48 962 028 123 595 589 |  |  | 172 557 617 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI 2024 | 19 500 000 | 7 550 000 | 27 050 000 | 27 050 000 |
+| + | Consommation 2024 | 21 336 986 | 3 348 919 | 24 685 904 |  |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2024 | 242 101 | 16 330 142 | 16 572 243 | 16 572 243 |
+| + | Consommation 2024 | 733 874 | 10 841 482 | 11 575 356 |  |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2024 | 30 481 547 | 110 514 050 | 140 995 597 | 140 995 597 |
+| + | Consommation 2024 | 26 851 386 | 109 396 188 | 136 247 574 |  |
+| 04 – Lutte contre le travail illégal | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  | 0 |  |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 | 39 782 | 9 000 | 48 782 |  |
+| Total des AE prévues en LFI 50 223 648 134 394 192 |  |  |  | 184 617 840 | 184 617 840 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -9 381 258 (hors titre 2) |  | -9 381 258 |  |
+| Total des AE ouvertes |  | 175 236 582 (hors titre 2) |  | 175 236 582 |  |
+| Total des AE consommées 48 962 028 123 595 589 |  |  |  | 172 557 617 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p218-t516 pages=218 -->
+<!-- tableau id=p218-t516 pages=218 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail | 19 500 000 | 7 250 000 | 26 750 000 | 26 750 000 |
-| + | 21 204 912 | 3 448 229 | 24 653 141 |  |
-| 02 – Qualité et effectivité du droit | 242 101 | 16 330 142 | 16 572 243 | 16 572 243 |
-| + | 545 570 | 9 272 353 | 9 817 923 |  |
-| 03 – Dialogue social et démocratie sociale | 28 540 000 | 38 174 050 | 66 714 050 | 66 714 050 |
-| + | 24 964 064 | 38 617 331 | 63 581 395 |  |
-| 04 – Lutte contre le travail illégal |  |  | 0 | 0 |
-| + |  |  | 0 |  |
-| 06 – Renforcement de la prévention en santé au travail |  |  | 0 | 0 |
-| + | 438 933 | 24 000 | 462 933 |  |
-| Total des CP prévus en LFI 48 282 101 61 754 192 |  |  | 110 036 293 | 110 036 293 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -4 979 852 (hors titre 2) |  | -4 979 852 |  |
-| Total des CP ouverts | 105 056 441 (hors titre 2) |  | 105 056 441 |  |
-| Total des CP consommés 47 153 479 51 361 913 |  |  | 98 515 391 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI 2024 | 19 500 000 | 7 250 000 | 26 750 000 | 26 750 000 |
+| + | Consommation 2024 | 21 204 912 | 3 448 229 | 24 653 141 |  |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2024 | 242 101 | 16 330 142 | 16 572 243 | 16 572 243 |
+| + | Consommation 2024 | 545 570 | 9 272 353 | 9 817 923 |  |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2024 | 28 540 000 | 38 174 050 | 66 714 050 | 66 714 050 |
+| + | Consommation 2024 | 24 964 064 | 38 617 331 | 63 581 395 |  |
+| 04 – Lutte contre le travail illégal | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  | 0 |  |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 | 438 933 | 24 000 | 462 933 |  |
+| Total des CP prévus en LFI 48 282 101 61 754 192 |  |  |  | 110 036 293 | 110 036 293 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -4 979 852 (hors titre 2) |  | -4 979 852 |  |
+| Total des CP ouverts |  | 105 056 441 (hors titre 2) |  | 105 056 441 |  |
+| Total des CP consommés 47 153 479 51 361 913 |  |  |  | 98 515 391 |  |
 <!-- /tableau -->
 
 <!-- p. 219 -->
@@ -7802,44 +7796,44 @@ Notons que la transposition de la directive européenne dite de « transparence 
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p219-t175 pages=219 -->
+<!-- tableau id=p219-t175 pages=219 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail | 17 980 000 | 5 750 000 | 23 730 000 | 23 730 000 |
-| + | 20 506 624 | 3 216 679 |  | 23 723 302 |
-| 02 – Qualité et effectivité du droit | 242 101 | 18 290 142 | 18 532 243 | 18 532 243 |
-| + | 42 631 | 10 158 585 |  | 10 201 215 |
-| 03 – Dialogue social et démocratie sociale | 5 651 547 | 2 004 050 | 7 655 597 | 7 655 597 |
-| + | 10 002 239 | 1 453 179 |  | 11 455 418 |
-| 04 – Lutte contre le travail illégal |  |  | 0 | 0 |
-| + |  |  |  | 0 |
-| 06 – Renforcement de la prévention en santé au travail | 8 230 000 | 15 600 000 | 23 830 000 | 23 830 000 |
-| + | 12 127 209 | 50 000 |  | 12 177 209 |
-| Total des AE prévues en LFI 32 103 648 41 644 192 |  |  | 73 747 840 | 73 747 840 |
-| Total des AE consommées 42 678 702 14 878 443 |  |  |  | 57 557 145 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI 2023 | 17 980 000 | 5 750 000 | 23 730 000 | 23 730 000 |
+| + | Consommation 2023 | 20 506 624 | 3 216 679 |  | 23 723 302 |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2023 | 242 101 | 18 290 142 | 18 532 243 | 18 532 243 |
+| + | Consommation 2023 | 42 631 | 10 158 585 |  | 10 201 215 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2023 | 5 651 547 | 2 004 050 | 7 655 597 | 7 655 597 |
+| + | Consommation 2023 | 10 002 239 | 1 453 179 |  | 11 455 418 |
+| 04 – Lutte contre le travail illégal | Prévision LFI 2023 |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  | 0 |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2023 | 8 230 000 | 15 600 000 | 23 830 000 | 23 830 000 |
+| + | Consommation 2023 | 12 127 209 | 50 000 |  | 12 177 209 |
+| Total des AE prévues en LFI 32 103 648 41 644 192 |  |  |  | 73 747 840 | 73 747 840 |
+| Total des AE consommées 42 678 702 14 878 443 |  |  |  |  | 57 557 145 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p219-t406 pages=219 -->
+<!-- tableau id=p219-t406 pages=219 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail | 17 980 000 | 6 050 000 | 24 030 000 | 24 030 000 |
-| + | 20 633 030 | 3 608 887 |  | 24 241 917 |
-| 02 – Qualité et effectivité du droit | 242 101 | 18 290 142 | 18 532 243 | 18 532 243 |
-| + | 674 170 | 8 548 314 |  | 9 222 483 |
-| 03 – Dialogue social et démocratie sociale | 7 910 000 | 36 004 050 | 43 914 050 | 43 914 050 |
-| + | 9 932 386 | 34 180 997 |  | 44 113 383 |
-| 04 – Lutte contre le travail illégal |  |  | 0 | 0 |
-| + |  |  |  | 0 |
-| 06 – Renforcement de la prévention en santé au travail | 8 230 000 | 15 750 000 | 23 980 000 | 23 980 000 |
-| + | 11 585 745 | 95 212 |  | 11 680 957 |
-| Total des CP prévus en LFI 34 362 101 76 094 192 |  |  | 110 456 293 | 110 456 293 |
-| Total des CP consommés 42 825 331 46 433 410 |  |  |  | 89 258 741 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI 2023 | 17 980 000 | 6 050 000 | 24 030 000 | 24 030 000 |
+| + | Consommation 2023 | 20 633 030 | 3 608 887 |  | 24 241 917 |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2023 | 242 101 | 18 290 142 | 18 532 243 | 18 532 243 |
+| + | Consommation 2023 | 674 170 | 8 548 314 |  | 9 222 483 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2023 | 7 910 000 | 36 004 050 | 43 914 050 | 43 914 050 |
+| + | Consommation 2023 | 9 932 386 | 34 180 997 |  | 44 113 383 |
+| 04 – Lutte contre le travail illégal | Prévision LFI 2023 |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  | 0 |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2023 | 8 230 000 | 15 750 000 | 23 980 000 | 23 980 000 |
+| + | Consommation 2023 | 11 585 745 | 95 212 |  | 11 680 957 |
+| Total des CP prévus en LFI 34 362 101 76 094 192 |  |  |  | 110 456 293 | 110 456 293 |
+| Total des CP consommés 42 825 331 46 433 410 |  |  |  |  | 89 258 741 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -9198,42 +9192,42 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p257-t244 pages=257 -->
+<!-- tableau id=p257-t244 pages=257 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement dans les compétences | 2 076 335 | 10 640 000 |  |  | 12 716 335 | 12 716 335 |
-| + | 1 210 967 | 9 222 925 |  |  | 10 433 892 |  |
-| 07 – Fonds social européen - Assistance technique |  |  |  |  | 0 | 11 992 000 |
-| + | 3 453 050 | 10 028 487 |  |  | 13 481 538 |  |
-| 08 – Fonctionnement des services |  | 2 395 687 |  | 193 306 | 2 588 993 | 2 588 993 |
-| + |  | 3 811 637 |  | 140 936 | 3 952 573 |  |
-| 09 – Systèmes d'information |  | 41 946 730 |  |  | 41 946 730 | 41 946 730 |
-| + |  | 43 454 590 |  | 79 837 | 43 534 427 |  |
-| 11 – Communication |  | 10 269 906 |  |  | 10 269 906 | 10 269 906 |
-| + |  | 5 654 572 |  | 7 800 | 5 662 372 |  |
-| 12 – Etudes, statistiques évaluation et recherche |  | 8 646 925 |  |  | 8 646 925 | 8 646 925 |
-| + |  | 5 456 480 |  | 1 034 660 | 6 491 140 |  |
-| 13 – Politique des ressources humaines |  | 26 975 790 | 1 610 907 |  | 28 586 697 | 28 586 697 |
-| + |  | 27 639 735 |  | 655 220 | 28 294 955 |  |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 68 055 815 |  |  |  | 68 055 815 | 68 055 815 |
-| + | 71 189 771 |  |  |  | 71 189 771 |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | 102 878 915 |  |  |  | 102 878 915 | 102 878 915 |
-| + | 103 722 393 |  |  |  | 103 722 393 |  |
-| mutations économiques et développement de l'emploi |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | 333 290 038 |  |  |  | 333 290 038 | 333 290 038 |
-| + | 337 891 872 |  |  |  | 337 891 872 |  |
-| de l'emploi et des relations du travail |  |  |  |  |  |  |
-| 17 – Personnels de statistiques, études et recherche | 20 338 706 |  |  |  | 20 338 706 | 20 338 706 |
-| + | 22 437 925 |  |  |  | 22 437 925 |  |
-| 18 – Personnels transversaux et de soutien | 70 994 181 |  |  |  | 70 994 181 | 70 994 181 |
-| + | 67 269 021 | 600 |  |  | 67 269 621 |  |
-| Total des AE prévues en LFI 597 633 990 100 875 038 1 610 907 193 306 |  |  |  |  | 700 313 241 | 712 305 241 |
-| Ouvertures / annulations par FdC et AdP +3 778 616 +12 459 086 (hors titre 2) |  |  |  |  | \+16 237 702 |  |
-| Ouvertures / annulations +7 601 608 -536 999 (hors titre 2) hors FdC et AdP |  |  |  |  | \+7 064 609 |  |
-| Total des AE ouvertes 609 014 214 114 601 338 (hors titre 2) |  |  |  |  | 723 615 552 |  |
-| Total des AE consommées 607 174 999 105 269 027 0 1 918 453 |  |  |  |  | 714 362 479 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI 2024 | 2 076 335 | 10 640 000 |  |  | 12 716 335 | 12 716 335 |
+| + | Consommation 2024 | 1 210 967 | 9 222 925 |  |  | 10 433 892 |  |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2024 |  |  |  |  | 0 | 11 992 000 |
+| + | Consommation 2024 | 3 453 050 | 10 028 487 |  |  | 13 481 538 |  |
+| 08 – Fonctionnement des services | Prévision LFI 2024 |  | 2 395 687 |  | 193 306 | 2 588 993 | 2 588 993 |
+| + | Consommation 2024 |  | 3 811 637 |  | 140 936 | 3 952 573 |  |
+| 09 – Systèmes d'information | Prévision LFI 2024 |  | 41 946 730 |  |  | 41 946 730 | 41 946 730 |
+| + | Consommation 2024 |  | 43 454 590 |  | 79 837 | 43 534 427 |  |
+| 11 – Communication | Prévision LFI 2024 |  | 10 269 906 |  |  | 10 269 906 | 10 269 906 |
+| + | Consommation 2024 |  | 5 654 572 |  | 7 800 | 5 662 372 |  |
+| 12 – Etudes, statistiques évaluation et recherche | Prévision LFI 2024 |  | 8 646 925 |  |  | 8 646 925 | 8 646 925 |
+| + | Consommation 2024 |  | 5 456 480 |  | 1 034 660 | 6 491 140 |  |
+| 13 – Politique des ressources humaines | Prévision LFI 2024 |  | 26 975 790 | 1 610 907 |  | 28 586 697 | 28 586 697 |
+| + | Consommation 2024 |  | 27 639 735 |  | 655 220 | 28 294 955 |  |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2024 | 68 055 815 |  |  |  | 68 055 815 | 68 055 815 |
+| + | Consommation 2024 | 71 189 771 |  |  |  | 71 189 771 |  |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2024 | 102 878 915 |  |  |  | 102 878 915 | 102 878 915 |
+| + | Consommation 2024 | 103 722 393 |  |  |  | 103 722 393 |  |
+| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | Prévision LFI 2024 | 333 290 038 |  |  |  | 333 290 038 | 333 290 038 |
+| + | Consommation 2024 | 337 891 872 |  |  |  | 337 891 872 |  |
+| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
+| 17 – Personnels de statistiques, études et recherche | Prévision LFI 2024 | 20 338 706 |  |  |  | 20 338 706 | 20 338 706 |
+| + | Consommation 2024 | 22 437 925 |  |  |  | 22 437 925 |  |
+| 18 – Personnels transversaux et de soutien | Prévision LFI 2024 | 70 994 181 |  |  |  | 70 994 181 | 70 994 181 |
+| + | Consommation 2024 | 67 269 021 | 600 |  |  | 67 269 621 |  |
+| Total des AE prévues en LFI 597 633 990 100 875 038 1 610 907 193 306 |  |  |  |  |  | 700 313 241 | 712 305 241 |
+| Ouvertures / annulations par FdC et AdP +3 778 616 +12 459 086 (hors titre 2) |  |  |  |  |  | \+16 237 702 |  |
+| Ouvertures / annulations +7 601 608 -536 999 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+7 064 609 |  |
+| Total des AE ouvertes 609 014 214 114 601 338 (hors titre 2) |  |  |  |  |  | 723 615 552 |  |
+| Total des AE consommées 607 174 999 105 269 027 0 1 918 453 |  |  |  |  |  | 714 362 479 |  |
 <!-- /tableau -->
 
 <!-- p. 258 -->
@@ -9241,42 +9235,42 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p258-t136 pages=258 -->
+<!-- tableau id=p258-t136 pages=258 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement dans les compétences | 2 076 335 | 10 640 000 |  |  | 12 716 335 | 12 716 335 |
-| + | 1 210 967 | 8 699 061 |  | 113 451 | 10 023 479 |  |
-| 07 – Fonds social européen - Assistance technique |  |  |  |  | 0 | 11 992 000 |
-| + | 3 453 050 | 9 239 788 |  |  | 12 692 838 |  |
-| 08 – Fonctionnement des services |  | 2 613 192 |  | 193 280 | 2 806 472 | 2 806 472 |
-| + |  | 3 815 519 |  | 140 936 | 3 956 455 |  |
-| 09 – Systèmes d'information |  | 41 708 243 |  |  | 41 708 243 | 41 708 243 |
-| + |  | 44 859 530 |  | 23 951 | 44 883 481 |  |
-| 11 – Communication |  | 10 342 413 |  |  | 10 342 413 | 10 342 413 |
-| + |  | 5 998 563 |  | 7 800 | 6 006 363 |  |
-| 12 – Etudes, statistiques évaluation et recherche |  | 8 252 003 |  |  | 8 252 003 | 8 252 003 |
-| + |  | 4 604 957 |  | 693 609 | 5 298 567 |  |
-| 13 – Politique des ressources humaines |  | 26 046 548 | 1 610 907 |  | 27 657 455 | 27 657 455 |
-| + |  | 28 717 219 |  | 607 270 | 29 324 489 |  |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 68 055 815 |  |  |  | 68 055 815 | 68 055 815 |
-| + | 71 189 771 |  |  |  | 71 189 771 |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | 102 878 915 |  |  |  | 102 878 915 | 102 878 915 |
-| + | 103 722 393 |  |  |  | 103 722 393 |  |
-| mutations économiques et développement de l'emploi |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | 333 290 038 |  |  |  | 333 290 038 | 333 290 038 |
-| + | 337 891 872 |  |  |  | 337 891 872 |  |
-| de l'emploi et des relations du travail |  |  |  |  |  |  |
-| 17 – Personnels de statistiques, études et recherche | 20 338 706 |  |  |  | 20 338 706 | 20 338 706 |
-| + | 22 437 925 |  |  |  | 22 437 925 |  |
-| 18 – Personnels transversaux et de soutien | 70 994 181 |  |  |  | 70 994 181 | 70 994 181 |
-| + | 67 269 021 | 520 |  |  | 67 269 541 |  |
-| Total des CP prévus en LFI 597 633 990 99 602 399 1 610 907 193 280 |  |  |  |  | 699 040 576 | 711 032 576 |
-| Ouvertures / annulations par FdC et AdP +3 778 616 +12 459 086 (hors titre 2) |  |  |  |  | \+16 237 702 |  |
-| Ouvertures / annulations +7 601 608 +6 051 259 (hors titre 2) hors FdC et AdP |  |  |  |  | \+13 652 867 |  |
-| Total des CP ouverts 609 014 214 119 916 931 (hors titre 2) |  |  |  |  | 728 931 145 |  |
-| Total des CP consommés 607 174 999 105 935 159 0 1 587 018 |  |  |  |  | 714 697 175 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI 2024 | 2 076 335 | 10 640 000 |  |  | 12 716 335 | 12 716 335 |
+| + | Consommation 2024 | 1 210 967 | 8 699 061 |  | 113 451 | 10 023 479 |  |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2024 |  |  |  |  | 0 | 11 992 000 |
+| + | Consommation 2024 | 3 453 050 | 9 239 788 |  |  | 12 692 838 |  |
+| 08 – Fonctionnement des services | Prévision LFI 2024 |  | 2 613 192 |  | 193 280 | 2 806 472 | 2 806 472 |
+| + | Consommation 2024 |  | 3 815 519 |  | 140 936 | 3 956 455 |  |
+| 09 – Systèmes d'information | Prévision LFI 2024 |  | 41 708 243 |  |  | 41 708 243 | 41 708 243 |
+| + | Consommation 2024 |  | 44 859 530 |  | 23 951 | 44 883 481 |  |
+| 11 – Communication | Prévision LFI 2024 |  | 10 342 413 |  |  | 10 342 413 | 10 342 413 |
+| + | Consommation 2024 |  | 5 998 563 |  | 7 800 | 6 006 363 |  |
+| 12 – Etudes, statistiques évaluation et recherche | Prévision LFI 2024 |  | 8 252 003 |  |  | 8 252 003 | 8 252 003 |
+| + | Consommation 2024 |  | 4 604 957 |  | 693 609 | 5 298 567 |  |
+| 13 – Politique des ressources humaines | Prévision LFI 2024 |  | 26 046 548 | 1 610 907 |  | 27 657 455 | 27 657 455 |
+| + | Consommation 2024 |  | 28 717 219 |  | 607 270 | 29 324 489 |  |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2024 | 68 055 815 |  |  |  | 68 055 815 | 68 055 815 |
+| + | Consommation 2024 | 71 189 771 |  |  |  | 71 189 771 |  |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2024 | 102 878 915 |  |  |  | 102 878 915 | 102 878 915 |
+| + | Consommation 2024 | 103 722 393 |  |  |  | 103 722 393 |  |
+| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | Prévision LFI 2024 | 333 290 038 |  |  |  | 333 290 038 | 333 290 038 |
+| + | Consommation 2024 | 337 891 872 |  |  |  | 337 891 872 |  |
+| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
+| 17 – Personnels de statistiques, études et recherche | Prévision LFI 2024 | 20 338 706 |  |  |  | 20 338 706 | 20 338 706 |
+| + | Consommation 2024 | 22 437 925 |  |  |  | 22 437 925 |  |
+| 18 – Personnels transversaux et de soutien | Prévision LFI 2024 | 70 994 181 |  |  |  | 70 994 181 | 70 994 181 |
+| + | Consommation 2024 | 67 269 021 | 520 |  |  | 67 269 541 |  |
+| Total des CP prévus en LFI 597 633 990 99 602 399 1 610 907 193 280 |  |  |  |  |  | 699 040 576 | 711 032 576 |
+| Ouvertures / annulations par FdC et AdP +3 778 616 +12 459 086 (hors titre 2) |  |  |  |  |  | \+16 237 702 |  |
+| Ouvertures / annulations +7 601 608 +6 051 259 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+13 652 867 |  |
+| Total des CP ouverts 609 014 214 119 916 931 (hors titre 2) |  |  |  |  |  | 728 931 145 |  |
+| Total des CP consommés 607 174 999 105 935 159 0 1 587 018 |  |  |  |  |  | 714 697 175 |  |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -9286,74 +9280,74 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p259-t175 pages=259 -->
+<!-- tableau id=p259-t175 pages=259 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement dans les compétences | 2 059 384 | 10 640 000 |  |  | 12 699 384 | 12 699 384 |
-| + | 1 190 783 | 7 009 706 |  | -75 196 |  | 8 125 294 |
-| 07 – Fonds social européen - Assistance technique |  |  |  |  | 0 | 11 320 000 |
-| + | 2 964 937 | 9 649 142 |  |  |  | 12 614 079 |
-| 08 – Fonctionnement des services |  | 2 395 687 |  | 193 306 | 2 588 993 | 2 588 993 |
-| + |  | 3 204 304 |  | 293 |  | 3 204 597 |
-| 09 – Systèmes d'information |  | 43 909 677 |  |  | 43 909 677 | 43 909 677 |
-| + |  | 46 314 134 |  |  |  | 46 314 134 |
-| 11 – Communication |  | 9 719 906 |  |  | 9 719 906 | 9 719 906 |
-| + |  | 7 869 311 |  | 7 800 |  | 7 877 111 |
-| 12 – Etudes, statistiques évaluation et recherche |  | 8 146 925 |  |  | 8 146 925 | 8 146 925 |
-| + |  | 4 934 809 |  | 546 199 |  | 5 481 008 |
-| 13 – Politique des ressources humaines |  | 27 397 617 | 1 249 507 |  | 28 647 124 | 28 647 124 |
-| + |  | 26 516 041 |  | 122 425 |  | 26 638 466 |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 70 837 317 |  |  |  | 70 837 317 | 70 837 317 |
-| + | 72 624 337 |  |  |  |  | 72 624 337 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | 93 853 338 |  |  |  | 93 853 338 | 93 853 338 |
-| + | 97 964 997 |  |  |  |  | 97 964 997 |
-| mutations économiques et développement de l'emploi |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | 330 124 554 |  |  |  | 330 124 554 | 330 124 554 |
-| + | 320 756 366 |  |  |  |  | 320 756 366 |
-| de l'emploi et des relations du travail |  |  |  |  |  |  |
-| 17 – Personnels de statistiques, études et recherche | 20 739 946 |  |  |  | 20 739 946 | 20 739 946 |
-| + | 22 391 106 |  |  |  |  | 22 391 106 |
-| 18 – Personnels transversaux et de soutien | 65 343 089 |  |  |  | 65 343 089 | 65 343 089 |
-| + | 70 826 962 | 1 800 |  |  |  | 70 828 762 |
-| Total des AE prévues en LFI 582 957 628 102 209 812 1 249 507 193 306 |  |  |  |  | 686 610 253 | 697 930 253 |
-| Total des AE consommées 588 719 487 105 499 247 0 601 522 |  |  |  |  |  | 694 820 255 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI 2023 | 2 059 384 | 10 640 000 |  |  | 12 699 384 | 12 699 384 |
+| + | Consommation 2023 | 1 190 783 | 7 009 706 |  | -75 196 |  | 8 125 294 |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2023 |  |  |  |  | 0 | 11 320 000 |
+| + | Consommation 2023 | 2 964 937 | 9 649 142 |  |  |  | 12 614 079 |
+| 08 – Fonctionnement des services | Prévision LFI 2023 |  | 2 395 687 |  | 193 306 | 2 588 993 | 2 588 993 |
+| + | Consommation 2023 |  | 3 204 304 |  | 293 |  | 3 204 597 |
+| 09 – Systèmes d'information | Prévision LFI 2023 |  | 43 909 677 |  |  | 43 909 677 | 43 909 677 |
+| + | Consommation 2023 |  | 46 314 134 |  |  |  | 46 314 134 |
+| 11 – Communication | Prévision LFI 2023 |  | 9 719 906 |  |  | 9 719 906 | 9 719 906 |
+| + | Consommation 2023 |  | 7 869 311 |  | 7 800 |  | 7 877 111 |
+| 12 – Etudes, statistiques évaluation et recherche | Prévision LFI 2023 |  | 8 146 925 |  |  | 8 146 925 | 8 146 925 |
+| + | Consommation 2023 |  | 4 934 809 |  | 546 199 |  | 5 481 008 |
+| 13 – Politique des ressources humaines | Prévision LFI 2023 |  | 27 397 617 | 1 249 507 |  | 28 647 124 | 28 647 124 |
+| + | Consommation 2023 |  | 26 516 041 |  | 122 425 |  | 26 638 466 |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2023 | 70 837 317 |  |  |  | 70 837 317 | 70 837 317 |
+| + | Consommation 2023 | 72 624 337 |  |  |  |  | 72 624 337 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2023 | 93 853 338 |  |  |  | 93 853 338 | 93 853 338 |
+| + | Consommation 2023 | 97 964 997 |  |  |  |  | 97 964 997 |
+| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | Prévision LFI 2023 | 330 124 554 |  |  |  | 330 124 554 | 330 124 554 |
+| + | Consommation 2023 | 320 756 366 |  |  |  |  | 320 756 366 |
+| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
+| 17 – Personnels de statistiques, études et recherche | Prévision LFI 2023 | 20 739 946 |  |  |  | 20 739 946 | 20 739 946 |
+| + | Consommation 2023 | 22 391 106 |  |  |  |  | 22 391 106 |
+| 18 – Personnels transversaux et de soutien | Prévision LFI 2023 | 65 343 089 |  |  |  | 65 343 089 | 65 343 089 |
+| + | Consommation 2023 | 70 826 962 | 1 800 |  |  |  | 70 828 762 |
+| Total des AE prévues en LFI 582 957 628 102 209 812 1 249 507 193 306 |  |  |  |  |  | 686 610 253 | 697 930 253 |
+| Total des AE consommées 588 719 487 105 499 247 0 601 522 |  |  |  |  |  |  | 694 820 255 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p259-t582 pages=259-260 -->
+<!-- tableau id=p259-t582 pages=259-260 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement dans les compétences | 2 059 384 | 10 640 000 |  |  | 12 699 384 | 12 699 384 |
-| + | 1 190 783 | 9 035 866 |  | 294 565 |  | 10 521 214 |
-| 07 – Fonds social européen - Assistance technique |  |  |  |  | 0 | 11 320 000 |
-| + | 2 964 937 | 11 276 002 |  |  |  | 14 240 939 |
-| 08 – Fonctionnement des services |  | 2 613 192 |  | 193 280 | 2 806 472 | 2 806 472 |
-| + |  | 3 154 793 |  | 293 |  | 3 155 086 |
-| 09 – Systèmes d'information |  | 39 407 643 |  |  | 39 407 643 | 39 407 643 |
-| + |  | 41 274 334 |  |  |  | 41 274 334 |
-| 11 – Communication |  | 9 792 413 |  |  | 9 792 413 | 9 792 413 |
-| + |  | 7 430 223 |  | 7 800 |  | 7 438 023 |
-| 12 – Etudes, statistiques évaluation et recherche |  | 7 752 003 |  |  | 7 752 003 | 7 752 003 |
-| + |  | 6 416 799 |  | 541 791 |  | 6 958 590 |
-| 13 – Politique des ressources humaines |  | 26 614 442 | 1 103 440 |  | 27 717 882 | 27 717 882 |
-| + |  | 26 976 393 |  | 118 175 |  | 27 094 568 |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 70 837 317 |  |  |  | 70 837 317 | 70 837 317 |
-| + | 72 624 337 |  |  |  |  | 72 624 337 |
-| 15 – Personnels mettant en oeuvre les | 93 853 338 |  |  |  | 93 853 338 | 93 853 338 |
-| + politiques d'accompagnement des mutations économiques et développement de l'emploi | 97 964 997 |  |  |  |  | 97 964 997 |
-| 16 – Personnels mettant en oeuvre les | 330 124 554 |  |  |  | 330 124 554 | 330 124 554 |
-| + politiques d'amélioration de la qualité de l'emploi et des relations du travail | 320 756 366 |  |  |  |  | 320 756 366 |
-| 17 – Personnels de statistiques, études | 20 739 946 |  |  |  | 20 739 946 | 20 739 946 |
-| + et recherche | 22 391 106 |  |  |  |  | 22 391 106 |
-| 18 – Personnels transversaux et de | 65 343 089 |  |  |  | 65 343 089 | 65 343 089 |
-| + soutien | 70 826 962 | 1 800 |  |  |  | 70 828 762 |
-| Total des CP prévus en LFI 582 957 628 96 819 693 1 103 440 193 280 |  |  |  |  | 681 074 041 | 692 394 041 |
-| Total des CP consommés 588 719 487 105 566 210 0 962 624 |  |  |  |  |  | 695 248 321 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI 2023 | 2 059 384 | 10 640 000 |  |  | 12 699 384 | 12 699 384 |
+| + | Consommation 2023 | 1 190 783 | 9 035 866 |  | 294 565 |  | 10 521 214 |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2023 |  |  |  |  | 0 | 11 320 000 |
+| + | Consommation 2023 | 2 964 937 | 11 276 002 |  |  |  | 14 240 939 |
+| 08 – Fonctionnement des services | Prévision LFI 2023 |  | 2 613 192 |  | 193 280 | 2 806 472 | 2 806 472 |
+| + | Consommation 2023 |  | 3 154 793 |  | 293 |  | 3 155 086 |
+| 09 – Systèmes d'information | Prévision LFI 2023 |  | 39 407 643 |  |  | 39 407 643 | 39 407 643 |
+| + | Consommation 2023 |  | 41 274 334 |  |  |  | 41 274 334 |
+| 11 – Communication | Prévision LFI 2023 |  | 9 792 413 |  |  | 9 792 413 | 9 792 413 |
+| + | Consommation 2023 |  | 7 430 223 |  | 7 800 |  | 7 438 023 |
+| 12 – Etudes, statistiques évaluation et recherche | Prévision LFI 2023 |  | 7 752 003 |  |  | 7 752 003 | 7 752 003 |
+| + | Consommation 2023 |  | 6 416 799 |  | 541 791 |  | 6 958 590 |
+| 13 – Politique des ressources humaines | Prévision LFI 2023 |  | 26 614 442 | 1 103 440 |  | 27 717 882 | 27 717 882 |
+| + | Consommation 2023 |  | 26 976 393 |  | 118 175 |  | 27 094 568 |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2023 | 70 837 317 |  |  |  | 70 837 317 | 70 837 317 |
+| + | Consommation 2023 | 72 624 337 |  |  |  |  | 72 624 337 |
+| 15 – Personnels mettant en oeuvre les | Prévision LFI 2023 | 93 853 338 |  |  |  | 93 853 338 | 93 853 338 |
+| + politiques d'accompagnement des mutations économiques et développement de l'emploi | Consommation 2023 | 97 964 997 |  |  |  |  | 97 964 997 |
+| 16 – Personnels mettant en oeuvre les | Prévision LFI 2023 | 330 124 554 |  |  |  | 330 124 554 | 330 124 554 |
+| + politiques d'amélioration de la qualité de l'emploi et des relations du travail | Consommation 2023 | 320 756 366 |  |  |  |  | 320 756 366 |
+| 17 – Personnels de statistiques, études | Prévision LFI 2023 | 20 739 946 |  |  |  | 20 739 946 | 20 739 946 |
+| + et recherche | Consommation 2023 | 22 391 106 |  |  |  |  | 22 391 106 |
+| 18 – Personnels transversaux et de | Prévision LFI 2023 | 65 343 089 |  |  |  | 65 343 089 | 65 343 089 |
+| + soutien | Consommation 2023 | 70 826 962 | 1 800 |  |  |  | 70 828 762 |
+| Total des CP prévus en LFI 582 957 628 96 819 693 1 103 440 193 280 |  |  |  |  |  | 681 074 041 | 692 394 041 |
+| Total des CP consommés 588 719 487 105 566 210 0 962 624 |  |  |  |  |  |  | 695 248 321 |
 <!-- /tableau -->
 
 <!-- p. 260 -->

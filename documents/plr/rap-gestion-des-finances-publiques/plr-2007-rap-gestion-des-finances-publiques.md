@@ -135,41 +135,41 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 156 Gestion fiscale et financière de l’État et du secteur public local | 8 310 182 432 | 8 251 959 870 | 8 101 496 432 | 8 135 529 510 |
-| + | 8 495 281 820 | 8 043 200 181 | 7 995 621 283 | 8 082 172 944 |
-| › 01 Fiscalité des grandes entreprises | 55 918 352 | 54 381 361 | 55 505 542 | 54 381 361 |
-| + | 56 825 766 | 58 540 081 | 53 708 585 | 56 187 162 |
-| › 02 Fiscalité des PME | 1 715 714 102 | 1 610 302 391 | 1 715 714 102 | 1 610 302 391 |
-| + | 1 612 483 223 | 1 655 373 315 | 1 604 180 330 | 1 654 863 300 |
-| › 03 Fiscalité des particuliers et fiscalité directe locale | 1 960 796 244 | 1 779 992 715 | 1 960 796 244 | 1 779 992 715 |
-| + | 1 795 542 755 | 1 772 736 466 | 1 765 958 716 | 1 765 544 114 |
-| › 04 Fiscalité des marchandises et des moyens de transport | 50 092 188 | 46 852 407 | 50 092 188 | 46 852 407 |
-| + | 44 964 520 | 46 648 238 | 44 964 520 | 46 648 238 |
-| › 05 Gestion financière de l’État hors fiscalité | 470 539 524 | 501 187 812 | 470 539 524 | 501 187 812 |
-| + | 486 393 068 | 507 457 088 | 485 659 084 | 506 885 394 |
-| › 06 Gestion des pensions | 66 011 078 | 60 898 514 | 66 011 078 | 60 738 514 |
-| + | 61 868 986 | 62 081 182 | 61 190 724 | 62 189 194 |
-| › 07 Gestion financière du secteur public local hors fiscalité | 1 266 112 446 | 1 279 581 290 | 1 266 112 446 | 1 279 581 290 |
-| + | 1 266 441 875 | 1 303 390 447 | 1 266 052 712 | 1 303 387 601 |
-| › 08 Gestion des fonds déposés | 72 813 585 | 72 579 918 | 72 813 585 | 72 579 918 |
-| + | 69 001 912 | 67 982 071 | 68 941 073 | 67 982 398 |
-| › 09 Soutien | 2 652 184 913 | 2 846 183 462 | 2 443 911 723 | 2 729 913 102 |
-| + | 3 101 759 715 | 2 568 991 293 | 2 644 965 539 | 2 618 485 543 |
-| 218 Conduite et pilotage des politiques économique, financière et industrielle | 724 367 382 | 842 701 400 | 719 472 455 | 774 004 283 |
-| + | 726 091 890 | 765 563 273 | 687 212 158 | 734 829 115 |
-| › 01 Etat-major, médiation et politiques transversales | 312 727 486 | 304 231 448 | 315 307 486 | 305 056 747 |
-| + | 299 998 602 | 289 691 725 | 294 775 564 | 283 999 982 |
-| › 02 Expertise, audit, évaluation et contrôle | 55 609 565 | 69 029 543 | 55 609 565 | 69 029 543 |
-| + | 55 645 414 | 65 260 898 | 55 645 414 | 65 260 898 |
-| › 03 Promotion de l’action du ministère | 29 773 201 | 26 582 627 | 28 753 201 | 23 643 311 |
-| + | 27 219 850 | 25 854 646 | 25 610 773 | 25 113 568 |
-| › 04 Contribution au respect du droit et à la sécurité juridique | 21 205 941 | 22 104 652 | 21 205 941 | 22 090 873 |
-| + | 18 817 707 | 18 969 570 | 18 813 122 | 18 918 095 |
-| › 05 Prestations d’appui et support | 305 051 189 | 420 753 130 | 298 596 262 | 354 183 809 |
-| + | 324 410 317 | 365 786 434 | 292 367 285 | 341 536 572 |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 156 Gestion fiscale et financière de l’État et du secteur public local | Prévision LFI y.c. FDC et ADP | 8 310 182 432 | 8 251 959 870 | 8 101 496 432 | 8 135 529 510 |
+| + | Consommation | 8 495 281 820 | 8 043 200 181 | 7 995 621 283 | 8 082 172 944 |
+| › 01 Fiscalité des grandes entreprises | Prévision LFI y.c. FDC et ADP | 55 918 352 | 54 381 361 | 55 505 542 | 54 381 361 |
+| + | Consommation | 56 825 766 | 58 540 081 | 53 708 585 | 56 187 162 |
+| › 02 Fiscalité des PME | Prévision LFI y.c. FDC et ADP | 1 715 714 102 | 1 610 302 391 | 1 715 714 102 | 1 610 302 391 |
+| + | Consommation | 1 612 483 223 | 1 655 373 315 | 1 604 180 330 | 1 654 863 300 |
+| › 03 Fiscalité des particuliers et fiscalité directe locale | Prévision LFI y.c. FDC et ADP | 1 960 796 244 | 1 779 992 715 | 1 960 796 244 | 1 779 992 715 |
+| + | Consommation | 1 795 542 755 | 1 772 736 466 | 1 765 958 716 | 1 765 544 114 |
+| › 04 Fiscalité des marchandises et des moyens de transport | Prévision LFI y.c. FDC et ADP | 50 092 188 | 46 852 407 | 50 092 188 | 46 852 407 |
+| + | Consommation | 44 964 520 | 46 648 238 | 44 964 520 | 46 648 238 |
+| › 05 Gestion financière de l’État hors fiscalité | Prévision LFI y.c. FDC et ADP | 470 539 524 | 501 187 812 | 470 539 524 | 501 187 812 |
+| + | Consommation | 486 393 068 | 507 457 088 | 485 659 084 | 506 885 394 |
+| › 06 Gestion des pensions | Prévision LFI y.c. FDC et ADP | 66 011 078 | 60 898 514 | 66 011 078 | 60 738 514 |
+| + | Consommation | 61 868 986 | 62 081 182 | 61 190 724 | 62 189 194 |
+| › 07 Gestion financière du secteur public local hors fiscalité | Prévision LFI y.c. FDC et ADP | 1 266 112 446 | 1 279 581 290 | 1 266 112 446 | 1 279 581 290 |
+| + | Consommation | 1 266 441 875 | 1 303 390 447 | 1 266 052 712 | 1 303 387 601 |
+| › 08 Gestion des fonds déposés | Prévision LFI y.c. FDC et ADP | 72 813 585 | 72 579 918 | 72 813 585 | 72 579 918 |
+| + | Consommation | 69 001 912 | 67 982 071 | 68 941 073 | 67 982 398 |
+| › 09 Soutien | Prévision LFI y.c. FDC et ADP | 2 652 184 913 | 2 846 183 462 | 2 443 911 723 | 2 729 913 102 |
+| + | Consommation | 3 101 759 715 | 2 568 991 293 | 2 644 965 539 | 2 618 485 543 |
+| 218 Conduite et pilotage des politiques économique, financière et industrielle | Prévision LFI y.c. FDC et ADP | 724 367 382 | 842 701 400 | 719 472 455 | 774 004 283 |
+| + | Consommation | 726 091 890 | 765 563 273 | 687 212 158 | 734 829 115 |
+| › 01 Etat-major, médiation et politiques transversales | Prévision LFI y.c. FDC et ADP | 312 727 486 | 304 231 448 | 315 307 486 | 305 056 747 |
+| + | Consommation | 299 998 602 | 289 691 725 | 294 775 564 | 283 999 982 |
+| › 02 Expertise, audit, évaluation et contrôle | Prévision LFI y.c. FDC et ADP | 55 609 565 | 69 029 543 | 55 609 565 | 69 029 543 |
+| + | Consommation | 55 645 414 | 65 260 898 | 55 645 414 | 65 260 898 |
+| › 03 Promotion de l’action du ministère | Prévision LFI y.c. FDC et ADP | 29 773 201 | 26 582 627 | 28 753 201 | 23 643 311 |
+| + | Consommation | 27 219 850 | 25 854 646 | 25 610 773 | 25 113 568 |
+| › 04 Contribution au respect du droit et à la sécurité juridique | Prévision LFI y.c. FDC et ADP | 21 205 941 | 22 104 652 | 21 205 941 | 22 090 873 |
+| + | Consommation | 18 817 707 | 18 969 570 | 18 813 122 | 18 918 095 |
+| › 05 Prestations d’appui et support | Prévision LFI y.c. FDC et ADP | 305 051 189 | 420 753 130 | 298 596 262 | 354 183 809 |
+| + | Consommation | 324 410 317 | 365 786 434 | 292 367 285 | 341 536 572 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -177,51 +177,51 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 156 / Gestion fiscale et financière de l’État et du secteur public local | 8 310 182 432 | 8 251 959 870 | 8 101 496 432 | 8 135 529 510 |
-| + | 8 495 281 820 | 8 043 200 181 | 7 995 621 283 | 8 082 172 944 |
-| Titre 2. Dépenses de personnel | 6 602 120 960 | 6 651 487 073 | 6 602 120 960 | 6 651 487 073 |
-| + | 6 546 396 508 | 6 610 878 363 | 6 546 396 508 | 6 610 878 363 |
-| Autres dépenses : | 1 708 061 472 | 1 600 472 797 | 1 499 375 472 | 1 484 042 437 |
-| + | 1 948 885 312 | 1 432 321 818 | 1 449 224 775 | 1 471 294 581 |
-| Titre 3. Dépenses de fonctionnement | 1 250 130 808 | 1 365 174 346 | 1 104 213 266 | 1 201 590 641 |
-| + | 1 535 422 205 | 1 184 323 120 | 1 171 133 432 | 1 157 129 020 |
-| Titre 5. Dépenses d’investissement | 457 848 664 | 234 825 272 | 395 080 206 | 281 978 617 |
-| + | 412 972 917 | 247 680 930 | 277 502 605 | 313 847 793 |
-| Titre 6. Dépenses d’intervention | 82 000 | 473 179 | 82 000 | 473 179 |
-| + | 482 190 | 317 768 | 588 738 | 317 768 |
-| Titre 7. Dépenses d’opérations financières | 8 000 |  |  |  |
-| 218 / Conduite et pilotage des politiques économique, financière et industrielle | 724 367 382 | 842 701 400 | 719 472 455 | 774 004 283 |
-| + | 726 091 890 | 765 563 273 | 687 212 158 | 734 829 115 |
-| Titre 2. Dépenses de personnel | 358 532 899 | 380 773 534 | 358 532 899 | 380 773 534 |
-| + | 351 387 640 | 358 955 660 | 351 387 640 | 358 955 660 |
-| Autres dépenses : | 365 834 483 | 461 927 866 | 360 939 556 | 393 230 749 |
-| + | 374 704 250 | 406 607 613 | 335 824 518 | 375 873 455 |
-| Titre 3. Dépenses de fonctionnement | 345 562 137 | 381 486 147 | 334 172 810 | 368 677 622 |
-| + | 342 673 154 | 372 573 279 | 306 100 599 | 347 780 200 |
-| Titre 5. Dépenses d’investissement | 20 272 346 | 75 686 719 | 26 766 746 | 19 798 127 |
-| + | 26 070 206 | 29 443 331 | 23 608 448 | 23 259 928 |
-| Titre 6. Dépenses d’intervention |  | 4 015 000 |  | 4 015 000 |
-| + | 5 508 955 | 4 204 703 | 5 492 181 | 4 211 477 |
-| Titre 7. Dépenses d’opérations financières |  | 740 000 |  | 740 000 |
-| + | 451 935 | 386 300 | 623 290 | 621 850 |
-| Totaux des crédits prévus | 9 034 549 814 | 9 094 661 270 | 8 820 968 887 | 8 909 533 793 |
-| Totaux des crédits consommés | 9 221 373 710 | 8 808 763 454 | 8 682 833 441 | 8 817 002 059 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 6 960 653 859 | 7 032 260 607 | 6 960 653 859 | 7 032 260 607 |
-| + | 6 897 784 148 | 6 969 834 023 | 6 897 784 148 | 6 969 834 023 |
-| Autres dépenses : | 2 073 895 955 | 2 062 400 663 | 1 860 315 028 | 1 877 273 186 |
-| + | 2 323 589 562 | 1 838 929 431 | 1 785 049 293 | 1 847 168 036 |
-| Titre 3. Dépenses de fonctionnement | 1 595 692 945 | 1 746 660 493 | 1 438 386 076 | 1 570 268 263 |
-| + | 1 878 095 359 | 1 556 896 399 | 1 477 234 031 | 1 504 909 220 |
-| Titre 5. Dépenses d’investissement | 478 121 010 | 310 511 991 | 421 846 952 | 301 776 744 |
-| + | 439 043 123 | 277 124 261 | 301 111 053 | 337 107 721 |
-| Titre 6. Dépenses d’intervention | 82 000 | 4 488 179 | 82 000 | 4 488 179 |
-| + | 5 991 145 | 4 522 471 | 6 080 919 | 4 529 245 |
-| Titre 7. Dépenses d’opérations financières |  | 740 000 |  | 740 000 |
-| + | 459 935 | 386 300 | 623 290 | 621 850 |
+<!-- tableau id=p009-t226 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 156 / Gestion fiscale et financière de l’État et du secteur public local | Prévision LFI y.c. FDC et ADP | 8 310 182 432 | 8 251 959 870 | 8 101 496 432 | 8 135 529 510 |
+| + | Consommation | 8 495 281 820 | 8 043 200 181 | 7 995 621 283 | 8 082 172 944 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 6 602 120 960 | 6 651 487 073 | 6 602 120 960 | 6 651 487 073 |
+| + | Consommation | 6 546 396 508 | 6 610 878 363 | 6 546 396 508 | 6 610 878 363 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 708 061 472 | 1 600 472 797 | 1 499 375 472 | 1 484 042 437 |
+| + | Consommation | 1 948 885 312 | 1 432 321 818 | 1 449 224 775 | 1 471 294 581 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 250 130 808 | 1 365 174 346 | 1 104 213 266 | 1 201 590 641 |
+| + | Consommation | 1 535 422 205 | 1 184 323 120 | 1 171 133 432 | 1 157 129 020 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 457 848 664 | 234 825 272 | 395 080 206 | 281 978 617 |
+| + | Consommation | 412 972 917 | 247 680 930 | 277 502 605 | 313 847 793 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 82 000 | 473 179 | 82 000 | 473 179 |
+| + | Consommation | 482 190 | 317 768 | 588 738 | 317 768 |
+| Titre 7. Dépenses d’opérations financières |  | 8 000 |  |  |  |
+| 218 / Conduite et pilotage des politiques économique, financière et industrielle | Prévision LFI y.c. FDC et ADP | 724 367 382 | 842 701 400 | 719 472 455 | 774 004 283 |
+| + | Consommation | 726 091 890 | 765 563 273 | 687 212 158 | 734 829 115 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 358 532 899 | 380 773 534 | 358 532 899 | 380 773 534 |
+| + | Consommation | 351 387 640 | 358 955 660 | 351 387 640 | 358 955 660 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 365 834 483 | 461 927 866 | 360 939 556 | 393 230 749 |
+| + | Consommation | 374 704 250 | 406 607 613 | 335 824 518 | 375 873 455 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 345 562 137 | 381 486 147 | 334 172 810 | 368 677 622 |
+| + | Consommation | 342 673 154 | 372 573 279 | 306 100 599 | 347 780 200 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 20 272 346 | 75 686 719 | 26 766 746 | 19 798 127 |
+| + | Consommation | 26 070 206 | 29 443 331 | 23 608 448 | 23 259 928 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 4 015 000 |  | 4 015 000 |
+| + | Consommation | 5 508 955 | 4 204 703 | 5 492 181 | 4 211 477 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP |  | 740 000 |  | 740 000 |
+| + | Consommation | 451 935 | 386 300 | 623 290 | 621 850 |
+| Totaux des crédits prévus |  | 9 034 549 814 | 9 094 661 270 | 8 820 968 887 | 8 909 533 793 |
+| Totaux des crédits consommés |  | 9 221 373 710 | 8 808 763 454 | 8 682 833 441 | 8 817 002 059 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 6 960 653 859 | 7 032 260 607 | 6 960 653 859 | 7 032 260 607 |
+| + | Consommation | 6 897 784 148 | 6 969 834 023 | 6 897 784 148 | 6 969 834 023 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 2 073 895 955 | 2 062 400 663 | 1 860 315 028 | 1 877 273 186 |
+| + | Consommation | 2 323 589 562 | 1 838 929 431 | 1 785 049 293 | 1 847 168 036 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 595 692 945 | 1 746 660 493 | 1 438 386 076 | 1 570 268 263 |
+| + | Consommation | 1 878 095 359 | 1 556 896 399 | 1 477 234 031 | 1 504 909 220 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 478 121 010 | 310 511 991 | 421 846 952 | 301 776 744 |
+| + | Consommation | 439 043 123 | 277 124 261 | 301 111 053 | 337 107 721 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 82 000 | 4 488 179 | 82 000 | 4 488 179 |
+| + | Consommation | 5 991 145 | 4 522 471 | 6 080 919 | 4 529 245 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP |  | 740 000 |  | 740 000 |
+| + | Consommation | 459 935 | 386 300 | 623 290 | 621 850 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -2699,50 +2699,50 @@ Le programme « conduite et pilotage des politiques économique et financière �
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p076-t254 pages=76 -->
+<!-- tableau id=p076-t254 pages=76 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Etat-major, médiation et politiques transversales | 163 138 489 | 136 093 263 | 4 259 696 |  | 740 000 | 304 231 448 | 304 231 448 |
-| + |  | 152 366 316 | 131 594 043 | 5 345 066 |  | 386 300 | 289 691 725 |  |
-| 02 | Expertise, audit, évaluation et contrôle | 69 029 543 |  |  |  |  | 69 029 543 | 69 029 543 |
-| + |  | 65 260 898 |  |  |  |  | 65 260 898 |  |
-| 03 | Promotion de l’action du ministère | 13 151 185 | 13 283 442 |  |  |  | 26 434 627 | 26 582 627 |
-| + |  | 12 718 381 | 12 855 087 | 281 178 |  |  | 25 854 646 |  |
-| 04 | Contribution au respect du droit et à la sécurité juridique | 15 815 106 | 6 289 546 |  |  |  | 22 104 652 | 22 104 652 |
-| + |  | 13 518 199 | 5 451 371 |  |  |  | 18 969 570 |  |
-| 05 | Prestations d’appui et support | 119 639 211 | 224 361 896 | 71 427 023 | 4 015 000 |  | 419 443 130 | 420 753 130 |
-| + |  | 115 091 866 | 222 672 778 | 23 817 087 | 4 204 703 |  | 365 786 434 |  |
-| Totaux des AE prévues en LFI |  | 380 773 534 | 380 028 147 | 75 686 719 | 4 015 000 | 740 000 | 841 243 400 | 842 701 400 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+2 562 074 |  |  |  | \+2 562 074 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -8 500 000 | \+22 385 232 |  |  |  | \+13 885 232 |  |
-| Totaux des AE ouvertes |  | 372 273 534 | 485 417 172 |  |  |  | 857 690 706 |  |
-| Totaux des AE consommées |  | 358 955 660 | 372 573 279 | 29 443 331 | 4 204 703 | 386 300 | 765 563 273 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Etat-major, médiation et politiques transversales | Prévision LFI 2007 | 163 138 489 | 136 093 263 | 4 259 696 |  | 740 000 | 304 231 448 | 304 231 448 |
+| + |  | Consommation 2007 | 152 366 316 | 131 594 043 | 5 345 066 |  | 386 300 | 289 691 725 |  |
+| 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2007 | 69 029 543 |  |  |  |  | 69 029 543 | 69 029 543 |
+| + |  | Consommation 2007 | 65 260 898 |  |  |  |  | 65 260 898 |  |
+| 03 | Promotion de l’action du ministère | Prévision LFI 2007 | 13 151 185 | 13 283 442 |  |  |  | 26 434 627 | 26 582 627 |
+| + |  | Consommation 2007 | 12 718 381 | 12 855 087 | 281 178 |  |  | 25 854 646 |  |
+| 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2007 | 15 815 106 | 6 289 546 |  |  |  | 22 104 652 | 22 104 652 |
+| + |  | Consommation 2007 | 13 518 199 | 5 451 371 |  |  |  | 18 969 570 |  |
+| 05 | Prestations d’appui et support | Prévision LFI 2007 | 119 639 211 | 224 361 896 | 71 427 023 | 4 015 000 |  | 419 443 130 | 420 753 130 |
+| + |  | Consommation 2007 | 115 091 866 | 222 672 778 | 23 817 087 | 4 204 703 |  | 365 786 434 |  |
+| Totaux des AE prévues en LFI |  |  | 380 773 534 | 380 028 147 | 75 686 719 | 4 015 000 | 740 000 | 841 243 400 | 842 701 400 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 562 074 |  |  |  | \+2 562 074 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -8 500 000 | \+22 385 232 |  |  |  | \+13 885 232 |  |
+| Totaux des AE ouvertes |  |  | 372 273 534 | 485 417 172 |  |  |  | 857 690 706 |  |
+| Totaux des AE consommées |  |  | 358 955 660 | 372 573 279 | 29 443 331 | 4 204 703 | 386 300 | 765 563 273 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p076-t523 pages=76 -->
+<!-- tableau id=p076-t523 pages=76 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Etat-major, médiation et politiques transversales | 163 138 489 | 136 079 679 | 5 098 579 |  | 740 000 | 305 056 747 | 305 056 747 |
-| + |  | 152 366 316 | 125 042 723 | 5 969 093 |  | 621 850 | 283 999 982 |  |
-| 02 | Expertise, audit, évaluation et contrôle | 69 029 543 |  |  |  |  | 69 029 543 | 69 029 543 |
-| + |  | 65 260 898 |  |  |  |  | 65 260 898 |  |
-| 03 | Promotion de l’action du ministère | 13 151 185 | 10 344 126 |  |  |  | 23 495 311 | 23 643 311 |
-| + |  | 12 718 381 | 12 146 078 | 249 109 |  |  | 25 113 568 |  |
-| 04 | Contribution au respect du droit et à la sécurité juridique | 15 815 106 | 6 275 767 |  |  |  | 22 090 873 | 22 090 873 |
-| + |  | 13 518 199 | 5 399 896 |  |  |  | 18 918 095 |  |
-| 05 | Prestations d’appui et support | 119 639 211 | 214 520 050 | 14 699 548 | 4 015 000 |  | 352 873 809 | 354 183 809 |
-| + |  | 115 091 866 | 205 191 503 | 17 041 726 | 4 211 477 |  | 341 536 572 |  |
-| Totaux des CP prévus en LFI |  | 380 773 534 | 367 219 622 | 19 798 127 | 4 015 000 | 740 000 | 772 546 283 | 774 004 283 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+2 562 074 |  |  |  | \+2 562 074 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -8 500 000 | -5 298 905 |  |  |  | -13 798 905 |  |
-| Totaux des CP ouverts |  | 372 273 534 | 389 035 918 |  |  |  | 761 309 452 |  |
-| Totaux des CP consommés |  | 358 955 660 | 347 780 200 | 23 259 928 | 4 211 477 | 621 850 | 734 829 115 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Etat-major, médiation et politiques transversales | Prévision LFI 2007 | 163 138 489 | 136 079 679 | 5 098 579 |  | 740 000 | 305 056 747 | 305 056 747 |
+| + |  | Consommation 2007 | 152 366 316 | 125 042 723 | 5 969 093 |  | 621 850 | 283 999 982 |  |
+| 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2007 | 69 029 543 |  |  |  |  | 69 029 543 | 69 029 543 |
+| + |  | Consommation 2007 | 65 260 898 |  |  |  |  | 65 260 898 |  |
+| 03 | Promotion de l’action du ministère | Prévision LFI 2007 | 13 151 185 | 10 344 126 |  |  |  | 23 495 311 | 23 643 311 |
+| + |  | Consommation 2007 | 12 718 381 | 12 146 078 | 249 109 |  |  | 25 113 568 |  |
+| 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2007 | 15 815 106 | 6 275 767 |  |  |  | 22 090 873 | 22 090 873 |
+| + |  | Consommation 2007 | 13 518 199 | 5 399 896 |  |  |  | 18 918 095 |  |
+| 05 | Prestations d’appui et support | Prévision LFI 2007 | 119 639 211 | 214 520 050 | 14 699 548 | 4 015 000 |  | 352 873 809 | 354 183 809 |
+| + |  | Consommation 2007 | 115 091 866 | 205 191 503 | 17 041 726 | 4 211 477 |  | 341 536 572 |  |
+| Totaux des CP prévus en LFI |  |  | 380 773 534 | 367 219 622 | 19 798 127 | 4 015 000 | 740 000 | 772 546 283 | 774 004 283 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 562 074 |  |  |  | \+2 562 074 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -8 500 000 | -5 298 905 |  |  |  | -13 798 905 |  |
+| Totaux des CP ouverts |  |  | 372 273 534 | 389 035 918 |  |  |  | 761 309 452 |  |
+| Totaux des CP consommés |  |  | 358 955 660 | 347 780 200 | 23 259 928 | 4 211 477 | 621 850 | 734 829 115 |  |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2752,48 +2752,44 @@ Le programme « conduite et pilotage des politiques économique et financière �
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p077-t255 pages=77 -->
+<!-- tableau id=p077-t255 pages=77 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |  |
-| 01 | Etat-major, médiation et politiques transversales | 161 978 097 | 144 795 064 | 5 954 325 |  |  | 312 727 486 | 312 727 486 |
-| + |  | 158 232 709 | 135 645 597 | 4 575 922 | 1 092 439 | 451 935 |  | 299 998 602 |
-| 02 | Expertise, audit, évaluation et contrôle | 55 609 565 |  |  |  |  | 55 609 565 | 55 609 565 |
-| + |  | 55 645 414 |  |  |  |  |  | 55 645 414 |
-| 03 | Promotion de l’action du ministère | 10 005 781 | 14 607 420 |  |  |  | 24 613 201 | 29 773 201 |
-| + |  | 12 228 825 | 14 991 025 |  |  |  |  | 27 219 850 |
-| 04 | Contribution au respect du droit et à la sécurité juridique | 14 859 840 | 6 346 101 |  |  |  | 21 205 941 | 21 205 941 |
-| + |  | 13 715 598 | 5 102 109 |  |  |  |  | 18 817 707 |
-| 05 | Prestations d’appui et support | 116 079 616 | 173 843 552 | 14 318 021 |  |  | 304 241 189 | 305 051 189 |
-| + |  | 111 565 094 | 186 934 423 | 21 494 284 | 4 416 516 |  |  | 324 410 317 |
-| Totaux des AE prévues en LFI |  | 358 532 899 | 339 592 137 | 20 272 346 |  |  | 718 397 382 | 724 367 382 |
-| Totaux des AE consommées |  | 351 387 640 | 342 673 154 | 26 070 206 | 5 508 955 | 451 935 |  | 726 091 890 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Etat-major, médiation et politiques transversales | Prévision LFI 2006 | 161 978 097 | 144 795 064 | 5 954 325 |  |  | 312 727 486 | 312 727 486 |
+| + |  | Consommation 2006 | 158 232 709 | 135 645 597 | 4 575 922 | 1 092 439 | 451 935 |  | 299 998 602 |
+| 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2006 | 55 609 565 |  |  |  |  | 55 609 565 | 55 609 565 |
+| + |  | Consommation 2006 | 55 645 414 |  |  |  |  |  | 55 645 414 |
+| 03 | Promotion de l’action du ministère | Prévision LFI 2006 | 10 005 781 | 14 607 420 |  |  |  | 24 613 201 | 29 773 201 |
+| + |  | Consommation 2006 | 12 228 825 | 14 991 025 |  |  |  |  | 27 219 850 |
+| 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2006 | 14 859 840 | 6 346 101 |  |  |  | 21 205 941 | 21 205 941 |
+| + |  | Consommation 2006 | 13 715 598 | 5 102 109 |  |  |  |  | 18 817 707 |
+| 05 | Prestations d’appui et support | Prévision LFI 2006 | 116 079 616 | 173 843 552 | 14 318 021 |  |  | 304 241 189 | 305 051 189 |
+| + |  | Consommation 2006 | 111 565 094 | 186 934 423 | 21 494 284 | 4 416 516 |  |  | 324 410 317 |
+| Totaux des AE prévues en LFI |  |  | 358 532 899 | 339 592 137 | 20 272 346 |  |  | 718 397 382 | 724 367 382 |
+| Totaux des AE consommées |  |  | 351 387 640 | 342 673 154 | 26 070 206 | 5 508 955 | 451 935 |  | 726 091 890 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p077-t488 pages=77 -->
+<!-- tableau id=p077-t488 pages=77 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |  |
-| 01 | Etat-major, médiation et politiques transversales | 161 978 097 | 144 795 064 | 8 534 325 |  |  | 315 307 486 | 315 307 486 |
-| + |  | 158 232 709 | 129 968 461 | 4 858 665 | 1 092 439 | 623 290 |  | 294 775 564 |
-| 02 | Expertise, audit, évaluation et contrôle | 55 609 565 |  |  |  |  | 55 609 565 | 55 609 565 |
-| + |  | 55 645 414 |  |  |  |  |  | 55 645 414 |
-| 03 | Promotion de l’action du ministère | 10 005 781 | 13 587 420 |  |  |  | 23 593 201 | 28 753 201 |
-| + |  | 12 228 825 | 13 381 948 |  |  |  |  | 25 610 773 |
-| 04 | Contribution au respect du droit et à la sécurité juridique | 14 859 840 | 6 346 101 |  |  |  | 21 205 941 | 21 205 941 |
-| + |  | 13 715 598 | 5 097 524 |  |  |  |  | 18 813 122 |
-| 05 | Prestations d’appui et support | 116 079 616 | 163 474 225 | 18 232 421 |  |  | 297 786 262 | 298 596 262 |
-| + |  | 111 565 094 | 157 652 666 | 18 749 783 | 4 399 742 |  |  | 292 367 285 |
-| Totaux des CP prévus en LFI |  | 358 532 899 | 328 202 810 | 26 766 746 |  |  | 713 502 455 | 719 472 455 |
-| Totaux des CP consommés |  | 351 387 640 | 306 100 599 | 23 608 448 | 5 492 181 | 623 290 |  | 687 212 158 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Etat-major, médiation et politiques transversales | Prévision LFI 2006 | 161 978 097 | 144 795 064 | 8 534 325 |  |  | 315 307 486 | 315 307 486 |
+| + |  | Consommation 2006 | 158 232 709 | 129 968 461 | 4 858 665 | 1 092 439 | 623 290 |  | 294 775 564 |
+| 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2006 | 55 609 565 |  |  |  |  | 55 609 565 | 55 609 565 |
+| + |  | Consommation 2006 | 55 645 414 |  |  |  |  |  | 55 645 414 |
+| 03 | Promotion de l’action du ministère | Prévision LFI 2006 | 10 005 781 | 13 587 420 |  |  |  | 23 593 201 | 28 753 201 |
+| + |  | Consommation 2006 | 12 228 825 | 13 381 948 |  |  |  |  | 25 610 773 |
+| 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2006 | 14 859 840 | 6 346 101 |  |  |  | 21 205 941 | 21 205 941 |
+| + |  | Consommation 2006 | 13 715 598 | 5 097 524 |  |  |  |  | 18 813 122 |
+| 05 | Prestations d’appui et support | Prévision LFI 2006 | 116 079 616 | 163 474 225 | 18 232 421 |  |  | 297 786 262 | 298 596 262 |
+| + |  | Consommation 2006 | 111 565 094 | 157 652 666 | 18 749 783 | 4 399 742 |  |  | 292 367 285 |
+| Totaux des CP prévus en LFI |  |  | 358 532 899 | 328 202 810 | 26 766 746 |  |  | 713 502 455 | 719 472 455 |
+| Totaux des CP consommés |  |  | 351 387 640 | 306 100 599 | 23 608 448 | 5 492 181 | 623 290 |  | 687 212 158 |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -3324,26 +3320,26 @@ Enfin, au titre de l’objectif « maîtriser le coût des fonctions support »,
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p095-t221 pages=95 -->
+<!-- tableau id=p095-t221 pages=95 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Etat-major, médiation et politiques transversales | 163 138 489 | 141 092 959 | 304 231 448 | 163 138 489 | 141 918 258 | 305 056 747 |
-| + |  | 152 366 316 | 137 325 409 | 289 691 725 | 152 366 316 | 131 633 666 | 283 999 982 |
-| 02 | Expertise, audit, évaluation et contrôle | 69 029 543 | 0 | 69 029 543 | 69 029 543 | 0 | 69 029 543 |
-| + |  | 65 260 898 | 0 | 65 260 898 | 65 260 898 | 0 | 65 260 898 |
-| 03 | Promotion de l’action du ministère | 13 151 185 | 13 283 442 | 26 582 627 | 13 151 185 | 10 344 126 | 23 643 311 |
-| + |  | 12 718 381 | 13 136 265 | 25 854 646 | 12 718 381 | 12 395 187 | 25 113 568 |
-| 04 | Contribution au respect du droit et à la sécurité juridique | 15 815 106 | 6 289 546 | 22 104 652 | 15 815 106 | 6 275 767 | 22 090 873 |
-| + |  | 13 518 199 | 5 451 371 | 18 969 570 | 13 518 199 | 5 399 896 | 18 918 095 |
-| 05 | Prestations d’appui et support | 119 639 211 | 299 803 919 | 420 753 130 | 119 639 211 | 233 234 598 | 354 183 809 |
-| + |  | 115 091 866 | 250 694 568 | 365 786 434 | 115 091 866 | 226 444 706 | 341 536 572 |
-| Totaux des crédits prévus en LFI |  | 380 773 534 | 460 469 866 | 842 701 400 | 380 773 534 | 391 772 749 | 774 004 283 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -8 500 000 | \+24 947 306 | \+16 447 306 | -8 500 000 | -2 736 831 | -11 236 831 |
-| Totaux des crédits ouverts |  | 372 273 534 | 485 417 172 | 857 690 706 | 372 273 534 | 389 035 918 | 761 309 452 |
-| Totaux des crédits consommés |  | 358 955 660 | 406 607 613 | 765 563 273 | 358 955 660 | 375 873 455 | 734 829 115 |
-| Crédits consommés - crédits ouverts |  | -13 317 874 | -78 809 559 | -92 127 433 | -13 317 874 | -13 162 463 | -26 480 337 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Etat-major, médiation et politiques transversales | Prévision LFI | 163 138 489 | 141 092 959 | 304 231 448 | 163 138 489 | 141 918 258 | 305 056 747 |
+| + |  | Consommation | 152 366 316 | 137 325 409 | 289 691 725 | 152 366 316 | 131 633 666 | 283 999 982 |
+| 02 | Expertise, audit, évaluation et contrôle | Prévision LFI | 69 029 543 | 0 | 69 029 543 | 69 029 543 | 0 | 69 029 543 |
+| + |  | Consommation | 65 260 898 | 0 | 65 260 898 | 65 260 898 | 0 | 65 260 898 |
+| 03 | Promotion de l’action du ministère | Prévision LFI | 13 151 185 | 13 283 442 | 26 582 627 | 13 151 185 | 10 344 126 | 23 643 311 |
+| + |  | Consommation | 12 718 381 | 13 136 265 | 25 854 646 | 12 718 381 | 12 395 187 | 25 113 568 |
+| 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI | 15 815 106 | 6 289 546 | 22 104 652 | 15 815 106 | 6 275 767 | 22 090 873 |
+| + |  | Consommation | 13 518 199 | 5 451 371 | 18 969 570 | 13 518 199 | 5 399 896 | 18 918 095 |
+| 05 | Prestations d’appui et support | Prévision LFI | 119 639 211 | 299 803 919 | 420 753 130 | 119 639 211 | 233 234 598 | 354 183 809 |
+| + |  | Consommation | 115 091 866 | 250 694 568 | 365 786 434 | 115 091 866 | 226 444 706 | 341 536 572 |
+| Totaux des crédits prévus en LFI |  |  | 380 773 534 | 460 469 866 | 842 701 400 | 380 773 534 | 391 772 749 | 774 004 283 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -8 500 000 | \+24 947 306 | \+16 447 306 | -8 500 000 | -2 736 831 | -11 236 831 |
+| Totaux des crédits ouverts |  |  | 372 273 534 | 485 417 172 | 857 690 706 | 372 273 534 | 389 035 918 | 761 309 452 |
+| Totaux des crédits consommés |  |  | 358 955 660 | 406 607 613 | 765 563 273 | 358 955 660 | 375 873 455 | 734 829 115 |
+| Crédits consommés - crédits ouverts |  |  | -13 317 874 | -78 809 559 | -92 127 433 | -13 317 874 | -13 162 463 | -26 480 337 |
 <!-- /tableau -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 9 329 829

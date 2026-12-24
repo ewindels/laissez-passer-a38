@@ -307,47 +307,47 @@ Sous-indicateur 2.1.4 - Taux de maintien dans l’emploi des travailleurs béné
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p016-t193 pages=16 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 14 783 943 490 |  |  | 14 785 155 974 |  |  |
-| + | 14 782 780 574 | -0,01 % |  | 14 783 380 574 | -0,01 % |  |
-| 11 – Prime d'activité et autres dispositifs | 12 958 438 964 |  |  | 12 958 438 964 |  |  |
-| + | 12 972 591 939 | \+0,11 % |  | 12 972 591 939 | \+0,11 % |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 24 895 194 |  |  | 26 107 678 |  |  |
-| + | 24 950 635 | \+0,22 % |  | 25 550 635 | -2,13 % |  |
-| 14 – Aide alimentaire | 159 037 627 |  |  | 159 037 627 |  |  |
-| + | 183 397 408 | \+15,32 % |  | 183 397 408 | \+15,32 % |  |
-| 15 – Qualification en travail social | 7 525 481 |  |  | 7 525 481 |  |  |
-| + | 6 828 913 | -9,26 % |  | 6 828 913 | -9,26 % |  |
-| 16 – Protection juridique des majeurs | 909 388 246 |  |  | 909 388 246 |  |  |
-| + | 891 747 337 | -1,94 % |  | 891 747 337 | -1,94 % |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 420 802 297 |  |  | 420 802 297 |  |  |
-| + | 414 622 119 | -1,47 % |  | 414 622 119 | -1,47 % |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 1 505 498 |  |  | 1 505 498 |  |  |
-| + | 2 371 769 | \+57,54 % |  | 2 371 769 | \+57,54 % |  |
-| 21 – Allocations et dépenses d'aide sociale | 37 015 219 |  |  | 37 015 219 |  |  |
-| + | 37 978 095 | \+2,60 % |  | 37 978 095 | \+2,60 % |  |
-| 23 – Pacte des Solidarités | 265 334 964 |  |  | 265 334 964 |  |  |
-| + | 248 292 359 | -6,42 % |  | 248 292 359 | -6,42 % |  |
-| 157 – Handicap et dépendance | 16 395 169 900 |  |  | 16 397 720 590 |  |  |
-| + | 17 297 262 506 | \+5,50 % |  | 17 296 002 573 | \+5,48 % |  |
-| 12 – Allocations et aides en faveur des personnes handicapées | 16 371 120 046 |  |  | 16 371 120 046 |  |  |
-| + | 17 270 520 836 | \+5,49 % |  | 17 270 520 836 | \+5,49 % |  |
-| 13 – Pilotage du programme et animation des politiques inclusives | 24 049 854 |  |  | 26 600 544 |  |  |
-| + | 26 741 670 | \+11,19 % |  | 25 481 737 | -4,21 % |  |
-| 137 – Égalité entre les femmes et les hommes | 98 647 590 |  |  | 98 647 590 |  |  |
-| + | 106 279 485 | \+7,74 % |  | 106 279 485 | \+7,74 % |  |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 784 357 |  |  | 784 357 |  |  |
-| + | 784 357 |  |  | 784 357 |  |  |
-| 24 – Accès aux droits et égalité professionnelle | 23 650 773 |  |  | 23 650 773 |  |  |
-| + | 24 699 731 | \+4,44 % |  | 24 699 731 | \+4,44 % |  |
-| 25 – Prévention et lutte contre les violences et la prostitution | 47 841 005 |  |  | 47 841 005 |  |  |
-| + | 47 528 047 | -0,65 % |  | 47 528 047 | -0,65 % |  |
-| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | 26 371 455 |  |  | 26 371 455 |  |  |
-| + | 33 267 350 | \+26,15 % |  | 33 267 350 | \+26,15 % |  |
-| Totaux | 31 277 760 980 |  |  | 31 281 524 154 |  |  |
-| + | 32 186 322 565 | \+2,90 % |  | 32 185 662 632 | \+2,89 % |  |
+<!-- tableau id=p016-t193 pages=16 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | LFI 2026 | 14 783 943 490 |  |  | 14 785 155 974 |  |  |
+| + | PLF 2027 | 14 782 780 574 | -0,01 % |  | 14 783 380 574 | -0,01 % |  |
+| 11 – Prime d'activité et autres dispositifs | LFI 2026 | 12 958 438 964 |  |  | 12 958 438 964 |  |  |
+| + | PLF 2027 | 12 972 591 939 | \+0,11 % |  | 12 972 591 939 | \+0,11 % |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | LFI 2026 | 24 895 194 |  |  | 26 107 678 |  |  |
+| + | PLF 2027 | 24 950 635 | \+0,22 % |  | 25 550 635 | -2,13 % |  |
+| 14 – Aide alimentaire | LFI 2026 | 159 037 627 |  |  | 159 037 627 |  |  |
+| + | PLF 2027 | 183 397 408 | \+15,32 % |  | 183 397 408 | \+15,32 % |  |
+| 15 – Qualification en travail social | LFI 2026 | 7 525 481 |  |  | 7 525 481 |  |  |
+| + | PLF 2027 | 6 828 913 | -9,26 % |  | 6 828 913 | -9,26 % |  |
+| 16 – Protection juridique des majeurs | LFI 2026 | 909 388 246 |  |  | 909 388 246 |  |  |
+| + | PLF 2027 | 891 747 337 | -1,94 % |  | 891 747 337 | -1,94 % |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | LFI 2026 | 420 802 297 |  |  | 420 802 297 |  |  |
+| + | PLF 2027 | 414 622 119 | -1,47 % |  | 414 622 119 | -1,47 % |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2026 | 1 505 498 |  |  | 1 505 498 |  |  |
+| + | PLF 2027 | 2 371 769 | \+57,54 % |  | 2 371 769 | \+57,54 % |  |
+| 21 – Allocations et dépenses d'aide sociale | LFI 2026 | 37 015 219 |  |  | 37 015 219 |  |  |
+| + | PLF 2027 | 37 978 095 | \+2,60 % |  | 37 978 095 | \+2,60 % |  |
+| 23 – Pacte des Solidarités | LFI 2026 | 265 334 964 |  |  | 265 334 964 |  |  |
+| + | PLF 2027 | 248 292 359 | -6,42 % |  | 248 292 359 | -6,42 % |  |
+| 157 – Handicap et dépendance | LFI 2026 | 16 395 169 900 |  |  | 16 397 720 590 |  |  |
+| + | PLF 2027 | 17 297 262 506 | \+5,50 % |  | 17 296 002 573 | \+5,48 % |  |
+| 12 – Allocations et aides en faveur des personnes handicapées | LFI 2026 | 16 371 120 046 |  |  | 16 371 120 046 |  |  |
+| + | PLF 2027 | 17 270 520 836 | \+5,49 % |  | 17 270 520 836 | \+5,49 % |  |
+| 13 – Pilotage du programme et animation des politiques inclusives | LFI 2026 | 24 049 854 |  |  | 26 600 544 |  |  |
+| + | PLF 2027 | 26 741 670 | \+11,19 % |  | 25 481 737 | -4,21 % |  |
+| 137 – Égalité entre les femmes et les hommes | LFI 2026 | 98 647 590 |  |  | 98 647 590 |  |  |
+| + | PLF 2027 | 106 279 485 | \+7,74 % |  | 106 279 485 | \+7,74 % |  |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | LFI 2026 | 784 357 |  |  | 784 357 |  |  |
+| + | PLF 2027 | 784 357 |  |  | 784 357 |  |  |
+| 24 – Accès aux droits et égalité professionnelle | LFI 2026 | 23 650 773 |  |  | 23 650 773 |  |  |
+| + | PLF 2027 | 24 699 731 | \+4,44 % |  | 24 699 731 | \+4,44 % |  |
+| 25 – Prévention et lutte contre les violences et la prostitution | LFI 2026 | 47 841 005 |  |  | 47 841 005 |  |  |
+| + | PLF 2027 | 47 528 047 | -0,65 % |  | 47 528 047 | -0,65 % |  |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | LFI 2026 | 26 371 455 |  |  | 26 371 455 |  |  |
+| + | PLF 2027 | 33 267 350 | \+26,15 % |  | 33 267 350 | \+26,15 % |  |
+| Totaux | LFI 2026 | 31 277 760 980 |  |  | 31 281 524 154 |  |  |
+| + | PLF 2027 | 32 186 322 565 | \+2,90 % |  | 32 185 662 632 | \+2,89 % |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -355,57 +355,53 @@ Sous-indicateur 2.1.4 - Taux de maintien dans l’emploi des travailleurs béné
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p017-t169 pages=17 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 304 – Inclusion sociale et protection des personnes | 14 783 943 490 |  |  | 14 785 155 974 |  |  |
-| + | 14 782 780 574 | -0,01 % |  | 14 783 380 574 | -0,01 % |  |
-| + | 14 872 626 603 | \+0,61 % |  | 14 872 626 603 | \+0,60 % |  |
-| + | 14 833 531 916 | -0,26 % |  | 14 833 531 916 | -0,26 % |  |
-| › Titre 2 – Dépenses de personnel | 3 400 000 |  |  | 3 400 000 |  |  |
-| + | 2 651 704 | -22,01 % |  | 2 651 704 | -22,01 % |  |
-| + | 2 651 704 |  |  | 2 651 704 |  |  |
-| + | 2 651 704 |  |  | 2 651 704 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 32 811 009 |  |  | 33 889 614 |  |  |
-| + | 41 970 657 | \+27,92 % |  | 42 436 778 | \+25,22 % |  |
-| + | 30 920 711 | -26,33 % |  | 30 786 832 | -27,45 % |  |
-| + | 42 383 292 | \+37,07 % |  | 42 249 413 | \+37,23 % |  |
-| › Titre 6 – Dépenses d’intervention | 14 747 732 481 |  |  | 14 747 866 360 |  |  |
-| + | 14 738 158 213 | -0,06 % |  | 14 738 292 092 | -0,06 % |  |
-| + | 14 839 054 188 | \+0,68 % |  | 14 839 188 067 | \+0,68 % |  |
-| + | 14 788 496 920 | -0,34 % |  | 14 788 630 799 | -0,34 % |  |
-| 157 – Handicap et dépendance | 16 395 169 900 |  |  | 16 397 720 590 |  |  |
-| + | 17 297 262 506 | \+5,50 % |  | 17 296 002 573 | \+5,48 % |  |
-| + | 17 888 921 441 | \+3,42 % |  | 17 890 179 284 | \+3,44 % |  |
-| + | 18 562 849 301 | \+3,77 % |  | 18 561 589 368 | \+3,75 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 4 262 880 |  |  | 4 262 880 |  |  |
-| + | 3 566 628 | -16,33 % |  | 3 566 628 | -16,33 % |  |
-| + | 3 614 495 | \+1,34 % |  | 3 614 495 | \+1,34 % |  |
-| + | 3 664 037 | \+1,37 % |  | 3 664 037 | \+1,37 % |  |
-| › Titre 6 – Dépenses d’intervention | 16 390 907 020 |  |  | 16 393 457 710 |  |  |
-| + | 17 293 695 878 | \+5,51 % |  | 17 292 435 945 | \+5,48 % |  |
-| + | 17 885 306 946 | \+3,42 % |  | 17 886 564 789 | \+3,44 % |  |
-| + | 18 559 185 264 | \+3,77 % |  | 18 557 925 331 | \+3,75 % |  |
-| 137 – Égalité entre les femmes et les hommes | 98 647 590 |  |  | 98 647 590 |  |  |
-| + | 106 279 485 | \+7,74 % |  | 106 279 485 | \+7,74 % |  |
-| + | 108 180 675 | \+1,79 % |  | 108 180 675 | \+1,79 % |  |
-| + | 109 638 838 | \+1,35 % |  | 109 638 838 | \+1,35 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 1 323 353 |  |  | 1 323 353 |  |  |
-| + | 1 441 047 | \+8,89 % |  | 1 441 047 | \+8,89 % |  |
-| + | 1 473 105 | \+2,22 % |  | 1 473 105 | \+2,22 % |  |
-| + | 1 498 758 | \+1,74 % |  | 1 498 758 | \+1,74 % |  |
-| › Titre 6 – Dépenses d’intervention | 97 324 237 |  |  | 97 324 237 |  |  |
-| + | 104 838 438 | \+7,72 % |  | 104 838 438 | \+7,72 % |  |
-| + | 106 707 570 | \+1,78 % |  | 106 707 570 | \+1,78 % |  |
-| + | 108 140 080 | \+1,34 % |  | 108 140 080 | \+1,34 % |  |
-| Totaux | 31 277 760 980 |  |  | 31 281 524 154 |  |  |
-| + | 32 186 322 565 | \+2,90 % |  | 32 185 662 632 | \+2,89 % |  |
-| + | 32 869 728 719 | \+2,12 % |  | 32 870 986 562 | \+2,13 % |  |
-| + | 33 506 020 055 | \+1,94 % |  | 33 504 760 122 | \+1,93 % |  |
+<!-- tableau id=p017-t169 pages=17 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | LFI 2026 | 14 783 943 490 |  |  | 14 785 155 974 |  |  |
+| + | PLF 2027 | 14 782 780 574 | -0,01 % |  | 14 783 380 574 | -0,01 % |  |
+| + | Prévision indicative 2028 | 14 872 626 603 | \+0,61 % |  | 14 872 626 603 | \+0,60 % |  |
+| + | Prévision indicative 2029 | 14 833 531 916 | -0,26 % |  | 14 833 531 916 | -0,26 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2026 | 3 400 000 |  |  | 3 400 000 |  |  |
+| + | PLF 2027 | 2 651 704 | -22,01 % |  | 2 651 704 | -22,01 % |  |
+| + | Prévision indicative 2028 | 2 651 704 |  |  | 2 651 704 |  |  |
+| + | Prévision indicative 2029 | 2 651 704 |  |  | 2 651 704 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 32 811 009 |  |  | 33 889 614 |  |  |
+| + | PLF 2027 | 41 970 657 | \+27,92 % |  | 42 436 778 | \+25,22 % |  |
+| + | Prévision indicative 2028 | 30 920 711 | -26,33 % |  | 30 786 832 | -27,45 % |  |
+| + | Prévision indicative 2029 | 42 383 292 | \+37,07 % |  | 42 249 413 | \+37,23 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 14 747 732 481 |  |  | 14 747 866 360 |  |  |
+| + | PLF 2027 | 14 738 158 213 | -0,06 % |  | 14 738 292 092 | -0,06 % |  |
+| + | Prévision indicative 2028 | 14 839 054 188 | \+0,68 % |  | 14 839 188 067 | \+0,68 % |  |
+| + | Prévision indicative 2029 | 14 788 496 920 | -0,34 % |  | 14 788 630 799 | -0,34 % |  |
+| 157 – Handicap et dépendance | LFI 2026 | 16 395 169 900 |  |  | 16 397 720 590 |  |  |
+| + | PLF 2027 | 17 297 262 506 | \+5,50 % |  | 17 296 002 573 | \+5,48 % |  |
+| + | Prévision indicative 2028 | 17 888 921 441 | \+3,42 % |  | 17 890 179 284 | \+3,44 % |  |
+| + | Prévision indicative 2029 | 18 562 849 301 | \+3,77 % |  | 18 561 589 368 | \+3,75 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 4 262 880 |  |  | 4 262 880 |  |  |
+| + | PLF 2027 | 3 566 628 | -16,33 % |  | 3 566 628 | -16,33 % |  |
+| + | Prévision indicative 2028 | 3 614 495 | \+1,34 % |  | 3 614 495 | \+1,34 % |  |
+| + | Prévision indicative 2029 | 3 664 037 | \+1,37 % |  | 3 664 037 | \+1,37 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 16 390 907 020 |  |  | 16 393 457 710 |  |  |
+| + | PLF 2027 | 17 293 695 878 | \+5,51 % |  | 17 292 435 945 | \+5,48 % |  |
+| + | Prévision indicative 2028 | 17 885 306 946 | \+3,42 % |  | 17 886 564 789 | \+3,44 % |  |
+| + | Prévision indicative 2029 | 18 559 185 264 | \+3,77 % |  | 18 557 925 331 | \+3,75 % |  |
+| 137 – Égalité entre les femmes et les hommes | LFI 2026 | 98 647 590 |  |  | 98 647 590 |  |  |
+| + | PLF 2027 | 106 279 485 | \+7,74 % |  | 106 279 485 | \+7,74 % |  |
+| + | Prévision indicative 2028 | 108 180 675 | \+1,79 % |  | 108 180 675 | \+1,79 % |  |
+| + | Prévision indicative 2029 | 109 638 838 | \+1,35 % |  | 109 638 838 | \+1,35 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 1 323 353 |  |  | 1 323 353 |  |  |
+| + | PLF 2027 | 1 441 047 | \+8,89 % |  | 1 441 047 | \+8,89 % |  |
+| + | Prévision indicative 2028 | 1 473 105 | \+2,22 % |  | 1 473 105 | \+2,22 % |  |
+| + | Prévision indicative 2029 | 1 498 758 | \+1,74 % |  | 1 498 758 | \+1,74 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 97 324 237 |  |  | 97 324 237 |  |  |
+| + | PLF 2027 | 104 838 438 | \+7,72 % |  | 104 838 438 | \+7,72 % |  |
+| + | Prévision indicative 2028 | 106 707 570 | \+1,78 % |  | 106 707 570 | \+1,78 % |  |
+| + | Prévision indicative 2029 | 108 140 080 | \+1,34 % |  | 108 140 080 | \+1,34 % |  |
+| Totaux | LFI 2026 | 31 277 760 980 |  |  | 31 281 524 154 |  |  |
+| + | PLF 2027 | 32 186 322 565 | \+2,90 % |  | 32 185 662 632 | \+2,89 % |  |
+| + | Prévision indicative 2028 | 32 869 728 719 | \+2,12 % |  | 32 870 986 562 | \+2,13 % |  |
+| + | Prévision indicative 2029 | 33 506 020 055 | \+1,94 % |  | 33 504 760 122 | \+1,93 % |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -797,31 +793,31 @@ Les données exécutées des 2 indicateurs pour 2025 sont de 9,75 et de 13,5, so
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t267 pages=31 -->
+<!-- tableau id=p031-t267 pages=31 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs | 0 | 0 | 12 958 438 964 | 12 958 438 964 | 0 |
-| + | 0 | 0 | 12 972 591 939 | 12 972 591 939 | 0 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 0 | 3 901 978 | 20 993 216 | 24 895 194 | 0 |
-| + | 0 | 3 949 755 | 21 000 880 | 24 950 635 | 0 |
-| 14 – Aide alimentaire | 0 | 14 567 306 | 144 470 321 | 159 037 627 | 0 |
-| + | 0 | 28 337 245 | 155 060 163 | 183 397 408 | 0 |
-| 15 – Qualification en travail social | 3 400 000 | 2 730 558 | 1 394 923 | 7 525 481 | 0 |
-| + | 2 651 704 | 2 785 026 | 1 392 183 | 6 828 913 | 0 |
-| 16 – Protection juridique des majeurs | 0 | 0 | 909 388 246 | 909 388 246 | 0 |
-| + | 0 | 0 | 891 747 337 | 891 747 337 | 0 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 0 | 10 111 167 | 410 691 130 | 420 802 297 | 0 |
-| + | 0 | 5 401 577 | 409 220 542 | 414 622 119 | 0 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 0 | 0 | 1 505 498 | 1 505 498 | 0 |
-| + | 0 | 0 | 2 371 769 | 2 371 769 | 0 |
-| 21 – Allocations et dépenses d'aide sociale | 0 | 0 | 37 015 219 | 37 015 219 | 0 |
-| + | 0 | 0 | 37 978 095 | 37 978 095 | 0 |
-| 23 – Pacte des Solidarités | 0 | 1 500 000 | 263 834 964 | 265 334 964 | 0 |
-| + | 0 | 1 497 054 | 246 795 305 | 248 292 359 | 0 |
-| Totaux | 3 400 000 | 32 811 009 | 14 747 732 481 | 14 783 943 490 | 0 |
-| + | 2 651 704 | 41 970 657 | 14 738 158 213 | 14 782 780 574 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | LFI 2026 | 0 | 0 | 12 958 438 964 | 12 958 438 964 | 0 |
+| + | PLF 2027 | 0 | 0 | 12 972 591 939 | 12 972 591 939 | 0 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | LFI 2026 | 0 | 3 901 978 | 20 993 216 | 24 895 194 | 0 |
+| + | PLF 2027 | 0 | 3 949 755 | 21 000 880 | 24 950 635 | 0 |
+| 14 – Aide alimentaire | LFI 2026 | 0 | 14 567 306 | 144 470 321 | 159 037 627 | 0 |
+| + | PLF 2027 | 0 | 28 337 245 | 155 060 163 | 183 397 408 | 0 |
+| 15 – Qualification en travail social | LFI 2026 | 3 400 000 | 2 730 558 | 1 394 923 | 7 525 481 | 0 |
+| + | PLF 2027 | 2 651 704 | 2 785 026 | 1 392 183 | 6 828 913 | 0 |
+| 16 – Protection juridique des majeurs | LFI 2026 | 0 | 0 | 909 388 246 | 909 388 246 | 0 |
+| + | PLF 2027 | 0 | 0 | 891 747 337 | 891 747 337 | 0 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | LFI 2026 | 0 | 10 111 167 | 410 691 130 | 420 802 297 | 0 |
+| + | PLF 2027 | 0 | 5 401 577 | 409 220 542 | 414 622 119 | 0 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2026 | 0 | 0 | 1 505 498 | 1 505 498 | 0 |
+| + | PLF 2027 | 0 | 0 | 2 371 769 | 2 371 769 | 0 |
+| 21 – Allocations et dépenses d'aide sociale | LFI 2026 | 0 | 0 | 37 015 219 | 37 015 219 | 0 |
+| + | PLF 2027 | 0 | 0 | 37 978 095 | 37 978 095 | 0 |
+| 23 – Pacte des Solidarités | LFI 2026 | 0 | 1 500 000 | 263 834 964 | 265 334 964 | 0 |
+| + | PLF 2027 | 0 | 1 497 054 | 246 795 305 | 248 292 359 | 0 |
+| Totaux | LFI 2026 | 3 400 000 | 32 811 009 | 14 747 732 481 | 14 783 943 490 | 0 |
+| + | PLF 2027 | 2 651 704 | 41 970 657 | 14 738 158 213 | 14 782 780 574 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -829,31 +825,31 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p032-t136 pages=32 -->
+<!-- tableau id=p032-t136 pages=32 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs | 0 | 0 | 12 958 438 964 | 12 958 438 964 | 0 |
-| + | 0 | 0 | 12 972 591 939 | 12 972 591 939 | 0 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 0 | 4 980 583 | 21 127 095 | 26 107 678 | 0 |
-| + | 0 | 4 415 876 | 21 134 759 | 25 550 635 | 0 |
-| 14 – Aide alimentaire | 0 | 14 567 306 | 144 470 321 | 159 037 627 | 0 |
-| + | 0 | 28 337 245 | 155 060 163 | 183 397 408 | 0 |
-| 15 – Qualification en travail social | 3 400 000 | 2 730 558 | 1 394 923 | 7 525 481 | 0 |
-| + | 2 651 704 | 2 785 026 | 1 392 183 | 6 828 913 | 0 |
-| 16 – Protection juridique des majeurs | 0 | 0 | 909 388 246 | 909 388 246 | 0 |
-| + | 0 | 0 | 891 747 337 | 891 747 337 | 0 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 0 | 10 111 167 | 410 691 130 | 420 802 297 | 0 |
-| + | 0 | 5 401 577 | 409 220 542 | 414 622 119 | 0 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 0 | 0 | 1 505 498 | 1 505 498 | 0 |
-| + | 0 | 0 | 2 371 769 | 2 371 769 | 0 |
-| 21 – Allocations et dépenses d'aide sociale | 0 | 0 | 37 015 219 | 37 015 219 | 0 |
-| + | 0 | 0 | 37 978 095 | 37 978 095 | 0 |
-| 23 – Pacte des Solidarités | 0 | 1 500 000 | 263 834 964 | 265 334 964 | 0 |
-| + | 0 | 1 497 054 | 246 795 305 | 248 292 359 | 0 |
-| Totaux | 3 400 000 | 33 889 614 | 14 747 866 360 | 14 785 155 974 | 0 |
-| + | 2 651 704 | 42 436 778 | 14 738 292 092 | 14 783 380 574 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | LFI 2026 | 0 | 0 | 12 958 438 964 | 12 958 438 964 | 0 |
+| + | PLF 2027 | 0 | 0 | 12 972 591 939 | 12 972 591 939 | 0 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | LFI 2026 | 0 | 4 980 583 | 21 127 095 | 26 107 678 | 0 |
+| + | PLF 2027 | 0 | 4 415 876 | 21 134 759 | 25 550 635 | 0 |
+| 14 – Aide alimentaire | LFI 2026 | 0 | 14 567 306 | 144 470 321 | 159 037 627 | 0 |
+| + | PLF 2027 | 0 | 28 337 245 | 155 060 163 | 183 397 408 | 0 |
+| 15 – Qualification en travail social | LFI 2026 | 3 400 000 | 2 730 558 | 1 394 923 | 7 525 481 | 0 |
+| + | PLF 2027 | 2 651 704 | 2 785 026 | 1 392 183 | 6 828 913 | 0 |
+| 16 – Protection juridique des majeurs | LFI 2026 | 0 | 0 | 909 388 246 | 909 388 246 | 0 |
+| + | PLF 2027 | 0 | 0 | 891 747 337 | 891 747 337 | 0 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | LFI 2026 | 0 | 10 111 167 | 410 691 130 | 420 802 297 | 0 |
+| + | PLF 2027 | 0 | 5 401 577 | 409 220 542 | 414 622 119 | 0 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2026 | 0 | 0 | 1 505 498 | 1 505 498 | 0 |
+| + | PLF 2027 | 0 | 0 | 2 371 769 | 2 371 769 | 0 |
+| 21 – Allocations et dépenses d'aide sociale | LFI 2026 | 0 | 0 | 37 015 219 | 37 015 219 | 0 |
+| + | PLF 2027 | 0 | 0 | 37 978 095 | 37 978 095 | 0 |
+| 23 – Pacte des Solidarités | LFI 2026 | 0 | 1 500 000 | 263 834 964 | 265 334 964 | 0 |
+| + | PLF 2027 | 0 | 1 497 054 | 246 795 305 | 248 292 359 | 0 |
+| Totaux | LFI 2026 | 3 400 000 | 33 889 614 | 14 747 866 360 | 14 785 155 974 | 0 |
+| + | PLF 2027 | 2 651 704 | 42 436 778 | 14 738 292 092 | 14 783 380 574 | 0 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -861,31 +857,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p033-t236 pages=33 -->
+<!-- tableau id=p033-t236 pages=33 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 3 400 000 |  | 3 400 000 |  |
-| + | 2 651 704 |  | 2 651 704 |  |
-| + | 2 651 704 |  | 2 651 704 |  |
-| + | 2 651 704 |  | 2 651 704 |  |
-| 3 - Dépenses de fonctionnement | 32 811 009 |  | 33 889 614 |  |
-| + | 41 970 657 |  | 42 436 778 |  |
-| + | 30 920 711 |  | 30 786 832 |  |
-| + | 42 383 292 |  | 42 249 413 |  |
-| 6 - Dépenses d’intervention | 14 747 732 481 |  | 14 747 866 360 |  |
-| + | 14 738 158 213 |  | 14 738 292 092 |  |
-| + | 14 839 054 188 |  | 14 839 188 067 |  |
-| + | 14 788 496 920 |  | 14 788 630 799 |  |
-| Totaux | 14 783 943 490 |  | 14 785 155 974 |  |
-| + | 14 782 780 574 |  | 14 783 380 574 |  |
-| + | 14 872 626 603 |  | 14 872 626 603 |  |
-| + | 14 833 531 916 |  | 14 833 531 916 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 3 400 000 |  | 3 400 000 |  |
+| + | PLF 2027 | 2 651 704 |  | 2 651 704 |  |
+| + | Prévision indicative 2028 | 2 651 704 |  | 2 651 704 |  |
+| + | Prévision indicative 2029 | 2 651 704 |  | 2 651 704 |  |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 32 811 009 |  | 33 889 614 |  |
+| + | PLF 2027 | 41 970 657 |  | 42 436 778 |  |
+| + | Prévision indicative 2028 | 30 920 711 |  | 30 786 832 |  |
+| + | Prévision indicative 2029 | 42 383 292 |  | 42 249 413 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 14 747 732 481 |  | 14 747 866 360 |  |
+| + | PLF 2027 | 14 738 158 213 |  | 14 738 292 092 |  |
+| + | Prévision indicative 2028 | 14 839 054 188 |  | 14 839 188 067 |  |
+| + | Prévision indicative 2029 | 14 788 496 920 |  | 14 788 630 799 |  |
+| Totaux | LFI 2026 | 14 783 943 490 |  | 14 785 155 974 |  |
+| + | PLF 2027 | 14 782 780 574 |  | 14 783 380 574 |  |
+| + | Prévision indicative 2028 | 14 872 626 603 |  | 14 872 626 603 |  |
+| + | Prévision indicative 2029 | 14 833 531 916 |  | 14 833 531 916 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -893,33 +885,33 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p034-t152 pages=34 -->
+<!-- tableau id=p034-t152 pages=34 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 3 400 000 | 0 | 3 400 000 | 0 |
-| + | 2 651 704 | 0 | 2 651 704 | 0 |
-| 21 – Rémunérations d’activité | 3 400 000 | 0 | 3 400 000 | 0 |
-| + | 2 651 704 | 0 | 2 651 704 | 0 |
-| › 3 – Dépenses de fonctionnement | 32 811 009 | 0 | 33 889 614 | 0 |
-| + | 41 970 657 | 0 | 42 436 778 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 18 243 703 | 0 | 19 322 308 | 0 |
-| + | 8 700 952 | 0 | 9 167 073 | 0 |
-| 32 – Subventions pour charges de service public | 14 567 306 | 0 | 14 567 306 | 0 |
-| + | 33 269 705 | 0 | 33 269 705 | 0 |
-| › 6 – Dépenses d’intervention | 14 747 732 481 | 0 | 14 747 866 360 | 0 |
-| + | 14 738 158 213 | 0 | 14 738 292 092 | 0 |
-| 61 – Transferts aux ménages | 13 008 459 681 | 0 | 13 008 459 681 | 0 |
-| + | 13 042 383 862 | 0 | 13 042 383 862 | 0 |
-| 62 – Transferts aux entreprises | 122 249 107 | 0 | 122 249 107 | 0 |
-| + | 120 142 868 | 0 | 120 142 868 | 0 |
-| 63 – Transferts aux collectivités territoriales | 592 721 222 | 0 | 592 721 222 | 0 |
-| + | 566 360 324 | 0 | 566 360 324 | 0 |
-| 64 – Transferts aux autres collectivités | 1 024 302 471 | 0 | 1 024 436 350 | 0 |
-| + | 1 009 271 159 | 0 | 1 009 405 038 | 0 |
-| Totaux | 14 783 943 490 | 0 | 14 785 155 974 | 0 |
-| + | 14 782 780 574 | 0 | 14 783 380 574 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 3 400 000 | 0 | 3 400 000 | 0 |
+| + | PLF 2027 | 2 651 704 | 0 | 2 651 704 | 0 |
+| 21 – Rémunérations d’activité | LFI 2026 | 3 400 000 | 0 | 3 400 000 | 0 |
+| + | PLF 2027 | 2 651 704 | 0 | 2 651 704 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2026 | 32 811 009 | 0 | 33 889 614 | 0 |
+| + | PLF 2027 | 41 970 657 | 0 | 42 436 778 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 18 243 703 | 0 | 19 322 308 | 0 |
+| + | PLF 2027 | 8 700 952 | 0 | 9 167 073 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2026 | 14 567 306 | 0 | 14 567 306 | 0 |
+| + | PLF 2027 | 33 269 705 | 0 | 33 269 705 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 14 747 732 481 | 0 | 14 747 866 360 | 0 |
+| + | PLF 2027 | 14 738 158 213 | 0 | 14 738 292 092 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 13 008 459 681 | 0 | 13 008 459 681 | 0 |
+| + | PLF 2027 | 13 042 383 862 | 0 | 13 042 383 862 | 0 |
+| 62 – Transferts aux entreprises | LFI 2026 | 122 249 107 | 0 | 122 249 107 | 0 |
+| + | PLF 2027 | 120 142 868 | 0 | 120 142 868 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 592 721 222 | 0 | 592 721 222 | 0 |
+| + | PLF 2027 | 566 360 324 | 0 | 566 360 324 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 1 024 302 471 | 0 | 1 024 436 350 | 0 |
+| + | PLF 2027 | 1 009 271 159 | 0 | 1 009 405 038 | 0 |
+| Totaux | LFI 2026 | 14 783 943 490 | 0 | 14 785 155 974 | 0 |
+| + | PLF 2027 | 14 782 780 574 | 0 | 14 783 380 574 | 0 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -2047,32 +2039,32 @@ Mode de calcul : nombre de travailleurs handicapés sortis d’ESAT bénéfician
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p070-t267 pages=70 -->
+<!-- tableau id=p070-t267 pages=70 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées | 2 562 880 | 16 368 557 166 | 16 371 120 046 | 0 |
-| + | 1 866 628 | 17 268 654 208 | 17 270 520 836 | 0 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 1 700 000 | 22 349 854 | 24 049 854 | 0 |
-| + | 1 700 000 | 25 041 670 | 26 741 670 | 0 |
-| Totaux | 4 262 880 | 16 390 907 020 | 16 395 169 900 | 0 |
-| + | 3 566 628 | 17 293 695 878 | 17 297 262 506 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | LFI 2026 | 2 562 880 | 16 368 557 166 | 16 371 120 046 | 0 |
+| + | PLF 2027 | 1 866 628 | 17 268 654 208 | 17 270 520 836 | 0 |
+| 13 – Pilotage du programme et animation des politiques inclusives | LFI 2026 | 1 700 000 | 22 349 854 | 24 049 854 | 0 |
+| + | PLF 2027 | 1 700 000 | 25 041 670 | 26 741 670 | 0 |
+| Totaux | LFI 2026 | 4 262 880 | 16 390 907 020 | 16 395 169 900 | 0 |
+| + | PLF 2027 | 3 566 628 | 17 293 695 878 | 17 297 262 506 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p070-t420 pages=70 -->
+<!-- tableau id=p070-t420 pages=70 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées | 2 562 880 | 16 368 557 166 | 16 371 120 046 | 0 |
-| + | 1 866 628 | 17 268 654 208 | 17 270 520 836 | 0 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 1 700 000 | 24 900 544 | 26 600 544 | 0 |
-| + | 1 700 000 | 23 781 737 | 25 481 737 | 0 |
-| Totaux | 4 262 880 | 16 393 457 710 | 16 397 720 590 | 0 |
-| + | 3 566 628 | 17 292 435 945 | 17 296 002 573 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | LFI 2026 | 2 562 880 | 16 368 557 166 | 16 371 120 046 | 0 |
+| + | PLF 2027 | 1 866 628 | 17 268 654 208 | 17 270 520 836 | 0 |
+| 13 – Pilotage du programme et animation des politiques inclusives | LFI 2026 | 1 700 000 | 24 900 544 | 26 600 544 | 0 |
+| + | PLF 2027 | 1 700 000 | 23 781 737 | 25 481 737 | 0 |
+| Totaux | LFI 2026 | 4 262 880 | 16 393 457 710 | 16 397 720 590 | 0 |
+| + | PLF 2027 | 3 566 628 | 17 292 435 945 | 17 296 002 573 | 0 |
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -2080,48 +2072,44 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p071-t236 pages=71 -->
+<!-- tableau id=p071-t236 pages=71 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 4 262 880 |  | 4 262 880 |  |
-| + | 3 566 628 |  | 3 566 628 |  |
-| + | 3 614 495 |  | 3 614 495 |  |
-| + | 3 664 037 |  | 3 664 037 |  |
-| 6 - Dépenses d’intervention | 16 390 907 020 |  | 16 393 457 710 |  |
-| + | 17 293 695 878 |  | 17 292 435 945 |  |
-| + | 17 885 306 946 |  | 17 886 564 789 |  |
-| + | 18 559 185 264 |  | 18 557 925 331 |  |
-| Totaux | 16 395 169 900 |  | 16 397 720 590 |  |
-| + | 17 297 262 506 |  | 17 296 002 573 |  |
-| + | 17 888 921 441 |  | 17 890 179 284 |  |
-| + | 18 562 849 301 |  | 18 561 589 368 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 4 262 880 |  | 4 262 880 |  |
+| + | PLF 2027 | 3 566 628 |  | 3 566 628 |  |
+| + | Prévision indicative 2028 | 3 614 495 |  | 3 614 495 |  |
+| + | Prévision indicative 2029 | 3 664 037 |  | 3 664 037 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 16 390 907 020 |  | 16 393 457 710 |  |
+| + | PLF 2027 | 17 293 695 878 |  | 17 292 435 945 |  |
+| + | Prévision indicative 2028 | 17 885 306 946 |  | 17 886 564 789 |  |
+| + | Prévision indicative 2029 | 18 559 185 264 |  | 18 557 925 331 |  |
+| Totaux | LFI 2026 | 16 395 169 900 |  | 16 397 720 590 |  |
+| + | PLF 2027 | 17 297 262 506 |  | 17 296 002 573 |  |
+| + | Prévision indicative 2028 | 17 888 921 441 |  | 17 890 179 284 |  |
+| + | Prévision indicative 2029 | 18 562 849 301 |  | 18 561 589 368 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p071-t549 pages=71 -->
+<!-- tableau id=p071-t549 pages=71 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 4 262 880 | 0 | 4 262 880 | 0 |
-| + | 3 566 628 | 0 | 3 566 628 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 4 262 880 | 0 | 4 262 880 | 0 |
-| + | 3 566 628 | 0 | 3 566 628 | 0 |
-| › 6 – Dépenses d’intervention | 16 390 907 020 | 0 | 16 393 457 710 | 0 |
-| + | 17 293 695 878 | 0 | 17 292 435 945 | 0 |
-| 61 – Transferts aux ménages | 16 368 557 166 | 0 | 16 368 557 166 | 0 |
-| + | 17 268 654 208 | 0 | 17 268 654 208 | 0 |
-| 64 – Transferts aux autres collectivités | 22 349 854 | 0 | 24 900 544 | 0 |
-| + | 25 041 670 | 0 | 23 781 737 | 0 |
-| Totaux | 16 395 169 900 | 0 | 16 397 720 590 | 0 |
-| + | 17 297 262 506 | 0 | 17 296 002 573 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 4 262 880 | 0 | 4 262 880 | 0 |
+| + | PLF 2027 | 3 566 628 | 0 | 3 566 628 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 4 262 880 | 0 | 4 262 880 | 0 |
+| + | PLF 2027 | 3 566 628 | 0 | 3 566 628 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 16 390 907 020 | 0 | 16 393 457 710 | 0 |
+| + | PLF 2027 | 17 293 695 878 | 0 | 17 292 435 945 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 16 368 557 166 | 0 | 16 368 557 166 | 0 |
+| + | PLF 2027 | 17 268 654 208 | 0 | 17 268 654 208 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 22 349 854 | 0 | 24 900 544 | 0 |
+| + | PLF 2027 | 25 041 670 | 0 | 23 781 737 | 0 |
+| Totaux | LFI 2026 | 16 395 169 900 | 0 | 16 397 720 590 | 0 |
+| + | PLF 2027 | 17 297 262 506 | 0 | 17 296 002 573 | 0 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2752,40 +2740,40 @@ La progression attendue du nombre de personnes engagées dans un PSP conduit à 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p096-t267 pages=96 -->
+<!-- tableau id=p096-t267 pages=96 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 784 357 | 0 | 784 357 | 0 |
-| + | 784 357 | 0 | 784 357 | 0 |
-| 24 – Accès aux droits et égalité professionnelle | 0 | 23 650 773 | 23 650 773 | 0 |
-| + | 0 | 24 699 731 | 24 699 731 | 0 |
-| 25 – Prévention et lutte contre les violences et la prostitution | 143 424 | 47 697 581 | 47 841 005 | 0 |
-| + | 157 680 | 47 370 367 | 47 528 047 | 0 |
-| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | 395 572 | 25 975 883 | 26 371 455 | 0 |
-| + | 499 010 | 32 768 340 | 33 267 350 | 0 |
-| Totaux | 1 323 353 | 97 324 237 | 98 647 590 | 0 |
-| + | 1 441 047 | 104 838 438 | 106 279 485 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | LFI 2026 | 784 357 | 0 | 784 357 | 0 |
+| + | PLF 2027 | 784 357 | 0 | 784 357 | 0 |
+| 24 – Accès aux droits et égalité professionnelle | LFI 2026 | 0 | 23 650 773 | 23 650 773 | 0 |
+| + | PLF 2027 | 0 | 24 699 731 | 24 699 731 | 0 |
+| 25 – Prévention et lutte contre les violences et la prostitution | LFI 2026 | 143 424 | 47 697 581 | 47 841 005 | 0 |
+| + | PLF 2027 | 157 680 | 47 370 367 | 47 528 047 | 0 |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | LFI 2026 | 395 572 | 25 975 883 | 26 371 455 | 0 |
+| + | PLF 2027 | 499 010 | 32 768 340 | 33 267 350 | 0 |
+| Totaux | LFI 2026 | 1 323 353 | 97 324 237 | 98 647 590 | 0 |
+| + | PLF 2027 | 1 441 047 | 104 838 438 | 106 279 485 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p096-t463 pages=96 -->
+<!-- tableau id=p096-t463 pages=96 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 784 357 | 0 | 784 357 | 0 |
-| + | 784 357 | 0 | 784 357 | 0 |
-| 24 – Accès aux droits et égalité professionnelle | 0 | 23 650 773 | 23 650 773 | 0 |
-| + | 0 | 24 699 731 | 24 699 731 | 0 |
-| 25 – Prévention et lutte contre les violences et la prostitution | 143 424 | 47 697 581 | 47 841 005 | 0 |
-| + | 157 680 | 47 370 367 | 47 528 047 | 0 |
-| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | 395 572 | 25 975 883 | 26 371 455 | 0 |
-| + | 499 010 | 32 768 340 | 33 267 350 | 0 |
-| Totaux | 1 323 353 | 97 324 237 | 98 647 590 | 0 |
-| + | 1 441 047 | 104 838 438 | 106 279 485 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | LFI 2026 | 784 357 | 0 | 784 357 | 0 |
+| + | PLF 2027 | 784 357 | 0 | 784 357 | 0 |
+| 24 – Accès aux droits et égalité professionnelle | LFI 2026 | 0 | 23 650 773 | 23 650 773 | 0 |
+| + | PLF 2027 | 0 | 24 699 731 | 24 699 731 | 0 |
+| 25 – Prévention et lutte contre les violences et la prostitution | LFI 2026 | 143 424 | 47 697 581 | 47 841 005 | 0 |
+| + | PLF 2027 | 157 680 | 47 370 367 | 47 528 047 | 0 |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | LFI 2026 | 395 572 | 25 975 883 | 26 371 455 | 0 |
+| + | PLF 2027 | 499 010 | 32 768 340 | 33 267 350 | 0 |
+| Totaux | LFI 2026 | 1 323 353 | 97 324 237 | 98 647 590 | 0 |
+| + | PLF 2027 | 1 441 047 | 104 838 438 | 106 279 485 | 0 |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -2793,48 +2781,44 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p097-t236 pages=97 -->
+<!-- tableau id=p097-t236 pages=97 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 1 323 353 |  | 1 323 353 |  |
-| + | 1 441 047 |  | 1 441 047 |  |
-| + | 1 473 105 |  | 1 473 105 |  |
-| + | 1 498 758 |  | 1 498 758 |  |
-| 6 - Dépenses d’intervention | 97 324 237 |  | 97 324 237 |  |
-| + | 104 838 438 |  | 104 838 438 |  |
-| + | 106 707 570 |  | 106 707 570 |  |
-| + | 108 140 080 |  | 108 140 080 |  |
-| Totaux | 98 647 590 |  | 98 647 590 |  |
-| + | 106 279 485 |  | 106 279 485 |  |
-| + | 108 180 675 |  | 108 180 675 |  |
-| + | 109 638 838 |  | 109 638 838 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 1 323 353 |  | 1 323 353 |  |
+| + | PLF 2027 | 1 441 047 |  | 1 441 047 |  |
+| + | Prévision indicative 2028 | 1 473 105 |  | 1 473 105 |  |
+| + | Prévision indicative 2029 | 1 498 758 |  | 1 498 758 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 97 324 237 |  | 97 324 237 |  |
+| + | PLF 2027 | 104 838 438 |  | 104 838 438 |  |
+| + | Prévision indicative 2028 | 106 707 570 |  | 106 707 570 |  |
+| + | Prévision indicative 2029 | 108 140 080 |  | 108 140 080 |  |
+| Totaux | LFI 2026 | 98 647 590 |  | 98 647 590 |  |
+| + | PLF 2027 | 106 279 485 |  | 106 279 485 |  |
+| + | Prévision indicative 2028 | 108 180 675 |  | 108 180 675 |  |
+| + | Prévision indicative 2029 | 109 638 838 |  | 109 638 838 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p097-t549 pages=97 -->
+<!-- tableau id=p097-t549 pages=97 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 1 323 353 | 0 | 1 323 353 | 0 |
-| + | 1 441 047 | 0 | 1 441 047 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 1 323 353 | 0 | 1 323 353 | 0 |
-| + | 1 441 047 | 0 | 1 441 047 | 0 |
-| › 6 – Dépenses d’intervention | 97 324 237 | 0 | 97 324 237 | 0 |
-| + | 104 838 438 | 0 | 104 838 438 | 0 |
-| 61 – Transferts aux ménages | 29 816 459 | 0 | 29 816 459 | 0 |
-| + | 36 990 660 | 0 | 36 990 660 | 0 |
-| 64 – Transferts aux autres collectivités | 67 507 778 | 0 | 67 507 778 | 0 |
-| + | 67 847 778 | 0 | 67 847 778 | 0 |
-| Totaux | 98 647 590 | 0 | 98 647 590 | 0 |
-| + | 106 279 485 | 0 | 106 279 485 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 1 323 353 | 0 | 1 323 353 | 0 |
+| + | PLF 2027 | 1 441 047 | 0 | 1 441 047 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 1 323 353 | 0 | 1 323 353 | 0 |
+| + | PLF 2027 | 1 441 047 | 0 | 1 441 047 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 97 324 237 | 0 | 97 324 237 | 0 |
+| + | PLF 2027 | 104 838 438 | 0 | 104 838 438 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 29 816 459 | 0 | 29 816 459 | 0 |
+| + | PLF 2027 | 36 990 660 | 0 | 36 990 660 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 67 507 778 | 0 | 67 507 778 | 0 |
+| + | PLF 2027 | 67 847 778 | 0 | 67 847 778 | 0 |
+| Totaux | LFI 2026 | 98 647 590 | 0 | 98 647 590 | 0 |
+| + | PLF 2027 | 106 279 485 | 0 | 106 279 485 | 0 |
 <!-- /tableau -->
 
 <!-- p. 98 -->

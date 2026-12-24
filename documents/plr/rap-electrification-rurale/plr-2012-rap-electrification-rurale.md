@@ -120,18 +120,16 @@ b) Les frais liés à la gestion de ces aides.
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Électrification rurale |  | 369 000 000 | 369 000 000 |  |
-| + |  | 696 562 637 | 238 844 922 |  |
-| › Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non |  | 8 000 000 | 8 000 000 |  |
-| + |  | 14 398 953 | 2 500 478 |  |
-| › interconnectées, déclarations d’utilité publique et intempéries |  |  |  |  |
-| Total | 377 000 000 367 457 967 | 377 000 000 | 377 000 000 241 345 400 | 0 +126 112 567 |
-| + |  | 710 961 590 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Électrification rurale | Prévision LFI |  | 369 000 000 | 369 000 000 |  |
+| + | Exécution |  | 696 562 637 | 238 844 922 |  |
+| › Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non | Prévision LFI |  | 8 000 000 | 8 000 000 |  |
+| + | Exécution |  | 14 398 953 | 2 500 478 |  |
+| + interconnectées, déclarations d’utilité publique et intempéries |  |  |  |  |  |
+| Total | Prévision LFI | 377 000 000 367 457 967 | 377 000 000 | 377 000 000 241 345 400 | 0 +126 112 567 |
+| + | Exécution |  | 710 961 590 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -271,38 +269,38 @@ A titre exceptionnel, le CAS FACÉ ne présente pas d’objectifs et d’indicat
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Aides pour l’électrification rurale |  | 367 600 000 | 367 600 000 | 367 600 000 |
-| + | (nouveau) | -485 254 | 697 034 283 | 696 549 029 |  |
-| 02 | Fonction support (nouveau) | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + |  | 13 608 |  | 13 608 |  |
-| Total des AE prévues en LFI |  | 1 400 000 | 367 600 000 | 369 000 000 | 369 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
-| Total des AE ouvertes |  | 369 000 000 |  | 369 000 000 |  |
-| Total des AE consommées |  | -471 646 | 697 034 283 | 696 562 637 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aides pour l’électrification rurale | Prévision LFI 2012 |  | 367 600 000 | 367 600 000 | 367 600 000 |
+| + | (nouveau) | Consommation 2012 | -485 254 | 697 034 283 | 696 549 029 |  |
+| 02 | Fonction support (nouveau) | Prévision LFI 2012 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + |  | Consommation 2012 | 13 608 |  | 13 608 |  |
+| Total des AE prévues en LFI |  |  | 1 400 000 | 367 600 000 | 369 000 000 | 369 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Total des AE ouvertes |  |  | 369 000 000 |  | 369 000 000 |  |
+| Total des AE consommées |  |  | -471 646 | 697 034 283 | 696 562 637 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t456 pages=18 -->
+<!-- tableau id=p018-t456 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Aides pour l’électrification rurale |  | 367 600 000 | 367 600 000 | 367 600 000 |
-| + | (nouveau) | -486 133 | 239 317 594 | 238 831 461 |  |
-| 02 | Fonction support (nouveau) | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + |  | 13 461 |  | 13 461 |  |
-| Total des CP prévus en LFI |  | 1 400 000 | 367 600 000 | 369 000 000 | 369 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
-| Total des CP ouverts |  | 369 000 000 |  | 369 000 000 |  |
-| Total des CP consommés |  | -472 672 | 239 317 594 | 238 844 922 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aides pour l’électrification rurale | Prévision LFI 2012 |  | 367 600 000 | 367 600 000 | 367 600 000 |
+| + | (nouveau) | Consommation 2012 | -486 133 | 239 317 594 | 238 831 461 |  |
+| 02 | Fonction support (nouveau) | Prévision LFI 2012 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + |  | Consommation 2012 | 13 461 |  | 13 461 |  |
+| Total des CP prévus en LFI |  |  | 1 400 000 | 367 600 000 | 369 000 000 | 369 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Total des CP ouverts |  |  | 369 000 000 |  | 369 000 000 |  |
+| Total des CP consommés |  |  | -472 672 | 239 317 594 | 238 844 922 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -334,20 +332,20 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p020-t221 pages=20 -->
+<!-- tableau id=p020-t221 pages=20 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides pour l’électrification rurale (nouveau) |  | 367 600 000 | 367 600 000 |  | 367 600 000 | 367 600 000 |
-| + |  |  | 696 549 029 | 696 549 029 |  | 238 831 461 | 238 831 461 |
-| 02 | Fonction support (nouveau) |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + |  |  | 13 608 | 13 608 |  | 13 461 | 13 461 |
-| Total des crédits prévus en LFI |  |  | 369 000 000 | 369 000 000 |  | 369 000 000 | 369 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 369 000 000 | 369 000 000 |  | 369 000 000 | 369 000 000 |
-| Total des crédits consommés |  |  | 696 562 637 | 696 562 637 |  | 238 844 922 | 238 844 922 |
-| Crédits ouverts - crédits consommés |  |  | -327 562 637 | -327 562 637 |  | \+130 155 078 | \+130 155 078 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aides pour l’électrification rurale (nouveau) | Prévision LFI |  | 367 600 000 | 367 600 000 |  | 367 600 000 | 367 600 000 |
+| + |  | Consommation |  | 696 549 029 | 696 549 029 |  | 238 831 461 | 238 831 461 |
+| 02 | Fonction support (nouveau) | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + |  | Consommation |  | 13 608 | 13 608 |  | 13 461 | 13 461 |
+| Total des crédits prévus en LFI |  |  |  | 369 000 000 | 369 000 000 |  | 369 000 000 | 369 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 369 000 000 | 369 000 000 |  | 369 000 000 | 369 000 000 |
+| Total des crédits consommés |  |  |  | 696 562 637 | 696 562 637 |  | 238 844 922 | 238 844 922 |
+| Crédits ouverts - crédits consommés |  |  |  | -327 562 637 | -327 562 637 |  | \+130 155 078 | \+130 155 078 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

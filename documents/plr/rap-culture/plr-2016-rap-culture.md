@@ -298,42 +298,41 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t243 pages=14 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 175 – Patrimoines | 746 879 115 | 913 279 275 | 752 317 175 | 877 019 558 |
-| + | 763 580 253 | 874 836 897 | 768 924 508 | 858 780 342 |
-| › 01 – Patrimoine monumental | 341 398 929 | 352 634 516 | 328 884 602 | 329 659 021 |
-| + | 318 379 723 | 312 627 545 | 310 701 853 | 301 333 496 |
-| › 02 – Architecture | 27 806 666 | 29 205 666 | 27 906 666 | 29 405 666 |
-| + | 27 058 804 | 29 669 880 | 27 997 560 | 28 782 050 |
-| › 03 – Patrimoine des musées de France | 331 287 072 | 343 982 012 | 339 710 402 | 338 925 771 |
-| + | 319 552 702 | 347 694 497 | 327 680 724 | 342 386 936 |
-| › 04 – Patrimoine archivistique et célébrations nationales | 23 799 753 | 44 665 083 | 24 784 753 | 29 272 754 |
-| + | 26 456 978 | 27 397 543 | 23 933 678 | 20 013 956 |
-| › 07 – Patrimoine linguistique | 2 935 833 | 2 984 833 | 2 935 833 | 2 984 833 |
-| + | 3 029 296 | 3 044 793 | 3 029 755 | 3 074 793 |
-| › 08 – Acquisition et enrichissement des collections publiques | 8 353 013 | 8 858 013 | 8 353 013 | 8 858 013 |
-| + | 8 021 435 | 8 833 133 | 7 916 335 | 8 782 127 |
-| › 09 – Patrimoine archéologique | 11 297 849 | 130 949 152 | 19 741 906 | 137 913 500 |
-| + | 61 081 315 | 145 569 506 | 67 664 603 | 154 406 984 |
-| 131 – Création | 719 887 581 | 737 596 588 | 736 415 216 | 747 738 344 |
-| + | 722 877 905 | 743 168 647 | 740 844 006 | 748 554 433 |
-| › 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | 658 787 284 | 669 406 921 | 669 590 110 | 676 421 438 |
-| + | 663 732 714 | 674 759 729 | 675 111 722 | 680 614 826 |
-| › 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | 61 100 297 | 68 189 667 | 66 825 106 | 71 316 906 |
-| + | 59 145 191 | 68 408 918 | 65 732 284 | 67 939 607 |
-| 224 – Transmission des savoirs et démocratisation de la culture | 1 101 576 159 | 1 143 324 167 | 1 109 022 474 | 1 138 592 548 |
-| + | 1 101 668 041 | 1 111 895 648 | 1 091 512 406 | 1 133 282 847 |
-| › 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | 254 551 659 | 273 903 183 | 265 788 561 | 267 981 523 |
-| + | 260 669 473 | 240 165 403 | 248 377 314 | 265 559 200 |
-| › 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | 91 354 815 | 103 228 895 | 89 254 815 | 105 328 895 |
-| + | 87 978 720 | 109 407 930 | 88 873 146 | 105 701 946 |
-| › 06 – Action culturelle internationale | 6 082 359 | 6 641 059 | 6 082 359 | 6 641 059 |
-| + | 6 610 645 | 5 551 031 | 6 789 231 | 5 902 570 |
-| › 07 – Fonctions de soutien du ministère | 749 587 326 | 759 551 030 | 747 896 739 | 758 641 071 |
-| + | 746 409 203 | 756 771 284 | 747 472 715 | 756 119 131 |
+<!-- tableau id=p014-t243 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 175 – Patrimoines | Prévision LFI y.c. FDC et ADP | 746 879 115 | 913 279 275 | 752 317 175 | 877 019 558 |
+| + | Consommation | 763 580 253 | 874 836 897 | 768 924 508 | 858 780 342 |
+| › 01 – Patrimoine monumental | Prévision LFI y.c. FDC et ADP | 341 398 929 | 352 634 516 | 328 884 602 | 329 659 021 |
+| + | Consommation | 318 379 723 | 312 627 545 | 310 701 853 | 301 333 496 |
+| › 02 – Architecture | Prévision LFI y.c. FDC et ADP | 27 806 666 | 29 205 666 | 27 906 666 | 29 405 666 |
+| + | Consommation | 27 058 804 | 29 669 880 | 27 997 560 | 28 782 050 |
+| › 03 – Patrimoine des musées de France | Prévision LFI y.c. FDC et ADP | 331 287 072 | 343 982 012 | 339 710 402 | 338 925 771 |
+| + | Consommation | 319 552 702 | 347 694 497 | 327 680 724 | 342 386 936 |
+| › 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI y.c. FDC et ADP | 23 799 753 | 44 665 083 | 24 784 753 | 29 272 754 |
+| + | Consommation | 26 456 978 | 27 397 543 | 23 933 678 | 20 013 956 |
+| › 07 – Patrimoine linguistique | Prévision LFI y.c. FDC et ADP | 2 935 833 | 2 984 833 | 2 935 833 | 2 984 833 |
+| + | Consommation | 3 029 296 | 3 044 793 | 3 029 755 | 3 074 793 |
+| › 08 – Acquisition et enrichissement des collections publiques | Prévision LFI y.c. FDC et ADP | 8 353 013 | 8 858 013 | 8 353 013 | 8 858 013 |
+| + | Consommation | 8 021 435 | 8 833 133 | 7 916 335 | 8 782 127 |
+| › 09 – Patrimoine archéologique | Prévision LFI y.c. FDC et ADP | 11 297 849 | 130 949 152 | 19 741 906 | 137 913 500 |
+| + | Consommation | 61 081 315 | 145 569 506 | 67 664 603 | 154 406 984 |
+| 131 – Création | Prévision LFI y.c. FDC et ADP | 719 887 581 | 737 596 588 | 736 415 216 | 747 738 344 |
+| + | Consommation | 722 877 905 | 743 168 647 | 740 844 006 | 748 554 433 |
+| › 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI y.c. FDC et ADP | 658 787 284 | 669 406 921 | 669 590 110 | 676 421 438 |
+| + | Consommation | 663 732 714 | 674 759 729 | 675 111 722 | 680 614 826 |
+| › 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI y.c. FDC et ADP | 61 100 297 | 68 189 667 | 66 825 106 | 71 316 906 |
+| + | Consommation | 59 145 191 | 68 408 918 | 65 732 284 | 67 939 607 |
+| 224 – Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FDC et ADP | 1 101 576 159 | 1 143 324 167 | 1 109 022 474 | 1 138 592 548 |
+| + | Consommation | 1 101 668 041 | 1 111 895 648 | 1 091 512 406 | 1 133 282 847 |
+| › 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI y.c. FDC et ADP | 254 551 659 | 273 903 183 | 265 788 561 | 267 981 523 |
+| + | Consommation | 260 669 473 | 240 165 403 | 248 377 314 | 265 559 200 |
+| › 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI y.c. FDC et ADP | 91 354 815 | 103 228 895 | 89 254 815 | 105 328 895 |
+| + | Consommation | 87 978 720 | 109 407 930 | 88 873 146 | 105 701 946 |
+| › 06 – Action culturelle internationale | Prévision LFI y.c. FDC et ADP | 6 082 359 | 6 641 059 | 6 082 359 | 6 641 059 |
+| + | Consommation | 6 610 645 | 5 551 031 | 6 789 231 | 5 902 570 |
+| › 07 – Fonctions de soutien du ministère | Prévision LFI y.c. FDC et ADP | 749 587 326 | 759 551 030 | 747 896 739 | 758 641 071 |
+| + | Consommation | 746 409 203 | 756 771 284 | 747 472 715 | 756 119 131 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -341,57 +340,57 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t243 pages=15-16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| 175 / Patrimoines | 746 879 115 | 913 279 275 | 752 317 175 | 877 019 558 |
-| + | 763 580 253 | 874 836 897 | 768 924 508 | 858 780 342 |
-| › Titre 3. Dépenses de fonctionnement | 341 961 646 | 435 511 004 | 344 361 646 | 428 474 597 |
-| + | 389 882 219 | 460 423 347 | 386 363 397 | 456 948 965 |
-| › Titre 5. Dépenses d’investissement | 117 535 308 | 135 614 471 | 106 082 855 | 106 973 855 |
-| + | 103 719 745 | 98 907 025 | 109 735 844 | 84 978 853 |
-| › Titre 6. Dépenses d’intervention | 206 970 907 | 253 127 890 | 225 261 420 | 265 613 856 |
-| + | 172 095 286 | 212 892 319 | 181 346 215 | 221 293 535 |
-| › Titre 7. Dépenses d’opérations financières | 80 411 254 | 89 025 910 | 76 611 254 | 75 957 250 |
-| + | 97 883 003 | 102 614 206 | 91 479 052 | 95 558 989 |
-| 131 / Création | 719 887 581 | 737 596 588 | 736 415 216 | 747 738 344 |
-| + | 722 877 905 | 743 168 647 | 740 844 006 | 748 554 433 |
-| › Titre 3. Dépenses de fonctionnement | 276 320 582 | 283 515 287 | 276 320 582 | 283 381 717 |
-| + | 277 015 041 | 290 270 881 | 276 843 541 | 290 289 390 |
-| › Titre 5. Dépenses d’investissement | 9 506 834 | 11 786 834 | 19 052 163 | 14 566 834 |
-| + | -550 188 | 1 705 765 | 5 114 835 | 4 489 829 |
-| › Titre 6. Dépenses d’intervention | 422 434 165 | 429 768 467 | 429 416 471 | 429 863 793 |
-| + | 418 974 894 | 431 770 648 | 433 247 472 | 426 514 861 |
-| › Titre 7. Dépenses d’opérations financières | 11 626 000 | 12 526 000 | 11 626 000 | 19 926 000 |
-| + | 27 438 158 | 19 421 353 | 25 638 158 | 27 260 353 |
-| 224 / Transmission des savoirs et démocratisation de la culture | 1 101 576 159 | 1 143 324 167 | 1 109 022 474 | 1 138 592 548 |
-| + | 1 101 668 041 | 1 111 895 648 | 1 091 512 406 | 1 133 282 847 |
-| Titre 2. Dépenses de personnel | 662 092 498 | 668 743 771 | 662 092 498 | 668 743 771 |
-| + | 661 676 105 | 668 738 265 | 661 676 105 | 668 738 265 |
-| Autres dépenses : | 439 483 661 | 474 580 396 | 446 929 976 | 469 848 777 |
-| + | 439 991 936 | 443 157 383 | 429 836 301 | 464 544 582 |
-| Titre 3. Dépenses de fonctionnement | 221 909 780 | 224 157 308 | 222 219 193 | 223 247 349 |
-| + | 221 979 983 | 228 069 670 | 219 528 231 | 233 347 872 |
-| Titre 5. Dépenses d’investissement | 25 550 000 | 40 703 000 | 36 786 902 | 34 781 340 |
-| + | 33 886 477 | 1 551 464 | 25 797 139 | 12 572 846 |
-| Titre 6. Dépenses d’intervention | 181 891 300 | 200 323 507 | 179 891 300 | 200 323 507 |
-| + | 171 307 194 | 189 001 310 | 173 646 424 | 192 725 150 |
-| Titre 7. Dépenses d’opérations financières | 10 132 581 | 9 396 581 | 8 032 581 | 11 496 581 |
-| + | 12 818 282 | 24 534 939 | 10 864 507 | 25 898 714 |
-| Total des crédits prévus | 2 568 342 855 | 2 794 200 030 | 2 597 754 865 | 2 763 350 450 |
-| Total des crédits consommés dont : | 2 588 126 199 | 2 729 901 192 | 2 601 280 920 | 2 740 617 622 |
-| Titre 2. Dépenses de personnel | 662 092 498 | 668 743 771 | 662 092 498 | 668 743 771 |
-| + | 661 676 105 | 668 738 265 | 661 676 105 | 668 738 265 |
-| Autres dépenses : | 1 906 250 357 | 2 125 456 259 | 1 935 662 367 | 2 094 606 679 |
-| + | 1 926 450 094 | 2 061 162 927 | 1 939 604 815 | 2 071 879 357 |
-| Titre 3. Dépenses de fonctionnement | 840 192 008 | 943 183 599 | 842 901 421 | 935 103 663 |
-| + | 888 877 243 | 978 763 898 | 882 735 169 | 980 586 227 |
-| Titre 5. Dépenses d’investissement | 152 592 142 | 188 104 305 | 161 921 920 | 156 322 029 |
-| + | 137 056 034 | 102 164 254 | 140 647 818 | 102 041 528 |
-| Titre 6. Dépenses d’intervention | 811 296 372 | 883 219 864 | 834 569 191 | 895 801 156 |
-| + | 762 377 374 | 833 664 277 | 788 240 111 | 840 533 546 |
-| Titre 7. Dépenses d’opérations financières | 102 169 835 | 110 948 491 | 96 269 835 | 107 379 831 |
-| + | 138 139 443 | 146 570 498 | 127 981 717 | 148 718 056 |
+<!-- tableau id=p015-t243 pages=15-16 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 175 / Patrimoines | Prévision LFI y.c. FDC et ADP | 746 879 115 | 913 279 275 | 752 317 175 | 877 019 558 |
+| + | Consommation | 763 580 253 | 874 836 897 | 768 924 508 | 858 780 342 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 341 961 646 | 435 511 004 | 344 361 646 | 428 474 597 |
+| + | Consommation | 389 882 219 | 460 423 347 | 386 363 397 | 456 948 965 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 117 535 308 | 135 614 471 | 106 082 855 | 106 973 855 |
+| + | Consommation | 103 719 745 | 98 907 025 | 109 735 844 | 84 978 853 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 206 970 907 | 253 127 890 | 225 261 420 | 265 613 856 |
+| + | Consommation | 172 095 286 | 212 892 319 | 181 346 215 | 221 293 535 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 80 411 254 | 89 025 910 | 76 611 254 | 75 957 250 |
+| + | Consommation | 97 883 003 | 102 614 206 | 91 479 052 | 95 558 989 |
+| 131 / Création | Prévision LFI y.c. FDC et ADP | 719 887 581 | 737 596 588 | 736 415 216 | 747 738 344 |
+| + | Consommation | 722 877 905 | 743 168 647 | 740 844 006 | 748 554 433 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 276 320 582 | 283 515 287 | 276 320 582 | 283 381 717 |
+| + | Consommation | 277 015 041 | 290 270 881 | 276 843 541 | 290 289 390 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 9 506 834 | 11 786 834 | 19 052 163 | 14 566 834 |
+| + | Consommation | -550 188 | 1 705 765 | 5 114 835 | 4 489 829 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 422 434 165 | 429 768 467 | 429 416 471 | 429 863 793 |
+| + | Consommation | 418 974 894 | 431 770 648 | 433 247 472 | 426 514 861 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 11 626 000 | 12 526 000 | 11 626 000 | 19 926 000 |
+| + | Consommation | 27 438 158 | 19 421 353 | 25 638 158 | 27 260 353 |
+| 224 / Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FDC et ADP | 1 101 576 159 | 1 143 324 167 | 1 109 022 474 | 1 138 592 548 |
+| + | Consommation | 1 101 668 041 | 1 111 895 648 | 1 091 512 406 | 1 133 282 847 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 662 092 498 | 668 743 771 | 662 092 498 | 668 743 771 |
+| + | Consommation | 661 676 105 | 668 738 265 | 661 676 105 | 668 738 265 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 439 483 661 | 474 580 396 | 446 929 976 | 469 848 777 |
+| + | Consommation | 439 991 936 | 443 157 383 | 429 836 301 | 464 544 582 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 221 909 780 | 224 157 308 | 222 219 193 | 223 247 349 |
+| + | Consommation | 221 979 983 | 228 069 670 | 219 528 231 | 233 347 872 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 25 550 000 | 40 703 000 | 36 786 902 | 34 781 340 |
+| + | Consommation | 33 886 477 | 1 551 464 | 25 797 139 | 12 572 846 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 181 891 300 | 200 323 507 | 179 891 300 | 200 323 507 |
+| + | Consommation | 171 307 194 | 189 001 310 | 173 646 424 | 192 725 150 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 10 132 581 | 9 396 581 | 8 032 581 | 11 496 581 |
+| + | Consommation | 12 818 282 | 24 534 939 | 10 864 507 | 25 898 714 |
+| Total des crédits prévus |  | 2 568 342 855 | 2 794 200 030 | 2 597 754 865 | 2 763 350 450 |
+| Total des crédits consommés dont : |  | 2 588 126 199 | 2 729 901 192 | 2 601 280 920 | 2 740 617 622 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 662 092 498 | 668 743 771 | 662 092 498 | 668 743 771 |
+| + | Consommation | 661 676 105 | 668 738 265 | 661 676 105 | 668 738 265 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 906 250 357 | 2 125 456 259 | 1 935 662 367 | 2 094 606 679 |
+| + | Consommation | 1 926 450 094 | 2 061 162 927 | 1 939 604 815 | 2 071 879 357 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 840 192 008 | 943 183 599 | 842 901 421 | 935 103 663 |
+| + | Consommation | 888 877 243 | 978 763 898 | 882 735 169 | 980 586 227 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 152 592 142 | 188 104 305 | 161 921 920 | 156 322 029 |
+| + | Consommation | 137 056 034 | 102 164 254 | 140 647 818 | 102 041 528 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 811 296 372 | 883 219 864 | 834 569 191 | 895 801 156 |
+| + | Consommation | 762 377 374 | 833 664 277 | 788 240 111 | 840 533 546 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 102 169 835 | 110 948 491 | 96 269 835 | 107 379 831 |
+| + | Consommation | 138 139 443 | 146 570 498 | 127 981 717 | 148 718 056 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -1072,30 +1071,30 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p044-t255 pages=44 -->
+<!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Patrimoine monumental |  | 39 967 329 | 92 803 204 | 156 160 735 | 60 553 248 | 349 484 516 | 352 634 516 |
-| + |  | 41 646 459 | 81 971 566 | 116 339 527 | 72 669 993 | 312 627 545 |  |
-| 02 – Architecture |  | 19 259 603 |  | 8 910 750 | 685 313 | 28 855 666 | 29 205 666 |
-| + |  | 19 333 328 | 581 501 | 8 649 563 | 1 105 488 | 29 669 880 |  |
-| 03 – Patrimoine des musées de France | 0 | 283 759 966 | 10 612 342 | 25 491 100 | 23 718 604 | 343 582 012 | 343 982 012 |
-| + |  | 292 174 348 | 10 264 881 | 20 934 151 | 24 321 117 | 347 694 497 |  |
-| 04 – Patrimoine archivistique et célébrations nationales |  | 12 465 106 | 25 702 477 | 5 647 500 |  | 43 815 083 | 44 665 083 |
-| + |  | 16 314 895 | 3 009 734 | 8 072 914 |  | 27 397 543 |  |
-| 07 – Patrimoine linguistique |  | 50 000 |  | 2 934 833 |  | 2 984 833 | 2 984 833 |
-| + |  |  |  | 3 044 793 |  | 3 044 793 |  |
-| 08 – Acquisition et enrichissement des collections publiques |  | 50 000 | 3 046 448 | 3 292 820 | 2 468 745 | 8 858 013 | 8 858 013 |
-| + |  | 47 990 | 3 072 367 | 2 667 168 | 3 045 608 | 8 833 133 |  |
-| 09 – Patrimoine archéologique |  | 78 659 000 |  | 50 690 152 | 1 600 000 | 130 949 152 | 130 949 152 |
-| + |  | 90 906 327 | 6 976 | 53 184 203 | 1 472 000 | 145 569 506 |  |
-| Total des AE prévues en LFI | 0 | 434 211 004 | 132 164 471 | 253 127 890 | 89 025 910 | 908 529 275 | 913 279 275 |
-| Ouvertures par voie de FDC et ADP | 0 | \+14 624 270 |  |  |  | \+14 624 270 |  |
-| Ouvertures/annulations (hors FDC et ADP) | 0 | \+35 769 952 |  |  |  | \+35 769 952 |  |
-| Total des AE ouvertes | 0 | 958 923 497 |  |  |  | 958 923 497 |  |
-| Total des AE consommées |  | 460 423 347 | 98 907 025 | 212 892 319 | 102 614 206 | 874 836 897 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Patrimoine monumental | Prévision LFI 2016 |  | 39 967 329 | 92 803 204 | 156 160 735 | 60 553 248 | 349 484 516 | 352 634 516 |
+| + | Consommation 2016 |  | 41 646 459 | 81 971 566 | 116 339 527 | 72 669 993 | 312 627 545 |  |
+| 02 – Architecture | Prévision LFI 2016 |  | 19 259 603 |  | 8 910 750 | 685 313 | 28 855 666 | 29 205 666 |
+| + | Consommation 2016 |  | 19 333 328 | 581 501 | 8 649 563 | 1 105 488 | 29 669 880 |  |
+| 03 – Patrimoine des musées de France | Prévision LFI 2016 | 0 | 283 759 966 | 10 612 342 | 25 491 100 | 23 718 604 | 343 582 012 | 343 982 012 |
+| + | Consommation 2016 |  | 292 174 348 | 10 264 881 | 20 934 151 | 24 321 117 | 347 694 497 |  |
+| 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI 2016 |  | 12 465 106 | 25 702 477 | 5 647 500 |  | 43 815 083 | 44 665 083 |
+| + | Consommation 2016 |  | 16 314 895 | 3 009 734 | 8 072 914 |  | 27 397 543 |  |
+| 07 – Patrimoine linguistique | Prévision LFI 2016 |  | 50 000 |  | 2 934 833 |  | 2 984 833 | 2 984 833 |
+| + | Consommation 2016 |  |  |  | 3 044 793 |  | 3 044 793 |  |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2016 |  | 50 000 | 3 046 448 | 3 292 820 | 2 468 745 | 8 858 013 | 8 858 013 |
+| + | Consommation 2016 |  | 47 990 | 3 072 367 | 2 667 168 | 3 045 608 | 8 833 133 |  |
+| 09 – Patrimoine archéologique | Prévision LFI 2016 |  | 78 659 000 |  | 50 690 152 | 1 600 000 | 130 949 152 | 130 949 152 |
+| + | Consommation 2016 |  | 90 906 327 | 6 976 | 53 184 203 | 1 472 000 | 145 569 506 |  |
+| Total des AE prévues en LFI |  | 0 | 434 211 004 | 132 164 471 | 253 127 890 | 89 025 910 | 908 529 275 | 913 279 275 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+14 624 270 |  |  |  | \+14 624 270 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | 0 | \+35 769 952 |  |  |  | \+35 769 952 |  |
+| Total des AE ouvertes |  | 0 | 958 923 497 |  |  |  | 958 923 497 |  |
+| Total des AE consommées |  |  | 460 423 347 | 98 907 025 | 212 892 319 | 102 614 206 | 874 836 897 |  |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1103,30 +1102,30 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p045-t256 pages=45 -->
+<!-- tableau id=p045-t256 pages=45 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Patrimoine monumental |  | 39 946 821 | 72 993 948 | 162 683 664 | 48 484 588 | 324 109 021 | 329 659 021 |
-| + |  | 44 053 273 | 67 605 275 | 123 140 171 | 66 534 777 | 301 333 496 |  |
-| 02 – Architecture |  | 19 359 603 |  | 8 910 750 | 685 313 | 28 955 666 | 29 405 666 |
-| + |  | 19 039 987 | 270 903 | 8 365 672 | 1 105 488 | 28 782 050 |  |
-| 03 – Patrimoine des musées de France | 0 | 277 418 922 | 11 897 145 | 26 491 100 | 22 718 604 | 338 525 771 | 338 925 771 |
-| + |  | 289 327 716 | 8 201 161 | 21 456 942 | 23 401 117 | 342 386 936 |  |
-| 04 – Patrimoine archivistique et célébrations nationales |  | 11 690 251 | 11 086 314 | 5 646 189 |  | 28 422 754 | 29 272 754 |
-| + |  | 13 791 355 | 389 664 | 5 832 937 |  | 20 013 956 |  |
-| 07 – Patrimoine linguistique |  | 50 000 |  | 2 934 833 |  | 2 984 833 | 2 984 833 |
-| + |  |  |  | 3 074 793 |  | 3 074 793 |  |
-| 08 – Acquisition et enrichissement des collections publiques |  | 50 000 | 3 046 448 | 3 292 820 | 2 468 745 | 8 858 013 | 8 858 013 |
-| + |  | 47 990 | 3 172 367 | 2 516 163 | 3 045 607 | 8 782 127 |  |
-| 09 – Patrimoine archéologique |  | 78 659 000 | 2 000 000 | 55 654 500 | 1 600 000 | 137 913 500 | 137 913 500 |
-| + |  | 90 688 644 | 5 339 483 | 56 906 857 | 1 472 000 | 154 406 984 |  |
-| Total des CP prévus en LFI | 0 | 427 174 597 | 101 023 855 | 265 613 856 | 75 957 250 | 869 769 558 | 877 019 558 |
-| Ouvertures par voie de FDC et ADP | 0 | \+10 691 927 |  |  |  | \+10 691 927 |  |
-| Ouvertures/annulations (hors FDC et ADP) | 0 | -6 083 111 |  |  |  | -6 083 111 |  |
-| Total des CP ouverts | 0 | 874 378 374 |  |  |  | 874 378 374 |  |
-| Total des CP consommés |  | 456 948 965 | 84 978 853 | 221 293 535 | 95 558 989 | 858 780 342 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Patrimoine monumental | Prévision LFI 2016 |  | 39 946 821 | 72 993 948 | 162 683 664 | 48 484 588 | 324 109 021 | 329 659 021 |
+| + | Consommation 2016 |  | 44 053 273 | 67 605 275 | 123 140 171 | 66 534 777 | 301 333 496 |  |
+| 02 – Architecture | Prévision LFI 2016 |  | 19 359 603 |  | 8 910 750 | 685 313 | 28 955 666 | 29 405 666 |
+| + | Consommation 2016 |  | 19 039 987 | 270 903 | 8 365 672 | 1 105 488 | 28 782 050 |  |
+| 03 – Patrimoine des musées de France | Prévision LFI 2016 | 0 | 277 418 922 | 11 897 145 | 26 491 100 | 22 718 604 | 338 525 771 | 338 925 771 |
+| + | Consommation 2016 |  | 289 327 716 | 8 201 161 | 21 456 942 | 23 401 117 | 342 386 936 |  |
+| 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI 2016 |  | 11 690 251 | 11 086 314 | 5 646 189 |  | 28 422 754 | 29 272 754 |
+| + | Consommation 2016 |  | 13 791 355 | 389 664 | 5 832 937 |  | 20 013 956 |  |
+| 07 – Patrimoine linguistique | Prévision LFI 2016 |  | 50 000 |  | 2 934 833 |  | 2 984 833 | 2 984 833 |
+| + | Consommation 2016 |  |  |  | 3 074 793 |  | 3 074 793 |  |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2016 |  | 50 000 | 3 046 448 | 3 292 820 | 2 468 745 | 8 858 013 | 8 858 013 |
+| + | Consommation 2016 |  | 47 990 | 3 172 367 | 2 516 163 | 3 045 607 | 8 782 127 |  |
+| 09 – Patrimoine archéologique | Prévision LFI 2016 |  | 78 659 000 | 2 000 000 | 55 654 500 | 1 600 000 | 137 913 500 | 137 913 500 |
+| + | Consommation 2016 |  | 90 688 644 | 5 339 483 | 56 906 857 | 1 472 000 | 154 406 984 |  |
+| Total des CP prévus en LFI |  | 0 | 427 174 597 | 101 023 855 | 265 613 856 | 75 957 250 | 869 769 558 | 877 019 558 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+10 691 927 |  |  |  | \+10 691 927 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | 0 | -6 083 111 |  |  |  | -6 083 111 |  |
+| Total des CP ouverts |  | 0 | 874 378 374 |  |  |  | 874 378 374 |  |
+| Total des CP consommés |  |  | 456 948 965 | 84 978 853 | 221 293 535 | 95 558 989 | 858 780 342 |  |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1136,52 +1135,52 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p046-t255 pages=46 -->
+<!-- tableau id=p046-t255 pages=46 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Patrimoine monumental | 38 100 930 | 96 531 204 | 154 433 055 | 52 333 740 | 341 398 929 | 341 398 929 |
-| + | 42 443 740 | 85 797 686 | 120 610 129 | 69 528 168 |  | 318 379 723 |
-| 02 – Architecture | 18 529 603 |  | 8 591 750 | 685 313 | 27 806 666 | 27 806 666 |
-| + | 17 096 441 | 462 090 | 8 652 349 | 847 924 |  | 27 058 804 |
-| 03 – Patrimoine des musées de France | 268 892 674 | 11 592 342 | 25 528 600 | 25 273 456 | 331 287 072 | 331 287 072 |
-| + | 266 189 242 | 8 776 080 | 20 628 952 | 23 958 428 |  | 319 552 702 |
-| 04 – Patrimoine archivistique et célébrations nationales | 11 179 439 | 6 515 314 | 6 105 000 |  | 23 799 753 | 23 799 753 |
-| + | 13 459 311 | 5 852 763 | 7 144 904 |  |  | 26 456 978 |
-| 07 – Patrimoine linguistique | 50 000 |  | 2 885 833 |  | 2 935 833 | 2 935 833 |
-| + |  |  | 3 029 296 |  |  | 3 029 296 |
-| 08 – Acquisition et enrichissement des collections publiques | 50 000 | 2 896 448 | 3 287 820 | 2 118 745 | 8 353 013 | 8 353 013 |
-| + | 47 818 | 2 214 754 | 2 210 380 | 3 548 483 |  | 8 021 435 |
-| 09 – Patrimoine archéologique | 5 159 000 |  | 6 138 849 |  | 11 297 849 | 11 297 849 |
-| + | 50 645 667 | 616 372 | 9 819 276 |  |  | 61 081 315 |
-| Total des AE prévues en LFI | 341 961 646 | 117 535 308 | 206 970 907 | 80 411 254 | 746 879 115 | 746 879 115 |
-| Total des AE consommées | 389 882 219 | 103 719 745 | 172 095 286 | 97 883 003 |  | 763 580 253 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Patrimoine monumental | Prévision LFI 2015 | 38 100 930 | 96 531 204 | 154 433 055 | 52 333 740 | 341 398 929 | 341 398 929 |
+| + | Consommation 2015 | 42 443 740 | 85 797 686 | 120 610 129 | 69 528 168 |  | 318 379 723 |
+| 02 – Architecture | Prévision LFI 2015 | 18 529 603 |  | 8 591 750 | 685 313 | 27 806 666 | 27 806 666 |
+| + | Consommation 2015 | 17 096 441 | 462 090 | 8 652 349 | 847 924 |  | 27 058 804 |
+| 03 – Patrimoine des musées de France | Prévision LFI 2015 | 268 892 674 | 11 592 342 | 25 528 600 | 25 273 456 | 331 287 072 | 331 287 072 |
+| + | Consommation 2015 | 266 189 242 | 8 776 080 | 20 628 952 | 23 958 428 |  | 319 552 702 |
+| 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI 2015 | 11 179 439 | 6 515 314 | 6 105 000 |  | 23 799 753 | 23 799 753 |
+| + | Consommation 2015 | 13 459 311 | 5 852 763 | 7 144 904 |  |  | 26 456 978 |
+| 07 – Patrimoine linguistique | Prévision LFI 2015 | 50 000 |  | 2 885 833 |  | 2 935 833 | 2 935 833 |
+| + | Consommation 2015 |  |  | 3 029 296 |  |  | 3 029 296 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2015 | 50 000 | 2 896 448 | 3 287 820 | 2 118 745 | 8 353 013 | 8 353 013 |
+| + | Consommation 2015 | 47 818 | 2 214 754 | 2 210 380 | 3 548 483 |  | 8 021 435 |
+| 09 – Patrimoine archéologique | Prévision LFI 2015 | 5 159 000 |  | 6 138 849 |  | 11 297 849 | 11 297 849 |
+| + | Consommation 2015 | 50 645 667 | 616 372 | 9 819 276 |  |  | 61 081 315 |
+| Total des AE prévues en LFI |  | 341 961 646 | 117 535 308 | 206 970 907 | 80 411 254 | 746 879 115 | 746 879 115 |
+| Total des AE consommées |  | 389 882 219 | 103 719 745 | 172 095 286 | 97 883 003 |  | 763 580 253 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p046-t543 pages=46 -->
+<!-- tableau id=p046-t543 pages=46 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Patrimoine monumental | 38 100 930 | 80 893 948 | 162 955 984 | 46 933 740 | 328 884 602 | 328 884 602 |
-| + | 38 213 764 | 86 042 949 | 124 772 923 | 61 672 217 |  | 310 701 853 |
-| 02 – Architecture | 18 629 603 |  | 8 591 750 | 685 313 | 27 906 666 | 27 906 666 |
-| + | 17 839 633 | 735 537 | 8 574 466 | 847 924 |  | 27 997 560 |
-| 03 – Patrimoine des musées de France | 271 192 674 | 11 967 145 | 29 677 127 | 26 873 456 | 339 710 402 | 339 710 402 |
-| + | 267 252 261 | 11 060 253 | 23 957 782 | 25 410 428 |  | 327 680 724 |
-| 04 – Patrimoine archivistique et célébrations nationales | 11 179 439 | 6 825 314 | 6 780 000 |  | 24 784 753 | 24 784 753 |
-| + | 12 547 509 | 6 122 706 | 5 263 463 |  |  | 23 933 678 |
-| 07 – Patrimoine linguistique | 50 000 |  | 2 885 833 |  | 2 935 833 | 2 935 833 |
-| + |  |  | 3 029 755 |  |  | 3 029 755 |
-| 08 – Acquisition et enrichissement des collections publiques | 50 000 | 2 896 448 | 3 287 820 | 2 118 745 | 8 353 013 | 8 353 013 |
-| + | 47 818 | 2 119 754 | 2 200 280 | 3 548 483 |  | 7 916 335 |
-| 09 – Patrimoine archéologique | 5 159 000 | 3 500 000 | 11 082 906 |  | 19 741 906 | 19 741 906 |
-| + | 50 462 412 | 3 654 645 | 13 547 546 |  |  | 67 664 603 |
-| Total des CP prévus en LFI | 344 361 646 | 106 082 855 | 225 261 420 | 76 611 254 | 752 317 175 | 752 317 175 |
-| Total des CP consommés | 386 363 397 | 109 735 844 | 181 346 215 | 91 479 052 |  | 768 924 508 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Patrimoine monumental | Prévision LFI 2015 | 38 100 930 | 80 893 948 | 162 955 984 | 46 933 740 | 328 884 602 | 328 884 602 |
+| + | Consommation 2015 | 38 213 764 | 86 042 949 | 124 772 923 | 61 672 217 |  | 310 701 853 |
+| 02 – Architecture | Prévision LFI 2015 | 18 629 603 |  | 8 591 750 | 685 313 | 27 906 666 | 27 906 666 |
+| + | Consommation 2015 | 17 839 633 | 735 537 | 8 574 466 | 847 924 |  | 27 997 560 |
+| 03 – Patrimoine des musées de France | Prévision LFI 2015 | 271 192 674 | 11 967 145 | 29 677 127 | 26 873 456 | 339 710 402 | 339 710 402 |
+| + | Consommation 2015 | 267 252 261 | 11 060 253 | 23 957 782 | 25 410 428 |  | 327 680 724 |
+| 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI 2015 | 11 179 439 | 6 825 314 | 6 780 000 |  | 24 784 753 | 24 784 753 |
+| + | Consommation 2015 | 12 547 509 | 6 122 706 | 5 263 463 |  |  | 23 933 678 |
+| 07 – Patrimoine linguistique | Prévision LFI 2015 | 50 000 |  | 2 885 833 |  | 2 935 833 | 2 935 833 |
+| + | Consommation 2015 |  |  | 3 029 755 |  |  | 3 029 755 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2015 | 50 000 | 2 896 448 | 3 287 820 | 2 118 745 | 8 353 013 | 8 353 013 |
+| + | Consommation 2015 | 47 818 | 2 119 754 | 2 200 280 | 3 548 483 |  | 7 916 335 |
+| 09 – Patrimoine archéologique | Prévision LFI 2015 | 5 159 000 | 3 500 000 | 11 082 906 |  | 19 741 906 | 19 741 906 |
+| + | Consommation 2015 | 50 462 412 | 3 654 645 | 13 547 546 |  |  | 67 664 603 |
+| Total des CP prévus en LFI |  | 344 361 646 | 106 082 855 | 225 261 420 | 76 611 254 | 752 317 175 | 752 317 175 |
+| Total des CP consommés |  | 386 363 397 | 109 735 844 | 181 346 215 | 91 479 052 |  | 768 924 508 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1427,30 +1426,30 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p054-t224 pages=54 -->
+<!-- tableau id=p054-t224 pages=54 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Patrimoine monumental |  | 349 484 516 | 352 634 516 |  | 324 109 021 | 329 659 021 |
-| + |  | 312 627 545 | 312 627 545 |  | 301 333 496 | 301 333 496 |
-| 02 – Architecture |  | 28 855 666 | 29 205 666 |  | 28 955 666 | 29 405 666 |
-| + |  | 29 669 880 | 29 669 880 |  | 28 782 050 | 28 782 050 |
-| 03 – Patrimoine des musées de France | 0 | 343 582 012 | 343 982 012 | 0 | 338 525 771 | 338 925 771 |
-| + |  | 347 694 497 | 347 694 497 |  | 342 386 936 | 342 386 936 |
-| 04 – Patrimoine archivistique et célébrations nationales |  | 43 815 083 | 44 665 083 |  | 28 422 754 | 29 272 754 |
-| + |  | 27 397 543 | 27 397 543 |  | 20 013 956 | 20 013 956 |
-| 07 – Patrimoine linguistique |  | 2 984 833 | 2 984 833 |  | 2 984 833 | 2 984 833 |
-| + |  | 3 044 793 | 3 044 793 |  | 3 074 793 | 3 074 793 |
-| 08 – Acquisition et enrichissement des collections publiques |  | 8 858 013 | 8 858 013 |  | 8 858 013 | 8 858 013 |
-| + |  | 8 833 133 | 8 833 133 |  | 8 782 127 | 8 782 127 |
-| 09 – Patrimoine archéologique |  | 130 949 152 | 130 949 152 |  | 137 913 500 | 137 913 500 |
-| + |  | 145 569 506 | 145 569 506 |  | 154 406 984 | 154 406 984 |
-| Total des crédits prévus en LFI | 0 | 908 529 275 | 913 279 275 | 0 | 869 769 558 | 877 019 558 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+50 394 222 | \+50 394 222 | 0 | \+4 608 816 | \+4 608 816 |
-| Total des crédits ouverts | 0 | 958 923 497 | 958 923 497 | 0 | 874 378 374 | 874 378 374 |
-| Total des crédits consommés |  | 874 836 897 | 874 836 897 |  | 858 780 342 | 858 780 342 |
-| Crédits ouverts - crédits consommés | 0 | \+84 086 600 | \+84 086 600 | 0 | \+15 598 032 | \+15 598 032 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Patrimoine monumental | Prévision LFI |  | 349 484 516 | 352 634 516 |  | 324 109 021 | 329 659 021 |
+| + | Consommation |  | 312 627 545 | 312 627 545 |  | 301 333 496 | 301 333 496 |
+| 02 – Architecture | Prévision LFI |  | 28 855 666 | 29 205 666 |  | 28 955 666 | 29 405 666 |
+| + | Consommation |  | 29 669 880 | 29 669 880 |  | 28 782 050 | 28 782 050 |
+| 03 – Patrimoine des musées de France | Prévision LFI | 0 | 343 582 012 | 343 982 012 | 0 | 338 525 771 | 338 925 771 |
+| + | Consommation |  | 347 694 497 | 347 694 497 |  | 342 386 936 | 342 386 936 |
+| 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI |  | 43 815 083 | 44 665 083 |  | 28 422 754 | 29 272 754 |
+| + | Consommation |  | 27 397 543 | 27 397 543 |  | 20 013 956 | 20 013 956 |
+| 07 – Patrimoine linguistique | Prévision LFI |  | 2 984 833 | 2 984 833 |  | 2 984 833 | 2 984 833 |
+| + | Consommation |  | 3 044 793 | 3 044 793 |  | 3 074 793 | 3 074 793 |
+| 08 – Acquisition et enrichissement des collections publiques | Prévision LFI |  | 8 858 013 | 8 858 013 |  | 8 858 013 | 8 858 013 |
+| + | Consommation |  | 8 833 133 | 8 833 133 |  | 8 782 127 | 8 782 127 |
+| 09 – Patrimoine archéologique | Prévision LFI |  | 130 949 152 | 130 949 152 |  | 137 913 500 | 137 913 500 |
+| + | Consommation |  | 145 569 506 | 145 569 506 |  | 154 406 984 | 154 406 984 |
+| Total des crédits prévus en LFI |  | 0 | 908 529 275 | 913 279 275 | 0 | 869 769 558 | 877 019 558 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+50 394 222 | \+50 394 222 | 0 | \+4 608 816 | \+4 608 816 |
+| Total des crédits ouverts |  | 0 | 958 923 497 | 958 923 497 | 0 | 874 378 374 | 874 378 374 |
+| Total des crédits consommés |  |  | 874 836 897 | 874 836 897 |  | 858 780 342 | 858 780 342 |
+| Crédits ouverts - crédits consommés |  | 0 | \+84 086 600 | \+84 086 600 | 0 | \+15 598 032 | \+15 598 032 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3180,25 +3179,25 @@ S’agissant des investissements, la moindre consommation anticipée au dernier 
 
 Avertissement
 
-<!-- tableau id=p093-t535 pages=93 unite="(en milliers d’euros)" -->
+<!-- tableau id=p093-t535 pages=93 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collections / recherche | 2 231 | 406 | 406 |  |  | 117 | 117 | 2 754 | 2 754 |
-| + | 2 119 | 306 | 327 |  |  | 161 | 60 | 2 586 | 2 506 |
-| Enseignement, services communs et pédagogiques | 891 | 284 | 284 |  |  |  |  | 1 175 | 1 175 |
-| + | 843 | 261 | 261 |  |  |  |  | 1 104 | 1 104 |
-| Fonctions support | 3 892 | 4 435 | 4 435 |  |  | 1 329 | 829 | 9 656 | 9 156 |
-| + | 3 628 | 4 510 | 4 718 |  |  | 836 | 566 | 8 974 | 8 912 |
-| Programmation / production culturelle | 2 019 | 2 918 | 2 918 |  |  |  |  | 4 937 | 4 937 |
-| + | 1 973 | 3 168 | 3 164 |  |  |  |  | 5 141 | 5 137 |
-| Publics | 631 | 2 387 | 2 387 |  |  |  |  | 3 018 | 3 018 |
-| + | 607 | 607 | 2 701 |  |  | 3 | 3 | 1 217 | 3 311 |
-| Recherche |  | 10 | 10 |  |  |  |  | 10 | 10 |
-| + |  | 6 | 6 |  |  |  |  | 6 | 6 |
-| Budget initial 2016 | 9 664 | 10 440 | 10 440 |  |  | 1 446 | 946 | 21 550 | 21 050 |
-| Compte financier 2016 (1) | 9 170 | 8 858 | 11 177 |  |  | 1 000 | 629 | 19 028 | 20 976 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Collections / recherche | Budget initial 2016 | 2 231 | 406 | 406 |  |  | 117 | 117 | 2 754 | 2 754 |
+| + | Compte de résultat 2016 (1) | 2 119 | 306 | 327 |  |  | 161 | 60 | 2 586 | 2 506 |
+| Enseignement, services communs et pédagogiques | Budget initial 2016 | 891 | 284 | 284 |  |  |  |  | 1 175 | 1 175 |
+| + | Compte de résultat 2016 (1) | 843 | 261 | 261 |  |  |  |  | 1 104 | 1 104 |
+| Fonctions support | Budget initial 2016 | 3 892 | 4 435 | 4 435 |  |  | 1 329 | 829 | 9 656 | 9 156 |
+| + | Compte de résultat 2016 (1) | 3 628 | 4 510 | 4 718 |  |  | 836 | 566 | 8 974 | 8 912 |
+| Programmation / production culturelle | Budget initial 2016 | 2 019 | 2 918 | 2 918 |  |  |  |  | 4 937 | 4 937 |
+| + | Compte de résultat 2016 (1) | 1 973 | 3 168 | 3 164 |  |  |  |  | 5 141 | 5 137 |
+| Publics | Budget initial 2016 | 631 | 2 387 | 2 387 |  |  |  |  | 3 018 | 3 018 |
+| + | Compte de résultat 2016 (1) | 607 | 607 | 2 701 |  |  | 3 | 3 | 1 217 | 3 311 |
+| Recherche | Budget initial 2016 |  | 10 | 10 |  |  |  |  | 10 | 10 |
+| + | Compte de résultat 2016 (1) |  | 6 | 6 |  |  |  |  | 6 | 6 |
+| Budget initial 2016 |  | 9 664 | 10 440 | 10 440 |  |  | 1 446 | 946 | 21 550 | 21 050 |
+| Compte financier 2016 (1) |  | 9 170 | 8 858 | 11 177 |  |  | 1 000 | 629 | 19 028 | 20 976 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3453,21 +3452,21 @@ Les autres ressources d’investissement sont constituées de mécénat.
 
 Avertissement
 
-<!-- tableau id=p099-t184 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t184 pages=99 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Connaissance du patrimoine et diffusion culturelle | 3 271 | 6 131 | 6 128 |  |  | 22 | 22 | 9 424 | 9 421 |
-| + | 4 114 | 4 944 | 5 169 |  |  | 89 | 80 | 9 147 | 9 363 |
-| Fonctions supports | 9 141 | 9 983 | 10 171 |  |  | 1 772 | 2 200 | 20 896 | 21 512 |
-| + | 17 559 | 7 618 | 8 182 |  |  | 1 731 | 1 731 | 26 908 | 27 472 |
-| Patrimoines | 3 617 | 12 014 | 15 076 |  |  | 33 527 | 35 863 | 49 158 | 54 556 |
-| + | 7 385 | 12 559 | 13 922 |  |  | 41 220 | 27 388 | 61 164 | 48 695 |
-| Publics | 33 027 | 12 093 | 12 115 |  |  | 104 878 | 19 051 | 149 998 | 64 193 |
-| + | 20 098 | 8 574 | 8 896 |  |  | 6 306 | 3 923 | 34 978 | 32 917 |
-| Budget initial 2016 | 49 056 | 40 221 | 43 490 |  |  | 140 199 | 57 136 | 229 476 | 149 682 |
-| Compte financier 2016 (1) | 49 156 | 33 695 | 36 169 |  |  | 49 346 | 33 122 | 132 197 | 118 447 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance du patrimoine et diffusion culturelle | Budget initial 2016 | 3 271 | 6 131 | 6 128 |  |  | 22 | 22 | 9 424 | 9 421 |
+| + | Compte de résultat 2016 (1) | 4 114 | 4 944 | 5 169 |  |  | 89 | 80 | 9 147 | 9 363 |
+| Fonctions supports | Budget initial 2016 | 9 141 | 9 983 | 10 171 |  |  | 1 772 | 2 200 | 20 896 | 21 512 |
+| + | Compte de résultat 2016 (1) | 17 559 | 7 618 | 8 182 |  |  | 1 731 | 1 731 | 26 908 | 27 472 |
+| Patrimoines | Budget initial 2016 | 3 617 | 12 014 | 15 076 |  |  | 33 527 | 35 863 | 49 158 | 54 556 |
+| + | Compte de résultat 2016 (1) | 7 385 | 12 559 | 13 922 |  |  | 41 220 | 27 388 | 61 164 | 48 695 |
+| Publics | Budget initial 2016 | 33 027 | 12 093 | 12 115 |  |  | 104 878 | 19 051 | 149 998 | 64 193 |
+| + | Compte de résultat 2016 (1) | 20 098 | 8 574 | 8 896 |  |  | 6 306 | 3 923 | 34 978 | 32 917 |
+| Budget initial 2016 |  | 49 056 | 40 221 | 43 490 |  |  | 140 199 | 57 136 | 229 476 | 149 682 |
+| Compte financier 2016 (1) |  | 49 156 | 33 695 | 36 169 |  |  | 49 346 | 33 122 | 132 197 | 118 447 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3690,23 +3689,23 @@ La capacité d’autofinancement s’élève à 4 836 k€ contre 1 826 k€ au 
 
 Avertissement
 
-<!-- tableau id=p104-t322 pages=104 unite="(en milliers d’euros)" -->
+<!-- tableau id=p104-t322 pages=104 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 12 771 | 10 439 | 20 319 |  |  | 11 043 | 9 187 | 34 253 | 42 277 |
-| + | 11 560 | 13 495 | 20 077 |  |  | 11 700 | 7 812 | 36 755 | 39 449 |
-| Collections/recherches | 8 401 | 2 990 | 3 009 |  |  | 1 657 | 1 657 | 13 048 | 13 067 |
-| + | 9 535 | 3 114 | 3 064 | 0 | 0 | 3 214 | 3 626 | 15 863 | 16 225 |
-| Programmation / production | 10 022 | 8 623 | 8 970 |  |  | 250 | 250 | 18 895 | 19 242 |
-| + | 10 365 | 9 744 | 9 819 |  |  | 297 | 275 | 20 406 | 20 459 |
-| Public | 16 628 | 4 083 | 4 077 |  |  |  |  | 20 711 | 20 705 |
-| + | 14 537 | 4 121 | 4 091 |  |  |  |  | 18 658 | 18 628 |
-| Support | 10 859 | 8 581 | 8 177 |  |  | 2 791 | 2 217 | 22 231 | 21 253 |
-| + | 12 527 | 8 205 | 8 008 |  |  | 2 152 | 1 954 | 22 884 | 22 489 |
-| Budget initial 2016 | 58 681 | 34 716 | 44 552 |  |  | 15 741 | 13 311 | 109 138 | 116 544 |
-| Compte financier 2016 (1) | 58 524 | 38 679 | 45 059 | 0 | 0 | 17 363 | 13 667 | 114 566 | 117 250 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial 2016 | 12 771 | 10 439 | 20 319 |  |  | 11 043 | 9 187 | 34 253 | 42 277 |
+| + | Compte de résultat 2016 (1) | 11 560 | 13 495 | 20 077 |  |  | 11 700 | 7 812 | 36 755 | 39 449 |
+| Collections/recherches | Budget initial 2016 | 8 401 | 2 990 | 3 009 |  |  | 1 657 | 1 657 | 13 048 | 13 067 |
+| + | Compte de résultat 2016 (1) | 9 535 | 3 114 | 3 064 | 0 | 0 | 3 214 | 3 626 | 15 863 | 16 225 |
+| Programmation / production | Budget initial 2016 | 10 022 | 8 623 | 8 970 |  |  | 250 | 250 | 18 895 | 19 242 |
+| + | Compte de résultat 2016 (1) | 10 365 | 9 744 | 9 819 |  |  | 297 | 275 | 20 406 | 20 459 |
+| Public | Budget initial 2016 | 16 628 | 4 083 | 4 077 |  |  |  |  | 20 711 | 20 705 |
+| + | Compte de résultat 2016 (1) | 14 537 | 4 121 | 4 091 |  |  |  |  | 18 658 | 18 628 |
+| Support | Budget initial 2016 | 10 859 | 8 581 | 8 177 |  |  | 2 791 | 2 217 | 22 231 | 21 253 |
+| + | Compte de résultat 2016 (1) | 12 527 | 8 205 | 8 008 |  |  | 2 152 | 1 954 | 22 884 | 22 489 |
+| Budget initial 2016 |  | 58 681 | 34 716 | 44 552 |  |  | 15 741 | 13 311 | 109 138 | 116 544 |
+| Compte financier 2016 (1) |  | 58 524 | 38 679 | 45 059 | 0 | 0 | 17 363 | 13 667 | 114 566 | 117 250 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4211,21 +4210,21 @@ Le résultat s’établit à 8,1 M€ au 31 décembre 2016, soit une baisse de 4
 
 Avertissement
 
-<!-- tableau id=p114-t685 pages=114-115 unite="(en milliers d’euros)" -->
+<!-- tableau id=p114-t685 pages=114-115 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres | 3 978 | 15 557 | 14 555 |  |  | 29 847 | 28 302 | 49 382 | 46 835 |
-| + | 4 189 | 15 943 | 14 859 | 0 | 0 | 20 051 | 31 999 | 40 183 | 51 047 |
-| Connaissance du patrimoine et diffusion culturelle | 2 494 | 5 571 | 5 271 | 0 | 0 | 38 | 38 | 8 103 | 7 803 |
-| + | 2 521 | 8 165 | 7 930 |  |  | 47 | 32 | 10 733 | 10 483 |
-| Fonctions de soutien | 6 289 | 6 618 | 6 564 | 0 | 0 | 885 | 785 | 13 792 | 13 638 |
-| + | 6 425 | 6 186 | 5 766 |  |  | 1 025 | 743 | 13 636 | 12 934 |
-| Publics | 6 593 | 8 540 | 7 938 | 0 | 0 | 523 | 448 | 15 656 | 14 979 |
-| + | 6 466 | 12 500 | 8 588 | 0 | 0 | 461 | 302 | 19 427 | 15 356 |
-| Budget initial 2016 | 19 354 | 36 286 | 34 328 | 0 | 0 | 31 293 | 29 573 | 86 933 | 83 255 |
-| Compte financier 2016 (1) | 19 601 | 42 794 | 37 143 | 0 | 0 | 21 584 | 33 076 | 83 979 | 89 820 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres | Budget initial 2016 | 3 978 | 15 557 | 14 555 |  |  | 29 847 | 28 302 | 49 382 | 46 835 |
+| + | Compte de résultat 2016 (1) | 4 189 | 15 943 | 14 859 | 0 | 0 | 20 051 | 31 999 | 40 183 | 51 047 |
+| Connaissance du patrimoine et diffusion culturelle | Budget initial 2016 | 2 494 | 5 571 | 5 271 | 0 | 0 | 38 | 38 | 8 103 | 7 803 |
+| + | Compte de résultat 2016 (1) | 2 521 | 8 165 | 7 930 |  |  | 47 | 32 | 10 733 | 10 483 |
+| Fonctions de soutien | Budget initial 2016 | 6 289 | 6 618 | 6 564 | 0 | 0 | 885 | 785 | 13 792 | 13 638 |
+| + | Compte de résultat 2016 (1) | 6 425 | 6 186 | 5 766 |  |  | 1 025 | 743 | 13 636 | 12 934 |
+| Publics | Budget initial 2016 | 6 593 | 8 540 | 7 938 | 0 | 0 | 523 | 448 | 15 656 | 14 979 |
+| + | Compte de résultat 2016 (1) | 6 466 | 12 500 | 8 588 | 0 | 0 | 461 | 302 | 19 427 | 15 356 |
+| Budget initial 2016 |  | 19 354 | 36 286 | 34 328 | 0 | 0 | 31 293 | 29 573 | 86 933 | 83 255 |
+| Compte financier 2016 (1) |  | 19 601 | 42 794 | 37 143 | 0 | 0 | 21 584 | 33 076 | 83 979 | 89 820 |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -4459,23 +4458,23 @@ Les recettes propres de l’établissement se décomposent principalement comme 
 
 Avertissement
 
-<!-- tableau id=p119-t509 pages=119 unite="(en milliers d’euros)" -->
+<!-- tableau id=p119-t509 pages=119 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments | 42 | 2 359 | 2 359 |  |  | 10 586 | 8 488 | 12 987 | 10 889 |
-| + | 0 | 1 782 | 1 782 |  |  | 11 372 | 9 640 | 13 154 | 11 422 |
-| Collections / activités scientifiques et de recherche | 102 | 404 | 404 |  |  | 943 | 943 | 1 449 | 1 449 |
-| + | 0 | 281 | 281 |  |  | 1 497 | 1 349 | 1 778 | 1 630 |
-| Festival de l'histoire de l'art |  | 690 | 690 |  |  |  |  | 690 | 690 |
-| + |  | 1 465 | 1 463 |  |  |  |  | 1 465 | 1 463 |
-| Fonction support | 338 | 1 008 | 1 008 |  |  | 157 | 157 | 1 503 | 1 503 |
-| + | 442 | 810 | 810 |  |  | 120 | 103 | 1 372 | 1 355 |
-| Publics | 21 | 1 109 | 1 109 |  |  | 16 | 16 | 1 146 | 1 146 |
-| + |  | 1 370 | 1 370 |  |  | 158 | 157 | 1 528 | 1 527 |
-| Budget initial 2016 | 503 | 5 570 | 5 570 |  |  | 11 702 | 9 604 | 17 775 | 15 677 |
-| Compte financier 2016 (1) | 442 | 5 708 | 5 706 |  |  | 13 147 | 11 249 | 19 297 | 17 397 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | Budget initial 2016 | 42 | 2 359 | 2 359 |  |  | 10 586 | 8 488 | 12 987 | 10 889 |
+| + | Compte de résultat 2016 (1) | 0 | 1 782 | 1 782 |  |  | 11 372 | 9 640 | 13 154 | 11 422 |
+| Collections / activités scientifiques et de recherche | Budget initial 2016 | 102 | 404 | 404 |  |  | 943 | 943 | 1 449 | 1 449 |
+| + | Compte de résultat 2016 (1) | 0 | 281 | 281 |  |  | 1 497 | 1 349 | 1 778 | 1 630 |
+| Festival de l'histoire de l'art | Budget initial 2016 |  | 690 | 690 |  |  |  |  | 690 | 690 |
+| + | Compte de résultat 2016 (1) |  | 1 465 | 1 463 |  |  |  |  | 1 465 | 1 463 |
+| Fonction support | Budget initial 2016 | 338 | 1 008 | 1 008 |  |  | 157 | 157 | 1 503 | 1 503 |
+| + | Compte de résultat 2016 (1) | 442 | 810 | 810 |  |  | 120 | 103 | 1 372 | 1 355 |
+| Publics | Budget initial 2016 | 21 | 1 109 | 1 109 |  |  | 16 | 16 | 1 146 | 1 146 |
+| + | Compte de résultat 2016 (1) |  | 1 370 | 1 370 |  |  | 158 | 157 | 1 528 | 1 527 |
+| Budget initial 2016 |  | 503 | 5 570 | 5 570 |  |  | 11 702 | 9 604 | 17 775 | 15 677 |
+| Compte financier 2016 (1) |  | 442 | 5 708 | 5 706 |  |  | 13 147 | 11 249 | 19 297 | 17 397 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -5068,30 +5067,30 @@ La capacité d’autofinancement de 2 177 k€ augmente de 6,7 % par rapport à 
 
 Avertissement
 
-<!-- tableau id=p131-t524 pages=131 unite="(en milliers d’euros)" -->
+<!-- tableau id=p131-t524 pages=131 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 467 | 10 642 | 4 893 |  |  | 1 284 | 1 339 | 12 393 | 6 699 |
-| + | 468 | 10 150 | 4 799 |  |  | 1 314 | 1 123 | 11 932 | 6 390 |
-| Collections, activités scientifiques et recherche | 627 | 597 | 571 |  |  | 400 | 400 | 1 624 | 1 598 |
-| + | 631 | 398 | 353 |  |  | 229 | 229 | 1 258 | 1 213 |
-| Enseignement, services communs et pédagogiques |  | 33 | 33 |  |  |  |  | 33 | 33 |
-| + | 0 | 16 | 17 |  |  |  |  | 16 | 17 |
-| Fonctions support | 2 081 | 2 010 | 2 035 |  |  | 305 | 305 | 4 396 | 4 421 |
-| + | 1 870 | 2 098 | 1 920 |  |  | 300 | 302 | 4 268 | 4 092 |
-| Partenariats-média | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Programmation et production culturelle | 1 604 | 7 373 | 5 650 |  |  | 151 | 154 | 9 128 | 7 408 |
-| + | 1 695 | 6 136 | 6 030 |  |  | 158 | 113 | 7 989 | 7 838 |
-| Publics | 698 | 4 050 | 3 725 |  |  | 190 | 190 | 4 938 | 4 613 |
-| + | 745 | 3 421 | 3 494 |  |  | 18 | 18 | 4 184 | 4 257 |
-| Recherche |  | 164 | 153 |  |  |  |  | 164 | 153 |
-| + |  | 142 | 144 |  |  |  |  | 142 | 144 |
-| Valorisation et diffusion culturelle |  | 47 | 47 |  |  |  |  | 47 | 47 |
-| + |  | 36 | 36 |  |  |  |  | 36 | 36 |
-| Budget initial 2016 | 5 477 | 24 916 | 17 107 | 0 | 0 | 2 330 | 2 388 | 32 723 | 24 972 |
-| Compte financier 2016 (1) | 5 409 | 22 397 | 16 793 |  |  | 2 019 | 1 785 | 29 825 | 23 987 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial 2016 | 467 | 10 642 | 4 893 |  |  | 1 284 | 1 339 | 12 393 | 6 699 |
+| + | Compte de résultat 2016 (1) | 468 | 10 150 | 4 799 |  |  | 1 314 | 1 123 | 11 932 | 6 390 |
+| Collections, activités scientifiques et recherche | Budget initial 2016 | 627 | 597 | 571 |  |  | 400 | 400 | 1 624 | 1 598 |
+| + | Compte de résultat 2016 (1) | 631 | 398 | 353 |  |  | 229 | 229 | 1 258 | 1 213 |
+| Enseignement, services communs et pédagogiques | Budget initial 2016 |  | 33 | 33 |  |  |  |  | 33 | 33 |
+| + | Compte de résultat 2016 (1) | 0 | 16 | 17 |  |  |  |  | 16 | 17 |
+| Fonctions support | Budget initial 2016 | 2 081 | 2 010 | 2 035 |  |  | 305 | 305 | 4 396 | 4 421 |
+| + | Compte de résultat 2016 (1) | 1 870 | 2 098 | 1 920 |  |  | 300 | 302 | 4 268 | 4 092 |
+| Partenariats-média |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Programmation et production culturelle | Budget initial 2016 | 1 604 | 7 373 | 5 650 |  |  | 151 | 154 | 9 128 | 7 408 |
+| + | Compte de résultat 2016 (1) | 1 695 | 6 136 | 6 030 |  |  | 158 | 113 | 7 989 | 7 838 |
+| Publics | Budget initial 2016 | 698 | 4 050 | 3 725 |  |  | 190 | 190 | 4 938 | 4 613 |
+| + | Compte de résultat 2016 (1) | 745 | 3 421 | 3 494 |  |  | 18 | 18 | 4 184 | 4 257 |
+| Recherche | Budget initial 2016 |  | 164 | 153 |  |  |  |  | 164 | 153 |
+| + | Compte de résultat 2016 (1) |  | 142 | 144 |  |  |  |  | 142 | 144 |
+| Valorisation et diffusion culturelle | Budget initial 2016 |  | 47 | 47 |  |  |  |  | 47 | 47 |
+| + | Compte de résultat 2016 (1) |  | 36 | 36 |  |  |  |  | 36 | 36 |
+| Budget initial 2016 |  | 5 477 | 24 916 | 17 107 | 0 | 0 | 2 330 | 2 388 | 32 723 | 24 972 |
+| Compte financier 2016 (1) |  | 5 409 | 22 397 | 16 793 |  |  | 2 019 | 1 785 | 29 825 | 23 987 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -5294,23 +5293,23 @@ Nota : l'écart avec le tableau relatif au financement de l’État s'explique p
 
 Avertissement
 
-<!-- tableau id=p136-t446 pages=136 unite="(en milliers d’euros)" -->
+<!-- tableau id=p136-t446 pages=136 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 1 057 | 10 288 | 10 500 |  |  | 8 165 | 4 989 | 19 510 | 16 546 |
-| + | 972 | 10 226 | 9 995 |  |  | 1 460 | 1 550 | 12 658 | 12 517 |
-| Collections / recherche | 254 | 1 298 | 1 248 |  |  | 6 676 | 6 556 | 8 228 | 8 058 |
-| + | 286 | 1 192 | 1 216 |  |  | 4 959 | 5 158 | 6 437 | 6 660 |
-| Fonctions support | 4 157 | 4 140 | 4 133 |  |  | 1 910 | 1 844 | 10 207 | 10 134 |
-| + | 3 982 | 4 834 | 4 468 |  |  | 800 | 671 | 9 616 | 9 121 |
-| Programmation / production culturelle | 1 750 | 6 513 | 6 479 |  |  | 192 | 192 | 8 455 | 8 421 |
-| + | 1 190 | 6 631 | 7 118 |  |  | 200 | 203 | 8 021 | 8 511 |
-| Publics | 5 332 | 2 343 | 2 343 |  |  | 2 | 2 | 7 677 | 7 677 |
-| + | 5 252 | 2 039 | 2 006 |  |  |  |  | 7 291 | 7 258 |
-| Budget initial 2016 | 12 550 | 24 582 | 24 703 |  |  | 16 945 | 13 583 | 54 077 | 50 836 |
-| Compte financier 2016 (1) | 11 682 | 24 922 | 24 803 |  |  | 7 419 | 7 582 | 44 023 | 44 067 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial 2016 | 1 057 | 10 288 | 10 500 |  |  | 8 165 | 4 989 | 19 510 | 16 546 |
+| + | Compte de résultat 2016 (1) | 972 | 10 226 | 9 995 |  |  | 1 460 | 1 550 | 12 658 | 12 517 |
+| Collections / recherche | Budget initial 2016 | 254 | 1 298 | 1 248 |  |  | 6 676 | 6 556 | 8 228 | 8 058 |
+| + | Compte de résultat 2016 (1) | 286 | 1 192 | 1 216 |  |  | 4 959 | 5 158 | 6 437 | 6 660 |
+| Fonctions support | Budget initial 2016 | 4 157 | 4 140 | 4 133 |  |  | 1 910 | 1 844 | 10 207 | 10 134 |
+| + | Compte de résultat 2016 (1) | 3 982 | 4 834 | 4 468 |  |  | 800 | 671 | 9 616 | 9 121 |
+| Programmation / production culturelle | Budget initial 2016 | 1 750 | 6 513 | 6 479 |  |  | 192 | 192 | 8 455 | 8 421 |
+| + | Compte de résultat 2016 (1) | 1 190 | 6 631 | 7 118 |  |  | 200 | 203 | 8 021 | 8 511 |
+| Publics | Budget initial 2016 | 5 332 | 2 343 | 2 343 |  |  | 2 | 2 | 7 677 | 7 677 |
+| + | Compte de résultat 2016 (1) | 5 252 | 2 039 | 2 006 |  |  |  |  | 7 291 | 7 258 |
+| Budget initial 2016 |  | 12 550 | 24 582 | 24 703 |  |  | 16 945 | 13 583 | 54 077 | 50 836 |
+| Compte financier 2016 (1) |  | 11 682 | 24 922 | 24 803 |  |  | 7 419 | 7 582 | 44 023 | 44 067 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -6643,38 +6642,38 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p169-t255 pages=169 -->
+<!-- tableau id=p169-t255 pages=169 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 267 869 304 | 5 700 000 | 386 271 617 | 9 566 000 | 669 406 921 | 669 406 921 |
-| + et à la diffusion du spectacle vivant | 273 804 779 | 107 267 | 386 727 730 | 14 119 953 | 674 759 729 |  |
-| 02 – Soutien à la création, à la production | 15 295 983 | 6 086 834 | 43 496 850 | 2 960 000 | 67 839 667 | 68 189 667 |
-| + et à la diffusion des arts plastiques | 16 466 102 | 1 598 498 | 45 042 918 | 5 301 400 | 68 408 918 |  |
-| Total des AE prévues en LFI | 283 165 287 | 11 786 834 | 429 768 467 | 12 526 000 | 737 246 588 | 737 596 588 |
-| Ouvertures par voie de FDC et ADP | \+837 990 |  |  |  | \+837 990 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+10 865 715 |  |  |  | \+10 865 715 |  |
-| Total des AE ouvertes | 748 950 293 |  |  |  | 748 950 293 |  |
-| Total des AE consommées | 290 270 881 | 1 705 765 | 431 770 648 | 19 421 353 | 743 168 647 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2016 | 267 869 304 | 5 700 000 | 386 271 617 | 9 566 000 | 669 406 921 | 669 406 921 |
+| + et à la diffusion du spectacle vivant | Consommation 2016 | 273 804 779 | 107 267 | 386 727 730 | 14 119 953 | 674 759 729 |  |
+| 02 – Soutien à la création, à la production | Prévision LFI 2016 | 15 295 983 | 6 086 834 | 43 496 850 | 2 960 000 | 67 839 667 | 68 189 667 |
+| + et à la diffusion des arts plastiques | Consommation 2016 | 16 466 102 | 1 598 498 | 45 042 918 | 5 301 400 | 68 408 918 |  |
+| Total des AE prévues en LFI |  | 283 165 287 | 11 786 834 | 429 768 467 | 12 526 000 | 737 246 588 | 737 596 588 |
+| Ouvertures par voie de FDC et ADP |  | \+837 990 |  |  |  | \+837 990 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+10 865 715 |  |  |  | \+10 865 715 |  |
+| Total des AE ouvertes |  | 748 950 293 |  |  |  | 748 950 293 |  |
+| Total des AE consommées |  | 290 270 881 | 1 705 765 | 431 770 648 | 19 421 353 | 743 168 647 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p169-t470 pages=169 -->
+<!-- tableau id=p169-t470 pages=169 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 267 869 304 | 8 540 000 | 383 046 134 | 16 966 000 | 676 421 438 | 676 421 438 |
-| + et à la diffusion du spectacle vivant | 273 962 953 | 3 064 480 | 381 628 440 | 21 958 953 | 680 614 826 |  |
-| 02 – Soutien à la création, à la production | 15 162 413 | 6 026 834 | 46 817 659 | 2 960 000 | 70 966 906 | 71 316 906 |
-| + et à la diffusion des arts plastiques | 16 326 437 | 1 425 349 | 44 886 421 | 5 301 400 | 67 939 607 |  |
-| Total des CP prévus en LFI | 283 031 717 | 14 566 834 | 429 863 793 | 19 926 000 | 747 388 344 | 747 738 344 |
-| Ouvertures par voie de FDC et ADP | \+487 990 |  |  |  | \+487 990 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+1 203 893 |  |  |  | \+1 203 893 |  |
-| Total des CP ouverts | 749 080 227 |  |  |  | 749 080 227 |  |
-| Total des CP consommés | 290 289 390 | 4 489 829 | 426 514 861 | 27 260 353 | 748 554 433 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2016 | 267 869 304 | 8 540 000 | 383 046 134 | 16 966 000 | 676 421 438 | 676 421 438 |
+| + et à la diffusion du spectacle vivant | Consommation 2016 | 273 962 953 | 3 064 480 | 381 628 440 | 21 958 953 | 680 614 826 |  |
+| 02 – Soutien à la création, à la production | Prévision LFI 2016 | 15 162 413 | 6 026 834 | 46 817 659 | 2 960 000 | 70 966 906 | 71 316 906 |
+| + et à la diffusion des arts plastiques | Consommation 2016 | 16 326 437 | 1 425 349 | 44 886 421 | 5 301 400 | 67 939 607 |  |
+| Total des CP prévus en LFI |  | 283 031 717 | 14 566 834 | 429 863 793 | 19 926 000 | 747 388 344 | 747 738 344 |
+| Ouvertures par voie de FDC et ADP |  | \+487 990 |  |  |  | \+487 990 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+1 203 893 |  |  |  | \+1 203 893 |  |
+| Total des CP ouverts |  | 749 080 227 |  |  |  | 749 080 227 |  |
+| Total des CP consommés |  | 290 289 390 | 4 489 829 | 426 514 861 | 27 260 353 | 748 554 433 |  |
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -6684,32 +6683,32 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p170-t255 pages=170 -->
+<!-- tableau id=p170-t255 pages=170 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 261 455 119 | 6 600 000 | 381 816 165 | 8 916 000 | 658 787 284 | 658 787 284 |
-| + et à la diffusion du spectacle vivant | 262 067 458 | -1 159 526 | 378 318 752 | 24 506 030 |  | 663 732 714 |
-| 02 – Soutien à la création, à la production | 14 515 463 | 2 906 834 | 40 618 000 | 2 710 000 | 60 750 297 | 61 100 297 |
-| + et à la diffusion des arts plastiques | 14 947 583 | 609 338 | 40 656 142 | 2 932 128 |  | 59 145 191 |
-| Total des AE prévues en LFI | 275 970 582 | 9 506 834 | 422 434 165 | 11 626 000 | 719 537 581 | 719 887 581 |
-| Total des AE consommées | 277 015 041 | -550 188 | 418 974 894 | 27 438 158 |  | 722 877 905 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2015 | 261 455 119 | 6 600 000 | 381 816 165 | 8 916 000 | 658 787 284 | 658 787 284 |
+| + et à la diffusion du spectacle vivant | Consommation 2015 | 262 067 458 | -1 159 526 | 378 318 752 | 24 506 030 |  | 663 732 714 |
+| 02 – Soutien à la création, à la production | Prévision LFI 2015 | 14 515 463 | 2 906 834 | 40 618 000 | 2 710 000 | 60 750 297 | 61 100 297 |
+| + et à la diffusion des arts plastiques | Consommation 2015 | 14 947 583 | 609 338 | 40 656 142 | 2 932 128 |  | 59 145 191 |
+| Total des AE prévues en LFI |  | 275 970 582 | 9 506 834 | 422 434 165 | 11 626 000 | 719 537 581 | 719 887 581 |
+| Total des AE consommées |  | 277 015 041 | -550 188 | 418 974 894 | 27 438 158 |  | 722 877 905 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p170-t428 pages=170 -->
+<!-- tableau id=p170-t428 pages=170 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | 261 455 119 | 16 205 329 | 383 013 662 | 8 916 000 | 669 590 110 | 669 590 110 |
-| + et à la diffusion du spectacle vivant | 261 809 705 | 4 076 702 | 386 519 285 | 22 706 030 |  | 675 111 722 |
-| 02 – Soutien à la création, à la production | 14 515 463 | 2 846 834 | 46 402 809 | 2 710 000 | 66 475 106 | 66 825 106 |
-| + et à la diffusion des arts plastiques | 15 033 836 | 1 038 133 | 46 728 187 | 2 932 128 |  | 65 732 284 |
-| Total des CP prévus en LFI | 275 970 582 | 19 052 163 | 429 416 471 | 11 626 000 | 736 065 216 | 736 415 216 |
-| Total des CP consommés | 276 843 541 | 5 114 835 | 433 247 472 | 25 638 158 |  | 740 844 006 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la production | Prévision LFI 2015 | 261 455 119 | 16 205 329 | 383 013 662 | 8 916 000 | 669 590 110 | 669 590 110 |
+| + et à la diffusion du spectacle vivant | Consommation 2015 | 261 809 705 | 4 076 702 | 386 519 285 | 22 706 030 |  | 675 111 722 |
+| 02 – Soutien à la création, à la production | Prévision LFI 2015 | 14 515 463 | 2 846 834 | 46 402 809 | 2 710 000 | 66 475 106 | 66 825 106 |
+| + et à la diffusion des arts plastiques | Consommation 2015 | 15 033 836 | 1 038 133 | 46 728 187 | 2 932 128 |  | 65 732 284 |
+| Total des CP prévus en LFI |  | 275 970 582 | 19 052 163 | 429 416 471 | 11 626 000 | 736 065 216 | 736 415 216 |
+| Total des CP consommés |  | 276 843 541 | 5 114 835 | 433 247 472 | 25 638 158 |  | 740 844 006 |
 <!-- /tableau -->
 
 <!-- p. 171 -->
@@ -6905,20 +6904,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p176-t224 pages=176 -->
+<!-- tableau id=p176-t224 pages=176 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la |  | 669 406 921 | 669 406 921 |  | 676 421 438 | 676 421 438 |
-| + production et à la diffusion du spectacle vivant |  | 674 759 729 | 674 759 729 |  | 680 614 826 | 680 614 826 |
-| 02 – Soutien à la création, à la |  | 67 839 667 | 68 189 667 |  | 70 966 906 | 71 316 906 |
-| + production et à la diffusion des arts plastiques |  | 68 408 918 | 68 408 918 |  | 67 939 607 | 67 939 607 |
-| Total des crédits prévus en LFI |  | 737 246 588 | 737 596 588 |  | 747 388 344 | 747 738 344 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+11 703 705 | \+11 703 705 | 0 | \+1 691 883 | \+1 691 883 |
-| Total des crédits ouverts | 0 | 748 950 293 | 748 950 293 | 0 | 749 080 227 | 749 080 227 |
-| Total des crédits consommés |  | 743 168 647 | 743 168 647 |  | 748 554 433 | 748 554 433 |
-| Crédits ouverts - crédits consommés | 0 | \+5 781 646 | \+5 781 646 | 0 | \+525 794 | \+525 794 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à la création, à la | Prévision LFI |  | 669 406 921 | 669 406 921 |  | 676 421 438 | 676 421 438 |
+| + production et à la diffusion du spectacle vivant | Consommation |  | 674 759 729 | 674 759 729 |  | 680 614 826 | 680 614 826 |
+| 02 – Soutien à la création, à la | Prévision LFI |  | 67 839 667 | 68 189 667 |  | 70 966 906 | 71 316 906 |
+| + production et à la diffusion des arts plastiques | Consommation |  | 68 408 918 | 68 408 918 |  | 67 939 607 | 67 939 607 |
+| Total des crédits prévus en LFI |  |  | 737 246 588 | 737 596 588 |  | 747 388 344 | 747 738 344 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+11 703 705 | \+11 703 705 | 0 | \+1 691 883 | \+1 691 883 |
+| Total des crédits ouverts |  | 0 | 748 950 293 | 748 950 293 | 0 | 749 080 227 | 749 080 227 |
+| Total des crédits consommés |  |  | 743 168 647 | 743 168 647 |  | 748 554 433 | 748 554 433 |
+| Crédits ouverts - crédits consommés |  | 0 | \+5 781 646 | \+5 781 646 | 0 | \+525 794 | \+525 794 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -8578,23 +8577,23 @@ Au niveau du compte de résultat, les charges totales se sont élevées à 38 22
 
 Avertissement
 
-<!-- tableau id=p218-t352 pages=218 unite="(en milliers d’euros)" -->
+<!-- tableau id=p218-t352 pages=218 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments monuments historiques | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 10 | 10 | 10 | 10 |
-| Dépenses artistiques | 2 520 | 2 315 | 2 346 | 0 | 0 | 0 | 0 | 4 835 | 4 866 |
-| + | 2 124 | 2 197 | 2 077 | 0 | 0 | 0 | 0 | 4 321 | 4 201 |
-| Education artistique et culturelle - | 48 | 10 | 10 | 0 | 0 | 0 | 0 | 58 | 58 |
-| Médiation | 70 | 3 | 2 | 0 | 0 | 0 | 0 | 73 | 72 |
-| Théâtre en ordre de marche | 26 674 | 4 613 | 3 780 | 0 | 0 | 1 290 | 1 120 | 32 577 | 31 574 |
-| + | 26 702 | 1 102 | 3 499 | 0 | 0 | 3 923 | 1 091 | 31 727 | 31 292 |
-| Valorisation culturelle et commerciale | 535 | 262 | 262 | 0 | 0 | 0 | 0 | 797 | 797 |
-| + | 451 | 381 | 367 | 0 | 0 | 0 | 0 | 832 | 818 |
-| Budget initial 2016 | 29 777 | 7 200 | 6 398 | 0 | 0 | 1 290 | 1 120 | 38 267 | 37 295 |
-| Compte financier 2016 (1) | 29 347 | 3 683 | 5 945 | 0 | 0 | 3 933 | 1 101 | 36 963 | 36 393 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments monuments historiques | Budget initial 2016 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2016 (1) | 0 | 0 | 0 | 0 | 0 | 10 | 10 | 10 | 10 |
+| Dépenses artistiques | Budget initial 2016 | 2 520 | 2 315 | 2 346 | 0 | 0 | 0 | 0 | 4 835 | 4 866 |
+| + | Compte de résultat 2016 (1) | 2 124 | 2 197 | 2 077 | 0 | 0 | 0 | 0 | 4 321 | 4 201 |
+| Education artistique et culturelle - |  | 48 | 10 | 10 | 0 | 0 | 0 | 0 | 58 | 58 |
+| Médiation |  | 70 | 3 | 2 | 0 | 0 | 0 | 0 | 73 | 72 |
+| Théâtre en ordre de marche | Budget initial 2016 | 26 674 | 4 613 | 3 780 | 0 | 0 | 1 290 | 1 120 | 32 577 | 31 574 |
+| + | Compte de résultat 2016 (1) | 26 702 | 1 102 | 3 499 | 0 | 0 | 3 923 | 1 091 | 31 727 | 31 292 |
+| Valorisation culturelle et commerciale | Budget initial 2016 | 535 | 262 | 262 | 0 | 0 | 0 | 0 | 797 | 797 |
+| + | Compte de résultat 2016 (1) | 451 | 381 | 367 | 0 | 0 | 0 | 0 | 832 | 818 |
+| Budget initial 2016 |  | 29 777 | 7 200 | 6 398 | 0 | 0 | 1 290 | 1 120 | 38 267 | 37 295 |
+| Compte financier 2016 (1) |  | 29 347 | 3 683 | 5 945 | 0 | 0 | 3 933 | 1 101 | 36 963 | 36 393 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -8831,23 +8830,23 @@ L’exercice 2016 se solde par un résultat bénéficiaire de 343 k€. Les opé
 
 Avertissement
 
-<!-- tableau id=p223-t696 pages=223-224 unite="(en milliers d’euros)" -->
+<!-- tableau id=p223-t696 pages=223-224 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 0 | 10 928 | 10 928 | 0 | 0 | 0 | 0 | 10 928 | 10 928 |
-| + |  | 9 800 | 9 753 |  |  |  |  | 9 800 | 9 753 |
-| Education artistique et culturelle - | 0 | 515 | 515 | 0 | 0 | 0 | 0 | 515 | 515 |
-| Médiation |  | 629 | 626 |  |  | 9 | 9 | 638 | 635 |
-| Exploitation et valorisation du site | 0 | 6 592 | 6 592 | 0 | 0 | 4 087 | 4 998 | 10 679 | 11 590 |
-| + |  | 6 751 | 6 785 |  |  | 3 956 | 4 450 | 10 707 | 11 235 |
-| Fonctions support | 12 532 | 2 336 | 2 336 | 0 | 0 | 481 | 487 | 15 349 | 15 355 |
-| + | 12 673 | 2 340 | 2 219 |  |  | 760 | 716 | 15 773 | 15 608 |
-| Valorisation culturelle | 0 | 937 | 937 | 0 | 0 | 20 | 20 | 957 | 957 |
-| + |  | 1 025 | 1 012 |  |  |  |  | 1 025 | 1 012 |
-| Budget initial 2016 | 12 532 | 21 308 | 21 308 | 0 | 0 | 4 588 | 5 505 | 38 428 | 39 345 |
-| Compte financier 2016 (1) | 12 673 | 20 545 | 20 395 |  |  | 4 725 | 5 175 | 37 943 | 38 243 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial 2016 | 0 | 10 928 | 10 928 | 0 | 0 | 0 | 0 | 10 928 | 10 928 |
+| + | Compte de résultat 2016 (1) |  | 9 800 | 9 753 |  |  |  |  | 9 800 | 9 753 |
+| Education artistique et culturelle - |  | 0 | 515 | 515 | 0 | 0 | 0 | 0 | 515 | 515 |
+| Médiation |  |  | 629 | 626 |  |  | 9 | 9 | 638 | 635 |
+| Exploitation et valorisation du site | Budget initial 2016 | 0 | 6 592 | 6 592 | 0 | 0 | 4 087 | 4 998 | 10 679 | 11 590 |
+| + | Compte de résultat 2016 (1) |  | 6 751 | 6 785 |  |  | 3 956 | 4 450 | 10 707 | 11 235 |
+| Fonctions support | Budget initial 2016 | 12 532 | 2 336 | 2 336 | 0 | 0 | 481 | 487 | 15 349 | 15 355 |
+| + | Compte de résultat 2016 (1) | 12 673 | 2 340 | 2 219 |  |  | 760 | 716 | 15 773 | 15 608 |
+| Valorisation culturelle | Budget initial 2016 | 0 | 937 | 937 | 0 | 0 | 20 | 20 | 957 | 957 |
+| + | Compte de résultat 2016 (1) |  | 1 025 | 1 012 |  |  |  |  | 1 025 | 1 012 |
+| Budget initial 2016 |  | 12 532 | 21 308 | 21 308 | 0 | 0 | 4 588 | 5 505 | 38 428 | 39 345 |
+| Compte financier 2016 (1) |  | 12 673 | 20 545 | 20 395 |  |  | 4 725 | 5 175 | 37 943 | 38 243 |
 <!-- /tableau -->
 
 <!-- p. 224 -->
@@ -9055,25 +9054,25 @@ o recettes de billetterie : 69 k€ ; o location d’espace : 16 k€.
 
 Avertissement
 
-<!-- tableau id=p228-t400 pages=228 unite="(en milliers d’euros)" -->
+<!-- tableau id=p228-t400 pages=228 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 909 | 909 | 0 | 0 | 258 | 258 | 1 167 | 1 167 |
-| + |  | 827 | 821 |  |  | 93 | 91 | 920 | 912 |
-| Collection | 0 | 192 | 192 | 0 | 0 | 125 | 125 | 317 | 317 |
-| + |  | 56 | 54 |  |  | 42 | 42 | 98 | 96 |
-| Fonctions support | 2 574 | 706 | 706 | 0 | 0 | 122 | 122 | 3 402 | 3 402 |
-| + | 2 261 | 660 | 668 |  |  | 88 | 80 | 3 009 | 3 009 |
-| Production culturelle | 0 | 526 | 526 | 0 | 0 | 0 | 0 | 526 | 526 |
-| + |  | 609 | 609 |  |  |  |  | 609 | 609 |
-| Production et commercialisation de porcelaine | 0 | 692 | 692 | 0 | 0 | 217 | 217 | 909 | 909 |
-| + |  | 744 | 733 |  |  | 95 | 95 | 839 | 828 |
-| Publics | 0 | 390 | 390 | 0 | 0 | 0 | 0 | 390 | 390 |
-| + |  | 337 | 331 |  |  |  |  | 337 | 331 |
-| Budget initial 2016 | 2 574 | 3 415 | 3 415 | 0 | 0 | 722 | 722 | 6 711 | 6 711 |
-| Compte financier 2016 (1) | 2 261 | 3 233 | 3 216 |  |  | 318 | 308 | 5 812 | 5 785 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial 2016 | 0 | 909 | 909 | 0 | 0 | 258 | 258 | 1 167 | 1 167 |
+| + | Compte de résultat 2016 (1) |  | 827 | 821 |  |  | 93 | 91 | 920 | 912 |
+| Collection | Budget initial 2016 | 0 | 192 | 192 | 0 | 0 | 125 | 125 | 317 | 317 |
+| + | Compte de résultat 2016 (1) |  | 56 | 54 |  |  | 42 | 42 | 98 | 96 |
+| Fonctions support | Budget initial 2016 | 2 574 | 706 | 706 | 0 | 0 | 122 | 122 | 3 402 | 3 402 |
+| + | Compte de résultat 2016 (1) | 2 261 | 660 | 668 |  |  | 88 | 80 | 3 009 | 3 009 |
+| Production culturelle | Budget initial 2016 | 0 | 526 | 526 | 0 | 0 | 0 | 0 | 526 | 526 |
+| + | Compte de résultat 2016 (1) |  | 609 | 609 |  |  |  |  | 609 | 609 |
+| Production et commercialisation de porcelaine | Budget initial 2016 | 0 | 692 | 692 | 0 | 0 | 217 | 217 | 909 | 909 |
+| + | Compte de résultat 2016 (1) |  | 744 | 733 |  |  | 95 | 95 | 839 | 828 |
+| Publics | Budget initial 2016 | 0 | 390 | 390 | 0 | 0 | 0 | 0 | 390 | 390 |
+| + | Compte de résultat 2016 (1) |  | 337 | 331 |  |  |  |  | 337 | 331 |
+| Budget initial 2016 |  | 2 574 | 3 415 | 3 415 | 0 | 0 | 722 | 722 | 6 711 | 6 711 |
+| Compte financier 2016 (1) |  | 2 261 | 3 233 | 3 216 |  |  | 318 | 308 | 5 812 | 5 785 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -9284,19 +9283,19 @@ Les ressources propres enregistrées en 2016 comprennent principalement les char
 
 Avertissement
 
-<!-- tableau id=p232-t646 pages=232 unite="(en milliers d’euros)" -->
+<!-- tableau id=p232-t646 pages=232 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et monuments historiques | 0 | 0 | 0 | 0 | 0 | 130 | 6 938 | 130 | 6 938 |
-| + |  | 4 | 4 |  |  | 1 947 | 10 805 | 1 951 | 10 809 |
-| Dépenses artistiques | 1 301 | 917 | 1 067 | 0 | 0 | 0 | 0 | 2 218 | 2 368 |
-| + | 966 | 918 | 918 |  |  |  |  | 1 884 | 1 884 |
-| Théâtre en ordre de marche ou Fonctions support | 4 564 | 1 548 | 1 884 | 0 | 0 | 276 | 289 | 6 388 | 6 737 |
-| + | 4 296 | 1 369 | 1 644 |  |  | 93 | 93 | 5 758 | 6 033 |
-| Budget initial 2016 | 5 865 | 2 465 | 2 951 | 0 | 0 | 406 | 7 227 | 8 736 | 16 043 |
-| Compte financier 2016 (1) | 5 262 | 2 291 | 2 566 |  |  | 2 040 | 10 898 | 9 593 | 18 726 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et monuments historiques | Budget initial 2016 | 0 | 0 | 0 | 0 | 0 | 130 | 6 938 | 130 | 6 938 |
+| + | Compte de résultat 2016 (1) |  | 4 | 4 |  |  | 1 947 | 10 805 | 1 951 | 10 809 |
+| Dépenses artistiques | Budget initial 2016 | 1 301 | 917 | 1 067 | 0 | 0 | 0 | 0 | 2 218 | 2 368 |
+| + | Compte de résultat 2016 (1) | 966 | 918 | 918 |  |  |  |  | 1 884 | 1 884 |
+| Théâtre en ordre de marche ou Fonctions support | Budget initial 2016 | 4 564 | 1 548 | 1 884 | 0 | 0 | 276 | 289 | 6 388 | 6 737 |
+| + | Compte de résultat 2016 (1) | 4 296 | 1 369 | 1 644 |  |  | 93 | 93 | 5 758 | 6 033 |
+| Budget initial 2016 |  | 5 865 | 2 465 | 2 951 | 0 | 0 | 406 | 7 227 | 8 736 | 16 043 |
+| Compte financier 2016 (1) |  | 5 262 | 2 291 | 2 566 |  |  | 2 040 | 10 898 | 9 593 | 18 726 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -9504,23 +9503,23 @@ Dans ce contexte, le FDR net comptable au 31 décembre 2016 s’établit à 39,9
 
 Avertissement
 
-<!-- tableau id=p237-t184 pages=237 unite="(en milliers d’euros)" -->
+<!-- tableau id=p237-t184 pages=237 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et monuments historiques | 0 | 0 | 0 | 0 | 0 | 1 540 | 2 970 | 1 540 | 2 970 |
-| + |  | 20 | 12 |  |  | 4 517 | 4 412 | 4 537 | 4 424 |
-| Dépenses artistiques | 38 918 | 18 215 | 18 215 | 0 | 0 | 0 | 0 | 57 133 | 57 133 |
-| + | 38 936 | 20 079 | 14 463 |  |  |  |  | 59 015 | 53 399 |
-| Education artistique et culturelle - | 1 415 | 890 | 890 | 0 | 0 | 0 | 0 | 2 305 | 2 305 |
-| Médiation | 315 | 714 | 657 |  |  | 7 | 7 | 1 036 | 979 |
-| Théâtre en ordre de marche | 107 156 | 24 207 | 24 207 | 0 | 0 | 15 320 | 13 430 | 146 683 | 144 793 |
-| + | 107 714 | 25 131 | 25 386 |  |  | 8 477 | 7 810 | 141 322 | 140 910 |
-| Valorisation culturelle et commerciale | 40 | 4 555 | 4 555 | 0 | 0 | 0 | 0 | 4 595 | 4 595 |
-| + | 87 | 5 758 | 3 660 |  |  | 37 | 25 | 5 882 | 3 772 |
-| Budget initial 2016 | 147 529 | 47 867 | 47 867 | 0 | 0 | 16 860 | 16 400 | 212 256 | 211 796 |
-| Compte financier 2016 (1) | 147 052 | 51 702 | 44 178 |  |  | 13 038 | 12 254 | 211 792 | 203 484 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et monuments historiques | Budget initial 2016 | 0 | 0 | 0 | 0 | 0 | 1 540 | 2 970 | 1 540 | 2 970 |
+| + | Compte de résultat 2016 (1) |  | 20 | 12 |  |  | 4 517 | 4 412 | 4 537 | 4 424 |
+| Dépenses artistiques | Budget initial 2016 | 38 918 | 18 215 | 18 215 | 0 | 0 | 0 | 0 | 57 133 | 57 133 |
+| + | Compte de résultat 2016 (1) | 38 936 | 20 079 | 14 463 |  |  |  |  | 59 015 | 53 399 |
+| Education artistique et culturelle - |  | 1 415 | 890 | 890 | 0 | 0 | 0 | 0 | 2 305 | 2 305 |
+| Médiation |  | 315 | 714 | 657 |  |  | 7 | 7 | 1 036 | 979 |
+| Théâtre en ordre de marche | Budget initial 2016 | 107 156 | 24 207 | 24 207 | 0 | 0 | 15 320 | 13 430 | 146 683 | 144 793 |
+| + | Compte de résultat 2016 (1) | 107 714 | 25 131 | 25 386 |  |  | 8 477 | 7 810 | 141 322 | 140 910 |
+| Valorisation culturelle et commerciale | Budget initial 2016 | 40 | 4 555 | 4 555 | 0 | 0 | 0 | 0 | 4 595 | 4 595 |
+| + | Compte de résultat 2016 (1) | 87 | 5 758 | 3 660 |  |  | 37 | 25 | 5 882 | 3 772 |
+| Budget initial 2016 |  | 147 529 | 47 867 | 47 867 | 0 | 0 | 16 860 | 16 400 | 212 256 | 211 796 |
+| Compte financier 2016 (1) |  | 147 052 | 51 702 | 44 178 |  |  | 13 038 | 12 254 | 211 792 | 203 484 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -10363,48 +10362,48 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p262-t255 pages=262 -->
+<!-- tableau id=p262-t255 pages=262 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et |  | 140 301 166 | 30 453 000 | 94 952 436 | 8 196 581 | 273 903 183 | 273 903 183 |
-| + |  | 137 076 215 | -1 548 709 | 84 972 629 | 19 665 268 | 240 165 403 |  |
-| insertion professionnelle |  |  |  |  |  |  |  |
-| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle |  | 3 305 883 |  | 98 723 012 | 1 200 000 | 103 228 895 | 103 228 895 |
-| + |  | 6 349 862 | -686 000 | 98 874 397 | 4 869 671 | 109 407 930 |  |
-| 06 – Action culturelle internationale |  |  |  | 6 641 059 |  | 6 641 059 | 6 641 059 |
-| + |  | 446 747 |  | 5 104 284 |  | 5 551 031 |  |
-| 07 – Fonctions de soutien du ministère | 668 743 771 | 80 165 259 | 10 250 000 | 7 000 |  | 759 166 030 | 759 551 030 |
-| + | 668 738 265 | 84 196 846 | 3 786 173 | 50 000 |  | 756 771 284 |  |
-| Total des AE prévues en LFI | 668 743 771 | 223 772 308 | 40 703 000 | 200 323 507 | 9 396 581 | 1 142 939 167 | 1 143 324 167 |
-| Ouvertures par voie de FDC et ADP | \+44 587 | \+6 397 216 |  |  |  | \+6 441 803 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+2 395 376 | -1 297 528 |  |  |  | \+1 097 848 |  |
-| Total des AE ouvertes | 671 183 734 | 479 295 084 |  |  |  | 1 150 478 818 |  |
-| Total des AE consommées | 668 738 265 | 228 069 670 | 1 551 464 | 189 001 310 | 24 534 939 | 1 111 895 648 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2016 |  | 140 301 166 | 30 453 000 | 94 952 436 | 8 196 581 | 273 903 183 | 273 903 183 |
+| + | Consommation 2016 |  | 137 076 215 | -1 548 709 | 84 972 629 | 19 665 268 | 240 165 403 |  |
+| + insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2016 |  | 3 305 883 |  | 98 723 012 | 1 200 000 | 103 228 895 | 103 228 895 |
+| + | Consommation 2016 |  | 6 349 862 | -686 000 | 98 874 397 | 4 869 671 | 109 407 930 |  |
+| 06 – Action culturelle internationale | Prévision LFI 2016 |  |  |  | 6 641 059 |  | 6 641 059 | 6 641 059 |
+| + | Consommation 2016 |  | 446 747 |  | 5 104 284 |  | 5 551 031 |  |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2016 | 668 743 771 | 80 165 259 | 10 250 000 | 7 000 |  | 759 166 030 | 759 551 030 |
+| + | Consommation 2016 | 668 738 265 | 84 196 846 | 3 786 173 | 50 000 |  | 756 771 284 |  |
+| Total des AE prévues en LFI |  | 668 743 771 | 223 772 308 | 40 703 000 | 200 323 507 | 9 396 581 | 1 142 939 167 | 1 143 324 167 |
+| Ouvertures par voie de FDC et ADP |  | \+44 587 | \+6 397 216 |  |  |  | \+6 441 803 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | \+2 395 376 | -1 297 528 |  |  |  | \+1 097 848 |  |
+| Total des AE ouvertes |  | 671 183 734 | 479 295 084 |  |  |  | 1 150 478 818 |  |
+| Total des AE consommées |  | 668 738 265 | 228 069 670 | 1 551 464 | 189 001 310 | 24 534 939 | 1 111 895 648 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p262-t509 pages=262 -->
+<!-- tableau id=p262-t509 pages=262 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et |  | 140 301 166 | 19 309 340 | 94 952 436 | 8 196 581 | 262 759 523 | 267 981 523 |
-| + |  | 140 467 847 | 11 454 072 | 91 868 238 | 21 769 043 | 265 559 200 |  |
-| insertion professionnelle |  |  |  |  |  |  |  |
-| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle |  | 3 305 883 |  | 98 723 012 | 3 300 000 | 105 328 895 | 105 328 895 |
-| + |  | 6 418 149 | -567 702 | 95 721 828 | 4 129 671 | 105 701 946 |  |
-| 06 – Action culturelle internationale |  |  |  | 6 641 059 |  | 6 641 059 | 6 641 059 |
-| + |  | 810 486 |  | 5 092 084 |  | 5 902 570 |  |
-| 07 – Fonctions de soutien du ministère | 668 743 771 | 79 255 300 | 10 250 000 | 7 000 |  | 758 256 071 | 758 641 071 |
-| + | 668 738 265 | 85 651 390 | 1 686 476 | 43 000 |  | 756 119 131 |  |
-| Total des CP prévus en LFI | 668 743 771 | 222 862 349 | 29 559 340 | 200 323 507 | 11 496 581 | 1 132 985 548 | 1 138 592 548 |
-| Ouvertures par voie de FDC et ADP | \+44 587 | \+6 934 716 |  |  |  | \+6 979 303 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+2 395 376 | -2 527 694 |  |  |  | -132 318 |  |
-| Total des CP ouverts | 671 183 734 | 468 648 799 |  |  |  | 1 139 832 533 |  |
-| Total des CP consommés | 668 738 265 | 233 347 872 | 12 572 846 | 192 725 150 | 25 898 714 | 1 133 282 847 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2016 |  | 140 301 166 | 19 309 340 | 94 952 436 | 8 196 581 | 262 759 523 | 267 981 523 |
+| + | Consommation 2016 |  | 140 467 847 | 11 454 072 | 91 868 238 | 21 769 043 | 265 559 200 |  |
+| + insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2016 |  | 3 305 883 |  | 98 723 012 | 3 300 000 | 105 328 895 | 105 328 895 |
+| + | Consommation 2016 |  | 6 418 149 | -567 702 | 95 721 828 | 4 129 671 | 105 701 946 |  |
+| 06 – Action culturelle internationale | Prévision LFI 2016 |  |  |  | 6 641 059 |  | 6 641 059 | 6 641 059 |
+| + | Consommation 2016 |  | 810 486 |  | 5 092 084 |  | 5 902 570 |  |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2016 | 668 743 771 | 79 255 300 | 10 250 000 | 7 000 |  | 758 256 071 | 758 641 071 |
+| + | Consommation 2016 | 668 738 265 | 85 651 390 | 1 686 476 | 43 000 |  | 756 119 131 |  |
+| Total des CP prévus en LFI |  | 668 743 771 | 222 862 349 | 29 559 340 | 200 323 507 | 11 496 581 | 1 132 985 548 | 1 138 592 548 |
+| Ouvertures par voie de FDC et ADP |  | \+44 587 | \+6 934 716 |  |  |  | \+6 979 303 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | \+2 395 376 | -2 527 694 |  |  |  | -132 318 |  |
+| Total des CP ouverts |  | 671 183 734 | 468 648 799 |  |  |  | 1 139 832 533 |  |
+| Total des CP consommés |  | 668 738 265 | 233 347 872 | 12 572 846 | 192 725 150 | 25 898 714 | 1 133 282 847 |  |
 <!-- /tableau -->
 
 <!-- p. 263 -->
@@ -10414,42 +10413,42 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p263-t255 pages=263 -->
+<!-- tableau id=p263-t255 pages=263 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et |  | 140 259 185 | 14 750 000 | 91 009 893 | 8 032 581 | 254 051 659 | 254 551 659 |
-| + |  | 135 951 785 | 28 043 724 | 83 855 682 | 12 818 282 |  | 260 669 473 |
-| insertion professionnelle |  |  |  |  |  |  |  |
-| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle |  | 4 462 267 |  | 84 792 548 | 2 100 000 | 91 354 815 | 91 354 815 |
-| + |  | 6 081 454 | 434 000 | 81 463 266 |  |  | 87 978 720 |
-| 06 – Action culturelle internationale |  |  |  | 6 082 359 |  | 6 082 359 | 6 082 359 |
-| + |  | 722 673 |  | 5 887 972 |  |  | 6 610 645 |
-| 07 – Fonctions de soutien du ministère | 662 092 498 | 76 478 328 | 10 800 000 | 6 500 |  | 749 377 326 | 749 587 326 |
-| + | 661 676 105 | 79 224 071 | 5 408 753 | 100 274 |  |  | 746 409 203 |
-| Total des AE prévues en LFI | 662 092 498 | 221 199 780 | 25 550 000 | 181 891 300 | 10 132 581 | 1 100 866 159 | 1 101 576 159 |
-| Total des AE consommées | 661 676 105 | 221 979 983 | 33 886 477 | 171 307 194 | 12 818 282 |  | 1 101 668 041 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2015 |  | 140 259 185 | 14 750 000 | 91 009 893 | 8 032 581 | 254 051 659 | 254 551 659 |
+| + | Consommation 2015 |  | 135 951 785 | 28 043 724 | 83 855 682 | 12 818 282 |  | 260 669 473 |
+| + insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2015 |  | 4 462 267 |  | 84 792 548 | 2 100 000 | 91 354 815 | 91 354 815 |
+| + | Consommation 2015 |  | 6 081 454 | 434 000 | 81 463 266 |  |  | 87 978 720 |
+| 06 – Action culturelle internationale | Prévision LFI 2015 |  |  |  | 6 082 359 |  | 6 082 359 | 6 082 359 |
+| + | Consommation 2015 |  | 722 673 |  | 5 887 972 |  |  | 6 610 645 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2015 | 662 092 498 | 76 478 328 | 10 800 000 | 6 500 |  | 749 377 326 | 749 587 326 |
+| + | Consommation 2015 | 661 676 105 | 79 224 071 | 5 408 753 | 100 274 |  |  | 746 409 203 |
+| Total des AE prévues en LFI |  | 662 092 498 | 221 199 780 | 25 550 000 | 181 891 300 | 10 132 581 | 1 100 866 159 | 1 101 576 159 |
+| Total des AE consommées |  | 661 676 105 | 221 979 983 | 33 886 477 | 171 307 194 | 12 818 282 |  | 1 101 668 041 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p263-t473 pages=263 -->
+<!-- tableau id=p263-t473 pages=263 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et |  | 140 259 185 | 27 486 902 | 89 009 893 | 8 032 581 | 264 788 561 | 265 788 561 |
-| + |  | 132 523 321 | 20 099 885 | 84 889 601 | 10 864 507 |  | 248 377 314 |
-| insertion professionnelle |  |  |  |  |  |  |  |
-| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle |  | 4 462 267 |  | 84 792 548 | 0 | 89 254 815 | 89 254 815 |
-| + |  | 6 049 186 | 21 700 | 82 802 260 |  |  | 88 873 146 |
-| 06 – Action culturelle internationale |  |  |  | 6 082 359 |  | 6 082 359 | 6 082 359 |
-| + |  | 946 259 |  | 5 842 972 |  |  | 6 789 231 |
-| 07 – Fonctions de soutien du ministère | 662 092 498 | 76 287 741 | 9 300 000 | 6 500 |  | 747 686 739 | 747 896 739 |
-| + | 661 676 105 | 80 009 465 | 5 675 554 | 111 591 |  |  | 747 472 715 |
-| Total des CP prévus en LFI | 662 092 498 | 221 009 193 | 36 786 902 | 179 891 300 | 8 032 581 | 1 107 812 474 | 1 109 022 474 |
-| Total des CP consommés | 661 676 105 | 219 528 231 | 25 797 139 | 173 646 424 | 10 864 507 |  | 1 091 512 406 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2015 |  | 140 259 185 | 27 486 902 | 89 009 893 | 8 032 581 | 264 788 561 | 265 788 561 |
+| + | Consommation 2015 |  | 132 523 321 | 20 099 885 | 84 889 601 | 10 864 507 |  | 248 377 314 |
+| + insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2015 |  | 4 462 267 |  | 84 792 548 | 0 | 89 254 815 | 89 254 815 |
+| + | Consommation 2015 |  | 6 049 186 | 21 700 | 82 802 260 |  |  | 88 873 146 |
+| 06 – Action culturelle internationale | Prévision LFI 2015 |  |  |  | 6 082 359 |  | 6 082 359 | 6 082 359 |
+| + | Consommation 2015 |  | 946 259 |  | 5 842 972 |  |  | 6 789 231 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI 2015 | 662 092 498 | 76 287 741 | 9 300 000 | 6 500 |  | 747 686 739 | 747 896 739 |
+| + | Consommation 2015 | 661 676 105 | 80 009 465 | 5 675 554 | 111 591 |  |  | 747 472 715 |
+| Total des CP prévus en LFI |  | 662 092 498 | 221 009 193 | 36 786 902 | 179 891 300 | 8 032 581 | 1 107 812 474 | 1 109 022 474 |
+| Total des CP consommés |  | 661 676 105 | 219 528 231 | 25 797 139 | 173 646 424 | 10 864 507 |  | 1 091 512 406 |
 <!-- /tableau -->
 
 <!-- p. 264 -->
@@ -10649,25 +10648,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p268-t224 pages=268 -->
+<!-- tableau id=p268-t224 pages=268 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et insertion |  | 273 903 183 | 273 903 183 |  | 262 759 523 | 267 981 523 |
-| + |  | 240 165 403 | 240 165 403 |  | 265 559 200 | 265 559 200 |
-| professionnelle |  |  |  |  |  |  |
-| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle |  | 103 228 895 | 103 228 895 |  | 105 328 895 | 105 328 895 |
-| + |  | 109 407 930 | 109 407 930 |  | 105 701 946 | 105 701 946 |
-| 06 – Action culturelle internationale |  | 6 641 059 | 6 641 059 |  | 6 641 059 | 6 641 059 |
-| + |  | 5 551 031 | 5 551 031 |  | 5 902 570 | 5 902 570 |
-| 07 – Fonctions de soutien du ministère | 668 743 771 | 90 422 259 | 759 551 030 | 668 743 771 | 89 512 300 | 758 641 071 |
-| + | 668 738 265 | 88 033 019 | 756 771 284 | 668 738 265 | 87 380 866 | 756 119 131 |
-| Total des crédits prévus en LFI | 668 743 771 | 474 195 396 | 1 143 324 167 | 668 743 771 | 464 241 777 | 1 138 592 548 |
-| Ouvertures / annulations y.c. FDC et ADP | \+2 439 963 | \+5 099 688 | \+7 539 651 | \+2 439 963 | \+4 407 022 | \+6 846 985 |
-| Total des crédits ouverts | 671 183 734 | 479 295 084 | 1 150 478 818 | 671 183 734 | 468 648 799 | 1 139 832 533 |
-| Total des crédits consommés | 668 738 265 | 443 157 383 | 1 111 895 648 | 668 738 265 | 464 544 582 | 1 133 282 847 |
-| Crédits ouverts - crédits consommés | \+2 445 469 | \+36 137 701 | \+38 583 170 | \+2 445 469 | \+4 104 217 | \+6 549 686 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion | Prévision LFI |  | 273 903 183 | 273 903 183 |  | 262 759 523 | 267 981 523 |
+| + | Consommation |  | 240 165 403 | 240 165 403 |  | 265 559 200 | 265 559 200 |
+| + professionnelle |  |  |  |  |  |  |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 103 228 895 | 103 228 895 |  | 105 328 895 | 105 328 895 |
+| + | Consommation |  | 109 407 930 | 109 407 930 |  | 105 701 946 | 105 701 946 |
+| 06 – Action culturelle internationale | Prévision LFI |  | 6 641 059 | 6 641 059 |  | 6 641 059 | 6 641 059 |
+| + | Consommation |  | 5 551 031 | 5 551 031 |  | 5 902 570 | 5 902 570 |
+| 07 – Fonctions de soutien du ministère | Prévision LFI | 668 743 771 | 90 422 259 | 759 551 030 | 668 743 771 | 89 512 300 | 758 641 071 |
+| + | Consommation | 668 738 265 | 88 033 019 | 756 771 284 | 668 738 265 | 87 380 866 | 756 119 131 |
+| Total des crédits prévus en LFI |  | 668 743 771 | 474 195 396 | 1 143 324 167 | 668 743 771 | 464 241 777 | 1 138 592 548 |
+| Ouvertures / annulations y.c. FDC et ADP |  | \+2 439 963 | \+5 099 688 | \+7 539 651 | \+2 439 963 | \+4 407 022 | \+6 846 985 |
+| Total des crédits ouverts |  | 671 183 734 | 479 295 084 | 1 150 478 818 | 671 183 734 | 468 648 799 | 1 139 832 533 |
+| Total des crédits consommés |  | 668 738 265 | 443 157 383 | 1 111 895 648 | 668 738 265 | 464 544 582 | 1 133 282 847 |
+| Crédits ouverts - crédits consommés |  | \+2 445 469 | \+36 137 701 | \+38 583 170 | \+2 445 469 | \+4 104 217 | \+6 549 686 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -12479,23 +12478,23 @@ Nb : l’écart entre la dotation en fonds propres versée à l’établissement
 
 Avertissement
 
-<!-- tableau id=p319-t184 pages=319 unite="(en milliers d’euros)" -->
+<!-- tableau id=p319-t184 pages=319 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et pédagogiques |  | 933 | 933 |  |  | 182 | 182 | 1 115 | 1 115 |
-| + |  | 846 | 846 |  |  | 142 | 120 | 988 | 966 |
-| Fonctions support |  | 1 915 | 1 739 |  |  | 2 081 | 2 477 | 3 996 | 4 216 |
-| + |  | 1 737 | 1 411 |  |  | 416 | 730 | 2 153 | 2 141 |
-| Masse salariale | 11 159 |  |  |  |  |  |  | 11 159 | 11 159 |
-| + | 10 924 |  |  |  |  |  |  | 10 924 | 10 924 |
-| Recherche |  | 28 | 28 |  |  | 1 | 1 | 29 | 29 |
-| + |  | 25 | 25 |  |  | 1 | 1 | 26 | 26 |
-| Valorisation et diffusion culturelle |  | 41 | 41 |  |  | 4 | 4 | 45 | 45 |
-| + |  | 29 | 29 |  |  | 2 | 2 | 31 | 31 |
-| Budget initial 2016 | 11 159 | 2 917 | 2 741 |  |  | 2 268 | 2 664 | 16 344 | 16 564 |
-| Compte financier 2016 (1) | 10 924 | 2 637 | 2 311 |  |  | 561 | 853 | 14 122 | 14 088 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et pédagogiques | Budget initial 2016 |  | 933 | 933 |  |  | 182 | 182 | 1 115 | 1 115 |
+| + | Compte de résultat 2016 (1) |  | 846 | 846 |  |  | 142 | 120 | 988 | 966 |
+| Fonctions support | Budget initial 2016 |  | 1 915 | 1 739 |  |  | 2 081 | 2 477 | 3 996 | 4 216 |
+| + | Compte de résultat 2016 (1) |  | 1 737 | 1 411 |  |  | 416 | 730 | 2 153 | 2 141 |
+| Masse salariale | Budget initial 2016 | 11 159 |  |  |  |  |  |  | 11 159 | 11 159 |
+| + | Compte de résultat 2016 (1) | 10 924 |  |  |  |  |  |  | 10 924 | 10 924 |
+| Recherche | Budget initial 2016 |  | 28 | 28 |  |  | 1 | 1 | 29 | 29 |
+| + | Compte de résultat 2016 (1) |  | 25 | 25 |  |  | 1 | 1 | 26 | 26 |
+| Valorisation et diffusion culturelle | Budget initial 2016 |  | 41 | 41 |  |  | 4 | 4 | 45 | 45 |
+| + | Compte de résultat 2016 (1) |  | 29 | 29 |  |  | 2 | 2 | 31 | 31 |
+| Budget initial 2016 |  | 11 159 | 2 917 | 2 741 |  |  | 2 268 | 2 664 | 16 344 | 16 564 |
+| Compte financier 2016 (1) |  | 10 924 | 2 637 | 2 311 |  |  | 561 | 853 | 14 122 | 14 088 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -12696,21 +12695,21 @@ Les subventions versées en transfert à l’établissement ont été imputées 
 
 Avertissement
 
-<!-- tableau id=p323-t184 pages=323 unite="(en milliers d’euros)" -->
+<!-- tableau id=p323-t184 pages=323 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et pédagogiques | 14 078 | 3 194 | 3 194 |  |  | 1 287 | 953 | 18 559 | 18 225 |
-| + | 13 926 | 2 816 | 2 816 |  |  |  | 310 | 16 742 | 17 052 |
-| Fonctions support | 4 159 | 5 960 | 5 943 |  |  | 3 457 | 5 814 | 13 576 | 15 916 |
-| + | 4 427 | 5 246 | 4 410 |  |  | 1 613 | 4 493 | 11 286 | 13 330 |
-| Recherche |  | 110 | 110 |  |  |  |  | 110 | 110 |
-| + |  | 102 | 102 |  |  |  |  | 102 | 102 |
-| Valorisation et diffusion culturelle |  | 96 | 96 |  |  | 94 | 99 | 190 | 195 |
-| + |  | 346 | 346 |  |  |  |  | 346 | 346 |
-| Budget initial 2016 | 18 237 | 9 360 | 9 343 |  |  | 4 838 | 6 866 | 32 435 | 34 446 |
-| Compte financier 2016 (1) | 18 353 | 8 510 | 7 674 |  |  | 1 613 | 4 803 | 28 476 | 30 830 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et pédagogiques | Budget initial 2016 | 14 078 | 3 194 | 3 194 |  |  | 1 287 | 953 | 18 559 | 18 225 |
+| + | Compte de résultat 2016 (1) | 13 926 | 2 816 | 2 816 |  |  |  | 310 | 16 742 | 17 052 |
+| Fonctions support | Budget initial 2016 | 4 159 | 5 960 | 5 943 |  |  | 3 457 | 5 814 | 13 576 | 15 916 |
+| + | Compte de résultat 2016 (1) | 4 427 | 5 246 | 4 410 |  |  | 1 613 | 4 493 | 11 286 | 13 330 |
+| Recherche | Budget initial 2016 |  | 110 | 110 |  |  |  |  | 110 | 110 |
+| + | Compte de résultat 2016 (1) |  | 102 | 102 |  |  |  |  | 102 | 102 |
+| Valorisation et diffusion culturelle | Budget initial 2016 |  | 96 | 96 |  |  | 94 | 99 | 190 | 195 |
+| + | Compte de résultat 2016 (1) |  | 346 | 346 |  |  |  |  | 346 | 346 |
+| Budget initial 2016 |  | 18 237 | 9 360 | 9 343 |  |  | 4 838 | 6 866 | 32 435 | 34 446 |
+| Compte financier 2016 (1) |  | 18 353 | 8 510 | 7 674 |  |  | 1 613 | 4 803 | 28 476 | 30 830 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -13424,23 +13423,23 @@ Les autres subventions intègrent les recettes de mécénat pour un montant tota
 
 Avertissement
 
-<!-- tableau id=p338-t184 pages=338 unite="(en milliers d’euros)" -->
+<!-- tableau id=p338-t184 pages=338 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement et pédagogie | 3 661 | 880 | 880 |  |  | 585 | 585 | 5 126 | 5 126 |
-| + |  | 939 | 869 |  |  | 453 | 389 | 1 392 | 1 258 |
-| Environnement culturel, scientifique et de recherche | 163 | 204 | 204 |  |  |  |  | 367 | 367 |
-| + |  | 173 | 173 |  |  |  |  | 173 | 173 |
-| Fonctions supports | 212 | 2 681 | 2 681 |  |  | 570 | 570 | 3 463 | 3 463 |
-| + | 14 | 3 296 | 3 319 |  |  | 1 016 | 386 | 4 326 | 3 719 |
-| Masse salariale non ventilable | 950 |  |  |  |  |  |  | 950 | 950 |
-| + | 5 298 |  |  |  |  |  |  | 5 298 | 5 298 |
-| Valorisation et développement culturel | 456 | 990 | 990 |  |  |  |  | 1 446 | 1 446 |
-| + |  | 1 155 | 1 204 |  |  |  |  | 1 155 | 1 204 |
-| Budget initial 2016 | 5 442 | 4 755 | 4 755 |  |  | 1 155 | 1 155 | 11 352 | 11 352 |
-| Compte financier 2016 (1) | 5 312 | 5 563 | 5 565 |  |  | 1 469 | 775 | 12 344 | 11 652 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement et pédagogie | Budget initial 2016 | 3 661 | 880 | 880 |  |  | 585 | 585 | 5 126 | 5 126 |
+| + | Compte de résultat 2016 (1) |  | 939 | 869 |  |  | 453 | 389 | 1 392 | 1 258 |
+| Environnement culturel, scientifique et de recherche | Budget initial 2016 | 163 | 204 | 204 |  |  |  |  | 367 | 367 |
+| + | Compte de résultat 2016 (1) |  | 173 | 173 |  |  |  |  | 173 | 173 |
+| Fonctions supports | Budget initial 2016 | 212 | 2 681 | 2 681 |  |  | 570 | 570 | 3 463 | 3 463 |
+| + | Compte de résultat 2016 (1) | 14 | 3 296 | 3 319 |  |  | 1 016 | 386 | 4 326 | 3 719 |
+| Masse salariale non ventilable | Budget initial 2016 | 950 |  |  |  |  |  |  | 950 | 950 |
+| + | Compte de résultat 2016 (1) | 5 298 |  |  |  |  |  |  | 5 298 | 5 298 |
+| Valorisation et développement culturel | Budget initial 2016 | 456 | 990 | 990 |  |  |  |  | 1 446 | 1 446 |
+| + | Compte de résultat 2016 (1) |  | 1 155 | 1 204 |  |  |  |  | 1 155 | 1 204 |
+| Budget initial 2016 |  | 5 442 | 4 755 | 4 755 |  |  | 1 155 | 1 155 | 11 352 | 11 352 |
+| Compte financier 2016 (1) |  | 5 312 | 5 563 | 5 565 |  |  | 1 469 | 775 | 12 344 | 11 652 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -13782,25 +13781,25 @@ Le fonds de roulement est abondé de 4,4 M€ en 2016 sous l’effet notamment d
 
 Avertissement
 
-<!-- tableau id=p345-t344 pages=345 unite="(en milliers d’euros)" -->
+<!-- tableau id=p345-t344 pages=345 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 1 814 | 395 | 395 |  |  | 230 | 230 | 2 439 | 2 439 |
-| + | 1 986 | 455 | 987 |  |  | 162 | 145 | 2 603 | 3 118 |
-| Aquarium |  | 345 | 345 |  |  | 70 | 70 | 415 | 415 |
-| + |  | 282 | 260 |  |  |  |  | 282 | 260 |
-| Bâtiment | 172 | 1 953 | 2 303 |  |  | 3 186 | 1 150 | 5 311 | 3 625 |
-| + | 143 | 1 569 | 1 767 |  |  | 200 | 200 | 1 912 | 2 110 |
-| Musée | 773 | 196 | 196 |  |  |  |  | 969 | 969 |
-| + | 637 | 173 | 98 |  |  |  |  | 810 | 735 |
-| Programmation | 748 | 597 | 597 |  |  |  |  | 1 345 | 1 345 |
-| + | 617 | 582 | 453 |  |  |  |  | 1 199 | 1 070 |
-| Ressources et pédagogie | 926 | 507 | 507 |  |  |  |  | 1 433 | 1 433 |
-| + | 764 | 541 | 655 |  |  |  |  | 1 305 | 1 419 |
-| Budget initial 2016 | 4 433 | 3 993 | 4 343 |  |  | 3 486 | 1 450 | 11 912 | 10 226 |
-| Compte financier 2016 (1) | 4 147 | 3 602 | 4 220 |  |  | 362 | 345 | 8 111 | 8 712 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial 2016 | 1 814 | 395 | 395 |  |  | 230 | 230 | 2 439 | 2 439 |
+| + | Compte de résultat 2016 (1) | 1 986 | 455 | 987 |  |  | 162 | 145 | 2 603 | 3 118 |
+| Aquarium | Budget initial 2016 |  | 345 | 345 |  |  | 70 | 70 | 415 | 415 |
+| + | Compte de résultat 2016 (1) |  | 282 | 260 |  |  |  |  | 282 | 260 |
+| Bâtiment | Budget initial 2016 | 172 | 1 953 | 2 303 |  |  | 3 186 | 1 150 | 5 311 | 3 625 |
+| + | Compte de résultat 2016 (1) | 143 | 1 569 | 1 767 |  |  | 200 | 200 | 1 912 | 2 110 |
+| Musée | Budget initial 2016 | 773 | 196 | 196 |  |  |  |  | 969 | 969 |
+| + | Compte de résultat 2016 (1) | 637 | 173 | 98 |  |  |  |  | 810 | 735 |
+| Programmation | Budget initial 2016 | 748 | 597 | 597 |  |  |  |  | 1 345 | 1 345 |
+| + | Compte de résultat 2016 (1) | 617 | 582 | 453 |  |  |  |  | 1 199 | 1 070 |
+| Ressources et pédagogie | Budget initial 2016 | 926 | 507 | 507 |  |  |  |  | 1 433 | 1 433 |
+| + | Compte de résultat 2016 (1) | 764 | 541 | 655 |  |  |  |  | 1 305 | 1 419 |
+| Budget initial 2016 |  | 4 433 | 3 993 | 4 343 |  |  | 3 486 | 1 450 | 11 912 | 10 226 |
+| Compte financier 2016 (1) |  | 4 147 | 3 602 | 4 220 |  |  | 362 | 345 | 8 111 | 8 712 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

@@ -143,51 +143,51 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8-9 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 102 Accès et retour à l’emploi | 6 174 383 028 | 6 335 109 300 | 6 380 353 028 | 6 345 349 300 |
-| + | 6 931 799 345 | 6 631 163 935 | 6 894 414 799 | 6 646 238 229 |
-| › 01 Coordination du service public de l’emploi, indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande | 2 729 434 000 | 3 459 077 053 | 2 707 934 000 | 3 459 077 053 |
-| + | 3 287 221 954 | 3 517 038 207 | 3 242 323 826 | 3 472 413 415 |
-| › d’emploi (libellé modifié) |  |  |  |  |
-| › 02 Mise en situation d’emploi des publics fragiles | 3 444 949 028 | 2 876 032 247 | 3 672 419 028 | 2 886 272 247 |
-| + | 3 644 577 391 | 3 114 125 728 | 3 652 090 973 | 3 173 824 814 |
-| 103 Accompagnement des mutations économiques et développement de l’emploi (libellé modifié) | 5 043 942 392 | 5 302 734 187 | 5 031 942 392 | 5 323 734 187 |
-| + | 4 142 561 864 | 5 337 269 957 | 4 120 927 490 | 5 348 479 662 |
-| › 01 Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi (libellé modifié) | 601 323 211 | 549 051 018 | 601 323 211 | 557 801 018 |
-| + | 727 493 552 | 542 144 466 | 711 238 384 | 545 241 511 |
-| › 02 Accès des actifs à la qualification (libellé modifié) | 3 418 729 708 | 3 413 682 354 | 3 406 729 708 | 3 425 682 354 |
-| + | 3 415 068 312 | 3 396 446 044 | 3 409 689 106 | 3 403 795 910 |
-| › 03 Développement de l’emploi (nouveau) | 1 023 889 473 | 1 340 000 815 | 1 023 889 473 | 1 340 250 815 |
-| + |  | 1 398 679 447 |  | 1 399 442 241 |
-| 111 Amélioration de la qualité de l’emploi et des relations du travail | 62 456 663 | 167 256 666 | 82 876 663 | 126 976 666 |
-| + | 51 531 744 | 158 468 186 | 71 989 091 | 117 293 865 |
-| › 01 Santé et sécurité au travail | 33 288 221 | 30 127 604 | 30 468 221 | 28 297 604 |
-| + | 28 084 306 | 28 388 330 | 28 986 061 | 28 479 218 |
-| › 02 Qualité et effectivité du droit | 24 740 221 | 53 970 390 | 22 370 221 | 68 820 390 |
-| + | 20 330 004 | 47 651 332 | 14 540 429 | 59 495 888 |
-| › 03 Dialogue social et démocratie sociale | 4 428 221 | 83 158 672 | 30 038 221 | 29 858 672 |
-| + | 3 117 434 | 82 428 524 | 28 462 601 | 29 318 759 |
-| › 04 Lutte contre le travail illégal |  |  |  |  |
-| 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | 821 453 505 | 769 848 215 | 793 391 505 | 742 086 215 |
-| + | 710 089 905 | 735 527 991 | 706 243 257 | 729 304 126 |
-| › 01 Gestion du programme « développement de l’emploi » (ancien) | 25 309 982 |  | 25 309 982 |  |
-| › 02 Gestion du programme « accès et retour à l’emploi » | 110 744 521 | 108 129 847 | 110 744 521 | 108 129 847 |
-| + | 100 060 153 | 99 904 073 | 100 060 153 | 99 904 073 |
-| › 03 Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 68 240 838 | 81 667 775 | 68 240 838 | 81 667 775 |
-| + | 77 617 287 | 73 880 549 | 77 617 287 | 73 880 549 |
-| › 04 Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | 181 524 391 | 191 798 942 | 181 524 391 | 191 798 942 |
-| + | 178 083 423 | 196 969 631 | 178 083 423 | 196 969 631 |
-| › 05 Soutien | 345 843 971 | 340 980 705 | 318 081 971 | 313 018 705 |
-| + | 311 479 235 | 318 101 635 | 310 035 726 | 313 479 838 |
-| › 06 Études, statistiques, évaluation et recherche | 36 789 802 | 37 070 946 | 36 489 802 | 37 270 946 |
-| + | 36 317 450 | 37 678 513 | 35 853 154 | 37 898 356 |
-| › 07 Fonds social européen - Assistance technique | 53 000 000 | 10 200 000 | 53 000 000 | 10 200 000 |
-| + | 6 532 357 | 8 993 590 | 4 593 514 | 7 171 679 |
-| 133 Développement de l’emploi (programme supprimé) (ancien) | 1 239 243 960 |  | 1 236 519 550 |  |
-| › 01 Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (ancien) | 941 009 500 |  | 941 009 500 |  |
-| › 02 Promotion de l’activité (ancien) | 298 234 460 |  | 295 510 050 |  |
+<!-- tableau id=p008-t226 pages=8-9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 102 Accès et retour à l’emploi | Prévision LFI y.c. FDC et ADP | 6 174 383 028 | 6 335 109 300 | 6 380 353 028 | 6 345 349 300 |
+| + | Consommation | 6 931 799 345 | 6 631 163 935 | 6 894 414 799 | 6 646 238 229 |
+| › 01 Coordination du service public de l’emploi, indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande | Prévision LFI y.c. FDC et ADP | 2 729 434 000 | 3 459 077 053 | 2 707 934 000 | 3 459 077 053 |
+| + | Consommation | 3 287 221 954 | 3 517 038 207 | 3 242 323 826 | 3 472 413 415 |
+| + d’emploi (libellé modifié) |  |  |  |  |  |
+| › 02 Mise en situation d’emploi des publics fragiles | Prévision LFI y.c. FDC et ADP | 3 444 949 028 | 2 876 032 247 | 3 672 419 028 | 2 886 272 247 |
+| + | Consommation | 3 644 577 391 | 3 114 125 728 | 3 652 090 973 | 3 173 824 814 |
+| 103 Accompagnement des mutations économiques et développement de l’emploi (libellé modifié) | Prévision LFI y.c. FDC et ADP | 5 043 942 392 | 5 302 734 187 | 5 031 942 392 | 5 323 734 187 |
+| + | Consommation | 4 142 561 864 | 5 337 269 957 | 4 120 927 490 | 5 348 479 662 |
+| › 01 Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi (libellé modifié) | Prévision LFI y.c. FDC et ADP | 601 323 211 | 549 051 018 | 601 323 211 | 557 801 018 |
+| + | Consommation | 727 493 552 | 542 144 466 | 711 238 384 | 545 241 511 |
+| › 02 Accès des actifs à la qualification (libellé modifié) | Prévision LFI y.c. FDC et ADP | 3 418 729 708 | 3 413 682 354 | 3 406 729 708 | 3 425 682 354 |
+| + | Consommation | 3 415 068 312 | 3 396 446 044 | 3 409 689 106 | 3 403 795 910 |
+| › 03 Développement de l’emploi (nouveau) | Prévision LFI y.c. FDC et ADP | 1 023 889 473 | 1 340 000 815 | 1 023 889 473 | 1 340 250 815 |
+| + | Consommation |  | 1 398 679 447 |  | 1 399 442 241 |
+| 111 Amélioration de la qualité de l’emploi et des relations du travail | Prévision LFI y.c. FDC et ADP | 62 456 663 | 167 256 666 | 82 876 663 | 126 976 666 |
+| + | Consommation | 51 531 744 | 158 468 186 | 71 989 091 | 117 293 865 |
+| › 01 Santé et sécurité au travail | Prévision LFI y.c. FDC et ADP | 33 288 221 | 30 127 604 | 30 468 221 | 28 297 604 |
+| + | Consommation | 28 084 306 | 28 388 330 | 28 986 061 | 28 479 218 |
+| › 02 Qualité et effectivité du droit | Prévision LFI y.c. FDC et ADP | 24 740 221 | 53 970 390 | 22 370 221 | 68 820 390 |
+| + | Consommation | 20 330 004 | 47 651 332 | 14 540 429 | 59 495 888 |
+| › 03 Dialogue social et démocratie sociale | Prévision LFI y.c. FDC et ADP | 4 428 221 | 83 158 672 | 30 038 221 | 29 858 672 |
+| + | Consommation | 3 117 434 | 82 428 524 | 28 462 601 | 29 318 759 |
+| › 04 Lutte contre le travail illégal |  |  |  |  |  |
+| 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | Prévision LFI y.c. FDC et ADP | 821 453 505 | 769 848 215 | 793 391 505 | 742 086 215 |
+| + | Consommation | 710 089 905 | 735 527 991 | 706 243 257 | 729 304 126 |
+| › 01 Gestion du programme « développement de l’emploi » (ancien) |  | 25 309 982 |  | 25 309 982 |  |
+| › 02 Gestion du programme « accès et retour à l’emploi » | Prévision LFI y.c. FDC et ADP | 110 744 521 | 108 129 847 | 110 744 521 | 108 129 847 |
+| + | Consommation | 100 060 153 | 99 904 073 | 100 060 153 | 99 904 073 |
+| › 03 Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI y.c. FDC et ADP | 68 240 838 | 81 667 775 | 68 240 838 | 81 667 775 |
+| + | Consommation | 77 617 287 | 73 880 549 | 77 617 287 | 73 880 549 |
+| › 04 Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI y.c. FDC et ADP | 181 524 391 | 191 798 942 | 181 524 391 | 191 798 942 |
+| + | Consommation | 178 083 423 | 196 969 631 | 178 083 423 | 196 969 631 |
+| › 05 Soutien | Prévision LFI y.c. FDC et ADP | 345 843 971 | 340 980 705 | 318 081 971 | 313 018 705 |
+| + | Consommation | 311 479 235 | 318 101 635 | 310 035 726 | 313 479 838 |
+| › 06 Études, statistiques, évaluation et recherche | Prévision LFI y.c. FDC et ADP | 36 789 802 | 37 070 946 | 36 489 802 | 37 270 946 |
+| + | Consommation | 36 317 450 | 37 678 513 | 35 853 154 | 37 898 356 |
+| › 07 Fonds social européen - Assistance technique | Prévision LFI y.c. FDC et ADP | 53 000 000 | 10 200 000 | 53 000 000 | 10 200 000 |
+| + | Consommation | 6 532 357 | 8 993 590 | 4 593 514 | 7 171 679 |
+| 133 Développement de l’emploi (programme supprimé) (ancien) |  | 1 239 243 960 |  | 1 236 519 550 |  |
+| › 01 Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (ancien) |  | 941 009 500 |  | 941 009 500 |  |
+| › 02 Promotion de l’activité (ancien) |  | 298 234 460 |  | 295 510 050 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -198,61 +198,61 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p010-t226 pages=10-11 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 102 / Accès et retour à l’emploi | 6 174 383 028 | 6 335 109 300 | 6 380 353 028 | 6 345 349 300 |
-| + | 6 931 799 345 | 6 631 163 935 | 6 894 414 799 | 6 646 238 229 |
-| › Titre 3. Dépenses de fonctionnement | 1 596 547 000 | 1 673 785 750 | 1 596 547 000 | 1 673 785 750 |
-| + | 1 403 718 757 | 1 626 852 093 | 1 400 221 103 | 1 578 171 672 |
-| › Titre 5. Dépenses d’investissement | 1 321 910 |  |  |  |
-| › Titre 6. Dépenses d’intervention | 4 577 836 028 | 4 661 323 550 | 4 783 806 028 | 4 671 563 550 |
-| + | 5 526 758 678 | 5 004 311 842 | 5 494 193 696 | 5 068 066 557 |
-| 103 / Accompagnement des mutations économiques et développement de l’emploi (libellé modifié) | 5 043 942 392 | 5 302 734 187 | 5 031 942 392 | 5 323 734 187 |
-| + | 4 142 561 864 | 5 337 269 957 | 4 120 927 490 | 5 348 479 662 |
-| › Titre 3. Dépenses de fonctionnement | 211 544 546 | 202 775 689 | 199 544 546 | 214 775 689 |
-| + | 154 014 975 | 196 982 314 | 141 723 389 | 207 511 722 |
-| › Titre 5. Dépenses d’investissement |  | -4 208 |  | 360 |
-| › Titre 6. Dépenses d’intervention | 4 832 397 846 | 5 099 958 498 | 4 832 397 846 | 5 108 958 498 |
-| + | 3 988 546 889 | 5 140 291 851 | 3 979 204 101 | 5 140 967 580 |
-| 111 / Amélioration de la qualité de l’emploi et des relations du travail | 62 456 663 | 167 256 666 | 82 876 663 | 126 976 666 |
-| + | 51 531 744 | 158 468 186 | 71 989 091 | 117 293 865 |
-| Titre 2. Dépenses de personnel |  | 4 000 000 |  | 4 000 000 |
-| + |  | 3 579 551 |  | 3 579 551 |
-| Autres dépenses : | 62 456 663 | 163 256 666 | 82 876 663 | 122 976 666 |
-| + | 51 531 744 | 154 888 635 | 71 989 091 | 113 714 314 |
-| Titre 3. Dépenses de fonctionnement | 37 470 000 | 58 047 994 | 35 350 000 | 72 947 994 |
-| + | 34 028 229 | 51 491 400 | 29 508 914 | 62 258 024 |
-| Titre 6. Dépenses d’intervention | 24 986 663 | 105 208 672 | 47 526 663 | 50 028 672 |
-| + | 17 503 515 | 103 397 235 | 42 480 177 | 51 456 290 |
-| 155 / Conception, gestion et évaluation des politiques de l’emploi et du travail | 821 453 505 | 769 848 215 | 793 391 505 | 742 086 215 |
-| + | 710 089 905 | 735 527 991 | 706 243 257 | 729 304 126 |
-| Titre 2. Dépenses de personnel | 534 416 302 | 529 226 307 | 534 416 302 | 529 226 307 |
-| + | 509 907 347 | 527 762 456 | 509 907 347 | 527 762 456 |
-| Autres dépenses : | 287 037 203 | 240 621 908 | 258 975 203 | 212 859 908 |
-| + | 200 182 558 | 207 765 535 | 196 335 910 | 201 541 670 |
-| Titre 3. Dépenses de fonctionnement | 271 070 164 | 218 504 733 | 240 200 360 | 193 789 037 |
-| + | 182 549 091 | 187 176 431 | 174 422 449 | 181 974 475 |
-| Titre 5. Dépenses d’investissement | 14 908 470 | 18 108 902 | 17 716 274 | 15 062 598 |
-| + | 11 209 130 | 12 425 052 | 15 076 666 | 10 064 213 |
-| Titre 6. Dépenses d’intervention | 1 058 569 | 4 008 273 | 1 058 569 | 4 008 273 |
-| + | 6 424 337 | 8 164 052 | 6 836 795 | 9 502 982 |
-| 133 / Développement de l’emploi (programme supprimé) (ancien) | 1 239 243 960 |  | 1 236 519 550 |  |
-| › Titre 3. Dépenses de fonctionnement | 33 756 412 |  | 33 966 778 |  |
-| › Titre 6. Dépenses d’intervention | 1 205 487 548 |  | 1 202 552 772 |  |
-| Total des crédits prévus | 12 102 235 588 | 12 574 948 368 | 12 288 563 588 | 12 538 146 368 |
-| Total des crédits consommés | 13 075 226 818 | 12 862 430 069 | 13 030 094 187 | 12 841 315 882 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 534 416 302 | 533 226 307 | 534 416 302 | 533 226 307 |
-| + | 509 907 347 | 531 342 007 | 509 907 347 | 531 342 007 |
-| Autres dépenses : | 11 567 819 286 | 12 041 722 061 | 11 754 147 286 | 12 004 920 061 |
-| + | 12 565 319 471 | 12 331 088 062 | 12 520 186 840 | 12 309 973 875 |
-| Titre 3. Dépenses de fonctionnement | 2 116 631 710 | 2 153 114 166 | 2 071 641 906 | 2 155 298 470 |
-| + | 1 808 067 464 | 2 062 502 238 | 1 779 842 633 | 2 029 915 893 |
-| Titre 5. Dépenses d’investissement | 14 908 470 | 18 108 902 | 17 716 274 | 15 062 598 |
-| + | 12 531 040 | 12 420 844 | 15 076 666 | 10 064 573 |
-| Titre 6. Dépenses d’intervention | 9 436 279 106 | 9 870 498 993 | 9 664 789 106 | 9 834 558 993 |
-| + | 10 744 720 967 | 10 256 164 980 | 10 725 267 541 | 10 269 993 409 |
+<!-- tableau id=p010-t226 pages=10-11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 102 / Accès et retour à l’emploi | Prévision LFI y.c. FDC et ADP | 6 174 383 028 | 6 335 109 300 | 6 380 353 028 | 6 345 349 300 |
+| + | Consommation | 6 931 799 345 | 6 631 163 935 | 6 894 414 799 | 6 646 238 229 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 596 547 000 | 1 673 785 750 | 1 596 547 000 | 1 673 785 750 |
+| + | Consommation | 1 403 718 757 | 1 626 852 093 | 1 400 221 103 | 1 578 171 672 |
+| › Titre 5. Dépenses d’investissement |  | 1 321 910 |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 4 577 836 028 | 4 661 323 550 | 4 783 806 028 | 4 671 563 550 |
+| + | Consommation | 5 526 758 678 | 5 004 311 842 | 5 494 193 696 | 5 068 066 557 |
+| 103 / Accompagnement des mutations économiques et développement de l’emploi (libellé modifié) | Prévision LFI y.c. FDC et ADP | 5 043 942 392 | 5 302 734 187 | 5 031 942 392 | 5 323 734 187 |
+| + | Consommation | 4 142 561 864 | 5 337 269 957 | 4 120 927 490 | 5 348 479 662 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 211 544 546 | 202 775 689 | 199 544 546 | 214 775 689 |
+| + | Consommation | 154 014 975 | 196 982 314 | 141 723 389 | 207 511 722 |
+| › Titre 5. Dépenses d’investissement |  |  | -4 208 |  | 360 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 4 832 397 846 | 5 099 958 498 | 4 832 397 846 | 5 108 958 498 |
+| + | Consommation | 3 988 546 889 | 5 140 291 851 | 3 979 204 101 | 5 140 967 580 |
+| 111 / Amélioration de la qualité de l’emploi et des relations du travail | Prévision LFI y.c. FDC et ADP | 62 456 663 | 167 256 666 | 82 876 663 | 126 976 666 |
+| + | Consommation | 51 531 744 | 158 468 186 | 71 989 091 | 117 293 865 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP |  | 4 000 000 |  | 4 000 000 |
+| + | Consommation |  | 3 579 551 |  | 3 579 551 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 62 456 663 | 163 256 666 | 82 876 663 | 122 976 666 |
+| + | Consommation | 51 531 744 | 154 888 635 | 71 989 091 | 113 714 314 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 37 470 000 | 58 047 994 | 35 350 000 | 72 947 994 |
+| + | Consommation | 34 028 229 | 51 491 400 | 29 508 914 | 62 258 024 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 24 986 663 | 105 208 672 | 47 526 663 | 50 028 672 |
+| + | Consommation | 17 503 515 | 103 397 235 | 42 480 177 | 51 456 290 |
+| 155 / Conception, gestion et évaluation des politiques de l’emploi et du travail | Prévision LFI y.c. FDC et ADP | 821 453 505 | 769 848 215 | 793 391 505 | 742 086 215 |
+| + | Consommation | 710 089 905 | 735 527 991 | 706 243 257 | 729 304 126 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 534 416 302 | 529 226 307 | 534 416 302 | 529 226 307 |
+| + | Consommation | 509 907 347 | 527 762 456 | 509 907 347 | 527 762 456 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 287 037 203 | 240 621 908 | 258 975 203 | 212 859 908 |
+| + | Consommation | 200 182 558 | 207 765 535 | 196 335 910 | 201 541 670 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 271 070 164 | 218 504 733 | 240 200 360 | 193 789 037 |
+| + | Consommation | 182 549 091 | 187 176 431 | 174 422 449 | 181 974 475 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 14 908 470 | 18 108 902 | 17 716 274 | 15 062 598 |
+| + | Consommation | 11 209 130 | 12 425 052 | 15 076 666 | 10 064 213 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 058 569 | 4 008 273 | 1 058 569 | 4 008 273 |
+| + | Consommation | 6 424 337 | 8 164 052 | 6 836 795 | 9 502 982 |
+| 133 / Développement de l’emploi (programme supprimé) (ancien) |  | 1 239 243 960 |  | 1 236 519 550 |  |
+| › Titre 3. Dépenses de fonctionnement |  | 33 756 412 |  | 33 966 778 |  |
+| › Titre 6. Dépenses d’intervention |  | 1 205 487 548 |  | 1 202 552 772 |  |
+| Total des crédits prévus |  | 12 102 235 588 | 12 574 948 368 | 12 288 563 588 | 12 538 146 368 |
+| Total des crédits consommés |  | 13 075 226 818 | 12 862 430 069 | 13 030 094 187 | 12 841 315 882 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 534 416 302 | 533 226 307 | 534 416 302 | 533 226 307 |
+| + | Consommation | 509 907 347 | 531 342 007 | 509 907 347 | 531 342 007 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 11 567 819 286 | 12 041 722 061 | 11 754 147 286 | 12 004 920 061 |
+| + | Consommation | 12 565 319 471 | 12 331 088 062 | 12 520 186 840 | 12 309 973 875 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 2 116 631 710 | 2 153 114 166 | 2 071 641 906 | 2 155 298 470 |
+| + | Consommation | 1 808 067 464 | 2 062 502 238 | 1 779 842 633 | 2 029 915 893 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 14 908 470 | 18 108 902 | 17 716 274 | 15 062 598 |
+| + | Consommation | 12 531 040 | 12 420 844 | 15 076 666 | 10 064 573 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 9 436 279 106 | 9 870 498 993 | 9 664 789 106 | 9 834 558 993 |
+| + | Consommation | 10 744 720 967 | 10 256 164 980 | 10 725 267 541 | 10 269 993 409 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -5205,44 +5205,44 @@ Au total, les objectifs fixés dans les différentes actions du programme 111 on
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p166-t254 pages=166 -->
+<!-- tableau id=p166-t254 pages=166 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Santé et sécurité au travail |  | 21 727 604 | 8 400 000 | 30 127 604 | 30 127 604 |
-| + |  |  | 22 422 169 | 5 966 161 | 28 388 330 |  |
-| 02 | Qualité et effectivité du droit | 4 000 000 | 36 320 390 | 13 650 000 | 53 970 390 | 53 970 390 |
-| + |  | 3 579 551 | 28 880 756 | 15 191 025 | 47 651 332 |  |
-| 03 | Dialogue social et démocratie sociale |  |  | 83 158 672 | 83 158 672 | 83 158 672 |
-| + |  |  | 188 475 | 82 240 049 | 82 428 524 |  |
-| 04 | Lutte contre le travail illégal |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 4 000 000 | 58 047 994 | 105 208 672 | 167 256 666 | 167 256 666 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+1 339 533 |  | \+1 339 533 |  |
-| Total des AE ouvertes |  | 4 000 000 | 164 596 199 |  | 168 596 199 |  |
-| Total des AE consommées |  | 3 579 551 | 51 491 400 | 103 397 235 | 158 468 186 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Santé et sécurité au travail | Prévision LFI 2008 |  | 21 727 604 | 8 400 000 | 30 127 604 | 30 127 604 |
+| + |  | Consommation 2008 |  | 22 422 169 | 5 966 161 | 28 388 330 |  |
+| 02 | Qualité et effectivité du droit | Prévision LFI 2008 | 4 000 000 | 36 320 390 | 13 650 000 | 53 970 390 | 53 970 390 |
+| + |  | Consommation 2008 | 3 579 551 | 28 880 756 | 15 191 025 | 47 651 332 |  |
+| 03 | Dialogue social et démocratie sociale | Prévision LFI 2008 |  |  | 83 158 672 | 83 158 672 | 83 158 672 |
+| + |  | Consommation 2008 |  | 188 475 | 82 240 049 | 82 428 524 |  |
+| 04 | Lutte contre le travail illégal |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 4 000 000 | 58 047 994 | 105 208 672 | 167 256 666 | 167 256 666 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+1 339 533 |  | \+1 339 533 |  |
+| Total des AE ouvertes |  |  | 4 000 000 | 164 596 199 |  | 168 596 199 |  |
+| Total des AE consommées |  |  | 3 579 551 | 51 491 400 | 103 397 235 | 158 468 186 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p166-t502 pages=166 -->
+<!-- tableau id=p166-t502 pages=166 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Santé et sécurité au travail |  | 21 727 604 | 6 570 000 | 28 297 604 | 28 297 604 |
-| + |  |  | 22 506 607 | 5 972 611 | 28 479 218 |  |
-| 02 | Qualité et effectivité du droit | 4 000 000 | 51 220 390 | 13 600 000 | 68 820 390 | 68 820 390 |
-| + |  | 3 579 551 | 39 522 553 | 16 393 784 | 59 495 888 |  |
-| 03 | Dialogue social et démocratie sociale |  |  | 29 858 672 | 29 858 672 | 29 858 672 |
-| + |  |  | 228 864 | 29 089 895 | 29 318 759 |  |
-| 04 | Lutte contre le travail illégal |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 4 000 000 | 72 947 994 | 50 028 672 | 126 976 666 | 126 976 666 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | -4 110 435 |  | -4 110 435 |  |
-| Total des CP ouverts |  | 4 000 000 | 118 866 231 |  | 122 866 231 |  |
-| Total des CP consommés |  | 3 579 551 | 62 258 024 | 51 456 290 | 117 293 865 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Santé et sécurité au travail | Prévision LFI 2008 |  | 21 727 604 | 6 570 000 | 28 297 604 | 28 297 604 |
+| + |  | Consommation 2008 |  | 22 506 607 | 5 972 611 | 28 479 218 |  |
+| 02 | Qualité et effectivité du droit | Prévision LFI 2008 | 4 000 000 | 51 220 390 | 13 600 000 | 68 820 390 | 68 820 390 |
+| + |  | Consommation 2008 | 3 579 551 | 39 522 553 | 16 393 784 | 59 495 888 |  |
+| 03 | Dialogue social et démocratie sociale | Prévision LFI 2008 |  |  | 29 858 672 | 29 858 672 | 29 858 672 |
+| + |  | Consommation 2008 |  | 228 864 | 29 089 895 | 29 318 759 |  |
+| 04 | Lutte contre le travail illégal |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 4 000 000 | 72 947 994 | 50 028 672 | 126 976 666 | 126 976 666 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | -4 110 435 |  | -4 110 435 |  |
+| Total des CP ouverts |  |  | 4 000 000 | 118 866 231 |  | 122 866 231 |  |
+| Total des CP consommés |  |  | 3 579 551 | 62 258 024 | 51 456 290 | 117 293 865 |  |
 <!-- /tableau -->
 
 <!-- p. 167 -->
@@ -5252,38 +5252,38 @@ Au total, les objectifs fixés dans les différentes actions du programme 111 on
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p167-t255 pages=167 -->
+<!-- tableau id=p167-t255 pages=167 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Santé et sécurité au travail | 22 350 000 | 10 888 221 | 33 238 221 | 33 288 221 |
-| + |  | 21 559 839 | 6 524 467 |  | 28 084 306 |
-| 02 | Qualité et effectivité du droit | 15 120 000 | 9 620 221 | 24 740 221 | 24 740 221 |
-| + |  | 12 135 255 | 8 194 749 |  | 20 330 004 |
-| 03 | Dialogue social et démocratie sociale |  | 4 428 221 | 4 428 221 | 4 428 221 |
-| + |  | 333 135 | 2 784 299 |  | 3 117 434 |
-| 04 | Lutte contre le travail illégal |  |  |  |  |
-| Total des AE prévues en LFI |  | 37 470 000 | 24 936 663 | 62 406 663 | 62 456 663 |
-| Total des AE consommées |  | 34 028 229 | 17 503 515 |  | 51 531 744 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Santé et sécurité au travail | Prévision LFI 2007 | 22 350 000 | 10 888 221 | 33 238 221 | 33 288 221 |
+| + |  | Consommation 2007 | 21 559 839 | 6 524 467 |  | 28 084 306 |
+| 02 | Qualité et effectivité du droit | Prévision LFI 2007 | 15 120 000 | 9 620 221 | 24 740 221 | 24 740 221 |
+| + |  | Consommation 2007 | 12 135 255 | 8 194 749 |  | 20 330 004 |
+| 03 | Dialogue social et démocratie sociale | Prévision LFI 2007 |  | 4 428 221 | 4 428 221 | 4 428 221 |
+| + |  | Consommation 2007 | 333 135 | 2 784 299 |  | 3 117 434 |
+| 04 | Lutte contre le travail illégal |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 37 470 000 | 24 936 663 | 62 406 663 | 62 456 663 |
+| Total des AE consommées |  |  | 34 028 229 | 17 503 515 |  | 51 531 744 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p167-t464 pages=167 -->
+<!-- tableau id=p167-t464 pages=167 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Santé et sécurité au travail | 22 350 000 | 8 068 221 | 30 418 221 | 30 468 221 |
-| + |  | 21 698 298 | 7 287 763 |  | 28 986 061 |
-| 02 | Qualité et effectivité du droit | 13 000 000 | 9 370 221 | 22 370 221 | 22 370 221 |
-| + |  | 7 411 277 | 7 129 152 |  | 14 540 429 |
-| 03 | Dialogue social et démocratie sociale |  | 30 038 221 | 30 038 221 | 30 038 221 |
-| + |  | 399 339 | 28 063 262 |  | 28 462 601 |
-| 04 | Lutte contre le travail illégal |  |  |  |  |
-| Total des CP prévus en LFI |  | 35 350 000 | 47 476 663 | 82 826 663 | 82 876 663 |
-| Total des CP consommés |  | 29 508 914 | 42 480 177 |  | 71 989 091 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Santé et sécurité au travail | Prévision LFI 2007 | 22 350 000 | 8 068 221 | 30 418 221 | 30 468 221 |
+| + |  | Consommation 2007 | 21 698 298 | 7 287 763 |  | 28 986 061 |
+| 02 | Qualité et effectivité du droit | Prévision LFI 2007 | 13 000 000 | 9 370 221 | 22 370 221 | 22 370 221 |
+| + |  | Consommation 2007 | 7 411 277 | 7 129 152 |  | 14 540 429 |
+| 03 | Dialogue social et démocratie sociale | Prévision LFI 2007 |  | 30 038 221 | 30 038 221 | 30 038 221 |
+| + |  | Consommation 2007 | 399 339 | 28 063 262 |  | 28 462 601 |
+| 04 | Lutte contre le travail illégal |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 35 350 000 | 47 476 663 | 82 826 663 | 82 876 663 |
+| Total des CP consommés |  |  | 29 508 914 | 42 480 177 |  | 71 989 091 |
 <!-- /tableau -->
 
 <!-- p. 168 -->
@@ -5784,23 +5784,23 @@ L’individualisation des données n’étant plus réalisée par l’ACOSS, cet
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p184-t221 pages=184 -->
+<!-- tableau id=p184-t221 pages=184 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Santé et sécurité au travail |  | 30 127 604 | 30 127 604 |  | 28 297 604 | 28 297 604 |
-| + |  |  | 28 388 330 | 28 388 330 |  | 28 479 218 | 28 479 218 |
-| 02 | Qualité et effectivité du droit | 4 000 000 | 49 970 390 | 53 970 390 | 4 000 000 | 64 820 390 | 68 820 390 |
-| + |  | 3 579 551 | 44 071 781 | 47 651 332 | 3 579 551 | 55 916 337 | 59 495 888 |
-| 03 | Dialogue social et démocratie sociale |  | 83 158 672 | 83 158 672 |  | 29 858 672 | 29 858 672 |
-| + |  |  | 82 428 524 | 82 428 524 |  | 29 318 759 | 29 318 759 |
-| 04 | Lutte contre le travail illégal |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 4 000 000 | 163 256 666 | 167 256 666 | 4 000 000 | 122 976 666 | 126 976 666 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 339 533 | \+1 339 533 | 0 | -4 110 435 | -4 110 435 |
-| Total des crédits ouverts |  | 4 000 000 | 164 596 199 | 168 596 199 | 4 000 000 | 118 866 231 | 122 866 231 |
-| Total des crédits consommés |  | 3 579 551 | 154 888 635 | 158 468 186 | 3 579 551 | 113 714 314 | 117 293 865 |
-| Crédits consommés - crédits ouverts |  | -420 449 | -9 707 564 | -10 128 013 | -420 449 | -5 151 917 | -5 572 366 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Santé et sécurité au travail | Prévision LFI |  | 30 127 604 | 30 127 604 |  | 28 297 604 | 28 297 604 |
+| + |  | Consommation |  | 28 388 330 | 28 388 330 |  | 28 479 218 | 28 479 218 |
+| 02 | Qualité et effectivité du droit | Prévision LFI | 4 000 000 | 49 970 390 | 53 970 390 | 4 000 000 | 64 820 390 | 68 820 390 |
+| + |  | Consommation | 3 579 551 | 44 071 781 | 47 651 332 | 3 579 551 | 55 916 337 | 59 495 888 |
+| 03 | Dialogue social et démocratie sociale | Prévision LFI |  | 83 158 672 | 83 158 672 |  | 29 858 672 | 29 858 672 |
+| + |  | Consommation |  | 82 428 524 | 82 428 524 |  | 29 318 759 | 29 318 759 |
+| 04 | Lutte contre le travail illégal |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 4 000 000 | 163 256 666 | 167 256 666 | 4 000 000 | 122 976 666 | 126 976 666 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+1 339 533 | \+1 339 533 | 0 | -4 110 435 | -4 110 435 |
+| Total des crédits ouverts |  |  | 4 000 000 | 164 596 199 | 168 596 199 | 4 000 000 | 118 866 231 | 122 866 231 |
+| Total des crédits consommés |  |  | 3 579 551 | 154 888 635 | 158 468 186 | 3 579 551 | 113 714 314 | 117 293 865 |
+| Crédits consommés - crédits ouverts |  |  | -420 449 | -9 707 564 | -10 128 013 | -420 449 | -5 151 917 | -5 572 366 |
 <!-- /tableau -->
 
 <!-- tableau id=p184-t457 pages=184 -->
@@ -6494,32 +6494,30 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p206-t254 pages=206 -->
+<!-- tableau id=p206-t254 pages=206 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |  |
-| 02 | Gestion du programme « accès et retour à l’emploi » | 108 129 847 |  |  |  | 108 129 847 | 108 129 847 |
-| + |  | 99 904 073 |  |  |  | 99 904 073 |  |
-| 03 | Gestion du programme « accompagnement des mutations | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
-| + |  | 73 880 549 |  |  |  | 73 880 549 |  |
-|  | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
-| + |  | 196 969 631 |  |  |  | 196 969 631 |  |
-|  | l’emploi et des relations du travail » |  |  |  |  |  |  |
-| 05 | Soutien | 128 236 797 | 190 326 733 | 18 108 902 | 4 008 273 | 340 680 705 | 340 980 705 |
-| + |  | 135 938 033 | 161 576 388 | 12 425 052 | 8 162 162 | 318 101 635 |  |
-| 06 | Études, statistiques, évaluation et recherche | 19 392 946 | 17 678 000 |  |  | 37 070 946 | 37 070 946 |
-| + |  | 21 070 170 | 16 608 343 |  |  | 37 678 513 |  |
-| 07 | Fonds social européen - | 0 |  |  |  | 0 | 10 200 000 |
-|  | Assistance technique |  | 8 991 700 |  | 1 890 | 8 993 590 |  |
-| Total des AE prévues en LFI |  | 529 226 307 | 208 004 733 | 18 108 902 | 4 008 273 | 759 348 215 | 769 848 215 |
-| Ouvertures par voie de FDC et ADP |  | 0 |  | \+13 991 805 |  | \+13 991 805 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 |  | -6 116 103 |  | -6 116 103 |  |
-| Total des AE ouvertes |  | 529 226 307 |  | 237 997 610 |  | 767 223 917 |  |
-| Total des AE consommées |  | 527 762 456 | 187 176 431 | 12 425 052 | 8 164 052 | 735 527 991 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2008 | 108 129 847 |  |  |  | 108 129 847 | 108 129 847 |
+| + |  | Consommation 2008 | 99 904 073 |  |  |  | 99 904 073 |  |
+| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2008 | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
+| + |  | Consommation 2008 | 73 880 549 |  |  |  | 73 880 549 |  |
+| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
+| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2008 | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
+| + |  | Consommation 2008 | 196 969 631 |  |  |  | 196 969 631 |  |
+| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
+| 05 | Soutien | Prévision LFI 2008 | 128 236 797 | 190 326 733 | 18 108 902 | 4 008 273 | 340 680 705 | 340 980 705 |
+| + |  | Consommation 2008 | 135 938 033 | 161 576 388 | 12 425 052 | 8 162 162 | 318 101 635 |  |
+| 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2008 | 19 392 946 | 17 678 000 |  |  | 37 070 946 | 37 070 946 |
+| + |  | Consommation 2008 | 21 070 170 | 16 608 343 |  |  | 37 678 513 |  |
+| 07 | Fonds social européen - | Prévision LFI 2008 | 0 |  |  |  | 0 | 10 200 000 |
+| + | Assistance technique | Consommation 2008 |  | 8 991 700 |  | 1 890 | 8 993 590 |  |
+| Total des AE prévues en LFI |  |  | 529 226 307 | 208 004 733 | 18 108 902 | 4 008 273 | 759 348 215 | 769 848 215 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+13 991 805 |  | \+13 991 805 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | -6 116 103 |  | -6 116 103 |  |
+| Total des AE ouvertes |  |  | 529 226 307 |  | 237 997 610 |  | 767 223 917 |  |
+| Total des AE consommées |  |  | 527 762 456 | 187 176 431 | 12 425 052 | 8 164 052 | 735 527 991 |  |
 <!-- /tableau -->
 
 <!-- p. 207 -->
@@ -6527,32 +6525,30 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p207-t254 pages=207 -->
+<!-- tableau id=p207-t254 pages=207 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |  |
-| 02 | Gestion du programme « accès et retour à l’emploi » | 108 129 847 |  |  |  | 108 129 847 | 108 129 847 |
-| + |  | 99 904 073 |  |  |  | 99 904 073 |  |
-| 03 | Gestion du programme « accompagnement des mutations | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
-| + |  | 73 880 549 |  |  |  | 73 880 549 |  |
-|  | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
-| + |  | 196 969 631 |  |  |  | 196 969 631 |  |
-|  | l’emploi et des relations du travail » |  |  |  |  |  |  |
-| 05 | Soutien | 128 236 797 | 165 411 037 | 15 062 598 | 4 008 273 | 312 718 705 | 313 018 705 |
-| + |  | 135 938 033 | 157 974 610 | 10 064 213 | 9 502 982 | 313 479 838 |  |
-| 06 | Études, statistiques, évaluation et recherche | 19 392 946 | 17 878 000 |  |  | 37 270 946 | 37 270 946 |
-| + |  | 21 070 170 | 16 828 186 |  |  | 37 898 356 |  |
-| 07 | Fonds social européen - | 0 |  |  |  | 0 | 10 200 000 |
-|  | Assistance technique |  | 7 171 679 |  | 0 | 7 171 679 |  |
-| Total des CP prévus en LFI |  | 529 226 307 | 183 289 037 | 15 062 598 | 4 008 273 | 731 586 215 | 742 086 215 |
-| Ouvertures par voie de FDC et ADP |  | 0 |  | \+13 991 805 |  | \+13 991 805 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 |  | \+5 510 225 |  | \+5 510 225 |  |
-| Total des CP ouverts |  | 529 226 307 |  | 221 861 938 |  | 751 088 245 |  |
-| Total des CP consommés |  | 527 762 456 | 181 974 475 | 10 064 213 | 9 502 982 | 729 304 126 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2008 | 108 129 847 |  |  |  | 108 129 847 | 108 129 847 |
+| + |  | Consommation 2008 | 99 904 073 |  |  |  | 99 904 073 |  |
+| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2008 | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
+| + |  | Consommation 2008 | 73 880 549 |  |  |  | 73 880 549 |  |
+| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
+| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2008 | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
+| + |  | Consommation 2008 | 196 969 631 |  |  |  | 196 969 631 |  |
+| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
+| 05 | Soutien | Prévision LFI 2008 | 128 236 797 | 165 411 037 | 15 062 598 | 4 008 273 | 312 718 705 | 313 018 705 |
+| + |  | Consommation 2008 | 135 938 033 | 157 974 610 | 10 064 213 | 9 502 982 | 313 479 838 |  |
+| 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2008 | 19 392 946 | 17 878 000 |  |  | 37 270 946 | 37 270 946 |
+| + |  | Consommation 2008 | 21 070 170 | 16 828 186 |  |  | 37 898 356 |  |
+| 07 | Fonds social européen - | Prévision LFI 2008 | 0 |  |  |  | 0 | 10 200 000 |
+| + | Assistance technique | Consommation 2008 |  | 7 171 679 |  | 0 | 7 171 679 |  |
+| Total des CP prévus en LFI |  |  | 529 226 307 | 183 289 037 | 15 062 598 | 4 008 273 | 731 586 215 | 742 086 215 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+13 991 805 |  | \+13 991 805 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | \+5 510 225 |  | \+5 510 225 |  |
+| Total des CP ouverts |  |  | 529 226 307 |  | 221 861 938 |  | 751 088 245 |  |
+| Total des CP consommés |  |  | 527 762 456 | 181 974 475 | 10 064 213 | 9 502 982 | 729 304 126 |  |
 <!-- /tableau -->
 
 <!-- p. 208 -->
@@ -6562,30 +6558,28 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p208-t255 pages=208 -->
+<!-- tableau id=p208-t255 pages=208 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Gestion du programme « développement de l’emploi » | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
-| 02 | Gestion du programme « accès et retour à l’emploi » | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
-| + |  | 100 060 153 |  |  |  |  | 100 060 153 |
-| 03 | Gestion du programme « accompagnement des mutations | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
-| + |  | 77 617 287 |  |  |  |  | 77 617 287 |
-|  | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
-| + |  | 178 083 423 |  |  |  |  | 178 083 423 |
-|  | l’emploi et des relations du travail » |  |  |  |  |  |  |
-| 05 | Soutien | 129 487 961 | 200 388 971 | 14 908 470 | 1 058 569 | 345 843 971 | 345 843 971 |
-| + |  | 133 705 627 | 160 865 987 | 11 209 130 | 5 698 491 |  | 311 479 235 |
-| 06 | Études, statistiques, évaluation et recherche | 19 108 609 | 17 681 193 |  |  | 36 789 802 | 36 789 802 |
-| + |  | 20 440 857 | 15 873 507 |  | 3 086 |  | 36 317 450 |
-| 07 | Fonds social européen - |  |  |  |  |  | 53 000 000 |
-| + | Assistance technique |  | 5 809 597 |  | 722 760 |  | 6 532 357 |
-| Total des AE prévues en LFI |  | 534 416 302 | 218 070 164 | 14 908 470 | 1 058 569 | 768 453 505 | 821 453 505 |
-| Total des AE consommées |  | 509 907 347 | 182 549 091 | 11 209 130 | 6 424 337 |  | 710 089 905 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Gestion du programme « développement de l’emploi » |  | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
+| 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2007 | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
+| + |  | Consommation 2007 | 100 060 153 |  |  |  |  | 100 060 153 |
+| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
+| + |  | Consommation 2007 | 77 617 287 |  |  |  |  | 77 617 287 |
+| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
+| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2007 | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
+| + |  | Consommation 2007 | 178 083 423 |  |  |  |  | 178 083 423 |
+| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
+| 05 | Soutien | Prévision LFI 2007 | 129 487 961 | 200 388 971 | 14 908 470 | 1 058 569 | 345 843 971 | 345 843 971 |
+| + |  | Consommation 2007 | 133 705 627 | 160 865 987 | 11 209 130 | 5 698 491 |  | 311 479 235 |
+| 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2007 | 19 108 609 | 17 681 193 |  |  | 36 789 802 | 36 789 802 |
+| + |  | Consommation 2007 | 20 440 857 | 15 873 507 |  | 3 086 |  | 36 317 450 |
+| 07 | Fonds social européen - | Prévision LFI 2007 |  |  |  |  |  | 53 000 000 |
+| + | Assistance technique | Consommation 2007 |  | 5 809 597 |  | 722 760 |  | 6 532 357 |
+| Total des AE prévues en LFI |  |  | 534 416 302 | 218 070 164 | 14 908 470 | 1 058 569 | 768 453 505 | 821 453 505 |
+| Total des AE consommées |  |  | 509 907 347 | 182 549 091 | 11 209 130 | 6 424 337 |  | 710 089 905 |
 <!-- /tableau -->
 
 <!-- p. 209 -->
@@ -6593,30 +6587,28 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p209-t254 pages=209 -->
+<!-- tableau id=p209-t254 pages=209 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Gestion du programme « développement de l’emploi » | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
-| 02 | Gestion du programme « accès et retour à l’emploi » | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
-| + |  | 100 060 153 |  |  |  |  | 100 060 153 |
-| 03 | Gestion du programme « accompagnement des mutations | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
-| + |  | 77 617 287 |  |  |  |  | 77 617 287 |
-|  | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
-| + |  | 178 083 423 |  |  |  |  | 178 083 423 |
-|  | l’emploi et des relations du travail » |  |  |  |  |  |  |
-| 05 | Soutien | 129 487 961 | 169 819 167 | 17 716 274 | 1 058 569 | 318 081 971 | 318 081 971 |
-| + |  | 133 705 627 | 154 416 638 | 15 076 666 | 6 836 795 |  | 310 035 726 |
-| 06 | Études, statistiques, évaluation et recherche | 19 108 609 | 17 381 193 |  |  | 36 489 802 | 36 489 802 |
-| + |  | 20 440 857 | 15 412 297 |  |  |  | 35 853 154 |
-| 07 | Fonds social européen - |  |  |  |  |  | 53 000 000 |
-| + | Assistance technique |  | 4 593 514 |  |  |  | 4 593 514 |
-| Total des CP prévus en LFI |  | 534 416 302 | 187 200 360 | 17 716 274 | 1 058 569 | 740 391 505 | 793 391 505 |
-| Total des CP consommés |  | 509 907 347 | 174 422 449 | 15 076 666 | 6 836 795 |  | 706 243 257 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Gestion du programme « développement de l’emploi » |  | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
+| 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2007 | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
+| + |  | Consommation 2007 | 100 060 153 |  |  |  |  | 100 060 153 |
+| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
+| + |  | Consommation 2007 | 77 617 287 |  |  |  |  | 77 617 287 |
+| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
+| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2007 | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
+| + |  | Consommation 2007 | 178 083 423 |  |  |  |  | 178 083 423 |
+| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
+| 05 | Soutien | Prévision LFI 2007 | 129 487 961 | 169 819 167 | 17 716 274 | 1 058 569 | 318 081 971 | 318 081 971 |
+| + |  | Consommation 2007 | 133 705 627 | 154 416 638 | 15 076 666 | 6 836 795 |  | 310 035 726 |
+| 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2007 | 19 108 609 | 17 381 193 |  |  | 36 489 802 | 36 489 802 |
+| + |  | Consommation 2007 | 20 440 857 | 15 412 297 |  |  |  | 35 853 154 |
+| 07 | Fonds social européen - | Prévision LFI 2007 |  |  |  |  |  | 53 000 000 |
+| + | Assistance technique | Consommation 2007 |  | 4 593 514 |  |  |  | 4 593 514 |
+| Total des CP prévus en LFI |  |  | 534 416 302 | 187 200 360 | 17 716 274 | 1 058 569 | 740 391 505 | 793 391 505 |
+| Total des CP consommés |  |  | 509 907 347 | 174 422 449 | 15 076 666 | 6 836 795 |  | 706 243 257 |
 <!-- /tableau -->
 
 <!-- p. 210 -->
@@ -7078,30 +7070,30 @@ En 2008, pour la 4ème année consécutive, les dépenses de fonctionnement cour
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p223-t221 pages=223 -->
+<!-- tableau id=p223-t221 pages=223 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Gestion du programme « accès et retour à l’emploi » | 108 129 847 | 0 | 108 129 847 | 108 129 847 | 0 | 108 129 847 |
-| + |  | 99 904 073 | 0 | 99 904 073 | 99 904 073 | 0 | 99 904 073 |
-| 03 | Gestion du programme « accompagnement des mutations | 81 667 775 | 0 | 81 667 775 | 81 667 775 | 0 | 81 667 775 |
-| + |  | 73 880 549 | 0 | 73 880 549 | 73 880 549 | 0 | 73 880 549 |
-|  | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | 191 798 942 | 0 | 191 798 942 | 191 798 942 | 0 | 191 798 942 |
-| + |  | 196 969 631 | 0 | 196 969 631 | 196 969 631 | 0 | 196 969 631 |
-|  | l’emploi et des relations du travail » |  |  |  |  |  |  |
-| 05 | Soutien | 128 236 797 | 212 443 908 | 340 980 705 | 128 236 797 | 184 481 908 | 313 018 705 |
-| + |  | 135 938 033 | 182 163 602 | 318 101 635 | 135 938 033 | 177 541 805 | 313 479 838 |
-| 06 | Études, statistiques, évaluation et recherche | 19 392 946 | 17 678 000 | 37 070 946 | 19 392 946 | 17 878 000 | 37 270 946 |
-| + |  | 21 070 170 | 16 608 343 | 37 678 513 | 21 070 170 | 16 828 186 | 37 898 356 |
-| 07 | Fonds social européen - | 0 | 0 | 10 200 000 | 0 | 0 | 10 200 000 |
-|  | Assistance technique |  | 8 993 590 | 8 993 590 |  | 7 171 679 | 7 171 679 |
-| Total des crédits prévus en LFI |  | 529 226 307 | 230 121 908 | 769 848 215 | 529 226 307 | 202 359 908 | 742 086 215 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+7 875 702 | \+7 875 702 | 0 | \+19 502 030 | \+19 502 030 |
-| Total des crédits ouverts |  | 529 226 307 | 237 997 610 | 767 223 917 | 529 226 307 | 221 861 938 | 751 088 245 |
-| Total des crédits consommés |  | 527 762 456 | 207 765 535 | 735 527 991 | 527 762 456 | 201 541 670 | 729 304 126 |
-| Crédits consommés - crédits ouverts |  | -1 463 851 | -30 232 075 | -31 695 926 | -1 463 851 | -20 320 268 | -21 784 119 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI | 108 129 847 | 0 | 108 129 847 | 108 129 847 | 0 | 108 129 847 |
+| + |  | Consommation | 99 904 073 | 0 | 99 904 073 | 99 904 073 | 0 | 99 904 073 |
+| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI | 81 667 775 | 0 | 81 667 775 | 81 667 775 | 0 | 81 667 775 |
+| + |  | Consommation | 73 880 549 | 0 | 73 880 549 | 73 880 549 | 0 | 73 880 549 |
+| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
+| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI | 191 798 942 | 0 | 191 798 942 | 191 798 942 | 0 | 191 798 942 |
+| + |  | Consommation | 196 969 631 | 0 | 196 969 631 | 196 969 631 | 0 | 196 969 631 |
+| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
+| 05 | Soutien | Prévision LFI | 128 236 797 | 212 443 908 | 340 980 705 | 128 236 797 | 184 481 908 | 313 018 705 |
+| + |  | Consommation | 135 938 033 | 182 163 602 | 318 101 635 | 135 938 033 | 177 541 805 | 313 479 838 |
+| 06 | Études, statistiques, évaluation et recherche | Prévision LFI | 19 392 946 | 17 678 000 | 37 070 946 | 19 392 946 | 17 878 000 | 37 270 946 |
+| + |  | Consommation | 21 070 170 | 16 608 343 | 37 678 513 | 21 070 170 | 16 828 186 | 37 898 356 |
+| 07 | Fonds social européen - | Prévision LFI | 0 | 0 | 10 200 000 | 0 | 0 | 10 200 000 |
+| + | Assistance technique | Consommation |  | 8 993 590 | 8 993 590 |  | 7 171 679 | 7 171 679 |
+| Total des crédits prévus en LFI |  |  | 529 226 307 | 230 121 908 | 769 848 215 | 529 226 307 | 202 359 908 | 742 086 215 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+7 875 702 | \+7 875 702 | 0 | \+19 502 030 | \+19 502 030 |
+| Total des crédits ouverts |  |  | 529 226 307 | 237 997 610 | 767 223 917 | 529 226 307 | 221 861 938 | 751 088 245 |
+| Total des crédits consommés |  |  | 527 762 456 | 207 765 535 | 735 527 991 | 527 762 456 | 201 541 670 | 729 304 126 |
+| Crédits consommés - crédits ouverts |  |  | -1 463 851 | -30 232 075 | -31 695 926 | -1 463 851 | -20 320 268 | -21 784 119 |
 <!-- /tableau -->
 
 <!-- tableau id=p223-t574 pages=223 -->

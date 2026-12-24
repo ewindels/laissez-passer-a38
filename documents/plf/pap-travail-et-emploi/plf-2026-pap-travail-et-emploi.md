@@ -309,136 +309,136 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p015-t225 pages=15-17 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 102 – Accès et retour à l'emploi | 7 549 135 684 |  |  | 7 067 132 189 |  |  |
-| + | 6 692 579 102 | -11,35 % | 50 000 000 | 6 765 692 415 | -4,27 % | 50 000 000 |
-| 01 – Indemnisation des demandeurs d'emploi | 1 796 794 460 |  |  | 1 796 794 460 |  |  |
-| + | 2 060 903 833 | \+14,70 % |  | 2 060 903 833 | \+14,70 % |  |
-| 02 – Structures de mise en œuvre de la politique de l'emploi | 2 173 938 067 |  |  | 2 061 637 843 |  |  |
-| + | 1 868 895 640 | -14,03 % |  | 1 905 457 318 | -7,58 % |  |
-| › 02-01 – Financement du service public de l'emploi | 2 093 022 911 |  |  | 1 980 722 687 |  |  |
-| + | 1 816 285 882 | -13,22 % |  | 1 852 847 560 | -6,46 % |  |
-| › 02-02 – Financement des organismes supports de la politique de l'emploi | 80 915 156 |  |  | 80 915 156 |  |  |
-| + | 52 609 758 | -34,98 % |  | 52 609 758 | -34,98 % |  |
-| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds | 2 605 449 104 |  |  | 2 219 487 485 |  |  |
-| + | 1 841 672 189 | -29,31 % | 50 000 000 | 1 851 204 961 | -16,59 % | 50 000 000 |
-| d'inclusion dans l'emploi |  |  |  |  |  |  |
-| › 03-01 – Insertion dans l'emploi au moyen de contrats aidés | 80 437 643 |  |  | 154 306 855 |  |  |
-| + | 33 779 518 | -58,01 % |  | 36 046 574 | -76,64 % |  |
-| › 03-02 – Insertion par l'activité économique | 1 834 561 135 |  |  | 1 462 007 437 |  |  |
-| + | 1 293 040 065 | -29,52 % |  | 1 303 573 562 | -10,84 % |  |
-| › 03-03 – Exonérations liées à l'insertion par l'activité économique | 14 920 105 |  |  | 14 920 105 |  |  |
-| › |  | -100,00 % |  |  | -100,00 % |  |
-| › 03-04 – Inclusion dans l'emploi des personnes en situation de handicap | 595 109 696 |  |  | 507 832 563 |  |  |
-| + | 435 548 726 | -26,81 % | 50 000 000 | 432 280 945 | -14,88 % | 50 000 000 |
-| › 03-05 – Autres structures d'insertion dans l'emploi | 70 546 923 |  |  | 70 546 923 |  |  |
-| + | 68 827 301 | -2,44 % |  | 68 827 301 | -2,44 % |  |
-| › 03-06 – Exonérations liées aux structures agréées | 9 873 602 |  |  | 9 873 602 |  |  |
-| + | 10 476 579 | \+6,11 % |  | 10 476 579 | \+6,11 % |  |
-| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | 972 954 053 |  |  | 989 212 401 |  |  |
-| + | 921 107 440 | -5,33 % |  | 948 126 303 | -4,15 % |  |
-| › 04-01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | 854 194 632 |  |  | 854 194 632 |  |  |
-| + | 798 241 002 | -6,55 % |  | 809 058 448 | -5,28 % |  |
-| › 04-02 – Structures d'accompagnement des jeunes vers l'emploi | 118 759 421 |  |  | 135 017 769 |  |  |
-| + | 122 866 438 | \+3,46 % |  | 139 067 855 | \+3,00 % |  |
-| 103 – Accompagnement des mutations économiques et développement de | 10 340 666 775 |  |  | 10 855 207 839 |  |  |
-| + | 8 148 609 571 | -21,20 % | 626 957 148 | 8 747 467 735 | -19,42 % | 570 000 000 |
-| l'emploi |  |  |  |  |  |  |
-| 01 – Développement des compétences par l'alternance | 4 442 703 668 |  |  | 4 774 235 498 |  |  |
-| + | 3 207 632 153 | -27,80 % |  | 3 418 355 089 | -28,40 % |  |
-| › 01-01 – Dispositifs de soutien au déploiement de l'apprentissage | 1 984 540 |  |  | 2 222 040 |  |  |
-| + | 1 988 283 | \+0,19 % |  | 2 225 783 | \+0,17 % |  |
-| › 01-02 – Aides aux employeurs d'apprentis | 3 127 144 901 |  |  | 3 432 537 422 |  |  |
-| + | 2 158 331 172 | -30,98 % |  | 2 368 652 187 | -30,99 % |  |
-| › 01-03 – Exonérations liées à l'apprentissage | 1 309 574 227 |  |  | 1 309 574 227 |  |  |
-| + | 1 042 634 359 | -20,38 % |  | 1 042 634 359 | -20,38 % |  |
-| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une | 4 000 000 |  |  | 29 901 809 |  |  |
-| + | 4 678 339 | \+16,96 % |  | 4 842 760 | -83,80 % |  |
-| › formation continue |  |  |  |  |  |  |
-| 02 – Formation professionnelle des demandeurs d'emploi | 852 840 341 |  |  | 903 757 652 |  |  |
-| + | 438 136 595 | -48,63 % | 626 957 148 | 755 069 523 | -16,45 % | 570 000 000 |
-| › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | 849 628 947 |  |  | 900 546 258 |  |  |
-| + | 434 925 201 | -48,81 % | 626 957 148 | 751 858 129 | -16,51 % | 570 000 000 |
-| › 02-05 – Formation des demandeurs d'emploi aux compétences clés | 3 211 394 |  |  | 3 211 394 |  |  |
-| + | 3 211 394 |  |  | 3 211 394 |  |  |
-| 03 – Anticipation et accompagnement des conséquences des mutations économiques | 311 324 378 |  |  | 351 805 310 |  |  |
-| + | 263 167 635 | -15,47 % |  | 281 758 608 | -19,91 % |  |
-| sur l'emploi |  |  |  |  |  |  |
-| › 03-01 – Activité partielle | 154 900 000 |  |  | 154 900 000 |  |  |
-| + | 220 009 595 | \+42,03 % |  | 220 009 595 | \+42,03 % |  |
-| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et | 2 300 000 |  |  | 2 300 000 |  |  |
-| + | 2 300 000 |  |  | 2 300 000 |  |  |
-| › sectorielles et accompagnement des licenciements |  |  |  |  |  |  |
-| › 03-03 – Anticipation des besoins en compétences | 43 124 378 |  |  | 43 085 049 |  |  |
-| + | 29 858 040 | -30,76 % |  | 32 786 786 | -23,90 % |  |
-| › 03-04 – Évaluation et certification des compétences | 3 000 000 |  |  | 42 398 059 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 | -92,92 % |  |
-| › 03-05 – Formation des salariés | 108 000 000 |  |  | 109 122 202 |  |  |
-| + | 8 000 000 | -92,59 % |  | 23 662 227 | -78,32 % |  |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi | 912 862 021 |  |  | 913 038 397 |  |  |
-| + | 673 080 860 | -26,27 % |  | 673 528 121 | -26,23 % |  |
-| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | 3 820 936 367 |  |  | 3 912 370 982 |  |  |
-| + | 3 566 592 328 | -6,66 % |  | 3 618 756 394 | -7,50 % |  |
-| › 05-02 – Exonérations TEPA | 860 241 126 |  |  | 860 241 126 |  |  |
-| + | 884 326 657 | \+2,80 % |  | 884 326 657 | \+2,80 % |  |
-| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de | 88 802 252 |  |  | 88 802 252 |  |  |
-| + | 77 166 007 | -13,10 % |  | 77 166 007 | -13,10 % |  |
-| › zones géographiques en difficulté |  |  |  |  |  |  |
-| › 05-04 – Emplois francs |  |  |  | 91 434 615 |  |  |
-| + |  |  |  | 52 164 066 | -42,95 % |  |
-| › 05-05 – Mesures d'accompagnement à la création d'entreprises | 19 500 000 |  |  | 19 500 000 |  |  |
-| + | 19 500 000 |  |  | 19 500 000 |  |  |
-| › 05-06 – Exonérations de soutien à la création d'entreprise | 386 822 242 |  |  | 386 822 242 |  |  |
-| + | 321 847 007 | -16,80 % |  | 321 847 007 | -16,80 % |  |
-| › 05-07 – Mesures pour favoriser le recrutement par des particuliers employeurs | 2 465 570 747 |  |  | 2 465 570 747 |  |  |
-| + | 2 263 752 657 | -8,19 % |  | 2 263 752 657 | -8,19 % |  |
-| 111 – Amélioration de la qualité de l'emploi et des relations du travail | 45 973 131 |  |  | 84 721 684 |  |  |
-| + | 40 997 840 | -10,82 % | 130 968 | 77 166 395 | -8,92 % | 130 968 |
-| 01 – Santé et sécurité au travail | 26 723 275 |  |  | 26 423 275 |  |  |
-| + | 24 632 187 | -7,82 % |  | 24 632 187 | -6,78 % |  |
-| 02 – Qualité et effectivité du droit | 13 106 428 |  |  | 13 106 428 |  |  |
-| + | 11 332 225 | -13,54 % |  | 11 332 225 | -13,54 % |  |
-| 03 – Dialogue social et démocratie sociale | 6 143 428 |  |  | 45 191 981 |  |  |
-| + | 5 033 428 | -18,07 % | 130 968 | 41 201 983 | -8,83 % | 130 968 |
-| 155 – Soutien des ministères sociaux | 1 920 811 899 |  | 12 200 000 | 2 002 583 670 |  | 12 200 000 |
-| + | 1 973 649 554 | \+2,75 % | 12 800 000 | 2 059 373 866 | \+2,84 % | 12 800 000 |
-| 01 – Soutien au plan d'investissement dans les compétences | 9 960 534 |  |  | 9 960 045 |  |  |
-| + | 8 500 000 | -14,66 % |  | 8 500 000 | -14,66 % |  |
-| 07 – Fonds social européen - Assistance technique |  |  | 12 200 000 |  |  | 12 200 000 |
-| + |  |  | 12 800 000 |  |  | 12 800 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | 200 441 795 |  |  | 200 441 795 |  |  |
-| + | 209 536 076 | \+4,54 % |  | 209 536 076 | \+4,54 % |  |
-| professionnelle |  |  |  |  |  |  |
-| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | 321 471 516 |  |  | 321 471 516 |  |  |
-| + | 318 713 193 | -0,86 % |  | 318 713 193 | -0,86 % |  |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de | 369 762 010 |  |  | 369 762 010 |  |  |
-| + | 372 830 299 | \+0,83 % |  | 372 830 299 | \+0,83 % |  |
-| l'emploi et des relations du travail |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et | 16 086 344 |  |  | 16 086 344 |  |  |
-| + | 16 140 479 | \+0,34 % |  | 16 140 479 | \+0,34 % |  |
-| les hommes |  |  |  |  |  |  |
-| 24 – Personnels transversaux et de soutien | 161 216 423 |  |  | 161 216 423 |  |  |
-| + | 160 058 961 | -0,72 % |  | 160 058 961 | -0,72 % |  |
-| 31 – Affaires immobilières | 33 800 000 |  |  | 116 000 000 |  |  |
-| + | 40 092 815 | \+18,62 % |  | 126 245 356 | \+8,83 % |  |
-| 32 – Affaires européennes et internationales | 3 398 300 |  |  | 3 398 133 |  |  |
-| + | 3 280 000 | -3,48 % |  | 3 280 000 | -3,48 % |  |
-| 33 – Financement des agences régionales de santé | 612 748 706 |  |  | 612 748 706 |  |  |
-| + | 627 141 633 | \+2,35 % |  | 627 141 633 | \+2,35 % |  |
-| 34 – Politique des ressources humaines | 48 089 556 |  |  | 48 015 340 |  |  |
-| + | 51 649 626 | \+7,40 % |  | 51 576 045 | \+7,42 % |  |
-| 35 – Fonctionnement des services | 15 665 894 |  |  | 15 812 335 |  |  |
-| + | 23 153 393 | \+47,79 % |  | 23 299 833 | \+47,35 % |  |
-| 36 – Systèmes d'information | 90 218 065 |  |  | 89 795 486 |  |  |
-| + | 104 077 043 | \+15,36 % |  | 103 648 813 | \+15,43 % |  |
-| 37 – Communication | 18 290 274 |  |  | 18 289 377 |  |  |
-| + | 18 980 839 | \+3,78 % |  | 18 985 153 | \+3,80 % |  |
-| 38 – Études, statistiques, évaluation et recherche | 19 662 482 |  |  | 19 586 160 |  |  |
-| + | 19 495 197 | -0,85 % |  | 19 418 025 | -0,86 % |  |
-| Totaux | 19 856 587 489 |  | 12 200 000 | 20 009 645 382 |  | 12 200 000 |
-| + | 16 855 836 067 | -15,11 % | 689 888 116 | 17 649 700 411 | -11,79 % | 632 930 968 |
+<!-- tableau id=p015-t225 pages=15-17 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | LFI 2025 | 7 549 135 684 |  |  | 7 067 132 189 |  |  |
+| + | PLF 2026 | 6 692 579 102 | -11,35 % | 50 000 000 | 6 765 692 415 | -4,27 % | 50 000 000 |
+| 01 – Indemnisation des demandeurs d'emploi | LFI 2025 | 1 796 794 460 |  |  | 1 796 794 460 |  |  |
+| + | PLF 2026 | 2 060 903 833 | \+14,70 % |  | 2 060 903 833 | \+14,70 % |  |
+| 02 – Structures de mise en œuvre de la politique de l'emploi | LFI 2025 | 2 173 938 067 |  |  | 2 061 637 843 |  |  |
+| + | PLF 2026 | 1 868 895 640 | -14,03 % |  | 1 905 457 318 | -7,58 % |  |
+| › 02-01 – Financement du service public de l'emploi | LFI 2025 | 2 093 022 911 |  |  | 1 980 722 687 |  |  |
+| + | PLF 2026 | 1 816 285 882 | -13,22 % |  | 1 852 847 560 | -6,46 % |  |
+| › 02-02 – Financement des organismes supports de la politique de l'emploi | LFI 2025 | 80 915 156 |  |  | 80 915 156 |  |  |
+| + | PLF 2026 | 52 609 758 | -34,98 % |  | 52 609 758 | -34,98 % |  |
+| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds | LFI 2025 | 2 605 449 104 |  |  | 2 219 487 485 |  |  |
+| + | PLF 2026 | 1 841 672 189 | -29,31 % | 50 000 000 | 1 851 204 961 | -16,59 % | 50 000 000 |
+| d'inclusion dans l'emploi |  |  |  |  |  |  |  |
+| › 03-01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2025 | 80 437 643 |  |  | 154 306 855 |  |  |
+| + | PLF 2026 | 33 779 518 | -58,01 % |  | 36 046 574 | -76,64 % |  |
+| › 03-02 – Insertion par l'activité économique | LFI 2025 | 1 834 561 135 |  |  | 1 462 007 437 |  |  |
+| + | PLF 2026 | 1 293 040 065 | -29,52 % |  | 1 303 573 562 | -10,84 % |  |
+| › 03-03 – Exonérations liées à l'insertion par l'activité économique | LFI 2025 | 14 920 105 |  |  | 14 920 105 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| › 03-04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2025 | 595 109 696 |  |  | 507 832 563 |  |  |
+| + | PLF 2026 | 435 548 726 | -26,81 % | 50 000 000 | 432 280 945 | -14,88 % | 50 000 000 |
+| › 03-05 – Autres structures d'insertion dans l'emploi | LFI 2025 | 70 546 923 |  |  | 70 546 923 |  |  |
+| + | PLF 2026 | 68 827 301 | -2,44 % |  | 68 827 301 | -2,44 % |  |
+| › 03-06 – Exonérations liées aux structures agréées | LFI 2025 | 9 873 602 |  |  | 9 873 602 |  |  |
+| + | PLF 2026 | 10 476 579 | \+6,11 % |  | 10 476 579 | \+6,11 % |  |
+| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | LFI 2025 | 972 954 053 |  |  | 989 212 401 |  |  |
+| + | PLF 2026 | 921 107 440 | -5,33 % |  | 948 126 303 | -4,15 % |  |
+| › 04-01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2025 | 854 194 632 |  |  | 854 194 632 |  |  |
+| + | PLF 2026 | 798 241 002 | -6,55 % |  | 809 058 448 | -5,28 % |  |
+| › 04-02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2025 | 118 759 421 |  |  | 135 017 769 |  |  |
+| + | PLF 2026 | 122 866 438 | \+3,46 % |  | 139 067 855 | \+3,00 % |  |
+| 103 – Accompagnement des mutations économiques et développement de | LFI 2025 | 10 340 666 775 |  |  | 10 855 207 839 |  |  |
+| + | PLF 2026 | 8 148 609 571 | -21,20 % | 626 957 148 | 8 747 467 735 | -19,42 % | 570 000 000 |
+| + l'emploi |  |  |  |  |  |  |  |
+| 01 – Développement des compétences par l'alternance | LFI 2025 | 4 442 703 668 |  |  | 4 774 235 498 |  |  |
+| + | PLF 2026 | 3 207 632 153 | -27,80 % |  | 3 418 355 089 | -28,40 % |  |
+| › 01-01 – Dispositifs de soutien au déploiement de l'apprentissage | LFI 2025 | 1 984 540 |  |  | 2 222 040 |  |  |
+| + | PLF 2026 | 1 988 283 | \+0,19 % |  | 2 225 783 | \+0,17 % |  |
+| › 01-02 – Aides aux employeurs d'apprentis | LFI 2025 | 3 127 144 901 |  |  | 3 432 537 422 |  |  |
+| + | PLF 2026 | 2 158 331 172 | -30,98 % |  | 2 368 652 187 | -30,99 % |  |
+| › 01-03 – Exonérations liées à l'apprentissage | LFI 2025 | 1 309 574 227 |  |  | 1 309 574 227 |  |  |
+| + | PLF 2026 | 1 042 634 359 | -20,38 % |  | 1 042 634 359 | -20,38 % |  |
+| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une | LFI 2025 | 4 000 000 |  |  | 29 901 809 |  |  |
+| + | PLF 2026 | 4 678 339 | \+16,96 % |  | 4 842 760 | -83,80 % |  |
+| + formation continue |  |  |  |  |  |  |  |
+| 02 – Formation professionnelle des demandeurs d'emploi | LFI 2025 | 852 840 341 |  |  | 903 757 652 |  |  |
+| + | PLF 2026 | 438 136 595 | -48,63 % | 626 957 148 | 755 069 523 | -16,45 % | 570 000 000 |
+| › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | LFI 2025 | 849 628 947 |  |  | 900 546 258 |  |  |
+| + | PLF 2026 | 434 925 201 | -48,81 % | 626 957 148 | 751 858 129 | -16,51 % | 570 000 000 |
+| › 02-05 – Formation des demandeurs d'emploi aux compétences clés | LFI 2025 | 3 211 394 |  |  | 3 211 394 |  |  |
+| + | PLF 2026 | 3 211 394 |  |  | 3 211 394 |  |  |
+| 03 – Anticipation et accompagnement des conséquences des mutations économiques | LFI 2025 | 311 324 378 |  |  | 351 805 310 |  |  |
+| + | PLF 2026 | 263 167 635 | -15,47 % |  | 281 758 608 | -19,91 % |  |
+| sur l'emploi |  |  |  |  |  |  |  |
+| › 03-01 – Activité partielle | LFI 2025 | 154 900 000 |  |  | 154 900 000 |  |  |
+| + | PLF 2026 | 220 009 595 | \+42,03 % |  | 220 009 595 | \+42,03 % |  |
+| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et | LFI 2025 | 2 300 000 |  |  | 2 300 000 |  |  |
+| + | PLF 2026 | 2 300 000 |  |  | 2 300 000 |  |  |
+| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
+| › 03-03 – Anticipation des besoins en compétences | LFI 2025 | 43 124 378 |  |  | 43 085 049 |  |  |
+| + | PLF 2026 | 29 858 040 | -30,76 % |  | 32 786 786 | -23,90 % |  |
+| › 03-04 – Évaluation et certification des compétences | LFI 2025 | 3 000 000 |  |  | 42 398 059 |  |  |
+| + | PLF 2026 | 3 000 000 |  |  | 3 000 000 | -92,92 % |  |
+| › 03-05 – Formation des salariés | LFI 2025 | 108 000 000 |  |  | 109 122 202 |  |  |
+| + | PLF 2026 | 8 000 000 | -92,59 % |  | 23 662 227 | -78,32 % |  |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | LFI 2025 | 912 862 021 |  |  | 913 038 397 |  |  |
+| + | PLF 2026 | 673 080 860 | -26,27 % |  | 673 528 121 | -26,23 % |  |
+| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | LFI 2025 | 3 820 936 367 |  |  | 3 912 370 982 |  |  |
+| + | PLF 2026 | 3 566 592 328 | -6,66 % |  | 3 618 756 394 | -7,50 % |  |
+| › 05-02 – Exonérations TEPA | LFI 2025 | 860 241 126 |  |  | 860 241 126 |  |  |
+| + | PLF 2026 | 884 326 657 | \+2,80 % |  | 884 326 657 | \+2,80 % |  |
+| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de | LFI 2025 | 88 802 252 |  |  | 88 802 252 |  |  |
+| + | PLF 2026 | 77 166 007 | -13,10 % |  | 77 166 007 | -13,10 % |  |
+| + zones géographiques en difficulté |  |  |  |  |  |  |  |
+| › 05-04 – Emplois francs | LFI 2025 |  |  |  | 91 434 615 |  |  |
+| + | PLF 2026 |  |  |  | 52 164 066 | -42,95 % |  |
+| › 05-05 – Mesures d'accompagnement à la création d'entreprises | LFI 2025 | 19 500 000 |  |  | 19 500 000 |  |  |
+| + | PLF 2026 | 19 500 000 |  |  | 19 500 000 |  |  |
+| › 05-06 – Exonérations de soutien à la création d'entreprise | LFI 2025 | 386 822 242 |  |  | 386 822 242 |  |  |
+| + | PLF 2026 | 321 847 007 | -16,80 % |  | 321 847 007 | -16,80 % |  |
+| › 05-07 – Mesures pour favoriser le recrutement par des particuliers employeurs | LFI 2025 | 2 465 570 747 |  |  | 2 465 570 747 |  |  |
+| + | PLF 2026 | 2 263 752 657 | -8,19 % |  | 2 263 752 657 | -8,19 % |  |
+| 111 – Amélioration de la qualité de l'emploi et des relations du travail | LFI 2025 | 45 973 131 |  |  | 84 721 684 |  |  |
+| + | PLF 2026 | 40 997 840 | -10,82 % | 130 968 | 77 166 395 | -8,92 % | 130 968 |
+| 01 – Santé et sécurité au travail | LFI 2025 | 26 723 275 |  |  | 26 423 275 |  |  |
+| + | PLF 2026 | 24 632 187 | -7,82 % |  | 24 632 187 | -6,78 % |  |
+| 02 – Qualité et effectivité du droit | LFI 2025 | 13 106 428 |  |  | 13 106 428 |  |  |
+| + | PLF 2026 | 11 332 225 | -13,54 % |  | 11 332 225 | -13,54 % |  |
+| 03 – Dialogue social et démocratie sociale | LFI 2025 | 6 143 428 |  |  | 45 191 981 |  |  |
+| + | PLF 2026 | 5 033 428 | -18,07 % | 130 968 | 41 201 983 | -8,83 % | 130 968 |
+| 155 – Soutien des ministères sociaux | LFI 2025 | 1 920 811 899 |  | 12 200 000 | 2 002 583 670 |  | 12 200 000 |
+| + | PLF 2026 | 1 973 649 554 | \+2,75 % | 12 800 000 | 2 059 373 866 | \+2,84 % | 12 800 000 |
+| 01 – Soutien au plan d'investissement dans les compétences | LFI 2025 | 9 960 534 |  |  | 9 960 045 |  |  |
+| + | PLF 2026 | 8 500 000 | -14,66 % |  | 8 500 000 | -14,66 % |  |
+| 07 – Fonds social européen - Assistance technique | LFI 2025 |  |  | 12 200 000 |  |  | 12 200 000 |
+| + | PLF 2026 |  |  | 12 800 000 |  |  | 12 800 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | LFI 2025 | 200 441 795 |  |  | 200 441 795 |  |  |
+| + | PLF 2026 | 209 536 076 | \+4,54 % |  | 209 536 076 | \+4,54 % |  |
+| + professionnelle |  |  |  |  |  |  |  |
+| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2025 | 321 471 516 |  |  | 321 471 516 |  |  |
+| + | PLF 2026 | 318 713 193 | -0,86 % |  | 318 713 193 | -0,86 % |  |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de | LFI 2025 | 369 762 010 |  |  | 369 762 010 |  |  |
+| + | PLF 2026 | 372 830 299 | \+0,83 % |  | 372 830 299 | \+0,83 % |  |
+| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et | LFI 2025 | 16 086 344 |  |  | 16 086 344 |  |  |
+| + | PLF 2026 | 16 140 479 | \+0,34 % |  | 16 140 479 | \+0,34 % |  |
+| + les hommes |  |  |  |  |  |  |  |
+| 24 – Personnels transversaux et de soutien | LFI 2025 | 161 216 423 |  |  | 161 216 423 |  |  |
+| + | PLF 2026 | 160 058 961 | -0,72 % |  | 160 058 961 | -0,72 % |  |
+| 31 – Affaires immobilières | LFI 2025 | 33 800 000 |  |  | 116 000 000 |  |  |
+| + | PLF 2026 | 40 092 815 | \+18,62 % |  | 126 245 356 | \+8,83 % |  |
+| 32 – Affaires européennes et internationales | LFI 2025 | 3 398 300 |  |  | 3 398 133 |  |  |
+| + | PLF 2026 | 3 280 000 | -3,48 % |  | 3 280 000 | -3,48 % |  |
+| 33 – Financement des agences régionales de santé | LFI 2025 | 612 748 706 |  |  | 612 748 706 |  |  |
+| + | PLF 2026 | 627 141 633 | \+2,35 % |  | 627 141 633 | \+2,35 % |  |
+| 34 – Politique des ressources humaines | LFI 2025 | 48 089 556 |  |  | 48 015 340 |  |  |
+| + | PLF 2026 | 51 649 626 | \+7,40 % |  | 51 576 045 | \+7,42 % |  |
+| 35 – Fonctionnement des services | LFI 2025 | 15 665 894 |  |  | 15 812 335 |  |  |
+| + | PLF 2026 | 23 153 393 | \+47,79 % |  | 23 299 833 | \+47,35 % |  |
+| 36 – Systèmes d'information | LFI 2025 | 90 218 065 |  |  | 89 795 486 |  |  |
+| + | PLF 2026 | 104 077 043 | \+15,36 % |  | 103 648 813 | \+15,43 % |  |
+| 37 – Communication | LFI 2025 | 18 290 274 |  |  | 18 289 377 |  |  |
+| + | PLF 2026 | 18 980 839 | \+3,78 % |  | 18 985 153 | \+3,80 % |  |
+| 38 – Études, statistiques, évaluation et recherche | LFI 2025 | 19 662 482 |  |  | 19 586 160 |  |  |
+| + | PLF 2026 | 19 495 197 | -0,85 % |  | 19 418 025 | -0,86 % |  |
+| Totaux | LFI 2025 | 19 856 587 489 |  | 12 200 000 | 20 009 645 382 |  | 12 200 000 |
+| + | PLF 2026 | 16 855 836 067 | -15,11 % | 689 888 116 | 17 649 700 411 | -11,79 % | 632 930 968 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1121,42 +1121,42 @@ Les cibles de présence en emploi durable à l’issue d’un parcours en entrep
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p038-t251 pages=38 -->
+<!-- tableau id=p038-t251 pages=38 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs d'emploi | 0 | 0 | 1 796 794 460 | 1 796 794 460 | 0 |
-| + | 0 | 0 | 2 060 903 833 | 2 060 903 833 | 0 |
-| 02 – Structures de mise en œuvre de la politique de l'emploi | 1 381 474 802 | 21 017 960 | 771 445 305 | 2 173 938 067 | 0 |
-| + | 1 200 954 071 | 14 568 550 | 653 373 019 | 1 868 895 640 | 0 |
-| › 02.01 – Financement du service public de l'emploi | 1 321 577 606 | 0 | 771 445 305 | 2 093 022 911 | 0 |
-| + | 1 162 912 863 | 0 | 653 373 019 | 1 816 285 882 | 0 |
-| › 02.02 – Financement des organismes supports de la politique de l'emploi | 59 897 196 | 21 017 960 | 0 | 80 915 156 | 0 |
-| + | 38 041 208 | 14 568 550 | 0 | 52 609 758 | 0 |
-| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion | 0 | 0 | 2 605 449 104 | 2 605 449 104 | 0 |
-| + | 0 | 0 | 1 841 672 189 | 1 841 672 189 | 50 000 000 |
-| dans l'emploi |  |  |  |  |  |
-| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | 0 | 0 | 80 437 643 | 80 437 643 | 0 |
-| + | 0 | 0 | 33 779 518 | 33 779 518 | 0 |
-| › 03.02 – Insertion par l'activité économique | 0 | 0 | 1 834 561 135 | 1 834 561 135 | 0 |
-| + | 0 | 0 | 1 293 040 065 | 1 293 040 065 | 0 |
-| › 03.03 – Exonérations liées à l'insertion par l'activité économique | 0 | 0 | 14 920 105 | 14 920 105 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | 0 | 0 | 595 109 696 | 595 109 696 | 0 |
-| + | 0 | 0 | 435 548 726 | 435 548 726 | 50 000 000 |
-| › 03.05 – Autres structures d'insertion dans l'emploi | 0 | 0 | 70 546 923 | 70 546 923 | 0 |
-| + | 0 | 0 | 68 827 301 | 68 827 301 | 0 |
-| › 03.06 – Exonérations liées aux structures agréées | 0 | 0 | 9 873 602 | 9 873 602 | 0 |
-| + | 0 | 0 | 10 476 579 | 10 476 579 | 0 |
-| 04 – Insertion des jeunes sur le marché du travail- | 85 759 440 | 2 044 356 | 885 150 257 | 972 954 053 | 0 |
-| + Contrat d'engagement jeunes (CEJ) | 73 909 440 | 1 025 661 | 846 172 339 | 921 107 440 | 0 |
-| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | 14 350 000 | 0 | 839 844 632 | 854 194 632 | 0 |
-| + | 0 | 0 | 798 241 002 | 798 241 002 | 0 |
-| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | 71 409 440 | 2 044 356 | 45 305 625 | 118 759 421 | 0 |
-| + | 73 909 440 | 1 025 661 | 47 931 337 | 122 866 438 | 0 |
-| Totaux | 1 467 234 242 | 23 062 316 | 6 058 839 126 | 7 549 135 684 | 0 |
-| + | 1 274 863 511 | 15 594 211 | 5 402 121 380 | 6 692 579 102 | 50 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs d'emploi | LFI 2025 | 0 | 0 | 1 796 794 460 | 1 796 794 460 | 0 |
+| + | PLF 2026 | 0 | 0 | 2 060 903 833 | 2 060 903 833 | 0 |
+| 02 – Structures de mise en œuvre de la politique de l'emploi | LFI 2025 | 1 381 474 802 | 21 017 960 | 771 445 305 | 2 173 938 067 | 0 |
+| + | PLF 2026 | 1 200 954 071 | 14 568 550 | 653 373 019 | 1 868 895 640 | 0 |
+| › 02.01 – Financement du service public de l'emploi | LFI 2025 | 1 321 577 606 | 0 | 771 445 305 | 2 093 022 911 | 0 |
+| + | PLF 2026 | 1 162 912 863 | 0 | 653 373 019 | 1 816 285 882 | 0 |
+| › 02.02 – Financement des organismes supports de la politique de l'emploi | LFI 2025 | 59 897 196 | 21 017 960 | 0 | 80 915 156 | 0 |
+| + | PLF 2026 | 38 041 208 | 14 568 550 | 0 | 52 609 758 | 0 |
+| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion | LFI 2025 | 0 | 0 | 2 605 449 104 | 2 605 449 104 | 0 |
+| + | PLF 2026 | 0 | 0 | 1 841 672 189 | 1 841 672 189 | 50 000 000 |
+| dans l'emploi |  |  |  |  |  |  |
+| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2025 | 0 | 0 | 80 437 643 | 80 437 643 | 0 |
+| + | PLF 2026 | 0 | 0 | 33 779 518 | 33 779 518 | 0 |
+| › 03.02 – Insertion par l'activité économique | LFI 2025 | 0 | 0 | 1 834 561 135 | 1 834 561 135 | 0 |
+| + | PLF 2026 | 0 | 0 | 1 293 040 065 | 1 293 040 065 | 0 |
+| › 03.03 – Exonérations liées à l'insertion par l'activité économique | LFI 2025 | 0 | 0 | 14 920 105 | 14 920 105 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
+| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2025 | 0 | 0 | 595 109 696 | 595 109 696 | 0 |
+| + | PLF 2026 | 0 | 0 | 435 548 726 | 435 548 726 | 50 000 000 |
+| › 03.05 – Autres structures d'insertion dans l'emploi | LFI 2025 | 0 | 0 | 70 546 923 | 70 546 923 | 0 |
+| + | PLF 2026 | 0 | 0 | 68 827 301 | 68 827 301 | 0 |
+| › 03.06 – Exonérations liées aux structures agréées | LFI 2025 | 0 | 0 | 9 873 602 | 9 873 602 | 0 |
+| + | PLF 2026 | 0 | 0 | 10 476 579 | 10 476 579 | 0 |
+| 04 – Insertion des jeunes sur le marché du travail- | LFI 2025 | 85 759 440 | 2 044 356 | 885 150 257 | 972 954 053 | 0 |
+| + Contrat d'engagement jeunes (CEJ) | PLF 2026 | 73 909 440 | 1 025 661 | 846 172 339 | 921 107 440 | 0 |
+| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2025 | 14 350 000 | 0 | 839 844 632 | 854 194 632 | 0 |
+| + | PLF 2026 | 0 | 0 | 798 241 002 | 798 241 002 | 0 |
+| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2025 | 71 409 440 | 2 044 356 | 45 305 625 | 118 759 421 | 0 |
+| + | PLF 2026 | 73 909 440 | 1 025 661 | 47 931 337 | 122 866 438 | 0 |
+| Totaux | LFI 2025 | 1 467 234 242 | 23 062 316 | 6 058 839 126 | 7 549 135 684 | 0 |
+| + | PLF 2026 | 1 274 863 511 | 15 594 211 | 5 402 121 380 | 6 692 579 102 | 50 000 000 |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1164,42 +1164,42 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t128 pages=39 -->
+<!-- tableau id=p039-t128 pages=39 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs d'emploi | 0 | 0 | 1 796 794 460 | 1 796 794 460 | 0 |
-| + | 0 | 0 | 2 060 903 833 | 2 060 903 833 | 0 |
-| 02 – Structures de mise en œuvre de la politique de l'emploi | 1 381 474 802 | 21 017 960 | 659 145 081 | 2 061 637 843 | 0 |
-| + | 1 200 954 071 | 14 568 550 | 689 934 697 | 1 905 457 318 | 0 |
-| › 02.01 – Financement du service public de l'emploi | 1 321 577 606 | 0 | 659 145 081 | 1 980 722 687 | 0 |
-| + | 1 162 912 863 | 0 | 689 934 697 | 1 852 847 560 | 0 |
-| › 02.02 – Financement des organismes supports de la politique de l'emploi | 59 897 196 | 21 017 960 | 0 | 80 915 156 | 0 |
-| + | 38 041 208 | 14 568 550 | 0 | 52 609 758 | 0 |
-| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion | 0 | 0 | 2 219 487 485 | 2 219 487 485 | 0 |
-| + | 0 | 0 | 1 851 204 961 | 1 851 204 961 | 50 000 000 |
-| dans l'emploi |  |  |  |  |  |
-| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | 0 | 0 | 154 306 855 | 154 306 855 | 0 |
-| + | 0 | 0 | 36 046 574 | 36 046 574 | 0 |
-| › 03.02 – Insertion par l'activité économique | 0 | 0 | 1 462 007 437 | 1 462 007 437 | 0 |
-| + | 0 | 0 | 1 303 573 562 | 1 303 573 562 | 0 |
-| › 03.03 – Exonérations liées à l'insertion par l'activité économique | 0 | 0 | 14 920 105 | 14 920 105 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | 0 | 0 | 507 832 563 | 507 832 563 | 0 |
-| + | 0 | 0 | 432 280 945 | 432 280 945 | 50 000 000 |
-| › 03.05 – Autres structures d'insertion dans l'emploi | 0 | 0 | 70 546 923 | 70 546 923 | 0 |
-| + | 0 | 0 | 68 827 301 | 68 827 301 | 0 |
-| › 03.06 – Exonérations liées aux structures agréées | 0 | 0 | 9 873 602 | 9 873 602 | 0 |
-| + | 0 | 0 | 10 476 579 | 10 476 579 | 0 |
-| 04 – Insertion des jeunes sur le marché du travail- | 85 759 440 | 18 302 704 | 885 150 257 | 989 212 401 | 0 |
-| + Contrat d'engagement jeunes (CEJ) | 73 909 440 | 17 227 078 | 856 989 785 | 948 126 303 | 0 |
-| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | 14 350 000 | 0 | 839 844 632 | 854 194 632 | 0 |
-| + | 0 | 0 | 809 058 448 | 809 058 448 | 0 |
-| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | 71 409 440 | 18 302 704 | 45 305 625 | 135 017 769 | 0 |
-| + | 73 909 440 | 17 227 078 | 47 931 337 | 139 067 855 | 0 |
-| Totaux | 1 467 234 242 | 39 320 664 | 5 560 577 283 | 7 067 132 189 | 0 |
-| + | 1 274 863 511 | 31 795 628 | 5 459 033 276 | 6 765 692 415 | 50 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des demandeurs d'emploi | LFI 2025 | 0 | 0 | 1 796 794 460 | 1 796 794 460 | 0 |
+| + | PLF 2026 | 0 | 0 | 2 060 903 833 | 2 060 903 833 | 0 |
+| 02 – Structures de mise en œuvre de la politique de l'emploi | LFI 2025 | 1 381 474 802 | 21 017 960 | 659 145 081 | 2 061 637 843 | 0 |
+| + | PLF 2026 | 1 200 954 071 | 14 568 550 | 689 934 697 | 1 905 457 318 | 0 |
+| › 02.01 – Financement du service public de l'emploi | LFI 2025 | 1 321 577 606 | 0 | 659 145 081 | 1 980 722 687 | 0 |
+| + | PLF 2026 | 1 162 912 863 | 0 | 689 934 697 | 1 852 847 560 | 0 |
+| › 02.02 – Financement des organismes supports de la politique de l'emploi | LFI 2025 | 59 897 196 | 21 017 960 | 0 | 80 915 156 | 0 |
+| + | PLF 2026 | 38 041 208 | 14 568 550 | 0 | 52 609 758 | 0 |
+| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion | LFI 2025 | 0 | 0 | 2 219 487 485 | 2 219 487 485 | 0 |
+| + | PLF 2026 | 0 | 0 | 1 851 204 961 | 1 851 204 961 | 50 000 000 |
+| dans l'emploi |  |  |  |  |  |  |
+| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2025 | 0 | 0 | 154 306 855 | 154 306 855 | 0 |
+| + | PLF 2026 | 0 | 0 | 36 046 574 | 36 046 574 | 0 |
+| › 03.02 – Insertion par l'activité économique | LFI 2025 | 0 | 0 | 1 462 007 437 | 1 462 007 437 | 0 |
+| + | PLF 2026 | 0 | 0 | 1 303 573 562 | 1 303 573 562 | 0 |
+| › 03.03 – Exonérations liées à l'insertion par l'activité économique | LFI 2025 | 0 | 0 | 14 920 105 | 14 920 105 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
+| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2025 | 0 | 0 | 507 832 563 | 507 832 563 | 0 |
+| + | PLF 2026 | 0 | 0 | 432 280 945 | 432 280 945 | 50 000 000 |
+| › 03.05 – Autres structures d'insertion dans l'emploi | LFI 2025 | 0 | 0 | 70 546 923 | 70 546 923 | 0 |
+| + | PLF 2026 | 0 | 0 | 68 827 301 | 68 827 301 | 0 |
+| › 03.06 – Exonérations liées aux structures agréées | LFI 2025 | 0 | 0 | 9 873 602 | 9 873 602 | 0 |
+| + | PLF 2026 | 0 | 0 | 10 476 579 | 10 476 579 | 0 |
+| 04 – Insertion des jeunes sur le marché du travail- | LFI 2025 | 85 759 440 | 18 302 704 | 885 150 257 | 989 212 401 | 0 |
+| + Contrat d'engagement jeunes (CEJ) | PLF 2026 | 73 909 440 | 17 227 078 | 856 989 785 | 948 126 303 | 0 |
+| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2025 | 14 350 000 | 0 | 839 844 632 | 854 194 632 | 0 |
+| + | PLF 2026 | 0 | 0 | 809 058 448 | 809 058 448 | 0 |
+| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2025 | 71 409 440 | 18 302 704 | 45 305 625 | 135 017 769 | 0 |
+| + | PLF 2026 | 73 909 440 | 17 227 078 | 47 931 337 | 139 067 855 | 0 |
+| Totaux | LFI 2025 | 1 467 234 242 | 39 320 664 | 5 560 577 283 | 7 067 132 189 | 0 |
+| + | PLF 2026 | 1 274 863 511 | 31 795 628 | 5 459 033 276 | 6 765 692 415 | 50 000 000 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1207,31 +1207,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p040-t222 pages=40 -->
+<!-- tableau id=p040-t222 pages=40 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 1 467 234 242 |  | 1 467 234 242 |  |
-| + | 1 274 863 511 |  | 1 274 863 511 |  |
-| + | 1 266 170 003 |  | 1 266 170 003 |  |
-| + | 1 246 170 003 |  | 1 246 170 003 |  |
-| 5 - Dépenses d’investissement | 23 062 316 |  | 39 320 664 |  |
-| + | 15 594 211 |  | 31 795 628 |  |
-| + | 11 685 924 |  | 21 395 513 |  |
-| + | 11 685 924 |  | 11 685 924 |  |
-| 6 - Dépenses d’intervention | 6 058 839 126 |  | 5 560 577 283 |  |
-| + | 5 402 121 380 | 50 000 000 | 5 459 033 276 | 50 000 000 |
-| + | 5 115 732 980 | 50 000 000 | 5 102 157 255 | 50 000 000 |
-| + | 5 183 317 046 | 50 000 000 | 5 173 048 090 | 50 000 000 |
-| Totaux | 7 549 135 684 |  | 7 067 132 189 |  |
-| + | 6 692 579 102 | 50 000 000 | 6 765 692 415 | 50 000 000 |
-| + | 6 393 588 907 | 50 000 000 | 6 389 722 771 | 50 000 000 |
-| + | 6 441 172 973 | 50 000 000 | 6 430 904 017 | 50 000 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 1 467 234 242 |  | 1 467 234 242 |  |
+| + | PLF 2026 | 1 274 863 511 |  | 1 274 863 511 |  |
+| + | Prévision indicative 2027 | 1 266 170 003 |  | 1 266 170 003 |  |
+| + | Prévision indicative 2028 | 1 246 170 003 |  | 1 246 170 003 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 23 062 316 |  | 39 320 664 |  |
+| + | PLF 2026 | 15 594 211 |  | 31 795 628 |  |
+| + | Prévision indicative 2027 | 11 685 924 |  | 21 395 513 |  |
+| + | Prévision indicative 2028 | 11 685 924 |  | 11 685 924 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 6 058 839 126 |  | 5 560 577 283 |  |
+| + | PLF 2026 | 5 402 121 380 | 50 000 000 | 5 459 033 276 | 50 000 000 |
+| + | Prévision indicative 2027 | 5 115 732 980 | 50 000 000 | 5 102 157 255 | 50 000 000 |
+| + | Prévision indicative 2028 | 5 183 317 046 | 50 000 000 | 5 173 048 090 | 50 000 000 |
+| Totaux | LFI 2025 | 7 549 135 684 |  | 7 067 132 189 |  |
+| + | PLF 2026 | 6 692 579 102 | 50 000 000 | 6 765 692 415 | 50 000 000 |
+| + | Prévision indicative 2027 | 6 393 588 907 | 50 000 000 | 6 389 722 771 | 50 000 000 |
+| + | Prévision indicative 2028 | 6 441 172 973 | 50 000 000 | 6 430 904 017 | 50 000 000 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1239,31 +1235,31 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p041-t143 pages=41 -->
+<!-- tableau id=p041-t143 pages=41 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 1 467 234 242 | 0 | 1 467 234 242 | 0 |
-| + | 1 274 863 511 | 0 | 1 274 863 511 | 0 |
-| 32 – Subventions pour charges de service public | 1 467 234 242 | 0 | 1 467 234 242 | 0 |
-| + | 1 274 863 511 | 0 | 1 274 863 511 | 0 |
-| › 5 – Dépenses d’investissement | 23 062 316 | 0 | 39 320 664 | 0 |
-| + | 15 594 211 | 0 | 31 795 628 | 0 |
-| 53 – Subventions pour charges d'investissement | 23 062 316 | 0 | 39 320 664 | 0 |
-| + | 15 594 211 | 0 | 31 795 628 | 0 |
-| › 6 – Dépenses d’intervention | 6 058 839 126 | 0 | 5 560 577 283 | 0 |
-| + | 5 402 121 380 | 50 000 000 | 5 459 033 276 | 50 000 000 |
-| 61 – Transferts aux ménages | 2 646 524 717 | 0 | 2 646 524 717 | 0 |
-| + | 2 869 656 172 | 0 | 2 869 656 172 | 0 |
-| 62 – Transferts aux entreprises | 1 047 473 978 | 0 | 881 058 562 | 0 |
-| + | 797 068 403 | 50 000 000 | 795 633 803 | 50 000 000 |
-| 63 – Transferts aux collectivités territoriales | 168 000 000 | 0 | 162 199 776 | 0 |
-| + | 123 000 000 | 0 | 144 921 836 | 0 |
-| 64 – Transferts aux autres collectivités | 2 196 840 431 | 0 | 1 870 794 228 | 0 |
-| + | 1 612 396 805 | 0 | 1 648 821 465 | 0 |
-| Totaux | 7 549 135 684 | 0 | 7 067 132 189 | 0 |
-| + | 6 692 579 102 | 50 000 000 | 6 765 692 415 | 50 000 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 1 467 234 242 | 0 | 1 467 234 242 | 0 |
+| + | PLF 2026 | 1 274 863 511 | 0 | 1 274 863 511 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 1 467 234 242 | 0 | 1 467 234 242 | 0 |
+| + | PLF 2026 | 1 274 863 511 | 0 | 1 274 863 511 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2025 | 23 062 316 | 0 | 39 320 664 | 0 |
+| + | PLF 2026 | 15 594 211 | 0 | 31 795 628 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2025 | 23 062 316 | 0 | 39 320 664 | 0 |
+| + | PLF 2026 | 15 594 211 | 0 | 31 795 628 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 6 058 839 126 | 0 | 5 560 577 283 | 0 |
+| + | PLF 2026 | 5 402 121 380 | 50 000 000 | 5 459 033 276 | 50 000 000 |
+| 61 – Transferts aux ménages | LFI 2025 | 2 646 524 717 | 0 | 2 646 524 717 | 0 |
+| + | PLF 2026 | 2 869 656 172 | 0 | 2 869 656 172 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 1 047 473 978 | 0 | 881 058 562 | 0 |
+| + | PLF 2026 | 797 068 403 | 50 000 000 | 795 633 803 | 50 000 000 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 168 000 000 | 0 | 162 199 776 | 0 |
+| + | PLF 2026 | 123 000 000 | 0 | 144 921 836 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 2 196 840 431 | 0 | 1 870 794 228 | 0 |
+| + | PLF 2026 | 1 612 396 805 | 0 | 1 648 821 465 | 0 |
+| Totaux | LFI 2025 | 7 549 135 684 | 0 | 7 067 132 189 | 0 |
+| + | PLF 2026 | 6 692 579 102 | 50 000 000 | 6 765 692 415 | 50 000 000 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -3360,57 +3356,57 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p103-t264 pages=103-104 -->
+<!-- tableau id=p103-t264 pages=103-104 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Développement des compétences par l'alternance | 370 208 | 4 773 865 290 | 4 774 235 498 | 0 |
-| + | 373 951 | 3 417 981 138 | 3 418 355 089 | 0 |
-| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | 370 208 | 1 851 832 | 2 222 040 | 0 |
-| + | 373 951 | 1 851 832 | 2 225 783 | 0 |
-| › 01.02 – Aides aux employeurs d'apprentis | 0 | 3 432 537 422 | 3 432 537 422 | 0 |
-| + | 0 | 2 368 652 187 | 2 368 652 187 | 0 |
-| › 01.03 – Exonérations liées à l'apprentissage | 0 | 1 309 574 227 | 1 309 574 227 | 0 |
-| + | 0 | 1 042 634 359 | 1 042 634 359 | 0 |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | 0 | 29 901 809 | 29 901 809 | 0 |
-| + | 0 | 4 842 760 | 4 842 760 | 0 |
-| 02 – Formation professionnelle des demandeurs d'emploi | 117 060 341 | 786 697 311 | 903 757 652 | 0 |
-| + | 127 060 341 | 628 009 182 | 755 069 523 | 570 000 000 |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | 113 848 947 | 786 697 311 | 900 546 258 | 0 |
-| + | 123 848 947 | 628 009 182 | 751 858 129 | 570 000 000 |
-| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | 3 211 394 | 0 | 3 211 394 | 0 |
-| + | 3 211 394 | 0 | 3 211 394 | 0 |
-| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | 0 | 351 805 310 | 351 805 310 | 0 |
-| + | 0 | 281 758 608 | 281 758 608 | 0 |
-| › 03.01 – Activité partielle | 0 | 154 900 000 | 154 900 000 | 0 |
-| + | 0 | 220 009 595 | 220 009 595 | 0 |
-| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | 0 | 2 300 000 | 2 300 000 | 0 |
-| + | 0 | 2 300 000 | 2 300 000 | 0 |
-| › 03.03 – Anticipation des besoins en compétences | 0 | 43 085 049 | 43 085 049 | 0 |
-| + | 0 | 32 786 786 | 32 786 786 | 0 |
-| › 03.04 – Évaluation et certification des compétences | 0 | 42 398 059 | 42 398 059 | 0 |
-| + | 0 | 3 000 000 | 3 000 000 | 0 |
-| › 03.05 – Formation des salariés | 0 | 109 122 202 | 109 122 202 | 0 |
-| + | 0 | 23 662 227 | 23 662 227 | 0 |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi | 857 615 347 | 55 423 050 | 913 038 397 | 0 |
-| + | 614 567 848 | 58 960 273 | 673 528 121 | 0 |
-| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | 0 | 3 912 370 982 | 3 912 370 982 | 0 |
-| + | 0 | 3 618 756 394 | 3 618 756 394 | 0 |
-| › 05.02 – Exonérations TEPA | 0 | 860 241 126 | 860 241 126 | 0 |
-| + | 0 | 884 326 657 | 884 326 657 | 0 |
-| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | 0 | 88 802 252 | 88 802 252 | 0 |
-| + | 0 | 77 166 007 | 77 166 007 | 0 |
-| › 05.04 – Emplois francs | 0 | 91 434 615 | 91 434 615 | 0 |
-| + | 0 | 52 164 066 | 52 164 066 | 0 |
-| › 05.05 – Mesures d'accompagnement à la création d'entreprises | 0 | 19 500 000 | 19 500 000 | 0 |
-| + | 0 | 19 500 000 | 19 500 000 | 0 |
-| › 05.06 – Exonérations de soutien à la création d'entreprise | 0 | 386 822 242 | 386 822 242 | 0 |
-| + | 0 | 321 847 007 | 321 847 007 | 0 |
-| › 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | 0 | 2 465 570 747 | 2 465 570 747 | 0 |
-| + | 0 | 2 263 752 657 | 2 263 752 657 | 0 |
-| Totaux | 975 045 896 | 9 880 161 943 | 10 855 207 839 | 0 |
-| + | 742 002 140 | 8 005 465 595 | 8 747 467 735 | 570 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement des compétences par l'alternance | LFI 2025 | 370 208 | 4 773 865 290 | 4 774 235 498 | 0 |
+| + | PLF 2026 | 373 951 | 3 417 981 138 | 3 418 355 089 | 0 |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | LFI 2025 | 370 208 | 1 851 832 | 2 222 040 | 0 |
+| + | PLF 2026 | 373 951 | 1 851 832 | 2 225 783 | 0 |
+| › 01.02 – Aides aux employeurs d'apprentis | LFI 2025 | 0 | 3 432 537 422 | 3 432 537 422 | 0 |
+| + | PLF 2026 | 0 | 2 368 652 187 | 2 368 652 187 | 0 |
+| › 01.03 – Exonérations liées à l'apprentissage | LFI 2025 | 0 | 1 309 574 227 | 1 309 574 227 | 0 |
+| + | PLF 2026 | 0 | 1 042 634 359 | 1 042 634 359 | 0 |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | LFI 2025 | 0 | 29 901 809 | 29 901 809 | 0 |
+| + | PLF 2026 | 0 | 4 842 760 | 4 842 760 | 0 |
+| 02 – Formation professionnelle des demandeurs d'emploi | LFI 2025 | 117 060 341 | 786 697 311 | 903 757 652 | 0 |
+| + | PLF 2026 | 127 060 341 | 628 009 182 | 755 069 523 | 570 000 000 |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | LFI 2025 | 113 848 947 | 786 697 311 | 900 546 258 | 0 |
+| + | PLF 2026 | 123 848 947 | 628 009 182 | 751 858 129 | 570 000 000 |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | LFI 2025 | 3 211 394 | 0 | 3 211 394 | 0 |
+| + | PLF 2026 | 3 211 394 | 0 | 3 211 394 | 0 |
+| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | LFI 2025 | 0 | 351 805 310 | 351 805 310 | 0 |
+| + | PLF 2026 | 0 | 281 758 608 | 281 758 608 | 0 |
+| › 03.01 – Activité partielle | LFI 2025 | 0 | 154 900 000 | 154 900 000 | 0 |
+| + | PLF 2026 | 0 | 220 009 595 | 220 009 595 | 0 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2025 | 0 | 2 300 000 | 2 300 000 | 0 |
+| + | PLF 2026 | 0 | 2 300 000 | 2 300 000 | 0 |
+| › 03.03 – Anticipation des besoins en compétences | LFI 2025 | 0 | 43 085 049 | 43 085 049 | 0 |
+| + | PLF 2026 | 0 | 32 786 786 | 32 786 786 | 0 |
+| › 03.04 – Évaluation et certification des compétences | LFI 2025 | 0 | 42 398 059 | 42 398 059 | 0 |
+| + | PLF 2026 | 0 | 3 000 000 | 3 000 000 | 0 |
+| › 03.05 – Formation des salariés | LFI 2025 | 0 | 109 122 202 | 109 122 202 | 0 |
+| + | PLF 2026 | 0 | 23 662 227 | 23 662 227 | 0 |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | LFI 2025 | 857 615 347 | 55 423 050 | 913 038 397 | 0 |
+| + | PLF 2026 | 614 567 848 | 58 960 273 | 673 528 121 | 0 |
+| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | LFI 2025 | 0 | 3 912 370 982 | 3 912 370 982 | 0 |
+| + | PLF 2026 | 0 | 3 618 756 394 | 3 618 756 394 | 0 |
+| › 05.02 – Exonérations TEPA | LFI 2025 | 0 | 860 241 126 | 860 241 126 | 0 |
+| + | PLF 2026 | 0 | 884 326 657 | 884 326 657 | 0 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | LFI 2025 | 0 | 88 802 252 | 88 802 252 | 0 |
+| + | PLF 2026 | 0 | 77 166 007 | 77 166 007 | 0 |
+| › 05.04 – Emplois francs | LFI 2025 | 0 | 91 434 615 | 91 434 615 | 0 |
+| + | PLF 2026 | 0 | 52 164 066 | 52 164 066 | 0 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | LFI 2025 | 0 | 19 500 000 | 19 500 000 | 0 |
+| + | PLF 2026 | 0 | 19 500 000 | 19 500 000 | 0 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | LFI 2025 | 0 | 386 822 242 | 386 822 242 | 0 |
+| + | PLF 2026 | 0 | 321 847 007 | 321 847 007 | 0 |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | LFI 2025 | 0 | 2 465 570 747 | 2 465 570 747 | 0 |
+| + | PLF 2026 | 0 | 2 263 752 657 | 2 263 752 657 | 0 |
+| Totaux | LFI 2025 | 975 045 896 | 9 880 161 943 | 10 855 207 839 | 0 |
+| + | PLF 2026 | 742 002 140 | 8 005 465 595 | 8 747 467 735 | 570 000 000 |
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -3421,52 +3417,48 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p105-t222 pages=105 -->
+<!-- tableau id=p105-t222 pages=105 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 975 045 896 |  | 975 045 896 |  |
-| + | 742 002 140 |  | 742 002 140 |  |
-| + | 635 177 048 |  | 635 177 048 |  |
-| + | 443 788 174 |  | 443 788 174 |  |
-| 6 - Dépenses d’intervention | 9 365 620 879 |  | 9 880 161 943 |  |
-| + | 7 406 607 431 | 626 957 148 | 8 005 465 595 | 570 000 000 |
-| + | 6 519 061 658 | 626 957 148 | 6 236 632 445 | 570 000 000 |
-| + | 6 086 410 584 |  | 5 948 030 103 | 570 000 000 |
-| Totaux | 10 340 666 775 |  | 10 855 207 839 |  |
-| + | 8 148 609 571 | 626 957 148 | 8 747 467 735 | 570 000 000 |
-| + | 7 154 238 706 | 626 957 148 | 6 871 809 493 | 570 000 000 |
-| + | 6 530 198 758 |  | 6 391 818 277 | 570 000 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 975 045 896 |  | 975 045 896 |  |
+| + | PLF 2026 | 742 002 140 |  | 742 002 140 |  |
+| + | Prévision indicative 2027 | 635 177 048 |  | 635 177 048 |  |
+| + | Prévision indicative 2028 | 443 788 174 |  | 443 788 174 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 9 365 620 879 |  | 9 880 161 943 |  |
+| + | PLF 2026 | 7 406 607 431 | 626 957 148 | 8 005 465 595 | 570 000 000 |
+| + | Prévision indicative 2027 | 6 519 061 658 | 626 957 148 | 6 236 632 445 | 570 000 000 |
+| + | Prévision indicative 2028 | 6 086 410 584 |  | 5 948 030 103 | 570 000 000 |
+| Totaux | LFI 2025 | 10 340 666 775 |  | 10 855 207 839 |  |
+| + | PLF 2026 | 8 148 609 571 | 626 957 148 | 8 747 467 735 | 570 000 000 |
+| + | Prévision indicative 2027 | 7 154 238 706 | 626 957 148 | 6 871 809 493 | 570 000 000 |
+| + | Prévision indicative 2028 | 6 530 198 758 |  | 6 391 818 277 | 570 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p105-t544 pages=105-106 -->
+<!-- tableau id=p105-t544 pages=105-106 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 975 045 896 | 0 | 975 045 896 | 0 |
-| + | 742 002 140 | 0 | 742 002 140 | 0 |
-| 32 – Subventions pour charges de service public | 975 045 896 | 0 | 975 045 896 | 0 |
-| + | 742 002 140 | 0 | 742 002 140 | 0 |
-| › 6 – Dépenses d’intervention | 9 365 620 879 | 0 | 9 880 161 943 | 0 |
-| + | 7 406 607 431 | 626 957 148 | 8 005 465 595 | 570 000 000 |
-| 61 – Transferts aux ménages | 1 423 496 854 | 0 | 1 423 496 854 | 0 |
-| + | 1 180 117 879 | 0 | 1 180 117 879 | 0 |
-| 62 – Transferts aux entreprises | 7 007 221 295 | 0 | 7 428 917 130 | 0 |
-| + | 5 826 024 230 | 0 | 6 104 517 469 | 0 |
-| 63 – Transferts aux collectivités territoriales | 197 171 000 | 0 | 199 293 103 | 0 |
-| + | 0 | 626 957 148 | 147 896 144 | 570 000 000 |
-| 64 – Transferts aux autres collectivités | 737 731 730 | 0 | 828 454 856 | 0 |
-| + | 400 465 322 | 0 | 572 934 103 | 0 |
-| Totaux | 10 340 666 775 | 0 | 10 855 207 839 | 0 |
-| + | 8 148 609 571 | 626 957 148 | 8 747 467 735 | 570 000 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 975 045 896 | 0 | 975 045 896 | 0 |
+| + | PLF 2026 | 742 002 140 | 0 | 742 002 140 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 975 045 896 | 0 | 975 045 896 | 0 |
+| + | PLF 2026 | 742 002 140 | 0 | 742 002 140 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 9 365 620 879 | 0 | 9 880 161 943 | 0 |
+| + | PLF 2026 | 7 406 607 431 | 626 957 148 | 8 005 465 595 | 570 000 000 |
+| 61 – Transferts aux ménages | LFI 2025 | 1 423 496 854 | 0 | 1 423 496 854 | 0 |
+| + | PLF 2026 | 1 180 117 879 | 0 | 1 180 117 879 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 7 007 221 295 | 0 | 7 428 917 130 | 0 |
+| + | PLF 2026 | 5 826 024 230 | 0 | 6 104 517 469 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 197 171 000 | 0 | 199 293 103 | 0 |
+| + | PLF 2026 | 0 | 626 957 148 | 147 896 144 | 570 000 000 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 737 731 730 | 0 | 828 454 856 | 0 |
+| + | PLF 2026 | 400 465 322 | 0 | 572 934 103 | 0 |
+| Totaux | LFI 2025 | 10 340 666 775 | 0 | 10 855 207 839 | 0 |
+| + | PLF 2026 | 8 148 609 571 | 626 957 148 | 8 747 467 735 | 570 000 000 |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -5229,36 +5221,36 @@ Compte tenu du niveau déjà atteint (92 % des entreprises qui répondent atteig
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p163-t252 pages=163 -->
+<!-- tableau id=p163-t252 pages=163 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail | 19 282 068 | 7 441 207 | 26 723 275 | 0 |
-| + | 19 040 000 | 5 592 187 | 24 632 187 | 0 |
-| 02 – Qualité et effectivité du droit | 689 422 | 12 417 006 | 13 106 428 | 0 |
-| + | 205 219 | 11 127 006 | 11 332 225 | 0 |
-| 03 – Dialogue social et démocratie sociale | 4 365 913 | 1 777 515 | 6 143 428 | 0 |
-| + | 3 255 916 | 1 777 512 | 5 033 428 | 130 968 |
-| Totaux | 24 337 403 | 21 635 728 | 45 973 131 | 0 |
-| + | 22 501 135 | 18 496 705 | 40 997 840 | 130 968 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | LFI 2025 | 19 282 068 | 7 441 207 | 26 723 275 | 0 |
+| + | PLF 2026 | 19 040 000 | 5 592 187 | 24 632 187 | 0 |
+| 02 – Qualité et effectivité du droit | LFI 2025 | 689 422 | 12 417 006 | 13 106 428 | 0 |
+| + | PLF 2026 | 205 219 | 11 127 006 | 11 332 225 | 0 |
+| 03 – Dialogue social et démocratie sociale | LFI 2025 | 4 365 913 | 1 777 515 | 6 143 428 | 0 |
+| + | PLF 2026 | 3 255 916 | 1 777 512 | 5 033 428 | 130 968 |
+| Totaux | LFI 2025 | 24 337 403 | 21 635 728 | 45 973 131 | 0 |
+| + | PLF 2026 | 22 501 135 | 18 496 705 | 40 997 840 | 130 968 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p163-t433 pages=163 -->
+<!-- tableau id=p163-t433 pages=163 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail | 19 282 068 | 7 141 207 | 26 423 275 | 0 |
-| + | 19 040 000 | 5 592 187 | 24 632 187 | 0 |
-| 02 – Qualité et effectivité du droit | 689 422 | 12 417 006 | 13 106 428 | 0 |
-| + | 205 219 | 11 127 006 | 11 332 225 | 0 |
-| 03 – Dialogue social et démocratie sociale | 7 244 469 | 37 947 512 | 45 191 981 | 0 |
-| + | 3 254 471 | 37 947 512 | 41 201 983 | 130 968 |
-| Totaux | 27 215 959 | 57 505 725 | 84 721 684 | 0 |
-| + | 22 499 690 | 54 666 705 | 77 166 395 | 130 968 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | LFI 2025 | 19 282 068 | 7 141 207 | 26 423 275 | 0 |
+| + | PLF 2026 | 19 040 000 | 5 592 187 | 24 632 187 | 0 |
+| 02 – Qualité et effectivité du droit | LFI 2025 | 689 422 | 12 417 006 | 13 106 428 | 0 |
+| + | PLF 2026 | 205 219 | 11 127 006 | 11 332 225 | 0 |
+| 03 – Dialogue social et démocratie sociale | LFI 2025 | 7 244 469 | 37 947 512 | 45 191 981 | 0 |
+| + | PLF 2026 | 3 254 471 | 37 947 512 | 41 201 983 | 130 968 |
+| Totaux | LFI 2025 | 27 215 959 | 57 505 725 | 84 721 684 | 0 |
+| + | PLF 2026 | 22 499 690 | 54 666 705 | 77 166 395 | 130 968 |
 <!-- /tableau -->
 
 <!-- p. 164 -->
@@ -5266,27 +5258,23 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p164-t222 pages=164 -->
+<!-- tableau id=p164-t222 pages=164 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 24 337 403 |  | 27 215 959 |  |
-| + | 22 501 135 | 130 968 | 22 499 690 | 130 968 |
-| + | 24 601 134 |  | 24 199 689 |  |
-| + | 47 960 866 |  | 47 635 221 |  |
-| 6 - Dépenses d’intervention | 21 635 728 |  | 57 505 725 |  |
-| + | 18 496 705 |  | 54 666 705 |  |
-| + | 54 566 705 |  | 54 566 705 |  |
-| + | 54 466 705 |  | 54 466 705 |  |
-| Totaux | 45 973 131 |  | 84 721 684 |  |
-| + | 40 997 840 | 130 968 | 77 166 395 | 130 968 |
-| + | 79 167 839 |  | 78 766 394 |  |
-| + | 102 427 571 |  | 102 101 926 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 24 337 403 |  | 27 215 959 |  |
+| + | PLF 2026 | 22 501 135 | 130 968 | 22 499 690 | 130 968 |
+| + | Prévision indicative 2027 | 24 601 134 |  | 24 199 689 |  |
+| + | Prévision indicative 2028 | 47 960 866 |  | 47 635 221 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 21 635 728 |  | 57 505 725 |  |
+| + | PLF 2026 | 18 496 705 |  | 54 666 705 |  |
+| + | Prévision indicative 2027 | 54 566 705 |  | 54 566 705 |  |
+| + | Prévision indicative 2028 | 54 466 705 |  | 54 466 705 |  |
+| Totaux | LFI 2025 | 45 973 131 |  | 84 721 684 |  |
+| + | PLF 2026 | 40 997 840 | 130 968 | 77 166 395 | 130 968 |
+| + | Prévision indicative 2027 | 79 167 839 |  | 78 766 394 |  |
+| + | Prévision indicative 2028 | 102 427 571 |  | 102 101 926 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
@@ -6198,46 +6186,46 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p197-t251 pages=197 -->
+<!-- tableau id=p197-t251 pages=197 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement dans les compétences | 0 | 9 960 534 | 0 | 0 | 9 960 534 | 0 |
-| + | 0 | 8 500 000 | 0 | 0 | 8 500 000 | 0 |
-| 07 – Fonds social européen - | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| + Assistance technique | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
-| + | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
-| formation professionnelle |  |  |  |  |  |  |
-| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | 321 471 516 | 0 | 0 | 0 | 321 471 516 | 0 |
-| + | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
-| + | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
-| qualité de l'emploi et des relations du travail |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
-| + | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
-| femmes et les hommes |  |  |  |  |  |  |
-| 24 – Personnels transversaux et de soutien | 161 216 423 | 0 | 0 | 0 | 161 216 423 | 0 |
-| + | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
-| 31 – Affaires immobilières | 0 | 27 605 075 | 6 194 925 | 0 | 33 800 000 | 0 |
-| + | 0 | 24 620 333 | 15 472 482 | 0 | 40 092 815 | 0 |
-| 32 – Affaires européennes et internationales | 0 | 148 300 | 0 | 3 250 000 | 3 398 300 | 0 |
-| + | 0 | 180 000 | 0 | 3 100 000 | 3 280 000 | 0 |
-| 33 – Financement des agences régionales de santé | 0 | 612 748 706 | 0 | 0 | 612 748 706 | 0 |
-| + | 0 | 627 141 633 | 0 | 0 | 627 141 633 | 0 |
-| 34 – Politique des ressources humaines | 0 | 48 089 556 | 0 | 0 | 48 089 556 | 0 |
-| + | 0 | 51 649 626 | 0 | 0 | 51 649 626 | 0 |
-| 35 – Fonctionnement des services | 0 | 15 665 894 | 0 | 0 | 15 665 894 | 0 |
-| + | 0 | 23 153 393 | 0 | 0 | 23 153 393 | 0 |
-| 36 – Systèmes d'information | 0 | 90 218 065 | 0 | 0 | 90 218 065 | 0 |
-| + | 0 | 102 277 043 | 1 800 000 | 0 | 104 077 043 | 0 |
-| 37 – Communication | 0 | 18 290 274 | 0 | 0 | 18 290 274 | 0 |
-| + | 0 | 18 980 839 | 0 | 0 | 18 980 839 | 0 |
-| 38 – Études, statistiques, évaluation et recherche | 0 | 19 662 482 | 0 | 0 | 19 662 482 | 0 |
-| + | 0 | 19 495 197 | 0 | 0 | 19 495 197 | 0 |
-| Totaux | 1 068 978 088 | 842 388 886 | 6 194 925 | 3 250 000 | 1 920 811 899 | 12 200 000 |
-| + | 1 077 279 008 | 875 998 064 | 17 272 482 | 3 100 000 | 1 973 649 554 | 12 800 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | LFI 2025 | 0 | 9 960 534 | 0 | 0 | 9 960 534 | 0 |
+| + | PLF 2026 | 0 | 8 500 000 | 0 | 0 | 8 500 000 | 0 |
+| 07 – Fonds social européen - | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
+| + Assistance technique | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la | LFI 2025 | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
+| + | PLF 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
+| + formation professionnelle |  |  |  |  |  |  |  |
+| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2025 | 321 471 516 | 0 | 0 | 0 | 321 471 516 | 0 |
+| + | PLF 2026 | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la | LFI 2025 | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
+| + | PLF 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
+| + qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les | LFI 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
+| + | PLF 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
+| + femmes et les hommes |  |  |  |  |  |  |  |
+| 24 – Personnels transversaux et de soutien | LFI 2025 | 161 216 423 | 0 | 0 | 0 | 161 216 423 | 0 |
+| + | PLF 2026 | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
+| 31 – Affaires immobilières | LFI 2025 | 0 | 27 605 075 | 6 194 925 | 0 | 33 800 000 | 0 |
+| + | PLF 2026 | 0 | 24 620 333 | 15 472 482 | 0 | 40 092 815 | 0 |
+| 32 – Affaires européennes et internationales | LFI 2025 | 0 | 148 300 | 0 | 3 250 000 | 3 398 300 | 0 |
+| + | PLF 2026 | 0 | 180 000 | 0 | 3 100 000 | 3 280 000 | 0 |
+| 33 – Financement des agences régionales de santé | LFI 2025 | 0 | 612 748 706 | 0 | 0 | 612 748 706 | 0 |
+| + | PLF 2026 | 0 | 627 141 633 | 0 | 0 | 627 141 633 | 0 |
+| 34 – Politique des ressources humaines | LFI 2025 | 0 | 48 089 556 | 0 | 0 | 48 089 556 | 0 |
+| + | PLF 2026 | 0 | 51 649 626 | 0 | 0 | 51 649 626 | 0 |
+| 35 – Fonctionnement des services | LFI 2025 | 0 | 15 665 894 | 0 | 0 | 15 665 894 | 0 |
+| + | PLF 2026 | 0 | 23 153 393 | 0 | 0 | 23 153 393 | 0 |
+| 36 – Systèmes d'information | LFI 2025 | 0 | 90 218 065 | 0 | 0 | 90 218 065 | 0 |
+| + | PLF 2026 | 0 | 102 277 043 | 1 800 000 | 0 | 104 077 043 | 0 |
+| 37 – Communication | LFI 2025 | 0 | 18 290 274 | 0 | 0 | 18 290 274 | 0 |
+| + | PLF 2026 | 0 | 18 980 839 | 0 | 0 | 18 980 839 | 0 |
+| 38 – Études, statistiques, évaluation et recherche | LFI 2025 | 0 | 19 662 482 | 0 | 0 | 19 662 482 | 0 |
+| + | PLF 2026 | 0 | 19 495 197 | 0 | 0 | 19 495 197 | 0 |
+| Totaux | LFI 2025 | 1 068 978 088 | 842 388 886 | 6 194 925 | 3 250 000 | 1 920 811 899 | 12 200 000 |
+| + | PLF 2026 | 1 077 279 008 | 875 998 064 | 17 272 482 | 3 100 000 | 1 973 649 554 | 12 800 000 |
 <!-- /tableau -->
 
 <!-- p. 198 -->
@@ -6245,46 +6233,46 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p198-t128 pages=198 -->
+<!-- tableau id=p198-t128 pages=198 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement dans les compétences | 0 | 9 960 045 | 0 | 0 | 9 960 045 | 0 |
-| + | 0 | 8 500 000 | 0 | 0 | 8 500 000 | 0 |
-| 07 – Fonds social européen - | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| + Assistance technique | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
-| + | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
-| formation professionnelle |  |  |  |  |  |  |
-| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | 321 471 516 | 0 | 0 | 0 | 321 471 516 | 0 |
-| + | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
-| + | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
-| qualité de l'emploi et des relations du travail |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
-| + | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
-| femmes et les hommes |  |  |  |  |  |  |
-| 24 – Personnels transversaux et de soutien | 161 216 423 | 0 | 0 | 0 | 161 216 423 | 0 |
-| + | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
-| 31 – Affaires immobilières | 0 | 49 976 985 | 66 023 015 | 0 | 116 000 000 | 0 |
-| + | 0 | 50 586 718 | 75 658 638 | 0 | 126 245 356 | 0 |
-| 32 – Affaires européennes et internationales | 0 | 148 133 | 0 | 3 250 000 | 3 398 133 | 0 |
-| + | 0 | 180 000 | 0 | 3 100 000 | 3 280 000 | 0 |
-| 33 – Financement des agences régionales de santé | 0 | 612 748 706 | 0 | 0 | 612 748 706 | 0 |
-| + | 0 | 627 141 633 | 0 | 0 | 627 141 633 | 0 |
-| 34 – Politique des ressources humaines | 0 | 48 015 340 | 0 | 0 | 48 015 340 | 0 |
-| + | 0 | 51 576 045 | 0 | 0 | 51 576 045 | 0 |
-| 35 – Fonctionnement des services | 0 | 15 812 335 | 0 | 0 | 15 812 335 | 0 |
-| + | 0 | 23 299 833 | 0 | 0 | 23 299 833 | 0 |
-| 36 – Systèmes d'information | 0 | 89 795 486 | 0 | 0 | 89 795 486 | 0 |
-| + | 0 | 101 848 813 | 1 800 000 | 0 | 103 648 813 | 0 |
-| 37 – Communication | 0 | 18 289 377 | 0 | 0 | 18 289 377 | 0 |
-| + | 0 | 18 985 153 | 0 | 0 | 18 985 153 | 0 |
-| 38 – Études, statistiques, évaluation et recherche | 0 | 19 586 160 | 0 | 0 | 19 586 160 | 0 |
-| + | 0 | 19 418 025 | 0 | 0 | 19 418 025 | 0 |
-| Totaux | 1 068 978 088 | 864 332 567 | 66 023 015 | 3 250 000 | 2 002 583 670 | 12 200 000 |
-| + | 1 077 279 008 | 901 536 220 | 77 458 638 | 3 100 000 | 2 059 373 866 | 12 800 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | LFI 2025 | 0 | 9 960 045 | 0 | 0 | 9 960 045 | 0 |
+| + | PLF 2026 | 0 | 8 500 000 | 0 | 0 | 8 500 000 | 0 |
+| 07 – Fonds social européen - | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
+| + Assistance technique | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la | LFI 2025 | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
+| + | PLF 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
+| + formation professionnelle |  |  |  |  |  |  |  |
+| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2025 | 321 471 516 | 0 | 0 | 0 | 321 471 516 | 0 |
+| + | PLF 2026 | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la | LFI 2025 | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
+| + | PLF 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
+| + qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les | LFI 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
+| + | PLF 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
+| + femmes et les hommes |  |  |  |  |  |  |  |
+| 24 – Personnels transversaux et de soutien | LFI 2025 | 161 216 423 | 0 | 0 | 0 | 161 216 423 | 0 |
+| + | PLF 2026 | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
+| 31 – Affaires immobilières | LFI 2025 | 0 | 49 976 985 | 66 023 015 | 0 | 116 000 000 | 0 |
+| + | PLF 2026 | 0 | 50 586 718 | 75 658 638 | 0 | 126 245 356 | 0 |
+| 32 – Affaires européennes et internationales | LFI 2025 | 0 | 148 133 | 0 | 3 250 000 | 3 398 133 | 0 |
+| + | PLF 2026 | 0 | 180 000 | 0 | 3 100 000 | 3 280 000 | 0 |
+| 33 – Financement des agences régionales de santé | LFI 2025 | 0 | 612 748 706 | 0 | 0 | 612 748 706 | 0 |
+| + | PLF 2026 | 0 | 627 141 633 | 0 | 0 | 627 141 633 | 0 |
+| 34 – Politique des ressources humaines | LFI 2025 | 0 | 48 015 340 | 0 | 0 | 48 015 340 | 0 |
+| + | PLF 2026 | 0 | 51 576 045 | 0 | 0 | 51 576 045 | 0 |
+| 35 – Fonctionnement des services | LFI 2025 | 0 | 15 812 335 | 0 | 0 | 15 812 335 | 0 |
+| + | PLF 2026 | 0 | 23 299 833 | 0 | 0 | 23 299 833 | 0 |
+| 36 – Systèmes d'information | LFI 2025 | 0 | 89 795 486 | 0 | 0 | 89 795 486 | 0 |
+| + | PLF 2026 | 0 | 101 848 813 | 1 800 000 | 0 | 103 648 813 | 0 |
+| 37 – Communication | LFI 2025 | 0 | 18 289 377 | 0 | 0 | 18 289 377 | 0 |
+| + | PLF 2026 | 0 | 18 985 153 | 0 | 0 | 18 985 153 | 0 |
+| 38 – Études, statistiques, évaluation et recherche | LFI 2025 | 0 | 19 586 160 | 0 | 0 | 19 586 160 | 0 |
+| + | PLF 2026 | 0 | 19 418 025 | 0 | 0 | 19 418 025 | 0 |
+| Totaux | LFI 2025 | 1 068 978 088 | 864 332 567 | 66 023 015 | 3 250 000 | 2 002 583 670 | 12 200 000 |
+| + | PLF 2026 | 1 077 279 008 | 901 536 220 | 77 458 638 | 3 100 000 | 2 059 373 866 | 12 800 000 |
 <!-- /tableau -->
 
 <!-- p. 199 -->
@@ -6292,35 +6280,31 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p199-t222 pages=199 -->
+<!-- tableau id=p199-t222 pages=199 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 1 068 978 088 | 3 200 000 | 1 068 978 088 | 3 200 000 |
-| + | 1 077 279 008 | 3 800 000 | 1 077 279 008 | 3 800 000 |
-| + | 1 082 706 973 |  | 1 082 706 973 |  |
-| + | 1 086 836 308 |  | 1 086 836 308 |  |
-| 3 - Dépenses de fonctionnement | 842 388 886 | 9 000 000 | 864 332 567 | 9 000 000 |
-| + | 875 998 064 | 9 000 000 | 901 536 220 | 9 000 000 |
-| + | 871 143 406 |  | 888 114 710 |  |
-| + | 858 085 850 |  | 867 984 729 |  |
-| 5 - Dépenses d’investissement | 6 194 925 |  | 66 023 015 |  |
-| + | 17 272 482 |  | 77 458 638 |  |
-| + | 5 357 138 |  | 45 565 613 |  |
-| + | 7 854 492 |  | 29 131 751 |  |
-| 6 - Dépenses d’intervention | 3 250 000 |  | 3 250 000 |  |
-| + | 3 100 000 |  | 3 100 000 |  |
-| + | 3 100 000 |  | 3 100 000 |  |
-| + | 3 100 000 |  | 3 100 000 |  |
-| Totaux | 1 920 811 899 | 12 200 000 | 2 002 583 670 | 12 200 000 |
-| + | 1 973 649 554 | 12 800 000 | 2 059 373 866 | 12 800 000 |
-| + | 1 962 307 517 |  | 2 019 487 296 |  |
-| + | 1 955 876 650 |  | 1 987 052 788 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 1 068 978 088 | 3 200 000 | 1 068 978 088 | 3 200 000 |
+| + | PLF 2026 | 1 077 279 008 | 3 800 000 | 1 077 279 008 | 3 800 000 |
+| + | Prévision indicative 2027 | 1 082 706 973 |  | 1 082 706 973 |  |
+| + | Prévision indicative 2028 | 1 086 836 308 |  | 1 086 836 308 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 842 388 886 | 9 000 000 | 864 332 567 | 9 000 000 |
+| + | PLF 2026 | 875 998 064 | 9 000 000 | 901 536 220 | 9 000 000 |
+| + | Prévision indicative 2027 | 871 143 406 |  | 888 114 710 |  |
+| + | Prévision indicative 2028 | 858 085 850 |  | 867 984 729 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 6 194 925 |  | 66 023 015 |  |
+| + | PLF 2026 | 17 272 482 |  | 77 458 638 |  |
+| + | Prévision indicative 2027 | 5 357 138 |  | 45 565 613 |  |
+| + | Prévision indicative 2028 | 7 854 492 |  | 29 131 751 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 3 250 000 |  | 3 250 000 |  |
+| + | PLF 2026 | 3 100 000 |  | 3 100 000 |  |
+| + | Prévision indicative 2027 | 3 100 000 |  | 3 100 000 |  |
+| + | Prévision indicative 2028 | 3 100 000 |  | 3 100 000 |  |
+| Totaux | LFI 2025 | 1 920 811 899 | 12 200 000 | 2 002 583 670 | 12 200 000 |
+| + | PLF 2026 | 1 973 649 554 | 12 800 000 | 2 059 373 866 | 12 800 000 |
+| + | Prévision indicative 2027 | 1 962 307 517 |  | 2 019 487 296 |  |
+| + | Prévision indicative 2028 | 1 955 876 650 |  | 1 987 052 788 |  |
 <!-- /tableau -->
 
 <!-- p. 200 -->
@@ -6328,39 +6312,37 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p200-t143 pages=200 -->
+<!-- tableau id=p200-t143 pages=200 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 2 – Dépenses de personnel | 1 068 978 088 | 3 200 000 | 1 068 978 088 | 3 200 000 |
-| + | 1 077 279 008 | 3 800 000 | 1 077 279 008 | 3 800 000 |
-| 21 – Rémunérations d’activité | 671 383 046 | 3 200 000 | 671 383 046 | 3 200 000 |
-| + | 667 182 574 | 3 800 000 | 667 182 574 | 3 800 000 |
-| 22 – Cotisations et contributions sociales | 387 772 860 | 0 | 387 772 860 | 0 |
-| + | 396 575 973 | 0 | 396 575 973 | 0 |
-| 23 – Prestations sociales et allocations diverses | 9 822 182 | 0 | 9 822 182 | 0 |
-| + | 13 520 461 | 0 | 13 520 461 | 0 |
-| 3 – Dépenses de fonctionnement | 842 388 886 | 9 000 000 | 864 332 567 | 9 000 000 |
-| + | 875 998 064 | 9 000 000 | 901 536 220 | 9 000 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 216 505 050 | 9 000 000 | 238 448 898 | 9 000 000 |
-| + | 234 289 601 | 9 000 000 | 259 827 757 | 9 000 000 |
-| 32 – Subventions pour charges de service public | 625 883 836 | 0 | 625 883 669 | 0 |
-| + | 641 708 463 | 0 | 641 708 463 | 0 |
-| › 5 – Dépenses d’investissement | 6 194 925 | 0 | 66 023 015 | 0 |
-| + | 17 272 482 | 0 | 77 458 638 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 6 194 925 | 0 | 66 023 015 | 0 |
-| + | 16 672 482 | 0 | 76 858 638 | 0 |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 0 | 0 | 0 | 0 |
-| + | 600 000 | 0 | 600 000 | 0 |
-| › 6 – Dépenses d’intervention | 3 250 000 | 0 | 3 250 000 | 0 |
-| + | 3 100 000 | 0 | 3 100 000 | 0 |
-| 64 – Transferts aux autres collectivités | 3 250 000 | 0 | 3 250 000 | 0 |
-| + | 3 100 000 | 0 | 3 100 000 | 0 |
-| Totaux | 1 920 811 899 | 12 200 000 | 2 002 583 670 | 12 200 000 |
-| + | 1 973 649 554 | 12 800 000 | 2 059 373 866 | 12 800 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 1 068 978 088 | 3 200 000 | 1 068 978 088 | 3 200 000 |
+| + | PLF 2026 | 1 077 279 008 | 3 800 000 | 1 077 279 008 | 3 800 000 |
+| 21 – Rémunérations d’activité | LFI 2025 | 671 383 046 | 3 200 000 | 671 383 046 | 3 200 000 |
+| + | PLF 2026 | 667 182 574 | 3 800 000 | 667 182 574 | 3 800 000 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 387 772 860 | 0 | 387 772 860 | 0 |
+| + | PLF 2026 | 396 575 973 | 0 | 396 575 973 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2025 | 9 822 182 | 0 | 9 822 182 | 0 |
+| + | PLF 2026 | 13 520 461 | 0 | 13 520 461 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 842 388 886 | 9 000 000 | 864 332 567 | 9 000 000 |
+| + | PLF 2026 | 875 998 064 | 9 000 000 | 901 536 220 | 9 000 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 216 505 050 | 9 000 000 | 238 448 898 | 9 000 000 |
+| + | PLF 2026 | 234 289 601 | 9 000 000 | 259 827 757 | 9 000 000 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 625 883 836 | 0 | 625 883 669 | 0 |
+| + | PLF 2026 | 641 708 463 | 0 | 641 708 463 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2025 | 6 194 925 | 0 | 66 023 015 | 0 |
+| + | PLF 2026 | 17 272 482 | 0 | 77 458 638 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 6 194 925 | 0 | 66 023 015 | 0 |
+| + | PLF 2026 | 16 672 482 | 0 | 76 858 638 | 0 |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 600 000 | 0 | 600 000 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 3 250 000 | 0 | 3 250 000 | 0 |
+| + | PLF 2026 | 3 100 000 | 0 | 3 100 000 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 3 250 000 | 0 | 3 250 000 | 0 |
+| + | PLF 2026 | 3 100 000 | 0 | 3 100 000 | 0 |
+| Totaux | LFI 2025 | 1 920 811 899 | 12 200 000 | 2 002 583 670 | 12 200 000 |
+| + | PLF 2026 | 1 973 649 554 | 12 800 000 | 2 059 373 866 | 12 800 000 |
 <!-- /tableau -->
 
 <!-- p. 201 -->

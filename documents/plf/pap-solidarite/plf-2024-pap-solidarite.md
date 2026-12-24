@@ -286,78 +286,78 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les servic
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p012-t250 pages=12-13 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 13 987 377 235 |  |  | 13 987 377 235 |  |  |
-| + | 14 034 617 889 | \+0,34 % |  | 14 035 779 223 | \+0,35 % |  |
-| 11 – Prime d'activité et autres dispositifs | 12 404 164 245 |  |  | 12 404 164 245 |  |  |
-| + | 12 469 827 225 | \+0,53 % |  | 12 470 988 559 | \+0,54 % |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 8 874 026 |  |  | 8 874 026 |  |  |
-| + | 18 400 635 | \+107,35 % |  | 18 400 635 | \+107,35 % |  |
-| 14 – Aide alimentaire | 118 095 855 |  |  | 118 095 855 |  |  |
-| + | 142 525 485 | \+20,69 % |  | 142 525 485 | \+20,69 % |  |
-| 15 – Qualification en travail social | 5 448 347 |  |  | 5 448 347 |  |  |
-| + | 7 148 347 | \+31,20 % |  | 7 148 347 | \+31,20 % |  |
-| 16 – Protection juridique des majeurs | 825 613 914 |  |  | 825 613 914 |  |  |
-| + | 857 563 727 | \+3,87 % |  | 857 563 727 | \+3,87 % |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 331 287 954 |  |  | 331 287 954 |  |  |
-| + | 311 767 915 | -5,89 % |  | 311 767 915 | -5,89 % |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 948 834 |  |  | 948 834 |  |  |
-| + | 674 555 | -28,91 % |  | 674 555 | -28,91 % |  |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des | 256 944 060 |  |  | 256 944 060 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| Jeunes |  |  |  |  |  |  |
-| 21 – Allocations et dépenses d'aide sociale | 36 000 000 |  |  | 36 000 000 |  |  |
-| + | 36 000 000 |  |  | 36 000 000 |  |  |
-| 23 – Pacte des Solidarités |  |  |  |  |  |  |
-|  | 190 710 000 |  |  | 190 710 000 |  |  |
-| 157 – Handicap et dépendance | 14 085 171 428 |  |  | 14 086 467 878 |  |  |
-| + | 15 381 767 027 | \+9,21 % |  | 15 381 767 027 | \+9,20 % |  |
-| 12 – Allocations et aides en faveur des personnes handicapées | 14 039 750 347 |  |  | 14 039 750 347 |  |  |
-| + | 15 316 997 783 | \+9,10 % |  | 15 316 997 783 | \+9,10 % |  |
-| 13 – Pilotage du programme et animation des politiques inclusives | 45 421 081 |  |  | 46 717 531 |  |  |
-| + | 64 769 244 | \+42,60 % |  | 64 769 244 | \+38,64 % |  |
-| 137 – Égalité entre les femmes et les hommes | 62 157 966 |  |  | 65 378 788 |  |  |
-| + | 76 008 682 | \+22,28 % |  | 76 008 682 | \+16,26 % |  |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 534 357 |  |  | 1 534 357 |  |  |
-| + | 884 357 | -42,36 % |  | 884 357 | -42,36 % |  |
-| 24 – Accès aux droits et égalité professionnelle | 25 439 272 |  |  | 25 439 272 |  |  |
-| + | 24 019 421 | -5,58 % |  | 24 019 421 | -5,58 % |  |
-| 25 – Prévention et lutte contre les violences et la prostitution | 35 184 337 |  |  | 38 405 159 |  |  |
-| + | 38 076 357 | \+8,22 % |  | 38 076 357 | -0,86 % |  |
-| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales |  |  |  |  |  |  |
-|  | 13 028 547 |  |  | 13 028 547 |  |  |
-| 124 – Conduite et soutien des politiques sanitaires et sociales | 1 243 799 092 |  | 11 203 000 | 1 338 493 140 |  | 11 203 000 |
-| + | 1 255 086 137 | \+0,91 % | 120 000 | 1 351 814 934 | \+1,00 % | 120 000 |
-| 10 – Fonctionnement des services | 16 951 404 |  | 6 000 000 | 17 650 728 |  | 6 000 000 |
-| + | 14 366 736 | -15,25 % |  | 14 566 060 | -17,48 % |  |
-| 11 – Systèmes d'information | 64 647 701 |  |  | 64 618 379 |  |  |
-| + | 65 273 291 | \+0,97 % |  | 64 188 235 | -0,67 % |  |
-| 12 – Affaires immobilières | 62 575 634 |  |  | 95 753 646 |  |  |
-| + | 41 898 031 | -33,04 % |  | 101 240 526 | \+5,73 % |  |
-| 14 – Communication | 9 835 098 |  | 2 400 000 | 9 835 098 |  | 2 400 000 |
-| + | 12 585 444 | \+27,96 % |  | 12 585 444 | \+27,96 % |  |
-| 15 – Affaires européennes et internationales | 3 890 793 |  |  | 3 889 956 |  |  |
-| + | 3 890 793 |  |  | 3 889 956 |  |  |
-| 16 – Statistiques, études et recherche | 11 973 151 |  |  | 11 241 480 |  |  |
-| + | 11 973 151 |  |  | 11 241 480 |  |  |
-| 17 – Financement des agences régionales de santé | 624 156 446 |  |  | 624 156 446 |  |  |
-| + | 630 220 316 | \+0,97 % |  | 630 220 316 | \+0,97 % |  |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 269 880 512 |  | 2 600 000 | 269 880 512 |  | 2 600 000 |
-| + | 286 668 854 | \+6,22 % |  | 286 668 854 | \+6,22 % |  |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 14 051 355 |  |  | 14 051 355 |  |  |
-| + | 14 760 870 | \+5,05 % |  | 14 760 870 | \+5,05 % |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | 56 123 479 |  |  | 56 123 479 |  |  |
-| + | 52 578 231 | -6,32 % |  | 52 578 231 | -6,32 % |  |
-| 22 – Personnels transversaux et de soutien | 82 866 339 |  |  | 82 866 339 |  |  |
-| + | 94 028 242 | \+13,47 % |  | 94 028 242 | \+13,47 % |  |
-| 23 – Politique des ressources humaines | 26 847 180 |  | 203 000 | 26 888 722 |  | 203 000 |
-| + | 26 842 178 | -0,02 % | 120 000 | 26 883 720 | -0,02 % | 120 000 |
-| 26 – Formations à des métiers de la santé et du soin |  |  |  | 61 537 000 |  |  |
-| + |  |  |  | 38 963 000 | -36,68 % |  |
-| Totaux | 29 378 505 721 |  | 11 203 000 | 29 477 717 041 |  | 11 203 000 |
-| + | 30 747 479 735 | \+4,66 % | 120 000 | 30 845 369 866 | \+4,64 % | 120 000 |
+<!-- tableau id=p012-t250 pages=12-13 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | LFI 2023 | 13 987 377 235 |  |  | 13 987 377 235 |  |  |
+| + | PLF 2024 | 14 034 617 889 | \+0,34 % |  | 14 035 779 223 | \+0,35 % |  |
+| 11 – Prime d'activité et autres dispositifs | LFI 2023 | 12 404 164 245 |  |  | 12 404 164 245 |  |  |
+| + | PLF 2024 | 12 469 827 225 | \+0,53 % |  | 12 470 988 559 | \+0,54 % |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | LFI 2023 | 8 874 026 |  |  | 8 874 026 |  |  |
+| + | PLF 2024 | 18 400 635 | \+107,35 % |  | 18 400 635 | \+107,35 % |  |
+| 14 – Aide alimentaire | LFI 2023 | 118 095 855 |  |  | 118 095 855 |  |  |
+| + | PLF 2024 | 142 525 485 | \+20,69 % |  | 142 525 485 | \+20,69 % |  |
+| 15 – Qualification en travail social | LFI 2023 | 5 448 347 |  |  | 5 448 347 |  |  |
+| + | PLF 2024 | 7 148 347 | \+31,20 % |  | 7 148 347 | \+31,20 % |  |
+| 16 – Protection juridique des majeurs | LFI 2023 | 825 613 914 |  |  | 825 613 914 |  |  |
+| + | PLF 2024 | 857 563 727 | \+3,87 % |  | 857 563 727 | \+3,87 % |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | LFI 2023 | 331 287 954 |  |  | 331 287 954 |  |  |
+| + | PLF 2024 | 311 767 915 | -5,89 % |  | 311 767 915 | -5,89 % |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2023 | 948 834 |  |  | 948 834 |  |  |
+| + | PLF 2024 | 674 555 | -28,91 % |  | 674 555 | -28,91 % |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des | LFI 2023 | 256 944 060 |  |  | 256 944 060 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| + Jeunes |  |  |  |  |  |  |  |
+| 21 – Allocations et dépenses d'aide sociale | LFI 2023 | 36 000 000 |  |  | 36 000 000 |  |  |
+| + | PLF 2024 | 36 000 000 |  |  | 36 000 000 |  |  |
+| 23 – Pacte des Solidarités |  |  |  |  |  |  |  |
+| + | PLF 2024 | 190 710 000 |  |  | 190 710 000 |  |  |
+| 157 – Handicap et dépendance | LFI 2023 | 14 085 171 428 |  |  | 14 086 467 878 |  |  |
+| + | PLF 2024 | 15 381 767 027 | \+9,21 % |  | 15 381 767 027 | \+9,20 % |  |
+| 12 – Allocations et aides en faveur des personnes handicapées | LFI 2023 | 14 039 750 347 |  |  | 14 039 750 347 |  |  |
+| + | PLF 2024 | 15 316 997 783 | \+9,10 % |  | 15 316 997 783 | \+9,10 % |  |
+| 13 – Pilotage du programme et animation des politiques inclusives | LFI 2023 | 45 421 081 |  |  | 46 717 531 |  |  |
+| + | PLF 2024 | 64 769 244 | \+42,60 % |  | 64 769 244 | \+38,64 % |  |
+| 137 – Égalité entre les femmes et les hommes | LFI 2023 | 62 157 966 |  |  | 65 378 788 |  |  |
+| + | PLF 2024 | 76 008 682 | \+22,28 % |  | 76 008 682 | \+16,26 % |  |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | LFI 2023 | 1 534 357 |  |  | 1 534 357 |  |  |
+| + | PLF 2024 | 884 357 | -42,36 % |  | 884 357 | -42,36 % |  |
+| 24 – Accès aux droits et égalité professionnelle | LFI 2023 | 25 439 272 |  |  | 25 439 272 |  |  |
+| + | PLF 2024 | 24 019 421 | -5,58 % |  | 24 019 421 | -5,58 % |  |
+| 25 – Prévention et lutte contre les violences et la prostitution | LFI 2023 | 35 184 337 |  |  | 38 405 159 |  |  |
+| + | PLF 2024 | 38 076 357 | \+8,22 % |  | 38 076 357 | -0,86 % |  |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales |  |  |  |  |  |  |  |
+| + | PLF 2024 | 13 028 547 |  |  | 13 028 547 |  |  |
+| 124 – Conduite et soutien des politiques sanitaires et sociales | LFI 2023 | 1 243 799 092 |  | 11 203 000 | 1 338 493 140 |  | 11 203 000 |
+| + | PLF 2024 | 1 255 086 137 | \+0,91 % | 120 000 | 1 351 814 934 | \+1,00 % | 120 000 |
+| 10 – Fonctionnement des services | LFI 2023 | 16 951 404 |  | 6 000 000 | 17 650 728 |  | 6 000 000 |
+| + | PLF 2024 | 14 366 736 | -15,25 % |  | 14 566 060 | -17,48 % |  |
+| 11 – Systèmes d'information | LFI 2023 | 64 647 701 |  |  | 64 618 379 |  |  |
+| + | PLF 2024 | 65 273 291 | \+0,97 % |  | 64 188 235 | -0,67 % |  |
+| 12 – Affaires immobilières | LFI 2023 | 62 575 634 |  |  | 95 753 646 |  |  |
+| + | PLF 2024 | 41 898 031 | -33,04 % |  | 101 240 526 | \+5,73 % |  |
+| 14 – Communication | LFI 2023 | 9 835 098 |  | 2 400 000 | 9 835 098 |  | 2 400 000 |
+| + | PLF 2024 | 12 585 444 | \+27,96 % |  | 12 585 444 | \+27,96 % |  |
+| 15 – Affaires européennes et internationales | LFI 2023 | 3 890 793 |  |  | 3 889 956 |  |  |
+| + | PLF 2024 | 3 890 793 |  |  | 3 889 956 |  |  |
+| 16 – Statistiques, études et recherche | LFI 2023 | 11 973 151 |  |  | 11 241 480 |  |  |
+| + | PLF 2024 | 11 973 151 |  |  | 11 241 480 |  |  |
+| 17 – Financement des agences régionales de santé | LFI 2023 | 624 156 446 |  |  | 624 156 446 |  |  |
+| + | PLF 2024 | 630 220 316 | \+0,97 % |  | 630 220 316 | \+0,97 % |  |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | LFI 2023 | 269 880 512 |  | 2 600 000 | 269 880 512 |  | 2 600 000 |
+| + | PLF 2024 | 286 668 854 | \+6,22 % |  | 286 668 854 | \+6,22 % |  |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2023 | 14 051 355 |  |  | 14 051 355 |  |  |
+| + | PLF 2024 | 14 760 870 | \+5,05 % |  | 14 760 870 | \+5,05 % |  |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | LFI 2023 | 56 123 479 |  |  | 56 123 479 |  |  |
+| + | PLF 2024 | 52 578 231 | -6,32 % |  | 52 578 231 | -6,32 % |  |
+| 22 – Personnels transversaux et de soutien | LFI 2023 | 82 866 339 |  |  | 82 866 339 |  |  |
+| + | PLF 2024 | 94 028 242 | \+13,47 % |  | 94 028 242 | \+13,47 % |  |
+| 23 – Politique des ressources humaines | LFI 2023 | 26 847 180 |  | 203 000 | 26 888 722 |  | 203 000 |
+| + | PLF 2024 | 26 842 178 | -0,02 % | 120 000 | 26 883 720 | -0,02 % | 120 000 |
+| 26 – Formations à des métiers de la santé et du soin | LFI 2023 |  |  |  | 61 537 000 |  |  |
+| + | PLF 2024 |  |  |  | 38 963 000 | -36,68 % |  |
+| Totaux | LFI 2023 | 29 378 505 721 |  | 11 203 000 | 29 477 717 041 |  | 11 203 000 |
+| + | PLF 2024 | 30 747 479 735 | \+4,66 % | 120 000 | 30 845 369 866 | \+4,64 % | 120 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -368,73 +368,73 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les servic
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p014-t250 pages=14-15 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 13 987 377 235 |  |  | 13 987 377 235 |  |  |
-| + | 14 034 617 889 | \+0,34 % |  | 14 035 779 223 | \+0,35 % |  |
-| + | 14 426 459 953 | \+2,79 % |  | 14 426 459 953 | \+2,78 % |  |
-| + | 14 886 335 897 | \+3,19 % |  | 14 886 335 897 | \+3,19 % |  |
-| › Titre 2 – Dépenses de personnel | 1 700 000 |  |  | 1 700 000 |  |  |
-| + | 3 400 000 | \+100,00 % |  | 3 400 000 | \+100,00 % |  |
-| + | 3 400 000 |  |  | 3 400 000 |  |  |
-| + | 3 400 000 |  |  | 3 400 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 8 967 453 |  |  | 8 967 453 |  |  |
-| + | 12 165 605 | \+35,66 % |  | 12 165 605 | \+35,66 % |  |
-| + | 11 991 132 | -1,43 % |  | 11 991 132 | -1,43 % |  |
-| + | 12 122 603 | \+1,10 % |  | 12 122 603 | \+1,10 % |  |
-| › Titre 6 – Dépenses d’intervention | 13 976 709 782 |  |  | 13 976 709 782 |  |  |
-| + | 14 019 052 284 | \+0,30 % |  | 14 020 213 618 | \+0,31 % |  |
-| + | 14 411 068 821 | \+2,80 % |  | 14 411 068 821 | \+2,79 % |  |
-| + | 14 870 813 294 | \+3,19 % |  | 14 870 813 294 | \+3,19 % |  |
-| 157 – Handicap et dépendance | 14 085 171 428 |  |  | 14 086 467 878 |  |  |
-| + | 15 381 767 027 | \+9,21 % |  | 15 381 767 027 | \+9,20 % |  |
-| + | 16 074 198 326 | \+4,50 % |  | 16 069 418 326 | \+4,47 % |  |
-| + | 16 645 880 974 | \+3,56 % |  | 16 648 270 974 | \+3,60 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 977 394 |  |  | 977 394 |  |  |
-| + | 999 329 | \+2,24 % |  | 999 329 | \+2,24 % |  |
-| + | 992 615 | -0,67 % |  | 992 615 | -0,67 % |  |
-| + | 982 781 | -0,99 % |  | 982 781 | -0,99 % |  |
-| › Titre 6 – Dépenses d’intervention | 14 084 194 034 |  |  | 14 085 490 484 |  |  |
-| + | 15 380 767 698 | \+9,21 % |  | 15 380 767 698 | \+9,20 % |  |
-| + | 16 073 205 711 | \+4,50 % |  | 16 068 425 711 | \+4,47 % |  |
-| + | 16 644 898 193 | \+3,56 % |  | 16 647 288 193 | \+3,60 % |  |
-| 137 – Égalité entre les femmes et les hommes | 62 157 966 |  |  | 65 378 788 |  |  |
-| + | 76 008 682 | \+22,28 % |  | 76 008 682 | \+16,26 % |  |
-| + | 78 682 806 | \+3,52 % |  | 78 682 806 | \+3,52 % |  |
-| + | 81 482 806 | \+3,56 % |  | 81 482 806 | \+3,56 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 1 534 357 |  |  | 1 534 357 |  |  |
-| + | 884 357 | -42,36 % |  | 884 357 | -42,36 % |  |
-| + | 884 357 |  |  | 884 357 |  |  |
-| + | 884 357 |  |  | 884 357 |  |  |
-| › Titre 6 – Dépenses d’intervention | 60 623 609 |  |  | 63 844 431 |  |  |
-| + | 75 124 325 | \+23,92 % |  | 75 124 325 | \+17,67 % |  |
-| + | 77 798 449 | \+3,56 % |  | 77 798 449 | \+3,56 % |  |
-| + | 80 598 449 | \+3,60 % |  | 80 598 449 | \+3,60 % |  |
-| 124 – Conduite et soutien des politiques sanitaires et sociales | 1 243 799 092 |  | 11 203 000 | 1 338 493 140 |  | 11 203 000 |
-| + | 1 255 086 137 | \+0,91 % | 120 000 | 1 351 814 934 | \+1,00 % | 120 000 |
-| + | 1 253 802 014 | -0,10 % |  | 1 346 691 956 | -0,38 % |  |
-| + | 1 257 644 307 | \+0,31 % |  | 1 344 010 885 | -0,20 % |  |
-| › Titre 2 – Dépenses de personnel | 422 921 685 |  | 2 600 000 | 422 921 685 |  | 2 600 000 |
-| + | 448 036 197 | \+5,94 % |  | 448 036 197 | \+5,94 % |  |
-| + | 453 557 381 | \+1,23 % |  | 453 557 381 | \+1,23 % |  |
-| + | 455 662 357 | \+0,46 % |  | 455 662 357 | \+0,46 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 792 270 157 |  | 8 603 000 | 804 681 371 |  | 8 603 000 |
-| + | 788 580 347 | -0,47 % | 120 000 | 814 619 828 | \+1,24 % | 120 000 |
-| + | 780 417 145 | -1,04 % |  | 799 443 929 | -1,86 % |  |
-| + | 783 101 831 | \+0,34 % |  | 802 584 198 | \+0,39 % |  |
-| › Titre 5 – Dépenses d’investissement | 22 145 250 |  |  | 43 291 084 |  |  |
-| + | 12 007 593 | -45,78 % |  | 44 133 909 | \+1,95 % |  |
-| + | 13 365 488 | \+11,31 % |  | 87 628 646 | \+98,55 % |  |
-| + | 12 418 119 | -7,09 % |  | 79 702 330 | -9,05 % |  |
-| › Titre 6 – Dépenses d’intervention | 6 462 000 |  |  | 67 599 000 |  |  |
-| + | 6 462 000 |  |  | 45 025 000 | -33,39 % |  |
-| + | 6 462 000 |  |  | 6 062 000 | -86,54 % |  |
-| + | 6 462 000 |  |  | 6 062 000 |  |  |
-| Totaux | 29 378 505 721 |  | 11 203 000 | 29 477 717 041 |  | 11 203 000 |
-| + | 30 747 479 735 | \+4,66 % | 120 000 | 30 845 369 866 | \+4,64 % | 120 000 |
-| + | 31 833 143 099 | \+3,53 % |  | 31 921 253 041 | \+3,49 % |  |
-| + | 32 871 343 984 | \+3,26 % |  | 32 960 100 562 | \+3,25 % |  |
+<!-- tableau id=p014-t250 pages=14-15 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | LFI 2023 | 13 987 377 235 |  |  | 13 987 377 235 |  |  |
+| + | PLF 2024 | 14 034 617 889 | \+0,34 % |  | 14 035 779 223 | \+0,35 % |  |
+| + | Prévision indicative 2025 | 14 426 459 953 | \+2,79 % |  | 14 426 459 953 | \+2,78 % |  |
+| + | Prévision indicative 2026 | 14 886 335 897 | \+3,19 % |  | 14 886 335 897 | \+3,19 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2023 | 1 700 000 |  |  | 1 700 000 |  |  |
+| + | PLF 2024 | 3 400 000 | \+100,00 % |  | 3 400 000 | \+100,00 % |  |
+| + | Prévision indicative 2025 | 3 400 000 |  |  | 3 400 000 |  |  |
+| + | Prévision indicative 2026 | 3 400 000 |  |  | 3 400 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 8 967 453 |  |  | 8 967 453 |  |  |
+| + | PLF 2024 | 12 165 605 | \+35,66 % |  | 12 165 605 | \+35,66 % |  |
+| + | Prévision indicative 2025 | 11 991 132 | -1,43 % |  | 11 991 132 | -1,43 % |  |
+| + | Prévision indicative 2026 | 12 122 603 | \+1,10 % |  | 12 122 603 | \+1,10 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 13 976 709 782 |  |  | 13 976 709 782 |  |  |
+| + | PLF 2024 | 14 019 052 284 | \+0,30 % |  | 14 020 213 618 | \+0,31 % |  |
+| + | Prévision indicative 2025 | 14 411 068 821 | \+2,80 % |  | 14 411 068 821 | \+2,79 % |  |
+| + | Prévision indicative 2026 | 14 870 813 294 | \+3,19 % |  | 14 870 813 294 | \+3,19 % |  |
+| 157 – Handicap et dépendance | LFI 2023 | 14 085 171 428 |  |  | 14 086 467 878 |  |  |
+| + | PLF 2024 | 15 381 767 027 | \+9,21 % |  | 15 381 767 027 | \+9,20 % |  |
+| + | Prévision indicative 2025 | 16 074 198 326 | \+4,50 % |  | 16 069 418 326 | \+4,47 % |  |
+| + | Prévision indicative 2026 | 16 645 880 974 | \+3,56 % |  | 16 648 270 974 | \+3,60 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 977 394 |  |  | 977 394 |  |  |
+| + | PLF 2024 | 999 329 | \+2,24 % |  | 999 329 | \+2,24 % |  |
+| + | Prévision indicative 2025 | 992 615 | -0,67 % |  | 992 615 | -0,67 % |  |
+| + | Prévision indicative 2026 | 982 781 | -0,99 % |  | 982 781 | -0,99 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 14 084 194 034 |  |  | 14 085 490 484 |  |  |
+| + | PLF 2024 | 15 380 767 698 | \+9,21 % |  | 15 380 767 698 | \+9,20 % |  |
+| + | Prévision indicative 2025 | 16 073 205 711 | \+4,50 % |  | 16 068 425 711 | \+4,47 % |  |
+| + | Prévision indicative 2026 | 16 644 898 193 | \+3,56 % |  | 16 647 288 193 | \+3,60 % |  |
+| 137 – Égalité entre les femmes et les hommes | LFI 2023 | 62 157 966 |  |  | 65 378 788 |  |  |
+| + | PLF 2024 | 76 008 682 | \+22,28 % |  | 76 008 682 | \+16,26 % |  |
+| + | Prévision indicative 2025 | 78 682 806 | \+3,52 % |  | 78 682 806 | \+3,52 % |  |
+| + | Prévision indicative 2026 | 81 482 806 | \+3,56 % |  | 81 482 806 | \+3,56 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 1 534 357 |  |  | 1 534 357 |  |  |
+| + | PLF 2024 | 884 357 | -42,36 % |  | 884 357 | -42,36 % |  |
+| + | Prévision indicative 2025 | 884 357 |  |  | 884 357 |  |  |
+| + | Prévision indicative 2026 | 884 357 |  |  | 884 357 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 60 623 609 |  |  | 63 844 431 |  |  |
+| + | PLF 2024 | 75 124 325 | \+23,92 % |  | 75 124 325 | \+17,67 % |  |
+| + | Prévision indicative 2025 | 77 798 449 | \+3,56 % |  | 77 798 449 | \+3,56 % |  |
+| + | Prévision indicative 2026 | 80 598 449 | \+3,60 % |  | 80 598 449 | \+3,60 % |  |
+| 124 – Conduite et soutien des politiques sanitaires et sociales | LFI 2023 | 1 243 799 092 |  | 11 203 000 | 1 338 493 140 |  | 11 203 000 |
+| + | PLF 2024 | 1 255 086 137 | \+0,91 % | 120 000 | 1 351 814 934 | \+1,00 % | 120 000 |
+| + | Prévision indicative 2025 | 1 253 802 014 | -0,10 % |  | 1 346 691 956 | -0,38 % |  |
+| + | Prévision indicative 2026 | 1 257 644 307 | \+0,31 % |  | 1 344 010 885 | -0,20 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2023 | 422 921 685 |  | 2 600 000 | 422 921 685 |  | 2 600 000 |
+| + | PLF 2024 | 448 036 197 | \+5,94 % |  | 448 036 197 | \+5,94 % |  |
+| + | Prévision indicative 2025 | 453 557 381 | \+1,23 % |  | 453 557 381 | \+1,23 % |  |
+| + | Prévision indicative 2026 | 455 662 357 | \+0,46 % |  | 455 662 357 | \+0,46 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 792 270 157 |  | 8 603 000 | 804 681 371 |  | 8 603 000 |
+| + | PLF 2024 | 788 580 347 | -0,47 % | 120 000 | 814 619 828 | \+1,24 % | 120 000 |
+| + | Prévision indicative 2025 | 780 417 145 | -1,04 % |  | 799 443 929 | -1,86 % |  |
+| + | Prévision indicative 2026 | 783 101 831 | \+0,34 % |  | 802 584 198 | \+0,39 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2023 | 22 145 250 |  |  | 43 291 084 |  |  |
+| + | PLF 2024 | 12 007 593 | -45,78 % |  | 44 133 909 | \+1,95 % |  |
+| + | Prévision indicative 2025 | 13 365 488 | \+11,31 % |  | 87 628 646 | \+98,55 % |  |
+| + | Prévision indicative 2026 | 12 418 119 | -7,09 % |  | 79 702 330 | -9,05 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 6 462 000 |  |  | 67 599 000 |  |  |
+| + | PLF 2024 | 6 462 000 |  |  | 45 025 000 | -33,39 % |  |
+| + | Prévision indicative 2025 | 6 462 000 |  |  | 6 062 000 | -86,54 % |  |
+| + | Prévision indicative 2026 | 6 462 000 |  |  | 6 062 000 |  |  |
+| Totaux | LFI 2023 | 29 378 505 721 |  | 11 203 000 | 29 477 717 041 |  | 11 203 000 |
+| + | PLF 2024 | 30 747 479 735 | \+4,66 % | 120 000 | 30 845 369 866 | \+4,64 % | 120 000 |
+| + | Prévision indicative 2025 | 31 833 143 099 | \+3,53 % |  | 31 921 253 041 | \+3,49 % |  |
+| + | Prévision indicative 2026 | 32 871 343 984 | \+3,26 % |  | 32 960 100 562 | \+3,25 % |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -895,64 +895,64 @@ Malgré cela, la politique de réduction des écarts de dotation entre les servi
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p029-t265 pages=29 -->
+<!-- tableau id=p029-t265 pages=29 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs | 0 | 0 | 12 404 164 245 | 12 404 164 245 | 0 |
-| + | 0 | 0 | 12 469 827 225 | 12 469 827 225 | 0 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 0 | 1 614 029 | 7 259 997 | 8 874 026 | 0 |
-| + | 0 | 1 416 113 | 16 984 522 | 18 400 635 | 0 |
-| 14 – Aide alimentaire | 0 | 2 900 000 | 115 195 855 | 118 095 855 | 0 |
-| + | 0 | 2 900 000 | 139 625 485 | 142 525 485 | 0 |
-| 15 – Qualification en travail social | 1 700 000 | 2 353 424 | 1 394 923 | 5 448 347 | 0 |
-| + | 3 400 000 | 2 353 424 | 1 394 923 | 7 148 347 | 0 |
-| 16 – Protection juridique des majeurs | 0 | 0 | 825 613 914 | 825 613 914 | 0 |
-| + | 0 | 0 | 857 563 727 | 857 563 727 | 0 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 0 | 100 000 | 331 187 954 | 331 287 954 | 0 |
-| + | 0 | 5 496 068 | 306 271 847 | 311 767 915 | 0 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 0 | 0 | 948 834 | 948 834 | 0 |
-| + | 0 | 0 | 674 555 | 674 555 | 0 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | 0 | 2 000 000 | 254 944 060 | 256 944 060 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 21 – Allocations et dépenses d'aide sociale | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
-| + | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
-| 23 – Pacte des Solidarités | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 190 710 000 | 190 710 000 | 0 |
-| Totaux | 1 700 000 | 8 967 453 | 13 976 709 782 | 13 987 377 235 | 0 |
-| + | 3 400 000 | 12 165 605 | 14 019 052 284 | 14 034 617 889 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | LFI 2023 | 0 | 0 | 12 404 164 245 | 12 404 164 245 | 0 |
+| + | PLF 2024 | 0 | 0 | 12 469 827 225 | 12 469 827 225 | 0 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | LFI 2023 | 0 | 1 614 029 | 7 259 997 | 8 874 026 | 0 |
+| + | PLF 2024 | 0 | 1 416 113 | 16 984 522 | 18 400 635 | 0 |
+| 14 – Aide alimentaire | LFI 2023 | 0 | 2 900 000 | 115 195 855 | 118 095 855 | 0 |
+| + | PLF 2024 | 0 | 2 900 000 | 139 625 485 | 142 525 485 | 0 |
+| 15 – Qualification en travail social | LFI 2023 | 1 700 000 | 2 353 424 | 1 394 923 | 5 448 347 | 0 |
+| + | PLF 2024 | 3 400 000 | 2 353 424 | 1 394 923 | 7 148 347 | 0 |
+| 16 – Protection juridique des majeurs | LFI 2023 | 0 | 0 | 825 613 914 | 825 613 914 | 0 |
+| + | PLF 2024 | 0 | 0 | 857 563 727 | 857 563 727 | 0 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | LFI 2023 | 0 | 100 000 | 331 187 954 | 331 287 954 | 0 |
+| + | PLF 2024 | 0 | 5 496 068 | 306 271 847 | 311 767 915 | 0 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2023 | 0 | 0 | 948 834 | 948 834 | 0 |
+| + | PLF 2024 | 0 | 0 | 674 555 | 674 555 | 0 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | LFI 2023 | 0 | 2 000 000 | 254 944 060 | 256 944 060 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| 21 – Allocations et dépenses d'aide sociale | LFI 2023 | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
+| 23 – Pacte des Solidarités | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 190 710 000 | 190 710 000 | 0 |
+| Totaux | LFI 2023 | 1 700 000 | 8 967 453 | 13 976 709 782 | 13 987 377 235 | 0 |
+| + | PLF 2024 | 3 400 000 | 12 165 605 | 14 019 052 284 | 14 034 617 889 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p029-t594 pages=29-30 -->
+<!-- tableau id=p029-t594 pages=29-30 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs | 0 | 0 | 12 404 164 245 | 12 404 164 245 | 0 |
-| + | 0 | 0 | 12 470 988 559 | 12 470 988 559 | 0 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 0 | 1 614 029 | 7 259 997 | 8 874 026 | 0 |
-| + | 0 | 1 416 113 | 16 984 522 | 18 400 635 | 0 |
-| 14 – Aide alimentaire | 0 | 2 900 000 | 115 195 855 | 118 095 855 | 0 |
-| + | 0 | 2 900 000 | 139 625 485 | 142 525 485 | 0 |
-| 15 – Qualification en travail social | 1 700 000 | 2 353 424 | 1 394 923 | 5 448 347 | 0 |
-| + | 3 400 000 | 2 353 424 | 1 394 923 | 7 148 347 | 0 |
-| 16 – Protection juridique des majeurs | 0 | 0 | 825 613 914 | 825 613 914 | 0 |
-| + | 0 | 0 | 857 563 727 | 857 563 727 | 0 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 0 | 100 000 | 331 187 954 | 331 287 954 | 0 |
-| + | 0 | 5 496 068 | 306 271 847 | 311 767 915 | 0 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 0 | 0 | 948 834 | 948 834 | 0 |
-| + | 0 | 0 | 674 555 | 674 555 | 0 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | 0 | 2 000 000 | 254 944 060 | 256 944 060 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 21 – Allocations et dépenses d'aide sociale | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
-| + | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
-| 23 – Pacte des Solidarités | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 190 710 000 | 190 710 000 | 0 |
-| Totaux | 1 700 000 | 8 967 453 | 13 976 709 782 | 13 987 377 235 | 0 |
-| + | 3 400 000 | 12 165 605 | 14 020 213 618 | 14 035 779 223 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | LFI 2023 | 0 | 0 | 12 404 164 245 | 12 404 164 245 | 0 |
+| + | PLF 2024 | 0 | 0 | 12 470 988 559 | 12 470 988 559 | 0 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | LFI 2023 | 0 | 1 614 029 | 7 259 997 | 8 874 026 | 0 |
+| + | PLF 2024 | 0 | 1 416 113 | 16 984 522 | 18 400 635 | 0 |
+| 14 – Aide alimentaire | LFI 2023 | 0 | 2 900 000 | 115 195 855 | 118 095 855 | 0 |
+| + | PLF 2024 | 0 | 2 900 000 | 139 625 485 | 142 525 485 | 0 |
+| 15 – Qualification en travail social | LFI 2023 | 1 700 000 | 2 353 424 | 1 394 923 | 5 448 347 | 0 |
+| + | PLF 2024 | 3 400 000 | 2 353 424 | 1 394 923 | 7 148 347 | 0 |
+| 16 – Protection juridique des majeurs | LFI 2023 | 0 | 0 | 825 613 914 | 825 613 914 | 0 |
+| + | PLF 2024 | 0 | 0 | 857 563 727 | 857 563 727 | 0 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | LFI 2023 | 0 | 100 000 | 331 187 954 | 331 287 954 | 0 |
+| + | PLF 2024 | 0 | 5 496 068 | 306 271 847 | 311 767 915 | 0 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2023 | 0 | 0 | 948 834 | 948 834 | 0 |
+| + | PLF 2024 | 0 | 0 | 674 555 | 674 555 | 0 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | LFI 2023 | 0 | 2 000 000 | 254 944 060 | 256 944 060 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| 21 – Allocations et dépenses d'aide sociale | LFI 2023 | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 36 000 000 | 36 000 000 | 0 |
+| 23 – Pacte des Solidarités | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 190 710 000 | 190 710 000 | 0 |
+| Totaux | LFI 2023 | 1 700 000 | 8 967 453 | 13 976 709 782 | 13 987 377 235 | 0 |
+| + | PLF 2024 | 3 400 000 | 12 165 605 | 14 020 213 618 | 14 035 779 223 | 0 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -960,27 +960,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p030-t345 pages=30 -->
+<!-- tableau id=p030-t345 pages=30 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 1 700 000 |  | 1 700 000 |  |
-| + | 3 400 000 |  | 3 400 000 |  |
-| + | 3 400 000 |  | 3 400 000 |  |
-| + | 3 400 000 |  | 3 400 000 |  |
-| 3 - Dépenses de fonctionnement | 8 967 453 |  | 8 967 453 |  |
-| + | 12 165 605 |  | 12 165 605 |  |
-| + | 11 991 132 |  | 11 991 132 |  |
-| + | 12 122 603 |  | 12 122 603 |  |
-| 6 - Dépenses d’intervention | 13 976 709 782 |  | 13 976 709 782 |  |
-| + | 14 019 052 284 |  | 14 020 213 618 |  |
-| + | 14 411 068 821 |  | 14 411 068 821 |  |
-| + | 14 870 813 294 |  | 14 870 813 294 |  |
-| Totaux | 13 987 377 235 |  | 13 987 377 235 |  |
-| + | 14 034 617 889 |  | 14 035 779 223 |  |
-| + | 14 426 459 953 |  | 14 426 459 953 |  |
-| + | 14 886 335 897 |  | 14 886 335 897 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2023 | 1 700 000 |  | 1 700 000 |  |
+| + | PLF 2024 | 3 400 000 |  | 3 400 000 |  |
+| + | Prévision indicative 2025 | 3 400 000 |  | 3 400 000 |  |
+| + | Prévision indicative 2026 | 3 400 000 |  | 3 400 000 |  |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 8 967 453 |  | 8 967 453 |  |
+| + | PLF 2024 | 12 165 605 |  | 12 165 605 |  |
+| + | Prévision indicative 2025 | 11 991 132 |  | 11 991 132 |  |
+| + | Prévision indicative 2026 | 12 122 603 |  | 12 122 603 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 13 976 709 782 |  | 13 976 709 782 |  |
+| + | PLF 2024 | 14 019 052 284 |  | 14 020 213 618 |  |
+| + | Prévision indicative 2025 | 14 411 068 821 |  | 14 411 068 821 |  |
+| + | Prévision indicative 2026 | 14 870 813 294 |  | 14 870 813 294 |  |
+| Totaux | LFI 2023 | 13 987 377 235 |  | 13 987 377 235 |  |
+| + | PLF 2024 | 14 034 617 889 |  | 14 035 779 223 |  |
+| + | Prévision indicative 2025 | 14 426 459 953 |  | 14 426 459 953 |  |
+| + | Prévision indicative 2026 | 14 886 335 897 |  | 14 886 335 897 |  |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -988,31 +988,31 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p031-t225 pages=31 -->
+<!-- tableau id=p031-t225 pages=31 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 1 700 000 |  | 1 700 000 |  |
-| + | 3 400 000 |  | 3 400 000 |  |
-| 21 – Rémunérations d’activité | 1 700 000 |  | 1 700 000 |  |
-| + | 3 400 000 |  | 3 400 000 |  |
-| 3 – Dépenses de fonctionnement | 8 967 453 |  | 8 967 453 |  |
-| + | 12 165 605 |  | 12 165 605 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 6 067 453 |  | 6 067 453 |  |
-| + | 3 920 067 |  | 3 920 067 |  |
-| 32 – Subventions pour charges de service public | 2 900 000 |  | 2 900 000 |  |
-| + | 8 245 538 |  | 8 245 538 |  |
-| 6 – Dépenses d’intervention | 13 976 709 782 |  | 13 976 709 782 |  |
-| + | 14 019 052 284 |  | 14 020 213 618 |  |
-| 61 – Transferts aux ménages | 12 566 590 931 |  | 12 566 590 931 |  |
-| + | 12 663 111 787 |  | 12 664 273 121 |  |
-| 63 – Transferts aux collectivités territoriales | 449 740 750 |  | 449 740 750 |  |
-| + | 392 750 541 |  | 392 750 541 |  |
-| 64 – Transferts aux autres collectivités | 960 378 101 |  | 960 378 101 |  |
-| + | 963 189 956 |  | 963 189 956 |  |
-| Totaux | 13 987 377 235 |  | 13 987 377 235 |  |
-| + | 14 034 617 889 |  | 14 035 779 223 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2023 | 1 700 000 |  | 1 700 000 |  |
+| + | PLF 2024 | 3 400 000 |  | 3 400 000 |  |
+| 21 – Rémunérations d’activité | LFI 2023 | 1 700 000 |  | 1 700 000 |  |
+| + | PLF 2024 | 3 400 000 |  | 3 400 000 |  |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 8 967 453 |  | 8 967 453 |  |
+| + | PLF 2024 | 12 165 605 |  | 12 165 605 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 6 067 453 |  | 6 067 453 |  |
+| + | PLF 2024 | 3 920 067 |  | 3 920 067 |  |
+| 32 – Subventions pour charges de service public | LFI 2023 | 2 900 000 |  | 2 900 000 |  |
+| + | PLF 2024 | 8 245 538 |  | 8 245 538 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 13 976 709 782 |  | 13 976 709 782 |  |
+| + | PLF 2024 | 14 019 052 284 |  | 14 020 213 618 |  |
+| 61 – Transferts aux ménages | LFI 2023 | 12 566 590 931 |  | 12 566 590 931 |  |
+| + | PLF 2024 | 12 663 111 787 |  | 12 664 273 121 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 | 449 740 750 |  | 449 740 750 |  |
+| + | PLF 2024 | 392 750 541 |  | 392 750 541 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 960 378 101 |  | 960 378 101 |  |
+| + | PLF 2024 | 963 189 956 |  | 963 189 956 |  |
+| Totaux | LFI 2023 | 13 987 377 235 |  | 13 987 377 235 |  |
+| + | PLF 2024 | 14 034 617 889 |  | 14 035 779 223 |  |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -2545,32 +2545,32 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diff�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p074-t265 pages=74 -->
+<!-- tableau id=p074-t265 pages=74 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées | 0 | 14 039 750 347 | 14 039 750 347 | 0 |
-| + | 0 | 15 316 997 783 | 15 316 997 783 | 0 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 977 394 | 44 443 687 | 45 421 081 | 0 |
-| + | 999 329 | 63 769 915 | 64 769 244 | 0 |
-| Totaux | 977 394 | 14 084 194 034 | 14 085 171 428 | 0 |
-| + | 999 329 | 15 380 767 698 | 15 381 767 027 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | LFI 2023 | 0 | 14 039 750 347 | 14 039 750 347 | 0 |
+| + | PLF 2024 | 0 | 15 316 997 783 | 15 316 997 783 | 0 |
+| 13 – Pilotage du programme et animation des politiques inclusives | LFI 2023 | 977 394 | 44 443 687 | 45 421 081 | 0 |
+| + | PLF 2024 | 999 329 | 63 769 915 | 64 769 244 | 0 |
+| Totaux | LFI 2023 | 977 394 | 14 084 194 034 | 14 085 171 428 | 0 |
+| + | PLF 2024 | 999 329 | 15 380 767 698 | 15 381 767 027 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p074-t422 pages=74 -->
+<!-- tableau id=p074-t422 pages=74 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées | 0 | 14 039 750 347 | 14 039 750 347 | 0 |
-| + | 0 | 15 316 997 783 | 15 316 997 783 | 0 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 977 394 | 45 740 137 | 46 717 531 | 0 |
-| + | 999 329 | 63 769 915 | 64 769 244 | 0 |
-| Totaux | 977 394 | 14 085 490 484 | 14 086 467 878 | 0 |
-| + | 999 329 | 15 380 767 698 | 15 381 767 027 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | LFI 2023 | 0 | 14 039 750 347 | 14 039 750 347 | 0 |
+| + | PLF 2024 | 0 | 15 316 997 783 | 15 316 997 783 | 0 |
+| 13 – Pilotage du programme et animation des politiques inclusives | LFI 2023 | 977 394 | 45 740 137 | 46 717 531 | 0 |
+| + | PLF 2024 | 999 329 | 63 769 915 | 64 769 244 | 0 |
+| Totaux | LFI 2023 | 977 394 | 14 085 490 484 | 14 086 467 878 | 0 |
+| + | PLF 2024 | 999 329 | 15 380 767 698 | 15 381 767 027 | 0 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -2578,44 +2578,44 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p075-t227 pages=75 -->
+<!-- tableau id=p075-t227 pages=75 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 977 394 |  | 977 394 |  |
-| + | 999 329 |  | 999 329 |  |
-| + | 992 615 |  | 992 615 |  |
-| + | 982 781 |  | 982 781 |  |
-| 6 - Dépenses d’intervention | 14 084 194 034 |  | 14 085 490 484 |  |
-| + | 15 380 767 698 |  | 15 380 767 698 |  |
-| + | 16 073 205 711 |  | 16 068 425 711 |  |
-| + | 16 644 898 193 |  | 16 647 288 193 |  |
-| Totaux | 14 085 171 428 |  | 14 086 467 878 |  |
-| + | 15 381 767 027 |  | 15 381 767 027 |  |
-| + | 16 074 198 326 |  | 16 069 418 326 |  |
-| + | 16 645 880 974 |  | 16 648 270 974 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 977 394 |  | 977 394 |  |
+| + | PLF 2024 | 999 329 |  | 999 329 |  |
+| + | Prévision indicative 2025 | 992 615 |  | 992 615 |  |
+| + | Prévision indicative 2026 | 982 781 |  | 982 781 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 14 084 194 034 |  | 14 085 490 484 |  |
+| + | PLF 2024 | 15 380 767 698 |  | 15 380 767 698 |  |
+| + | Prévision indicative 2025 | 16 073 205 711 |  | 16 068 425 711 |  |
+| + | Prévision indicative 2026 | 16 644 898 193 |  | 16 647 288 193 |  |
+| Totaux | LFI 2023 | 14 085 171 428 |  | 14 086 467 878 |  |
+| + | PLF 2024 | 15 381 767 027 |  | 15 381 767 027 |  |
+| + | Prévision indicative 2025 | 16 074 198 326 |  | 16 069 418 326 |  |
+| + | Prévision indicative 2026 | 16 645 880 974 |  | 16 648 270 974 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p075-t520 pages=75 -->
+<!-- tableau id=p075-t520 pages=75 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 977 394 |  | 977 394 |  |
-| + | 999 329 |  | 999 329 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 977 394 |  | 977 394 |  |
-| + | 999 329 |  | 999 329 |  |
-| 6 – Dépenses d’intervention | 14 084 194 034 |  | 14 085 490 484 |  |
-| + | 15 380 767 698 |  | 15 380 767 698 |  |
-| 61 – Transferts aux ménages | 14 039 750 347 |  | 14 039 750 347 |  |
-| + | 15 316 997 783 |  | 15 316 997 783 |  |
-| 64 – Transferts aux autres collectivités | 44 443 687 |  | 45 740 137 |  |
-| + | 63 769 915 |  | 63 769 915 |  |
-| Totaux | 14 085 171 428 |  | 14 086 467 878 |  |
-| + | 15 381 767 027 |  | 15 381 767 027 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 977 394 |  | 977 394 |  |
+| + | PLF 2024 | 999 329 |  | 999 329 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 977 394 |  | 977 394 |  |
+| + | PLF 2024 | 999 329 |  | 999 329 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 14 084 194 034 |  | 14 085 490 484 |  |
+| + | PLF 2024 | 15 380 767 698 |  | 15 380 767 698 |  |
+| 61 – Transferts aux ménages | LFI 2023 | 14 039 750 347 |  | 14 039 750 347 |  |
+| + | PLF 2024 | 15 316 997 783 |  | 15 316 997 783 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 44 443 687 |  | 45 740 137 |  |
+| + | PLF 2024 | 63 769 915 |  | 63 769 915 |  |
+| Totaux | LFI 2023 | 14 085 171 428 |  | 14 086 467 878 |  |
+| + | PLF 2024 | 15 381 767 027 |  | 15 381 767 027 |  |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -3430,40 +3430,40 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p106-t265 pages=106 -->
+<!-- tableau id=p106-t265 pages=106 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 534 357 | 0 | 1 534 357 | 0 |
-| + | 884 357 | 0 | 884 357 | 0 |
-| 24 – Accès aux droits et égalité professionnelle | 0 | 25 439 272 | 25 439 272 | 0 |
-| + | 0 | 24 019 421 | 24 019 421 | 0 |
-| 25 – Prévention et lutte contre les violences et la prostitution | 0 | 35 184 337 | 35 184 337 | 0 |
-| + | 0 | 38 076 357 | 38 076 357 | 0 |
-| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | 0 | 0 | 0 | 0 |
-| + | 0 | 13 028 547 | 13 028 547 | 0 |
-| Totaux | 1 534 357 | 60 623 609 | 62 157 966 | 0 |
-| + | 884 357 | 75 124 325 | 76 008 682 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | LFI 2023 | 1 534 357 | 0 | 1 534 357 | 0 |
+| + | PLF 2024 | 884 357 | 0 | 884 357 | 0 |
+| 24 – Accès aux droits et égalité professionnelle | LFI 2023 | 0 | 25 439 272 | 25 439 272 | 0 |
+| + | PLF 2024 | 0 | 24 019 421 | 24 019 421 | 0 |
+| 25 – Prévention et lutte contre les violences et la prostitution | LFI 2023 | 0 | 35 184 337 | 35 184 337 | 0 |
+| + | PLF 2024 | 0 | 38 076 357 | 38 076 357 | 0 |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | LFI 2023 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 13 028 547 | 13 028 547 | 0 |
+| Totaux | LFI 2023 | 1 534 357 | 60 623 609 | 62 157 966 | 0 |
+| + | PLF 2024 | 884 357 | 75 124 325 | 76 008 682 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p106-t465 pages=106 -->
+<!-- tableau id=p106-t465 pages=106 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 534 357 | 0 | 1 534 357 | 0 |
-| + | 884 357 | 0 | 884 357 | 0 |
-| 24 – Accès aux droits et égalité professionnelle | 0 | 25 439 272 | 25 439 272 | 0 |
-| + | 0 | 24 019 421 | 24 019 421 | 0 |
-| 25 – Prévention et lutte contre les violences et la prostitution | 0 | 38 405 159 | 38 405 159 | 0 |
-| + | 0 | 38 076 357 | 38 076 357 | 0 |
-| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | 0 | 0 | 0 | 0 |
-| + | 0 | 13 028 547 | 13 028 547 | 0 |
-| Totaux | 1 534 357 | 63 844 431 | 65 378 788 | 0 |
-| + | 884 357 | 75 124 325 | 76 008 682 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | LFI 2023 | 1 534 357 | 0 | 1 534 357 | 0 |
+| + | PLF 2024 | 884 357 | 0 | 884 357 | 0 |
+| 24 – Accès aux droits et égalité professionnelle | LFI 2023 | 0 | 25 439 272 | 25 439 272 | 0 |
+| + | PLF 2024 | 0 | 24 019 421 | 24 019 421 | 0 |
+| 25 – Prévention et lutte contre les violences et la prostitution | LFI 2023 | 0 | 38 405 159 | 38 405 159 | 0 |
+| + | PLF 2024 | 0 | 38 076 357 | 38 076 357 | 0 |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | LFI 2023 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 13 028 547 | 13 028 547 | 0 |
+| Totaux | LFI 2023 | 1 534 357 | 63 844 431 | 65 378 788 | 0 |
+| + | PLF 2024 | 884 357 | 75 124 325 | 76 008 682 | 0 |
 <!-- /tableau -->
 
 <!-- p. 107 -->
@@ -3471,44 +3471,44 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p107-t227 pages=107 -->
+<!-- tableau id=p107-t227 pages=107 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 1 534 357 |  | 1 534 357 |  |
-| + | 884 357 |  | 884 357 |  |
-| + | 884 357 |  | 884 357 |  |
-| + | 884 357 |  | 884 357 |  |
-| 6 - Dépenses d’intervention | 60 623 609 |  | 63 844 431 |  |
-| + | 75 124 325 |  | 75 124 325 |  |
-| + | 77 798 449 |  | 77 798 449 |  |
-| + | 80 598 449 |  | 80 598 449 |  |
-| Totaux | 62 157 966 |  | 65 378 788 |  |
-| + | 76 008 682 |  | 76 008 682 |  |
-| + | 78 682 806 |  | 78 682 806 |  |
-| + | 81 482 806 |  | 81 482 806 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 1 534 357 |  | 1 534 357 |  |
+| + | PLF 2024 | 884 357 |  | 884 357 |  |
+| + | Prévision indicative 2025 | 884 357 |  | 884 357 |  |
+| + | Prévision indicative 2026 | 884 357 |  | 884 357 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 60 623 609 |  | 63 844 431 |  |
+| + | PLF 2024 | 75 124 325 |  | 75 124 325 |  |
+| + | Prévision indicative 2025 | 77 798 449 |  | 77 798 449 |  |
+| + | Prévision indicative 2026 | 80 598 449 |  | 80 598 449 |  |
+| Totaux | LFI 2023 | 62 157 966 |  | 65 378 788 |  |
+| + | PLF 2024 | 76 008 682 |  | 76 008 682 |  |
+| + | Prévision indicative 2025 | 78 682 806 |  | 78 682 806 |  |
+| + | Prévision indicative 2026 | 81 482 806 |  | 81 482 806 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p107-t520 pages=107 -->
+<!-- tableau id=p107-t520 pages=107 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 1 534 357 |  | 1 534 357 |  |
-| + | 884 357 |  | 884 357 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 1 534 357 |  | 1 534 357 |  |
-| + | 884 357 |  | 884 357 |  |
-| 6 – Dépenses d’intervention | 60 623 609 |  | 63 844 431 |  |
-| + | 75 124 325 |  | 75 124 325 |  |
-| 61 – Transferts aux ménages | 1 638 000 |  | 1 638 000 |  |
-| + | 14 816 547 |  | 14 816 547 |  |
-| 64 – Transferts aux autres collectivités | 58 985 609 |  | 62 206 431 |  |
-| + | 60 307 778 |  | 60 307 778 |  |
-| Totaux | 62 157 966 |  | 65 378 788 |  |
-| + | 76 008 682 |  | 76 008 682 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 1 534 357 |  | 1 534 357 |  |
+| + | PLF 2024 | 884 357 |  | 884 357 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 1 534 357 |  | 1 534 357 |  |
+| + | PLF 2024 | 884 357 |  | 884 357 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 60 623 609 |  | 63 844 431 |  |
+| + | PLF 2024 | 75 124 325 |  | 75 124 325 |  |
+| 61 – Transferts aux ménages | LFI 2023 | 1 638 000 |  | 1 638 000 |  |
+| + | PLF 2024 | 14 816 547 |  | 14 816 547 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 58 985 609 |  | 62 206 431 |  |
+| + | PLF 2024 | 60 307 778 |  | 60 307 778 |  |
+| Totaux | LFI 2023 | 62 157 966 |  | 65 378 788 |  |
+| + | PLF 2024 | 76 008 682 |  | 76 008 682 |  |
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -4284,78 +4284,78 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p131-t265 pages=131 -->
+<!-- tableau id=p131-t265 pages=131 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services | 0 | 16 951 404 | 0 | 0 | 16 951 404 | 6 000 000 |
-| + | 0 | 14 366 736 | 0 | 0 | 14 366 736 | 0 |
-| 11 – Systèmes d'information | 0 | 63 285 701 | 0 | 1 362 000 | 64 647 701 | 0 |
-| + | 0 | 63 911 291 | 0 | 1 362 000 | 65 273 291 | 0 |
-| 12 – Affaires immobilières | 0 | 49 211 051 | 13 364 583 | 0 | 62 575 634 | 0 |
-| + | 0 | 38 329 610 | 3 568 421 | 0 | 41 898 031 | 0 |
-| 14 – Communication | 0 | 9 835 098 | 0 | 0 | 9 835 098 | 2 400 000 |
-| + | 0 | 12 585 444 | 0 | 0 | 12 585 444 | 0 |
-| 15 – Affaires européennes et internationales | 0 | 290 793 | 0 | 3 600 000 | 3 890 793 | 0 |
-| + | 0 | 290 793 | 0 | 3 600 000 | 3 890 793 | 0 |
-| 16 – Statistiques, études et recherche | 0 | 10 473 151 | 0 | 1 500 000 | 11 973 151 | 0 |
-| + | 0 | 10 473 151 | 0 | 1 500 000 | 11 973 151 | 0 |
-| 17 – Financement des agences régionales de santé | 0 | 615 375 779 | 8 780 667 | 0 | 624 156 446 | 0 |
-| + | 0 | 621 781 144 | 8 439 172 | 0 | 630 220 316 | 0 |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 269 880 512 | 0 | 0 | 0 | 269 880 512 | 2 600 000 |
-| + | 286 668 854 | 0 | 0 | 0 | 286 668 854 | 0 |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
-| + | 14 760 870 | 0 | 0 | 0 | 14 760 870 | 0 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
-| + | 52 578 231 | 0 | 0 | 0 | 52 578 231 | 0 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
-| + | 94 028 242 | 0 | 0 | 0 | 94 028 242 | 0 |
-| 23 – Politique des ressources humaines | 0 | 26 847 180 | 0 | 0 | 26 847 180 | 203 000 |
-| + | 0 | 26 842 178 | 0 | 0 | 26 842 178 | 120 000 |
-| 26 – Formations à des métiers de la santé et du soin | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 422 921 685 | 792 270 157 | 22 145 250 | 6 462 000 | 1 243 799 092 | 11 203 000 |
-| + | 448 036 197 | 788 580 347 | 12 007 593 | 6 462 000 | 1 255 086 137 | 120 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | LFI 2023 | 0 | 16 951 404 | 0 | 0 | 16 951 404 | 6 000 000 |
+| + | PLF 2024 | 0 | 14 366 736 | 0 | 0 | 14 366 736 | 0 |
+| 11 – Systèmes d'information | LFI 2023 | 0 | 63 285 701 | 0 | 1 362 000 | 64 647 701 | 0 |
+| + | PLF 2024 | 0 | 63 911 291 | 0 | 1 362 000 | 65 273 291 | 0 |
+| 12 – Affaires immobilières | LFI 2023 | 0 | 49 211 051 | 13 364 583 | 0 | 62 575 634 | 0 |
+| + | PLF 2024 | 0 | 38 329 610 | 3 568 421 | 0 | 41 898 031 | 0 |
+| 14 – Communication | LFI 2023 | 0 | 9 835 098 | 0 | 0 | 9 835 098 | 2 400 000 |
+| + | PLF 2024 | 0 | 12 585 444 | 0 | 0 | 12 585 444 | 0 |
+| 15 – Affaires européennes et internationales | LFI 2023 | 0 | 290 793 | 0 | 3 600 000 | 3 890 793 | 0 |
+| + | PLF 2024 | 0 | 290 793 | 0 | 3 600 000 | 3 890 793 | 0 |
+| 16 – Statistiques, études et recherche | LFI 2023 | 0 | 10 473 151 | 0 | 1 500 000 | 11 973 151 | 0 |
+| + | PLF 2024 | 0 | 10 473 151 | 0 | 1 500 000 | 11 973 151 | 0 |
+| 17 – Financement des agences régionales de santé | LFI 2023 | 0 | 615 375 779 | 8 780 667 | 0 | 624 156 446 | 0 |
+| + | PLF 2024 | 0 | 621 781 144 | 8 439 172 | 0 | 630 220 316 | 0 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | LFI 2023 | 269 880 512 | 0 | 0 | 0 | 269 880 512 | 2 600 000 |
+| + | PLF 2024 | 286 668 854 | 0 | 0 | 0 | 286 668 854 | 0 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2023 | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
+| + | PLF 2024 | 14 760 870 | 0 | 0 | 0 | 14 760 870 | 0 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | LFI 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
+| + | PLF 2024 | 52 578 231 | 0 | 0 | 0 | 52 578 231 | 0 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | LFI 2023 | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
+| + | PLF 2024 | 94 028 242 | 0 | 0 | 0 | 94 028 242 | 0 |
+| 23 – Politique des ressources humaines | LFI 2023 | 0 | 26 847 180 | 0 | 0 | 26 847 180 | 203 000 |
+| + | PLF 2024 | 0 | 26 842 178 | 0 | 0 | 26 842 178 | 120 000 |
+| 26 – Formations à des métiers de la santé et du soin | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2023 | 422 921 685 | 792 270 157 | 22 145 250 | 6 462 000 | 1 243 799 092 | 11 203 000 |
+| + | PLF 2024 | 448 036 197 | 788 580 347 | 12 007 593 | 6 462 000 | 1 255 086 137 | 120 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p131-t667 pages=131-132 -->
+<!-- tableau id=p131-t667 pages=131-132 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services | 0 | 17 650 728 | 0 | 0 | 17 650 728 | 6 000 000 |
-| + | 0 | 14 566 060 | 0 | 0 | 14 566 060 | 0 |
-| 11 – Systèmes d'information | 0 | 63 256 379 | 0 | 1 362 000 | 64 618 379 | 0 |
-| + | 0 | 62 826 235 | 0 | 1 362 000 | 64 188 235 | 0 |
-| 12 – Affaires immobilières | 0 | 61 243 229 | 34 510 417 | 0 | 95 753 646 | 0 |
-| + | 0 | 65 545 789 | 35 694 737 | 0 | 101 240 526 | 0 |
-| 14 – Communication | 0 | 9 835 098 | 0 | 0 | 9 835 098 | 2 400 000 |
-| + | 0 | 12 585 444 | 0 | 0 | 12 585 444 | 0 |
-| 15 – Affaires européennes et internationales | 0 | 289 956 | 0 | 3 600 000 | 3 889 956 | 0 |
-| + | 0 | 289 956 | 0 | 3 600 000 | 3 889 956 | 0 |
-| 16 – Statistiques, études et recherche | 0 | 10 141 480 | 0 | 1 100 000 | 11 241 480 | 0 |
-| + | 0 | 10 141 480 | 0 | 1 100 000 | 11 241 480 | 0 |
-| 17 – Financement des agences régionales de santé | 0 | 615 375 779 | 8 780 667 | 0 | 624 156 446 | 0 |
-| + | 0 | 621 781 144 | 8 439 172 | 0 | 630 220 316 | 0 |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 269 880 512 | 0 | 0 | 0 | 269 880 512 | 2 600 000 |
-| + | 286 668 854 | 0 | 0 | 0 | 286 668 854 | 0 |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
-| + | 14 760 870 | 0 | 0 | 0 | 14 760 870 | 0 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
-| + | 52 578 231 | 0 | 0 | 0 | 52 578 231 | 0 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
-| + | 94 028 242 | 0 | 0 | 0 | 94 028 242 | 0 |
-| 23 – Politique des ressources humaines | 0 | 26 888 722 | 0 | 0 | 26 888 722 | 203 000 |
-| + | 0 | 26 883 720 | 0 | 0 | 26 883 720 | 120 000 |
-| 26 – Formations à des métiers de la santé et du soin | 0 | 0 | 0 | 61 537 000 | 61 537 000 | 0 |
-| + | 0 | 0 | 0 | 38 963 000 | 38 963 000 | 0 |
-| Totaux | 422 921 685 | 804 681 371 | 43 291 084 | 67 599 000 | 1 338 493 140 | 11 203 000 |
-| + | 448 036 197 | 814 619 828 | 44 133 909 | 45 025 000 | 1 351 814 934 | 120 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | LFI 2023 | 0 | 17 650 728 | 0 | 0 | 17 650 728 | 6 000 000 |
+| + | PLF 2024 | 0 | 14 566 060 | 0 | 0 | 14 566 060 | 0 |
+| 11 – Systèmes d'information | LFI 2023 | 0 | 63 256 379 | 0 | 1 362 000 | 64 618 379 | 0 |
+| + | PLF 2024 | 0 | 62 826 235 | 0 | 1 362 000 | 64 188 235 | 0 |
+| 12 – Affaires immobilières | LFI 2023 | 0 | 61 243 229 | 34 510 417 | 0 | 95 753 646 | 0 |
+| + | PLF 2024 | 0 | 65 545 789 | 35 694 737 | 0 | 101 240 526 | 0 |
+| 14 – Communication | LFI 2023 | 0 | 9 835 098 | 0 | 0 | 9 835 098 | 2 400 000 |
+| + | PLF 2024 | 0 | 12 585 444 | 0 | 0 | 12 585 444 | 0 |
+| 15 – Affaires européennes et internationales | LFI 2023 | 0 | 289 956 | 0 | 3 600 000 | 3 889 956 | 0 |
+| + | PLF 2024 | 0 | 289 956 | 0 | 3 600 000 | 3 889 956 | 0 |
+| 16 – Statistiques, études et recherche | LFI 2023 | 0 | 10 141 480 | 0 | 1 100 000 | 11 241 480 | 0 |
+| + | PLF 2024 | 0 | 10 141 480 | 0 | 1 100 000 | 11 241 480 | 0 |
+| 17 – Financement des agences régionales de santé | LFI 2023 | 0 | 615 375 779 | 8 780 667 | 0 | 624 156 446 | 0 |
+| + | PLF 2024 | 0 | 621 781 144 | 8 439 172 | 0 | 630 220 316 | 0 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | LFI 2023 | 269 880 512 | 0 | 0 | 0 | 269 880 512 | 2 600 000 |
+| + | PLF 2024 | 286 668 854 | 0 | 0 | 0 | 286 668 854 | 0 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2023 | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
+| + | PLF 2024 | 14 760 870 | 0 | 0 | 0 | 14 760 870 | 0 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | LFI 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
+| + | PLF 2024 | 52 578 231 | 0 | 0 | 0 | 52 578 231 | 0 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | LFI 2023 | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
+| + | PLF 2024 | 94 028 242 | 0 | 0 | 0 | 94 028 242 | 0 |
+| 23 – Politique des ressources humaines | LFI 2023 | 0 | 26 888 722 | 0 | 0 | 26 888 722 | 203 000 |
+| + | PLF 2024 | 0 | 26 883 720 | 0 | 0 | 26 883 720 | 120 000 |
+| 26 – Formations à des métiers de la santé et du soin | LFI 2023 | 0 | 0 | 0 | 61 537 000 | 61 537 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 38 963 000 | 38 963 000 | 0 |
+| Totaux | LFI 2023 | 422 921 685 | 804 681 371 | 43 291 084 | 67 599 000 | 1 338 493 140 | 11 203 000 |
+| + | PLF 2024 | 448 036 197 | 814 619 828 | 44 133 909 | 45 025 000 | 1 351 814 934 | 120 000 |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -4363,31 +4363,31 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p132-t504 pages=132 -->
+<!-- tableau id=p132-t504 pages=132 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 422 921 685 | 2 600 000 | 422 921 685 | 2 600 000 |
-| + | 448 036 197 |  | 448 036 197 |  |
-| + | 453 557 381 |  | 453 557 381 |  |
-| + | 455 662 357 |  | 455 662 357 |  |
-| 3 - Dépenses de fonctionnement | 792 270 157 | 8 603 000 | 804 681 371 | 8 603 000 |
-| + | 788 580 347 | 120 000 | 814 619 828 | 120 000 |
-| + | 780 417 145 |  | 799 443 929 |  |
-| + | 783 101 831 |  | 802 584 198 |  |
-| 5 - Dépenses d’investissement | 22 145 250 |  | 43 291 084 |  |
-| + | 12 007 593 |  | 44 133 909 |  |
-| + | 13 365 488 |  | 87 628 646 |  |
-| + | 12 418 119 |  | 79 702 330 |  |
-| 6 - Dépenses d’intervention | 6 462 000 |  | 67 599 000 |  |
-| + | 6 462 000 |  | 45 025 000 |  |
-| + | 6 462 000 |  | 6 062 000 |  |
-| + | 6 462 000 |  | 6 062 000 |  |
-| Totaux | 1 243 799 092 | 11 203 000 | 1 338 493 140 | 11 203 000 |
-| + | 1 255 086 137 | 120 000 | 1 351 814 934 | 120 000 |
-| + | 1 253 802 014 |  | 1 346 691 956 |  |
-| + | 1 257 644 307 |  | 1 344 010 885 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2023 | 422 921 685 | 2 600 000 | 422 921 685 | 2 600 000 |
+| + | PLF 2024 | 448 036 197 |  | 448 036 197 |  |
+| + | Prévision indicative 2025 | 453 557 381 |  | 453 557 381 |  |
+| + | Prévision indicative 2026 | 455 662 357 |  | 455 662 357 |  |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 792 270 157 | 8 603 000 | 804 681 371 | 8 603 000 |
+| + | PLF 2024 | 788 580 347 | 120 000 | 814 619 828 | 120 000 |
+| + | Prévision indicative 2025 | 780 417 145 |  | 799 443 929 |  |
+| + | Prévision indicative 2026 | 783 101 831 |  | 802 584 198 |  |
+| 5 - Dépenses d’investissement | LFI 2023 | 22 145 250 |  | 43 291 084 |  |
+| + | PLF 2024 | 12 007 593 |  | 44 133 909 |  |
+| + | Prévision indicative 2025 | 13 365 488 |  | 87 628 646 |  |
+| + | Prévision indicative 2026 | 12 418 119 |  | 79 702 330 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 6 462 000 |  | 67 599 000 |  |
+| + | PLF 2024 | 6 462 000 |  | 45 025 000 |  |
+| + | Prévision indicative 2025 | 6 462 000 |  | 6 062 000 |  |
+| + | Prévision indicative 2026 | 6 462 000 |  | 6 062 000 |  |
+| Totaux | LFI 2023 | 1 243 799 092 | 11 203 000 | 1 338 493 140 | 11 203 000 |
+| + | PLF 2024 | 1 255 086 137 | 120 000 | 1 351 814 934 | 120 000 |
+| + | Prévision indicative 2025 | 1 253 802 014 |  | 1 346 691 956 |  |
+| + | Prévision indicative 2026 | 1 257 644 307 |  | 1 344 010 885 |  |
 <!-- /tableau -->
 
 <!-- p. 133 -->
@@ -4395,39 +4395,39 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p133-t225 pages=133 -->
+<!-- tableau id=p133-t225 pages=133 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 422 921 685 | 2 600 000 | 422 921 685 | 2 600 000 |
-| + | 448 036 197 |  | 448 036 197 |  |
-| 21 – Rémunérations d’activité | 272 252 607 | 2 600 000 | 272 252 607 | 2 600 000 |
-| + | 292 328 811 |  | 292 328 811 |  |
-| 22 – Cotisations et contributions sociales | 146 225 647 |  | 146 225 647 |  |
-| + | 151 928 165 |  | 151 928 165 |  |
-| 23 – Prestations sociales et allocations diverses | 4 443 431 |  | 4 443 431 |  |
-| + | 3 779 221 |  | 3 779 221 |  |
-| 3 – Dépenses de fonctionnement | 792 270 157 | 8 603 000 | 804 681 371 | 8 603 000 |
-| + | 788 580 347 | 120 000 | 814 619 828 | 120 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 176 894 378 | 8 603 000 | 189 305 592 | 8 603 000 |
-| + | 166 799 203 | 120 000 | 192 838 684 | 120 000 |
-| 32 – Subventions pour charges de service public | 615 375 779 |  | 615 375 779 |  |
-| + | 621 781 144 |  | 621 781 144 |  |
-| 5 – Dépenses d’investissement | 22 145 250 |  | 43 291 084 |  |
-| + | 12 007 593 |  | 44 133 909 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 13 364 583 |  | 34 510 417 |  |
-| + | 3 568 421 |  | 35 694 737 |  |
-| 53 – Subventions pour charges d'investissement | 8 780 667 |  | 8 780 667 |  |
-| + | 8 439 172 |  | 8 439 172 |  |
-| 6 – Dépenses d’intervention | 6 462 000 |  | 67 599 000 |  |
-| + | 6 462 000 |  | 45 025 000 |  |
-| 63 – Transferts aux collectivités territoriales |  |  | 61 537 000 |  |
-| + |  |  | 38 963 000 |  |
-| 64 – Transferts aux autres collectivités | 6 462 000 |  | 6 062 000 |  |
-| + | 6 462 000 |  | 6 062 000 |  |
-| Totaux | 1 243 799 092 | 11 203 000 | 1 338 493 140 | 11 203 000 |
-| + | 1 255 086 137 | 120 000 | 1 351 814 934 | 120 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2023 | 422 921 685 | 2 600 000 | 422 921 685 | 2 600 000 |
+| + | PLF 2024 | 448 036 197 |  | 448 036 197 |  |
+| 21 – Rémunérations d’activité | LFI 2023 | 272 252 607 | 2 600 000 | 272 252 607 | 2 600 000 |
+| + | PLF 2024 | 292 328 811 |  | 292 328 811 |  |
+| 22 – Cotisations et contributions sociales | LFI 2023 | 146 225 647 |  | 146 225 647 |  |
+| + | PLF 2024 | 151 928 165 |  | 151 928 165 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2023 | 4 443 431 |  | 4 443 431 |  |
+| + | PLF 2024 | 3 779 221 |  | 3 779 221 |  |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 792 270 157 | 8 603 000 | 804 681 371 | 8 603 000 |
+| + | PLF 2024 | 788 580 347 | 120 000 | 814 619 828 | 120 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 176 894 378 | 8 603 000 | 189 305 592 | 8 603 000 |
+| + | PLF 2024 | 166 799 203 | 120 000 | 192 838 684 | 120 000 |
+| 32 – Subventions pour charges de service public | LFI 2023 | 615 375 779 |  | 615 375 779 |  |
+| + | PLF 2024 | 621 781 144 |  | 621 781 144 |  |
+| 5 – Dépenses d’investissement | LFI 2023 | 22 145 250 |  | 43 291 084 |  |
+| + | PLF 2024 | 12 007 593 |  | 44 133 909 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2023 | 13 364 583 |  | 34 510 417 |  |
+| + | PLF 2024 | 3 568 421 |  | 35 694 737 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2023 | 8 780 667 |  | 8 780 667 |  |
+| + | PLF 2024 | 8 439 172 |  | 8 439 172 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 6 462 000 |  | 67 599 000 |  |
+| + | PLF 2024 | 6 462 000 |  | 45 025 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 |  |  | 61 537 000 |  |
+| + | PLF 2024 |  |  | 38 963 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 6 462 000 |  | 6 062 000 |  |
+| + | PLF 2024 | 6 462 000 |  | 6 062 000 |  |
+| Totaux | LFI 2023 | 1 243 799 092 | 11 203 000 | 1 338 493 140 | 11 203 000 |
+| + | PLF 2024 | 1 255 086 137 | 120 000 | 1 351 814 934 | 120 000 |
 <!-- /tableau -->
 
 <!-- p. 134 -->

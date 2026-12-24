@@ -196,40 +196,40 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p010-t239 pages=10 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 2 461 229 419 |  |  | 1 512 674 817 |  |  |
-| + | 1 352 435 000 | -45,05 % |  | 1 289 107 524 | -14,78 % |  |
-| 01 – Aide économique et financière multilatérale | 1 290 360 000 |  |  | 858 435 309 |  |  |
-| + | 512 070 000 | -60,32 % |  | 593 743 754 | -30,83 % |  |
-| 02 – Aide économique et financière bilatérale | 1 170 869 419 |  |  | 601 559 076 |  |  |
-| + | 825 665 000 | -29,48 % |  | 601 940 000 | \+0,06 % |  |
-| 03 – Traitement de la dette des pays pauvres |  |  |  | 52 680 432 |  |  |
-| + | 14 700 000 |  |  | 93 423 770 | \+77,34 % |  |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 |  |  | 145 000 000 |  |  |
-| + | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 |  |  | 145 000 000 |  |  |
-| + | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
-| 209 – Solidarité à l'égard des pays en développement | 1 748 068 051 |  |  | 1 976 928 976 |  |  |
-| + | 1 129 960 856 | -35,36 % |  | 1 541 928 976 | -22,00 % |  |
-| 02 – Coopération bilatérale | 1 366 865 338 |  |  | 1 560 410 937 |  |  |
-| + | 650 772 026 | -52,39 % |  | 1 062 402 820 | -31,92 % |  |
-| 05 – Coopération multilatérale | 237 098 051 |  |  | 272 413 377 |  |  |
-| + | 60 500 000 | -74,48 % |  | 60 837 326 | -77,67 % |  |
-| 07 – Coopération communautaire | 144 104 662 |  |  | 144 104 662 |  |  |
-| + | 124 688 830 | -13,47 % |  | 124 688 830 | -13,47 % |  |
-| 10 – Action humanitaire | 294 000 000 |  |  | 294 000 000 |  |  |
-| › 10-01 – Action humanitaire bilatérale | 244 000 000 |  |  | 244 000 000 |  |  |
-| › 10-02 – Action humanitaire multilatérale | 50 000 000 |  |  | 50 000 000 |  |  |
-| 370 – Restitution des « biens mal acquis » | 32 000 000 | -100,00 % |  |  |  |  |
-| 01 – BMA_Coopération bilatérale | 32 000 000 | -100,00 % |  |  |  |  |
-| 384 – Fonds de solidarité pour le développement | 738 000 000 |  |  | 738 000 000 |  |  |
-| + | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
-| 01 – Fonds de solidarité pour le développement | 738 000 000 |  |  | 738 000 000 |  |  |
-| + | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
-| Totaux | 5 124 297 470 |  |  | 4 372 603 793 |  |  |
-| + | 4 426 081 560 | -13,63 % |  | 3 669 036 500 | -16,09 % |  |
+<!-- tableau id=p010-t239 pages=10 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | LFI 2025 | 2 461 229 419 |  |  | 1 512 674 817 |  |  |
+| + | PLF 2026 | 1 352 435 000 | -45,05 % |  | 1 289 107 524 | -14,78 % |  |
+| 01 – Aide économique et financière multilatérale | LFI 2025 | 1 290 360 000 |  |  | 858 435 309 |  |  |
+| + | PLF 2026 | 512 070 000 | -60,32 % |  | 593 743 754 | -30,83 % |  |
+| 02 – Aide économique et financière bilatérale | LFI 2025 | 1 170 869 419 |  |  | 601 559 076 |  |  |
+| + | PLF 2026 | 825 665 000 | -29,48 % |  | 601 940 000 | \+0,06 % |  |
+| 03 – Traitement de la dette des pays pauvres | LFI 2025 |  |  |  | 52 680 432 |  |  |
+| + | PLF 2026 | 14 700 000 |  |  | 93 423 770 | \+77,34 % |  |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | LFI 2025 | 145 000 000 |  |  | 145 000 000 |  |  |
+| + | PLF 2026 | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2025 | 145 000 000 |  |  | 145 000 000 |  |  |
+| + | PLF 2026 | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
+| 209 – Solidarité à l'égard des pays en développement | LFI 2025 | 1 748 068 051 |  |  | 1 976 928 976 |  |  |
+| + | PLF 2026 | 1 129 960 856 | -35,36 % |  | 1 541 928 976 | -22,00 % |  |
+| 02 – Coopération bilatérale | LFI 2025 | 1 366 865 338 |  |  | 1 560 410 937 |  |  |
+| + | PLF 2026 | 650 772 026 | -52,39 % |  | 1 062 402 820 | -31,92 % |  |
+| 05 – Coopération multilatérale | LFI 2025 | 237 098 051 |  |  | 272 413 377 |  |  |
+| + | PLF 2026 | 60 500 000 | -74,48 % |  | 60 837 326 | -77,67 % |  |
+| 07 – Coopération communautaire | LFI 2025 | 144 104 662 |  |  | 144 104 662 |  |  |
+| + | PLF 2026 | 124 688 830 | -13,47 % |  | 124 688 830 | -13,47 % |  |
+| 10 – Action humanitaire | PLF 2026 | 294 000 000 |  |  | 294 000 000 |  |  |
+| › 10-01 – Action humanitaire bilatérale | PLF 2026 | 244 000 000 |  |  | 244 000 000 |  |  |
+| › 10-02 – Action humanitaire multilatérale | PLF 2026 | 50 000 000 |  |  | 50 000 000 |  |  |
+| 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| 01 – BMA_Coopération bilatérale | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| 384 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
+| + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
+| 01 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
+| + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
+| Totaux | LFI 2025 | 5 124 297 470 |  |  | 4 372 603 793 |  |  |
+| + | PLF 2026 | 4 426 081 560 | -13,63 % |  | 3 669 036 500 | -16,09 % |  |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -685,36 +685,36 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p024-t267 pages=24 -->
+<!-- tableau id=p024-t267 pages=24 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale | 0 | 118 360 000 | 1 172 000 000 | 1 290 360 000 | 0 |
-| + | 0 | 237 070 000 | 275 000 000 | 512 070 000 | 0 |
-| 02 – Aide économique et financière bilatérale | 8 930 000 | 1 161 939 419 | 0 | 1 170 869 419 | 0 |
-| + | 8 430 000 | 817 235 000 | 0 | 825 665 000 | 0 |
-| 03 – Traitement de la dette des pays pauvres | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 14 700 000 | 14 700 000 | 0 |
-| Totaux | 8 930 000 | 1 280 299 419 | 1 172 000 000 | 2 461 229 419 | 0 |
-| + | 8 430 000 | 1 054 305 000 | 289 700 000 | 1 352 435 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | LFI 2025 | 0 | 118 360 000 | 1 172 000 000 | 1 290 360 000 | 0 |
+| + | PLF 2026 | 0 | 237 070 000 | 275 000 000 | 512 070 000 | 0 |
+| 02 – Aide économique et financière bilatérale | LFI 2025 | 8 930 000 | 1 161 939 419 | 0 | 1 170 869 419 | 0 |
+| + | PLF 2026 | 8 430 000 | 817 235 000 | 0 | 825 665 000 | 0 |
+| 03 – Traitement de la dette des pays pauvres | LFI 2025 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 14 700 000 | 14 700 000 | 0 |
+| Totaux | LFI 2025 | 8 930 000 | 1 280 299 419 | 1 172 000 000 | 2 461 229 419 | 0 |
+| + | PLF 2026 | 8 430 000 | 1 054 305 000 | 289 700 000 | 1 352 435 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p024-t443 pages=24 -->
+<!-- tableau id=p024-t443 pages=24 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale | 0 | 292 087 247 | 566 348 062 | 858 435 309 | 0 |
-| + | 0 | 297 387 412 | 296 356 342 | 593 743 754 | 0 |
-| 02 – Aide économique et financière bilatérale | 8 930 000 | 592 629 076 | 0 | 601 559 076 | 0 |
-| + | 8 430 000 | 593 510 000 | 0 | 601 940 000 | 0 |
-| 03 – Traitement de la dette des pays pauvres | 0 | 0 | 52 680 432 | 52 680 432 | 0 |
-| + | 0 | 0 | 93 423 770 | 93 423 770 | 0 |
-| Totaux | 8 930 000 | 884 716 323 | 619 028 494 | 1 512 674 817 | 0 |
-| + | 8 430 000 | 890 897 412 | 389 780 112 | 1 289 107 524 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | LFI 2025 | 0 | 292 087 247 | 566 348 062 | 858 435 309 | 0 |
+| + | PLF 2026 | 0 | 297 387 412 | 296 356 342 | 593 743 754 | 0 |
+| 02 – Aide économique et financière bilatérale | LFI 2025 | 8 930 000 | 592 629 076 | 0 | 601 559 076 | 0 |
+| + | PLF 2026 | 8 430 000 | 593 510 000 | 0 | 601 940 000 | 0 |
+| 03 – Traitement de la dette des pays pauvres | LFI 2025 | 0 | 0 | 52 680 432 | 52 680 432 | 0 |
+| + | PLF 2026 | 0 | 0 | 93 423 770 | 93 423 770 | 0 |
+| Totaux | LFI 2025 | 8 930 000 | 884 716 323 | 619 028 494 | 1 512 674 817 | 0 |
+| + | PLF 2026 | 8 430 000 | 890 897 412 | 389 780 112 | 1 289 107 524 | 0 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -722,58 +722,54 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p025-t209 pages=25 -->
+<!-- tableau id=p025-t209 pages=25 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 8 930 000 |  | 8 930 000 |  |
-| + | 8 430 000 |  | 8 430 000 |  |
-| + | 8 430 000 |  | 8 430 000 |  |
-| + | 8 430 000 |  | 8 430 000 |  |
-| 6 - Dépenses d’intervention | 1 280 299 419 |  | 884 716 323 |  |
-| + | 1 054 305 000 |  | 890 897 412 |  |
-| + | 705 270 000 |  | 882 297 071 |  |
-| + | 598 670 000 |  | 666 092 038 |  |
-| 7 - Dépenses d’opérations financières | 1 172 000 000 |  | 619 028 494 |  |
-| + | 289 700 000 |  | 389 780 112 |  |
-| + | 20 000 000 |  | 284 592 848 |  |
-| + | 800 000 000 |  | 346 572 850 |  |
-| Totaux | 2 461 229 419 |  | 1 512 674 817 |  |
-| + | 1 352 435 000 |  | 1 289 107 524 |  |
-| + | 733 700 000 |  | 1 175 319 919 |  |
-| + | 1 407 100 000 |  | 1 021 094 888 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 8 930 000 |  | 8 930 000 |  |
+| + | PLF 2026 | 8 430 000 |  | 8 430 000 |  |
+| + | Prévision indicative 2027 | 8 430 000 |  | 8 430 000 |  |
+| + | Prévision indicative 2028 | 8 430 000 |  | 8 430 000 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 1 280 299 419 |  | 884 716 323 |  |
+| + | PLF 2026 | 1 054 305 000 |  | 890 897 412 |  |
+| + | Prévision indicative 2027 | 705 270 000 |  | 882 297 071 |  |
+| + | Prévision indicative 2028 | 598 670 000 |  | 666 092 038 |  |
+| 7 - Dépenses d’opérations financières | LFI 2025 | 1 172 000 000 |  | 619 028 494 |  |
+| + | PLF 2026 | 289 700 000 |  | 389 780 112 |  |
+| + | Prévision indicative 2027 | 20 000 000 |  | 284 592 848 |  |
+| + | Prévision indicative 2028 | 800 000 000 |  | 346 572 850 |  |
+| Totaux | LFI 2025 | 2 461 229 419 |  | 1 512 674 817 |  |
+| + | PLF 2026 | 1 352 435 000 |  | 1 289 107 524 |  |
+| + | Prévision indicative 2027 | 733 700 000 |  | 1 175 319 919 |  |
+| + | Prévision indicative 2028 | 1 407 100 000 |  | 1 021 094 888 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p025-t548 pages=25 -->
+<!-- tableau id=p025-t548 pages=25 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 8 930 000 | 0 | 8 930 000 | 0 |
-| + | 8 430 000 | 0 | 8 430 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 8 930 000 | 0 | 8 930 000 | 0 |
-| + | 8 430 000 | 0 | 8 430 000 | 0 |
-| › 6 – Dépenses d’intervention | 1 280 299 419 | 0 | 884 716 323 | 0 |
-| + | 1 054 305 000 | 0 | 890 897 412 | 0 |
-| 62 – Transferts aux entreprises | 11 600 000 | 0 | 9 200 000 | 0 |
-| + | 107 600 000 | 0 | 130 500 000 | 0 |
-| 63 – Transferts aux collectivités territoriales | 0 | 0 | 2 000 000 | 0 |
-| + | 0 | 0 | 2 000 000 | 0 |
-| 64 – Transferts aux autres collectivités | 1 268 699 419 | 0 | 873 516 323 | 0 |
-| + | 946 705 000 | 0 | 758 397 412 | 0 |
-| › 7 – Dépenses d’opérations financières | 1 172 000 000 | 0 | 619 028 494 | 0 |
-| + | 289 700 000 | 0 | 389 780 112 | 0 |
-| 73 – Dépenses de participations financières | 1 172 000 000 | 0 | 619 028 494 | 0 |
-| + | 289 700 000 | 0 | 389 780 112 | 0 |
-| Totaux | 2 461 229 419 | 0 | 1 512 674 817 | 0 |
-| + | 1 352 435 000 | 0 | 1 289 107 524 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 8 930 000 | 0 | 8 930 000 | 0 |
+| + | PLF 2026 | 8 430 000 | 0 | 8 430 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 8 930 000 | 0 | 8 930 000 | 0 |
+| + | PLF 2026 | 8 430 000 | 0 | 8 430 000 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 1 280 299 419 | 0 | 884 716 323 | 0 |
+| + | PLF 2026 | 1 054 305 000 | 0 | 890 897 412 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 11 600 000 | 0 | 9 200 000 | 0 |
+| + | PLF 2026 | 107 600 000 | 0 | 130 500 000 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 0 | 0 | 2 000 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 2 000 000 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 1 268 699 419 | 0 | 873 516 323 | 0 |
+| + | PLF 2026 | 946 705 000 | 0 | 758 397 412 | 0 |
+| › 7 – Dépenses d’opérations financières | LFI 2025 | 1 172 000 000 | 0 | 619 028 494 | 0 |
+| + | PLF 2026 | 289 700 000 | 0 | 389 780 112 | 0 |
+| 73 – Dépenses de participations financières | LFI 2025 | 1 172 000 000 | 0 | 619 028 494 | 0 |
+| + | PLF 2026 | 289 700 000 | 0 | 389 780 112 | 0 |
+| Totaux | LFI 2025 | 2 461 229 419 | 0 | 1 512 674 817 | 0 |
+| + | PLF 2026 | 1 352 435 000 | 0 | 1 289 107 524 | 0 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -1428,23 +1424,19 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p055-t586 pages=55 -->
+<!-- tableau id=p055-t586 pages=55 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 145 000 000 |  | 145 000 000 |  |
-| + | 100 000 000 |  | 100 000 000 |  |
-| + | 100 000 000 |  | 100 000 000 |  |
-| + | 90 000 000 |  | 90 000 000 |  |
-| Totaux | 145 000 000 |  | 145 000 000 |  |
-| + | 100 000 000 |  | 100 000 000 |  |
-| + | 100 000 000 |  | 100 000 000 |  |
-| + | 90 000 000 |  | 90 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2025 | 145 000 000 |  | 145 000 000 |  |
+| + | PLF 2026 | 100 000 000 |  | 100 000 000 |  |
+| + | Prévision indicative 2027 | 100 000 000 |  | 100 000 000 |  |
+| + | Prévision indicative 2028 | 90 000 000 |  | 90 000 000 |  |
+| Totaux | LFI 2025 | 145 000 000 |  | 145 000 000 |  |
+| + | PLF 2026 | 100 000 000 |  | 100 000 000 |  |
+| + | Prévision indicative 2027 | 100 000 000 |  | 100 000 000 |  |
+| + | Prévision indicative 2028 | 90 000 000 |  | 90 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1452,17 +1444,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p056-t152 pages=56 -->
+<!-- tableau id=p056-t152 pages=56 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 145 000 000 | 0 | 145 000 000 | 0 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
-| 71 – Prêts et avances | 145 000 000 | 0 | 145 000 000 | 0 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
-| Totaux | 145 000 000 | 0 | 145 000 000 | 0 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2025 | 145 000 000 | 0 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 | 100 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2025 | 145 000 000 | 0 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 | 100 000 000 | 0 |
+| Totaux | LFI 2025 | 145 000 000 | 0 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 ## Justification au premier euro
@@ -2007,48 +1999,48 @@ Cet indicateur fait l’objet d’une nouvelle méthodologie fondée sur les dix
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p071-t267 pages=71 -->
+<!-- tableau id=p071-t267 pages=71 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale | 3 000 000 | 1 363 865 338 | 1 366 865 338 | 0 |
-| + | 1 301 539 | 649 470 487 | 650 772 026 | 0 |
-| 05 – Coopération multilatérale | 550 000 | 236 548 051 | 237 098 051 | 0 |
-| + | 550 000 | 59 950 000 | 60 500 000 | 0 |
-| 07 – Coopération communautaire | 0 | 144 104 662 | 144 104 662 | 0 |
-| + | 0 | 124 688 830 | 124 688 830 | 0 |
-| 10 – Action humanitaire | 0 | 0 | 0 | 0 |
-| + | 1 645 433 | 292 354 567 | 294 000 000 | 0 |
-| › 10.01 – Action humanitaire bilatérale | 0 | 0 | 0 | 0 |
-| + | 1 645 433 | 242 354 567 | 244 000 000 | 0 |
-| › 10.02 – Action humanitaire multilatérale | 0 | 0 | 0 | 0 |
-| + | 0 | 50 000 000 | 50 000 000 | 0 |
-| Totaux | 3 550 000 | 1 744 518 051 | 1 748 068 051 | 0 |
-| + | 3 496 972 | 1 126 463 884 | 1 129 960 856 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | LFI 2025 | 3 000 000 | 1 363 865 338 | 1 366 865 338 | 0 |
+| + | PLF 2026 | 1 301 539 | 649 470 487 | 650 772 026 | 0 |
+| 05 – Coopération multilatérale | LFI 2025 | 550 000 | 236 548 051 | 237 098 051 | 0 |
+| + | PLF 2026 | 550 000 | 59 950 000 | 60 500 000 | 0 |
+| 07 – Coopération communautaire | LFI 2025 | 0 | 144 104 662 | 144 104 662 | 0 |
+| + | PLF 2026 | 0 | 124 688 830 | 124 688 830 | 0 |
+| 10 – Action humanitaire | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 1 645 433 | 292 354 567 | 294 000 000 | 0 |
+| › 10.01 – Action humanitaire bilatérale | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 1 645 433 | 242 354 567 | 244 000 000 | 0 |
+| › 10.02 – Action humanitaire multilatérale | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 50 000 000 | 50 000 000 | 0 |
+| Totaux | LFI 2025 | 3 550 000 | 1 744 518 051 | 1 748 068 051 | 0 |
+| + | PLF 2026 | 3 496 972 | 1 126 463 884 | 1 129 960 856 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p071-t507 pages=71 -->
+<!-- tableau id=p071-t507 pages=71 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale | 3 000 000 | 1 557 410 937 | 1 560 410 937 | 0 |
-| + | 2 124 900 | 1 060 277 920 | 1 062 402 820 | 0 |
-| 05 – Coopération multilatérale | 6 800 000 | 265 613 377 | 272 413 377 | 0 |
-| + | 7 337 326 | 53 500 000 | 60 837 326 | 0 |
-| 07 – Coopération communautaire | 0 | 144 104 662 | 144 104 662 | 0 |
-| + | 0 | 124 688 830 | 124 688 830 | 0 |
-| 10 – Action humanitaire | 0 | 0 | 0 | 0 |
-| + | 1 645 433 | 292 354 567 | 294 000 000 | 0 |
-| › 10.01 – Action humanitaire bilatérale | 0 | 0 | 0 | 0 |
-| + | 1 645 433 | 242 354 567 | 244 000 000 | 0 |
-| › 10.02 – Action humanitaire multilatérale | 0 | 0 | 0 | 0 |
-| + | 0 | 50 000 000 | 50 000 000 | 0 |
-| Totaux | 9 800 000 | 1 967 128 976 | 1 976 928 976 | 0 |
-| + | 11 107 659 | 1 530 821 317 | 1 541 928 976 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | LFI 2025 | 3 000 000 | 1 557 410 937 | 1 560 410 937 | 0 |
+| + | PLF 2026 | 2 124 900 | 1 060 277 920 | 1 062 402 820 | 0 |
+| 05 – Coopération multilatérale | LFI 2025 | 6 800 000 | 265 613 377 | 272 413 377 | 0 |
+| + | PLF 2026 | 7 337 326 | 53 500 000 | 60 837 326 | 0 |
+| 07 – Coopération communautaire | LFI 2025 | 0 | 144 104 662 | 144 104 662 | 0 |
+| + | PLF 2026 | 0 | 124 688 830 | 124 688 830 | 0 |
+| 10 – Action humanitaire | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 1 645 433 | 292 354 567 | 294 000 000 | 0 |
+| › 10.01 – Action humanitaire bilatérale | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 1 645 433 | 242 354 567 | 244 000 000 | 0 |
+| › 10.02 – Action humanitaire multilatérale | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 50 000 000 | 50 000 000 | 0 |
+| Totaux | LFI 2025 | 9 800 000 | 1 967 128 976 | 1 976 928 976 | 0 |
+| + | PLF 2026 | 11 107 659 | 1 530 821 317 | 1 541 928 976 | 0 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2056,52 +2048,48 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p072-t152 pages=72 -->
+<!-- tableau id=p072-t152 pages=72 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 3 550 000 |  | 9 800 000 |  |
-| + | 3 496 972 |  | 11 107 659 |  |
-| + | 550 000 |  | 7 443 323 |  |
-| + | 550 000 |  | 7 443 323 |  |
-| 6 - Dépenses d’intervention | 1 744 518 051 |  | 1 967 128 976 |  |
-| + | 1 126 463 884 |  | 1 530 821 317 |  |
-| + | 1 036 228 666 |  | 1 402 848 139 |  |
-| + | 1 006 520 439 |  | 1 294 686 198 |  |
-| Totaux | 1 748 068 051 |  | 1 976 928 976 |  |
-| + | 1 129 960 856 |  | 1 541 928 976 |  |
-| + | 1 036 778 666 |  | 1 410 291 462 |  |
-| + | 1 007 070 439 |  | 1 302 129 521 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 3 550 000 |  | 9 800 000 |  |
+| + | PLF 2026 | 3 496 972 |  | 11 107 659 |  |
+| + | Prévision indicative 2027 | 550 000 |  | 7 443 323 |  |
+| + | Prévision indicative 2028 | 550 000 |  | 7 443 323 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 1 744 518 051 |  | 1 967 128 976 |  |
+| + | PLF 2026 | 1 126 463 884 |  | 1 530 821 317 |  |
+| + | Prévision indicative 2027 | 1 036 228 666 |  | 1 402 848 139 |  |
+| + | Prévision indicative 2028 | 1 006 520 439 |  | 1 294 686 198 |  |
+| Totaux | LFI 2025 | 1 748 068 051 |  | 1 976 928 976 |  |
+| + | PLF 2026 | 1 129 960 856 |  | 1 541 928 976 |  |
+| + | Prévision indicative 2027 | 1 036 778 666 |  | 1 410 291 462 |  |
+| + | Prévision indicative 2028 | 1 007 070 439 |  | 1 302 129 521 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p072-t465 pages=72 -->
+<!-- tableau id=p072-t465 pages=72 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 3 550 000 | 0 | 9 800 000 | 0 |
-| + | 3 496 972 | 0 | 11 107 659 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 3 550 000 | 0 | 9 800 000 | 0 |
-| + | 3 496 972 | 0 | 11 107 659 | 0 |
-| › 6 – Dépenses d’intervention | 1 744 518 051 | 0 | 1 967 128 976 | 0 |
-| + | 1 126 463 884 | 0 | 1 530 821 317 | 0 |
-| 61 – Transferts aux ménages | 7 881 218 | 0 | 7 881 218 | 0 |
-| + | 4 445 845 | 0 | 4 445 845 | 0 |
-| 62 – Transferts aux entreprises | 116 133 010 | 0 | 88 214 215 | 0 |
-| + | 40 012 602 | 0 | 54 571 270 | 0 |
-| 63 – Transferts aux collectivités territoriales | 7 000 000 | 0 | 7 000 000 | 0 |
-| + | 15 000 000 | 0 | 15 000 000 | 0 |
-| 64 – Transferts aux autres collectivités | 1 613 503 823 | 0 | 1 864 033 543 | 0 |
-| + | 1 067 005 437 | 0 | 1 456 804 202 | 0 |
-| Totaux | 1 748 068 051 | 0 | 1 976 928 976 | 0 |
-| + | 1 129 960 856 | 0 | 1 541 928 976 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 3 550 000 | 0 | 9 800 000 | 0 |
+| + | PLF 2026 | 3 496 972 | 0 | 11 107 659 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 3 550 000 | 0 | 9 800 000 | 0 |
+| + | PLF 2026 | 3 496 972 | 0 | 11 107 659 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 1 744 518 051 | 0 | 1 967 128 976 | 0 |
+| + | PLF 2026 | 1 126 463 884 | 0 | 1 530 821 317 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 7 881 218 | 0 | 7 881 218 | 0 |
+| + | PLF 2026 | 4 445 845 | 0 | 4 445 845 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 116 133 010 | 0 | 88 214 215 | 0 |
+| + | PLF 2026 | 40 012 602 | 0 | 54 571 270 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 7 000 000 | 0 | 7 000 000 | 0 |
+| + | PLF 2026 | 15 000 000 | 0 | 15 000 000 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 1 613 503 823 | 0 | 1 864 033 543 | 0 |
+| + | PLF 2026 | 1 067 005 437 | 0 | 1 456 804 202 | 0 |
+| Totaux | LFI 2025 | 1 748 068 051 | 0 | 1 976 928 976 | 0 |
+| + | PLF 2026 | 1 129 960 856 | 0 | 1 541 928 976 | 0 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -3037,17 +3025,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p109-t152 pages=109 -->
+<!-- tableau id=p109-t152 pages=109 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 32 000 000 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 64 – Transferts aux autres collectivités | 32 000 000 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| Totaux | 32 000 000 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 32 000 000 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 32 000 000 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 32 000 000 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -3213,23 +3201,19 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p117-t599 pages=117 -->
+<!-- tableau id=p117-t599 pages=117 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 738 000 000 |  | 738 000 000 |  |
-| + | 1 843 685 704 |  | 738 000 000 |  |
-| + | 231 648 274 |  | 738 000 000 |  |
-| + | 602 615 430 |  | 738 000 000 |  |
-| Totaux | 738 000 000 |  | 738 000 000 |  |
-| + | 1 843 685 704 |  | 738 000 000 |  |
-| + | 231 648 274 |  | 738 000 000 |  |
-| + | 602 615 430 |  | 738 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 738 000 000 |  | 738 000 000 |  |
+| + | PLF 2026 | 1 843 685 704 |  | 738 000 000 |  |
+| + | Prévision indicative 2027 | 231 648 274 |  | 738 000 000 |  |
+| + | Prévision indicative 2028 | 602 615 430 |  | 738 000 000 |  |
+| Totaux | LFI 2025 | 738 000 000 |  | 738 000 000 |  |
+| + | PLF 2026 | 1 843 685 704 |  | 738 000 000 |  |
+| + | Prévision indicative 2027 | 231 648 274 |  | 738 000 000 |  |
+| + | Prévision indicative 2028 | 602 615 430 |  | 738 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 118 -->
@@ -3237,19 +3221,19 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p118-t152 pages=118 -->
+<!-- tableau id=p118-t152 pages=118 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 738 000 000 | 0 | 738 000 000 | 0 |
-| + | 1 843 685 704 | 0 | 738 000 000 | 0 |
-| 62 – Transferts aux entreprises | 738 000 000 | 0 | 738 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 64 – Transferts aux autres collectivités | 0 | 0 | 0 | 0 |
-| + | 1 843 685 704 | 0 | 738 000 000 | 0 |
-| Totaux | 738 000 000 | 0 | 738 000 000 | 0 |
-| + | 1 843 685 704 | 0 | 738 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 738 000 000 | 0 | 738 000 000 | 0 |
+| + | PLF 2026 | 1 843 685 704 | 0 | 738 000 000 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 738 000 000 | 0 | 738 000 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 1 843 685 704 | 0 | 738 000 000 | 0 |
+| Totaux | LFI 2025 | 738 000 000 | 0 | 738 000 000 | 0 |
+| + | PLF 2026 | 1 843 685 704 | 0 | 738 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 119 -->

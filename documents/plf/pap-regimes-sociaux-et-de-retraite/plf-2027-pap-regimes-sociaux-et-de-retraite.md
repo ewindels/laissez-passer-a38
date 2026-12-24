@@ -177,45 +177,45 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p012-t193 pages=12 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 185 882 889 |  |  | 4 185 882 889 |  |  |
-| + | 3 856 323 110 | -7,87 % |  | 3 856 323 110 | -7,87 % |  |
-| 03 – Régime de retraite du personnel de la SNCF | 3 275 255 358 |  |  | 3 275 255 358 |  |  |
-| + | 2 959 399 234 | -9,64 % |  | 2 959 399 234 | -9,64 % |  |
-| 04 – Régime de retraite du personnel de la RATP | 899 210 955 |  |  | 899 210 955 |  |  |
-| + | 887 253 314 | -1,33 % |  | 887 253 314 | -1,33 % |  |
-| 05 – Autres régimes | 11 416 576 |  |  | 11 416 576 |  |  |
-| + | 9 670 562 | -15,29 % |  | 9 670 562 | -15,29 % |  |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 811 267 991 |  |  | 811 267 991 |  |  |
-| + | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 811 267 991 |  |  | 811 267 991 |  |  |
-| + | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
-| 195 – Régimes de retraite des mines, de la SEITA, et divers | 1 070 727 204 |  |  | 1 070 727 204 |  |  |
-| + | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | 839 166 047 |  |  | 839 166 047 |  |  |
-| + | 779 511 217 | -7,11 % |  | 779 511 217 | -7,11 % |  |
-| dans les mines |  |  |  |  |  |  |
-| 02 – Régime de retraite de la SEITA | 129 779 647 |  |  | 129 779 647 |  |  |
-| + | 123 726 256 | -4,66 % |  | 123 726 256 | -4,66 % |  |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 578 023 |  |  | 578 023 |  |  |
-| + | 496 921 | -14,03 % |  | 496 921 | -14,03 % |  |
-| 05 – Caisse de retraites du personnel de la | 4 823 155 |  |  | 4 823 155 |  |  |
-| + Comédie Française | 5 067 360 | \+5,06 % |  | 5 067 360 | \+5,06 % |  |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 24 163 192 |  |  | 24 163 192 |  |  |
-| + | 25 520 369 | \+5,62 % |  | 25 520 369 | \+5,62 % |  |
-| 07 – Versements liés à la liquidation de l'ORTF | 58 620 |  |  | 58 620 |  |  |
-| + | 39 228 | -33,08 % |  | 39 228 | -33,08 % |  |
-| 08 – Régime d’allocations viagères des gérants de débit de tabac | 72 158 520 |  |  | 72 158 520 |  |  |
-| + | 52 000 000 | -27,94 % |  | 52 000 000 | -27,94 % |  |
-| 12 – Régime de retraite du Conseil économique, social et environnemental (CESE) | 9 719 617 |  |  | 9 719 617 |  |  |
-| 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | 2 900 000 |  |  | 2 900 000 |  |  |
-| 196 – Compensation des exonérations relatives au taux de contribution employeur du CAS « Pensions » | 630 877 815 |  |  | 630 877 815 |  |  |
-| 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange | 106 041 436 |  |  | 106 041 436 |  |  |
-| 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste | 524 836 379 |  |  | 524 836 379 |  |  |
-| Totaux | 6 067 878 084 |  |  | 6 067 878 084 |  |  |
-| + | 6 273 093 863 | \+3,38 % |  | 6 273 093 863 | \+3,38 % |  |
+<!-- tableau id=p012-t193 pages=12 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | LFI 2026 | 4 185 882 889 |  |  | 4 185 882 889 |  |  |
+| + | PLF 2027 | 3 856 323 110 | -7,87 % |  | 3 856 323 110 | -7,87 % |  |
+| 03 – Régime de retraite du personnel de la SNCF | LFI 2026 | 3 275 255 358 |  |  | 3 275 255 358 |  |  |
+| + | PLF 2027 | 2 959 399 234 | -9,64 % |  | 2 959 399 234 | -9,64 % |  |
+| 04 – Régime de retraite du personnel de la RATP | LFI 2026 | 899 210 955 |  |  | 899 210 955 |  |  |
+| + | PLF 2027 | 887 253 314 | -1,33 % |  | 887 253 314 | -1,33 % |  |
+| 05 – Autres régimes | LFI 2026 | 11 416 576 |  |  | 11 416 576 |  |  |
+| + | PLF 2027 | 9 670 562 | -15,29 % |  | 9 670 562 | -15,29 % |  |
+| 197 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 811 267 991 |  |  | 811 267 991 |  |  |
+| + | PLF 2027 | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 811 267 991 |  |  | 811 267 991 |  |  |
+| + | PLF 2027 | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
+| 195 – Régimes de retraite des mines, de la SEITA, et divers | LFI 2026 | 1 070 727 204 |  |  | 1 070 727 204 |  |  |
+| + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | LFI 2026 | 839 166 047 |  |  | 839 166 047 |  |  |
+| + | PLF 2027 | 779 511 217 | -7,11 % |  | 779 511 217 | -7,11 % |  |
+| + dans les mines |  |  |  |  |  |  |  |
+| 02 – Régime de retraite de la SEITA | LFI 2026 | 129 779 647 |  |  | 129 779 647 |  |  |
+| + | PLF 2027 | 123 726 256 | -4,66 % |  | 123 726 256 | -4,66 % |  |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2026 | 578 023 |  |  | 578 023 |  |  |
+| + | PLF 2027 | 496 921 | -14,03 % |  | 496 921 | -14,03 % |  |
+| 05 – Caisse de retraites du personnel de la | LFI 2026 | 4 823 155 |  |  | 4 823 155 |  |  |
+| + Comédie Française | PLF 2027 | 5 067 360 | \+5,06 % |  | 5 067 360 | \+5,06 % |  |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2026 | 24 163 192 |  |  | 24 163 192 |  |  |
+| + | PLF 2027 | 25 520 369 | \+5,62 % |  | 25 520 369 | \+5,62 % |  |
+| 07 – Versements liés à la liquidation de l'ORTF | LFI 2026 | 58 620 |  |  | 58 620 |  |  |
+| + | PLF 2027 | 39 228 | -33,08 % |  | 39 228 | -33,08 % |  |
+| 08 – Régime d’allocations viagères des gérants de débit de tabac | LFI 2026 | 72 158 520 |  |  | 72 158 520 |  |  |
+| + | PLF 2027 | 52 000 000 | -27,94 % |  | 52 000 000 | -27,94 % |  |
+| 12 – Régime de retraite du Conseil économique, social et environnemental (CESE) | PLF 2027 | 9 719 617 |  |  | 9 719 617 |  |  |
+| 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | PLF 2027 | 2 900 000 |  |  | 2 900 000 |  |  |
+| 196 – Compensation des exonérations relatives au taux de contribution employeur du CAS « Pensions » | PLF 2027 | 630 877 815 |  |  | 630 877 815 |  |  |
+| 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange | PLF 2027 | 106 041 436 |  |  | 106 041 436 |  |  |
+| 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste | PLF 2027 | 524 836 379 |  |  | 524 836 379 |  |  |
+| Totaux | LFI 2026 | 6 067 878 084 |  |  | 6 067 878 084 |  |  |
+| + | PLF 2027 | 6 273 093 863 | \+3,38 % |  | 6 273 093 863 | \+3,38 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -470,36 +470,36 @@ Les cibles 2027, 2028 et 2029 sont revues légèrement à la baisse par rapport 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t266 pages=22 -->
+<!-- tableau id=p022-t266 pages=22 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 275 255 358 | 0 |
-| + | 2 959 399 234 | 0 |
-| 04 – Régime de retraite du personnel de la RATP | 899 210 955 | 0 |
-| + | 887 253 314 | 0 |
-| 05 – Autres régimes | 11 416 576 | 0 |
-| + | 9 670 562 | 0 |
-| Totaux | 4 185 882 889 | 0 |
-| + | 3 856 323 110 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | LFI 2026 | 3 275 255 358 | 0 |
+| + | PLF 2027 | 2 959 399 234 | 0 |
+| 04 – Régime de retraite du personnel de la RATP | LFI 2026 | 899 210 955 | 0 |
+| + | PLF 2027 | 887 253 314 | 0 |
+| 05 – Autres régimes | LFI 2026 | 11 416 576 | 0 |
+| + | PLF 2027 | 9 670 562 | 0 |
+| Totaux | LFI 2026 | 4 185 882 889 | 0 |
+| + | PLF 2027 | 3 856 323 110 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p022-t441 pages=22 -->
+<!-- tableau id=p022-t441 pages=22 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 275 255 358 | 0 |
-| + | 2 959 399 234 | 0 |
-| 04 – Régime de retraite du personnel de la RATP | 899 210 955 | 0 |
-| + | 887 253 314 | 0 |
-| 05 – Autres régimes | 11 416 576 | 0 |
-| + | 9 670 562 | 0 |
-| Totaux | 4 185 882 889 | 0 |
-| + | 3 856 323 110 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | LFI 2026 | 3 275 255 358 | 0 |
+| + | PLF 2027 | 2 959 399 234 | 0 |
+| 04 – Régime de retraite du personnel de la RATP | LFI 2026 | 899 210 955 | 0 |
+| + | PLF 2027 | 887 253 314 | 0 |
+| 05 – Autres régimes | LFI 2026 | 11 416 576 | 0 |
+| + | PLF 2027 | 9 670 562 | 0 |
+| Totaux | LFI 2026 | 4 185 882 889 | 0 |
+| + | PLF 2027 | 3 856 323 110 | 0 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -507,40 +507,36 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p023-t236 pages=23 -->
+<!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 6 - Dépenses d’intervention | 4 185 882 889 |  | 4 185 882 889 |  |
-| + | 3 856 323 110 |  | 3 856 323 110 |  |
-| + | 3 879 826 469 |  | 3 879 826 469 |  |
-| + | 3 899 148 066 |  | 3 899 148 066 |  |
-| Totaux | 4 185 882 889 |  | 4 185 882 889 |  |
-| + | 3 856 323 110 |  | 3 856 323 110 |  |
-| + | 3 879 826 469 |  | 3 879 826 469 |  |
-| + | 3 899 148 066 |  | 3 899 148 066 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2026 | 4 185 882 889 |  | 4 185 882 889 |  |
+| + | PLF 2027 | 3 856 323 110 |  | 3 856 323 110 |  |
+| + | Prévision indicative 2028 | 3 879 826 469 |  | 3 879 826 469 |  |
+| + | Prévision indicative 2029 | 3 899 148 066 |  | 3 899 148 066 |  |
+| Totaux | LFI 2026 | 4 185 882 889 |  | 4 185 882 889 |  |
+| + | PLF 2027 | 3 856 323 110 |  | 3 856 323 110 |  |
+| + | Prévision indicative 2028 | 3 879 826 469 |  | 3 879 826 469 |  |
+| + | Prévision indicative 2029 | 3 899 148 066 |  | 3 899 148 066 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p023-t511 pages=23 -->
+<!-- tableau id=p023-t511 pages=23 lignes="LFI 2026|PLF 2027" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 4 185 882 889 | 0 | 4 185 882 889 | 0 |
-| + | 3 856 323 110 | 0 | 3 856 323 110 | 0 |
-| 61 – Transferts aux ménages | 172 380 | 0 | 172 380 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 64 – Transferts aux autres collectivités | 4 185 710 509 | 0 | 4 185 710 509 | 0 |
-| + | 3 856 323 110 | 0 | 3 856 323 110 | 0 |
-| Totaux | 4 185 882 889 | 0 | 4 185 882 889 | 0 |
-| + | 3 856 323 110 | 0 | 3 856 323 110 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2026 | 4 185 882 889 | 0 | 4 185 882 889 | 0 |
+| + | PLF 2027 | 3 856 323 110 | 0 | 3 856 323 110 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 172 380 | 0 | 172 380 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 4 185 710 509 | 0 | 4 185 710 509 | 0 |
+| + | PLF 2027 | 3 856 323 110 | 0 | 3 856 323 110 | 0 |
+| Totaux | LFI 2026 | 4 185 882 889 | 0 | 4 185 882 889 | 0 |
+| + | PLF 2027 | 3 856 323 110 | 0 | 3 856 323 110 | 0 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -1058,48 +1054,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p040-t236 pages=40 -->
+<!-- tableau id=p040-t236 pages=40 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 11 394 716 |  | 11 394 716 |  |
-| + | 11 166 850 |  | 11 166 850 |  |
-| + | 11 166 850 |  | 11 166 850 |  |
-| + | 11 166 850 |  | 11 166 850 |  |
-| 6 - Dépenses d’intervention | 799 873 275 |  | 799 873 275 |  |
-| + | 775 745 120 |  | 775 745 120 |  |
-| + | 779 420 405 |  | 779 420 405 |  |
-| + | 781 133 041 |  | 781 133 041 |  |
-| Totaux | 811 267 991 |  | 811 267 991 |  |
-| + | 786 911 970 |  | 786 911 970 |  |
-| + | 790 587 255 |  | 790 587 255 |  |
-| + | 792 299 891 |  | 792 299 891 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 11 394 716 |  | 11 394 716 |  |
+| + | PLF 2027 | 11 166 850 |  | 11 166 850 |  |
+| + | Prévision indicative 2028 | 11 166 850 |  | 11 166 850 |  |
+| + | Prévision indicative 2029 | 11 166 850 |  | 11 166 850 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 799 873 275 |  | 799 873 275 |  |
+| + | PLF 2027 | 775 745 120 |  | 775 745 120 |  |
+| + | Prévision indicative 2028 | 779 420 405 |  | 779 420 405 |  |
+| + | Prévision indicative 2029 | 781 133 041 |  | 781 133 041 |  |
+| Totaux | LFI 2026 | 811 267 991 |  | 811 267 991 |  |
+| + | PLF 2027 | 786 911 970 |  | 786 911 970 |  |
+| + | Prévision indicative 2028 | 790 587 255 |  | 790 587 255 |  |
+| + | Prévision indicative 2029 | 792 299 891 |  | 792 299 891 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p040-t549 pages=40 -->
+<!-- tableau id=p040-t549 pages=40 lignes="LFI 2026|PLF 2027" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 11 394 716 | 0 | 11 394 716 | 0 |
-| + | 11 166 850 | 0 | 11 166 850 | 0 |
-| 32 – Subventions pour charges de service public | 11 394 716 | 0 | 11 394 716 | 0 |
-| + | 11 166 850 | 0 | 11 166 850 | 0 |
-| › 6 – Dépenses d’intervention | 799 873 275 | 0 | 799 873 275 | 0 |
-| + | 775 745 120 | 0 | 775 745 120 | 0 |
-| 61 – Transferts aux ménages | 797 723 275 | 0 | 797 723 275 | 0 |
-| + | 773 595 120 | 0 | 773 595 120 | 0 |
-| 64 – Transferts aux autres collectivités | 2 150 000 | 0 | 2 150 000 | 0 |
-| + | 2 150 000 | 0 | 2 150 000 | 0 |
-| Totaux | 811 267 991 | 0 | 811 267 991 | 0 |
-| + | 786 911 970 | 0 | 786 911 970 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 11 394 716 | 0 | 11 394 716 | 0 |
+| + | PLF 2027 | 11 166 850 | 0 | 11 166 850 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2026 | 11 394 716 | 0 | 11 394 716 | 0 |
+| + | PLF 2027 | 11 166 850 | 0 | 11 166 850 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 799 873 275 | 0 | 799 873 275 | 0 |
+| + | PLF 2027 | 775 745 120 | 0 | 775 745 120 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 797 723 275 | 0 | 797 723 275 | 0 |
+| + | PLF 2027 | 773 595 120 | 0 | 773 595 120 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 2 150 000 | 0 | 2 150 000 | 0 |
+| + | PLF 2027 | 2 150 000 | 0 | 2 150 000 | 0 |
+| Totaux | LFI 2026 | 811 267 991 | 0 | 811 267 991 | 0 |
+| + | PLF 2027 | 786 911 970 | 0 | 786 911 970 | 0 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1628,31 +1620,31 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p060-t266 pages=60 -->
+<!-- tableau id=p060-t266 pages=60 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 0 | 839 166 047 | 839 166 047 | 0 |
-| + | 0 | 779 511 217 | 779 511 217 | 0 |
-| 02 – Régime de retraite de la SEITA | 0 | 129 779 647 | 129 779 647 | 0 |
-| + | 0 | 123 726 256 | 123 726 256 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 0 | 578 023 | 578 023 | 0 |
-| + | 0 | 496 921 | 496 921 | 0 |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 51 064 | 4 772 091 | 4 823 155 | 0 |
-| + | 0 | 5 067 360 | 5 067 360 | 0 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 0 | 24 163 192 | 24 163 192 | 0 |
-| + | 0 | 25 520 369 | 25 520 369 | 0 |
-| 07 – Versements liés à la liquidation de l'ORTF | 0 | 58 620 | 58 620 | 0 |
-| + | 0 | 39 228 | 39 228 | 0 |
-| 08 – Régime d’allocations viagères des gérants de débit de tabac | 0 | 72 158 520 | 72 158 520 | 0 |
-| + | 0 | 52 000 000 | 52 000 000 | 0 |
-| 12 – Régime de retraite du Conseil économique, social et environnemental | 0 | 0 | 0 | 0 |
-| + (CESE) | 0 | 9 719 617 | 9 719 617 | 0 |
-| 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | 0 | 0 | 0 | 0 |
-| + | 0 | 2 900 000 | 2 900 000 | 0 |
-| Totaux | 51 064 | 1 070 676 140 | 1 070 727 204 | 0 |
-| + | 0 | 998 980 968 | 998 980 968 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2026 | 0 | 839 166 047 | 839 166 047 | 0 |
+| + | PLF 2027 | 0 | 779 511 217 | 779 511 217 | 0 |
+| 02 – Régime de retraite de la SEITA | LFI 2026 | 0 | 129 779 647 | 129 779 647 | 0 |
+| + | PLF 2027 | 0 | 123 726 256 | 123 726 256 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2026 | 0 | 578 023 | 578 023 | 0 |
+| + | PLF 2027 | 0 | 496 921 | 496 921 | 0 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | LFI 2026 | 51 064 | 4 772 091 | 4 823 155 | 0 |
+| + | PLF 2027 | 0 | 5 067 360 | 5 067 360 | 0 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2026 | 0 | 24 163 192 | 24 163 192 | 0 |
+| + | PLF 2027 | 0 | 25 520 369 | 25 520 369 | 0 |
+| 07 – Versements liés à la liquidation de l'ORTF | LFI 2026 | 0 | 58 620 | 58 620 | 0 |
+| + | PLF 2027 | 0 | 39 228 | 39 228 | 0 |
+| 08 – Régime d’allocations viagères des gérants de débit de tabac | LFI 2026 | 0 | 72 158 520 | 72 158 520 | 0 |
+| + | PLF 2027 | 0 | 52 000 000 | 52 000 000 | 0 |
+| 12 – Régime de retraite du Conseil économique, social et environnemental | LFI 2026 | 0 | 0 | 0 | 0 |
+| + (CESE) | PLF 2027 | 0 | 9 719 617 | 9 719 617 | 0 |
+| 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 2 900 000 | 2 900 000 | 0 |
+| Totaux | LFI 2026 | 51 064 | 1 070 676 140 | 1 070 727 204 | 0 |
+| + | PLF 2027 | 0 | 998 980 968 | 998 980 968 | 0 |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1660,31 +1652,31 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p061-t136 pages=61 -->
+<!-- tableau id=p061-t136 pages=61 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 0 | 839 166 047 | 839 166 047 | 0 |
-| + | 0 | 779 511 217 | 779 511 217 | 0 |
-| 02 – Régime de retraite de la SEITA | 0 | 129 779 647 | 129 779 647 | 0 |
-| + | 0 | 123 726 256 | 123 726 256 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 0 | 578 023 | 578 023 | 0 |
-| + | 0 | 496 921 | 496 921 | 0 |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 51 064 | 4 772 091 | 4 823 155 | 0 |
-| + | 0 | 5 067 360 | 5 067 360 | 0 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 0 | 24 163 192 | 24 163 192 | 0 |
-| + | 0 | 25 520 369 | 25 520 369 | 0 |
-| 07 – Versements liés à la liquidation de l'ORTF | 0 | 58 620 | 58 620 | 0 |
-| + | 0 | 39 228 | 39 228 | 0 |
-| 08 – Régime d’allocations viagères des gérants de débit de tabac | 0 | 72 158 520 | 72 158 520 | 0 |
-| + | 0 | 52 000 000 | 52 000 000 | 0 |
-| 12 – Régime de retraite du Conseil économique, social et environnemental | 0 | 0 | 0 | 0 |
-| + (CESE) | 0 | 9 719 617 | 9 719 617 | 0 |
-| 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | 0 | 0 | 0 | 0 |
-| + | 0 | 2 900 000 | 2 900 000 | 0 |
-| Totaux | 51 064 | 1 070 676 140 | 1 070 727 204 | 0 |
-| + | 0 | 998 980 968 | 998 980 968 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2026 | 0 | 839 166 047 | 839 166 047 | 0 |
+| + | PLF 2027 | 0 | 779 511 217 | 779 511 217 | 0 |
+| 02 – Régime de retraite de la SEITA | LFI 2026 | 0 | 129 779 647 | 129 779 647 | 0 |
+| + | PLF 2027 | 0 | 123 726 256 | 123 726 256 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2026 | 0 | 578 023 | 578 023 | 0 |
+| + | PLF 2027 | 0 | 496 921 | 496 921 | 0 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | LFI 2026 | 51 064 | 4 772 091 | 4 823 155 | 0 |
+| + | PLF 2027 | 0 | 5 067 360 | 5 067 360 | 0 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2026 | 0 | 24 163 192 | 24 163 192 | 0 |
+| + | PLF 2027 | 0 | 25 520 369 | 25 520 369 | 0 |
+| 07 – Versements liés à la liquidation de l'ORTF | LFI 2026 | 0 | 58 620 | 58 620 | 0 |
+| + | PLF 2027 | 0 | 39 228 | 39 228 | 0 |
+| 08 – Régime d’allocations viagères des gérants de débit de tabac | LFI 2026 | 0 | 72 158 520 | 72 158 520 | 0 |
+| + | PLF 2027 | 0 | 52 000 000 | 52 000 000 | 0 |
+| 12 – Régime de retraite du Conseil économique, social et environnemental | LFI 2026 | 0 | 0 | 0 | 0 |
+| + (CESE) | PLF 2027 | 0 | 9 719 617 | 9 719 617 | 0 |
+| 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 2 900 000 | 2 900 000 | 0 |
+| Totaux | LFI 2026 | 51 064 | 1 070 676 140 | 1 070 727 204 | 0 |
+| + | PLF 2027 | 0 | 998 980 968 | 998 980 968 | 0 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1692,45 +1684,41 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p062-t236 pages=62 -->
+<!-- tableau id=p062-t236 pages=62 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 51 064 |  | 51 064 |  |
-| 6 - Dépenses d’intervention | 1 070 676 140 |  | 1 070 676 140 |  |
-| + | 998 980 968 |  | 998 980 968 |  |
-| + | 966 751 169 |  | 966 751 169 |  |
-| + | 932 633 810 |  | 932 633 810 |  |
-| Totaux | 1 070 727 204 |  | 1 070 727 204 |  |
-| + | 998 980 968 |  | 998 980 968 |  |
-| + | 966 751 169 |  | 966 751 169 |  |
-| + | 932 633 810 |  | 932 633 810 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement |  | 51 064 |  | 51 064 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 1 070 676 140 |  | 1 070 676 140 |  |
+| + | PLF 2027 | 998 980 968 |  | 998 980 968 |  |
+| + | Prévision indicative 2028 | 966 751 169 |  | 966 751 169 |  |
+| + | Prévision indicative 2029 | 932 633 810 |  | 932 633 810 |  |
+| Totaux | LFI 2026 | 1 070 727 204 |  | 1 070 727 204 |  |
+| + | PLF 2027 | 998 980 968 |  | 998 980 968 |  |
+| + | Prévision indicative 2028 | 966 751 169 |  | 966 751 169 |  |
+| + | Prévision indicative 2029 | 932 633 810 |  | 932 633 810 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p062-t549 pages=62 -->
+<!-- tableau id=p062-t549 pages=62 lignes="LFI 2026|PLF 2027" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 51 064 | 0 | 51 064 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 51 064 | 0 | 51 064 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| › 6 – Dépenses d’intervention | 1 070 676 140 | 0 | 1 070 676 140 | 0 |
-| + | 998 980 968 | 0 | 998 980 968 | 0 |
-| 61 – Transferts aux ménages | 256 442 | 0 | 256 442 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 64 – Transferts aux autres collectivités | 1 070 419 698 | 0 | 1 070 419 698 | 0 |
-| + | 998 980 968 | 0 | 998 980 968 | 0 |
-| Totaux | 1 070 727 204 | 0 | 1 070 727 204 | 0 |
-| + | 998 980 968 | 0 | 998 980 968 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 51 064 | 0 | 51 064 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 51 064 | 0 | 51 064 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 1 070 676 140 | 0 | 1 070 676 140 | 0 |
+| + | PLF 2027 | 998 980 968 | 0 | 998 980 968 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 256 442 | 0 | 256 442 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 1 070 419 698 | 0 | 1 070 419 698 | 0 |
+| + | PLF 2027 | 998 980 968 | 0 | 998 980 968 | 0 |
+| Totaux | LFI 2026 | 1 070 727 204 | 0 | 1 070 727 204 | 0 |
+| + | PLF 2027 | 998 980 968 | 0 | 998 980 968 | 0 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2256,32 +2244,32 @@ Il apparait donc qu’Orange et La Poste bénéficient d’une exonération part
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p079-t266 pages=79 -->
+<!-- tableau id=p079-t266 pages=79 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange | 0 | 0 |
-| + | 106 041 436 | 0 |
-| 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste | 0 | 0 |
-| + | 524 836 379 | 0 |
-| Totaux | 0 | 0 |
-| + | 630 877 815 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 106 041 436 | 0 |
+| 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 524 836 379 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 630 877 815 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p079-t420 pages=79 -->
+<!-- tableau id=p079-t420 pages=79 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange | 0 | 0 |
-| + | 106 041 436 | 0 |
-| 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste | 0 | 0 |
-| + | 524 836 379 | 0 |
-| Totaux | 0 | 0 |
-| + | 630 877 815 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 106 041 436 | 0 |
+| 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 524 836 379 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 630 877 815 | 0 |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -2309,17 +2297,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p080-t511 pages=80 -->
+<!-- tableau id=p080-t511 pages=80 lignes="LFI 2026|PLF 2027" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 630 877 815 | 0 | 630 877 815 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 0 | 0 | 0 | 0 |
-| + | 630 877 815 | 0 | 630 877 815 | 0 |
-| Totaux | 0 | 0 | 0 | 0 |
-| + | 630 877 815 | 0 | 630 877 815 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 630 877 815 | 0 | 630 877 815 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 630 877 815 | 0 | 630 877 815 | 0 |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 630 877 815 | 0 | 630 877 815 | 0 |
 <!-- /tableau -->
 
 <!-- p. 81 -->

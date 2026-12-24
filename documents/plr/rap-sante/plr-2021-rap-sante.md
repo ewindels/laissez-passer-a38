@@ -345,33 +345,33 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 197 624 173 | 250 292 751 | 200 924 173 | 255 592 751 |
-| + | 829 949 532 | 496 449 744 | 787 985 199 | 493 173 394 |
-| 11 – Pilotage de la politique de santé publique | 63 721 687 | 67 357 942 | 63 721 687 | 69 357 942 |
-| + | 46 841 090 | 115 694 559 | 39 092 399 | 104 876 050 |
-| 12 – Santé des populations | 1 010 000 | 1 230 000 | 1 010 000 | 1 230 000 |
-| + | 1 190 463 | 1 061 758 | 1 222 900 | 1 061 758 |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 51 624 644 | 50 758 959 | 53 624 644 | 52 758 959 |
-| + | 50 302 448 | 50 640 963 | 52 381 279 | 52 595 642 |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 25 485 038 | 26 163 046 | 25 485 038 | 26 163 046 |
-| + | 25 622 805 | 27 207 059 | 25 518 555 | 26 437 575 |
-| 16 – Veille et sécurité sanitaire | 1 610 000 | 1 610 000 | 1 610 000 | 1 610 000 |
-| + | 649 630 490 | 212 341 478 | 613 219 020 | 229 675 306 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 4 179 000 | 4 179 000 | 4 179 000 | 4 179 000 |
-| + | 4 167 675 | 9 383 452 | 4 149 000 | 4 393 452 |
-| 18 – Projets régionaux de santé | 0 | 0 | 0 | 0 |
-| + | 0 | 14 650 000 | 0 | 10 000 000 |
-| 19 – Modernisation de l'offre de soins | 49 993 804 | 98 993 804 | 51 293 804 | 100 293 804 |
-| + | 52 194 562 | 65 470 474 | 52 402 046 | 64 133 612 |
-| 183 – Protection maladie | 927 350 938 | 1 064 890 000 | 927 350 938 | 1 064 890 000 |
-| + | 936 048 888 | 1 002 034 300 | 936 048 888 | 1 002 034 300 |
-| 02 – Aide médicale de l'État | 919 350 938 | 1 056 890 000 | 919 350 938 | 1 056 890 000 |
-| + | 928 367 265 | 994 354 300 | 928 367 265 | 994 354 300 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 | 8 000 000 | 8 000 000 | 8 000 000 |
-| + | 7 681 623 | 7 680 000 | 7 681 623 | 7 680 000 |
+<!-- tableau id=p014-t250 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | Prévision LFI y.c. FdC et AdP | 197 624 173 | 250 292 751 | 200 924 173 | 255 592 751 |
+| + | Consommation | 829 949 532 | 496 449 744 | 787 985 199 | 493 173 394 |
+| 11 – Pilotage de la politique de santé publique | Prévision LFI y.c. FdC et AdP | 63 721 687 | 67 357 942 | 63 721 687 | 69 357 942 |
+| + | Consommation | 46 841 090 | 115 694 559 | 39 092 399 | 104 876 050 |
+| 12 – Santé des populations | Prévision LFI y.c. FdC et AdP | 1 010 000 | 1 230 000 | 1 010 000 | 1 230 000 |
+| + | Consommation | 1 190 463 | 1 061 758 | 1 222 900 | 1 061 758 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI y.c. FdC et AdP | 51 624 644 | 50 758 959 | 53 624 644 | 52 758 959 |
+| + | Consommation | 50 302 448 | 50 640 963 | 52 381 279 | 52 595 642 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI y.c. FdC et AdP | 25 485 038 | 26 163 046 | 25 485 038 | 26 163 046 |
+| + | Consommation | 25 622 805 | 27 207 059 | 25 518 555 | 26 437 575 |
+| 16 – Veille et sécurité sanitaire | Prévision LFI y.c. FdC et AdP | 1 610 000 | 1 610 000 | 1 610 000 | 1 610 000 |
+| + | Consommation | 649 630 490 | 212 341 478 | 613 219 020 | 229 675 306 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI y.c. FdC et AdP | 4 179 000 | 4 179 000 | 4 179 000 | 4 179 000 |
+| + | Consommation | 4 167 675 | 9 383 452 | 4 149 000 | 4 393 452 |
+| 18 – Projets régionaux de santé | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 14 650 000 | 0 | 10 000 000 |
+| 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FdC et AdP | 49 993 804 | 98 993 804 | 51 293 804 | 100 293 804 |
+| + | Consommation | 52 194 562 | 65 470 474 | 52 402 046 | 64 133 612 |
+| 183 – Protection maladie | Prévision LFI y.c. FdC et AdP | 927 350 938 | 1 064 890 000 | 927 350 938 | 1 064 890 000 |
+| + | Consommation | 936 048 888 | 1 002 034 300 | 936 048 888 | 1 002 034 300 |
+| 02 – Aide médicale de l'État | Prévision LFI y.c. FdC et AdP | 919 350 938 | 1 056 890 000 | 919 350 938 | 1 056 890 000 |
+| + | Consommation | 928 367 265 | 994 354 300 | 928 367 265 | 994 354 300 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI y.c. FdC et AdP | 8 000 000 | 8 000 000 | 8 000 000 | 8 000 000 |
+| + | Consommation | 7 681 623 | 7 680 000 | 7 681 623 | 7 680 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -379,43 +379,43 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 197 624 173 | 250 292 751 | 200 924 173 | 255 592 751 |
-| + | 829 949 532 | 496 449 744 | 787 985 199 | 493 173 394 |
-| Titre 2. Dépenses de personnel | 1 442 239 | 1 442 239 | 1 442 239 | 1 442 239 |
-| + | 451 518 | 212 905 | 451 518 | 212 905 |
-| Autres dépenses : | 196 181 934 | 248 850 512 | 199 481 934 | 254 150 512 |
-| + | 829 498 014 | 496 236 838 | 787 533 681 | 492 960 489 |
-| Titre 3. Dépenses de fonctionnement | 86 373 644 | 96 735 967 | 86 373 644 | 96 735 967 |
-| + | 594 034 203 | 356 939 883 | 559 069 862 | 351 882 340 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 2 011 200 | -61 667 | 0 | 1 949 533 |
-| Titre 6. Dépenses d’intervention | 109 808 290 | 152 114 545 | 113 108 290 | 157 414 545 |
-| + | 233 452 611 | 137 858 622 | 228 463 819 | 137 628 616 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 1 500 000 | 0 | 1 500 000 |
-| 183 – Protection maladie | 927 350 938 | 1 064 890 000 | 927 350 938 | 1 064 890 000 |
-| + | 936 048 888 | 1 002 034 300 | 936 048 888 | 1 002 034 300 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 220 449 | 447 775 | 220 449 | 447 775 |
-| › Titre 6. Dépenses d’intervention | 927 350 938 | 1 064 890 000 | 927 350 938 | 1 064 890 000 |
-| + | 935 828 439 | 1 001 586 526 | 935 828 439 | 1 001 586 526 |
-| Total | 1 124 975 111 | 1 315 182 751 | 1 128 275 111 | 1 320 482 751 |
-| + | 1 765 998 420 | 1 498 484 044 | 1 724 034 087 | 1 495 207 695 |
-| Titre 2. Dépenses de personnel | 1 442 239 | 1 442 239 | 1 442 239 | 1 442 239 |
-| + | 451 518 | 212 905 | 451 518 | 212 905 |
-| Autres dépenses : | 1 123 532 872 | 1 313 740 512 | 1 126 832 872 | 1 319 040 512 |
-| + | 1 765 546 901 | 1 498 271 138 | 1 723 582 569 | 1 494 994 789 |
-| › Titre 3. Dépenses de fonctionnement | 86 373 644 | 96 735 967 | 86 373 644 | 96 735 967 |
-| + | 594 254 652 | 357 387 658 | 559 290 311 | 352 330 114 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 2 011 200 | -61 667 | 0 | 1 949 533 |
-| › Titre 6. Dépenses d’intervention | 1 037 159 228 | 1 217 004 545 | 1 040 459 228 | 1 222 304 545 |
-| + | 1 169 281 050 | 1 139 445 147 | 1 164 292 257 | 1 139 215 142 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 1 500 000 | 0 | 1 500 000 |
+<!-- tableau id=p015-t250 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | Prévision LFI y.c. FdC et AdP | 197 624 173 | 250 292 751 | 200 924 173 | 255 592 751 |
+| + | Consommation | 829 949 532 | 496 449 744 | 787 985 199 | 493 173 394 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 442 239 | 1 442 239 | 1 442 239 | 1 442 239 |
+| + | Consommation | 451 518 | 212 905 | 451 518 | 212 905 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 196 181 934 | 248 850 512 | 199 481 934 | 254 150 512 |
+| + | Consommation | 829 498 014 | 496 236 838 | 787 533 681 | 492 960 489 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 86 373 644 | 96 735 967 | 86 373 644 | 96 735 967 |
+| + | Consommation | 594 034 203 | 356 939 883 | 559 069 862 | 351 882 340 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 2 011 200 | -61 667 | 0 | 1 949 533 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 109 808 290 | 152 114 545 | 113 108 290 | 157 414 545 |
+| + | Consommation | 233 452 611 | 137 858 622 | 228 463 819 | 137 628 616 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 1 500 000 | 0 | 1 500 000 |
+| 183 – Protection maladie | Prévision LFI y.c. FdC et AdP | 927 350 938 | 1 064 890 000 | 927 350 938 | 1 064 890 000 |
+| + | Consommation | 936 048 888 | 1 002 034 300 | 936 048 888 | 1 002 034 300 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 220 449 | 447 775 | 220 449 | 447 775 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 927 350 938 | 1 064 890 000 | 927 350 938 | 1 064 890 000 |
+| + | Consommation | 935 828 439 | 1 001 586 526 | 935 828 439 | 1 001 586 526 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 124 975 111 | 1 315 182 751 | 1 128 275 111 | 1 320 482 751 |
+| + | Consommation | 1 765 998 420 | 1 498 484 044 | 1 724 034 087 | 1 495 207 695 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 442 239 | 1 442 239 | 1 442 239 | 1 442 239 |
+| + | Consommation | 451 518 | 212 905 | 451 518 | 212 905 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 123 532 872 | 1 313 740 512 | 1 126 832 872 | 1 319 040 512 |
+| + | Consommation | 1 765 546 901 | 1 498 271 138 | 1 723 582 569 | 1 494 994 789 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 86 373 644 | 96 735 967 | 86 373 644 | 96 735 967 |
+| + | Consommation | 594 254 652 | 357 387 658 | 559 290 311 | 352 330 114 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 2 011 200 | -61 667 | 0 | 1 949 533 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 037 159 228 | 1 217 004 545 | 1 040 459 228 | 1 222 304 545 |
+| + | Consommation | 1 169 281 050 | 1 139 445 147 | 1 164 292 257 | 1 139 215 142 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 1 500 000 | 0 | 1 500 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -772,68 +772,68 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t263 pages=27 -->
+<!-- tableau id=p027-t263 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique |  | 24 198 397 |  | 43 159 545 |  | 67 357 942 | 67 357 942 |
-| + |  | 67 273 481 |  | 48 421 077 |  | 115 694 559 |  |
-| 12 – Santé des populations |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
-| + |  | 125 000 |  | 936 758 |  | 1 061 758 |  |
-| 14 – Prévention des maladies chroniques et qualité de vie des |  | 41 257 959 |  | 9 501 000 |  | 50 758 959 | 50 758 959 |
-| + |  | 39 477 351 |  | 11 163 612 |  | 50 640 963 |  |
-| malades |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
-| + |  | 24 031 594 |  | 3 175 465 |  | 27 207 059 |  |
-| l'alimentation |  |  |  |  |  |  |  |
-| 16 – Veille et sécurité sanitaire |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
-| + |  | 211 201 602 | -61 667 | 1 201 543 |  | 212 341 478 |  |
-| 17 – Politique des produits de santé et de la qualité des |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
-| + |  | 5 000 000 |  | 4 383 452 |  | 9 383 452 |  |
-| pratiques et des soins |  |  |  |  |  |  |  |
-| 18 – Projets régionaux de santé |  |  |  |  |  | 0 | 0 |
-| + |  |  |  | 14 650 000 |  | 14 650 000 |  |
-| 19 – Modernisation de l'offre de soins | 1 442 239 | 5 551 565 |  | 92 000 000 |  | 98 993 804 | 98 993 804 |
-| + | 212 905 | 9 830 855 |  | 53 926 714 | 1 500 000 | 65 470 474 |  |
-| Total des AE prévues en LFI | 1 442 239 | 96 735 967 | 0 | 152 114 545 | 0 | 250 292 751 | 250 292 751 |
-| Ouvertures / annulations +284 532 215 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+284 532 215 |  |
-| Ouvertures / annulations -924 579 +97 365 807 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+96 441 228 |  |
-| Total des AE ouvertes 517 660 630 748 534 (hors titre 2) |  |  |  |  |  | 631 266 194 |  |
-| Total des AE consommées | 212 905 | 356 939 883 | -61 667 | 137 858 622 | 1 500 000 | 496 449 744 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | Prévision LFI 2021 |  | 24 198 397 |  | 43 159 545 |  | 67 357 942 | 67 357 942 |
+| + | Consommation 2021 |  | 67 273 481 |  | 48 421 077 |  | 115 694 559 |  |
+| 12 – Santé des populations | Prévision LFI 2021 |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
+| + | Consommation 2021 |  | 125 000 |  | 936 758 |  | 1 061 758 |  |
+| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2021 |  | 41 257 959 |  | 9 501 000 |  | 50 758 959 | 50 758 959 |
+| + | Consommation 2021 |  | 39 477 351 |  | 11 163 612 |  | 50 640 963 |  |
+| + malades |  |  |  |  |  |  |  |  |
+| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
+| + | Consommation 2021 |  | 24 031 594 |  | 3 175 465 |  | 27 207 059 |  |
+| + l'alimentation |  |  |  |  |  |  |  |  |
+| 16 – Veille et sécurité sanitaire | Prévision LFI 2021 |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
+| + | Consommation 2021 |  | 211 201 602 | -61 667 | 1 201 543 |  | 212 341 478 |  |
+| 17 – Politique des produits de santé et de la qualité des | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| + | Consommation 2021 |  | 5 000 000 |  | 4 383 452 |  | 9 383 452 |  |
+| + pratiques et des soins |  |  |  |  |  |  |  |  |
+| 18 – Projets régionaux de santé | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  | 14 650 000 |  | 14 650 000 |  |
+| 19 – Modernisation de l'offre de soins | Prévision LFI 2021 | 1 442 239 | 5 551 565 |  | 92 000 000 |  | 98 993 804 | 98 993 804 |
+| + | Consommation 2021 | 212 905 | 9 830 855 |  | 53 926 714 | 1 500 000 | 65 470 474 |  |
+| Total des AE prévues en LFI |  | 1 442 239 | 96 735 967 | 0 | 152 114 545 | 0 | 250 292 751 | 250 292 751 |
+| Ouvertures / annulations +284 532 215 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+284 532 215 |  |
+| Ouvertures / annulations -924 579 +97 365 807 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+96 441 228 |  |
+| Total des AE ouvertes 517 660 630 748 534 (hors titre 2) |  |  |  |  |  |  | 631 266 194 |  |
+| Total des AE consommées |  | 212 905 | 356 939 883 | -61 667 | 137 858 622 | 1 500 000 | 496 449 744 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t642 pages=27-28 -->
+<!-- tableau id=p027-t642 pages=27-28 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique |  | 24 198 397 |  | 45 159 545 |  | 69 357 942 | 69 357 942 |
-| + |  | 54 582 132 |  | 50 293 917 |  | 104 876 050 |  |
-| 12 – Santé des populations |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
-| + |  | 125 000 |  | 936 758 |  | 1 061 758 |  |
-| 14 – Prévention des maladies chroniques et qualité de vie des |  | 41 257 959 |  | 11 501 000 |  | 52 758 959 | 52 758 959 |
-| + |  | 39 548 061 |  | 13 047 581 |  | 52 595 642 |  |
-| malades |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
-| + |  | 23 957 988 |  | 2 479 587 |  | 26 437 575 |  |
-| l'alimentation |  |  |  |  |  |  |  |
-| 16 – Veille et sécurité sanitaire |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
-| + |  | 226 524 230 | 1 949 533 | 1 201 543 |  | 229 675 306 |  |
-| 17 – Politique des produits de santé et de la qualité des |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
-| + |  |  |  | 4 393 452 |  | 4 393 452 |  |
-| pratiques et des soins |  |  |  |  |  |  |  |
-| 18 – Projets régionaux de santé |  |  |  |  |  | 0 | 0 |
-| + |  |  |  | 10 000 000 |  | 10 000 000 |  |
-| 19 – Modernisation de l'offre de soins | 1 442 239 | 5 551 565 |  | 93 300 000 |  | 100 293 804 | 100 293 804 |
-| + | 212 905 | 7 144 929 |  | 55 275 778 | 1 500 000 | 64 133 612 |  |
-| Total des CP prévus en LFI | 1 442 239 | 96 735 967 | 0 | 157 414 545 | 0 | 255 592 751 | 255 592 751 |
-| Ouvertures / annulations +284 532 215 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+284 532 215 |  |
-| Ouvertures / annulations -924 579 +131 787 633 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+130 863 054 |  |
-| Total des CP ouverts 517 660 670 470 360 (hors titre 2) |  |  |  |  |  | 670 988 020 |  |
-| Total des CP consommés | 212 905 | 351 882 340 | 1 949 533 | 137 628 616 | 1 500 000 | 493 173 394 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | Prévision LFI 2021 |  | 24 198 397 |  | 45 159 545 |  | 69 357 942 | 69 357 942 |
+| + | Consommation 2021 |  | 54 582 132 |  | 50 293 917 |  | 104 876 050 |  |
+| 12 – Santé des populations | Prévision LFI 2021 |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
+| + | Consommation 2021 |  | 125 000 |  | 936 758 |  | 1 061 758 |  |
+| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2021 |  | 41 257 959 |  | 11 501 000 |  | 52 758 959 | 52 758 959 |
+| + | Consommation 2021 |  | 39 548 061 |  | 13 047 581 |  | 52 595 642 |  |
+| + malades |  |  |  |  |  |  |  |  |
+| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
+| + | Consommation 2021 |  | 23 957 988 |  | 2 479 587 |  | 26 437 575 |  |
+| + l'alimentation |  |  |  |  |  |  |  |  |
+| 16 – Veille et sécurité sanitaire | Prévision LFI 2021 |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
+| + | Consommation 2021 |  | 226 524 230 | 1 949 533 | 1 201 543 |  | 229 675 306 |  |
+| 17 – Politique des produits de santé et de la qualité des | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| + | Consommation 2021 |  |  |  | 4 393 452 |  | 4 393 452 |  |
+| + pratiques et des soins |  |  |  |  |  |  |  |  |
+| 18 – Projets régionaux de santé | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  | 10 000 000 |  | 10 000 000 |  |
+| 19 – Modernisation de l'offre de soins | Prévision LFI 2021 | 1 442 239 | 5 551 565 |  | 93 300 000 |  | 100 293 804 | 100 293 804 |
+| + | Consommation 2021 | 212 905 | 7 144 929 |  | 55 275 778 | 1 500 000 | 64 133 612 |  |
+| Total des CP prévus en LFI |  | 1 442 239 | 96 735 967 | 0 | 157 414 545 | 0 | 255 592 751 | 255 592 751 |
+| Ouvertures / annulations +284 532 215 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+284 532 215 |  |
+| Ouvertures / annulations -924 579 +131 787 633 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+130 863 054 |  |
+| Total des CP ouverts 517 660 670 470 360 (hors titre 2) |  |  |  |  |  |  | 670 988 020 |  |
+| Total des CP consommés |  | 212 905 | 351 882 340 | 1 949 533 | 137 628 616 | 1 500 000 | 493 173 394 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -1057,32 +1057,32 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p034-t258 pages=34 -->
+<!-- tableau id=p034-t258 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique |  | 67 357 942 | 67 357 942 |  | 69 357 942 | 69 357 942 |
-| + |  | 115 694 559 | 115 694 559 |  | 104 876 050 | 104 876 050 |
-| 12 – Santé des populations |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
-| + |  | 1 061 758 | 1 061 758 |  | 1 061 758 | 1 061 758 |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades |  | 50 758 959 | 50 758 959 |  | 52 758 959 | 52 758 959 |
-| + |  | 50 640 963 | 50 640 963 |  | 52 595 642 | 52 595 642 |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation |  | 26 163 046 | 26 163 046 |  | 26 163 046 | 26 163 046 |
-| + |  | 27 207 059 | 27 207 059 |  | 26 437 575 | 26 437 575 |
-| 16 – Veille et sécurité sanitaire |  | 1 610 000 | 1 610 000 |  | 1 610 000 | 1 610 000 |
-| + |  | 212 341 478 | 212 341 478 |  | 229 675 306 | 229 675 306 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins |  | 4 179 000 | 4 179 000 |  | 4 179 000 | 4 179 000 |
-| + |  | 9 383 452 | 9 383 452 |  | 4 393 452 | 4 393 452 |
-| 18 – Projets régionaux de santé |  |  | 0 |  |  | 0 |
-| + |  | 14 650 000 | 14 650 000 |  | 10 000 000 | 10 000 000 |
-| 19 – Modernisation de l'offre de soins | 1 442 239 | 97 551 565 | 98 993 804 | 1 442 239 | 98 851 565 | 100 293 804 |
-| + | 212 905 | 65 257 569 | 65 470 474 | 212 905 | 63 920 707 | 64 133 612 |
-| Total des crédits prévus en LFI * | 1 442 239 | 248 850 512 | 250 292 751 | 1 442 239 | 254 150 512 | 255 592 751 |
-| Ouvertures / annulations y.c. FdC et AdP | -924 579 | \+381 898 022 | \+380 973 443 | -924 579 | \+416 319 848 | \+415 395 269 |
-| Total des crédits ouverts | 517 660 | 630 748 534 | 631 266 194 | 517 660 | 670 470 360 | 670 988 020 |
-| Total des crédits consommés | 212 905 | 496 236 838 | 496 449 744 | 212 905 | 492 960 489 | 493 173 394 |
-| Crédits ouverts - crédits consommés | \+304 755 | \+134 511 696 | \+134 816 450 | \+304 755 | \+177 509 871 | \+177 814 625 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | Prévision LFI |  | 67 357 942 | 67 357 942 |  | 69 357 942 | 69 357 942 |
+| + | Consommation |  | 115 694 559 | 115 694 559 |  | 104 876 050 | 104 876 050 |
+| 12 – Santé des populations | Prévision LFI |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
+| + | Consommation |  | 1 061 758 | 1 061 758 |  | 1 061 758 | 1 061 758 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI |  | 50 758 959 | 50 758 959 |  | 52 758 959 | 52 758 959 |
+| + | Consommation |  | 50 640 963 | 50 640 963 |  | 52 595 642 | 52 595 642 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI |  | 26 163 046 | 26 163 046 |  | 26 163 046 | 26 163 046 |
+| + | Consommation |  | 27 207 059 | 27 207 059 |  | 26 437 575 | 26 437 575 |
+| 16 – Veille et sécurité sanitaire | Prévision LFI |  | 1 610 000 | 1 610 000 |  | 1 610 000 | 1 610 000 |
+| + | Consommation |  | 212 341 478 | 212 341 478 |  | 229 675 306 | 229 675 306 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI |  | 4 179 000 | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| + | Consommation |  | 9 383 452 | 9 383 452 |  | 4 393 452 | 4 393 452 |
+| 18 – Projets régionaux de santé | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 14 650 000 | 14 650 000 |  | 10 000 000 | 10 000 000 |
+| 19 – Modernisation de l'offre de soins | Prévision LFI | 1 442 239 | 97 551 565 | 98 993 804 | 1 442 239 | 98 851 565 | 100 293 804 |
+| + | Consommation | 212 905 | 65 257 569 | 65 470 474 | 212 905 | 63 920 707 | 64 133 612 |
+| Total des crédits prévus en LFI * |  | 1 442 239 | 248 850 512 | 250 292 751 | 1 442 239 | 254 150 512 | 255 592 751 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -924 579 | \+381 898 022 | \+380 973 443 | -924 579 | \+416 319 848 | \+415 395 269 |
+| Total des crédits ouverts |  | 517 660 | 630 748 534 | 631 266 194 | 517 660 | 670 470 360 | 670 988 020 |
+| Total des crédits consommés |  | 212 905 | 496 236 838 | 496 449 744 | 212 905 | 492 960 489 | 493 173 394 |
+| Crédits ouverts - crédits consommés |  | \+304 755 | \+134 511 696 | \+134 816 450 | \+304 755 | \+177 509 871 | \+177 814 625 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2085,17 +2085,17 @@ Les crédits versés aux opérateurs sont destinés notamment à des projets de 
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p060-t189 pages=60 -->
+<!-- tableau id=p060-t189 pages=60 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INCa - Institut National du Cancer | 0 | 134 | 10 | 0 | 0 | 0 |
-| + | 0 | 131 | 20 | 0 | 0 | 0 |
-| + | 0 | 129 | 11 | 0 | 0 | 0 |
-| Total | 0 | 134 | 10 | 0 | 0 | 0 |
-| + | 0 | 131 | 20 | 0 | 0 | 0 |
-| + | 0 | 129 | 11 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INCa - Institut National du Cancer | Réalisation 2020 | 0 | 134 | 10 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 131 | 20 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 129 | 11 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 0 | 134 | 10 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 131 | 20 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 129 | 11 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -2279,35 +2279,35 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p064-t394 pages=64 unite="(en milliers d'euros)" -->
+<!-- tableau id=p064-t394 pages=64 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Observation et évaluation en santé publique | 1 328 | 290 | 208 | 557 | 6 088 | 0 | 0 | 2 175 | 7 624 |
-| + | 1 310 | 417 | 311 | 163 | 5 756 | 0 | 0 | 1 890 | 7 378 |
-| 02- Prévention/Dépistage | 1 914 | 1 817 | 2 027 | 3 970 | 3 209 | 0 | 100 | 7 701 | 7 250 |
-| + | 1 751 | 923 | 583 | 3 582 | 3 431 | 0 | 101 | 6 255 | 5 865 |
-| 03- Organisation et qualité des soins 04-Innovations | 1 778 | 3 311 | 3 226 | 1 415 | 1 035 | 0 | 0 | 6 503 | 6 038 |
-| + | 1 502 | 1 731 | 828 | 915 | 759 | 0 | 0 | 4 149 | 3 089 |
-| thérapeutiques |  |  |  |  |  |  |  |  |  |
-| 04-Innovations thérapeutiques | 1 066 | 314 | 89 | 3 000 | 4 625 | 0 | 0 | 4 379 | 5 779 |
-| + | 1 024 | 250 | 254 | 2 983 | 4 252 | 0 | 0 | 4 257 | 5 529 |
-| 05- Recherche translationnelle et clinique | 1 031 | 179 | 179 | 15 080 | 10 377 | 45 | 45 | 16 334 | 11 631 |
-| + | 911 | 284 | 281 | 17 120 | 11 138 | 53 | 53 | 18 368 | 12 382 |
-| 06- Recherche en sciences humaines et sociale, | 516 | 589 | 475 | 16 055 | 8 833 | 0 | 0 | 17 160 | 9 823 |
-| + | 515 | 239 | 203 | 13 653 | 8 371 | 0 | 0 | 14 407 | 9 089 |
-| épidemiologie et santé publique |  |  |  |  |  |  |  |  |  |
-| 07- Recherche fondamentale et intégrée | 462 | 621 | 648 | 62 820 | 38 401 | 0 | 0 | 63 902 | 39 511 |
-| + | 319 | 724 | 593 | 63 368 | 38 822 | 0 | 0 | 64 411 | 39 734 |
-| 08- Information des publics | 1 540 | 11 542 | 11 808 | 40 | 40 | 150 | 294 | 13 272 | 13 682 |
-| + | 1 532 | 13 169 | 12 129 | 25 | 25 | 0 | 151 | 14 725 | 13 836 |
-| 09- Autres fonctions d'appui aux métiers | 1 031 | 435 | 615 | 30 | 41 | 0 | 0 | 1 496 | 1 687 |
-| + | 1 122 | 753 | 843 | 0 | 0 | 0 | 0 | 1 875 | 1 965 |
-| 10- Fonctions de pilotage et de support | 3 235 | 3 987 | 5 989 | 50 | 50 | 205 | 205 | 7 477 | 9 479 |
-| + | 3 507 | 4 497 | 6 003 | 50 | 49 | 120 | 94 | 8 173 | 9 653 |
-| Total | 13 900 | 23 084 | 25 263 | 103 016 | 72 698 | 400 | 644 | 140 400 | 112 505 |
-| + | 13 492 | 22 987 | 22 027 | 101 859 | 72 603 | 173 | 398 | 138 510 | 108 520 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01- Observation et évaluation en santé publique | Budget initial | 1 328 | 290 | 208 | 557 | 6 088 | 0 | 0 | 2 175 | 7 624 |
+| + | Compte financier * | 1 310 | 417 | 311 | 163 | 5 756 | 0 | 0 | 1 890 | 7 378 |
+| 02- Prévention/Dépistage | Budget initial | 1 914 | 1 817 | 2 027 | 3 970 | 3 209 | 0 | 100 | 7 701 | 7 250 |
+| + | Compte financier * | 1 751 | 923 | 583 | 3 582 | 3 431 | 0 | 101 | 6 255 | 5 865 |
+| 03- Organisation et qualité des soins 04-Innovations | Budget initial | 1 778 | 3 311 | 3 226 | 1 415 | 1 035 | 0 | 0 | 6 503 | 6 038 |
+| + | Compte financier * | 1 502 | 1 731 | 828 | 915 | 759 | 0 | 0 | 4 149 | 3 089 |
+| + thérapeutiques |  |  |  |  |  |  |  |  |  |  |
+| 04-Innovations thérapeutiques | Budget initial | 1 066 | 314 | 89 | 3 000 | 4 625 | 0 | 0 | 4 379 | 5 779 |
+| + | Compte financier * | 1 024 | 250 | 254 | 2 983 | 4 252 | 0 | 0 | 4 257 | 5 529 |
+| 05- Recherche translationnelle et clinique | Budget initial | 1 031 | 179 | 179 | 15 080 | 10 377 | 45 | 45 | 16 334 | 11 631 |
+| + | Compte financier * | 911 | 284 | 281 | 17 120 | 11 138 | 53 | 53 | 18 368 | 12 382 |
+| 06- Recherche en sciences humaines et sociale, | Budget initial | 516 | 589 | 475 | 16 055 | 8 833 | 0 | 0 | 17 160 | 9 823 |
+| + | Compte financier * | 515 | 239 | 203 | 13 653 | 8 371 | 0 | 0 | 14 407 | 9 089 |
+| + épidemiologie et santé publique |  |  |  |  |  |  |  |  |  |  |
+| 07- Recherche fondamentale et intégrée | Budget initial | 462 | 621 | 648 | 62 820 | 38 401 | 0 | 0 | 63 902 | 39 511 |
+| + | Compte financier * | 319 | 724 | 593 | 63 368 | 38 822 | 0 | 0 | 64 411 | 39 734 |
+| 08- Information des publics | Budget initial | 1 540 | 11 542 | 11 808 | 40 | 40 | 150 | 294 | 13 272 | 13 682 |
+| + | Compte financier * | 1 532 | 13 169 | 12 129 | 25 | 25 | 0 | 151 | 14 725 | 13 836 |
+| 09- Autres fonctions d'appui aux métiers | Budget initial | 1 031 | 435 | 615 | 30 | 41 | 0 | 0 | 1 496 | 1 687 |
+| + | Compte financier * | 1 122 | 753 | 843 | 0 | 0 | 0 | 0 | 1 875 | 1 965 |
+| 10- Fonctions de pilotage et de support | Budget initial | 3 235 | 3 987 | 5 989 | 50 | 50 | 205 | 205 | 7 477 | 9 479 |
+| + | Compte financier * | 3 507 | 4 497 | 6 003 | 50 | 49 | 120 | 94 | 8 173 | 9 653 |
+| Total | Budget initial | 13 900 | 23 084 | 25 263 | 103 016 | 72 698 | 400 | 644 | 140 400 | 112 505 |
+| + | Compte financier * | 13 492 | 22 987 | 22 027 | 101 859 | 72 603 | 173 | 398 | 138 510 | 108 520 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -2630,38 +2630,38 @@ Pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la tran
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p075-t263 pages=75 -->
+<!-- tableau id=p075-t263 pages=75 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'État |  | 1 056 890 000 | 1 056 890 000 | 1 056 890 000 |
-| + | 447 775 | 993 906 526 | 994 354 300 |  |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 8 000 000 | 8 000 000 | 8 000 000 |
-| + |  | 7 680 000 | 7 680 000 |  |
-| Total des AE prévues en LFI | 0 | 1 064 890 000 | 1 064 890 000 | 1 064 890 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -62 698 888 (hors titre 2) |  |  | -62 698 888 |  |
-| Total des AE ouvertes 1 002 191 112 (hors titre 2) |  |  | 1 002 191 112 |  |
-| Total des AE consommées | 447 775 | 1 001 586 526 | 1 002 034 300 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'État | Prévision LFI 2021 |  | 1 056 890 000 | 1 056 890 000 | 1 056 890 000 |
+| + | Consommation 2021 | 447 775 | 993 906 526 | 994 354 300 |  |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2021 |  | 8 000 000 | 8 000 000 | 8 000 000 |
+| + | Consommation 2021 |  | 7 680 000 | 7 680 000 |  |
+| Total des AE prévues en LFI |  | 0 | 1 064 890 000 | 1 064 890 000 | 1 064 890 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -62 698 888 (hors titre 2) |  |  |  | -62 698 888 |  |
+| Total des AE ouvertes 1 002 191 112 (hors titre 2) |  |  |  | 1 002 191 112 |  |
+| Total des AE consommées |  | 447 775 | 1 001 586 526 | 1 002 034 300 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p075-t472 pages=75 -->
+<!-- tableau id=p075-t472 pages=75 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'État |  | 1 056 890 000 | 1 056 890 000 | 1 056 890 000 |
-| + | 447 775 | 993 906 526 | 994 354 300 |  |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 8 000 000 | 8 000 000 | 8 000 000 |
-| + |  | 7 680 000 | 7 680 000 |  |
-| Total des CP prévus en LFI | 0 | 1 064 890 000 | 1 064 890 000 | 1 064 890 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -62 698 888 (hors titre 2) |  |  | -62 698 888 |  |
-| Total des CP ouverts 1 002 191 112 (hors titre 2) |  |  | 1 002 191 112 |  |
-| Total des CP consommés | 447 775 | 1 001 586 526 | 1 002 034 300 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'État | Prévision LFI 2021 |  | 1 056 890 000 | 1 056 890 000 | 1 056 890 000 |
+| + | Consommation 2021 | 447 775 | 993 906 526 | 994 354 300 |  |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2021 |  | 8 000 000 | 8 000 000 | 8 000 000 |
+| + | Consommation 2021 |  | 7 680 000 | 7 680 000 |  |
+| Total des CP prévus en LFI |  | 0 | 1 064 890 000 | 1 064 890 000 | 1 064 890 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -62 698 888 (hors titre 2) |  |  |  | -62 698 888 |  |
+| Total des CP ouverts 1 002 191 112 (hors titre 2) |  |  |  | 1 002 191 112 |  |
+| Total des CP consommés |  | 447 775 | 1 001 586 526 | 1 002 034 300 |  |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -2671,32 +2671,32 @@ Pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la tran
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p076-t189 pages=76 -->
+<!-- tableau id=p076-t189 pages=76 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'État |  | 919 350 938 | 919 350 938 | 919 350 938 |
-| + | 218 826 | 928 148 439 |  | 928 367 265 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 8 000 000 | 8 000 000 | 8 000 000 |
-| + | 1 623 | 7 680 000 |  | 7 681 623 |
-| Total des AE prévues en LFI 0 927 350 938 |  |  | 927 350 938 | 927 350 938 |
-| Total des AE consommées 220 449 935 828 439 |  |  |  | 936 048 888 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'État | Prévision LFI 2020 |  | 919 350 938 | 919 350 938 | 919 350 938 |
+| + | Consommation 2020 | 218 826 | 928 148 439 |  | 928 367 265 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2020 |  | 8 000 000 | 8 000 000 | 8 000 000 |
+| + | Consommation 2020 | 1 623 | 7 680 000 |  | 7 681 623 |
+| Total des AE prévues en LFI 0 927 350 938 |  |  |  | 927 350 938 | 927 350 938 |
+| Total des AE consommées 220 449 935 828 439 |  |  |  |  | 936 048 888 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p076-t358 pages=76 -->
+<!-- tableau id=p076-t358 pages=76 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'État |  | 919 350 938 | 919 350 938 | 919 350 938 |
-| + | 218 826 | 928 148 439 |  | 928 367 265 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 8 000 000 | 8 000 000 | 8 000 000 |
-| + | 1 623 | 7 680 000 |  | 7 681 623 |
-| Total des CP prévus en LFI 0 927 350 938 |  |  | 927 350 938 | 927 350 938 |
-| Total des CP consommés 220 449 935 828 439 |  |  |  | 936 048 888 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'État | Prévision LFI 2020 |  | 919 350 938 | 919 350 938 | 919 350 938 |
+| + | Consommation 2020 | 218 826 | 928 148 439 |  | 928 367 265 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2020 |  | 8 000 000 | 8 000 000 | 8 000 000 |
+| + | Consommation 2020 | 1 623 | 7 680 000 |  | 7 681 623 |
+| Total des CP prévus en LFI 0 927 350 938 |  |  |  | 927 350 938 | 927 350 938 |
+| Total des CP consommés 220 449 935 828 439 |  |  |  |  | 936 048 888 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2797,20 +2797,20 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p079-t258 pages=79 -->
+<!-- tableau id=p079-t258 pages=79 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'État |  | 1 056 890 000 | 1 056 890 000 |  | 1 056 890 000 | 1 056 890 000 |
-| + |  | 994 354 300 | 994 354 300 |  | 994 354 300 | 994 354 300 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
-| + |  | 7 680 000 | 7 680 000 |  | 7 680 000 | 7 680 000 |
-| Total des crédits prévus en LFI * | 0 | 1 064 890 000 | 1 064 890 000 | 0 | 1 064 890 000 | 1 064 890 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -62 698 888 | -62 698 888 |  | -62 698 888 | -62 698 888 |
-| Total des crédits ouverts | 0 | 1 002 191 112 | 1 002 191 112 | 0 | 1 002 191 112 | 1 002 191 112 |
-| Total des crédits consommés | 0 | 1 002 034 300 | 1 002 034 300 | 0 | 1 002 034 300 | 1 002 034 300 |
-| Crédits ouverts - crédits consommés |  | \+156 812 | \+156 812 |  | \+156 812 | \+156 812 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'État | Prévision LFI |  | 1 056 890 000 | 1 056 890 000 |  | 1 056 890 000 | 1 056 890 000 |
+| + | Consommation |  | 994 354 300 | 994 354 300 |  | 994 354 300 | 994 354 300 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
+| + | Consommation |  | 7 680 000 | 7 680 000 |  | 7 680 000 | 7 680 000 |
+| Total des crédits prévus en LFI * |  | 0 | 1 064 890 000 | 1 064 890 000 | 0 | 1 064 890 000 | 1 064 890 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -62 698 888 | -62 698 888 |  | -62 698 888 | -62 698 888 |
+| Total des crédits ouverts |  | 0 | 1 002 191 112 | 1 002 191 112 | 0 | 1 002 191 112 | 1 002 191 112 |
+| Total des crédits consommés |  | 0 | 1 002 034 300 | 1 002 034 300 | 0 | 1 002 034 300 | 1 002 034 300 |
+| Crédits ouverts - crédits consommés |  |  | \+156 812 | \+156 812 |  | \+156 812 | \+156 812 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -153,26 +153,26 @@ Nature des crédits inscrits Les programmes inscrits à ce compte sont dotés de
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructure | 356 700 000 | 360 000 000 | 420 000 000 | -63 300 000 |
-| + | 364 898 693 | 263 368 715 | 229 284 918 | \+135 613 775 |
-| Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructure |  | 360 000 000 | 420 000 000 |  |
-| + |  | 263 368 715 | 229 284 918 |  |
-| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 181 298 516 | 703 694 000 | 703 694 000 | -522 395 484 |
-| + | 52 966 373 |  |  | \+52 966 373 |
-| Prêts à des États étrangers pour consolidation de dettes envers la France |  | 703 694 000 | 703 694 000 |  |
-| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 162 481 733 | 447 000 000 | 370 000 000 | -207 518 267 |
-| + | 162 481 733 | 446 993 447 | 327 000 000 | -164 518 267 |
-| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 447 000 000 | 370 000 000 |  |
-| + |  | 446 993 447 | 327 000 000 |  |
-| Section : Prêts aux États membres de la zone euro | 0 | 0 | 0 | 0 |
-| + |  | -5 411 446 151 | 0 | 0 |
-| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 | 0 |  |
-| + |  | -5 411 446 151 | 0 |  |
-| Total | 700 480 249 | 1 510 694 000 | 1 493 694 000 | -793 213 751 |
-| + | 580 346 799 | -4 701 083 989 | 556 284 918 | \+24 061 881 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructure | Prévision LFI | 356 700 000 | 360 000 000 | 420 000 000 | -63 300 000 |
+| + | Exécution | 364 898 693 | 263 368 715 | 229 284 918 | \+135 613 775 |
+| Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructure | Prévision LFI |  | 360 000 000 | 420 000 000 |  |
+| + | Exécution |  | 263 368 715 | 229 284 918 |  |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI | 181 298 516 | 703 694 000 | 703 694 000 | -522 395 484 |
+| + | Exécution | 52 966 373 |  |  | \+52 966 373 |
+| Prêts à des États étrangers pour consolidation de dettes envers la France |  |  | 703 694 000 | 703 694 000 |  |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI | 162 481 733 | 447 000 000 | 370 000 000 | -207 518 267 |
+| + | Exécution | 162 481 733 | 446 993 447 | 327 000 000 | -164 518 267 |
+| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI |  | 447 000 000 | 370 000 000 |  |
+| + | Exécution |  | 446 993 447 | 327 000 000 |  |
+| Section : Prêts aux États membres de la zone euro | Prévision LFI | 0 | 0 | 0 | 0 |
+| + | Exécution |  | -5 411 446 151 | 0 | 0 |
+| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | -5 411 446 151 | 0 |  |
+| Total | Prévision LFI | 700 480 249 | 1 510 694 000 | 1 493 694 000 | -793 213 751 |
+| + | Exécution | 580 346 799 | -4 701 083 989 | 556 284 918 | \+24 061 881 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

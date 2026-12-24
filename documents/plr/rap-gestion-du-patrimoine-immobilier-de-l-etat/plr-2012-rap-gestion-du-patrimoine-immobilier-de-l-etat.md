@@ -162,17 +162,15 @@ Les services déconcentrés de la DGFiP (service France Domaine) ont en charge l
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t242 pages=10 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Contribution au désendettement de l’État |  | 65 000 000 | 65 000 000 |  |
-| + |  | 61 395 975 | 61 395 975 |  |
-| › Contribution aux dépenses immobilières |  | 348 000 000 | 448 000 000 |  |
-| + |  | 336 233 743 | 400 009 055 |  |
-| Total | 500 000 000 547 126 107 | 413 000 000 | 513 000 000 461 405 030 | -13 000 000 +85 721 077 |
-| + |  | 397 629 718 |  |  |
+<!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au désendettement de l’État | Prévision LFI |  | 65 000 000 | 65 000 000 |  |
+| + | Exécution |  | 61 395 975 | 61 395 975 |  |
+| › Contribution aux dépenses immobilières | Prévision LFI |  | 348 000 000 | 448 000 000 |  |
+| + | Exécution |  | 336 233 743 | 400 009 055 |  |
+| Total | Prévision LFI | 500 000 000 547 126 107 | 413 000 000 | 513 000 000 461 405 030 | -13 000 000 +85 721 077 |
+| + | Exécution |  | 397 629 718 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

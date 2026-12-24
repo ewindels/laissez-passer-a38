@@ -163,33 +163,33 @@ La quatrième section comporte une unique action : « Avances remboursables et p
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t239 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État |  | 50 000 | 50 000 | -50 000 |
-| + | 19 113 | 50 000 | 50 000 | -30 887 |
-| 861 - Prêts et avances pour le logement des agents de l'État |  | 50 000 | 50 000 |  |
-| + |  | 50 000 | 50 000 |  |
-| Section : Prêts pour le développement économique et social | 480 582 967 | 75 000 000 | 106 000 000 | \+374 582 967 |
-| + | 504 993 560 | 143 670 000 | 122 670 000 | \+382 323 560 |
-| 862 - Prêts pour le développement économique et social |  | 75 000 000 | 75 000 000 |  |
-| + |  | 143 670 000 | 91 670 000 |  |
-| 876 - Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 0 | 31 000 000 |  |
-| + |  | 0 | 31 000 000 |  |
-| 878 - Soutien à la filière nickel en Nouvelle Calédonie |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 200 000 000 | 388 400 000 | -388 400 000 |
-| + |  | 0 | 352 159 146 | -352 159 146 |
-| 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 200 000 000 | 388 400 000 |  |
-| + |  | 0 | 352 159 146 |  |
-| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 |  | 0 | 0 |  |
-| + | 19 748 052 | 22 088 000 | 22 088 000 | -2 339 948 |
-| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en |  | 0 | 0 |  |
-| + |  | 22 088 000 | 22 088 000 |  |
-| › Ukraine |  |  |  |  |
-| Total et solde | 480 582 967 | 275 050 000 | 494 450 000 | -13 867 033 |
-| + | 524 760 724 | 165 808 000 | 496 967 146 | \+27 793 578 |
-| Solde cumulé du compte depuis sa création |  |  |  | -3 964 203 300 |
+<!-- tableau id=p009-t239 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 50 000 | 50 000 | -50 000 |
+| + | Exécution | 19 113 | 50 000 | 50 000 | -30 887 |
+| 861 - Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 50 000 | 50 000 |  |
+| + | Exécution |  | 50 000 | 50 000 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 480 582 967 | 75 000 000 | 106 000 000 | \+374 582 967 |
+| + | Exécution | 504 993 560 | 143 670 000 | 122 670 000 | \+382 323 560 |
+| 862 - Prêts pour le développement économique et social | Prévision LFI |  | 75 000 000 | 75 000 000 |  |
+| + | Exécution |  | 143 670 000 | 91 670 000 |  |
+| 876 - Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI |  | 0 | 31 000 000 |  |
+| + | Exécution |  | 0 | 31 000 000 |  |
+| 878 - Soutien à la filière nickel en Nouvelle Calédonie | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 200 000 000 | 388 400 000 | -388 400 000 |
+| + | Exécution |  | 0 | 352 159 146 | -352 159 146 |
+| 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 200 000 000 | 388 400 000 |  |
+| + | Exécution |  | 0 | 352 159 146 |  |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution | 19 748 052 | 22 088 000 | 22 088 000 | -2 339 948 |
+| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 22 088 000 | 22 088 000 |  |
+| + Ukraine |  |  |  |  |  |
+| Total et solde | Prévision LFI | 480 582 967 | 275 050 000 | 494 450 000 | -13 867 033 |
+| + | Exécution | 524 760 724 | 165 808 000 | 496 967 146 | \+27 793 578 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -3 964 203 300 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -296,35 +296,35 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 0 | 50 000 | 0 | 50 000 |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 0 | 50 000 | 0 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 453 886 500 | 143 670 000 | 607 786 500 | 91 670 000 |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 446 992 000 | 143 050 000 | 600 892 000 | 91 050 000 |
-| 02 – Prêts participatifs pour le développement économique et social | 0 | 0 | 0 | 0 |
-| + | 6 894 500 | 620 000 | 6 894 500 | 620 000 |
-| 878 – Soutien à la filière nickel en Nouvelle Calédonie | 220 000 000 | 0 | 220 000 000 | 0 |
-| + | 220 000 000 | 0 | 220 000 000 | 0 |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 220 000 000 | 0 | 220 000 000 | 0 |
-| + | 220 000 000 | 0 | 220 000 000 | 0 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 0 | 32 000 000 | 31 000 000 |
-| + | 0 | 0 | 32 000 000 | 31 000 000 |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 0 | 32 000 000 | 31 000 000 |
-| + | 0 | 0 | 32 000 000 | 31 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
-| + | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
-| + | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
-| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 0 | 0 | 0 | 0 |
-| + | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
-| 01 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 | 0 | 0 | 0 | 0 |
-| + | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
+<!-- tableau id=p012-t239 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 0 | 50 000 | 0 | 50 000 |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 0 | 50 000 | 0 | 50 000 |
+| 862 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation | 453 886 500 | 143 670 000 | 607 786 500 | 91 670 000 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation | 446 992 000 | 143 050 000 | 600 892 000 | 91 050 000 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 6 894 500 | 620 000 | 6 894 500 | 620 000 |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | Prévision LFI y.c. FdC et AdP | 220 000 000 | 0 | 220 000 000 | 0 |
+| + | Consommation | 220 000 000 | 0 | 220 000 000 | 0 |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI y.c. FdC et AdP | 220 000 000 | 0 | 220 000 000 | 0 |
+| + | Consommation | 220 000 000 | 0 | 220 000 000 | 0 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 0 | 32 000 000 | 31 000 000 |
+| + | Consommation | 0 | 0 | 32 000 000 | 31 000 000 |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 0 | 32 000 000 | 31 000 000 |
+| + | Consommation | 0 | 0 | 32 000 000 | 31 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
+| + | Consommation | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
+| + | Consommation | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
+| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
+| 01 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -332,37 +332,37 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 0 | 50 000 | 0 | 50 000 |
-| › Titre 7. Dépenses d’opérations financières | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 0 | 50 000 | 0 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 453 886 500 | 143 670 000 | 607 786 500 | 91 670 000 |
-| › Titre 7. Dépenses d’opérations financières | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 453 886 500 | 143 670 000 | 607 786 500 | 91 670 000 |
-| 878 – Soutien à la filière nickel en Nouvelle Calédonie | 220 000 000 | 0 | 220 000 000 | 0 |
-| + | 220 000 000 | 0 | 220 000 000 | 0 |
-| › Titre 7. Dépenses d’opérations financières | 220 000 000 | 0 | 220 000 000 | 0 |
-| + | 220 000 000 | 0 | 220 000 000 | 0 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 0 | 32 000 000 | 31 000 000 |
-| + | 0 | 0 | 32 000 000 | 31 000 000 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 32 000 000 | 31 000 000 |
-| + | 0 | 0 | 32 000 000 | 31 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
-| + | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
-| + | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
-| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 0 | 0 | 0 | 0 |
-| + | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
-| Total | 295 050 000 | 275 050 000 | 710 050 000 | 494 450 000 |
-| + | 862 027 202 | 165 808 000 | 1 196 371 191 | 496 967 146 |
-| Titre 7. Dépenses d’opérations financières | 295 050 000 | 275 050 000 | 710 050 000 | 494 450 000 |
-| + | 862 027 202 | 165 808 000 | 1 196 371 191 | 496 967 146 |
+<!-- tableau id=p013-t239 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 0 | 50 000 | 0 | 50 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 0 | 50 000 | 0 | 50 000 |
+| 862 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation | 453 886 500 | 143 670 000 | 607 786 500 | 91 670 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 75 000 000 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation | 453 886 500 | 143 670 000 | 607 786 500 | 91 670 000 |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | Prévision LFI y.c. FdC et AdP | 220 000 000 | 0 | 220 000 000 | 0 |
+| + | Consommation | 220 000 000 | 0 | 220 000 000 | 0 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 220 000 000 | 0 | 220 000 000 | 0 |
+| + | Consommation | 220 000 000 | 0 | 220 000 000 | 0 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 0 | 32 000 000 | 31 000 000 |
+| + | Consommation | 0 | 0 | 32 000 000 | 31 000 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 32 000 000 | 31 000 000 |
+| + | Consommation | 0 | 0 | 32 000 000 | 31 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
+| + | Consommation | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 383 000 000 | 388 400 000 |
+| + | Consommation | 100 000 000 | 0 | 248 443 989 | 352 159 146 |
+| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 88 140 702 | 22 088 000 | 88 140 702 | 22 088 000 |
+| Total | Prévision LFI y.c. FdC et AdP | 295 050 000 | 275 050 000 | 710 050 000 | 494 450 000 |
+| + | Consommation | 862 027 202 | 165 808 000 | 1 196 371 191 | 496 967 146 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 295 050 000 | 275 050 000 | 710 050 000 | 494 450 000 |
+| + | Consommation | 862 027 202 | 165 808 000 | 1 196 371 191 | 496 967 146 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -737,38 +737,38 @@ Le second sous-indicateur ressort à 57 % pour l’exercice 2023, légèrement e
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t244 pages=28 -->
+<!-- tableau id=p028-t244 pages=28 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 143 050 000 | 143 050 000 |  |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-| + | 620 000 | 620 000 |  |
-| Total des AE prévues en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +476 033 552 |  | \+476 033 552 |  |
-| Total des AE ouvertes 551 033 552 |  | 551 033 552 |  |
-| Total des AE consommées 143 670 000 |  | 143 670 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2023 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2023 | 143 050 000 | 143 050 000 |  |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 | 620 000 | 620 000 |  |
+| Total des AE prévues en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +476 033 552 |  |  | \+476 033 552 |  |
+| Total des AE ouvertes 551 033 552 |  |  | 551 033 552 |  |
+| Total des AE consommées 143 670 000 |  |  | 143 670 000 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t451 pages=28 -->
+<!-- tableau id=p028-t451 pages=28 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 91 050 000 | 91 050 000 |  |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-| + | 620 000 | 620 000 |  |
-| Total des CP prévus en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +483 133 552 |  | \+483 133 552 |  |
-| Total des CP ouverts 558 133 552 |  | 558 133 552 |  |
-| Total des CP consommés 91 670 000 |  | 91 670 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2023 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2023 | 91 050 000 | 91 050 000 |  |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 | 620 000 | 620 000 |  |
+| Total des CP prévus en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +483 133 552 |  |  | \+483 133 552 |  |
+| Total des CP ouverts 558 133 552 |  |  | 558 133 552 |  |
+| Total des CP consommés 91 670 000 |  |  | 91 670 000 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -778,32 +778,32 @@ Le second sous-indicateur ressort à 57 % pour l’exercice 2023, légèrement e
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p029-t245 pages=29 -->
+<!-- tableau id=p029-t245 pages=29 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 446 992 000 |  | 446 992 000 |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-| + | 6 894 500 |  | 6 894 500 |
-| Total des AE prévues en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Total des AE consommées 453 886 500 |  |  | 453 886 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2022 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2022 | 446 992 000 |  | 446 992 000 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 | 6 894 500 |  | 6 894 500 |
+| Total des AE prévues en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des AE consommées 453 886 500 |  |  |  | 453 886 500 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t411 pages=29 -->
+<!-- tableau id=p029-t411 pages=29 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 600 892 000 |  | 600 892 000 |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-| + | 6 894 500 |  | 6 894 500 |
-| Total des CP prévus en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Total des CP consommés 607 786 500 |  |  | 607 786 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2022 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2022 | 600 892 000 |  | 600 892 000 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 | 6 894 500 |  | 6 894 500 |
+| Total des CP prévus en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des CP consommés 607 786 500 |  |  |  | 607 786 500 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -857,20 +857,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p031-t254 pages=31 -->
+<!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + économique et social |  | 143 050 000 | 143 050 000 |  | 91 050 000 | 91 050 000 |
-| 02 – Prêts participatifs pour le |  |  | 0 |  |  | 0 |
-| + développement économique et social |  | 620 000 | 620 000 |  | 620 000 | 620 000 |
-| Total des crédits prévus en LFI * | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+476 033 552 | \+476 033 552 |  | \+483 133 552 | \+483 133 552 |
-| Total des crédits ouverts | 0 | 551 033 552 | 551 033 552 | 0 | 558 133 552 | 558 133 552 |
-| Total des crédits consommés | 0 | 143 670 000 | 143 670 000 | 0 | 91 670 000 | 91 670 000 |
-| Crédits ouverts - crédits consommés |  | \+407 363 552 | \+407 363 552 |  | \+466 463 552 | \+466 463 552 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + économique et social | Consommation |  | 143 050 000 | 143 050 000 |  | 91 050 000 | 91 050 000 |
+| 02 – Prêts participatifs pour le | Prévision LFI |  |  | 0 |  |  | 0 |
+| + développement économique et social | Consommation |  | 620 000 | 620 000 |  | 620 000 | 620 000 |
+| Total des crédits prévus en LFI * |  | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+476 033 552 | \+476 033 552 |  | \+483 133 552 | \+483 133 552 |
+| Total des crédits ouverts |  | 0 | 551 033 552 | 551 033 552 | 0 | 558 133 552 | 558 133 552 |
+| Total des crédits consommés |  | 0 | 143 670 000 | 143 670 000 | 0 | 91 670 000 | 91 670 000 |
+| Crédits ouverts - crédits consommés |  |  | \+407 363 552 | \+407 363 552 |  | \+466 463 552 | \+466 463 552 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

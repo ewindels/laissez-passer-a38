@@ -156,26 +156,26 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t243 pages=10 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Contrôle automatisé | 239 000 000 | 224 750 000 | 224 750 000 | \+14 250 000 |
-| + | 239 000 000 | 231 615 837 | 237 695 963 | \+1 304 037 |
-| Radars |  | 204 214 000 | 204 214 000 |  |
-| + |  | 208 190 595 | 216 079 759 |  |
-| Fichier national du permis de conduire |  | 20 536 000 | 20 536 000 |  |
-| + |  | 23 425 242 | 21 616 204 |  |
-| Section : Circulation et stationnement routiers | 1 133 521 806 | 1 138 771 806 | 1 138 771 806 | -5 250 000 |
-| + | 1 182 408 214 | 1 104 020 640 | 1 104 334 255 | \+78 073 959 |
-| Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  | 26 200 000 | 26 200 000 |  |
-| + |  | 26 200 000 | 26 200 000 |  |
-| Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières |  | 672 030 557 | 672 030 557 |  |
-| + |  | 637 279 391 | 637 593 006 |  |
-| Désendettement de l'État |  | 440 541 249 | 440 541 249 |  |
-| + |  | 440 541 249 | 440 541 249 |  |
-| Total | 1 372 521 806 | 1 363 521 806 | 1 363 521 806 | \+9 000 000 |
-| + | 1 421 408 214 | 1 335 636 477 | 1 342 030 218 | \+79 377 996 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+878 002 859 |
+<!-- tableau id=p010-t243 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Contrôle automatisé | Prévision LFI | 239 000 000 | 224 750 000 | 224 750 000 | \+14 250 000 |
+| + | Exécution | 239 000 000 | 231 615 837 | 237 695 963 | \+1 304 037 |
+| Radars | Prévision LFI |  | 204 214 000 | 204 214 000 |  |
+| + | Exécution |  | 208 190 595 | 216 079 759 |  |
+| Fichier national du permis de conduire | Prévision LFI |  | 20 536 000 | 20 536 000 |  |
+| + | Exécution |  | 23 425 242 | 21 616 204 |  |
+| Section : Circulation et stationnement routiers | Prévision LFI | 1 133 521 806 | 1 138 771 806 | 1 138 771 806 | -5 250 000 |
+| + | Exécution | 1 182 408 214 | 1 104 020 640 | 1 104 334 255 | \+78 073 959 |
+| Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 26 200 000 | 26 200 000 |  |
+| + | Exécution |  | 26 200 000 | 26 200 000 |  |
+| Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI |  | 672 030 557 | 672 030 557 |  |
+| + | Exécution |  | 637 279 391 | 637 593 006 |  |
+| Désendettement de l'État | Prévision LFI |  | 440 541 249 | 440 541 249 |  |
+| + | Exécution |  | 440 541 249 | 440 541 249 |  |
+| Total | Prévision LFI | 1 372 521 806 | 1 363 521 806 | 1 363 521 806 | \+9 000 000 |
+| + | Exécution | 1 421 408 214 | 1 335 636 477 | 1 342 030 218 | \+79 377 996 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+878 002 859 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -460,42 +460,42 @@ Un retour à la normale du taux de disponibilité a pu être constaté en décem
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t255 pages=20 -->
+<!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 81 989 008 | 22 747 592 |  |  | 104 736 600 | 104 736 600 |
-| + | 85 796 739 | 11 051 120 |  |  | 96 847 859 |  |
-| 02 – Centre national de traitement | 87 659 891 |  |  | 5 037 509 | 92 697 400 | 92 697 400 |
-| + | 82 659 946 |  |  | 10 036 755 | 92 696 701 |  |
-| 03 – Soutien au programme | 6 780 000 |  |  |  | 6 780 000 | 6 780 000 |
-| + | 17 566 759 | 71 585 | 1 007 691 |  | 18 646 035 |  |
-| Total des AE prévues en LFI | 176 428 899 | 22 747 592 |  | 5 037 509 | 204 214 000 | 204 214 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+17 375 130 |  |  |  | \+17 375 130 |  |
-| Total des AE ouvertes | 221 589 130 |  |  |  | 221 589 130 |  |
-| Total des AE consommées | 186 023 444 | 11 122 705 | 1 007 691 | 10 036 755 | 208 190 595 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2016 | 81 989 008 | 22 747 592 |  |  | 104 736 600 | 104 736 600 |
+| + | Consommation 2016 | 85 796 739 | 11 051 120 |  |  | 96 847 859 |  |
+| 02 – Centre national de traitement | Prévision LFI 2016 | 87 659 891 |  |  | 5 037 509 | 92 697 400 | 92 697 400 |
+| + | Consommation 2016 | 82 659 946 |  |  | 10 036 755 | 92 696 701 |  |
+| 03 – Soutien au programme | Prévision LFI 2016 | 6 780 000 |  |  |  | 6 780 000 | 6 780 000 |
+| + | Consommation 2016 | 17 566 759 | 71 585 | 1 007 691 |  | 18 646 035 |  |
+| Total des AE prévues en LFI |  | 176 428 899 | 22 747 592 |  | 5 037 509 | 204 214 000 | 204 214 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+17 375 130 |  |  |  | \+17 375 130 |  |
+| Total des AE ouvertes |  | 221 589 130 |  |  |  | 221 589 130 |  |
+| Total des AE consommées |  | 186 023 444 | 11 122 705 | 1 007 691 | 10 036 755 | 208 190 595 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t495 pages=20 -->
+<!-- tableau id=p020-t495 pages=20 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 81 989 008 | 22 747 592 |  |  | 104 736 600 | 104 736 600 |
-| + | 76 950 203 | 25 744 363 |  |  | 102 694 566 |  |
-| 02 – Centre national de traitement | 87 659 891 |  |  | 5 037 509 | 92 697 400 | 92 697 400 |
-| + | 82 659 946 |  |  | 10 036 755 | 92 696 701 |  |
-| 03 – Soutien au programme | 6 780 000 |  |  |  | 6 780 000 | 6 780 000 |
-| + | 20 041 756 | 71 585 | 575 151 |  | 20 688 492 |  |
-| Total des CP prévus en LFI | 176 428 899 | 22 747 592 |  | 5 037 509 | 204 214 000 | 204 214 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+28 950 000 |  |  |  | \+28 950 000 |  |
-| Total des CP ouverts | 233 164 000 |  |  |  | 233 164 000 |  |
-| Total des CP consommés | 179 651 905 | 25 815 948 | 575 151 | 10 036 755 | 216 079 759 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2016 | 81 989 008 | 22 747 592 |  |  | 104 736 600 | 104 736 600 |
+| + | Consommation 2016 | 76 950 203 | 25 744 363 |  |  | 102 694 566 |  |
+| 02 – Centre national de traitement | Prévision LFI 2016 | 87 659 891 |  |  | 5 037 509 | 92 697 400 | 92 697 400 |
+| + | Consommation 2016 | 82 659 946 |  |  | 10 036 755 | 92 696 701 |  |
+| 03 – Soutien au programme | Prévision LFI 2016 | 6 780 000 |  |  |  | 6 780 000 | 6 780 000 |
+| + | Consommation 2016 | 20 041 756 | 71 585 | 575 151 |  | 20 688 492 |  |
+| Total des CP prévus en LFI |  | 176 428 899 | 22 747 592 |  | 5 037 509 | 204 214 000 | 204 214 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+28 950 000 |  |  |  | \+28 950 000 |  |
+| Total des CP ouverts |  | 233 164 000 |  |  |  | 233 164 000 |  |
+| Total des CP consommés |  | 179 651 905 | 25 815 948 | 575 151 | 10 036 755 | 216 079 759 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -505,36 +505,36 @@ Un retour à la normale du taux de disponibilité a pu être constaté en décem
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t255 pages=21 -->
+<!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 90 738 544 | 26 405 756 |  |  | 117 144 300 | 117 144 300 |
-| + | 69 691 588 | 39 309 777 |  |  |  | 109 001 365 |
-| 02 – Centre national de traitement | 79 708 510 |  |  | 13 915 190 | 93 623 700 | 93 623 700 |
-| + | 71 708 510 |  |  | 11 915 190 |  | 83 623 700 |
-| 03 – Soutien au programme | 6 074 000 |  | 276 000 |  | 6 350 000 | 6 350 000 |
-| + | 12 996 238 | 71 585 | 702 000 |  |  | 13 769 823 |
-| Total des AE prévues en LFI | 176 521 054 | 26 405 756 | 276 000 | 13 915 190 | 217 118 000 | 217 118 000 |
-| Total des AE consommées | 154 396 336 | 39 381 362 | 702 000 | 11 915 190 |  | 206 394 888 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2015 | 90 738 544 | 26 405 756 |  |  | 117 144 300 | 117 144 300 |
+| + | Consommation 2015 | 69 691 588 | 39 309 777 |  |  |  | 109 001 365 |
+| 02 – Centre national de traitement | Prévision LFI 2015 | 79 708 510 |  |  | 13 915 190 | 93 623 700 | 93 623 700 |
+| + | Consommation 2015 | 71 708 510 |  |  | 11 915 190 |  | 83 623 700 |
+| 03 – Soutien au programme | Prévision LFI 2015 | 6 074 000 |  | 276 000 |  | 6 350 000 | 6 350 000 |
+| + | Consommation 2015 | 12 996 238 | 71 585 | 702 000 |  |  | 13 769 823 |
+| Total des AE prévues en LFI |  | 176 521 054 | 26 405 756 | 276 000 | 13 915 190 | 217 118 000 | 217 118 000 |
+| Total des AE consommées |  | 154 396 336 | 39 381 362 | 702 000 | 11 915 190 |  | 206 394 888 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t451 pages=21 -->
+<!-- tableau id=p021-t451 pages=21 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 90 738 544 | 26 405 756 |  |  | 117 144 300 | 117 144 300 |
-| + | 67 120 359 | 21 278 939 |  |  |  | 88 399 298 |
-| 02 – Centre national de traitement | 79 708 510 |  |  | 13 915 190 | 93 623 700 | 93 623 700 |
-| + | 71 708 510 |  |  | 11 915 190 |  | 83 623 700 |
-| 03 – Soutien au programme | 6 074 000 |  | 276 000 |  | 6 350 000 | 6 350 000 |
-| + | 9 970 590 | 144 404 | 262 819 |  |  | 10 377 813 |
-| Total des CP prévus en LFI | 176 521 054 | 26 405 756 | 276 000 | 13 915 190 | 217 118 000 | 217 118 000 |
-| Total des CP consommés | 148 799 459 | 21 423 343 | 262 819 | 11 915 190 |  | 182 400 811 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2015 | 90 738 544 | 26 405 756 |  |  | 117 144 300 | 117 144 300 |
+| + | Consommation 2015 | 67 120 359 | 21 278 939 |  |  |  | 88 399 298 |
+| 02 – Centre national de traitement | Prévision LFI 2015 | 79 708 510 |  |  | 13 915 190 | 93 623 700 | 93 623 700 |
+| + | Consommation 2015 | 71 708 510 |  |  | 11 915 190 |  | 83 623 700 |
+| 03 – Soutien au programme | Prévision LFI 2015 | 6 074 000 |  | 276 000 |  | 6 350 000 | 6 350 000 |
+| + | Consommation 2015 | 9 970 590 | 144 404 | 262 819 |  |  | 10 377 813 |
+| Total des CP prévus en LFI |  | 176 521 054 | 26 405 756 | 276 000 | 13 915 190 | 217 118 000 | 217 118 000 |
+| Total des CP consommés |  | 148 799 459 | 21 423 343 | 262 819 | 11 915 190 |  | 182 400 811 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -618,22 +618,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p024-t224 pages=24 -->
+<!-- tableau id=p024-t224 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle |  | 104 736 600 | 104 736 600 |  | 104 736 600 | 104 736 600 |
-| + |  | 96 847 859 | 96 847 859 |  | 102 694 566 | 102 694 566 |
-| 02 – Centre national de traitement |  | 92 697 400 | 92 697 400 |  | 92 697 400 | 92 697 400 |
-| + |  | 92 696 701 | 92 696 701 |  | 92 696 701 | 92 696 701 |
-| 03 – Soutien au programme |  | 6 780 000 | 6 780 000 |  | 6 780 000 | 6 780 000 |
-| + |  | 18 646 035 | 18 646 035 |  | 20 688 492 | 20 688 492 |
-| Total des crédits prévus en LFI |  | 204 214 000 | 204 214 000 |  | 204 214 000 | 204 214 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+17 375 130 | \+17 375 130 | 0 | \+28 950 000 | \+28 950 000 |
-| Total des crédits ouverts | 0 | 221 589 130 | 221 589 130 | 0 | 233 164 000 | 233 164 000 |
-| Total des crédits consommés |  | 208 190 595 | 208 190 595 |  | 216 079 759 | 216 079 759 |
-| Crédits ouverts - crédits consommés | 0 | \+13 398 535 | \+13 398 535 | 0 | \+17 084 241 | \+17 084 241 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI |  | 104 736 600 | 104 736 600 |  | 104 736 600 | 104 736 600 |
+| + | Consommation |  | 96 847 859 | 96 847 859 |  | 102 694 566 | 102 694 566 |
+| 02 – Centre national de traitement | Prévision LFI |  | 92 697 400 | 92 697 400 |  | 92 697 400 | 92 697 400 |
+| + | Consommation |  | 92 696 701 | 92 696 701 |  | 92 696 701 | 92 696 701 |
+| 03 – Soutien au programme | Prévision LFI |  | 6 780 000 | 6 780 000 |  | 6 780 000 | 6 780 000 |
+| + | Consommation |  | 18 646 035 | 18 646 035 |  | 20 688 492 | 20 688 492 |
+| Total des crédits prévus en LFI |  |  | 204 214 000 | 204 214 000 |  | 204 214 000 | 204 214 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+17 375 130 | \+17 375 130 | 0 | \+28 950 000 | \+28 950 000 |
+| Total des crédits ouverts |  | 0 | 221 589 130 | 221 589 130 | 0 | 233 164 000 | 233 164 000 |
+| Total des crédits consommés |  |  | 208 190 595 | 208 190 595 |  | 216 079 759 | 216 079 759 |
+| Crédits ouverts - crédits consommés |  | 0 | \+13 398 535 | \+13 398 535 | 0 | \+17 084 241 | \+17 084 241 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1918,26 +1918,26 @@ Comparativement au budget initial 2016, les dépenses d’investissement exécut
 
 Avertissement
 
-<!-- tableau id=p060-t677 pages=60-61 unite="(en milliers d’euros)" -->
+<!-- tableau id=p060-t677 pages=60-61 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Centre d'appels |  | 3 608 | 3 608 |  |  |  |  | 3 608 | 3 608 |
-| + |  | 3 908 | 3 482 |  |  |  |  | 3 908 | 3 482 |
-| Editique |  | 40 692 | 63 999 |  |  | 10 344 | 6 344 | 51 036 | 70 343 |
-| + |  | 31 992 | 62 587 |  |  | 203 | 203 | 32 195 | 62 790 |
-| Equipements PVe |  | 3 144 | 3 550 |  |  | 4 000 | 4 000 | 7 144 | 7 550 |
-| + |  | 3 223 | 3 562 |  |  | 107 | 20 | 3 330 | 3 582 |
-| Exploitation informatique |  | 9 505 | 27 987 |  |  | 41 402 | 10 567 | 50 907 | 38 554 |
-| + |  | 12 767 | 31 302 |  |  | 1 210 | 1 286 | 13 977 | 32 588 |
-| Forfait post stationnement |  | 480 | 0 |  |  | 2 790 | 0 | 3 270 | 0 |
-| Gestion du bâtiment |  | 3 688 | 7 972 |  |  |  |  | 3 688 | 7 972 |
-| + |  | 2 070 | 6 267 |  |  | 44 | 29 | 2 114 | 6 296 |
-| Pilotage-Support | 2 200 | 2 966 | 5 627 |  |  | 40 | 40 | 5 206 | 7 867 |
-| + | 1 559 | 2 300 | 5 087 |  |  | 35 | 31 | 3 894 | 6 677 |
-| Budget initial 2016 | 2 200 | 63 603 | 112 743 |  |  | 55 786 | 20 951 | 121 589 | 135 894 |
-| Compte financier 2016 (1) | 1 559 | 56 740 | 112 287 |  |  | 4 389 | 1 569 | 62 688 | 115 415 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre d'appels | Budget initial 2016 |  | 3 608 | 3 608 |  |  |  |  | 3 608 | 3 608 |
+| + | Compte de résultat 2016 (1) |  | 3 908 | 3 482 |  |  |  |  | 3 908 | 3 482 |
+| Editique | Budget initial 2016 |  | 40 692 | 63 999 |  |  | 10 344 | 6 344 | 51 036 | 70 343 |
+| + | Compte de résultat 2016 (1) |  | 31 992 | 62 587 |  |  | 203 | 203 | 32 195 | 62 790 |
+| Equipements PVe | Budget initial 2016 |  | 3 144 | 3 550 |  |  | 4 000 | 4 000 | 7 144 | 7 550 |
+| + | Compte de résultat 2016 (1) |  | 3 223 | 3 562 |  |  | 107 | 20 | 3 330 | 3 582 |
+| Exploitation informatique | Budget initial 2016 |  | 9 505 | 27 987 |  |  | 41 402 | 10 567 | 50 907 | 38 554 |
+| + | Compte de résultat 2016 (1) |  | 12 767 | 31 302 |  |  | 1 210 | 1 286 | 13 977 | 32 588 |
+| Forfait post stationnement |  |  | 480 | 0 |  |  | 2 790 | 0 | 3 270 | 0 |
+| Gestion du bâtiment | Budget initial 2016 |  | 3 688 | 7 972 |  |  |  |  | 3 688 | 7 972 |
+| + | Compte de résultat 2016 (1) |  | 2 070 | 6 267 |  |  | 44 | 29 | 2 114 | 6 296 |
+| Pilotage-Support | Budget initial 2016 | 2 200 | 2 966 | 5 627 |  |  | 40 | 40 | 5 206 | 7 867 |
+| + | Compte de résultat 2016 (1) | 1 559 | 2 300 | 5 087 |  |  | 35 | 31 | 3 894 | 6 677 |
+| Budget initial 2016 |  | 2 200 | 63 603 | 112 743 |  |  | 55 786 | 20 951 | 121 589 | 135 894 |
+| Compte financier 2016 (1) |  | 1 559 | 56 740 | 112 287 |  |  | 4 389 | 1 569 | 62 688 | 115 415 |
 <!-- /tableau -->
 
 <!-- p. 61 -->

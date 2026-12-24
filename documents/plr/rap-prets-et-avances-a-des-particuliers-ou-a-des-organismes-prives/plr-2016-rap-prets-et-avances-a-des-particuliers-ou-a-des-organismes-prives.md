@@ -131,22 +131,22 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 450 000 | 485 000 | 485 000 | -35 000 |
-| + | 132 730 | 34 416 | 34 416 | \+98 314 |
-| Prêts et avances pour le logement des agents de l'État |  | 485 000 | 485 000 |  |
-| + |  | 34 416 | 34 416 |  |
-| Section : Prêts pour le développement économique et social | 30 793 934 | 155 000 000 | 155 000 000 | -124 206 066 |
-| + | 41 651 461 | 270 998 000 | 270 998 000 | -229 346 539 |
-| Prêts pour le développement économique et social |  | 150 000 000 | 150 000 000 |  |
-| + |  | 70 998 000 | 70 998 000 |  |
-| Prêts à la filière automobile |  | 5 000 000 | 5 000 000 |  |
-| Soutien à la filière nickel en Nouvelle-Calédonie |  | 200 000 000 | 200 000 000 |  |
-| Total | 31 243 934 | 155 485 000 | 155 485 000 | -124 241 066 |
-| + | 41 784 191 | 271 032 416 | 271 032 416 | -229 248 225 |
-| Solde cumulé du compte depuis sa création |  |  |  | -2 672 053 363 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 450 000 | 485 000 | 485 000 | -35 000 |
+| + | Exécution | 132 730 | 34 416 | 34 416 | \+98 314 |
+| Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 485 000 | 485 000 |  |
+| + | Exécution |  | 34 416 | 34 416 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 30 793 934 | 155 000 000 | 155 000 000 | -124 206 066 |
+| + | Exécution | 41 651 461 | 270 998 000 | 270 998 000 | -229 346 539 |
+| Prêts pour le développement économique et social | Prévision LFI |  | 150 000 000 | 150 000 000 |  |
+| + | Exécution |  | 70 998 000 | 70 998 000 |  |
+| Prêts à la filière automobile |  |  | 5 000 000 | 5 000 000 |  |
+| Soutien à la filière nickel en Nouvelle-Calédonie |  |  | 200 000 000 | 200 000 000 |  |
+| Total | Prévision LFI | 31 243 934 | 155 485 000 | 155 485 000 | -124 241 066 |
+| + | Exécution | 41 784 191 | 271 032 416 | 271 032 416 | -229 248 225 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -2 672 053 363 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

@@ -188,23 +188,23 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t243 pages=10 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| France Télévisions |  | 2 369 360 683 | 2 369 360 683 |  |
-| + |  | 2 369 360 683 | 2 369 360 683 |  |
-| ARTE France |  | 267 249 469 | 267 249 469 |  |
-| + |  | 267 249 469 | 267 249 469 |  |
-| Radio France |  | 614 392 236 | 614 392 236 |  |
-| + |  | 614 392 236 | 614 392 236 |  |
-| France Médias Monde |  | 247 082 000 | 247 082 000 |  |
-| + |  | 247 082 000 | 247 082 000 |  |
-| Institut national de l'audiovisuel |  | 90 869 000 | 90 869 000 |  |
-| + |  | 90 869 000 | 90 869 000 |  |
-| TV5 Monde |  | 77 834 205 | 77 834 205 |  |
-| + |  | 77 834 205 | 77 834 205 |  |
-| Total | 3 666 787 593 | 3 666 787 593 | 3 666 787 593 | 0 |
-| + | 3 666 785 132 | 3 666 787 593 | 3 666 787 593 | -2 461 |
+<!-- tableau id=p010-t243 pages=10 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| France Télévisions | Prévision LFI |  | 2 369 360 683 | 2 369 360 683 |  |
+| + | Exécution |  | 2 369 360 683 | 2 369 360 683 |  |
+| ARTE France | Prévision LFI |  | 267 249 469 | 267 249 469 |  |
+| + | Exécution |  | 267 249 469 | 267 249 469 |  |
+| Radio France | Prévision LFI |  | 614 392 236 | 614 392 236 |  |
+| + | Exécution |  | 614 392 236 | 614 392 236 |  |
+| France Médias Monde | Prévision LFI |  | 247 082 000 | 247 082 000 |  |
+| + | Exécution |  | 247 082 000 | 247 082 000 |  |
+| Institut national de l'audiovisuel | Prévision LFI |  | 90 869 000 | 90 869 000 |  |
+| + | Exécution |  | 90 869 000 | 90 869 000 |  |
+| TV5 Monde | Prévision LFI |  | 77 834 205 | 77 834 205 |  |
+| + | Exécution |  | 77 834 205 | 77 834 205 |  |
+| Total | Prévision LFI | 3 666 787 593 | 3 666 787 593 | 3 666 787 593 | 0 |
+| + | Exécution | 3 666 785 132 | 3 666 787 593 | 3 666 787 593 | -2 461 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

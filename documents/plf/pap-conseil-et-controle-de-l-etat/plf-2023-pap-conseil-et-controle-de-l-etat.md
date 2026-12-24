@@ -255,54 +255,54 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p012-t250 pages=12-13 -->
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 165 – Conseil d'État et autres juridictions administratives | 441 798 728 |  | 200 000 | 481 132 386 |  | 200 000 |
-| + | 611 889 278 | \+38,50 % | 200 000 | 525 021 818 | \+9,12 % | 200 000 |
-| 01 – Fonction juridictionnelle : Conseil d'État | 30 364 052 |  | 22 867 | 30 364 052 |  | 22 867 |
-| + | 31 843 245 | \+4,87 % | 22 867 | 31 843 245 | \+4,87 % | 22 867 |
-| 02 – Fonction juridictionnelle : Cours administratives d'appel | 57 779 155 |  |  | 57 779 155 |  |  |
-| + | 59 606 950 | \+3,16 % |  | 59 606 950 | \+3,16 % |  |
-| 03 – Fonction juridictionnelle : Tribunaux administratifs | 175 268 769 |  |  | 175 268 769 |  |  |
-| + | 189 628 980 | \+8,19 % |  | 189 628 980 | \+8,19 % |  |
-| 04 – Fonction consultative | 16 801 070 |  |  | 16 801 070 |  |  |
-| + | 16 760 013 | -0,24 % |  | 16 760 013 | -0,24 % |  |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | 8 865 245 |  |  | 8 865 245 |  |  |
-| + | 12 708 723 | \+43,35 % |  | 12 708 723 | \+43,35 % |  |
-| 06 – Soutien | 106 570 922 |  | 177 133 | 145 904 580 |  | 177 133 |
-| + | 253 353 501 | \+137,73 % | 177 133 | 166 486 041 | \+14,11 % | 177 133 |
-| 07 – Cour nationale du droit d'asile | 46 149 515 |  |  | 46 149 515 |  |  |
-| + | 47 987 866 | \+3,98 % |  | 47 987 866 | \+3,98 % |  |
-| 126 – Conseil économique, social et environnemental | 44 578 712 |  |  | 44 578 712 |  |  |
-| + | 45 137 172 | \+1,25 % | 1 700 000 | 45 137 172 | \+1,25 % | 1 700 000 |
-| 01 – Représentation des activités économiques et sociales | 30 225 812 |  |  | 30 225 812 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 02 – Fonctionnement de l'institution | 12 504 364 | -100,00 % |  | 12 504 364 | -100,00 % |  |
-| 03 – Communication et international | 1 848 536 | -100,00 % |  | 1 848 536 | -100,00 % |  |
-| 04 – Travaux consultatifs | 32 227 941 |  |  | 32 227 941 |  |  |
-| 05 – Fonctions supports à l'institution | 12 909 231 |  | 1 700 000 | 12 909 231 |  | 1 700 000 |
-| 164 – Cour des comptes et autres juridictions financières | 225 678 472 |  | 2 050 000 | 226 587 764 |  | 2 050 000 |
-| + | 247 445 493 | \+9,65 % | 4 579 000 | 247 416 003 | \+9,19 % | 4 579 000 |
-| 21 – Examen des comptes publics | 44 191 119 |  | 2 000 000 | 44 201 414 |  | 2 000 000 |
-| + | 49 223 718 | \+11,39 % | 4 463 000 | 49 223 718 | \+11,36 % | 4 463 000 |
-| 22 – Contrôle des finances publiques | 16 921 308 |  |  | 16 921 308 |  |  |
-| + | 18 013 299 | \+6,45 % |  | 18 013 299 | \+6,45 % |  |
-| 23 – Contrôle des gestions publiques | 63 924 231 |  |  | 63 924 231 |  |  |
-| + | 68 085 012 | \+6,51 % |  | 68 085 012 | \+6,51 % |  |
-| 24 – Evaluation des politiques publiques | 35 884 817 |  |  | 35 884 817 |  |  |
-| + | 39 392 213 | \+9,77 % |  | 39 392 213 | \+9,77 % |  |
-| 25 – Information des citoyens | 7 543 330 |  |  | 7 543 330 |  |  |
-| + | 8 169 233 | \+8,30 % |  | 8 169 233 | \+8,30 % |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | 5 058 351 |  |  | 5 058 351 |  |  |
-| + | 5 270 958 | \+4,20 % |  | 5 270 958 | \+4,20 % |  |
-| 27 – Pilotage et soutien des juridictions financières | 52 155 316 |  | 50 000 | 53 054 313 |  | 50 000 |
-| + | 57 970 727 | \+11,15 % | 116 000 | 57 941 237 | \+9,21 % | 116 000 |
-| 28 – Gouvernance des Finances publiques | 1 320 333 |  |  | 1 320 333 |  |  |
-| 340 – Haut Conseil des finances publiques | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
-| 01 – Haut Conseil des finances publiques | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
-| Totaux | 713 408 266 |  | 2 250 000 | 753 651 216 |  | 2 250 000 |
-| + | 904 471 943 | \+26,78 % | 6 479 000 | 817 574 993 | \+8,48 % | 6 479 000 |
+<!-- tableau id=p012-t250 pages=12-13 lignes="LFI 2022|PLF 2023" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 165 – Conseil d'État et autres juridictions administratives | LFI 2022 | 441 798 728 |  | 200 000 | 481 132 386 |  | 200 000 |
+| + | PLF 2023 | 611 889 278 | \+38,50 % | 200 000 | 525 021 818 | \+9,12 % | 200 000 |
+| 01 – Fonction juridictionnelle : Conseil d'État | LFI 2022 | 30 364 052 |  | 22 867 | 30 364 052 |  | 22 867 |
+| + | PLF 2023 | 31 843 245 | \+4,87 % | 22 867 | 31 843 245 | \+4,87 % | 22 867 |
+| 02 – Fonction juridictionnelle : Cours administratives d'appel | LFI 2022 | 57 779 155 |  |  | 57 779 155 |  |  |
+| + | PLF 2023 | 59 606 950 | \+3,16 % |  | 59 606 950 | \+3,16 % |  |
+| 03 – Fonction juridictionnelle : Tribunaux administratifs | LFI 2022 | 175 268 769 |  |  | 175 268 769 |  |  |
+| + | PLF 2023 | 189 628 980 | \+8,19 % |  | 189 628 980 | \+8,19 % |  |
+| 04 – Fonction consultative | LFI 2022 | 16 801 070 |  |  | 16 801 070 |  |  |
+| + | PLF 2023 | 16 760 013 | -0,24 % |  | 16 760 013 | -0,24 % |  |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | LFI 2022 | 8 865 245 |  |  | 8 865 245 |  |  |
+| + | PLF 2023 | 12 708 723 | \+43,35 % |  | 12 708 723 | \+43,35 % |  |
+| 06 – Soutien | LFI 2022 | 106 570 922 |  | 177 133 | 145 904 580 |  | 177 133 |
+| + | PLF 2023 | 253 353 501 | \+137,73 % | 177 133 | 166 486 041 | \+14,11 % | 177 133 |
+| 07 – Cour nationale du droit d'asile | LFI 2022 | 46 149 515 |  |  | 46 149 515 |  |  |
+| + | PLF 2023 | 47 987 866 | \+3,98 % |  | 47 987 866 | \+3,98 % |  |
+| 126 – Conseil économique, social et environnemental | LFI 2022 | 44 578 712 |  |  | 44 578 712 |  |  |
+| + | PLF 2023 | 45 137 172 | \+1,25 % | 1 700 000 | 45 137 172 | \+1,25 % | 1 700 000 |
+| 01 – Représentation des activités économiques et sociales | LFI 2022 | 30 225 812 |  |  | 30 225 812 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 02 – Fonctionnement de l'institution | LFI 2022 | 12 504 364 | -100,00 % |  | 12 504 364 | -100,00 % |  |
+| 03 – Communication et international | LFI 2022 | 1 848 536 | -100,00 % |  | 1 848 536 | -100,00 % |  |
+| 04 – Travaux consultatifs | PLF 2023 | 32 227 941 |  |  | 32 227 941 |  |  |
+| 05 – Fonctions supports à l'institution | PLF 2023 | 12 909 231 |  | 1 700 000 | 12 909 231 |  | 1 700 000 |
+| 164 – Cour des comptes et autres juridictions financières | LFI 2022 | 225 678 472 |  | 2 050 000 | 226 587 764 |  | 2 050 000 |
+| + | PLF 2023 | 247 445 493 | \+9,65 % | 4 579 000 | 247 416 003 | \+9,19 % | 4 579 000 |
+| 21 – Examen des comptes publics | LFI 2022 | 44 191 119 |  | 2 000 000 | 44 201 414 |  | 2 000 000 |
+| + | PLF 2023 | 49 223 718 | \+11,39 % | 4 463 000 | 49 223 718 | \+11,36 % | 4 463 000 |
+| 22 – Contrôle des finances publiques | LFI 2022 | 16 921 308 |  |  | 16 921 308 |  |  |
+| + | PLF 2023 | 18 013 299 | \+6,45 % |  | 18 013 299 | \+6,45 % |  |
+| 23 – Contrôle des gestions publiques | LFI 2022 | 63 924 231 |  |  | 63 924 231 |  |  |
+| + | PLF 2023 | 68 085 012 | \+6,51 % |  | 68 085 012 | \+6,51 % |  |
+| 24 – Evaluation des politiques publiques | LFI 2022 | 35 884 817 |  |  | 35 884 817 |  |  |
+| + | PLF 2023 | 39 392 213 | \+9,77 % |  | 39 392 213 | \+9,77 % |  |
+| 25 – Information des citoyens | LFI 2022 | 7 543 330 |  |  | 7 543 330 |  |  |
+| + | PLF 2023 | 8 169 233 | \+8,30 % |  | 8 169 233 | \+8,30 % |  |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | LFI 2022 | 5 058 351 |  |  | 5 058 351 |  |  |
+| + | PLF 2023 | 5 270 958 | \+4,20 % |  | 5 270 958 | \+4,20 % |  |
+| 27 – Pilotage et soutien des juridictions financières | LFI 2022 | 52 155 316 |  | 50 000 | 53 054 313 |  | 50 000 |
+| + | PLF 2023 | 57 970 727 | \+11,15 % | 116 000 | 57 941 237 | \+9,21 % | 116 000 |
+| 28 – Gouvernance des Finances publiques | PLF 2023 | 1 320 333 |  |  | 1 320 333 |  |  |
+| 340 – Haut Conseil des finances publiques | LFI 2022 | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
+| 01 – Haut Conseil des finances publiques | LFI 2022 | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
+| Totaux | LFI 2022 | 713 408 266 |  | 2 250 000 | 753 651 216 |  | 2 250 000 |
+| + | PLF 2023 | 904 471 943 | \+26,78 % | 6 479 000 | 817 574 993 | \+8,48 % | 6 479 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -313,65 +313,65 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p014-t250 pages=14-15 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 165 – Conseil d'État et autres juridictions administratives | 441 798 728 |  | 200 000 | 481 132 386 |  | 200 000 |
-| + | 611 889 278 | \+38,50 % | 200 000 | 525 021 818 | \+9,12 % | 200 000 |
-| + | 496 121 940 | -18,92 % | 200 000 | 560 160 258 | \+6,69 % | 200 000 |
-| + | 498 490 163 | \+0,48 % | 200 000 | 577 029 601 | \+3,01 % | 200 000 |
-| › Titre 2 – Dépenses de personnel | 377 851 687 |  | 22 867 | 377 851 687 |  | 22 867 |
-| + | 406 659 583 | \+7,62 % | 22 867 | 406 659 583 | \+7,62 % | 22 867 |
-| + | 415 488 314 | \+2,17 % | 22 867 | 415 488 314 | \+2,17 % | 22 867 |
-| + | 423 534 269 | \+1,94 % | 22 867 | 423 534 269 | \+1,94 % | 22 867 |
-| › Titre 3 – Dépenses de fonctionnement | 55 289 566 |  | 177 133 | 71 348 449 |  | 177 133 |
-| + | 153 214 845 | \+177,11 % | 177 133 | 81 905 762 | \+14,80 % | 177 133 |
-| + | 67 042 120 | -56,24 % | 177 133 | 85 095 636 | \+3,89 % | 177 133 |
-| + | 59 139 220 | -11,79 % | 177 133 | 87 051 884 | \+2,30 % | 177 133 |
-| › Titre 5 – Dépenses d’investissement | 8 657 475 |  |  | 31 932 250 |  |  |
-| + | 52 014 850 | \+500,81 % |  | 36 456 473 | \+14,17 % |  |
-| + | 13 591 506 | -73,87 % |  | 59 576 308 | \+63,42 % |  |
-| + | 15 816 674 | \+16,37 % |  | 66 443 448 | \+11,53 % |  |
-| 126 – Conseil économique, social et environnemental | 44 578 712 |  |  | 44 578 712 |  |  |
-| + | 45 137 172 | \+1,25 % | 1 700 000 | 45 137 172 | \+1,25 % | 1 700 000 |
-| + | 44 907 172 | -0,51 % | 1 700 000 | 44 907 172 | -0,51 % | 1 700 000 |
-| + | 44 907 172 |  | 1 700 000 | 44 907 172 |  | 1 700 000 |
-| › Titre 2 – Dépenses de personnel | 35 518 337 |  |  | 35 518 337 |  |  |
-| + | 35 959 665 | \+1,24 % | 170 000 | 35 959 665 | \+1,24 % | 170 000 |
-| + | 35 829 665 | -0,36 % | 170 000 | 35 829 665 | -0,36 % | 170 000 |
-| + | 35 829 665 |  | 170 000 | 35 829 665 |  | 170 000 |
-| › Titre 3 – Dépenses de fonctionnement | 9 060 375 |  |  | 9 060 375 |  |  |
-| + | 9 177 507 | \+1,29 % | 1 530 000 | 9 177 507 | \+1,29 % | 1 530 000 |
-| + | 9 077 507 | -1,09 % | 1 530 000 | 9 077 507 | -1,09 % | 1 530 000 |
-| + | 9 077 507 |  | 1 530 000 | 9 077 507 |  | 1 530 000 |
-| 164 – Cour des comptes et autres juridictions financières | 225 678 472 |  | 2 050 000 | 226 587 764 |  | 2 050 000 |
-| + | 247 445 493 | \+9,65 % | 4 579 000 | 247 416 003 | \+9,19 % | 4 579 000 |
-| + | 246 191 265 | -0,51 % | 4 420 000 | 249 412 171 | \+0,81 % | 4 420 000 |
-| + | 261 310 108 | \+6,14 % | 4 354 000 | 251 047 702 | \+0,66 % | 4 354 000 |
-| › Titre 2 – Dépenses de personnel | 200 651 703 |  |  | 200 651 703 |  |  |
-| + | 219 285 567 | \+9,29 % | 225 000 | 219 285 567 | \+9,29 % | 225 000 |
-| + | 221 086 898 | \+0,82 % | 66 000 | 221 086 898 | \+0,82 % | 66 000 |
-| + | 222 722 429 | \+0,74 % |  | 222 722 429 | \+0,74 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 22 902 069 |  | 2 050 000 | 24 133 295 |  | 2 050 000 |
-| + | 27 324 126 | \+19,31 % | 4 354 000 | 27 369 636 | \+13,41 % | 4 354 000 |
-| + | 24 268 567 | -11,18 % | 4 354 000 | 27 564 473 | \+0,71 % | 4 354 000 |
-| + | 37 826 879 | \+55,87 % | 4 354 000 | 27 489 473 | -0,27 % | 4 354 000 |
-| › Titre 5 – Dépenses d’investissement | 2 075 000 |  |  | 1 753 066 |  |  |
-| + | 775 000 | -62,65 % |  | 700 000 | -60,07 % |  |
-| + | 775 000 |  |  | 700 000 |  |  |
-| + | 700 000 | -9,68 % |  | 775 000 | \+10,71 % |  |
-| › Titre 6 – Dépenses d’intervention | 49 700 |  |  | 49 700 |  |  |
-| + | 60 800 | \+22,33 % |  | 60 800 | \+22,33 % |  |
-| + | 60 800 |  |  | 60 800 |  |  |
-| + | 60 800 |  |  | 60 800 |  |  |
-| › 340 – Haut Conseil des finances publiques | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
-| › Titre 2 – Dépenses de personnel | 1 302 215 | -100,00 % |  | 1 302 215 | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 45 139 | -100,00 % |  | 45 139 | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | 5 000 | -100,00 % |  | 5 000 | -100,00 % |  |
-| Totaux | 713 408 266 |  | 2 250 000 | 753 651 216 |  | 2 250 000 |
-| + | 904 471 943 | \+26,78 % | 6 479 000 | 817 574 993 | \+8,48 % | 6 479 000 |
-| + | 787 220 377 | -12,96 % | 6 320 000 | 854 479 601 | \+4,51 % | 6 320 000 |
-| + | 804 707 443 | \+2,22 % | 6 254 000 | 872 984 475 | \+2,17 % | 6 254 000 |
+<!-- tableau id=p014-t250 pages=14-15 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 165 – Conseil d'État et autres juridictions administratives | LFI 2022 | 441 798 728 |  | 200 000 | 481 132 386 |  | 200 000 |
+| + | PLF 2023 | 611 889 278 | \+38,50 % | 200 000 | 525 021 818 | \+9,12 % | 200 000 |
+| + | Prévision indicative 2024 | 496 121 940 | -18,92 % | 200 000 | 560 160 258 | \+6,69 % | 200 000 |
+| + | Prévision indicative 2025 | 498 490 163 | \+0,48 % | 200 000 | 577 029 601 | \+3,01 % | 200 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 377 851 687 |  | 22 867 | 377 851 687 |  | 22 867 |
+| + | PLF 2023 | 406 659 583 | \+7,62 % | 22 867 | 406 659 583 | \+7,62 % | 22 867 |
+| + | Prévision indicative 2024 | 415 488 314 | \+2,17 % | 22 867 | 415 488 314 | \+2,17 % | 22 867 |
+| + | Prévision indicative 2025 | 423 534 269 | \+1,94 % | 22 867 | 423 534 269 | \+1,94 % | 22 867 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 55 289 566 |  | 177 133 | 71 348 449 |  | 177 133 |
+| + | PLF 2023 | 153 214 845 | \+177,11 % | 177 133 | 81 905 762 | \+14,80 % | 177 133 |
+| + | Prévision indicative 2024 | 67 042 120 | -56,24 % | 177 133 | 85 095 636 | \+3,89 % | 177 133 |
+| + | Prévision indicative 2025 | 59 139 220 | -11,79 % | 177 133 | 87 051 884 | \+2,30 % | 177 133 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 8 657 475 |  |  | 31 932 250 |  |  |
+| + | PLF 2023 | 52 014 850 | \+500,81 % |  | 36 456 473 | \+14,17 % |  |
+| + | Prévision indicative 2024 | 13 591 506 | -73,87 % |  | 59 576 308 | \+63,42 % |  |
+| + | Prévision indicative 2025 | 15 816 674 | \+16,37 % |  | 66 443 448 | \+11,53 % |  |
+| 126 – Conseil économique, social et environnemental | LFI 2022 | 44 578 712 |  |  | 44 578 712 |  |  |
+| + | PLF 2023 | 45 137 172 | \+1,25 % | 1 700 000 | 45 137 172 | \+1,25 % | 1 700 000 |
+| + | Prévision indicative 2024 | 44 907 172 | -0,51 % | 1 700 000 | 44 907 172 | -0,51 % | 1 700 000 |
+| + | Prévision indicative 2025 | 44 907 172 |  | 1 700 000 | 44 907 172 |  | 1 700 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 35 518 337 |  |  | 35 518 337 |  |  |
+| + | PLF 2023 | 35 959 665 | \+1,24 % | 170 000 | 35 959 665 | \+1,24 % | 170 000 |
+| + | Prévision indicative 2024 | 35 829 665 | -0,36 % | 170 000 | 35 829 665 | -0,36 % | 170 000 |
+| + | Prévision indicative 2025 | 35 829 665 |  | 170 000 | 35 829 665 |  | 170 000 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 9 060 375 |  |  | 9 060 375 |  |  |
+| + | PLF 2023 | 9 177 507 | \+1,29 % | 1 530 000 | 9 177 507 | \+1,29 % | 1 530 000 |
+| + | Prévision indicative 2024 | 9 077 507 | -1,09 % | 1 530 000 | 9 077 507 | -1,09 % | 1 530 000 |
+| + | Prévision indicative 2025 | 9 077 507 |  | 1 530 000 | 9 077 507 |  | 1 530 000 |
+| 164 – Cour des comptes et autres juridictions financières | LFI 2022 | 225 678 472 |  | 2 050 000 | 226 587 764 |  | 2 050 000 |
+| + | PLF 2023 | 247 445 493 | \+9,65 % | 4 579 000 | 247 416 003 | \+9,19 % | 4 579 000 |
+| + | Prévision indicative 2024 | 246 191 265 | -0,51 % | 4 420 000 | 249 412 171 | \+0,81 % | 4 420 000 |
+| + | Prévision indicative 2025 | 261 310 108 | \+6,14 % | 4 354 000 | 251 047 702 | \+0,66 % | 4 354 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 200 651 703 |  |  | 200 651 703 |  |  |
+| + | PLF 2023 | 219 285 567 | \+9,29 % | 225 000 | 219 285 567 | \+9,29 % | 225 000 |
+| + | Prévision indicative 2024 | 221 086 898 | \+0,82 % | 66 000 | 221 086 898 | \+0,82 % | 66 000 |
+| + | Prévision indicative 2025 | 222 722 429 | \+0,74 % |  | 222 722 429 | \+0,74 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 22 902 069 |  | 2 050 000 | 24 133 295 |  | 2 050 000 |
+| + | PLF 2023 | 27 324 126 | \+19,31 % | 4 354 000 | 27 369 636 | \+13,41 % | 4 354 000 |
+| + | Prévision indicative 2024 | 24 268 567 | -11,18 % | 4 354 000 | 27 564 473 | \+0,71 % | 4 354 000 |
+| + | Prévision indicative 2025 | 37 826 879 | \+55,87 % | 4 354 000 | 27 489 473 | -0,27 % | 4 354 000 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 2 075 000 |  |  | 1 753 066 |  |  |
+| + | PLF 2023 | 775 000 | -62,65 % |  | 700 000 | -60,07 % |  |
+| + | Prévision indicative 2024 | 775 000 |  |  | 700 000 |  |  |
+| + | Prévision indicative 2025 | 700 000 | -9,68 % |  | 775 000 | \+10,71 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 49 700 |  |  | 49 700 |  |  |
+| + | PLF 2023 | 60 800 | \+22,33 % |  | 60 800 | \+22,33 % |  |
+| + | Prévision indicative 2024 | 60 800 |  |  | 60 800 |  |  |
+| + | Prévision indicative 2025 | 60 800 |  |  | 60 800 |  |  |
+| › 340 – Haut Conseil des finances publiques |  | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel |  | 1 302 215 | -100,00 % |  | 1 302 215 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement |  | 45 139 | -100,00 % |  | 45 139 | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention |  | 5 000 | -100,00 % |  | 5 000 | -100,00 % |  |
+| Totaux | LFI 2022 | 713 408 266 |  | 2 250 000 | 753 651 216 |  | 2 250 000 |
+| + | PLF 2023 | 904 471 943 | \+26,78 % | 6 479 000 | 817 574 993 | \+8,48 % | 6 479 000 |
+| + | Prévision indicative 2024 | 787 220 377 | -12,96 % | 6 320 000 | 854 479 601 | \+4,51 % | 6 320 000 |
+| + | Prévision indicative 2025 | 804 707 443 | \+2,22 % | 6 254 000 | 872 984 475 | \+2,17 % | 6 254 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -796,52 +796,52 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t263 pages=28 -->
+<!-- tableau id=p028-t263 pages=28 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonction juridictionnelle : Conseil d'État | 30 364 052 | 0 | 0 | 30 364 052 | 22 867 |
-| + | 31 843 245 | 0 | 0 | 31 843 245 | 22 867 |
-| 02 – Fonction juridictionnelle : Cours administratives d'appel | 57 779 155 | 0 | 0 | 57 779 155 | 0 |
-| + | 59 606 950 | 0 | 0 | 59 606 950 | 0 |
-| 03 – Fonction juridictionnelle : Tribunaux administratifs | 175 268 769 | 0 | 0 | 175 268 769 | 0 |
-| + | 189 628 980 | 0 | 0 | 189 628 980 | 0 |
-| 04 – Fonction consultative | 16 801 070 | 0 | 0 | 16 801 070 | 0 |
-| + | 16 760 013 | 0 | 0 | 16 760 013 | 0 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | 8 865 245 | 0 | 0 | 8 865 245 | 0 |
-| + | 12 708 723 | 0 | 0 | 12 708 723 | 0 |
-| 06 – Soutien | 42 623 881 | 55 289 566 | 8 657 475 | 106 570 922 | 177 133 |
-| + | 48 123 806 | 153 214 845 | 52 014 850 | 253 353 501 | 177 133 |
-| 07 – Cour nationale du droit d'asile | 46 149 515 | 0 | 0 | 46 149 515 | 0 |
-| + | 47 987 866 | 0 | 0 | 47 987 866 | 0 |
-| Totaux | 377 851 687 | 55 289 566 | 8 657 475 | 441 798 728 | 200 000 |
-| + | 406 659 583 | 153 214 845 | 52 014 850 | 611 889 278 | 200 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonction juridictionnelle : Conseil d'État | LFI 2022 | 30 364 052 | 0 | 0 | 30 364 052 | 22 867 |
+| + | PLF 2023 | 31 843 245 | 0 | 0 | 31 843 245 | 22 867 |
+| 02 – Fonction juridictionnelle : Cours administratives d'appel | LFI 2022 | 57 779 155 | 0 | 0 | 57 779 155 | 0 |
+| + | PLF 2023 | 59 606 950 | 0 | 0 | 59 606 950 | 0 |
+| 03 – Fonction juridictionnelle : Tribunaux administratifs | LFI 2022 | 175 268 769 | 0 | 0 | 175 268 769 | 0 |
+| + | PLF 2023 | 189 628 980 | 0 | 0 | 189 628 980 | 0 |
+| 04 – Fonction consultative | LFI 2022 | 16 801 070 | 0 | 0 | 16 801 070 | 0 |
+| + | PLF 2023 | 16 760 013 | 0 | 0 | 16 760 013 | 0 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | LFI 2022 | 8 865 245 | 0 | 0 | 8 865 245 | 0 |
+| + | PLF 2023 | 12 708 723 | 0 | 0 | 12 708 723 | 0 |
+| 06 – Soutien | LFI 2022 | 42 623 881 | 55 289 566 | 8 657 475 | 106 570 922 | 177 133 |
+| + | PLF 2023 | 48 123 806 | 153 214 845 | 52 014 850 | 253 353 501 | 177 133 |
+| 07 – Cour nationale du droit d'asile | LFI 2022 | 46 149 515 | 0 | 0 | 46 149 515 | 0 |
+| + | PLF 2023 | 47 987 866 | 0 | 0 | 47 987 866 | 0 |
+| Totaux | LFI 2022 | 377 851 687 | 55 289 566 | 8 657 475 | 441 798 728 | 200 000 |
+| + | PLF 2023 | 406 659 583 | 153 214 845 | 52 014 850 | 611 889 278 | 200 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p028-t527 pages=28 -->
+<!-- tableau id=p028-t527 pages=28 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonction juridictionnelle : Conseil d'État | 30 364 052 | 0 | 0 | 30 364 052 | 22 867 |
-| + | 31 843 245 | 0 | 0 | 31 843 245 | 22 867 |
-| 02 – Fonction juridictionnelle : Cours administratives d'appel | 57 779 155 | 0 | 0 | 57 779 155 | 0 |
-| + | 59 606 950 | 0 | 0 | 59 606 950 | 0 |
-| 03 – Fonction juridictionnelle : Tribunaux administratifs | 175 268 769 | 0 | 0 | 175 268 769 | 0 |
-| + | 189 628 980 | 0 | 0 | 189 628 980 | 0 |
-| 04 – Fonction consultative | 16 801 070 | 0 | 0 | 16 801 070 | 0 |
-| + | 16 760 013 | 0 | 0 | 16 760 013 | 0 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | 8 865 245 | 0 | 0 | 8 865 245 | 0 |
-| + | 12 708 723 | 0 | 0 | 12 708 723 | 0 |
-| 06 – Soutien | 42 623 881 | 71 348 449 | 31 932 250 | 145 904 580 | 177 133 |
-| + | 48 123 806 | 81 905 762 | 36 456 473 | 166 486 041 | 177 133 |
-| 07 – Cour nationale du droit d'asile | 46 149 515 | 0 | 0 | 46 149 515 | 0 |
-| + | 47 987 866 | 0 | 0 | 47 987 866 | 0 |
-| Totaux | 377 851 687 | 71 348 449 | 31 932 250 | 481 132 386 | 200 000 |
-| + | 406 659 583 | 81 905 762 | 36 456 473 | 525 021 818 | 200 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonction juridictionnelle : Conseil d'État | LFI 2022 | 30 364 052 | 0 | 0 | 30 364 052 | 22 867 |
+| + | PLF 2023 | 31 843 245 | 0 | 0 | 31 843 245 | 22 867 |
+| 02 – Fonction juridictionnelle : Cours administratives d'appel | LFI 2022 | 57 779 155 | 0 | 0 | 57 779 155 | 0 |
+| + | PLF 2023 | 59 606 950 | 0 | 0 | 59 606 950 | 0 |
+| 03 – Fonction juridictionnelle : Tribunaux administratifs | LFI 2022 | 175 268 769 | 0 | 0 | 175 268 769 | 0 |
+| + | PLF 2023 | 189 628 980 | 0 | 0 | 189 628 980 | 0 |
+| 04 – Fonction consultative | LFI 2022 | 16 801 070 | 0 | 0 | 16 801 070 | 0 |
+| + | PLF 2023 | 16 760 013 | 0 | 0 | 16 760 013 | 0 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | LFI 2022 | 8 865 245 | 0 | 0 | 8 865 245 | 0 |
+| + | PLF 2023 | 12 708 723 | 0 | 0 | 12 708 723 | 0 |
+| 06 – Soutien | LFI 2022 | 42 623 881 | 71 348 449 | 31 932 250 | 145 904 580 | 177 133 |
+| + | PLF 2023 | 48 123 806 | 81 905 762 | 36 456 473 | 166 486 041 | 177 133 |
+| 07 – Cour nationale du droit d'asile | LFI 2022 | 46 149 515 | 0 | 0 | 46 149 515 | 0 |
+| + | PLF 2023 | 47 987 866 | 0 | 0 | 47 987 866 | 0 |
+| Totaux | LFI 2022 | 377 851 687 | 71 348 449 | 31 932 250 | 481 132 386 | 200 000 |
+| + | PLF 2023 | 406 659 583 | 81 905 762 | 36 456 473 | 525 021 818 | 200 000 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -849,56 +849,56 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p029-t226 pages=29 -->
+<!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 377 851 687 | 22 867 | 377 851 687 | 22 867 |
-| + | 406 659 583 | 22 867 | 406 659 583 | 22 867 |
-| + | 415 488 314 | 22 867 | 415 488 314 | 22 867 |
-| + | 423 534 269 | 22 867 | 423 534 269 | 22 867 |
-| 3 - Dépenses de fonctionnement | 55 289 566 | 177 133 | 71 348 449 | 177 133 |
-| + | 153 214 845 | 177 133 | 81 905 762 | 177 133 |
-| + | 67 042 120 | 177 133 | 85 095 636 | 177 133 |
-| + | 59 139 220 | 177 133 | 87 051 884 | 177 133 |
-| 5 - Dépenses d’investissement | 8 657 475 |  | 31 932 250 |  |
-| + | 52 014 850 |  | 36 456 473 |  |
-| + | 13 591 506 |  | 59 576 308 |  |
-| + | 15 816 674 |  | 66 443 448 |  |
-| Totaux | 441 798 728 | 200 000 | 481 132 386 | 200 000 |
-| + | 611 889 278 | 200 000 | 525 021 818 | 200 000 |
-| + | 496 121 940 | 200 000 | 560 160 258 | 200 000 |
-| + | 498 490 163 | 200 000 | 577 029 601 | 200 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 377 851 687 | 22 867 | 377 851 687 | 22 867 |
+| + | PLF 2023 | 406 659 583 | 22 867 | 406 659 583 | 22 867 |
+| + | Prévision indicative 2024 | 415 488 314 | 22 867 | 415 488 314 | 22 867 |
+| + | Prévision indicative 2025 | 423 534 269 | 22 867 | 423 534 269 | 22 867 |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 55 289 566 | 177 133 | 71 348 449 | 177 133 |
+| + | PLF 2023 | 153 214 845 | 177 133 | 81 905 762 | 177 133 |
+| + | Prévision indicative 2024 | 67 042 120 | 177 133 | 85 095 636 | 177 133 |
+| + | Prévision indicative 2025 | 59 139 220 | 177 133 | 87 051 884 | 177 133 |
+| 5 - Dépenses d’investissement | LFI 2022 | 8 657 475 |  | 31 932 250 |  |
+| + | PLF 2023 | 52 014 850 |  | 36 456 473 |  |
+| + | Prévision indicative 2024 | 13 591 506 |  | 59 576 308 |  |
+| + | Prévision indicative 2025 | 15 816 674 |  | 66 443 448 |  |
+| Totaux | LFI 2022 | 441 798 728 | 200 000 | 481 132 386 | 200 000 |
+| + | PLF 2023 | 611 889 278 | 200 000 | 525 021 818 | 200 000 |
+| + | Prévision indicative 2024 | 496 121 940 | 200 000 | 560 160 258 | 200 000 |
+| + | Prévision indicative 2025 | 498 490 163 | 200 000 | 577 029 601 | 200 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p029-t514 pages=29 -->
+<!-- tableau id=p029-t514 pages=29 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 377 851 687 | 22 867 | 377 851 687 | 22 867 |
-| + | 406 659 583 | 22 867 | 406 659 583 | 22 867 |
-| 21 – Rémunérations d’activité | 240 123 336 | 22 867 | 240 123 336 | 22 867 |
-| + | 262 207 682 | 22 867 | 262 207 682 | 22 867 |
-| 22 – Cotisations et contributions sociales | 135 059 309 |  | 135 059 309 |  |
-| + | 142 206 023 |  | 142 206 023 |  |
-| 23 – Prestations sociales et allocations diverses | 2 669 042 |  | 2 669 042 |  |
-| + | 2 245 878 |  | 2 245 878 |  |
-| 3 – Dépenses de fonctionnement | 55 289 566 | 177 133 | 71 348 449 | 177 133 |
-| + | 153 214 845 | 177 133 | 81 905 762 | 177 133 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 55 289 566 | 177 133 | 71 348 449 | 177 133 |
-| + | 153 214 845 | 177 133 | 81 905 762 | 177 133 |
-| 5 – Dépenses d’investissement | 8 657 475 |  | 31 932 250 |  |
-| + | 52 014 850 |  | 36 456 473 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 8 657 475 |  | 28 972 250 |  |
-| + | 47 776 570 |  | 30 780 393 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État |  |  | 2 960 000 |  |
-| + | 4 238 280 |  | 5 676 080 |  |
-| Totaux | 441 798 728 | 200 000 | 481 132 386 | 200 000 |
-| + | 611 889 278 | 200 000 | 525 021 818 | 200 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 377 851 687 | 22 867 | 377 851 687 | 22 867 |
+| + | PLF 2023 | 406 659 583 | 22 867 | 406 659 583 | 22 867 |
+| 21 – Rémunérations d’activité | LFI 2022 | 240 123 336 | 22 867 | 240 123 336 | 22 867 |
+| + | PLF 2023 | 262 207 682 | 22 867 | 262 207 682 | 22 867 |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 135 059 309 |  | 135 059 309 |  |
+| + | PLF 2023 | 142 206 023 |  | 142 206 023 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 2 669 042 |  | 2 669 042 |  |
+| + | PLF 2023 | 2 245 878 |  | 2 245 878 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 55 289 566 | 177 133 | 71 348 449 | 177 133 |
+| + | PLF 2023 | 153 214 845 | 177 133 | 81 905 762 | 177 133 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 55 289 566 | 177 133 | 71 348 449 | 177 133 |
+| + | PLF 2023 | 153 214 845 | 177 133 | 81 905 762 | 177 133 |
+| 5 – Dépenses d’investissement | LFI 2022 | 8 657 475 |  | 31 932 250 |  |
+| + | PLF 2023 | 52 014 850 |  | 36 456 473 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 8 657 475 |  | 28 972 250 |  |
+| + | PLF 2023 | 47 776 570 |  | 30 780 393 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 |  |  | 2 960 000 |  |
+| + | PLF 2023 | 4 238 280 |  | 5 676 080 |  |
+| Totaux | LFI 2022 | 441 798 728 | 200 000 | 481 132 386 | 200 000 |
+| + | PLF 2023 | 611 889 278 | 200 000 | 525 021 818 | 200 000 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1855,44 +1855,44 @@ Cet indicateur a vocation à traduire la volonté politique de certaines collect
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p053-t263 pages=53 -->
+<!-- tableau id=p053-t263 pages=53 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales | 25 147 582 | 5 078 230 | 30 225 812 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 02 – Fonctionnement de l'institution | 9 302 863 | 3 201 501 | 12 504 364 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 03 – Communication et international | 1 067 892 | 780 644 | 1 848 536 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 04 – Travaux consultatifs | 0 | 0 | 0 | 0 |
-| + | 25 675 201 | 6 552 740 | 32 227 941 | 0 |
-| 05 – Fonctions supports à l'institution | 0 | 0 | 0 | 0 |
-| + | 10 284 464 | 2 624 767 | 12 909 231 | 1 700 000 |
-| Totaux | 35 518 337 | 9 060 375 | 44 578 712 | 0 |
-| + | 35 959 665 | 9 177 507 | 45 137 172 | 1 700 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Représentation des activités économiques et sociales | LFI 2022 | 25 147 582 | 5 078 230 | 30 225 812 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 |
+| 02 – Fonctionnement de l'institution | LFI 2022 | 9 302 863 | 3 201 501 | 12 504 364 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 |
+| 03 – Communication et international | LFI 2022 | 1 067 892 | 780 644 | 1 848 536 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 |
+| 04 – Travaux consultatifs | LFI 2022 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 25 675 201 | 6 552 740 | 32 227 941 | 0 |
+| 05 – Fonctions supports à l'institution | LFI 2022 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 10 284 464 | 2 624 767 | 12 909 231 | 1 700 000 |
+| Totaux | LFI 2022 | 35 518 337 | 9 060 375 | 44 578 712 | 0 |
+| + | PLF 2023 | 35 959 665 | 9 177 507 | 45 137 172 | 1 700 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p053-t484 pages=53 -->
+<!-- tableau id=p053-t484 pages=53 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales | 25 147 582 | 5 078 230 | 30 225 812 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 02 – Fonctionnement de l'institution | 9 302 863 | 3 201 501 | 12 504 364 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 03 – Communication et international | 1 067 892 | 780 644 | 1 848 536 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 04 – Travaux consultatifs | 0 | 0 | 0 | 0 |
-| + | 25 675 201 | 6 552 740 | 32 227 941 | 0 |
-| 05 – Fonctions supports à l'institution | 0 | 0 | 0 | 0 |
-| + | 10 284 464 | 2 624 767 | 12 909 231 | 1 700 000 |
-| Totaux | 35 518 337 | 9 060 375 | 44 578 712 | 0 |
-| + | 35 959 665 | 9 177 507 | 45 137 172 | 1 700 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Représentation des activités économiques et sociales | LFI 2022 | 25 147 582 | 5 078 230 | 30 225 812 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 |
+| 02 – Fonctionnement de l'institution | LFI 2022 | 9 302 863 | 3 201 501 | 12 504 364 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 |
+| 03 – Communication et international | LFI 2022 | 1 067 892 | 780 644 | 1 848 536 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 |
+| 04 – Travaux consultatifs | LFI 2022 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 25 675 201 | 6 552 740 | 32 227 941 | 0 |
+| 05 – Fonctions supports à l'institution | LFI 2022 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 10 284 464 | 2 624 767 | 12 909 231 | 1 700 000 |
+| Totaux | LFI 2022 | 35 518 337 | 9 060 375 | 44 578 712 | 0 |
+| + | PLF 2023 | 35 959 665 | 9 177 507 | 45 137 172 | 1 700 000 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1900,46 +1900,46 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p054-t226 pages=54 -->
+<!-- tableau id=p054-t226 pages=54 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 35 518 337 |  | 35 518 337 |  |
-| + | 35 959 665 | 170 000 | 35 959 665 | 170 000 |
-| + | 35 829 665 | 170 000 | 35 829 665 | 170 000 |
-| + | 35 829 665 | 170 000 | 35 829 665 | 170 000 |
-| 3 - Dépenses de fonctionnement | 9 060 375 |  | 9 060 375 |  |
-| + | 9 177 507 | 1 530 000 | 9 177 507 | 1 530 000 |
-| + | 9 077 507 | 1 530 000 | 9 077 507 | 1 530 000 |
-| + | 9 077 507 | 1 530 000 | 9 077 507 | 1 530 000 |
-| Totaux | 44 578 712 |  | 44 578 712 |  |
-| + | 45 137 172 | 1 700 000 | 45 137 172 | 1 700 000 |
-| + | 44 907 172 | 1 700 000 | 44 907 172 | 1 700 000 |
-| + | 44 907 172 | 1 700 000 | 44 907 172 | 1 700 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 35 518 337 |  | 35 518 337 |  |
+| + | PLF 2023 | 35 959 665 | 170 000 | 35 959 665 | 170 000 |
+| + | Prévision indicative 2024 | 35 829 665 | 170 000 | 35 829 665 | 170 000 |
+| + | Prévision indicative 2025 | 35 829 665 | 170 000 | 35 829 665 | 170 000 |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 9 060 375 |  | 9 060 375 |  |
+| + | PLF 2023 | 9 177 507 | 1 530 000 | 9 177 507 | 1 530 000 |
+| + | Prévision indicative 2024 | 9 077 507 | 1 530 000 | 9 077 507 | 1 530 000 |
+| + | Prévision indicative 2025 | 9 077 507 | 1 530 000 | 9 077 507 | 1 530 000 |
+| Totaux | LFI 2022 | 44 578 712 |  | 44 578 712 |  |
+| + | PLF 2023 | 45 137 172 | 1 700 000 | 45 137 172 | 1 700 000 |
+| + | Prévision indicative 2024 | 44 907 172 | 1 700 000 | 44 907 172 | 1 700 000 |
+| + | Prévision indicative 2025 | 44 907 172 | 1 700 000 | 44 907 172 | 1 700 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p054-t517 pages=54 -->
+<!-- tableau id=p054-t517 pages=54 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 35 518 337 |  | 35 518 337 |  |
-| + | 35 959 665 | 170 000 | 35 959 665 | 170 000 |
-| 21 – Rémunérations d’activité | 28 493 675 |  | 28 493 675 |  |
-| + | 28 767 731 | 170 000 | 28 767 731 | 170 000 |
-| 22 – Cotisations et contributions sociales | 6 722 064 |  | 6 722 064 |  |
-| + | 6 832 335 |  | 6 832 335 |  |
-| 23 – Prestations sociales et allocations diverses | 302 598 |  | 302 598 |  |
-| + | 359 599 |  | 359 599 |  |
-| 3 – Dépenses de fonctionnement | 9 060 375 |  | 9 060 375 |  |
-| + | 9 177 507 | 1 530 000 | 9 177 507 | 1 530 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 9 060 375 |  | 9 060 375 |  |
-| + | 9 177 507 | 1 530 000 | 9 177 507 | 1 530 000 |
-| Totaux | 44 578 712 |  | 44 578 712 |  |
-| + | 45 137 172 | 1 700 000 | 45 137 172 | 1 700 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 35 518 337 |  | 35 518 337 |  |
+| + | PLF 2023 | 35 959 665 | 170 000 | 35 959 665 | 170 000 |
+| 21 – Rémunérations d’activité | LFI 2022 | 28 493 675 |  | 28 493 675 |  |
+| + | PLF 2023 | 28 767 731 | 170 000 | 28 767 731 | 170 000 |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 6 722 064 |  | 6 722 064 |  |
+| + | PLF 2023 | 6 832 335 |  | 6 832 335 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 302 598 |  | 302 598 |  |
+| + | PLF 2023 | 359 599 |  | 359 599 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 9 060 375 |  | 9 060 375 |  |
+| + | PLF 2023 | 9 177 507 | 1 530 000 | 9 177 507 | 1 530 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 9 060 375 |  | 9 060 375 |  |
+| + | PLF 2023 | 9 177 507 | 1 530 000 | 9 177 507 | 1 530 000 |
+| Totaux | LFI 2022 | 44 578 712 |  | 44 578 712 |  |
+| + | PLF 2023 | 45 137 172 | 1 700 000 | 45 137 172 | 1 700 000 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -2689,58 +2689,58 @@ Compte tenu de ces incertitudes et du fait que le nouveau régime de responsabil
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p074-t263 pages=74 -->
+<!-- tableau id=p074-t263 pages=74 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Examen des comptes publics | 43 661 119 | 530 000 | 0 | 0 | 44 191 119 | 2 000 000 |
-| + | 48 793 718 | 430 000 | 0 | 0 | 49 223 718 | 4 463 000 |
-| 22 – Contrôle des finances publiques | 16 921 308 | 0 | 0 | 0 | 16 921 308 | 0 |
-| + | 18 013 299 | 0 | 0 | 0 | 18 013 299 | 0 |
-| 23 – Contrôle des gestions publiques | 63 924 231 | 0 | 0 | 0 | 63 924 231 | 0 |
-| + | 68 085 012 | 0 | 0 | 0 | 68 085 012 | 0 |
-| 24 – Evaluation des politiques publiques | 35 884 817 | 0 | 0 | 0 | 35 884 817 | 0 |
-| + | 39 392 213 | 0 | 0 | 0 | 39 392 213 | 0 |
-| 25 – Information des citoyens | 7 543 330 | 0 | 0 | 0 | 7 543 330 | 0 |
-| + | 8 169 233 | 0 | 0 | 0 | 8 169 233 | 0 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | 5 058 351 | 0 | 0 | 0 | 5 058 351 | 0 |
-| + | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
-| gestionnaires publics |  |  |  |  |  |  |
-| 27 – Pilotage et soutien des juridictions financières | 27 658 547 | 22 372 069 | 2 075 000 | 49 700 | 52 155 316 | 50 000 |
-| + | 30 240 801 | 26 894 126 | 775 000 | 60 800 | 57 970 727 | 116 000 |
-| 28 – Gouvernance des Finances publiques | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 320 333 | 0 | 0 | 0 | 1 320 333 | 0 |
-| Totaux | 200 651 703 | 22 902 069 | 2 075 000 | 49 700 | 225 678 472 | 2 050 000 |
-| + | 219 285 567 | 27 324 126 | 775 000 | 60 800 | 247 445 493 | 4 579 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Examen des comptes publics | LFI 2022 | 43 661 119 | 530 000 | 0 | 0 | 44 191 119 | 2 000 000 |
+| + | PLF 2023 | 48 793 718 | 430 000 | 0 | 0 | 49 223 718 | 4 463 000 |
+| 22 – Contrôle des finances publiques | LFI 2022 | 16 921 308 | 0 | 0 | 0 | 16 921 308 | 0 |
+| + | PLF 2023 | 18 013 299 | 0 | 0 | 0 | 18 013 299 | 0 |
+| 23 – Contrôle des gestions publiques | LFI 2022 | 63 924 231 | 0 | 0 | 0 | 63 924 231 | 0 |
+| + | PLF 2023 | 68 085 012 | 0 | 0 | 0 | 68 085 012 | 0 |
+| 24 – Evaluation des politiques publiques | LFI 2022 | 35 884 817 | 0 | 0 | 0 | 35 884 817 | 0 |
+| + | PLF 2023 | 39 392 213 | 0 | 0 | 0 | 39 392 213 | 0 |
+| 25 – Information des citoyens | LFI 2022 | 7 543 330 | 0 | 0 | 0 | 7 543 330 | 0 |
+| + | PLF 2023 | 8 169 233 | 0 | 0 | 0 | 8 169 233 | 0 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des | LFI 2022 | 5 058 351 | 0 | 0 | 0 | 5 058 351 | 0 |
+| + | PLF 2023 | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
+| + gestionnaires publics |  |  |  |  |  |  |  |
+| 27 – Pilotage et soutien des juridictions financières | LFI 2022 | 27 658 547 | 22 372 069 | 2 075 000 | 49 700 | 52 155 316 | 50 000 |
+| + | PLF 2023 | 30 240 801 | 26 894 126 | 775 000 | 60 800 | 57 970 727 | 116 000 |
+| 28 – Gouvernance des Finances publiques | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 1 320 333 | 0 | 0 | 0 | 1 320 333 | 0 |
+| Totaux | LFI 2022 | 200 651 703 | 22 902 069 | 2 075 000 | 49 700 | 225 678 472 | 2 050 000 |
+| + | PLF 2023 | 219 285 567 | 27 324 126 | 775 000 | 60 800 | 247 445 493 | 4 579 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p074-t557 pages=74 -->
+<!-- tableau id=p074-t557 pages=74 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Examen des comptes publics | 43 661 119 | 540 295 | 0 | 0 | 44 201 414 | 2 000 000 |
-| + | 48 793 718 | 430 000 | 0 | 0 | 49 223 718 | 4 463 000 |
-| 22 – Contrôle des finances publiques | 16 921 308 | 0 | 0 | 0 | 16 921 308 | 0 |
-| + | 18 013 299 | 0 | 0 | 0 | 18 013 299 | 0 |
-| 23 – Contrôle des gestions publiques | 63 924 231 | 0 | 0 | 0 | 63 924 231 | 0 |
-| + | 68 085 012 | 0 | 0 | 0 | 68 085 012 | 0 |
-| 24 – Evaluation des politiques publiques | 35 884 817 | 0 | 0 | 0 | 35 884 817 | 0 |
-| + | 39 392 213 | 0 | 0 | 0 | 39 392 213 | 0 |
-| 25 – Information des citoyens | 7 543 330 | 0 | 0 | 0 | 7 543 330 | 0 |
-| + | 8 169 233 | 0 | 0 | 0 | 8 169 233 | 0 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | 5 058 351 | 0 | 0 | 0 | 5 058 351 | 0 |
-| + | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
-| gestionnaires publics |  |  |  |  |  |  |
-| 27 – Pilotage et soutien des juridictions financières | 27 658 547 | 23 593 000 | 1 753 066 | 49 700 | 53 054 313 | 50 000 |
-| + | 30 240 801 | 26 939 636 | 700 000 | 60 800 | 57 941 237 | 116 000 |
-| 28 – Gouvernance des Finances publiques | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 320 333 | 0 | 0 | 0 | 1 320 333 | 0 |
-| Totaux | 200 651 703 | 24 133 295 | 1 753 066 | 49 700 | 226 587 764 | 2 050 000 |
-| + | 219 285 567 | 27 369 636 | 700 000 | 60 800 | 247 416 003 | 4 579 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Examen des comptes publics | LFI 2022 | 43 661 119 | 540 295 | 0 | 0 | 44 201 414 | 2 000 000 |
+| + | PLF 2023 | 48 793 718 | 430 000 | 0 | 0 | 49 223 718 | 4 463 000 |
+| 22 – Contrôle des finances publiques | LFI 2022 | 16 921 308 | 0 | 0 | 0 | 16 921 308 | 0 |
+| + | PLF 2023 | 18 013 299 | 0 | 0 | 0 | 18 013 299 | 0 |
+| 23 – Contrôle des gestions publiques | LFI 2022 | 63 924 231 | 0 | 0 | 0 | 63 924 231 | 0 |
+| + | PLF 2023 | 68 085 012 | 0 | 0 | 0 | 68 085 012 | 0 |
+| 24 – Evaluation des politiques publiques | LFI 2022 | 35 884 817 | 0 | 0 | 0 | 35 884 817 | 0 |
+| + | PLF 2023 | 39 392 213 | 0 | 0 | 0 | 39 392 213 | 0 |
+| 25 – Information des citoyens | LFI 2022 | 7 543 330 | 0 | 0 | 0 | 7 543 330 | 0 |
+| + | PLF 2023 | 8 169 233 | 0 | 0 | 0 | 8 169 233 | 0 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des | LFI 2022 | 5 058 351 | 0 | 0 | 0 | 5 058 351 | 0 |
+| + | PLF 2023 | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
+| + gestionnaires publics |  |  |  |  |  |  |  |
+| 27 – Pilotage et soutien des juridictions financières | LFI 2022 | 27 658 547 | 23 593 000 | 1 753 066 | 49 700 | 53 054 313 | 50 000 |
+| + | PLF 2023 | 30 240 801 | 26 939 636 | 700 000 | 60 800 | 57 941 237 | 116 000 |
+| 28 – Gouvernance des Finances publiques | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 1 320 333 | 0 | 0 | 0 | 1 320 333 | 0 |
+| Totaux | LFI 2022 | 200 651 703 | 24 133 295 | 1 753 066 | 49 700 | 226 587 764 | 2 050 000 |
+| + | PLF 2023 | 219 285 567 | 27 369 636 | 700 000 | 60 800 | 247 416 003 | 4 579 000 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -2748,31 +2748,31 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p075-t226 pages=75 -->
+<!-- tableau id=p075-t226 pages=75 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 200 651 703 |  | 200 651 703 |  |
-| + | 219 285 567 | 225 000 | 219 285 567 | 225 000 |
-| + | 221 086 898 | 66 000 | 221 086 898 | 66 000 |
-| + | 222 722 429 |  | 222 722 429 |  |
-| 3 - Dépenses de fonctionnement | 22 902 069 | 2 050 000 | 24 133 295 | 2 050 000 |
-| + | 27 324 126 | 4 354 000 | 27 369 636 | 4 354 000 |
-| + | 24 268 567 | 4 354 000 | 27 564 473 | 4 354 000 |
-| + | 37 826 879 | 4 354 000 | 27 489 473 | 4 354 000 |
-| 5 - Dépenses d’investissement | 2 075 000 |  | 1 753 066 |  |
-| + | 775 000 |  | 700 000 |  |
-| + | 775 000 |  | 700 000 |  |
-| + | 700 000 |  | 775 000 |  |
-| 6 - Dépenses d’intervention | 49 700 |  | 49 700 |  |
-| + | 60 800 |  | 60 800 |  |
-| + | 60 800 |  | 60 800 |  |
-| + | 60 800 |  | 60 800 |  |
-| Totaux | 225 678 472 | 2 050 000 | 226 587 764 | 2 050 000 |
-| + | 247 445 493 | 4 579 000 | 247 416 003 | 4 579 000 |
-| + | 246 191 265 | 4 420 000 | 249 412 171 | 4 420 000 |
-| + | 261 310 108 | 4 354 000 | 251 047 702 | 4 354 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 200 651 703 |  | 200 651 703 |  |
+| + | PLF 2023 | 219 285 567 | 225 000 | 219 285 567 | 225 000 |
+| + | Prévision indicative 2024 | 221 086 898 | 66 000 | 221 086 898 | 66 000 |
+| + | Prévision indicative 2025 | 222 722 429 |  | 222 722 429 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 22 902 069 | 2 050 000 | 24 133 295 | 2 050 000 |
+| + | PLF 2023 | 27 324 126 | 4 354 000 | 27 369 636 | 4 354 000 |
+| + | Prévision indicative 2024 | 24 268 567 | 4 354 000 | 27 564 473 | 4 354 000 |
+| + | Prévision indicative 2025 | 37 826 879 | 4 354 000 | 27 489 473 | 4 354 000 |
+| 5 - Dépenses d’investissement | LFI 2022 | 2 075 000 |  | 1 753 066 |  |
+| + | PLF 2023 | 775 000 |  | 700 000 |  |
+| + | Prévision indicative 2024 | 775 000 |  | 700 000 |  |
+| + | Prévision indicative 2025 | 700 000 |  | 775 000 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 49 700 |  | 49 700 |  |
+| + | PLF 2023 | 60 800 |  | 60 800 |  |
+| + | Prévision indicative 2024 | 60 800 |  | 60 800 |  |
+| + | Prévision indicative 2025 | 60 800 |  | 60 800 |  |
+| Totaux | LFI 2022 | 225 678 472 | 2 050 000 | 226 587 764 | 2 050 000 |
+| + | PLF 2023 | 247 445 493 | 4 579 000 | 247 416 003 | 4 579 000 |
+| + | Prévision indicative 2024 | 246 191 265 | 4 420 000 | 249 412 171 | 4 420 000 |
+| + | Prévision indicative 2025 | 261 310 108 | 4 354 000 | 251 047 702 | 4 354 000 |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -2780,35 +2780,35 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p076-t222 pages=76 -->
+<!-- tableau id=p076-t222 pages=76 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 200 651 703 |  | 200 651 703 |  |
-| + | 219 285 567 | 225 000 | 219 285 567 | 225 000 |
-| 21 – Rémunérations d’activité | 130 395 283 |  | 130 395 283 |  |
-| + | 143 754 906 | 225 000 | 143 754 906 | 225 000 |
-| 22 – Cotisations et contributions sociales | 69 530 138 |  | 69 530 138 |  |
-| + | 74 326 065 |  | 74 326 065 |  |
-| 23 – Prestations sociales et allocations diverses | 726 282 |  | 726 282 |  |
-| + | 1 204 596 |  | 1 204 596 |  |
-| 3 – Dépenses de fonctionnement | 22 902 069 | 2 050 000 | 24 133 295 | 2 050 000 |
-| + | 27 324 126 | 4 354 000 | 27 369 636 | 4 354 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 22 902 069 | 2 050 000 | 24 133 295 | 2 050 000 |
-| + | 27 324 126 | 4 354 000 | 27 369 636 | 4 354 000 |
-| 5 – Dépenses d’investissement | 2 075 000 |  | 1 753 066 |  |
-| + | 775 000 |  | 700 000 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 675 000 |  | 653 066 |  |
-| + | 175 000 |  | 100 000 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 1 400 000 |  | 1 100 000 |  |
-| + | 600 000 |  | 600 000 |  |
-| 6 – Dépenses d’intervention | 49 700 |  | 49 700 |  |
-| + | 60 800 |  | 60 800 |  |
-| 64 – Transferts aux autres collectivités | 49 700 |  | 49 700 |  |
-| + | 60 800 |  | 60 800 |  |
-| Totaux | 225 678 472 | 2 050 000 | 226 587 764 | 2 050 000 |
-| + | 247 445 493 | 4 579 000 | 247 416 003 | 4 579 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 200 651 703 |  | 200 651 703 |  |
+| + | PLF 2023 | 219 285 567 | 225 000 | 219 285 567 | 225 000 |
+| 21 – Rémunérations d’activité | LFI 2022 | 130 395 283 |  | 130 395 283 |  |
+| + | PLF 2023 | 143 754 906 | 225 000 | 143 754 906 | 225 000 |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 69 530 138 |  | 69 530 138 |  |
+| + | PLF 2023 | 74 326 065 |  | 74 326 065 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 726 282 |  | 726 282 |  |
+| + | PLF 2023 | 1 204 596 |  | 1 204 596 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 22 902 069 | 2 050 000 | 24 133 295 | 2 050 000 |
+| + | PLF 2023 | 27 324 126 | 4 354 000 | 27 369 636 | 4 354 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 22 902 069 | 2 050 000 | 24 133 295 | 2 050 000 |
+| + | PLF 2023 | 27 324 126 | 4 354 000 | 27 369 636 | 4 354 000 |
+| 5 – Dépenses d’investissement | LFI 2022 | 2 075 000 |  | 1 753 066 |  |
+| + | PLF 2023 | 775 000 |  | 700 000 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 675 000 |  | 653 066 |  |
+| + | PLF 2023 | 175 000 |  | 100 000 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 | 1 400 000 |  | 1 100 000 |  |
+| + | PLF 2023 | 600 000 |  | 600 000 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 49 700 |  | 49 700 |  |
+| + | PLF 2023 | 60 800 |  | 60 800 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 49 700 |  | 49 700 |  |
+| + | PLF 2023 | 60 800 |  | 60 800 |  |
+| Totaux | LFI 2022 | 225 678 472 | 2 050 000 | 226 587 764 | 2 050 000 |
+| + | PLF 2023 | 247 445 493 | 4 579 000 | 247 416 003 | 4 579 000 |
 <!-- /tableau -->
 
 <!-- p. 77 -->

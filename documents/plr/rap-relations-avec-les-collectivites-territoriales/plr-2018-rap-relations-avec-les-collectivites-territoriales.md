@@ -231,34 +231,33 @@ Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation 
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 017 569 954 | 3 607 912 667 | 3 181 344 847 | 3 412 359 830 |
-| + | 3 935 122 512 | 3 495 818 065 | 2 930 036 491 | 3 304 833 373 |
-| › 01 – Soutien aux projets des communes et groupements de communes | 1 680 779 990 | 1 855 279 990 | 1 134 554 883 | 1 417 727 153 |
-| + | 1 527 125 733 | 1 761 131 610 | 879 842 579 | 1 336 677 797 |
-| › 02 – Dotation générale de décentralisation des communes | 184 308 258 | 130 308 258 | 144 308 258 | 130 308 258 |
-| + | 130 340 458 | 130 192 537 | 130 152 665 | 130 358 885 |
-| › 03 – Soutien aux projets des départements et des régions | 215 855 969 | 211 855 969 | 215 855 969 | 461 855 969 |
-| + | 660 090 806 | 188 362 749 | 409 855 225 | 421 533 115 |
-| › 04 – Dotation générale de décentralisation des départements | 265 337 672 | 265 431 439 | 265 337 672 | 265 431 439 |
-| + | 265 466 928 | 265 762 938 | 265 466 928 | 265 762 938 |
-| › 05 – Dotation générale de décentralisation des régions | 993 728 778 | 908 959 424 | 993 728 778 | 908 959 424 |
-| + | 1 011 612 143 | 913 794 364 | 1 011 612 143 | 913 794 364 |
-| › 06 – Dotation générale de décentralisation concours particuliers | 227 559 287 | 236 077 587 | 227 559 287 | 228 077 587 |
-| + | 227 667 391 | 235 858 916 | 227 071 995 | 236 454 313 |
-| › 07 – Soutien à l'investissement - Part métropoles | 450 000 000 | 0 | 200 000 000 | 0 |
-| + | 112 819 053 | 714 951 | 6 034 956 | 251 961 |
-| 122 – Concours spécifiques et administration | 289 433 459 | 184 761 872 | 254 486 784 | 249 481 164 |
-| + | 437 634 132 | 190 832 820 | 458 982 777 | 267 025 265 |
-| › 01 – Aides exceptionnelles aux collectivités territoriales | 147 559 603 | 42 000 000 | 112 559 603 | 106 665 967 |
-| + | 296 620 342 | 48 407 109 | 317 235 605 | 124 712 754 |
-| › 02 – Administration des relations avec les collectivités territoriales | 2 553 826 | 2 553 826 | 2 607 151 | 2 607 151 |
-| + | 1 699 316 | 2 223 338 | 2 432 698 | 2 110 138 |
-| › 04 – Dotations Outre-Mer | 139 320 030 | 140 208 046 | 139 320 030 | 140 208 046 |
-| + | 139 314 474 | 140 202 373 | 139 314 474 | 140 202 373 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | Prévision LFI y.c. FDC et ADP | 4 017 569 954 | 3 607 912 667 | 3 181 344 847 | 3 412 359 830 |
+| + | Consommation | 3 935 122 512 | 3 495 818 065 | 2 930 036 491 | 3 304 833 373 |
+| › 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI y.c. FDC et ADP | 1 680 779 990 | 1 855 279 990 | 1 134 554 883 | 1 417 727 153 |
+| + | Consommation | 1 527 125 733 | 1 761 131 610 | 879 842 579 | 1 336 677 797 |
+| › 02 – Dotation générale de décentralisation des communes | Prévision LFI y.c. FDC et ADP | 184 308 258 | 130 308 258 | 144 308 258 | 130 308 258 |
+| + | Consommation | 130 340 458 | 130 192 537 | 130 152 665 | 130 358 885 |
+| › 03 – Soutien aux projets des départements et des régions | Prévision LFI y.c. FDC et ADP | 215 855 969 | 211 855 969 | 215 855 969 | 461 855 969 |
+| + | Consommation | 660 090 806 | 188 362 749 | 409 855 225 | 421 533 115 |
+| › 04 – Dotation générale de décentralisation des départements | Prévision LFI y.c. FDC et ADP | 265 337 672 | 265 431 439 | 265 337 672 | 265 431 439 |
+| + | Consommation | 265 466 928 | 265 762 938 | 265 466 928 | 265 762 938 |
+| › 05 – Dotation générale de décentralisation des régions | Prévision LFI y.c. FDC et ADP | 993 728 778 | 908 959 424 | 993 728 778 | 908 959 424 |
+| + | Consommation | 1 011 612 143 | 913 794 364 | 1 011 612 143 | 913 794 364 |
+| › 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI y.c. FDC et ADP | 227 559 287 | 236 077 587 | 227 559 287 | 228 077 587 |
+| + | Consommation | 227 667 391 | 235 858 916 | 227 071 995 | 236 454 313 |
+| › 07 – Soutien à l'investissement - Part métropoles | Prévision LFI y.c. FDC et ADP | 450 000 000 | 0 | 200 000 000 | 0 |
+| + | Consommation | 112 819 053 | 714 951 | 6 034 956 | 251 961 |
+| 122 – Concours spécifiques et administration | Prévision LFI y.c. FDC et ADP | 289 433 459 | 184 761 872 | 254 486 784 | 249 481 164 |
+| + | Consommation | 437 634 132 | 190 832 820 | 458 982 777 | 267 025 265 |
+| › 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 147 559 603 | 42 000 000 | 112 559 603 | 106 665 967 |
+| + | Consommation | 296 620 342 | 48 407 109 | 317 235 605 | 124 712 754 |
+| › 02 – Administration des relations avec les collectivités territoriales | Prévision LFI y.c. FDC et ADP | 2 553 826 | 2 553 826 | 2 607 151 | 2 607 151 |
+| + | Consommation | 1 699 316 | 2 223 338 | 2 432 698 | 2 110 138 |
+| › 04 – Dotations Outre-Mer | Prévision LFI y.c. FDC et ADP | 139 320 030 | 140 208 046 | 139 320 030 | 140 208 046 |
+| + | Consommation | 139 314 474 | 140 202 373 | 139 314 474 | 140 202 373 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -266,30 +265,30 @@ Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation 
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t243 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
-| --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 017 569 954 | 3 607 912 667 | 3 181 344 847 | 3 412 359 830 |
-| + | 3 935 122 512 | 3 495 818 065 | 2 930 036 491 | 3 304 833 373 |
-| Titre 3. Dépenses de fonctionnement | 1 342 | 0 | 1 342 | 4 436 |
-| Titre 6. Dépenses d’intervention | 4 017 569 954 | 3 607 912 667 | 3 181 344 847 | 3 412 359 830 |
-| + | 3 935 121 170 | 3 495 818 065 | 2 930 035 149 | 3 304 828 937 |
-| 122 – Concours spécifiques et administration | 289 433 459 | 184 761 872 | 254 486 784 | 249 481 164 |
-| + | 437 634 132 | 190 832 820 | 458 982 777 | 267 025 265 |
-| › Titre 3. Dépenses de fonctionnement | 641 826 | 641 826 | 604 951 | 604 951 |
-| + | 1 296 986 | 1 640 894 | 1 645 832 | 1 459 833 |
-| › Titre 5. Dépenses d’investissement | 1 912 000 | 1 912 000 | 2 002 200 | 2 002 200 |
-| + | 402 330 | 490 013 | 773 904 | 557 805 |
-| › Titre 6. Dépenses d’intervention | 286 879 633 | 182 208 046 | 251 879 633 | 246 874 013 |
-| + | 435 934 816 | 188 701 913 | 456 563 041 | 265 007 627 |
-| Total des crédits prévus | 4 307 003 413 | 3 792 674 539 | 3 435 831 631 | 3 661 840 994 |
-| Total des crédits consommés dont : | 4 372 756 644 | 3 686 650 885 | 3 389 019 268 | 3 571 858 638 |
-| Titre 3. Dépenses de fonctionnement | 641 826 | 641 826 | 604 951 | 604 951 |
-| + | 1 298 328 | 1 640 894 | 1 647 174 | 1 464 269 |
-| Titre 5. Dépenses d’investissement | 1 912 000 | 1 912 000 | 2 002 200 | 2 002 200 |
-| + | 402 330 | 490 013 | 773 904 | 557 805 |
-| Titre 6. Dépenses d’intervention | 4 304 449 587 | 3 790 120 713 | 3 433 224 480 | 3 659 233 843 |
-| + | 4 371 055 986 | 3 684 519 978 | 3 386 598 190 | 3 569 836 564 |
+<!-- tableau id=p013-t243 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | Prévision LFI y.c. FDC et ADP | 4 017 569 954 | 3 607 912 667 | 3 181 344 847 | 3 412 359 830 |
+| + | Consommation | 3 935 122 512 | 3 495 818 065 | 2 930 036 491 | 3 304 833 373 |
+| Titre 3. Dépenses de fonctionnement |  | 1 342 | 0 | 1 342 | 4 436 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 4 017 569 954 | 3 607 912 667 | 3 181 344 847 | 3 412 359 830 |
+| + | Consommation | 3 935 121 170 | 3 495 818 065 | 2 930 035 149 | 3 304 828 937 |
+| 122 – Concours spécifiques et administration | Prévision LFI y.c. FDC et ADP | 289 433 459 | 184 761 872 | 254 486 784 | 249 481 164 |
+| + | Consommation | 437 634 132 | 190 832 820 | 458 982 777 | 267 025 265 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 641 826 | 641 826 | 604 951 | 604 951 |
+| + | Consommation | 1 296 986 | 1 640 894 | 1 645 832 | 1 459 833 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 912 000 | 1 912 000 | 2 002 200 | 2 002 200 |
+| + | Consommation | 402 330 | 490 013 | 773 904 | 557 805 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 286 879 633 | 182 208 046 | 251 879 633 | 246 874 013 |
+| + | Consommation | 435 934 816 | 188 701 913 | 456 563 041 | 265 007 627 |
+| Total des crédits prévus |  | 4 307 003 413 | 3 792 674 539 | 3 435 831 631 | 3 661 840 994 |
+| Total des crédits consommés dont : |  | 4 372 756 644 | 3 686 650 885 | 3 389 019 268 | 3 571 858 638 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 641 826 | 641 826 | 604 951 | 604 951 |
+| + | Consommation | 1 298 328 | 1 640 894 | 1 647 174 | 1 464 269 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 912 000 | 1 912 000 | 2 002 200 | 2 002 200 |
+| + | Consommation | 402 330 | 490 013 | 773 904 | 557 805 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 4 304 449 587 | 3 790 120 713 | 3 433 224 480 | 3 659 233 843 |
+| + | Consommation | 4 371 055 986 | 3 684 519 978 | 3 386 598 190 | 3 569 836 564 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -419,30 +418,30 @@ En 2019, un nouvel indicateur mesurera la performance de la DETR et de la DSIL :
 
 ### 2018 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t255 pages=20 -->
+<!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes |  | 1 855 279 990 | 1 855 279 990 | 1 855 279 990 |
-| + et groupements de communes | 0 | 1 761 131 610 | 1 761 131 610 |  |
-| 02 – Dotation générale de |  | 130 308 258 | 130 308 258 | 130 308 258 |
-| + décentralisation des communes |  | 130 192 537 | 130 192 537 |  |
-| 03 – Soutien aux projets des |  | 211 855 969 | 211 855 969 | 211 855 969 |
-| + départements et des régions |  | 188 362 749 | 188 362 749 |  |
-| 04 – Dotation générale de |  | 265 431 439 | 265 431 439 | 265 431 439 |
-| + décentralisation des départements |  | 265 762 938 | 265 762 938 |  |
-| 05 – Dotation générale de |  | 908 959 424 | 908 959 424 | 908 959 424 |
-| + décentralisation des régions |  | 913 794 364 | 913 794 364 |  |
-| 06 – Dotation générale de |  | 236 077 587 | 236 077 587 | 236 077 587 |
-| + décentralisation concours particuliers |  | 235 858 916 | 235 858 916 |  |
-| 07 – Soutien à l'investissement - Part |  | 0 | 0 | 0 |
-| + métropoles |  | 714 951 | 714 951 |  |
-| Total des AE prévues en LFI |  | 3 607 912 667 | 3 607 912 667 | 3 607 912 667 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+121 904 019 |  | \+121 904 019 |  |
-| Total des AE ouvertes | 3 729 816 686 |  | 3 729 816 686 |  |
-| Total des AE consommées | 0 | 3 495 818 065 | 3 495 818 065 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes | Prévision LFI 2018 |  | 1 855 279 990 | 1 855 279 990 | 1 855 279 990 |
+| + et groupements de communes | Consommation 2018 | 0 | 1 761 131 610 | 1 761 131 610 |  |
+| 02 – Dotation générale de | Prévision LFI 2018 |  | 130 308 258 | 130 308 258 | 130 308 258 |
+| + décentralisation des communes | Consommation 2018 |  | 130 192 537 | 130 192 537 |  |
+| 03 – Soutien aux projets des | Prévision LFI 2018 |  | 211 855 969 | 211 855 969 | 211 855 969 |
+| + départements et des régions | Consommation 2018 |  | 188 362 749 | 188 362 749 |  |
+| 04 – Dotation générale de | Prévision LFI 2018 |  | 265 431 439 | 265 431 439 | 265 431 439 |
+| + décentralisation des départements | Consommation 2018 |  | 265 762 938 | 265 762 938 |  |
+| 05 – Dotation générale de | Prévision LFI 2018 |  | 908 959 424 | 908 959 424 | 908 959 424 |
+| + décentralisation des régions | Consommation 2018 |  | 913 794 364 | 913 794 364 |  |
+| 06 – Dotation générale de | Prévision LFI 2018 |  | 236 077 587 | 236 077 587 | 236 077 587 |
+| + décentralisation concours particuliers | Consommation 2018 |  | 235 858 916 | 235 858 916 |  |
+| 07 – Soutien à l'investissement - Part | Prévision LFI 2018 |  | 0 | 0 | 0 |
+| + métropoles | Consommation 2018 |  | 714 951 | 714 951 |  |
+| Total des AE prévues en LFI |  |  | 3 607 912 667 | 3 607 912 667 | 3 607 912 667 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+121 904 019 |  | \+121 904 019 |  |
+| Total des AE ouvertes |  | 3 729 816 686 |  | 3 729 816 686 |  |
+| Total des AE consommées |  | 0 | 3 495 818 065 | 3 495 818 065 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -450,30 +449,30 @@ En 2019, un nouvel indicateur mesurera la performance de la DETR et de la DSIL :
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t256 pages=21 -->
+<!-- tableau id=p021-t256 pages=21 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes |  | 1 417 727 153 | 1 417 727 153 | 1 417 727 153 |
-| + et groupements de communes | 4 436 | 1 336 673 361 | 1 336 677 797 |  |
-| 02 – Dotation générale de |  | 130 308 258 | 130 308 258 | 130 308 258 |
-| + décentralisation des communes |  | 130 358 885 | 130 358 885 |  |
-| 03 – Soutien aux projets des |  | 461 855 969 | 461 855 969 | 461 855 969 |
-| + départements et des régions |  | 421 533 115 | 421 533 115 |  |
-| 04 – Dotation générale de |  | 265 431 439 | 265 431 439 | 265 431 439 |
-| + décentralisation des départements |  | 265 762 938 | 265 762 938 |  |
-| 05 – Dotation générale de |  | 908 959 424 | 908 959 424 | 908 959 424 |
-| + décentralisation des régions |  | 913 794 364 | 913 794 364 |  |
-| 06 – Dotation générale de |  | 228 077 587 | 228 077 587 | 228 077 587 |
-| + décentralisation concours particuliers |  | 236 454 313 | 236 454 313 |  |
-| 07 – Soutien à l'investissement - Part |  | 0 | 0 | 0 |
-| + métropoles |  | 251 961 | 251 961 |  |
-| Total des CP prévus en LFI |  | 3 412 359 830 | 3 412 359 830 | 3 412 359 830 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+118 828 426 |  | \+118 828 426 |  |
-| Total des CP ouverts | 3 531 188 256 |  | 3 531 188 256 |  |
-| Total des CP consommés | 4 436 | 3 304 828 937 | 3 304 833 373 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes | Prévision LFI 2018 |  | 1 417 727 153 | 1 417 727 153 | 1 417 727 153 |
+| + et groupements de communes | Consommation 2018 | 4 436 | 1 336 673 361 | 1 336 677 797 |  |
+| 02 – Dotation générale de | Prévision LFI 2018 |  | 130 308 258 | 130 308 258 | 130 308 258 |
+| + décentralisation des communes | Consommation 2018 |  | 130 358 885 | 130 358 885 |  |
+| 03 – Soutien aux projets des | Prévision LFI 2018 |  | 461 855 969 | 461 855 969 | 461 855 969 |
+| + départements et des régions | Consommation 2018 |  | 421 533 115 | 421 533 115 |  |
+| 04 – Dotation générale de | Prévision LFI 2018 |  | 265 431 439 | 265 431 439 | 265 431 439 |
+| + décentralisation des départements | Consommation 2018 |  | 265 762 938 | 265 762 938 |  |
+| 05 – Dotation générale de | Prévision LFI 2018 |  | 908 959 424 | 908 959 424 | 908 959 424 |
+| + décentralisation des régions | Consommation 2018 |  | 913 794 364 | 913 794 364 |  |
+| 06 – Dotation générale de | Prévision LFI 2018 |  | 228 077 587 | 228 077 587 | 228 077 587 |
+| + décentralisation concours particuliers | Consommation 2018 |  | 236 454 313 | 236 454 313 |  |
+| 07 – Soutien à l'investissement - Part | Prévision LFI 2018 |  | 0 | 0 | 0 |
+| + métropoles | Consommation 2018 |  | 251 961 | 251 961 |  |
+| Total des CP prévus en LFI |  |  | 3 412 359 830 | 3 412 359 830 | 3 412 359 830 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+118 828 426 |  | \+118 828 426 |  |
+| Total des CP ouverts |  | 3 531 188 256 |  | 3 531 188 256 |  |
+| Total des CP consommés |  | 4 436 | 3 304 828 937 | 3 304 833 373 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -483,52 +482,52 @@ En 2019, un nouvel indicateur mesurera la performance de la DETR et de la DSIL :
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p022-t255 pages=22 -->
+<!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes |  | 1 680 779 990 | 1 680 779 990 | 1 680 779 990 |
-| + et groupements de communes | 1 342 | 1 527 124 391 |  | 1 527 125 733 |
-| 02 – Dotation générale de |  | 184 308 258 | 184 308 258 | 184 308 258 |
-| + décentralisation des communes |  | 130 340 458 |  | 130 340 458 |
-| 03 – Soutien aux projets des |  | 215 855 969 | 215 855 969 | 215 855 969 |
-| + départements et des régions |  | 660 090 806 |  | 660 090 806 |
-| 04 – Dotation générale de |  | 265 337 672 | 265 337 672 | 265 337 672 |
-| + décentralisation des départements |  | 265 466 928 |  | 265 466 928 |
-| 05 – Dotation générale de |  | 993 728 778 | 993 728 778 | 993 728 778 |
-| + décentralisation des régions |  | 1 011 612 143 |  | 1 011 612 143 |
-| 06 – Dotation générale de |  | 227 559 287 | 227 559 287 | 227 559 287 |
-| + décentralisation concours particuliers |  | 227 667 391 |  | 227 667 391 |
-| 07 – Soutien à l'investissement - Part |  | 450 000 000 | 450 000 000 | 450 000 000 |
-| + métropoles |  | 112 819 053 |  | 112 819 053 |
-| Total des AE prévues en LFI |  | 4 017 569 954 | 4 017 569 954 | 4 017 569 954 |
-| Total des AE consommées | 1 342 | 3 935 121 170 |  | 3 935 122 512 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes | Prévision LFI 2017 |  | 1 680 779 990 | 1 680 779 990 | 1 680 779 990 |
+| + et groupements de communes | Consommation 2017 | 1 342 | 1 527 124 391 |  | 1 527 125 733 |
+| 02 – Dotation générale de | Prévision LFI 2017 |  | 184 308 258 | 184 308 258 | 184 308 258 |
+| + décentralisation des communes | Consommation 2017 |  | 130 340 458 |  | 130 340 458 |
+| 03 – Soutien aux projets des | Prévision LFI 2017 |  | 215 855 969 | 215 855 969 | 215 855 969 |
+| + départements et des régions | Consommation 2017 |  | 660 090 806 |  | 660 090 806 |
+| 04 – Dotation générale de | Prévision LFI 2017 |  | 265 337 672 | 265 337 672 | 265 337 672 |
+| + décentralisation des départements | Consommation 2017 |  | 265 466 928 |  | 265 466 928 |
+| 05 – Dotation générale de | Prévision LFI 2017 |  | 993 728 778 | 993 728 778 | 993 728 778 |
+| + décentralisation des régions | Consommation 2017 |  | 1 011 612 143 |  | 1 011 612 143 |
+| 06 – Dotation générale de | Prévision LFI 2017 |  | 227 559 287 | 227 559 287 | 227 559 287 |
+| + décentralisation concours particuliers | Consommation 2017 |  | 227 667 391 |  | 227 667 391 |
+| 07 – Soutien à l'investissement - Part | Prévision LFI 2017 |  | 450 000 000 | 450 000 000 | 450 000 000 |
+| + métropoles | Consommation 2017 |  | 112 819 053 |  | 112 819 053 |
+| Total des AE prévues en LFI |  |  | 4 017 569 954 | 4 017 569 954 | 4 017 569 954 |
+| Total des AE consommées |  | 1 342 | 3 935 121 170 |  | 3 935 122 512 |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p022-t537 pages=22 -->
+<!-- tableau id=p022-t537 pages=22 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes |  | 1 134 554 883 | 1 134 554 883 | 1 134 554 883 |
-| + et groupements de communes | 1 342 | 879 841 237 |  | 879 842 579 |
-| 02 – Dotation générale de |  | 144 308 258 | 144 308 258 | 144 308 258 |
-| + décentralisation des communes |  | 130 152 665 |  | 130 152 665 |
-| 03 – Soutien aux projets des |  | 215 855 969 | 215 855 969 | 215 855 969 |
-| + départements et des régions |  | 409 855 225 |  | 409 855 225 |
-| 04 – Dotation générale de |  | 265 337 672 | 265 337 672 | 265 337 672 |
-| + décentralisation des départements |  | 265 466 928 |  | 265 466 928 |
-| 05 – Dotation générale de |  | 993 728 778 | 993 728 778 | 993 728 778 |
-| + décentralisation des régions |  | 1 011 612 143 |  | 1 011 612 143 |
-| 06 – Dotation générale de |  | 227 559 287 | 227 559 287 | 227 559 287 |
-| + décentralisation concours particuliers |  | 227 071 995 |  | 227 071 995 |
-| 07 – Soutien à l'investissement - Part |  | 200 000 000 | 200 000 000 | 200 000 000 |
-| + métropoles |  | 6 034 956 |  | 6 034 956 |
-| Total des CP prévus en LFI |  | 3 181 344 847 | 3 181 344 847 | 3 181 344 847 |
-| Total des CP consommés | 1 342 | 2 930 035 149 |  | 2 930 036 491 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes | Prévision LFI 2017 |  | 1 134 554 883 | 1 134 554 883 | 1 134 554 883 |
+| + et groupements de communes | Consommation 2017 | 1 342 | 879 841 237 |  | 879 842 579 |
+| 02 – Dotation générale de | Prévision LFI 2017 |  | 144 308 258 | 144 308 258 | 144 308 258 |
+| + décentralisation des communes | Consommation 2017 |  | 130 152 665 |  | 130 152 665 |
+| 03 – Soutien aux projets des | Prévision LFI 2017 |  | 215 855 969 | 215 855 969 | 215 855 969 |
+| + départements et des régions | Consommation 2017 |  | 409 855 225 |  | 409 855 225 |
+| 04 – Dotation générale de | Prévision LFI 2017 |  | 265 337 672 | 265 337 672 | 265 337 672 |
+| + décentralisation des départements | Consommation 2017 |  | 265 466 928 |  | 265 466 928 |
+| 05 – Dotation générale de | Prévision LFI 2017 |  | 993 728 778 | 993 728 778 | 993 728 778 |
+| + décentralisation des régions | Consommation 2017 |  | 1 011 612 143 |  | 1 011 612 143 |
+| 06 – Dotation générale de | Prévision LFI 2017 |  | 227 559 287 | 227 559 287 | 227 559 287 |
+| + décentralisation concours particuliers | Consommation 2017 |  | 227 071 995 |  | 227 071 995 |
+| 07 – Soutien à l'investissement - Part | Prévision LFI 2017 |  | 200 000 000 | 200 000 000 | 200 000 000 |
+| + métropoles | Consommation 2017 |  | 6 034 956 |  | 6 034 956 |
+| Total des CP prévus en LFI |  |  | 3 181 344 847 | 3 181 344 847 | 3 181 344 847 |
+| Total des CP consommés |  | 1 342 | 2 930 035 149 |  | 2 930 036 491 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -630,30 +629,30 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p026-t224 pages=26 -->
+<!-- tableau id=p026-t224 pages=26 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes |  | 1 855 279 990 | 1 855 279 990 |  | 1 417 727 153 | 1 417 727 153 |
-| + et groupements de communes |  | 1 761 131 610 | 1 761 131 610 |  | 1 336 677 797 | 1 336 677 797 |
-| 02 – Dotation générale de |  | 130 308 258 | 130 308 258 |  | 130 308 258 | 130 308 258 |
-| + décentralisation des communes |  | 130 192 537 | 130 192 537 |  | 130 358 885 | 130 358 885 |
-| 03 – Soutien aux projets des |  | 211 855 969 | 211 855 969 |  | 461 855 969 | 461 855 969 |
-| + départements et des régions |  | 188 362 749 | 188 362 749 |  | 421 533 115 | 421 533 115 |
-| 04 – Dotation générale de |  | 265 431 439 | 265 431 439 |  | 265 431 439 | 265 431 439 |
-| + décentralisation des départements |  | 265 762 938 | 265 762 938 |  | 265 762 938 | 265 762 938 |
-| 05 – Dotation générale de |  | 908 959 424 | 908 959 424 |  | 908 959 424 | 908 959 424 |
-| + décentralisation des régions |  | 913 794 364 | 913 794 364 |  | 913 794 364 | 913 794 364 |
-| 06 – Dotation générale de |  | 236 077 587 | 236 077 587 |  | 228 077 587 | 228 077 587 |
-| + décentralisation concours particuliers |  | 235 858 916 | 235 858 916 |  | 236 454 313 | 236 454 313 |
-| 07 – Soutien à l'investissement - Part |  | 0 | 0 |  | 0 | 0 |
-| + métropoles |  | 714 951 | 714 951 |  | 251 961 | 251 961 |
-| Total des crédits prévus en LFI |  | 3 607 912 667 | 3 607 912 667 |  | 3 412 359 830 | 3 412 359 830 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+121 904 019 | \+121 904 019 | 0 | \+118 828 426 | \+118 828 426 |
-| Total des crédits ouverts | 0 | 3 729 816 686 | 3 729 816 686 | 0 | 3 531 188 256 | 3 531 188 256 |
-| Total des crédits consommés |  | 3 495 818 065 | 3 495 818 065 |  | 3 304 833 373 | 3 304 833 373 |
-| Crédits ouverts - crédits consommés | 0 | \+233 998 621 | \+233 998 621 | 0 | \+226 354 883 | \+226 354 883 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes | Prévision LFI |  | 1 855 279 990 | 1 855 279 990 |  | 1 417 727 153 | 1 417 727 153 |
+| + et groupements de communes | Consommation |  | 1 761 131 610 | 1 761 131 610 |  | 1 336 677 797 | 1 336 677 797 |
+| 02 – Dotation générale de | Prévision LFI |  | 130 308 258 | 130 308 258 |  | 130 308 258 | 130 308 258 |
+| + décentralisation des communes | Consommation |  | 130 192 537 | 130 192 537 |  | 130 358 885 | 130 358 885 |
+| 03 – Soutien aux projets des | Prévision LFI |  | 211 855 969 | 211 855 969 |  | 461 855 969 | 461 855 969 |
+| + départements et des régions | Consommation |  | 188 362 749 | 188 362 749 |  | 421 533 115 | 421 533 115 |
+| 04 – Dotation générale de | Prévision LFI |  | 265 431 439 | 265 431 439 |  | 265 431 439 | 265 431 439 |
+| + décentralisation des départements | Consommation |  | 265 762 938 | 265 762 938 |  | 265 762 938 | 265 762 938 |
+| 05 – Dotation générale de | Prévision LFI |  | 908 959 424 | 908 959 424 |  | 908 959 424 | 908 959 424 |
+| + décentralisation des régions | Consommation |  | 913 794 364 | 913 794 364 |  | 913 794 364 | 913 794 364 |
+| 06 – Dotation générale de | Prévision LFI |  | 236 077 587 | 236 077 587 |  | 228 077 587 | 228 077 587 |
+| + décentralisation concours particuliers | Consommation |  | 235 858 916 | 235 858 916 |  | 236 454 313 | 236 454 313 |
+| 07 – Soutien à l'investissement - Part | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| + métropoles | Consommation |  | 714 951 | 714 951 |  | 251 961 | 251 961 |
+| Total des crédits prévus en LFI |  |  | 3 607 912 667 | 3 607 912 667 |  | 3 412 359 830 | 3 412 359 830 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+121 904 019 | \+121 904 019 | 0 | \+118 828 426 | \+118 828 426 |
+| Total des crédits ouverts |  | 0 | 3 729 816 686 | 3 729 816 686 | 0 | 3 531 188 256 | 3 531 188 256 |
+| Total des crédits consommés |  |  | 3 495 818 065 | 3 495 818 065 |  | 3 304 833 373 | 3 304 833 373 |
+| Crédits ouverts - crédits consommés |  | 0 | \+233 998 621 | \+233 998 621 | 0 | \+226 354 883 | \+226 354 883 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1441,42 +1440,42 @@ La réforme des deux dispositifs qui permettaient l’indemnisation des collecti
 
 ### 2018 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p050-t255 pages=50 -->
+<!-- tableau id=p050-t255 pages=50 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  |  | 48 407 109 | 48 407 109 |  |
-| 02 – Administration des relations avec les collectivités territoriales | 551 826 | 1 912 000 |  | 2 463 826 | 2 553 826 |
-| + | 1 640 894 | 490 013 | 92 431 | 2 223 338 |  |
-| 04 – Dotations Outre-Mer |  |  | 140 208 046 | 140 208 046 | 140 208 046 |
-| + |  |  | 140 202 373 | 140 202 373 |  |
-| Total des AE prévues en LFI | 551 826 | 1 912 000 | 182 208 046 | 184 671 872 | 184 761 872 |
-| Ouvertures par voie de FDC et ADP | \+59 860 |  |  | \+59 860 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+115 605 397 |  |  | \+115 605 397 |  |
-| Total des AE ouvertes | 300 337 129 |  |  | 300 337 129 |  |
-| Total des AE consommées | 1 640 894 | 490 013 | 188 701 913 | 190 832 820 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2018 |  |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2018 |  |  | 48 407 109 | 48 407 109 |  |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2018 | 551 826 | 1 912 000 |  | 2 463 826 | 2 553 826 |
+| + | Consommation 2018 | 1 640 894 | 490 013 | 92 431 | 2 223 338 |  |
+| 04 – Dotations Outre-Mer | Prévision LFI 2018 |  |  | 140 208 046 | 140 208 046 | 140 208 046 |
+| + | Consommation 2018 |  |  | 140 202 373 | 140 202 373 |  |
+| Total des AE prévues en LFI |  | 551 826 | 1 912 000 | 182 208 046 | 184 671 872 | 184 761 872 |
+| Ouvertures par voie de FDC et ADP |  | \+59 860 |  |  | \+59 860 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+115 605 397 |  |  | \+115 605 397 |  |
+| Total des AE ouvertes |  | 300 337 129 |  |  | 300 337 129 |  |
+| Total des AE consommées |  | 1 640 894 | 490 013 | 188 701 913 | 190 832 820 |  |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p050-t482 pages=50 -->
+<!-- tableau id=p050-t482 pages=50 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 106 665 967 | 106 665 967 | 106 665 967 |
-| + |  |  | 124 712 754 | 124 712 754 |  |
-| 02 – Administration des relations avec les collectivités territoriales | 514 951 | 2 002 200 |  | 2 517 151 | 2 607 151 |
-| + | 1 459 833 | 557 805 | 92 500 | 2 110 138 |  |
-| 04 – Dotations Outre-Mer |  |  | 140 208 046 | 140 208 046 | 140 208 046 |
-| + |  |  | 140 202 373 | 140 202 373 |  |
-| Total des CP prévus en LFI | 514 951 | 2 002 200 | 246 874 013 | 249 391 164 | 249 481 164 |
-| Ouvertures par voie de FDC et ADP | \+59 860 |  |  | \+59 860 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+48 443 656 |  |  | \+48 443 656 |  |
-| Total des CP ouverts | 297 894 680 |  |  | 297 894 680 |  |
-| Total des CP consommés | 1 459 833 | 557 805 | 265 007 627 | 267 025 265 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2018 |  |  | 106 665 967 | 106 665 967 | 106 665 967 |
+| + | Consommation 2018 |  |  | 124 712 754 | 124 712 754 |  |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2018 | 514 951 | 2 002 200 |  | 2 517 151 | 2 607 151 |
+| + | Consommation 2018 | 1 459 833 | 557 805 | 92 500 | 2 110 138 |  |
+| 04 – Dotations Outre-Mer | Prévision LFI 2018 |  |  | 140 208 046 | 140 208 046 | 140 208 046 |
+| + | Consommation 2018 |  |  | 140 202 373 | 140 202 373 |  |
+| Total des CP prévus en LFI |  | 514 951 | 2 002 200 | 246 874 013 | 249 391 164 | 249 481 164 |
+| Ouvertures par voie de FDC et ADP |  | \+59 860 |  |  | \+59 860 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+48 443 656 |  |  | \+48 443 656 |  |
+| Total des CP ouverts |  | 297 894 680 |  |  | 297 894 680 |  |
+| Total des CP consommés |  | 1 459 833 | 557 805 | 265 007 627 | 267 025 265 |  |
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -1486,36 +1485,36 @@ La réforme des deux dispositifs qui permettaient l’indemnisation des collecti
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p051-t255 pages=51 -->
+<!-- tableau id=p051-t255 pages=51 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 147 559 603 | 147 559 603 | 147 559 603 |
-| + |  |  | 296 620 342 |  | 296 620 342 |
-| 02 – Administration des relations avec les collectivités territoriales | 551 826 | 1 912 000 |  | 2 463 826 | 2 553 826 |
-| + | 1 296 986 | 402 330 | 0 |  | 1 699 316 |
-| 04 – Dotations Outre-Mer |  |  | 139 320 030 | 139 320 030 | 139 320 030 |
-| + |  |  | 139 314 474 |  | 139 314 474 |
-| Total des AE prévues en LFI | 551 826 | 1 912 000 | 286 879 633 | 289 343 459 | 289 433 459 |
-| Total des AE consommées | 1 296 986 | 402 330 | 435 934 816 |  | 437 634 132 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2017 |  |  | 147 559 603 | 147 559 603 | 147 559 603 |
+| + | Consommation 2017 |  |  | 296 620 342 |  | 296 620 342 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2017 | 551 826 | 1 912 000 |  | 2 463 826 | 2 553 826 |
+| + | Consommation 2017 | 1 296 986 | 402 330 | 0 |  | 1 699 316 |
+| 04 – Dotations Outre-Mer | Prévision LFI 2017 |  |  | 139 320 030 | 139 320 030 | 139 320 030 |
+| + | Consommation 2017 |  |  | 139 314 474 |  | 139 314 474 |
+| Total des AE prévues en LFI |  | 551 826 | 1 912 000 | 286 879 633 | 289 343 459 | 289 433 459 |
+| Total des AE consommées |  | 1 296 986 | 402 330 | 435 934 816 |  | 437 634 132 |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p051-t444 pages=51 -->
+<!-- tableau id=p051-t444 pages=51 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 112 559 603 | 112 559 603 | 112 559 603 |
-| + |  |  | 317 235 605 |  | 317 235 605 |
-| 02 – Administration des relations avec les collectivités territoriales | 514 951 | 2 002 200 |  | 2 517 151 | 2 607 151 |
-| + | 1 645 832 | 773 904 | 12 962 |  | 2 432 698 |
-| 04 – Dotations Outre-Mer |  |  | 139 320 030 | 139 320 030 | 139 320 030 |
-| + |  |  | 139 314 474 |  | 139 314 474 |
-| Total des CP prévus en LFI | 514 951 | 2 002 200 | 251 879 633 | 254 396 784 | 254 486 784 |
-| Total des CP consommés | 1 645 832 | 773 904 | 456 563 041 |  | 458 982 777 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2017 |  |  | 112 559 603 | 112 559 603 | 112 559 603 |
+| + | Consommation 2017 |  |  | 317 235 605 |  | 317 235 605 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2017 | 514 951 | 2 002 200 |  | 2 517 151 | 2 607 151 |
+| + | Consommation 2017 | 1 645 832 | 773 904 | 12 962 |  | 2 432 698 |
+| 04 – Dotations Outre-Mer | Prévision LFI 2017 |  |  | 139 320 030 | 139 320 030 | 139 320 030 |
+| + | Consommation 2017 |  |  | 139 314 474 |  | 139 314 474 |
+| Total des CP prévus en LFI |  | 514 951 | 2 002 200 | 251 879 633 | 254 396 784 | 254 486 784 |
+| Total des CP consommés |  | 1 645 832 | 773 904 | 456 563 041 |  | 458 982 777 |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1624,22 +1623,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p055-t224 pages=55 -->
+<!-- tableau id=p055-t224 pages=55 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  | 42 000 000 | 42 000 000 |  | 106 665 967 | 106 665 967 |
-| + |  | 48 407 109 | 48 407 109 |  | 124 712 754 | 124 712 754 |
-| 02 – Administration des relations avec les collectivités territoriales |  | 2 463 826 | 2 553 826 |  | 2 517 151 | 2 607 151 |
-| + |  | 2 223 338 | 2 223 338 |  | 2 110 138 | 2 110 138 |
-| 04 – Dotations Outre-Mer |  | 140 208 046 | 140 208 046 |  | 140 208 046 | 140 208 046 |
-| + |  | 140 202 373 | 140 202 373 |  | 140 202 373 | 140 202 373 |
-| Total des crédits prévus en LFI |  | 184 671 872 | 184 761 872 |  | 249 391 164 | 249 481 164 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+115 665 257 | \+115 665 257 | 0 | \+48 503 516 | \+48 503 516 |
-| Total des crédits ouverts | 0 | 300 337 129 | 300 337 129 | 0 | 297 894 680 | 297 894 680 |
-| Total des crédits consommés |  | 190 832 820 | 190 832 820 |  | 267 025 265 | 267 025 265 |
-| Crédits ouverts - crédits consommés | 0 | \+109 504 309 | \+109 504 309 | 0 | \+30 869 415 | \+30 869 415 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI |  | 42 000 000 | 42 000 000 |  | 106 665 967 | 106 665 967 |
+| + | Consommation |  | 48 407 109 | 48 407 109 |  | 124 712 754 | 124 712 754 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI |  | 2 463 826 | 2 553 826 |  | 2 517 151 | 2 607 151 |
+| + | Consommation |  | 2 223 338 | 2 223 338 |  | 2 110 138 | 2 110 138 |
+| 04 – Dotations Outre-Mer | Prévision LFI |  | 140 208 046 | 140 208 046 |  | 140 208 046 | 140 208 046 |
+| + | Consommation |  | 140 202 373 | 140 202 373 |  | 140 202 373 | 140 202 373 |
+| Total des crédits prévus en LFI |  |  | 184 671 872 | 184 761 872 |  | 249 391 164 | 249 481 164 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+115 665 257 | \+115 665 257 | 0 | \+48 503 516 | \+48 503 516 |
+| Total des crédits ouverts |  | 0 | 300 337 129 | 300 337 129 | 0 | 297 894 680 | 297 894 680 |
+| Total des crédits consommés |  |  | 190 832 820 | 190 832 820 |  | 267 025 265 | 267 025 265 |
+| Crédits ouverts - crédits consommés |  | 0 | \+109 504 309 | \+109 504 309 | 0 | \+30 869 415 | \+30 869 415 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

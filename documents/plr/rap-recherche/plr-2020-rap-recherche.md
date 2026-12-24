@@ -762,125 +762,125 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p027-t249 pages=27-29 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 13 532 006 314 | 13 758 748 126 | 13 614 536 803 | 13 792 305 576 |
-| + | 13 480 512 250 | 13 653 928 139 | 13 517 715 036 | 13 676 211 699 |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 3 285 754 637 | 3 409 163 525 | 3 285 754 637 | 3 409 163 525 |
-| + | 3 279 630 212 | 3 413 857 616 | 3 279 630 177 | 3 413 851 061 |
-| 02 – Formation initiale et continue de niveau master | 2 530 930 489 | 2 556 743 378 | 2 530 930 489 | 2 556 743 378 |
-| + | 2 500 602 953 | 2 510 224 911 | 2 500 402 956 | 2 509 857 187 |
-| 03 – Formation initiale et continue de niveau doctorat | 374 974 388 | 376 844 332 | 374 974 388 | 376 844 332 |
-| + | 380 193 686 | 397 078 718 | 380 193 686 | 397 078 718 |
-| 04 – Établissements d'enseignement privés | 81 895 852 | 84 895 852 | 81 895 852 | 84 895 852 |
-| + | 81 665 594 | 81 781 958 | 81 744 031 | 81 749 750 |
-| 05 – Bibliothèques et documentation | 449 514 632 | 452 144 010 | 449 514 632 | 452 144 010 |
-| + | 465 236 935 | 479 520 618 | 465 261 225 | 479 534 468 |
-| 13 – Diffusion des savoirs et musées | 125 360 202 | 127 098 883 | 125 360 202 | 127 098 883 |
-| + | 133 730 276 | 134 368 463 | 133 730 276 | 134 368 463 |
-| 14 – Immobilier | 1 180 231 467 | 1 225 419 143 | 1 262 761 956 | 1 258 976 593 |
-| + | 1 142 657 493 | 1 121 830 376 | 1 180 736 278 | 1 144 855 488 |
-| 15 – Pilotage et support du programme | 1 565 440 461 | 1 571 580 532 | 1 565 440 461 | 1 571 580 532 |
-| + | 1 625 741 353 | 1 640 156 238 | 1 624 958 661 | 1 639 805 015 |
-| 17 – Recherche | 3 937 904 186 | 3 954 858 471 | 3 937 904 186 | 3 954 858 471 |
-| + | 3 871 053 746 | 3 875 109 242 | 3 871 057 746 | 3 875 111 550 |
-| 231 – Vie étudiante | 2 700 094 039 | 2 768 436 902 | 2 701 479 239 | 2 769 886 902 |
-| + | 2 645 609 903 | 3 006 176 416 | 2 665 745 559 | 3 004 819 552 |
-| 01 – Aides directes | 2 254 965 190 | 2 306 267 268 | 2 254 965 190 | 2 306 267 268 |
-| + | 2 234 015 066 | 2 471 235 453 | 2 233 855 290 | 2 471 397 211 |
-| 02 – Aides indirectes | 284 739 248 | 300 794 331 | 286 124 448 | 302 244 331 |
-| + | 258 850 135 | 374 283 423 | 275 911 418 | 372 789 689 |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 60 636 862 | 60 486 862 | 60 636 862 | 60 486 862 |
-| + | 57 907 093 | 59 935 061 | 57 941 243 | 59 910 173 |
-| 04 – Pilotage et animation du programme | 99 752 739 | 100 888 441 | 99 752 739 | 100 888 441 |
-| + | 94 837 609 | 100 722 479 | 98 037 609 | 100 722 479 |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 6 842 167 535 | 6 960 798 397 | 6 942 078 490 | 6 941 919 469 |
-| + | 6 753 035 967 | 6 914 606 158 | 6 851 913 590 | 6 903 296 809 |
-| 01 – Pilotage et animation | 206 405 476 | 262 814 125 | 208 214 006 | 258 776 063 |
-| + | 215 868 150 | 304 768 781 | 222 322 706 | 301 886 704 |
-| 02 – Agence nationale de la recherche | 768 839 207 | 766 360 378 | 859 507 632 | 738 045 512 |
-| + | 713 723 087 | 742 006 008 | 797 138 038 | 714 823 737 |
-| 11 – Recherches interdisciplinaires et transversales | 62 657 661 | 62 657 661 | 62 657 661 | 62 657 661 |
-| + | 62 657 661 | 62 096 218 | 62 657 661 | 62 096 218 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 149 019 948 | 149 019 948 | 149 019 948 | 149 019 948 |
-| + | 149 019 948 | 147 643 533 | 149 019 948 | 147 643 533 |
-| 13 – Grandes infrastructures de recherche | 264 142 892 | 252 544 934 | 264 142 892 | 252 544 934 |
-| + | 255 756 113 | 241 617 560 | 255 756 113 | 241 617 560 |
-| 14 – Moyens généraux et d'appui à la recherche | 917 134 836 | 977 509 454 | 917 134 836 | 977 509 454 |
-| + | 889 694 918 | 973 815 753 | 892 694 918 | 973 815 753 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | 1 219 442 433 | 1 214 776 606 | 1 221 042 433 | 1 216 626 606 |
-| + | 1 212 467 946 | 1 202 612 988 | 1 212 467 946 | 1 202 612 988 |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | 982 627 219 | 982 594 126 | 982 627 219 | 982 594 126 |
-| + | 982 575 859 | 972 747 917 | 982 575 859 | 972 747 917 |
-| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | 743 841 461 | 762 982 577 | 749 675 461 | 774 606 577 |
-| + | 743 220 018 | 753 802 953 | 749 228 134 | 772 557 953 |
-| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | 1 122 946 496 | 1 124 493 366 | 1 122 946 496 | 1 124 493 366 |
-| + | 1 123 042 751 | 1 113 184 014 | 1 123 042 751 | 1 113 184 014 |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | 405 109 906 | 405 045 222 | 405 109 906 | 405 045 222 |
-| + | 405 009 516 | 400 310 432 | 405 009 516 | 400 310 432 |
-| 193 – Recherche spatiale | 1 820 012 789 | 2 021 625 716 | 1 820 012 789 | 2 021 625 716 |
-| + | 1 810 861 818 | 1 874 490 724 | 1 810 861 818 | 1 874 490 724 |
-| 01 – Développement de la technologie spatiale au service de la science | 230 501 044 | 262 174 941 | 230 501 044 | 262 174 941 |
-| + | 225 501 044 | 243 990 784 | 225 501 044 | 243 990 784 |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 326 552 423 | 358 269 405 | 326 552 423 | 358 269 405 |
-| + | 314 952 423 | 316 082 161 | 314 952 423 | 316 082 161 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | 156 225 426 | 180 158 018 | 156 225 426 | 180 158 018 |
-| + | 154 185 426 | 172 405 493 | 154 185 426 | 172 405 493 |
-| 04 – Maîtrise de l'accès à l'espace | 673 876 954 | 783 951 301 | 673 876 954 | 783 951 301 |
-| + | 664 516 954 | 748 380 869 | 664 516 954 | 748 380 869 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 267 751 670 | 302 355 259 | 267 751 670 | 302 355 259 |
-| + | 307 751 670 | 271 953 178 | 307 751 670 | 271 953 178 |
-| 06 – Moyens généraux et d'appui à la recherche | 86 647 222 | 88 654 792 | 86 647 222 | 88 654 792 |
-| + | 68 249 368 | 77 458 719 | 68 249 368 | 77 458 719 |
-| 07 – Développement des satellites de météorologie | 78 458 050 | 46 062 000 | 78 458 050 | 46 062 000 |
-| + | 75 704 933 | 44 219 520 | 75 704 933 | 44 219 520 |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 762 763 758 | 1 786 320 726 | 1 722 427 442 | 1 761 730 045 |
-| + | 1 746 111 303 | 1 931 268 569 | 1 707 511 131 | 1 826 958 638 |
-| 11 – Recherche dans le domaine des risques | 177 148 134 | 176 285 201 | 177 148 134 | 176 285 201 |
-| + | 174 396 683 | 172 811 982 | 174 396 683 | 172 811 982 |
-| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 101 840 785 | 103 428 218 | 101 840 785 | 103 428 218 |
-| + | 99 515 568 | 101 701 027 | 99 515 568 | 101 701 027 |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 | 1 551 198 | 3 551 198 | 1 851 198 |
-| + | -326 052 | 1 029 847 | 2 711 560 | 1 738 093 |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile | 135 000 000 | 135 000 000 | 92 663 684 | 110 109 319 |
-| + | 134 300 869 | 299 987 310 | 92 663 086 | 194 969 133 |
-| 15 – Charges nucléaires de long terme des installations du CEA | 740 000 000 | 740 000 000 | 740 000 000 | 740 000 000 |
-| + | 740 000 000 | 740 000 000 | 740 000 000 | 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire | 430 933 705 | 456 925 242 | 430 933 705 | 456 925 242 |
-| + | 422 709 517 | 444 197 363 | 422 709 517 | 444 197 363 |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 176 289 936 | 173 130 867 | 176 289 936 | 173 130 867 |
-| + | 175 514 718 | 171 541 040 | 175 514 718 | 171 541 040 |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 760 450 636 | 809 949 883 | 815 810 603 | 832 675 680 |
-| + | 759 944 308 | 947 322 277 | 836 775 410 | 889 639 384 |
-| 01 – Organismes de formation supérieure et de recherche | 323 376 734 | 319 360 917 | 323 376 734 | 319 360 918 |
-| + | 316 244 736 | 314 360 500 | 316 214 736 | 313 235 500 |
-| 02 – Soutien et diffusion de l'innovation technologique | 336 581 902 | 320 658 719 | 336 581 902 | 323 158 719 |
-| + | 324 296 062 | 335 081 301 | 324 396 062 | 336 521 301 |
-| 03 – Soutien de la recherche industrielle stratégique | 100 492 000 | 169 930 247 | 155 851 967 | 190 156 043 |
-| + | 119 403 510 | 297 880 476 | 196 164 612 | 239 882 583 |
-| 191 – Recherche duale (civile et militaire) | 179 519 167 | 154 019 167 | 179 519 167 | 154 019 167 |
-| + | 121 527 651 | 118 511 930 | 121 527 651 | 118 511 930 |
-| 01 – Recherche duale en sciences du vivant | 7 850 566 | 6 350 566 | 7 850 566 | 6 350 566 |
-| + | 7 649 049 | 6 248 494 | 7 649 049 | 6 248 494 |
-| 02 – Recherche duale en sciences et techniques de l'information et de la communication | 8 891 343 | 4 891 343 | 8 891 343 | 4 891 343 |
-| + | 5 566 131 | 4 659 187 | 5 566 131 | 4 659 187 |
-| 03 – Recherche duale dans le domaine aérospatial | 150 201 136 | 130 201 136 | 150 201 136 | 130 201 136 |
-| + | 96 000 000 | 95 254 814 | 96 000 000 | 95 254 814 |
-| 04 – Autres recherches et développements technologiques duaux | 12 576 122 | 12 576 122 | 12 576 122 | 12 576 122 |
-| + | 12 312 471 | 12 349 435 | 12 312 471 | 12 349 435 |
-| 186 – Recherche culturelle et culture scientifique | 112 202 660 | 112 178 326 | 111 425 968 | 111 483 828 |
-| + | 109 499 145 | 109 579 229 | 109 208 417 | 108 226 910 |
-| 01 – Recherche culturelle | 12 510 928 | 12 584 739 | 11 734 236 | 11 890 241 |
-| + | 10 615 546 | 11 261 403 | 10 324 818 | 9 909 084 |
-| 03 – Culture scientifique et technique | 99 691 732 | 99 593 587 | 99 691 732 | 99 593 587 |
-| + | 98 883 599 | 98 317 826 | 98 883 599 | 98 317 826 |
-| 142 – Enseignement supérieur et recherche agricoles | 351 953 237 | 355 873 439 | 352 815 958 | 356 736 160 |
-| + | 341 512 637 | 344 357 540 | 342 294 837 | 345 397 326 |
-| 01 – Enseignement supérieur | 314 699 386 | 317 151 799 | 315 562 107 | 318 014 520 |
-| + | 306 814 832 | 309 155 430 | 307 597 031 | 310 195 216 |
-| 02 – Recherche, développement et transfert de technologie | 37 253 851 | 38 721 640 | 37 253 851 | 38 721 640 |
-| + | 34 697 806 | 35 202 110 | 34 697 806 | 35 202 110 |
+<!-- tableau id=p027-t249 pages=27-29 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | Prévision LFI y.c. FdC et AdP | 13 532 006 314 | 13 758 748 126 | 13 614 536 803 | 13 792 305 576 |
+| + | Consommation | 13 480 512 250 | 13 653 928 139 | 13 517 715 036 | 13 676 211 699 |
+| 01 – Formation initiale et continue du baccalauréat à la licence | Prévision LFI y.c. FdC et AdP | 3 285 754 637 | 3 409 163 525 | 3 285 754 637 | 3 409 163 525 |
+| + | Consommation | 3 279 630 212 | 3 413 857 616 | 3 279 630 177 | 3 413 851 061 |
+| 02 – Formation initiale et continue de niveau master | Prévision LFI y.c. FdC et AdP | 2 530 930 489 | 2 556 743 378 | 2 530 930 489 | 2 556 743 378 |
+| + | Consommation | 2 500 602 953 | 2 510 224 911 | 2 500 402 956 | 2 509 857 187 |
+| 03 – Formation initiale et continue de niveau doctorat | Prévision LFI y.c. FdC et AdP | 374 974 388 | 376 844 332 | 374 974 388 | 376 844 332 |
+| + | Consommation | 380 193 686 | 397 078 718 | 380 193 686 | 397 078 718 |
+| 04 – Établissements d'enseignement privés | Prévision LFI y.c. FdC et AdP | 81 895 852 | 84 895 852 | 81 895 852 | 84 895 852 |
+| + | Consommation | 81 665 594 | 81 781 958 | 81 744 031 | 81 749 750 |
+| 05 – Bibliothèques et documentation | Prévision LFI y.c. FdC et AdP | 449 514 632 | 452 144 010 | 449 514 632 | 452 144 010 |
+| + | Consommation | 465 236 935 | 479 520 618 | 465 261 225 | 479 534 468 |
+| 13 – Diffusion des savoirs et musées | Prévision LFI y.c. FdC et AdP | 125 360 202 | 127 098 883 | 125 360 202 | 127 098 883 |
+| + | Consommation | 133 730 276 | 134 368 463 | 133 730 276 | 134 368 463 |
+| 14 – Immobilier | Prévision LFI y.c. FdC et AdP | 1 180 231 467 | 1 225 419 143 | 1 262 761 956 | 1 258 976 593 |
+| + | Consommation | 1 142 657 493 | 1 121 830 376 | 1 180 736 278 | 1 144 855 488 |
+| 15 – Pilotage et support du programme | Prévision LFI y.c. FdC et AdP | 1 565 440 461 | 1 571 580 532 | 1 565 440 461 | 1 571 580 532 |
+| + | Consommation | 1 625 741 353 | 1 640 156 238 | 1 624 958 661 | 1 639 805 015 |
+| 17 – Recherche | Prévision LFI y.c. FdC et AdP | 3 937 904 186 | 3 954 858 471 | 3 937 904 186 | 3 954 858 471 |
+| + | Consommation | 3 871 053 746 | 3 875 109 242 | 3 871 057 746 | 3 875 111 550 |
+| 231 – Vie étudiante | Prévision LFI y.c. FdC et AdP | 2 700 094 039 | 2 768 436 902 | 2 701 479 239 | 2 769 886 902 |
+| + | Consommation | 2 645 609 903 | 3 006 176 416 | 2 665 745 559 | 3 004 819 552 |
+| 01 – Aides directes | Prévision LFI y.c. FdC et AdP | 2 254 965 190 | 2 306 267 268 | 2 254 965 190 | 2 306 267 268 |
+| + | Consommation | 2 234 015 066 | 2 471 235 453 | 2 233 855 290 | 2 471 397 211 |
+| 02 – Aides indirectes | Prévision LFI y.c. FdC et AdP | 284 739 248 | 300 794 331 | 286 124 448 | 302 244 331 |
+| + | Consommation | 258 850 135 | 374 283 423 | 275 911 418 | 372 789 689 |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | Prévision LFI y.c. FdC et AdP | 60 636 862 | 60 486 862 | 60 636 862 | 60 486 862 |
+| + | Consommation | 57 907 093 | 59 935 061 | 57 941 243 | 59 910 173 |
+| 04 – Pilotage et animation du programme | Prévision LFI y.c. FdC et AdP | 99 752 739 | 100 888 441 | 99 752 739 | 100 888 441 |
+| + | Consommation | 94 837 609 | 100 722 479 | 98 037 609 | 100 722 479 |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | Prévision LFI y.c. FdC et AdP | 6 842 167 535 | 6 960 798 397 | 6 942 078 490 | 6 941 919 469 |
+| + | Consommation | 6 753 035 967 | 6 914 606 158 | 6 851 913 590 | 6 903 296 809 |
+| 01 – Pilotage et animation | Prévision LFI y.c. FdC et AdP | 206 405 476 | 262 814 125 | 208 214 006 | 258 776 063 |
+| + | Consommation | 215 868 150 | 304 768 781 | 222 322 706 | 301 886 704 |
+| 02 – Agence nationale de la recherche | Prévision LFI y.c. FdC et AdP | 768 839 207 | 766 360 378 | 859 507 632 | 738 045 512 |
+| + | Consommation | 713 723 087 | 742 006 008 | 797 138 038 | 714 823 737 |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI y.c. FdC et AdP | 62 657 661 | 62 657 661 | 62 657 661 | 62 657 661 |
+| + | Consommation | 62 657 661 | 62 096 218 | 62 657 661 | 62 096 218 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI y.c. FdC et AdP | 149 019 948 | 149 019 948 | 149 019 948 | 149 019 948 |
+| + | Consommation | 149 019 948 | 147 643 533 | 149 019 948 | 147 643 533 |
+| 13 – Grandes infrastructures de recherche | Prévision LFI y.c. FdC et AdP | 264 142 892 | 252 544 934 | 264 142 892 | 252 544 934 |
+| + | Consommation | 255 756 113 | 241 617 560 | 255 756 113 | 241 617 560 |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI y.c. FdC et AdP | 917 134 836 | 977 509 454 | 917 134 836 | 977 509 454 |
+| + | Consommation | 889 694 918 | 973 815 753 | 892 694 918 | 973 815 753 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI y.c. FdC et AdP | 1 219 442 433 | 1 214 776 606 | 1 221 042 433 | 1 216 626 606 |
+| + | Consommation | 1 212 467 946 | 1 202 612 988 | 1 212 467 946 | 1 202 612 988 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI y.c. FdC et AdP | 982 627 219 | 982 594 126 | 982 627 219 | 982 594 126 |
+| + | Consommation | 982 575 859 | 972 747 917 | 982 575 859 | 972 747 917 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI y.c. FdC et AdP | 743 841 461 | 762 982 577 | 749 675 461 | 774 606 577 |
+| + | Consommation | 743 220 018 | 753 802 953 | 749 228 134 | 772 557 953 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI y.c. FdC et AdP | 1 122 946 496 | 1 124 493 366 | 1 122 946 496 | 1 124 493 366 |
+| + | Consommation | 1 123 042 751 | 1 113 184 014 | 1 123 042 751 | 1 113 184 014 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI y.c. FdC et AdP | 405 109 906 | 405 045 222 | 405 109 906 | 405 045 222 |
+| + | Consommation | 405 009 516 | 400 310 432 | 405 009 516 | 400 310 432 |
+| 193 – Recherche spatiale | Prévision LFI y.c. FdC et AdP | 1 820 012 789 | 2 021 625 716 | 1 820 012 789 | 2 021 625 716 |
+| + | Consommation | 1 810 861 818 | 1 874 490 724 | 1 810 861 818 | 1 874 490 724 |
+| 01 – Développement de la technologie spatiale au service de la science | Prévision LFI y.c. FdC et AdP | 230 501 044 | 262 174 941 | 230 501 044 | 262 174 941 |
+| + | Consommation | 225 501 044 | 243 990 784 | 225 501 044 | 243 990 784 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI y.c. FdC et AdP | 326 552 423 | 358 269 405 | 326 552 423 | 358 269 405 |
+| + | Consommation | 314 952 423 | 316 082 161 | 314 952 423 | 316 082 161 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI y.c. FdC et AdP | 156 225 426 | 180 158 018 | 156 225 426 | 180 158 018 |
+| + | Consommation | 154 185 426 | 172 405 493 | 154 185 426 | 172 405 493 |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI y.c. FdC et AdP | 673 876 954 | 783 951 301 | 673 876 954 | 783 951 301 |
+| + | Consommation | 664 516 954 | 748 380 869 | 664 516 954 | 748 380 869 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI y.c. FdC et AdP | 267 751 670 | 302 355 259 | 267 751 670 | 302 355 259 |
+| + | Consommation | 307 751 670 | 271 953 178 | 307 751 670 | 271 953 178 |
+| 06 – Moyens généraux et d'appui à la recherche | Prévision LFI y.c. FdC et AdP | 86 647 222 | 88 654 792 | 86 647 222 | 88 654 792 |
+| + | Consommation | 68 249 368 | 77 458 719 | 68 249 368 | 77 458 719 |
+| 07 – Développement des satellites de météorologie | Prévision LFI y.c. FdC et AdP | 78 458 050 | 46 062 000 | 78 458 050 | 46 062 000 |
+| + | Consommation | 75 704 933 | 44 219 520 | 75 704 933 | 44 219 520 |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | Prévision LFI y.c. FdC et AdP | 1 762 763 758 | 1 786 320 726 | 1 722 427 442 | 1 761 730 045 |
+| + | Consommation | 1 746 111 303 | 1 931 268 569 | 1 707 511 131 | 1 826 958 638 |
+| 11 – Recherche dans le domaine des risques | Prévision LFI y.c. FdC et AdP | 177 148 134 | 176 285 201 | 177 148 134 | 176 285 201 |
+| + | Consommation | 174 396 683 | 172 811 982 | 174 396 683 | 172 811 982 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI y.c. FdC et AdP | 101 840 785 | 103 428 218 | 101 840 785 | 103 428 218 |
+| + | Consommation | 99 515 568 | 101 701 027 | 99 515 568 | 101 701 027 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI y.c. FdC et AdP | 1 551 198 | 1 551 198 | 3 551 198 | 1 851 198 |
+| + | Consommation | -326 052 | 1 029 847 | 2 711 560 | 1 738 093 |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI y.c. FdC et AdP | 135 000 000 | 135 000 000 | 92 663 684 | 110 109 319 |
+| + | Consommation | 134 300 869 | 299 987 310 | 92 663 086 | 194 969 133 |
+| 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI y.c. FdC et AdP | 740 000 000 | 740 000 000 | 740 000 000 | 740 000 000 |
+| + | Consommation | 740 000 000 | 740 000 000 | 740 000 000 | 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI y.c. FdC et AdP | 430 933 705 | 456 925 242 | 430 933 705 | 456 925 242 |
+| + | Consommation | 422 709 517 | 444 197 363 | 422 709 517 | 444 197 363 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI y.c. FdC et AdP | 176 289 936 | 173 130 867 | 176 289 936 | 173 130 867 |
+| + | Consommation | 175 514 718 | 171 541 040 | 175 514 718 | 171 541 040 |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | Prévision LFI y.c. FdC et AdP | 760 450 636 | 809 949 883 | 815 810 603 | 832 675 680 |
+| + | Consommation | 759 944 308 | 947 322 277 | 836 775 410 | 889 639 384 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI y.c. FdC et AdP | 323 376 734 | 319 360 917 | 323 376 734 | 319 360 918 |
+| + | Consommation | 316 244 736 | 314 360 500 | 316 214 736 | 313 235 500 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI y.c. FdC et AdP | 336 581 902 | 320 658 719 | 336 581 902 | 323 158 719 |
+| + | Consommation | 324 296 062 | 335 081 301 | 324 396 062 | 336 521 301 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI y.c. FdC et AdP | 100 492 000 | 169 930 247 | 155 851 967 | 190 156 043 |
+| + | Consommation | 119 403 510 | 297 880 476 | 196 164 612 | 239 882 583 |
+| 191 – Recherche duale (civile et militaire) | Prévision LFI y.c. FdC et AdP | 179 519 167 | 154 019 167 | 179 519 167 | 154 019 167 |
+| + | Consommation | 121 527 651 | 118 511 930 | 121 527 651 | 118 511 930 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI y.c. FdC et AdP | 7 850 566 | 6 350 566 | 7 850 566 | 6 350 566 |
+| + | Consommation | 7 649 049 | 6 248 494 | 7 649 049 | 6 248 494 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI y.c. FdC et AdP | 8 891 343 | 4 891 343 | 8 891 343 | 4 891 343 |
+| + | Consommation | 5 566 131 | 4 659 187 | 5 566 131 | 4 659 187 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI y.c. FdC et AdP | 150 201 136 | 130 201 136 | 150 201 136 | 130 201 136 |
+| + | Consommation | 96 000 000 | 95 254 814 | 96 000 000 | 95 254 814 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI y.c. FdC et AdP | 12 576 122 | 12 576 122 | 12 576 122 | 12 576 122 |
+| + | Consommation | 12 312 471 | 12 349 435 | 12 312 471 | 12 349 435 |
+| 186 – Recherche culturelle et culture scientifique | Prévision LFI y.c. FdC et AdP | 112 202 660 | 112 178 326 | 111 425 968 | 111 483 828 |
+| + | Consommation | 109 499 145 | 109 579 229 | 109 208 417 | 108 226 910 |
+| 01 – Recherche culturelle | Prévision LFI y.c. FdC et AdP | 12 510 928 | 12 584 739 | 11 734 236 | 11 890 241 |
+| + | Consommation | 10 615 546 | 11 261 403 | 10 324 818 | 9 909 084 |
+| 03 – Culture scientifique et technique | Prévision LFI y.c. FdC et AdP | 99 691 732 | 99 593 587 | 99 691 732 | 99 593 587 |
+| + | Consommation | 98 883 599 | 98 317 826 | 98 883 599 | 98 317 826 |
+| 142 – Enseignement supérieur et recherche agricoles | Prévision LFI y.c. FdC et AdP | 351 953 237 | 355 873 439 | 352 815 958 | 356 736 160 |
+| + | Consommation | 341 512 637 | 344 357 540 | 342 294 837 | 345 397 326 |
+| 01 – Enseignement supérieur | Prévision LFI y.c. FdC et AdP | 314 699 386 | 317 151 799 | 315 562 107 | 318 014 520 |
+| + | Consommation | 306 814 832 | 309 155 430 | 307 597 031 | 310 195 216 |
+| 02 – Recherche, développement et transfert de technologie | Prévision LFI y.c. FdC et AdP | 37 253 851 | 38 721 640 | 37 253 851 | 38 721 640 |
+| + | Consommation | 34 697 806 | 35 202 110 | 34 697 806 | 35 202 110 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -891,111 +891,111 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p030-t239 pages=30-31 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 13 532 006 314 | 13 758 748 126 | 13 614 536 803 | 13 792 305 576 |
-| + | 13 480 512 250 | 13 653 928 139 | 13 517 715 036 | 13 676 211 699 |
-| Titre 2. Dépenses de personnel | 526 808 533 | 526 779 083 | 526 808 533 | 526 779 083 |
-| + | 514 623 921 | 505 007 977 | 514 623 921 | 505 007 977 |
-| Autres dépenses : | 13 005 197 781 | 13 231 969 043 | 13 087 728 270 | 13 265 526 493 |
-| + | 12 965 888 328 | 13 148 920 162 | 13 003 091 114 | 13 171 203 722 |
-| Titre 3. Dépenses de fonctionnement | 12 661 575 564 | 12 836 951 607 | 12 661 575 564 | 12 836 951 607 |
-| + | 12 666 593 850 | 12 863 510 285 | 12 663 888 170 | 12 863 174 891 |
-| Titre 5. Dépenses d’investissement | 61 800 500 | 74 089 000 | 76 130 096 | 83 888 450 |
-| + | 25 369 539 | 31 343 670 | 39 663 698 | 28 212 052 |
-| Titre 6. Dépenses d’intervention | 109 416 566 | 116 963 610 | 109 416 566 | 116 963 610 |
-| + | 128 581 474 | 135 505 003 | 125 568 634 | 129 740 695 |
-| Titre 7. Dépenses d’opérations financières | 172 405 151 | 203 964 826 | 240 606 044 | 227 722 826 |
-| + | 145 343 466 | 118 561 204 | 173 970 612 | 150 076 083 |
-| 231 – Vie étudiante | 2 700 094 039 | 2 768 436 902 | 2 701 479 239 | 2 769 886 902 |
-| + | 2 645 609 903 | 3 006 176 416 | 2 665 745 559 | 3 004 819 552 |
-| › Titre 3. Dépenses de fonctionnement | 350 233 716 | 366 888 598 | 350 233 716 | 366 888 598 |
-| + | 349 009 142 | 446 721 094 | 348 873 191 | 446 793 330 |
-| › Titre 5. Dépenses d’investissement | 14 764 097 | 15 000 000 | 16 149 297 | 16 450 000 |
-| + | 4 526 229 | 377 053 | 1 617 383 | 2 746 293 |
-| › Titre 6. Dépenses d’intervention | 2 237 376 059 | 2 288 828 137 | 2 237 376 059 | 2 288 828 137 |
-| + | 2 224 730 714 | 2 459 748 065 | 2 223 594 960 | 2 461 512 453 |
-| › Titre 7. Dépenses d’opérations financières | 97 720 167 | 97 720 167 | 97 720 167 | 97 720 167 |
-| + | 67 343 819 | 99 330 204 | 91 660 025 | 93 767 476 |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 6 842 167 535 | 6 960 798 397 | 6 942 078 490 | 6 941 919 469 |
-| + | 6 753 035 967 | 6 914 606 158 | 6 851 913 590 | 6 903 296 809 |
-| › Titre 3. Dépenses de fonctionnement | 5 410 325 769 | 5 513 431 770 | 5 412 134 299 | 5 511 437 708 |
-| + | 5 371 080 064 | 5 439 472 459 | 5 371 151 115 | 5 437 279 363 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 0 | 1 752 375 | 0 | 1 127 900 |
-| › Titre 6. Dépenses d’intervention | 1 397 622 850 | 1 413 147 711 | 1 495 725 275 | 1 396 262 845 |
-| + | 1 350 660 687 | 1 440 878 860 | 1 446 910 993 | 1 433 354 410 |
-| › Titre 7. Dépenses d’opérations financières | 34 218 916 | 34 218 916 | 34 218 916 | 34 218 916 |
-| + | 31 295 216 | 32 502 464 | 33 851 482 | 31 535 137 |
-| 193 – Recherche spatiale | 1 820 012 789 | 2 021 625 716 | 1 820 012 789 | 2 021 625 716 |
-| + | 1 810 861 818 | 1 874 490 724 | 1 810 861 818 | 1 874 490 724 |
-| › Titre 3. Dépenses de fonctionnement | 566 554 739 | 574 554 739 | 566 554 739 | 574 554 739 |
-| + | 512 156 885 | 429 262 227 | 512 156 885 | 429 262 227 |
-| › Titre 6. Dépenses d’intervention | 1 253 458 050 | 1 447 070 977 | 1 253 458 050 | 1 447 070 977 |
-| + | 1 298 704 933 | 1 445 228 497 | 1 298 704 933 | 1 445 228 497 |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 762 763 758 | 1 786 320 726 | 1 722 427 442 | 1 761 730 045 |
-| + | 1 746 111 303 | 1 931 268 569 | 1 707 511 131 | 1 826 958 638 |
-| Titre 3. Dépenses de fonctionnement | 1 613 347 323 | 1 635 097 323 | 1 613 347 323 | 1 635 097 323 |
-| + | 1 598 367 782 | 1 616 204 032 | 1 599 742 352 | 1 616 204 032 |
-| Titre 6. Dépenses d’intervention | 120 000 000 | 120 000 000 | 76 035 059 | 98 812 209 |
-| + | 118 784 135 | 277 456 070 | 84 178 484 | 179 455 286 |
-| Titre 7. Dépenses d’opérations financières | 29 416 435 | 31 223 403 | 33 045 060 | 27 820 513 |
-| + | 28 959 386 | 37 608 467 | 23 590 296 | 31 299 320 |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 760 450 636 | 809 949 883 | 815 810 603 | 832 675 680 |
-| + | 759 944 308 | 947 322 277 | 836 775 410 | 889 639 384 |
-| Titre 2. Dépenses de personnel | 105 851 219 | 93 936 004 | 105 851 219 | 93 936 004 |
-| + | 103 743 506 | 89 944 965 | 103 743 506 | 89 944 965 |
-| Autres dépenses : | 654 599 417 | 716 013 879 | 709 959 384 | 738 739 676 |
-| + | 656 200 802 | 857 377 312 | 733 031 904 | 799 694 419 |
-| Titre 3. Dépenses de fonctionnement | 231 925 031 | 234 043 389 | 231 925 031 | 234 043 390 |
-| + | 222 526 719 | 232 058 026 | 222 460 266 | 232 123 615 |
-| Titre 6. Dépenses d’intervention | 419 370 386 | 478 039 582 | 474 730 353 | 500 765 378 |
-| + | 430 479 304 | 620 419 967 | 507 406 859 | 563 796 485 |
-| Titre 7. Dépenses d’opérations financières | 3 304 000 | 3 930 908 | 3 304 000 | 3 930 908 |
-| + | 3 194 779 | 4 899 319 | 3 164 779 | 3 774 319 |
-| 191 – Recherche duale (civile et militaire) | 179 519 167 | 154 019 167 | 179 519 167 | 154 019 167 |
-| + | 121 527 651 | 118 511 930 | 121 527 651 | 118 511 930 |
-| Titre 3. Dépenses de fonctionnement | 73 145 045 | 62 878 372 | 73 145 045 | 62 878 372 |
-| + | 53 527 651 | 51 972 887 | 53 527 651 | 51 972 887 |
-| Titre 7. Dépenses d’opérations financières | 106 374 122 | 91 140 795 | 106 374 122 | 91 140 795 |
-| + | 68 000 000 | 66 539 043 | 68 000 000 | 66 539 043 |
-| 186 – Recherche culturelle et culture scientifique | 112 202 660 | 112 178 326 | 111 425 968 | 111 483 828 |
-| + | 109 499 145 | 109 579 229 | 109 208 417 | 108 226 910 |
-| Titre 3. Dépenses de fonctionnement | 105 859 287 | 105 834 953 | 105 082 595 | 105 140 455 |
-| + | 100 561 212 | 99 368 297 | 100 070 455 | 99 277 326 |
-| Titre 5. Dépenses d’investissement | 503 125 | 503 125 | 503 125 | 503 125 |
-| + | 425 236 | 2 073 971 | 502 931 | 914 179 |
-| Titre 6. Dépenses d’intervention | 4 692 058 | 4 692 058 | 4 692 058 | 4 692 058 |
-| + | 4 379 764 | 4 471 657 | 4 502 098 | 4 370 100 |
-| Titre 7. Dépenses d’opérations financières | 1 148 190 | 1 148 190 | 1 148 190 | 1 148 190 |
-| + | 4 132 933 | 3 665 305 | 4 132 933 | 3 665 305 |
-| 142 – Enseignement supérieur et recherche agricoles | 351 953 237 | 355 873 439 | 352 815 958 | 356 736 160 |
-| + | 341 512 637 | 344 357 540 | 342 294 837 | 345 397 326 |
-| Titre 2. Dépenses de personnel | 222 244 448 | 225 046 837 | 222 244 448 | 225 046 837 |
-| + | 216 756 150 | 220 130 952 | 216 756 150 | 220 130 952 |
-| Autres dépenses : | 129 708 789 | 130 826 602 | 130 571 510 | 131 689 323 |
-| + | 124 756 487 | 124 226 588 | 125 538 686 | 125 266 373 |
-| Titre 3. Dépenses de fonctionnement | 67 113 843 | 69 224 489 | 67 113 843 | 69 224 489 |
-| + | 65 468 420 | 68 816 874 | 65 464 667 | 68 816 874 |
-| Titre 6. Dépenses d’intervention | 46 814 683 | 46 322 893 | 46 814 683 | 46 322 893 |
-| + | 44 101 294 | 43 962 240 | 44 101 294 | 43 962 240 |
-| Titre 7. Dépenses d’opérations financières | 15 780 263 | 15 279 220 | 16 642 984 | 16 141 941 |
-| + | 15 186 773 | 11 447 474 | 15 972 725 | 12 487 260 |
-| Total | 28 061 170 135 | 28 727 950 682 | 28 260 106 459 | 28 742 382 543 |
-| + | 27 768 614 982 | 28 900 240 981 | 27 963 553 449 | 28 747 552 972 |
-| Titre 2. Dépenses de personnel | 854 904 200 | 845 761 924 | 854 904 200 | 845 761 924 |
-| + | 835 123 577 | 815 083 895 | 835 123 577 | 815 083 895 |
-| Autres dépenses : | 27 206 265 935 | 27 882 188 758 | 27 405 202 259 | 27 896 620 619 |
-| + | 26 933 491 405 | 28 085 157 087 | 27 128 429 872 | 27 932 469 077 |
-| › Titre 3. Dépenses de fonctionnement | 21 080 080 317 | 21 398 905 240 | 21 081 112 155 | 21 396 216 681 |
-| + | 20 939 291 725 | 21 247 386 180 | 20 937 334 752 | 21 244 904 544 |
-| › Titre 5. Dépenses d’investissement | 77 067 722 | 89 592 125 | 92 782 518 | 100 841 575 |
-| + | 30 321 004 | 35 547 068 | 41 784 012 | 33 000 424 |
-| › Titre 6. Dépenses d’intervention | 5 588 750 652 | 5 915 064 968 | 5 698 248 103 | 5 899 718 107 |
-| + | 5 600 422 304 | 6 427 670 358 | 5 734 968 256 | 6 261 420 166 |
-| › Titre 7. Dépenses d’opérations financières | 460 367 244 | 478 626 425 | 533 059 483 | 499 844 256 |
-| + | 363 456 372 | 374 553 480 | 414 342 852 | 393 143 943 |
+<!-- tableau id=p030-t239 pages=30-31 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | Prévision LFI y.c. FdC et AdP | 13 532 006 314 | 13 758 748 126 | 13 614 536 803 | 13 792 305 576 |
+| + | Consommation | 13 480 512 250 | 13 653 928 139 | 13 517 715 036 | 13 676 211 699 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 526 808 533 | 526 779 083 | 526 808 533 | 526 779 083 |
+| + | Consommation | 514 623 921 | 505 007 977 | 514 623 921 | 505 007 977 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 13 005 197 781 | 13 231 969 043 | 13 087 728 270 | 13 265 526 493 |
+| + | Consommation | 12 965 888 328 | 13 148 920 162 | 13 003 091 114 | 13 171 203 722 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 12 661 575 564 | 12 836 951 607 | 12 661 575 564 | 12 836 951 607 |
+| + | Consommation | 12 666 593 850 | 12 863 510 285 | 12 663 888 170 | 12 863 174 891 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 61 800 500 | 74 089 000 | 76 130 096 | 83 888 450 |
+| + | Consommation | 25 369 539 | 31 343 670 | 39 663 698 | 28 212 052 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 109 416 566 | 116 963 610 | 109 416 566 | 116 963 610 |
+| + | Consommation | 128 581 474 | 135 505 003 | 125 568 634 | 129 740 695 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 172 405 151 | 203 964 826 | 240 606 044 | 227 722 826 |
+| + | Consommation | 145 343 466 | 118 561 204 | 173 970 612 | 150 076 083 |
+| 231 – Vie étudiante | Prévision LFI y.c. FdC et AdP | 2 700 094 039 | 2 768 436 902 | 2 701 479 239 | 2 769 886 902 |
+| + | Consommation | 2 645 609 903 | 3 006 176 416 | 2 665 745 559 | 3 004 819 552 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 350 233 716 | 366 888 598 | 350 233 716 | 366 888 598 |
+| + | Consommation | 349 009 142 | 446 721 094 | 348 873 191 | 446 793 330 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 14 764 097 | 15 000 000 | 16 149 297 | 16 450 000 |
+| + | Consommation | 4 526 229 | 377 053 | 1 617 383 | 2 746 293 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 2 237 376 059 | 2 288 828 137 | 2 237 376 059 | 2 288 828 137 |
+| + | Consommation | 2 224 730 714 | 2 459 748 065 | 2 223 594 960 | 2 461 512 453 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 97 720 167 | 97 720 167 | 97 720 167 | 97 720 167 |
+| + | Consommation | 67 343 819 | 99 330 204 | 91 660 025 | 93 767 476 |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | Prévision LFI y.c. FdC et AdP | 6 842 167 535 | 6 960 798 397 | 6 942 078 490 | 6 941 919 469 |
+| + | Consommation | 6 753 035 967 | 6 914 606 158 | 6 851 913 590 | 6 903 296 809 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 5 410 325 769 | 5 513 431 770 | 5 412 134 299 | 5 511 437 708 |
+| + | Consommation | 5 371 080 064 | 5 439 472 459 | 5 371 151 115 | 5 437 279 363 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 1 752 375 | 0 | 1 127 900 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 397 622 850 | 1 413 147 711 | 1 495 725 275 | 1 396 262 845 |
+| + | Consommation | 1 350 660 687 | 1 440 878 860 | 1 446 910 993 | 1 433 354 410 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 34 218 916 | 34 218 916 | 34 218 916 | 34 218 916 |
+| + | Consommation | 31 295 216 | 32 502 464 | 33 851 482 | 31 535 137 |
+| 193 – Recherche spatiale | Prévision LFI y.c. FdC et AdP | 1 820 012 789 | 2 021 625 716 | 1 820 012 789 | 2 021 625 716 |
+| + | Consommation | 1 810 861 818 | 1 874 490 724 | 1 810 861 818 | 1 874 490 724 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 566 554 739 | 574 554 739 | 566 554 739 | 574 554 739 |
+| + | Consommation | 512 156 885 | 429 262 227 | 512 156 885 | 429 262 227 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 253 458 050 | 1 447 070 977 | 1 253 458 050 | 1 447 070 977 |
+| + | Consommation | 1 298 704 933 | 1 445 228 497 | 1 298 704 933 | 1 445 228 497 |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | Prévision LFI y.c. FdC et AdP | 1 762 763 758 | 1 786 320 726 | 1 722 427 442 | 1 761 730 045 |
+| + | Consommation | 1 746 111 303 | 1 931 268 569 | 1 707 511 131 | 1 826 958 638 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 613 347 323 | 1 635 097 323 | 1 613 347 323 | 1 635 097 323 |
+| + | Consommation | 1 598 367 782 | 1 616 204 032 | 1 599 742 352 | 1 616 204 032 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 120 000 000 | 120 000 000 | 76 035 059 | 98 812 209 |
+| + | Consommation | 118 784 135 | 277 456 070 | 84 178 484 | 179 455 286 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 29 416 435 | 31 223 403 | 33 045 060 | 27 820 513 |
+| + | Consommation | 28 959 386 | 37 608 467 | 23 590 296 | 31 299 320 |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | Prévision LFI y.c. FdC et AdP | 760 450 636 | 809 949 883 | 815 810 603 | 832 675 680 |
+| + | Consommation | 759 944 308 | 947 322 277 | 836 775 410 | 889 639 384 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 105 851 219 | 93 936 004 | 105 851 219 | 93 936 004 |
+| + | Consommation | 103 743 506 | 89 944 965 | 103 743 506 | 89 944 965 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 654 599 417 | 716 013 879 | 709 959 384 | 738 739 676 |
+| + | Consommation | 656 200 802 | 857 377 312 | 733 031 904 | 799 694 419 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 231 925 031 | 234 043 389 | 231 925 031 | 234 043 390 |
+| + | Consommation | 222 526 719 | 232 058 026 | 222 460 266 | 232 123 615 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 419 370 386 | 478 039 582 | 474 730 353 | 500 765 378 |
+| + | Consommation | 430 479 304 | 620 419 967 | 507 406 859 | 563 796 485 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 3 304 000 | 3 930 908 | 3 304 000 | 3 930 908 |
+| + | Consommation | 3 194 779 | 4 899 319 | 3 164 779 | 3 774 319 |
+| 191 – Recherche duale (civile et militaire) | Prévision LFI y.c. FdC et AdP | 179 519 167 | 154 019 167 | 179 519 167 | 154 019 167 |
+| + | Consommation | 121 527 651 | 118 511 930 | 121 527 651 | 118 511 930 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 73 145 045 | 62 878 372 | 73 145 045 | 62 878 372 |
+| + | Consommation | 53 527 651 | 51 972 887 | 53 527 651 | 51 972 887 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 106 374 122 | 91 140 795 | 106 374 122 | 91 140 795 |
+| + | Consommation | 68 000 000 | 66 539 043 | 68 000 000 | 66 539 043 |
+| 186 – Recherche culturelle et culture scientifique | Prévision LFI y.c. FdC et AdP | 112 202 660 | 112 178 326 | 111 425 968 | 111 483 828 |
+| + | Consommation | 109 499 145 | 109 579 229 | 109 208 417 | 108 226 910 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 105 859 287 | 105 834 953 | 105 082 595 | 105 140 455 |
+| + | Consommation | 100 561 212 | 99 368 297 | 100 070 455 | 99 277 326 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 503 125 | 503 125 | 503 125 | 503 125 |
+| + | Consommation | 425 236 | 2 073 971 | 502 931 | 914 179 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 692 058 | 4 692 058 | 4 692 058 | 4 692 058 |
+| + | Consommation | 4 379 764 | 4 471 657 | 4 502 098 | 4 370 100 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 148 190 | 1 148 190 | 1 148 190 | 1 148 190 |
+| + | Consommation | 4 132 933 | 3 665 305 | 4 132 933 | 3 665 305 |
+| 142 – Enseignement supérieur et recherche agricoles | Prévision LFI y.c. FdC et AdP | 351 953 237 | 355 873 439 | 352 815 958 | 356 736 160 |
+| + | Consommation | 341 512 637 | 344 357 540 | 342 294 837 | 345 397 326 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 222 244 448 | 225 046 837 | 222 244 448 | 225 046 837 |
+| + | Consommation | 216 756 150 | 220 130 952 | 216 756 150 | 220 130 952 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 129 708 789 | 130 826 602 | 130 571 510 | 131 689 323 |
+| + | Consommation | 124 756 487 | 124 226 588 | 125 538 686 | 125 266 373 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 67 113 843 | 69 224 489 | 67 113 843 | 69 224 489 |
+| + | Consommation | 65 468 420 | 68 816 874 | 65 464 667 | 68 816 874 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 46 814 683 | 46 322 893 | 46 814 683 | 46 322 893 |
+| + | Consommation | 44 101 294 | 43 962 240 | 44 101 294 | 43 962 240 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 15 780 263 | 15 279 220 | 16 642 984 | 16 141 941 |
+| + | Consommation | 15 186 773 | 11 447 474 | 15 972 725 | 12 487 260 |
+| Total | Prévision LFI y.c. FdC et AdP | 28 061 170 135 | 28 727 950 682 | 28 260 106 459 | 28 742 382 543 |
+| + | Consommation | 27 768 614 982 | 28 900 240 981 | 27 963 553 449 | 28 747 552 972 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 854 904 200 | 845 761 924 | 854 904 200 | 845 761 924 |
+| + | Consommation | 835 123 577 | 815 083 895 | 835 123 577 | 815 083 895 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 27 206 265 935 | 27 882 188 758 | 27 405 202 259 | 27 896 620 619 |
+| + | Consommation | 26 933 491 405 | 28 085 157 087 | 27 128 429 872 | 27 932 469 077 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 21 080 080 317 | 21 398 905 240 | 21 081 112 155 | 21 396 216 681 |
+| + | Consommation | 20 939 291 725 | 21 247 386 180 | 20 937 334 752 | 21 244 904 544 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 77 067 722 | 89 592 125 | 92 782 518 | 100 841 575 |
+| + | Consommation | 30 321 004 | 35 547 068 | 41 784 012 | 33 000 424 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 5 588 750 652 | 5 915 064 968 | 5 698 248 103 | 5 899 718 107 |
+| + | Consommation | 5 600 422 304 | 6 427 670 358 | 5 734 968 256 | 6 261 420 166 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 460 367 244 | 478 626 425 | 533 059 483 | 499 844 256 |
+| + | Consommation | 363 456 372 | 374 553 480 | 414 342 852 | 393 143 943 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -2211,66 +2211,66 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p064-t262 pages=64 -->
+<!-- tableau id=p064-t262 pages=64 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 45 948 119 | 3 363 215 406 |  |  |  | 3 409 163 525 | 3 409 163 525 |
-| + | 53 235 116 | 3 360 275 225 |  | 347 275 |  | 3 413 857 616 |  |
-| 02 – Formation initiale et continue de niveau master | 119 864 090 | 2 435 170 714 |  | 1 708 574 |  | 2 556 743 378 | 2 556 743 378 |
-| + | 92 794 055 | 2 415 511 288 | 194 416 | 1 725 152 |  | 2 510 224 911 |  |
-| 03 – Formation initiale et continue de niveau doctorat | 9 424 902 | 361 556 337 |  | 5 863 093 |  | 376 844 332 | 376 844 332 |
-| + | 13 709 003 | 377 348 794 |  | 6 020 921 |  | 397 078 718 |  |
-| 04 – Établissements d'enseignement privés |  |  |  | 84 895 852 |  | 84 895 852 | 84 895 852 |
-| + |  | 32 208 |  | 81 749 750 |  | 81 781 958 |  |
-| 05 – Bibliothèques et documentation | 28 166 078 | 421 828 330 |  | 2 149 602 |  | 452 144 010 | 452 144 010 |
-| + | 38 714 815 | 438 755 381 |  | 2 050 422 |  | 479 520 618 |  |
-| 13 – Diffusion des savoirs et musées | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
-| + | 29 339 674 | 104 256 609 |  | 509 980 | 262 200 | 134 368 463 |  |
-| 14 – Immobilier | 45 707 169 | 901 958 148 | 53 389 000 |  | 203 664 826 | 1 204 719 143 | 1 225 419 143 |
-| + | 29 200 380 | 927 714 268 | 30 583 221 | 16 827 752 | 117 504 754 | 1 121 830 376 |  |
-| 15 – Pilotage et support du programme | 117 434 464 | 1 432 820 329 |  | 21 325 739 |  | 1 571 580 532 | 1 571 580 532 |
-| + | 173 474 591 | 1 439 577 206 | 566 033 | 25 744 158 | 794 250 | 1 640 156 238 |  |
-| 17 – Recherche | 137 244 557 | 3 817 092 786 |  | 521 128 |  | 3 954 858 471 | 3 954 858 471 |
-| + | 74 540 343 | 3 800 039 306 |  | 529 593 |  | 3 875 109 242 |  |
-| Total des AE prévues en LFI | 526 779 083 | 12 836 951 607 | 53 389 000 | 116 963 610 | 203 964 826 | 13 738 048 126 | 13 758 748 126 |
-| Ouvertures / annulations +23 564 790 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+23 564 790 |  |
-| Ouvertures / annulations -10 187 567 +61 301 354 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+51 113 787 |  |
-| Total des AE ouvertes 516 591 516 13 296 135 187 (hors titre 2) |  |  |  |  |  | 13 812 726 703 |  |
-| Total des AE consommées | 505 007 977 | 12 863 510 285 | 31 343 670 | 135 505 003 | 118 561 204 | 13 653 928 139 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2020 | 45 948 119 | 3 363 215 406 |  |  |  | 3 409 163 525 | 3 409 163 525 |
+| + | Consommation 2020 | 53 235 116 | 3 360 275 225 |  | 347 275 |  | 3 413 857 616 |  |
+| 02 – Formation initiale et continue de niveau master | Prévision LFI 2020 | 119 864 090 | 2 435 170 714 |  | 1 708 574 |  | 2 556 743 378 | 2 556 743 378 |
+| + | Consommation 2020 | 92 794 055 | 2 415 511 288 | 194 416 | 1 725 152 |  | 2 510 224 911 |  |
+| 03 – Formation initiale et continue de niveau doctorat | Prévision LFI 2020 | 9 424 902 | 361 556 337 |  | 5 863 093 |  | 376 844 332 | 376 844 332 |
+| + | Consommation 2020 | 13 709 003 | 377 348 794 |  | 6 020 921 |  | 397 078 718 |  |
+| 04 – Établissements d'enseignement privés | Prévision LFI 2020 |  |  |  | 84 895 852 |  | 84 895 852 | 84 895 852 |
+| + | Consommation 2020 |  | 32 208 |  | 81 749 750 |  | 81 781 958 |  |
+| 05 – Bibliothèques et documentation | Prévision LFI 2020 | 28 166 078 | 421 828 330 |  | 2 149 602 |  | 452 144 010 | 452 144 010 |
+| + | Consommation 2020 | 38 714 815 | 438 755 381 |  | 2 050 422 |  | 479 520 618 |  |
+| 13 – Diffusion des savoirs et musées | Prévision LFI 2020 | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
+| + | Consommation 2020 | 29 339 674 | 104 256 609 |  | 509 980 | 262 200 | 134 368 463 |  |
+| 14 – Immobilier | Prévision LFI 2020 | 45 707 169 | 901 958 148 | 53 389 000 |  | 203 664 826 | 1 204 719 143 | 1 225 419 143 |
+| + | Consommation 2020 | 29 200 380 | 927 714 268 | 30 583 221 | 16 827 752 | 117 504 754 | 1 121 830 376 |  |
+| 15 – Pilotage et support du programme | Prévision LFI 2020 | 117 434 464 | 1 432 820 329 |  | 21 325 739 |  | 1 571 580 532 | 1 571 580 532 |
+| + | Consommation 2020 | 173 474 591 | 1 439 577 206 | 566 033 | 25 744 158 | 794 250 | 1 640 156 238 |  |
+| 17 – Recherche | Prévision LFI 2020 | 137 244 557 | 3 817 092 786 |  | 521 128 |  | 3 954 858 471 | 3 954 858 471 |
+| + | Consommation 2020 | 74 540 343 | 3 800 039 306 |  | 529 593 |  | 3 875 109 242 |  |
+| Total des AE prévues en LFI |  | 526 779 083 | 12 836 951 607 | 53 389 000 | 116 963 610 | 203 964 826 | 13 738 048 126 | 13 758 748 126 |
+| Ouvertures / annulations +23 564 790 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+23 564 790 |  |
+| Ouvertures / annulations -10 187 567 +61 301 354 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+51 113 787 |  |
+| Total des AE ouvertes 516 591 516 13 296 135 187 (hors titre 2) |  |  |  |  |  |  | 13 812 726 703 |  |
+| Total des AE consommées |  | 505 007 977 | 12 863 510 285 | 31 343 670 | 135 505 003 | 118 561 204 | 13 653 928 139 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p064-t640 pages=64-65 -->
+<!-- tableau id=p064-t640 pages=64-65 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue | 45 948 119 | 3 363 215 406 |  |  |  | 3 409 163 525 | 3 409 163 525 |
-| + du baccalauréat à la licence | 53 235 116 | 3 360 268 670 |  | 347 275 |  | 3 413 851 061 |  |
-| 02 – Formation initiale et continue | 119 864 090 | 2 435 170 714 |  | 1 708 574 |  | 2 556 743 378 | 2 556 743 378 |
-| + de niveau master | 92 794 055 | 2 415 112 088 | 225 892 | 1 725 152 |  | 2 509 857 187 |  |
-| 03 – Formation initiale et continue | 9 424 902 | 361 556 337 |  | 5 863 093 |  | 376 844 332 | 376 844 332 |
-| + de niveau doctorat | 13 709 003 | 377 348 794 |  | 6 020 921 |  | 397 078 718 |  |
-| 04 – Établissements |  |  |  | 84 895 852 |  | 84 895 852 | 84 895 852 |
-| + d'enseignement privés |  |  |  | 81 749 750 |  | 81 749 750 |  |
-| 05 – Bibliothèques et | 28 166 078 | 421 828 330 |  | 2 149 602 |  | 452 144 010 | 452 144 010 |
-| + documentation | 38 714 815 | 438 769 231 |  | 2 050 422 |  | 479 534 468 |  |
-| 13 – Diffusion des savoirs et | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
-| + musées 29 339 674 104 256 609 509 980 262 200 |  |  |  |  |  | 134 368 463 |  |
-| 14 – Immobilier | 45 707 169 | 901 958 148 | 60 518 700 |  | 227 422 826 | 1 235 606 843 | 1 258 976 593 |
-| + | 29 200 380 | 928 376 822 | 27 195 208 | 11 063 445 | 149 019 633 | 1 144 855 488 |  |
-| 15 – Pilotage et support du programme | 117 434 464 | 1 432 820 329 |  | 21 325 739 |  | 1 571 580 532 | 1 571 580 532 |
-| + | 173 474 591 | 1 439 001 064 | 790 952 | 25 744 158 | 794 250 | 1 639 805 015 |  |
-| 17 – Recherche | 137 244 557 | 3 817 092 786 |  | 521 128 |  | 3 954 858 471 | 3 954 858 471 |
-| + | 74 540 343 | 3 800 041 614 |  | 529 593 |  | 3 875 111 550 |  |
-| Total des CP prévus en LFI 526 779 083 12 836 951 607 60 518 700 116 963 610 227 722 826 |  |  |  |  |  | 13 768 935 826 | 13 792 305 576 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+17 898 905 (hors titre 2) |  |  | \+17 898 905 |  |
-| Ouvertures / annulations -10 187 567 -4 324 710 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -14 512 277 |  |
-| Total des CP ouverts 516 591 516 13 255 730 938 (hors titre 2) |  |  |  |  |  | 13 772 322 454 |  |
-| Total des CP consommés 505 007 977 12 863 174 891 28 212 052 129 740 695 150 076 083 |  |  |  |  |  | 13 676 211 699 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue | Prévision LFI 2020 | 45 948 119 | 3 363 215 406 |  |  |  | 3 409 163 525 | 3 409 163 525 |
+| + du baccalauréat à la licence | Consommation 2020 | 53 235 116 | 3 360 268 670 |  | 347 275 |  | 3 413 851 061 |  |
+| 02 – Formation initiale et continue | Prévision LFI 2020 | 119 864 090 | 2 435 170 714 |  | 1 708 574 |  | 2 556 743 378 | 2 556 743 378 |
+| + de niveau master | Consommation 2020 | 92 794 055 | 2 415 112 088 | 225 892 | 1 725 152 |  | 2 509 857 187 |  |
+| 03 – Formation initiale et continue | Prévision LFI 2020 | 9 424 902 | 361 556 337 |  | 5 863 093 |  | 376 844 332 | 376 844 332 |
+| + de niveau doctorat | Consommation 2020 | 13 709 003 | 377 348 794 |  | 6 020 921 |  | 397 078 718 |  |
+| 04 – Établissements | Prévision LFI 2020 |  |  |  | 84 895 852 |  | 84 895 852 | 84 895 852 |
+| + d'enseignement privés | Consommation 2020 |  |  |  | 81 749 750 |  | 81 749 750 |  |
+| 05 – Bibliothèques et | Prévision LFI 2020 | 28 166 078 | 421 828 330 |  | 2 149 602 |  | 452 144 010 | 452 144 010 |
+| + documentation | Consommation 2020 | 38 714 815 | 438 769 231 |  | 2 050 422 |  | 479 534 468 |  |
+| 13 – Diffusion des savoirs et | Prévision LFI 2020 | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
+| + musées 29 339 674 104 256 609 509 980 262 200 | Consommation 2020 |  |  |  |  |  | 134 368 463 |  |
+| 14 – Immobilier | Prévision LFI 2020 | 45 707 169 | 901 958 148 | 60 518 700 |  | 227 422 826 | 1 235 606 843 | 1 258 976 593 |
+| + | Consommation 2020 | 29 200 380 | 928 376 822 | 27 195 208 | 11 063 445 | 149 019 633 | 1 144 855 488 |  |
+| 15 – Pilotage et support du programme | Prévision LFI 2020 | 117 434 464 | 1 432 820 329 |  | 21 325 739 |  | 1 571 580 532 | 1 571 580 532 |
+| + | Consommation 2020 | 173 474 591 | 1 439 001 064 | 790 952 | 25 744 158 | 794 250 | 1 639 805 015 |  |
+| 17 – Recherche | Prévision LFI 2020 | 137 244 557 | 3 817 092 786 |  | 521 128 |  | 3 954 858 471 | 3 954 858 471 |
+| + | Consommation 2020 | 74 540 343 | 3 800 041 614 |  | 529 593 |  | 3 875 111 550 |  |
+| Total des CP prévus en LFI 526 779 083 12 836 951 607 60 518 700 116 963 610 227 722 826 |  |  |  |  |  |  | 13 768 935 826 | 13 792 305 576 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+17 898 905 (hors titre 2) |  |  | \+17 898 905 |  |
+| Ouvertures / annulations -10 187 567 -4 324 710 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -14 512 277 |  |
+| Total des CP ouverts 516 591 516 13 255 730 938 (hors titre 2) |  |  |  |  |  |  | 13 772 322 454 |  |
+| Total des CP consommés 505 007 977 12 863 174 891 28 212 052 129 740 695 150 076 083 |  |  |  |  |  |  | 13 676 211 699 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2280,31 +2280,31 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p065-t484 pages=65 -->
+<!-- tableau id=p065-t484 pages=65 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 43 747 944 | 3 242 006 693 |  |  |  | 3 285 754 637 | 3 285 754 637 |
-| + | 54 166 262 | 3 224 863 951 |  | 600 000 |  |  | 3 279 630 212 |
-| 02 – Formation initiale et continue de niveau master | 116 904 550 | 2 412 317 365 |  | 1 708 574 |  | 2 530 930 489 | 2 530 930 489 |
-| + | 98 327 869 | 2 400 379 052 | 171 283 | 1 724 749 |  |  | 2 500 602 953 |
-| 03 – Formation initiale et continue de niveau doctorat | 10 522 613 | 358 588 682 |  | 5 863 093 |  | 374 974 388 | 374 974 388 |
-| + | 13 545 865 | 361 039 921 |  | 5 607 900 |  |  | 380 193 686 |
-| 04 – Établissements d'enseignement privés |  |  |  | 81 895 852 |  | 81 895 852 | 81 895 852 |
-| + |  |  |  | 81 665 594 |  |  | 81 665 594 |
-| 05 – Bibliothèques et documentation | 26 401 354 | 422 114 592 |  | 998 686 |  | 449 514 632 | 449 514 632 |
-| + | 40 372 550 | 422 902 504 |  | 1 961 881 |  |  | 465 236 935 |
-| 13 – Diffusion des savoirs et musées | 21 683 350 | 103 376 852 |  |  | 300 000 | 125 360 202 | 125 360 202 |
-| + | 30 047 376 | 102 917 200 |  | 503 500 | 262 200 |  | 133 730 276 |
-| 14 – Immobilier | 44 354 977 | 901 970 839 | 46 800 500 |  | 172 105 151 | 1 165 231 467 | 1 180 231 467 |
-| + | 30 358 168 | 933 018 023 | 24 370 540 | 11 232 747 | 143 678 016 |  | 1 142 657 493 |
-| 15 – Pilotage et support du programme | 117 274 528 | 1 429 215 572 |  | 18 950 361 |  | 1 565 440 461 | 1 565 440 461 |
-| + | 172 306 470 | 1 426 437 339 | 827 715 | 24 766 579 | 1 403 250 |  | 1 625 741 353 |
-| 17 – Recherche | 145 919 217 | 3 791 984 969 |  |  |  | 3 937 904 186 | 3 937 904 186 |
-| + | 75 499 362 | 3 795 035 860 |  | 518 524 |  |  | 3 871 053 746 |
-| Total des AE prévues en LFI 526 808 533 12 661 575 564 46 800 500 109 416 566 172 405 151 |  |  |  |  |  | 13 517 006 314 | 13 532 006 314 |
-| Total des AE consommées 514 623 921 12 666 593 850 25 369 539 128 581 474 145 343 466 |  |  |  |  |  |  | 13 480 512 250 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2019 | 43 747 944 | 3 242 006 693 |  |  |  | 3 285 754 637 | 3 285 754 637 |
+| + | Consommation 2019 | 54 166 262 | 3 224 863 951 |  | 600 000 |  |  | 3 279 630 212 |
+| 02 – Formation initiale et continue de niveau master | Prévision LFI 2019 | 116 904 550 | 2 412 317 365 |  | 1 708 574 |  | 2 530 930 489 | 2 530 930 489 |
+| + | Consommation 2019 | 98 327 869 | 2 400 379 052 | 171 283 | 1 724 749 |  |  | 2 500 602 953 |
+| 03 – Formation initiale et continue de niveau doctorat | Prévision LFI 2019 | 10 522 613 | 358 588 682 |  | 5 863 093 |  | 374 974 388 | 374 974 388 |
+| + | Consommation 2019 | 13 545 865 | 361 039 921 |  | 5 607 900 |  |  | 380 193 686 |
+| 04 – Établissements d'enseignement privés | Prévision LFI 2019 |  |  |  | 81 895 852 |  | 81 895 852 | 81 895 852 |
+| + | Consommation 2019 |  |  |  | 81 665 594 |  |  | 81 665 594 |
+| 05 – Bibliothèques et documentation | Prévision LFI 2019 | 26 401 354 | 422 114 592 |  | 998 686 |  | 449 514 632 | 449 514 632 |
+| + | Consommation 2019 | 40 372 550 | 422 902 504 |  | 1 961 881 |  |  | 465 236 935 |
+| 13 – Diffusion des savoirs et musées | Prévision LFI 2019 | 21 683 350 | 103 376 852 |  |  | 300 000 | 125 360 202 | 125 360 202 |
+| + | Consommation 2019 | 30 047 376 | 102 917 200 |  | 503 500 | 262 200 |  | 133 730 276 |
+| 14 – Immobilier | Prévision LFI 2019 | 44 354 977 | 901 970 839 | 46 800 500 |  | 172 105 151 | 1 165 231 467 | 1 180 231 467 |
+| + | Consommation 2019 | 30 358 168 | 933 018 023 | 24 370 540 | 11 232 747 | 143 678 016 |  | 1 142 657 493 |
+| 15 – Pilotage et support du programme | Prévision LFI 2019 | 117 274 528 | 1 429 215 572 |  | 18 950 361 |  | 1 565 440 461 | 1 565 440 461 |
+| + | Consommation 2019 | 172 306 470 | 1 426 437 339 | 827 715 | 24 766 579 | 1 403 250 |  | 1 625 741 353 |
+| 17 – Recherche | Prévision LFI 2019 | 145 919 217 | 3 791 984 969 |  |  |  | 3 937 904 186 | 3 937 904 186 |
+| + | Consommation 2019 | 75 499 362 | 3 795 035 860 |  | 518 524 |  |  | 3 871 053 746 |
+| Total des AE prévues en LFI 526 808 533 12 661 575 564 46 800 500 109 416 566 172 405 151 |  |  |  |  |  |  | 13 517 006 314 | 13 532 006 314 |
+| Total des AE consommées 514 623 921 12 666 593 850 25 369 539 128 581 474 145 343 466 |  |  |  |  |  |  |  | 13 480 512 250 |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2312,31 +2312,31 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p066-t136 pages=66 -->
+<!-- tableau id=p066-t136 pages=66 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 43 747 944 | 3 242 006 693 |  |  |  | 3 285 754 637 | 3 285 754 637 |
-| + | 54 166 262 | 3 224 863 916 |  | 600 000 |  |  | 3 279 630 177 |
-| 02 – Formation initiale et continue de niveau master | 116 904 550 | 2 412 317 365 |  | 1 708 574 |  | 2 530 930 489 | 2 530 930 489 |
-| + | 98 327 869 | 2 400 281 743 | 68 595 | 1 724 749 |  |  | 2 500 402 956 |
-| 03 – Formation initiale et continue de niveau doctorat | 10 522 613 | 358 588 682 |  | 5 863 093 |  | 374 974 388 | 374 974 388 |
-| + | 13 545 865 | 361 039 921 |  | 5 607 900 |  |  | 380 193 686 |
-| 04 – Établissements d'enseignement privés |  |  |  | 81 895 852 |  | 81 895 852 | 81 895 852 |
-| + |  |  |  | 81 744 031 |  |  | 81 744 031 |
-| 05 – Bibliothèques et documentation | 26 401 354 | 422 114 592 |  | 998 686 |  | 449 514 632 | 449 514 632 |
-| + | 40 372 550 | 422 926 794 |  | 1 961 881 |  |  | 465 261 225 |
-| 13 – Diffusion des savoirs et musées | 21 683 350 | 103 376 852 |  |  | 300 000 | 125 360 202 | 125 360 202 |
-| + | 30 047 376 | 102 917 200 |  | 503 500 | 262 200 |  | 133 730 276 |
-| 14 – Immobilier | 44 354 977 | 901 970 839 | 54 730 096 |  | 240 306 044 | 1 241 361 956 | 1 262 761 956 |
-| + | 30 358 168 | 931 044 174 | 38 928 773 | 8 100 001 | 172 305 162 |  | 1 180 736 278 |
-| 15 – Pilotage et support du programme | 117 274 528 | 1 429 215 572 |  | 18 950 361 |  | 1 565 440 461 | 1 565 440 461 |
-| + | 172 306 470 | 1 425 774 562 | 666 330 | 24 808 049 | 1 403 250 |  | 1 624 958 661 |
-| 17 – Recherche | 145 919 217 | 3 791 984 969 |  |  |  | 3 937 904 186 | 3 937 904 186 |
-| + | 75 499 362 | 3 795 039 860 |  | 518 524 |  |  | 3 871 057 746 |
-| Total des CP prévus en LFI 526 808 533 12 661 575 564 54 730 096 109 416 566 240 606 044 |  |  |  |  |  | 13 593 136 803 | 13 614 536 803 |
-| Total des CP consommés 514 623 921 12 663 888 170 39 663 698 125 568 634 173 970 612 |  |  |  |  |  |  | 13 517 715 036 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2019 | 43 747 944 | 3 242 006 693 |  |  |  | 3 285 754 637 | 3 285 754 637 |
+| + | Consommation 2019 | 54 166 262 | 3 224 863 916 |  | 600 000 |  |  | 3 279 630 177 |
+| 02 – Formation initiale et continue de niveau master | Prévision LFI 2019 | 116 904 550 | 2 412 317 365 |  | 1 708 574 |  | 2 530 930 489 | 2 530 930 489 |
+| + | Consommation 2019 | 98 327 869 | 2 400 281 743 | 68 595 | 1 724 749 |  |  | 2 500 402 956 |
+| 03 – Formation initiale et continue de niveau doctorat | Prévision LFI 2019 | 10 522 613 | 358 588 682 |  | 5 863 093 |  | 374 974 388 | 374 974 388 |
+| + | Consommation 2019 | 13 545 865 | 361 039 921 |  | 5 607 900 |  |  | 380 193 686 |
+| 04 – Établissements d'enseignement privés | Prévision LFI 2019 |  |  |  | 81 895 852 |  | 81 895 852 | 81 895 852 |
+| + | Consommation 2019 |  |  |  | 81 744 031 |  |  | 81 744 031 |
+| 05 – Bibliothèques et documentation | Prévision LFI 2019 | 26 401 354 | 422 114 592 |  | 998 686 |  | 449 514 632 | 449 514 632 |
+| + | Consommation 2019 | 40 372 550 | 422 926 794 |  | 1 961 881 |  |  | 465 261 225 |
+| 13 – Diffusion des savoirs et musées | Prévision LFI 2019 | 21 683 350 | 103 376 852 |  |  | 300 000 | 125 360 202 | 125 360 202 |
+| + | Consommation 2019 | 30 047 376 | 102 917 200 |  | 503 500 | 262 200 |  | 133 730 276 |
+| 14 – Immobilier | Prévision LFI 2019 | 44 354 977 | 901 970 839 | 54 730 096 |  | 240 306 044 | 1 241 361 956 | 1 262 761 956 |
+| + | Consommation 2019 | 30 358 168 | 931 044 174 | 38 928 773 | 8 100 001 | 172 305 162 |  | 1 180 736 278 |
+| 15 – Pilotage et support du programme | Prévision LFI 2019 | 117 274 528 | 1 429 215 572 |  | 18 950 361 |  | 1 565 440 461 | 1 565 440 461 |
+| + | Consommation 2019 | 172 306 470 | 1 425 774 562 | 666 330 | 24 808 049 | 1 403 250 |  | 1 624 958 661 |
+| 17 – Recherche | Prévision LFI 2019 | 145 919 217 | 3 791 984 969 |  |  |  | 3 937 904 186 | 3 937 904 186 |
+| + | Consommation 2019 | 75 499 362 | 3 795 039 860 |  | 518 524 |  |  | 3 871 057 746 |
+| Total des CP prévus en LFI 526 808 533 12 661 575 564 54 730 096 109 416 566 240 606 044 |  |  |  |  |  |  | 13 593 136 803 | 13 614 536 803 |
+| Total des CP consommés 514 623 921 12 663 888 170 39 663 698 125 568 634 173 970 612 |  |  |  |  |  |  |  | 13 517 715 036 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2551,34 +2551,34 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p071-t272 pages=71 -->
+<!-- tableau id=p071-t272 pages=71 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 45 948 119 | 3 363 215 406 | 3 409 163 525 | 45 948 119 | 3 363 215 406 | 3 409 163 525 |
-| + | 53 235 116 | 3 360 622 500 | 3 413 857 616 | 53 235 116 | 3 360 615 945 | 3 413 851 061 |
-| 02 – Formation initiale et continue de niveau master | 119 864 090 | 2 436 879 288 | 2 556 743 378 | 119 864 090 | 2 436 879 288 | 2 556 743 378 |
-| + | 92 794 055 | 2 417 430 855 | 2 510 224 911 | 92 794 055 | 2 417 063 131 | 2 509 857 187 |
-| 03 – Formation initiale et continue de niveau doctorat | 9 424 902 | 367 419 430 | 376 844 332 | 9 424 902 | 367 419 430 | 376 844 332 |
-| + | 13 709 003 | 383 369 715 | 397 078 718 | 13 709 003 | 383 369 715 | 397 078 718 |
-| 04 – Établissements d'enseignement privés |  | 84 895 852 | 84 895 852 |  | 84 895 852 | 84 895 852 |
-| + |  | 81 781 958 | 81 781 958 |  | 81 749 750 | 81 749 750 |
-| 05 – Bibliothèques et documentation | 28 166 078 | 423 977 932 | 452 144 010 | 28 166 078 | 423 977 932 | 452 144 010 |
-| + | 38 714 815 | 440 805 803 | 479 520 618 | 38 714 815 | 440 819 653 | 479 534 468 |
-| 13 – Diffusion des savoirs et musées | 22 989 704 | 104 109 179 | 127 098 883 | 22 989 704 | 104 109 179 | 127 098 883 |
-| + | 29 339 674 | 105 028 789 | 134 368 463 | 29 339 674 | 105 028 789 | 134 368 463 |
-| 14 – Immobilier | 45 707 169 | 1 159 011 974 | 1 225 419 143 | 45 707 169 | 1 189 899 674 | 1 258 976 593 |
-| + | 29 200 380 | 1 092 629 996 | 1 121 830 376 | 29 200 380 | 1 115 655 108 | 1 144 855 488 |
-| 15 – Pilotage et support du programme | 117 434 464 | 1 454 146 068 | 1 571 580 532 | 117 434 464 | 1 454 146 068 | 1 571 580 532 |
-| + | 173 474 591 | 1 466 681 646 | 1 640 156 238 | 173 474 591 | 1 466 330 424 | 1 639 805 015 |
-| 17 – Recherche | 137 244 557 | 3 817 613 914 | 3 954 858 471 | 137 244 557 | 3 817 613 914 | 3 954 858 471 |
-| + | 74 540 343 | 3 800 568 899 | 3 875 109 242 | 74 540 343 | 3 800 571 207 | 3 875 111 550 |
-| Total des crédits prévus en LFI * | 526 779 083 | 13 211 269 043 | 13 738 048 126 | 526 779 083 | 13 242 156 743 | 13 768 935 826 |
-| Ouvertures / annulations y.c. FdC et AdP | -10 187 567 | \+84 866 144 | \+74 678 577 | -10 187 567 | \+13 574 195 | \+3 386 628 |
-| Total des crédits ouverts | 516 591 516 | 13 296 135 187 | 13 812 726 703 | 516 591 516 | 13 255 730 938 | 13 772 322 454 |
-| Total des crédits consommés | 505 007 977 | 13 148 920 162 | 13 653 928 139 | 505 007 977 | 13 171 203 722 | 13 676 211 699 |
-| Crédits ouverts - crédits consommés | \+11 583 539 | \+147 215 025 | \+158 798 563 | \+11 583 539 | \+84 527 216 | \+96 110 754 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue du baccalauréat à la licence | Prévision LFI | 45 948 119 | 3 363 215 406 | 3 409 163 525 | 45 948 119 | 3 363 215 406 | 3 409 163 525 |
+| + | Consommation | 53 235 116 | 3 360 622 500 | 3 413 857 616 | 53 235 116 | 3 360 615 945 | 3 413 851 061 |
+| 02 – Formation initiale et continue de niveau master | Prévision LFI | 119 864 090 | 2 436 879 288 | 2 556 743 378 | 119 864 090 | 2 436 879 288 | 2 556 743 378 |
+| + | Consommation | 92 794 055 | 2 417 430 855 | 2 510 224 911 | 92 794 055 | 2 417 063 131 | 2 509 857 187 |
+| 03 – Formation initiale et continue de niveau doctorat | Prévision LFI | 9 424 902 | 367 419 430 | 376 844 332 | 9 424 902 | 367 419 430 | 376 844 332 |
+| + | Consommation | 13 709 003 | 383 369 715 | 397 078 718 | 13 709 003 | 383 369 715 | 397 078 718 |
+| 04 – Établissements d'enseignement privés | Prévision LFI |  | 84 895 852 | 84 895 852 |  | 84 895 852 | 84 895 852 |
+| + | Consommation |  | 81 781 958 | 81 781 958 |  | 81 749 750 | 81 749 750 |
+| 05 – Bibliothèques et documentation | Prévision LFI | 28 166 078 | 423 977 932 | 452 144 010 | 28 166 078 | 423 977 932 | 452 144 010 |
+| + | Consommation | 38 714 815 | 440 805 803 | 479 520 618 | 38 714 815 | 440 819 653 | 479 534 468 |
+| 13 – Diffusion des savoirs et musées | Prévision LFI | 22 989 704 | 104 109 179 | 127 098 883 | 22 989 704 | 104 109 179 | 127 098 883 |
+| + | Consommation | 29 339 674 | 105 028 789 | 134 368 463 | 29 339 674 | 105 028 789 | 134 368 463 |
+| 14 – Immobilier | Prévision LFI | 45 707 169 | 1 159 011 974 | 1 225 419 143 | 45 707 169 | 1 189 899 674 | 1 258 976 593 |
+| + | Consommation | 29 200 380 | 1 092 629 996 | 1 121 830 376 | 29 200 380 | 1 115 655 108 | 1 144 855 488 |
+| 15 – Pilotage et support du programme | Prévision LFI | 117 434 464 | 1 454 146 068 | 1 571 580 532 | 117 434 464 | 1 454 146 068 | 1 571 580 532 |
+| + | Consommation | 173 474 591 | 1 466 681 646 | 1 640 156 238 | 173 474 591 | 1 466 330 424 | 1 639 805 015 |
+| 17 – Recherche | Prévision LFI | 137 244 557 | 3 817 613 914 | 3 954 858 471 | 137 244 557 | 3 817 613 914 | 3 954 858 471 |
+| + | Consommation | 74 540 343 | 3 800 568 899 | 3 875 109 242 | 74 540 343 | 3 800 571 207 | 3 875 111 550 |
+| Total des crédits prévus en LFI * |  | 526 779 083 | 13 211 269 043 | 13 738 048 126 | 526 779 083 | 13 242 156 743 | 13 768 935 826 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -10 187 567 | \+84 866 144 | \+74 678 577 | -10 187 567 | \+13 574 195 | \+3 386 628 |
+| Total des crédits ouverts |  | 516 591 516 | 13 296 135 187 | 13 812 726 703 | 516 591 516 | 13 255 730 938 | 13 772 322 454 |
+| Total des crédits consommés |  | 505 007 977 | 13 148 920 162 | 13 653 928 139 | 505 007 977 | 13 171 203 722 | 13 676 211 699 |
+| Crédits ouverts - crédits consommés |  | \+11 583 539 | \+147 215 025 | \+158 798 563 | \+11 583 539 | \+84 527 216 | \+96 110 754 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5303,51 +5303,51 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p141-t395 pages=141-142 unite="(en milliers d'euros)" -->
+<!-- tableau id=p141-t395 pages=141-142 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 Formation initiale | 3 069 650 | 214 480 | 211 910 | 0 | 0 | 64 270 | 61 602 | 3 348 400 | 3 343 162 |
-| + et continue de niveau | 3 013 749 | 122 773 | 118 751 | 0 | 0 | 49 906 | 47 228 | 3 186 427 | 3 179 728 |
-| Master |  |  |  |  |  |  |  |  |  |
-| D102 - Formation initiale | 1 450 752 | 170 169 | 165 422 | 0 | 0 | 34 867 | 34 270 | 1 655 788 | 1 650 444 |
-| + et continue de niveau | 1 264 892 | 108 677 | 106 228 | 0 | 0 | 30 942 | 29 310 | 1 404 511 | 1 400 431 |
-| Master |  |  |  |  |  |  |  |  |  |
-| D103 - Formation initiale | 217 201 | 33 616 | 34 387 | 0 | 0 | 2 125 | 1 910 | 252 942 | 253 498 |
-| + et continue de niveau | 136 716 | 20 531 | 19 847 | 0 | 0 | 1 357 | 1 056 | 158 604 | 157 620 |
-| Doctorat |  |  |  |  |  |  |  |  |  |
-| D105 - Bibliothèque et | 221 036 | 108 417 | 108 581 | 0 | 0 | 6 351 | 6 198 | 335 805 | 335 815 |
-| + documentation | 239 363 | 95 939 | 98 868 | 0 | 0 | 5 162 | 5 075 | 340 464 | 343 306 |
-| D106 - Recherche | 797 342 | 165 974 | 162 823 | 0 | 0 | 51 879 | 52 081 | 1 015 195 | 1 012 246 |
-| + universitaire en sciences de la vie, biotechnologie et santé | 830 424 | 106 951 | 107 337 | 0 | 0 | 47 903 | 40 392 | 985 278 | 978 153 |
-| D107 - Recherche | 411 669 | 53 270 | 54 158 | 0 | 0 | 19 990 | 20 310 | 484 929 | 486 137 |
-| + universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | 408 496 | 28 798 | 29 304 | 0 | 0 | 20 718 | 18 283 | 458 012 | 456 082 |
-| D108 - Recherche | 552 685 | 81 856 | 83 594 | 0 | 0 | 42 681 | 44 620 | 677 222 | 680 900 |
-| + universitaire en physique, chimie et sciences pour l'ingénieur | 521 733 | 58 506 | 58 422 | 0 | 0 | 53 868 | 50 542 | 634 107 | 630 697 |
-| D109 - Recherche | 27 441 | 792 | 776 | 0 | 0 | 246 | 218 | 28 479 | 28 435 |
-| + universitaire en physique nucléaire et des hautes énergies | 11 704 | 601 | 600 | 0 | 0 | 524 | 197 | 12 829 | 12 501 |
-| D110 - Recherche | 156 696 | 35 191 | 35 168 | 0 | 0 | 10 717 | 10 567 | 202 603 | 202 431 |
-| + universitaire en sciences de la terre, de l'univers et de l'environnement | 159 380 | 28 278 | 27 751 | 0 | 0 | 14 511 | 13 794 | 202 170 | 200 925 |
-| D111 - Recherche | 743 492 | 81 961 | 80 671 | 0 | 0 | 8 263 | 7 439 | 833 716 | 831 601 |
-| + universitaire en sciences de l'homme et de la société | 914 535 | 51 917 | 50 869 | 0 | 0 | 9 746 | 8 608 | 976 198 | 974 011 |
-| D112 - Recherche | 318 235 | 235 732 | 237 457 | 0 | 0 | 79 300 | 76 315 | 633 268 | 632 007 |
-| + universitaire interdisciplinaire et transversale | 196 937 | 60 156 | 51 187 | 0 | 0 | 15 639 | 15 066 | 272 732 | 263 190 |
-| D113 - Diffusion des savoirs et musées | 22 697 | 19 299 | 16 813 | 0 | 0 | 331 | 422 | 42 327 | 39 932 |
-| + | 17 178 | 7 424 | 7 273 | 0 | 0 | 686 | 628 | 25 288 | 25 079 |
-| D114 - Immobilier | 244 475 | 665 982 | 595 714 | 0 | 0 | 1 165 056 | 1 137 821 | 2 075 514 | 1 978 010 |
-| + | 261 289 | 582 418 | 531 546 | 0 | 0 | 636 099 | 553 954 | 1 479 806 | 1 346 790 |
-| D115 - Pilotage et support | 3 322 289 | 743 654 | 707 350 | 0 | 0 | 141 195 | 131 172 | 4 207 138 | 4 160 811 |
-| + | 2 114 818 | 466 526 | 442 817 | 0 | 0 | 114 812 | 112 563 | 2 696 156 | 2 670 198 |
-| D201 - Aides directes aux étudiants | 7 749 | 31 917 | 31 779 | 0 | 0 | 1 137 | 1 124 | 40 803 | 40 652 |
-| + | 8 312 | 29 824 | 30 149 | 0 | 0 | 1 077 | 1 012 | 39 213 | 39 473 |
-| D202 - Aides indirectes | 15 653 | 16 363 | 16 356 | 0 | 0 | 3 323 | 3 316 | 35 338 | 35 325 |
-| + | 13 872 | 8 907 | 9 151 | 0 | 0 | 912 | 775 | 23 691 | 23 798 |
-| D203 - Santé des étudiants et activités | 77 103 | 43 223 | 43 671 | 0 | 0 | 8 482 | 8 494 | 128 808 | 129 268 |
-| + | 69 587 | 25 572 | 24 221 | 0 | 0 | 4 955 | 4 382 | 100 114 | 98 191 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 11 656 166 | 2 701 897 | 2 586 630 | 0 | 0 | 1 640 214 | 1 597 879 | 15 998 277 | 15 840 674 |
-| + | 10 182 986 | 1 803 798 | 1 714 322 | 0 | 0 | 1 008 817 | 902 865 | 12 995 601 | 12 800 173 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 Formation initiale | Budget initial | 3 069 650 | 214 480 | 211 910 | 0 | 0 | 64 270 | 61 602 | 3 348 400 | 3 343 162 |
+| + et continue de niveau | Compte financier * | 3 013 749 | 122 773 | 118 751 | 0 | 0 | 49 906 | 47 228 | 3 186 427 | 3 179 728 |
+| + Master |  |  |  |  |  |  |  |  |  |  |
+| D102 - Formation initiale | Budget initial | 1 450 752 | 170 169 | 165 422 | 0 | 0 | 34 867 | 34 270 | 1 655 788 | 1 650 444 |
+| + et continue de niveau | Compte financier * | 1 264 892 | 108 677 | 106 228 | 0 | 0 | 30 942 | 29 310 | 1 404 511 | 1 400 431 |
+| + Master |  |  |  |  |  |  |  |  |  |  |
+| D103 - Formation initiale | Budget initial | 217 201 | 33 616 | 34 387 | 0 | 0 | 2 125 | 1 910 | 252 942 | 253 498 |
+| + et continue de niveau | Compte financier * | 136 716 | 20 531 | 19 847 | 0 | 0 | 1 357 | 1 056 | 158 604 | 157 620 |
+| + Doctorat |  |  |  |  |  |  |  |  |  |  |
+| D105 - Bibliothèque et | Budget initial | 221 036 | 108 417 | 108 581 | 0 | 0 | 6 351 | 6 198 | 335 805 | 335 815 |
+| + documentation | Compte financier * | 239 363 | 95 939 | 98 868 | 0 | 0 | 5 162 | 5 075 | 340 464 | 343 306 |
+| D106 - Recherche | Budget initial | 797 342 | 165 974 | 162 823 | 0 | 0 | 51 879 | 52 081 | 1 015 195 | 1 012 246 |
+| + universitaire en sciences de la vie, biotechnologie et santé | Compte financier * | 830 424 | 106 951 | 107 337 | 0 | 0 | 47 903 | 40 392 | 985 278 | 978 153 |
+| D107 - Recherche | Budget initial | 411 669 | 53 270 | 54 158 | 0 | 0 | 19 990 | 20 310 | 484 929 | 486 137 |
+| + universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Compte financier * | 408 496 | 28 798 | 29 304 | 0 | 0 | 20 718 | 18 283 | 458 012 | 456 082 |
+| D108 - Recherche | Budget initial | 552 685 | 81 856 | 83 594 | 0 | 0 | 42 681 | 44 620 | 677 222 | 680 900 |
+| + universitaire en physique, chimie et sciences pour l'ingénieur | Compte financier * | 521 733 | 58 506 | 58 422 | 0 | 0 | 53 868 | 50 542 | 634 107 | 630 697 |
+| D109 - Recherche | Budget initial | 27 441 | 792 | 776 | 0 | 0 | 246 | 218 | 28 479 | 28 435 |
+| + universitaire en physique nucléaire et des hautes énergies | Compte financier * | 11 704 | 601 | 600 | 0 | 0 | 524 | 197 | 12 829 | 12 501 |
+| D110 - Recherche | Budget initial | 156 696 | 35 191 | 35 168 | 0 | 0 | 10 717 | 10 567 | 202 603 | 202 431 |
+| + universitaire en sciences de la terre, de l'univers et de l'environnement | Compte financier * | 159 380 | 28 278 | 27 751 | 0 | 0 | 14 511 | 13 794 | 202 170 | 200 925 |
+| D111 - Recherche | Budget initial | 743 492 | 81 961 | 80 671 | 0 | 0 | 8 263 | 7 439 | 833 716 | 831 601 |
+| + universitaire en sciences de l'homme et de la société | Compte financier * | 914 535 | 51 917 | 50 869 | 0 | 0 | 9 746 | 8 608 | 976 198 | 974 011 |
+| D112 - Recherche | Budget initial | 318 235 | 235 732 | 237 457 | 0 | 0 | 79 300 | 76 315 | 633 268 | 632 007 |
+| + universitaire interdisciplinaire et transversale | Compte financier * | 196 937 | 60 156 | 51 187 | 0 | 0 | 15 639 | 15 066 | 272 732 | 263 190 |
+| D113 - Diffusion des savoirs et musées | Budget initial | 22 697 | 19 299 | 16 813 | 0 | 0 | 331 | 422 | 42 327 | 39 932 |
+| + | Compte financier * | 17 178 | 7 424 | 7 273 | 0 | 0 | 686 | 628 | 25 288 | 25 079 |
+| D114 - Immobilier | Budget initial | 244 475 | 665 982 | 595 714 | 0 | 0 | 1 165 056 | 1 137 821 | 2 075 514 | 1 978 010 |
+| + | Compte financier * | 261 289 | 582 418 | 531 546 | 0 | 0 | 636 099 | 553 954 | 1 479 806 | 1 346 790 |
+| D115 - Pilotage et support | Budget initial | 3 322 289 | 743 654 | 707 350 | 0 | 0 | 141 195 | 131 172 | 4 207 138 | 4 160 811 |
+| + | Compte financier * | 2 114 818 | 466 526 | 442 817 | 0 | 0 | 114 812 | 112 563 | 2 696 156 | 2 670 198 |
+| D201 - Aides directes aux étudiants | Budget initial | 7 749 | 31 917 | 31 779 | 0 | 0 | 1 137 | 1 124 | 40 803 | 40 652 |
+| + | Compte financier * | 8 312 | 29 824 | 30 149 | 0 | 0 | 1 077 | 1 012 | 39 213 | 39 473 |
+| D202 - Aides indirectes | Budget initial | 15 653 | 16 363 | 16 356 | 0 | 0 | 3 323 | 3 316 | 35 338 | 35 325 |
+| + | Compte financier * | 13 872 | 8 907 | 9 151 | 0 | 0 | 912 | 775 | 23 691 | 23 798 |
+| D203 - Santé des étudiants et activités | Budget initial | 77 103 | 43 223 | 43 671 | 0 | 0 | 8 482 | 8 494 | 128 808 | 129 268 |
+| + | Compte financier * | 69 587 | 25 572 | 24 221 | 0 | 0 | 4 955 | 4 382 | 100 114 | 98 191 |
+| + associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 11 656 166 | 2 701 897 | 2 586 630 | 0 | 0 | 1 640 214 | 1 597 879 | 15 998 277 | 15 840 674 |
+| + | Compte financier * | 10 182 986 | 1 803 798 | 1 714 322 | 0 | 0 | 1 008 817 | 902 865 | 12 995 601 | 12 800 173 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5685,58 +5685,58 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p149-t163 pages=149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p149-t163 pages=149 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale et continue de niveau | 4 996 | 1 061 | 1 061 | 0 | 0 | 208 | 243 | 6 265 | 6 300 |
-| + | 5 225 | 832 | 731 | 0 | 0 | 292 | 230 | 6 349 | 6 187 |
-| Licence |  |  |  |  |  |  |  |  |  |
-| 102 Formation initiale et continue de niveau | 291 305 | 57 841 | 57 495 | 0 | 0 | 18 405 | 17 178 | 367 550 | 365 978 |
-| + | 245 345 | 36 682 | 34 795 | 0 | 0 | 15 563 | 14 245 | 297 590 | 294 385 |
-| Master |  |  |  |  |  |  |  |  |  |
-| 103 Formation initiale et continue de niveau | 9 722 | 1 886 | 1 818 | 0 | 0 | 1 731 | 1 164 | 13 340 | 12 704 |
-| + | 7 231 | 1 334 | 1 325 | 0 | 0 | 1 758 | 1 194 | 10 322 | 9 749 |
-| Doctorat |  |  |  |  |  |  |  |  |  |
-| 105 Bibliothèque et documentation | 7 855 | 6 275 | 5 909 | 0 | 0 | 214 | 185 | 14 343 | 13 949 |
-| + | 6 739 | 4 630 | 4 715 | 0 | 0 | 80 | 82 | 11 449 | 11 536 |
-| 106 Recherche universitaire en science | 16 119 | 6 408 | 6 761 | 0 | 0 | 1 288 | 2 322 | 23 815 | 25 202 |
-| + | 15 266 | 3 503 | 3 382 | 0 | 0 | 1 023 | 1 724 | 19 793 | 20 372 |
-| de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
-| 107 Recherche universitaire en | 61 050 | 13 108 | 13 103 | 0 | 0 | 10 158 | 9 427 | 84 316 | 83 579 |
-| + | 55 732 | 5 770 | 5 403 | 0 | 0 | 4 141 | 4 490 | 65 643 | 65 625 |
-| mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |
-| 108 Recherche universitaire en | 137 484 | 42 734 | 43 567 | 0 | 0 | 32 429 | 33 400 | 212 647 | 214 451 |
-| + | 126 866 | 23 080 | 22 082 | 0 | 0 | 22 132 | 17 899 | 172 079 | 166 847 |
-| physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |
-| 109 Recherche universitaire en physique | 317 | 208 | 208 | 0 | 0 | 29 | 29 | 554 | 554 |
-| + | 316 | 235 | 230 | 0 | 0 | 18 | 4 | 569 | 549 |
-| nucléaire et des hautes énergies |  |  |  |  |  |  |  |  |  |
-| 110 Recherche universitaire en sciences | 244 | 301 | 351 | 0 | 0 | 120 | 230 | 665 | 825 |
-| + | 136 | 100 | 97 | 0 | 0 | 99 | 79 | 335 | 312 |
-| de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |
-| 111 Recherche universitaire en sciences | 2 793 | 393 | 393 | 0 | 0 | 52 | 52 | 3 238 | 3 238 |
-| + | 2 720 | 99 | 117 | 0 | 0 | 30 | 31 | 2 848 | 2 868 |
-| de l'homme et de la société |  |  |  |  |  |  |  |  |  |
-| 112 Recherche universitaire | 34 774 | 9 744 | 9 348 | 0 | 0 | 6 911 | 5 582 | 51 429 | 49 703 |
-| + | 11 617 | 1 665 | 2 003 | 0 | 0 | 926 | 886 | 14 207 | 14 505 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| 113 Diffusion des savoirs et musées | 788 | 686 | 669 | 0 | 0 | 16 | 16 | 1 490 | 1 473 |
-| + | 696 | 217 | 208 | 0 | 0 | 4 | 4 | 917 | 908 |
-| 114 Immobilier | 25 915 | 65 900 | 63 656 | 0 | 0 | 88 010 | 89 950 | 179 826 | 179 522 |
-| + | 20 384 | 47 225 | 46 396 | 0 | 0 | 63 184 | 48 206 | 130 792 | 114 986 |
-| 115 Pilotage et support | 156 381 | 67 904 | 65 492 | 0 | 0 | 13 747 | 12 194 | 238 032 | 234 067 |
-| + | 108 247 | 53 183 | 48 883 | 0 | 0 | 9 006 | 7 578 | 170 437 | 164 708 |
-| 201 Aides directes aux étudiants | 471 | 6 317 | 5 996 | 0 | 0 | 39 | 39 | 6 828 | 6 506 |
-| + | 116 | 4 159 | 4 376 | 0 | 0 | 6 | 6 | 4 280 | 4 498 |
-| 202 Aides indirectes | 3 922 | 13 667 | 14 445 | 0 | 0 | 357 | 357 | 17 947 | 18 724 |
-| + | 3 174 | 12 395 | 12 922 | 0 | 0 | 284 | 278 | 15 853 | 16 374 |
-| 203 Santé des étudiants et activités associatives, | 1 679 | 2 263 | 2 252 | 0 | 0 | 55 | 55 | 3 997 | 3 985 |
-| + | 1 303 | 1 368 | 1 306 | 0 | 0 | 43 | 41 | 2 714 | 2 650 |
-| culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 755 815 | 296 697 | 292 522 | 0 | 0 | 173 768 | 172 421 | 1 226 279 | 1 220 758 |
-| + | 611 113 | 196 477 | 188 971 | 0 | 0 | 118 589 | 96 976 | 926 179 | 897 060 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 101 Formation initiale et continue de niveau | Budget initial | 4 996 | 1 061 | 1 061 | 0 | 0 | 208 | 243 | 6 265 | 6 300 |
+| + | Compte financier * | 5 225 | 832 | 731 | 0 | 0 | 292 | 230 | 6 349 | 6 187 |
+| + Licence |  |  |  |  |  |  |  |  |  |  |
+| 102 Formation initiale et continue de niveau | Budget initial | 291 305 | 57 841 | 57 495 | 0 | 0 | 18 405 | 17 178 | 367 550 | 365 978 |
+| + | Compte financier * | 245 345 | 36 682 | 34 795 | 0 | 0 | 15 563 | 14 245 | 297 590 | 294 385 |
+| + Master |  |  |  |  |  |  |  |  |  |  |
+| 103 Formation initiale et continue de niveau | Budget initial | 9 722 | 1 886 | 1 818 | 0 | 0 | 1 731 | 1 164 | 13 340 | 12 704 |
+| + | Compte financier * | 7 231 | 1 334 | 1 325 | 0 | 0 | 1 758 | 1 194 | 10 322 | 9 749 |
+| + Doctorat |  |  |  |  |  |  |  |  |  |  |
+| 105 Bibliothèque et documentation | Budget initial | 7 855 | 6 275 | 5 909 | 0 | 0 | 214 | 185 | 14 343 | 13 949 |
+| + | Compte financier * | 6 739 | 4 630 | 4 715 | 0 | 0 | 80 | 82 | 11 449 | 11 536 |
+| 106 Recherche universitaire en science | Budget initial | 16 119 | 6 408 | 6 761 | 0 | 0 | 1 288 | 2 322 | 23 815 | 25 202 |
+| + | Compte financier * | 15 266 | 3 503 | 3 382 | 0 | 0 | 1 023 | 1 724 | 19 793 | 20 372 |
+| + de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |  |
+| 107 Recherche universitaire en | Budget initial | 61 050 | 13 108 | 13 103 | 0 | 0 | 10 158 | 9 427 | 84 316 | 83 579 |
+| + | Compte financier * | 55 732 | 5 770 | 5 403 | 0 | 0 | 4 141 | 4 490 | 65 643 | 65 625 |
+| + mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
+| 108 Recherche universitaire en | Budget initial | 137 484 | 42 734 | 43 567 | 0 | 0 | 32 429 | 33 400 | 212 647 | 214 451 |
+| + | Compte financier * | 126 866 | 23 080 | 22 082 | 0 | 0 | 22 132 | 17 899 | 172 079 | 166 847 |
+| + physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |  |
+| 109 Recherche universitaire en physique | Budget initial | 317 | 208 | 208 | 0 | 0 | 29 | 29 | 554 | 554 |
+| + | Compte financier * | 316 | 235 | 230 | 0 | 0 | 18 | 4 | 569 | 549 |
+| + nucléaire et des hautes énergies |  |  |  |  |  |  |  |  |  |  |
+| 110 Recherche universitaire en sciences | Budget initial | 244 | 301 | 351 | 0 | 0 | 120 | 230 | 665 | 825 |
+| + | Compte financier * | 136 | 100 | 97 | 0 | 0 | 99 | 79 | 335 | 312 |
+| + de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |  |
+| 111 Recherche universitaire en sciences | Budget initial | 2 793 | 393 | 393 | 0 | 0 | 52 | 52 | 3 238 | 3 238 |
+| + | Compte financier * | 2 720 | 99 | 117 | 0 | 0 | 30 | 31 | 2 848 | 2 868 |
+| + de l'homme et de la société |  |  |  |  |  |  |  |  |  |  |
+| 112 Recherche universitaire | Budget initial | 34 774 | 9 744 | 9 348 | 0 | 0 | 6 911 | 5 582 | 51 429 | 49 703 |
+| + | Compte financier * | 11 617 | 1 665 | 2 003 | 0 | 0 | 926 | 886 | 14 207 | 14 505 |
+| + interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |  |
+| 113 Diffusion des savoirs et musées | Budget initial | 788 | 686 | 669 | 0 | 0 | 16 | 16 | 1 490 | 1 473 |
+| + | Compte financier * | 696 | 217 | 208 | 0 | 0 | 4 | 4 | 917 | 908 |
+| 114 Immobilier | Budget initial | 25 915 | 65 900 | 63 656 | 0 | 0 | 88 010 | 89 950 | 179 826 | 179 522 |
+| + | Compte financier * | 20 384 | 47 225 | 46 396 | 0 | 0 | 63 184 | 48 206 | 130 792 | 114 986 |
+| 115 Pilotage et support | Budget initial | 156 381 | 67 904 | 65 492 | 0 | 0 | 13 747 | 12 194 | 238 032 | 234 067 |
+| + | Compte financier * | 108 247 | 53 183 | 48 883 | 0 | 0 | 9 006 | 7 578 | 170 437 | 164 708 |
+| 201 Aides directes aux étudiants | Budget initial | 471 | 6 317 | 5 996 | 0 | 0 | 39 | 39 | 6 828 | 6 506 |
+| + | Compte financier * | 116 | 4 159 | 4 376 | 0 | 0 | 6 | 6 | 4 280 | 4 498 |
+| 202 Aides indirectes | Budget initial | 3 922 | 13 667 | 14 445 | 0 | 0 | 357 | 357 | 17 947 | 18 724 |
+| + | Compte financier * | 3 174 | 12 395 | 12 922 | 0 | 0 | 284 | 278 | 15 853 | 16 374 |
+| 203 Santé des étudiants et activités associatives, | Budget initial | 1 679 | 2 263 | 2 252 | 0 | 0 | 55 | 55 | 3 997 | 3 985 |
+| + | Compte financier * | 1 303 | 1 368 | 1 306 | 0 | 0 | 43 | 41 | 2 714 | 2 650 |
+| + culturelles et sportives |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 755 815 | 296 697 | 292 522 | 0 | 0 | 173 768 | 172 421 | 1 226 279 | 1 220 758 |
+| + | Compte financier * | 611 113 | 196 477 | 188 971 | 0 | 0 | 118 589 | 96 976 | 926 179 | 897 060 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6105,55 +6105,55 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p158-t142 pages=158 unite="(en milliers d'euros)" -->
+<!-- tableau id=p158-t142 pages=158 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation initiale et continue de niveau | 73 049 | 12 587 | 12 537 | 0 | 0 | 792 | 715 | 86 427 | 86 300 |
-| + | 83 203 | 7 923 | 8 254 | 0 | 0 | 1 212 | 1 181 | 92 338 | 92 638 |
-| Licence |  |  |  |  |  |  |  |  |  |
-| D102 - Formation initiale et continue de niveau | 219 283 | 30 227 | 30 244 | 0 | 0 | 2 251 | 2 615 | 251 761 | 252 143 |
-| + | 224 153 | 18 590 | 16 573 | 0 | 0 | 2 733 | 2 586 | 245 476 | 243 312 |
-| Master |  |  |  |  |  |  |  |  |  |
-| D103 - Formation initiale et continue de niveau | 32 185 | 42 419 | 36 974 | 0 | 0 | 115 | 115 | 74 719 | 69 273 |
-| + | 32 420 | 31 471 | 21 794 | 0 | 0 | 77 | 77 | 63 968 | 54 291 |
-| Doctorat |  |  |  |  |  |  |  |  |  |
-| D105 - Bibliothèque et documentation | 26 189 | 16 967 | 16 025 | 0 | 0 | 2 261 | 2 281 | 45 416 | 44 495 |
-| + | 28 397 | 12 369 | 13 487 | 0 | 0 | 2 112 | 1 477 | 42 878 | 43 361 |
-| D106 - Recherche universitaire en sciences | 22 297 | 8 041 | 8 006 | 0 | 0 | 2 717 | 2 180 | 33 056 | 32 483 |
-| + | 19 632 | 5 416 | 5 143 | 0 | 0 | 2 104 | 1 713 | 27 151 | 26 488 |
-| de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
-| D107 - Recherche universitaire en | 18 963 | 2 653 | 2 670 | 0 | 0 | 374 | 374 | 21 990 | 22 007 |
-| + | 12 256 | 1 741 | 1 576 | 0 | 0 | 488 | 472 | 14 484 | 14 304 |
-| mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |
-| D108 - Recherche universitaire en | 25 747 | 6 328 | 6 302 | 0 | 0 | 5 435 | 5 326 | 37 510 | 37 376 |
-| + | 25 139 | 6 452 | 5 897 | 0 | 0 | 6 158 | 4 785 | 37 750 | 35 822 |
-| physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |
-| D110 - Recherche universitaire en sciences | 27 314 | 9 855 | 9 780 | 0 | 0 | 6 258 | 5 968 | 43 427 | 43 062 |
-| + | 22 315 | 3 592 | 3 516 | 0 | 0 | 2 082 | 2 776 | 27 988 | 28 607 |
-| de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |
-| D111 - Recherche universitaire en sciences | 111 968 | 27 342 | 26 480 | 0 | 0 | 1 393 | 1 673 | 140 702 | 140 120 |
-| + | 101 427 | 17 428 | 17 916 | 0 | 0 | 1 476 | 1 311 | 120 331 | 120 654 |
-| de l'homme et de la société |  |  |  |  |  |  |  |  |  |
-| D112 - Recherche universitaire | 16 941 | 6 939 | 7 096 | 0 | 0 | 4 074 | 3 864 | 27 954 | 27 901 |
-| + | 12 712 | 3 261 | 3 263 | 0 | 0 | 2 710 | 2 092 | 18 683 | 18 067 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| D113 - Diffusion des savoirs et musées | 12 316 | 7 400 | 7 536 | 0 | 0 | 669 | 669 | 20 386 | 20 522 |
-| + | 13 791 | 5 352 | 5 666 | 0 | 0 | 396 | 405 | 19 539 | 19 862 |
-| D114 - Immobilier | 25 917 | 92 061 | 98 389 | 0 | 0 | 143 727 | 122 397 | 261 705 | 246 703 |
-| + | 26 991 | 89 558 | 93 607 | 0 | 0 | 65 022 | 64 187 | 181 570 | 184 785 |
-| D115 - Pilotage et support | 207 013 | 124 095 | 130 075 | 0 | 0 | 29 315 | 35 337 | 360 423 | 372 425 |
-| + | 184 900 | 105 372 | 106 076 | 0 | 0 | 33 698 | 39 860 | 323 970 | 330 836 |
-| D201 - Aides directes aux étudiants | 7 361 | 16 842 | 16 730 | 0 | 0 | 17 | 17 | 24 220 | 24 108 |
-| + | 7 094 | 14 020 | 13 981 | 0 | 0 | 52 | 41 | 21 165 | 21 116 |
-| D202 - Aides indirectes | 401 | 1 316 | 1 316 | 0 | 0 | 60 | 60 | 1 776 | 1 776 |
-| + | 20 | 2 964 | 2 423 | 0 | 0 | 16 | 18 | 3 000 | 2 462 |
-| D203 - Santé des étudiants et activités | 3 735 | 2 073 | 2 073 | 0 | 0 | 153 | 153 | 5 961 | 5 961 |
-| + | 1 701 | 1 474 | 1 511 | 0 | 0 | 90 | 74 | 3 265 | 3 286 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 830 679 | 407 145 | 412 231 | 0 | 0 | 199 611 | 183 744 | 1 437 434 | 1 426 654 |
-| + | 796 150 | 326 983 | 320 682 | 0 | 0 | 120 425 | 123 057 | 1 243 558 | 1 239 889 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 - Formation initiale et continue de niveau | Budget initial | 73 049 | 12 587 | 12 537 | 0 | 0 | 792 | 715 | 86 427 | 86 300 |
+| + | Compte financier * | 83 203 | 7 923 | 8 254 | 0 | 0 | 1 212 | 1 181 | 92 338 | 92 638 |
+| + Licence |  |  |  |  |  |  |  |  |  |  |
+| D102 - Formation initiale et continue de niveau | Budget initial | 219 283 | 30 227 | 30 244 | 0 | 0 | 2 251 | 2 615 | 251 761 | 252 143 |
+| + | Compte financier * | 224 153 | 18 590 | 16 573 | 0 | 0 | 2 733 | 2 586 | 245 476 | 243 312 |
+| + Master |  |  |  |  |  |  |  |  |  |  |
+| D103 - Formation initiale et continue de niveau | Budget initial | 32 185 | 42 419 | 36 974 | 0 | 0 | 115 | 115 | 74 719 | 69 273 |
+| + | Compte financier * | 32 420 | 31 471 | 21 794 | 0 | 0 | 77 | 77 | 63 968 | 54 291 |
+| + Doctorat |  |  |  |  |  |  |  |  |  |  |
+| D105 - Bibliothèque et documentation | Budget initial | 26 189 | 16 967 | 16 025 | 0 | 0 | 2 261 | 2 281 | 45 416 | 44 495 |
+| + | Compte financier * | 28 397 | 12 369 | 13 487 | 0 | 0 | 2 112 | 1 477 | 42 878 | 43 361 |
+| D106 - Recherche universitaire en sciences | Budget initial | 22 297 | 8 041 | 8 006 | 0 | 0 | 2 717 | 2 180 | 33 056 | 32 483 |
+| + | Compte financier * | 19 632 | 5 416 | 5 143 | 0 | 0 | 2 104 | 1 713 | 27 151 | 26 488 |
+| + de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |  |
+| D107 - Recherche universitaire en | Budget initial | 18 963 | 2 653 | 2 670 | 0 | 0 | 374 | 374 | 21 990 | 22 007 |
+| + | Compte financier * | 12 256 | 1 741 | 1 576 | 0 | 0 | 488 | 472 | 14 484 | 14 304 |
+| + mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
+| D108 - Recherche universitaire en | Budget initial | 25 747 | 6 328 | 6 302 | 0 | 0 | 5 435 | 5 326 | 37 510 | 37 376 |
+| + | Compte financier * | 25 139 | 6 452 | 5 897 | 0 | 0 | 6 158 | 4 785 | 37 750 | 35 822 |
+| + physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |  |
+| D110 - Recherche universitaire en sciences | Budget initial | 27 314 | 9 855 | 9 780 | 0 | 0 | 6 258 | 5 968 | 43 427 | 43 062 |
+| + | Compte financier * | 22 315 | 3 592 | 3 516 | 0 | 0 | 2 082 | 2 776 | 27 988 | 28 607 |
+| + de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |  |
+| D111 - Recherche universitaire en sciences | Budget initial | 111 968 | 27 342 | 26 480 | 0 | 0 | 1 393 | 1 673 | 140 702 | 140 120 |
+| + | Compte financier * | 101 427 | 17 428 | 17 916 | 0 | 0 | 1 476 | 1 311 | 120 331 | 120 654 |
+| + de l'homme et de la société |  |  |  |  |  |  |  |  |  |  |
+| D112 - Recherche universitaire | Budget initial | 16 941 | 6 939 | 7 096 | 0 | 0 | 4 074 | 3 864 | 27 954 | 27 901 |
+| + | Compte financier * | 12 712 | 3 261 | 3 263 | 0 | 0 | 2 710 | 2 092 | 18 683 | 18 067 |
+| + interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |  |
+| D113 - Diffusion des savoirs et musées | Budget initial | 12 316 | 7 400 | 7 536 | 0 | 0 | 669 | 669 | 20 386 | 20 522 |
+| + | Compte financier * | 13 791 | 5 352 | 5 666 | 0 | 0 | 396 | 405 | 19 539 | 19 862 |
+| D114 - Immobilier | Budget initial | 25 917 | 92 061 | 98 389 | 0 | 0 | 143 727 | 122 397 | 261 705 | 246 703 |
+| + | Compte financier * | 26 991 | 89 558 | 93 607 | 0 | 0 | 65 022 | 64 187 | 181 570 | 184 785 |
+| D115 - Pilotage et support | Budget initial | 207 013 | 124 095 | 130 075 | 0 | 0 | 29 315 | 35 337 | 360 423 | 372 425 |
+| + | Compte financier * | 184 900 | 105 372 | 106 076 | 0 | 0 | 33 698 | 39 860 | 323 970 | 330 836 |
+| D201 - Aides directes aux étudiants | Budget initial | 7 361 | 16 842 | 16 730 | 0 | 0 | 17 | 17 | 24 220 | 24 108 |
+| + | Compte financier * | 7 094 | 14 020 | 13 981 | 0 | 0 | 52 | 41 | 21 165 | 21 116 |
+| D202 - Aides indirectes | Budget initial | 401 | 1 316 | 1 316 | 0 | 0 | 60 | 60 | 1 776 | 1 776 |
+| + | Compte financier * | 20 | 2 964 | 2 423 | 0 | 0 | 16 | 18 | 3 000 | 2 462 |
+| D203 - Santé des étudiants et activités | Budget initial | 3 735 | 2 073 | 2 073 | 0 | 0 | 153 | 153 | 5 961 | 5 961 |
+| + | Compte financier * | 1 701 | 1 474 | 1 511 | 0 | 0 | 90 | 74 | 3 265 | 3 286 |
+| + associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 830 679 | 407 145 | 412 231 | 0 | 0 | 199 611 | 183 744 | 1 437 434 | 1 426 654 |
+| + | Compte financier * | 796 150 | 326 983 | 320 682 | 0 | 0 | 120 425 | 123 057 | 1 243 558 | 1 239 889 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6386,31 +6386,31 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p163-t668 pages=163-164 unite="(en milliers d'euros)" -->
+<!-- tableau id=p163-t668 pages=163-164 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation initiale et continue de niveau | 1 | 160 | 159 | 0 | 0 | 0 | 0 | 161 | 160 |
-| + | 0 | 166 | 167 | 0 | 0 | 0 | 0 | 166 | 167 |
-| Licence |  |  |  |  |  |  |  |  |  |
-| D105 - Bibliothèque et documentation | 3 825 | 21 532 | 56 030 | 0 | 0 | 1 370 | 2 110 | 26 727 | 61 964 |
-| + | 3 856 | 25 527 | 60 031 | 0 | 0 | 3 031 | 1 044 | 32 414 | 64 930 |
-| D113 - Diffusion des savoirs et musées | 168 | 6 604 | 6 604 | 0 | 0 | 15 | 15 | 6 787 | 6 787 |
-| + | 101 | 91 | 91 | 0 | 0 | 2 | 2 | 193 | 193 |
-| D114 - Immobilier | 888 | 158 504 | 60 178 | 0 | 0 | 10 620 | 11 724 | 170 011 | 72 790 |
-| + | 733 | 146 494 | 48 796 | 0 | 0 | 7 212 | 4 658 | 154 439 | 54 186 |
-| D115 - Pilotage et support | 29 266 | 332 603 | 303 123 | 0 | 0 | 13 631 | 14 646 | 375 500 | 347 035 |
-| + | 28 191 | 307 276 | 272 434 | 0 | 0 | 11 875 | 9 220 | 347 342 | 309 845 |
-| D201 - Aides directes aux étudiants | 0 | 475 | 475 | 0 | 0 | 0 | 0 | 475 | 475 |
-| + | 0 | 673 | 673 | 0 | 0 | 0 | 0 | 673 | 673 |
-| D202 - Aides indirectes | 0 | 290 | 290 | 0 | 0 | 0 | 0 | 290 | 290 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| D203 - Santé des étudiants et activités | 1 | 128 | 131 | 0 | 0 | 0 | 0 | 129 | 132 |
-| + | 2 | 119 | 125 | 0 | 0 | 13 | 13 | 134 | 139 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 34 148 | 520 295 | 426 989 | 0 | 0 | 25 636 | 28 495 | 580 080 | 489 632 |
-| + | 32 882 | 480 347 | 382 317 | 0 | 0 | 22 133 | 14 935 | 535 362 | 430 134 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 - Formation initiale et continue de niveau | Budget initial | 1 | 160 | 159 | 0 | 0 | 0 | 0 | 161 | 160 |
+| + | Compte financier * | 0 | 166 | 167 | 0 | 0 | 0 | 0 | 166 | 167 |
+| + Licence |  |  |  |  |  |  |  |  |  |  |
+| D105 - Bibliothèque et documentation | Budget initial | 3 825 | 21 532 | 56 030 | 0 | 0 | 1 370 | 2 110 | 26 727 | 61 964 |
+| + | Compte financier * | 3 856 | 25 527 | 60 031 | 0 | 0 | 3 031 | 1 044 | 32 414 | 64 930 |
+| D113 - Diffusion des savoirs et musées | Budget initial | 168 | 6 604 | 6 604 | 0 | 0 | 15 | 15 | 6 787 | 6 787 |
+| + | Compte financier * | 101 | 91 | 91 | 0 | 0 | 2 | 2 | 193 | 193 |
+| D114 - Immobilier | Budget initial | 888 | 158 504 | 60 178 | 0 | 0 | 10 620 | 11 724 | 170 011 | 72 790 |
+| + | Compte financier * | 733 | 146 494 | 48 796 | 0 | 0 | 7 212 | 4 658 | 154 439 | 54 186 |
+| D115 - Pilotage et support | Budget initial | 29 266 | 332 603 | 303 123 | 0 | 0 | 13 631 | 14 646 | 375 500 | 347 035 |
+| + | Compte financier * | 28 191 | 307 276 | 272 434 | 0 | 0 | 11 875 | 9 220 | 347 342 | 309 845 |
+| D201 - Aides directes aux étudiants | Budget initial | 0 | 475 | 475 | 0 | 0 | 0 | 0 | 475 | 475 |
+| + | Compte financier * | 0 | 673 | 673 | 0 | 0 | 0 | 0 | 673 | 673 |
+| D202 - Aides indirectes | Budget initial | 0 | 290 | 290 | 0 | 0 | 0 | 0 | 290 | 290 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| D203 - Santé des étudiants et activités | Budget initial | 1 | 128 | 131 | 0 | 0 | 0 | 0 | 129 | 132 |
+| + | Compte financier * | 2 | 119 | 125 | 0 | 0 | 13 | 13 | 134 | 139 |
+| + associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 34 148 | 520 295 | 426 989 | 0 | 0 | 25 636 | 28 495 | 580 080 | 489 632 |
+| + | Compte financier * | 32 882 | 480 347 | 382 317 | 0 | 0 | 22 133 | 14 935 | 535 362 | 430 134 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6887,55 +6887,55 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p173-t707 pages=173-174 unite="(en milliers d'euros)" -->
+<!-- tableau id=p173-t707 pages=173-174 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation initiale | 43 | 46 | 46 | 0 | 0 | 1 | 1 | 90 | 90 |
-| + et continue de niveau | 30 | 416 | 412 | 0 | 0 | 0 | 0 | 446 | 442 |
-| Licence |  |  |  |  |  |  |  |  |  |
-| D102 Formation initiale | 380 | 712 | 754 | 0 | 0 | 72 | 72 | 1 164 | 1 206 |
-| + et continue de niveau | 383 | 499 | 457 | 0 | 0 | 27 | 10 | 909 | 850 |
-| Master |  |  |  |  |  |  |  |  |  |
-| D103 Formation initiale et continue de niveau | 19 566 | 5 409 | 5 445 | 0 | 0 | 124 | 121 | 25 099 | 25 133 |
-| + | 21 595 | 4 154 | 2 899 | 0 | 0 | 37 | 37 | 25 786 | 24 530 |
-| Doctorat |  |  |  |  |  |  |  |  |  |
-| D105 Bibliothèque et documentation | 135 | 1 869 | 1 966 | 0 | 0 | 2 | 2 | 2 005 | 2 102 |
-| + | 142 | 1 685 | 1 859 | 0 | 0 | 1 | 7 | 1 828 | 2 008 |
-| D106 - Recherche universitaire en sciences | 787 | 1 548 | 1 544 | 0 | 0 | 276 | 276 | 2 611 | 2 607 |
-| + | 1 323 | 1 057 | 875 | 0 | 0 | 596 | 552 | 2 976 | 2 749 |
-| de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
-| D107 Recherche universitaire en | 731 | 652 | 652 | 0 | 0 | 92 | 164 | 1 476 | 1 548 |
-| + | 969 | 193 | 204 | 0 | 0 | 172 | 198 | 1 334 | 1 371 |
-| mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |
-| D108 - Recherche universitaire en | 2 071 | 1 485 | 1 468 | 0 | 0 | 1 146 | 1 012 | 4 702 | 4 551 |
-| + | 2 526 | 934 | 1 008 | 0 | 0 | 1 694 | 1 647 | 5 154 | 5 181 |
-| physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |
-| D110 - Recherche universitaire en sciences | 190 | 167 | 168 | 0 | 0 | 4 | 4 | 361 | 362 |
-| + | 357 | 231 | 251 | 0 | 0 | 18 | 20 | 607 | 628 |
-| de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |
-| D111 - Recherche universitaire en sciences | 163 | 355 | 355 | 0 | 0 | 40 | 40 | 558 | 558 |
-| + | 377 | 2 134 | 2 122 | 0 | 0 | 118 | 52 | 2 629 | 2 551 |
-| de l'homme et de la société |  |  |  |  |  |  |  |  |  |
-| D112 - Recherche universitaire | 17 318 | 24 638 | 23 045 | 0 | 0 | 3 992 | 3 898 | 45 948 | 44 261 |
-| + | 9 302 | 12 610 | 10 448 | 0 | 0 | 2 061 | 1 669 | 23 972 | 21 418 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| D113 - Diffusion des savoirs et musées | 526 | 469 | 469 | 0 | 0 | 0 | 0 | 995 | 995 |
-| + | 2 392 | 691 | 658 | 0 | 0 | 3 | 3 | 3 087 | 3 054 |
-| D114 - Immobilier | 2 465 | 71 954 | 39 554 | 0 | 0 | 21 118 | 71 639 | 95 537 | 113 657 |
-| + | 785 | 23 769 | 16 967 | 0 | 0 | 17 532 | 55 045 | 42 086 | 72 797 |
-| D115 - Pilotage et support | 17 998 | 35 075 | 35 783 | 0 | 0 | 3 151 | 3 963 | 56 224 | 57 744 |
-| + | 15 207 | 28 499 | 26 551 | 0 | 0 | 1 549 | 1 912 | 45 256 | 43 670 |
-| D201 - Aides directes aux étudiants | 429 | 662 | 662 | 0 | 0 | 3 | 3 | 1 095 | 1 095 |
-| + | 31 | 139 | 156 | 0 | 0 | 7 | 7 | 177 | 194 |
-| D202 - Aides indirectes | 862 | 482 | 482 | 0 | 0 | 12 | 12 | 1 357 | 1 357 |
-| + | 393 | 226 | 189 | 0 | 0 | 4 | 5 | 623 | 587 |
-| D203 - Santé des étudiants et activités | 591 | 597 | 643 | 0 | 0 | 167 | 167 | 1 355 | 1 400 |
-| + | 1 317 | 534 | 424 | 0 | 0 | 0 | 0 | 1 852 | 1 742 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 64 255 | 146 120 | 113 036 | 0 | 0 | 30 200 | 81 373 | 240 576 | 258 665 |
-| + | 57 130 | 77 773 | 65 480 | 0 | 0 | 23 818 | 61 161 | 158 722 | 183 771 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 - Formation initiale | Budget initial | 43 | 46 | 46 | 0 | 0 | 1 | 1 | 90 | 90 |
+| + et continue de niveau | Compte financier * | 30 | 416 | 412 | 0 | 0 | 0 | 0 | 446 | 442 |
+| + Licence |  |  |  |  |  |  |  |  |  |  |
+| D102 Formation initiale | Budget initial | 380 | 712 | 754 | 0 | 0 | 72 | 72 | 1 164 | 1 206 |
+| + et continue de niveau | Compte financier * | 383 | 499 | 457 | 0 | 0 | 27 | 10 | 909 | 850 |
+| + Master |  |  |  |  |  |  |  |  |  |  |
+| D103 Formation initiale et continue de niveau | Budget initial | 19 566 | 5 409 | 5 445 | 0 | 0 | 124 | 121 | 25 099 | 25 133 |
+| + | Compte financier * | 21 595 | 4 154 | 2 899 | 0 | 0 | 37 | 37 | 25 786 | 24 530 |
+| + Doctorat |  |  |  |  |  |  |  |  |  |  |
+| D105 Bibliothèque et documentation | Budget initial | 135 | 1 869 | 1 966 | 0 | 0 | 2 | 2 | 2 005 | 2 102 |
+| + | Compte financier * | 142 | 1 685 | 1 859 | 0 | 0 | 1 | 7 | 1 828 | 2 008 |
+| D106 - Recherche universitaire en sciences | Budget initial | 787 | 1 548 | 1 544 | 0 | 0 | 276 | 276 | 2 611 | 2 607 |
+| + | Compte financier * | 1 323 | 1 057 | 875 | 0 | 0 | 596 | 552 | 2 976 | 2 749 |
+| + de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |  |
+| D107 Recherche universitaire en | Budget initial | 731 | 652 | 652 | 0 | 0 | 92 | 164 | 1 476 | 1 548 |
+| + | Compte financier * | 969 | 193 | 204 | 0 | 0 | 172 | 198 | 1 334 | 1 371 |
+| + mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
+| D108 - Recherche universitaire en | Budget initial | 2 071 | 1 485 | 1 468 | 0 | 0 | 1 146 | 1 012 | 4 702 | 4 551 |
+| + | Compte financier * | 2 526 | 934 | 1 008 | 0 | 0 | 1 694 | 1 647 | 5 154 | 5 181 |
+| + physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |  |
+| D110 - Recherche universitaire en sciences | Budget initial | 190 | 167 | 168 | 0 | 0 | 4 | 4 | 361 | 362 |
+| + | Compte financier * | 357 | 231 | 251 | 0 | 0 | 18 | 20 | 607 | 628 |
+| + de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |  |
+| D111 - Recherche universitaire en sciences | Budget initial | 163 | 355 | 355 | 0 | 0 | 40 | 40 | 558 | 558 |
+| + | Compte financier * | 377 | 2 134 | 2 122 | 0 | 0 | 118 | 52 | 2 629 | 2 551 |
+| + de l'homme et de la société |  |  |  |  |  |  |  |  |  |  |
+| D112 - Recherche universitaire | Budget initial | 17 318 | 24 638 | 23 045 | 0 | 0 | 3 992 | 3 898 | 45 948 | 44 261 |
+| + | Compte financier * | 9 302 | 12 610 | 10 448 | 0 | 0 | 2 061 | 1 669 | 23 972 | 21 418 |
+| + interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |  |
+| D113 - Diffusion des savoirs et musées | Budget initial | 526 | 469 | 469 | 0 | 0 | 0 | 0 | 995 | 995 |
+| + | Compte financier * | 2 392 | 691 | 658 | 0 | 0 | 3 | 3 | 3 087 | 3 054 |
+| D114 - Immobilier | Budget initial | 2 465 | 71 954 | 39 554 | 0 | 0 | 21 118 | 71 639 | 95 537 | 113 657 |
+| + | Compte financier * | 785 | 23 769 | 16 967 | 0 | 0 | 17 532 | 55 045 | 42 086 | 72 797 |
+| D115 - Pilotage et support | Budget initial | 17 998 | 35 075 | 35 783 | 0 | 0 | 3 151 | 3 963 | 56 224 | 57 744 |
+| + | Compte financier * | 15 207 | 28 499 | 26 551 | 0 | 0 | 1 549 | 1 912 | 45 256 | 43 670 |
+| D201 - Aides directes aux étudiants | Budget initial | 429 | 662 | 662 | 0 | 0 | 3 | 3 | 1 095 | 1 095 |
+| + | Compte financier * | 31 | 139 | 156 | 0 | 0 | 7 | 7 | 177 | 194 |
+| D202 - Aides indirectes | Budget initial | 862 | 482 | 482 | 0 | 0 | 12 | 12 | 1 357 | 1 357 |
+| + | Compte financier * | 393 | 226 | 189 | 0 | 0 | 4 | 5 | 623 | 587 |
+| D203 - Santé des étudiants et activités | Budget initial | 591 | 597 | 643 | 0 | 0 | 167 | 167 | 1 355 | 1 400 |
+| + | Compte financier * | 1 317 | 534 | 424 | 0 | 0 | 0 | 0 | 1 852 | 1 742 |
+| + associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 64 255 | 146 120 | 113 036 | 0 | 0 | 30 200 | 81 373 | 240 576 | 258 665 |
+| + | Compte financier * | 57 130 | 77 773 | 65 480 | 0 | 0 | 23 818 | 61 161 | 158 722 | 183 771 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7608,46 +7608,46 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p197-t262 pages=197 -->
+<!-- tableau id=p197-t262 pages=197 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes | 29 167 359 |  | 2 274 599 909 |  | 2 303 767 268 | 2 306 267 268 |
-| + | 29 199 566 |  | 2 442 035 888 |  | 2 471 235 453 |  |
-| 02 – Aides indirectes | 187 241 869 | 15 000 000 | 5 963 756 | 92 588 706 | 300 794 331 | 300 794 331 |
-| + | 270 885 391 | 377 053 | 6 156 274 | 96 864 705 | 374 283 423 |  |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 52 222 390 |  | 8 264 472 |  | 60 486 862 | 60 486 862 |
-| + | 48 379 158 |  | 11 555 903 |  | 59 935 061 |  |
-| 04 – Pilotage et animation du programme | 98 256 980 |  |  | 2 631 461 | 100 888 441 | 100 888 441 |
-| + | 98 256 980 |  |  | 2 465 499 | 100 722 479 |  |
-| Total des AE prévues en LFI | 366 888 598 | 15 000 000 | 2 288 828 137 | 95 220 167 | 2 765 936 902 | 2 768 436 902 |
-| Ouvertures / annulations par FdC et AdP +2 312 501 (hors titre 2) |  |  |  |  | \+2 312 501 |  |
-| Ouvertures / annulations hors FdC et AdP +241 317 067 (hors titre 2) |  |  |  |  | \+241 317 067 |  |
-| Total des AE ouvertes 3 009 566 470 (hors titre 2) |  |  |  |  | 3 009 566 470 |  |
-| Total des AE consommées | 446 721 094 | 377 053 | 2 459 748 065 | 99 330 204 | 3 006 176 416 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | Prévision LFI 2020 | 29 167 359 |  | 2 274 599 909 |  | 2 303 767 268 | 2 306 267 268 |
+| + | Consommation 2020 | 29 199 566 |  | 2 442 035 888 |  | 2 471 235 453 |  |
+| 02 – Aides indirectes | Prévision LFI 2020 | 187 241 869 | 15 000 000 | 5 963 756 | 92 588 706 | 300 794 331 | 300 794 331 |
+| + | Consommation 2020 | 270 885 391 | 377 053 | 6 156 274 | 96 864 705 | 374 283 423 |  |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | Prévision LFI 2020 | 52 222 390 |  | 8 264 472 |  | 60 486 862 | 60 486 862 |
+| + | Consommation 2020 | 48 379 158 |  | 11 555 903 |  | 59 935 061 |  |
+| 04 – Pilotage et animation du programme | Prévision LFI 2020 | 98 256 980 |  |  | 2 631 461 | 100 888 441 | 100 888 441 |
+| + | Consommation 2020 | 98 256 980 |  |  | 2 465 499 | 100 722 479 |  |
+| Total des AE prévues en LFI |  | 366 888 598 | 15 000 000 | 2 288 828 137 | 95 220 167 | 2 765 936 902 | 2 768 436 902 |
+| Ouvertures / annulations par FdC et AdP +2 312 501 (hors titre 2) |  |  |  |  |  | \+2 312 501 |  |
+| Ouvertures / annulations hors FdC et AdP +241 317 067 (hors titre 2) |  |  |  |  |  | \+241 317 067 |  |
+| Total des AE ouvertes 3 009 566 470 (hors titre 2) |  |  |  |  |  | 3 009 566 470 |  |
+| Total des AE consommées |  | 446 721 094 | 377 053 | 2 459 748 065 | 99 330 204 | 3 006 176 416 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p197-t516 pages=197 -->
+<!-- tableau id=p197-t516 pages=197 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes | 29 167 359 |  | 2 274 599 909 |  | 2 303 767 268 | 2 306 267 268 |
-| + | 29 277 913 |  | 2 442 119 298 |  | 2 471 397 211 |  |
-| 02 – Aides indirectes | 187 241 869 | 16 450 000 | 5 963 756 | 92 588 706 | 302 244 331 | 302 244 331 |
-| + | 270 904 168 | 2 746 293 | 7 837 251 | 91 301 977 | 372 789 689 |  |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 52 222 390 |  | 8 264 472 |  | 60 486 862 | 60 486 862 |
-| + | 48 354 269 |  | 11 555 903 |  | 59 910 173 |  |
-| 04 – Pilotage et animation du programme | 98 256 980 |  |  | 2 631 461 | 100 888 441 | 100 888 441 |
-| + | 98 256 980 |  |  | 2 465 499 | 100 722 479 |  |
-| Total des CP prévus en LFI | 366 888 598 | 16 450 000 | 2 288 828 137 | 95 220 167 | 2 767 386 902 | 2 769 886 902 |
-| Ouvertures / annulations par FdC et AdP +1 412 501 (hors titre 2) |  |  |  |  | \+1 412 501 |  |
-| Ouvertures / annulations hors FdC et AdP +250 263 222 (hors titre 2) |  |  |  |  | \+250 263 222 |  |
-| Total des CP ouverts 3 019 062 625 (hors titre 2) |  |  |  |  | 3 019 062 625 |  |
-| Total des CP consommés | 446 793 330 | 2 746 293 | 2 461 512 453 | 93 767 476 | 3 004 819 552 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | Prévision LFI 2020 | 29 167 359 |  | 2 274 599 909 |  | 2 303 767 268 | 2 306 267 268 |
+| + | Consommation 2020 | 29 277 913 |  | 2 442 119 298 |  | 2 471 397 211 |  |
+| 02 – Aides indirectes | Prévision LFI 2020 | 187 241 869 | 16 450 000 | 5 963 756 | 92 588 706 | 302 244 331 | 302 244 331 |
+| + | Consommation 2020 | 270 904 168 | 2 746 293 | 7 837 251 | 91 301 977 | 372 789 689 |  |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | Prévision LFI 2020 | 52 222 390 |  | 8 264 472 |  | 60 486 862 | 60 486 862 |
+| + | Consommation 2020 | 48 354 269 |  | 11 555 903 |  | 59 910 173 |  |
+| 04 – Pilotage et animation du programme | Prévision LFI 2020 | 98 256 980 |  |  | 2 631 461 | 100 888 441 | 100 888 441 |
+| + | Consommation 2020 | 98 256 980 |  |  | 2 465 499 | 100 722 479 |  |
+| Total des CP prévus en LFI |  | 366 888 598 | 16 450 000 | 2 288 828 137 | 95 220 167 | 2 767 386 902 | 2 769 886 902 |
+| Ouvertures / annulations par FdC et AdP +1 412 501 (hors titre 2) |  |  |  |  |  | \+1 412 501 |  |
+| Ouvertures / annulations hors FdC et AdP +250 263 222 (hors titre 2) |  |  |  |  |  | \+250 263 222 |  |
+| Total des CP ouverts 3 019 062 625 (hors titre 2) |  |  |  |  |  | 3 019 062 625 |  |
+| Total des CP consommés |  | 446 793 330 | 2 746 293 | 2 461 512 453 | 93 767 476 | 3 004 819 552 |  |
 <!-- /tableau -->
 
 <!-- p. 198 -->
@@ -7657,40 +7657,40 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p198-t263 pages=198 -->
+<!-- tableau id=p198-t263 pages=198 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes | 29 167 359 |  | 2 223 297 831 |  | 2 252 465 190 | 2 254 965 190 |
-| + | 29 346 486 |  | 2 204 668 580 |  |  | 2 234 015 066 |
-| 02 – Aides indirectes | 171 422 689 | 14 764 097 | 5 963 756 | 92 588 706 | 284 739 248 | 284 739 248 |
-| + | 175 933 574 | 4 526 229 | 10 477 975 | 67 912 358 |  | 258 850 135 |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 52 522 390 |  | 8 114 472 |  | 60 636 862 | 60 636 862 |
-| + | 48 322 934 |  | 9 584 159 |  |  | 57 907 093 |
-| 04 – Pilotage et animation du programme | 97 121 278 |  |  | 2 631 461 | 99 752 739 | 99 752 739 |
-| + | 95 406 148 |  |  | -568 539 |  | 94 837 609 |
-| Total des AE prévues en LFI 350 233 716 14 764 097 2 237 376 059 95 220 167 |  |  |  |  | 2 697 594 039 | 2 700 094 039 |
-| Total des AE consommées 349 009 142 4 526 229 2 224 730 714 67 343 819 |  |  |  |  |  | 2 645 609 903 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | Prévision LFI 2019 | 29 167 359 |  | 2 223 297 831 |  | 2 252 465 190 | 2 254 965 190 |
+| + | Consommation 2019 | 29 346 486 |  | 2 204 668 580 |  |  | 2 234 015 066 |
+| 02 – Aides indirectes | Prévision LFI 2019 | 171 422 689 | 14 764 097 | 5 963 756 | 92 588 706 | 284 739 248 | 284 739 248 |
+| + | Consommation 2019 | 175 933 574 | 4 526 229 | 10 477 975 | 67 912 358 |  | 258 850 135 |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | Prévision LFI 2019 | 52 522 390 |  | 8 114 472 |  | 60 636 862 | 60 636 862 |
+| + | Consommation 2019 | 48 322 934 |  | 9 584 159 |  |  | 57 907 093 |
+| 04 – Pilotage et animation du programme | Prévision LFI 2019 | 97 121 278 |  |  | 2 631 461 | 99 752 739 | 99 752 739 |
+| + | Consommation 2019 | 95 406 148 |  |  | -568 539 |  | 94 837 609 |
+| Total des AE prévues en LFI 350 233 716 14 764 097 2 237 376 059 95 220 167 |  |  |  |  |  | 2 697 594 039 | 2 700 094 039 |
+| Total des AE consommées 349 009 142 4 526 229 2 224 730 714 67 343 819 |  |  |  |  |  |  | 2 645 609 903 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p198-t476 pages=198 -->
+<!-- tableau id=p198-t476 pages=198 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes | 29 167 359 |  | 2 223 297 831 |  | 2 252 465 190 | 2 254 965 190 |
-| + | 29 165 502 |  | 2 204 689 788 |  |  | 2 233 855 290 |
-| 02 – Aides indirectes | 171 422 689 | 16 149 297 | 5 963 756 | 92 588 706 | 286 124 448 | 286 124 448 |
-| + | 175 944 457 | 1 617 383 | 9 321 014 | 89 028 564 |  | 275 911 418 |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 52 522 390 |  | 8 114 472 |  | 60 636 862 | 60 636 862 |
-| + | 48 357 084 |  | 9 584 159 |  |  | 57 941 243 |
-| 04 – Pilotage et animation du programme | 97 121 278 |  |  | 2 631 461 | 99 752 739 | 99 752 739 |
-| + | 95 406 148 |  |  | 2 631 461 |  | 98 037 609 |
-| Total des CP prévus en LFI 350 233 716 16 149 297 2 237 376 059 95 220 167 |  |  |  |  | 2 698 979 239 | 2 701 479 239 |
-| Total des CP consommés 348 873 191 1 617 383 2 223 594 960 91 660 025 |  |  |  |  |  | 2 665 745 559 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | Prévision LFI 2019 | 29 167 359 |  | 2 223 297 831 |  | 2 252 465 190 | 2 254 965 190 |
+| + | Consommation 2019 | 29 165 502 |  | 2 204 689 788 |  |  | 2 233 855 290 |
+| 02 – Aides indirectes | Prévision LFI 2019 | 171 422 689 | 16 149 297 | 5 963 756 | 92 588 706 | 286 124 448 | 286 124 448 |
+| + | Consommation 2019 | 175 944 457 | 1 617 383 | 9 321 014 | 89 028 564 |  | 275 911 418 |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | Prévision LFI 2019 | 52 522 390 |  | 8 114 472 |  | 60 636 862 | 60 636 862 |
+| + | Consommation 2019 | 48 357 084 |  | 9 584 159 |  |  | 57 941 243 |
+| 04 – Pilotage et animation du programme | Prévision LFI 2019 | 97 121 278 |  |  | 2 631 461 | 99 752 739 | 99 752 739 |
+| + | Consommation 2019 | 95 406 148 |  |  | 2 631 461 |  | 98 037 609 |
+| Total des CP prévus en LFI 350 233 716 16 149 297 2 237 376 059 95 220 167 |  |  |  |  |  | 2 698 979 239 | 2 701 479 239 |
+| Total des CP consommés 348 873 191 1 617 383 2 223 594 960 91 660 025 |  |  |  |  |  |  | 2 665 745 559 |
 <!-- /tableau -->
 
 <!-- p. 199 -->
@@ -7876,24 +7876,24 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p204-t272 pages=204 -->
+<!-- tableau id=p204-t272 pages=204 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes |  | 2 303 767 268 | 2 306 267 268 |  | 2 303 767 268 | 2 306 267 268 |
-| + |  | 2 471 235 453 | 2 471 235 453 |  | 2 471 397 211 | 2 471 397 211 |
-| 02 – Aides indirectes |  | 300 794 331 | 300 794 331 |  | 302 244 331 | 302 244 331 |
-| + |  | 374 283 423 | 374 283 423 |  | 372 789 689 | 372 789 689 |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives |  | 60 486 862 | 60 486 862 |  | 60 486 862 | 60 486 862 |
-| + |  | 59 935 061 | 59 935 061 |  | 59 910 173 | 59 910 173 |
-| 04 – Pilotage et animation du programme |  | 100 888 441 | 100 888 441 |  | 100 888 441 | 100 888 441 |
-| + |  | 100 722 479 | 100 722 479 |  | 100 722 479 | 100 722 479 |
-| Total des crédits prévus en LFI * | 0 | 2 765 936 902 | 2 765 936 902 | 0 | 2 767 386 902 | 2 767 386 902 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+243 629 568 | \+243 629 568 |  | \+251 675 723 | \+251 675 723 |
-| Total des crédits ouverts | 0 | 3 009 566 470 | 3 009 566 470 | 0 | 3 019 062 625 | 3 019 062 625 |
-| Total des crédits consommés | 0 | 3 006 176 416 | 3 006 176 416 | 0 | 3 004 819 552 | 3 004 819 552 |
-| Crédits ouverts - crédits consommés |  | \+3 390 054 | \+3 390 054 |  | \+14 243 073 | \+14 243 073 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | Prévision LFI |  | 2 303 767 268 | 2 306 267 268 |  | 2 303 767 268 | 2 306 267 268 |
+| + | Consommation |  | 2 471 235 453 | 2 471 235 453 |  | 2 471 397 211 | 2 471 397 211 |
+| 02 – Aides indirectes | Prévision LFI |  | 300 794 331 | 300 794 331 |  | 302 244 331 | 302 244 331 |
+| + | Consommation |  | 374 283 423 | 374 283 423 |  | 372 789 689 | 372 789 689 |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | Prévision LFI |  | 60 486 862 | 60 486 862 |  | 60 486 862 | 60 486 862 |
+| + | Consommation |  | 59 935 061 | 59 935 061 |  | 59 910 173 | 59 910 173 |
+| 04 – Pilotage et animation du programme | Prévision LFI |  | 100 888 441 | 100 888 441 |  | 100 888 441 | 100 888 441 |
+| + | Consommation |  | 100 722 479 | 100 722 479 |  | 100 722 479 | 100 722 479 |
+| Total des crédits prévus en LFI * |  | 0 | 2 765 936 902 | 2 765 936 902 | 0 | 2 767 386 902 | 2 767 386 902 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+243 629 568 | \+243 629 568 |  | \+251 675 723 | \+251 675 723 |
+| Total des crédits ouverts |  | 0 | 3 009 566 470 | 3 009 566 470 | 0 | 3 019 062 625 | 3 019 062 625 |
+| Total des crédits consommés |  | 0 | 3 006 176 416 | 3 006 176 416 | 0 | 3 004 819 552 | 3 004 819 552 |
+| Crédits ouverts - crédits consommés |  |  | \+3 390 054 | \+3 390 054 |  | \+14 243 073 | \+14 243 073 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -8646,17 +8646,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p221-t383 pages=221 -->
+<!-- tableau id=p221-t383 pages=221 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Réseau des œuvres universitaires et scolaires | 0 | 12 254 | 122 | 8 | 114 | 0 |
-| + | 0 | 12 724 | 97 | 0 | 97 | 0 |
-| + | 0 | 11 684 | 118 | 56 | 7 | 0 |
-| Total | 0 | 12 254 | 122 | 8 | 114 | 0 |
-| + | 0 | 12 724 | 97 | 0 | 97 | 0 |
-| + | 0 | 11 684 | 118 | 56 | 7 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Réseau des œuvres universitaires et scolaires | Réalisation 2019 | 0 | 12 254 | 122 | 8 | 114 | 0 |
+| + | Prévision 2020 | 0 | 12 724 | 97 | 0 | 97 | 0 |
+| + | Réalisation 2020 | 0 | 11 684 | 118 | 56 | 7 | 0 |
+| Total | Réalisation 2019 | 0 | 12 254 | 122 | 8 | 114 | 0 |
+| + | Prévision 2020 | 0 | 12 724 | 97 | 0 | 97 | 0 |
+| + | Réalisation 2020 | 0 | 11 684 | 118 | 56 | 7 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -8971,22 +8971,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p228-t395 pages=228 unite="(en milliers d'euros)" -->
+<!-- tableau id=p228-t395 pages=228 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aides directes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 25 970 | 9 025 | 8 467 | 0 | 0 | 787 | 622 | 35 782 | 35 059 |
-| Aides indirectes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 315 147 | 509 125 | 445 860 | 0 | 0 | 195 332 | 168 438 | 1 019 604 | 929 445 |
-| Pilotage et animation du programme | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 143 996 | 28 258 | 25 739 | 0 | 0 | 7 850 | 795 | 180 104 | 170 530 |
-| Santé des étudiants et activités associatives, | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 430 | 21 641 | 19 194 | 0 | 0 | 4 055 | 2 126 | 29 126 | 24 751 |
-| culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 488 543 | 568 049 | 499 261 | 0 | 0 | 208 024 | 171 980 | 1 264 615 | 1 159 784 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aides directes | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 25 970 | 9 025 | 8 467 | 0 | 0 | 787 | 622 | 35 782 | 35 059 |
+| Aides indirectes | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 315 147 | 509 125 | 445 860 | 0 | 0 | 195 332 | 168 438 | 1 019 604 | 929 445 |
+| Pilotage et animation du programme | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 143 996 | 28 258 | 25 739 | 0 | 0 | 7 850 | 795 | 180 104 | 170 530 |
+| Santé des étudiants et activités associatives, | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 3 430 | 21 641 | 19 194 | 0 | 0 | 4 055 | 2 126 | 29 126 | 24 751 |
+| + culturelles et sportives |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 488 543 | 568 049 | 499 261 | 0 | 0 | 208 024 | 171 980 | 1 264 615 | 1 159 784 |
 
 * Voté
 <!-- /tableau -->
@@ -9724,43 +9724,43 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p247-t262 pages=247 -->
+<!-- tableau id=p247-t262 pages=247 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 124 745 939 |  | 103 049 270 | 34 218 916 | 262 014 125 | 262 814 125 |
-| + | 107 778 658 | 1 752 375 | 169 235 285 | 26 002 464 | 304 768 781 |  |
-| 02 – Agence nationale de la recherche | 29 643 277 |  | 736 717 101 |  | 766 360 378 | 766 360 378 |
-| + | 29 135 721 |  | 712 870 287 |  | 742 006 008 |  |
-| 11 – Recherches interdisciplinaires et transversales | 62 657 661 |  |  |  | 62 657 661 | 62 657 661 |
-| + | 62 096 218 |  |  |  | 62 096 218 |  |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 149 019 948 |  |  |  | 149 019 948 | 149 019 948 |
-| + | 147 643 533 |  |  |  | 147 643 533 |  |
-| 13 – Grandes infrastructures de recherche | 233 434 934 |  | 19 110 000 |  | 252 544 934 | 252 544 934 |
-| + | 229 511 960 |  | 12 105 600 |  | 241 617 560 |  |
-| 14 – Moyens généraux et d'appui à la recherche | 977 509 454 |  |  |  | 977 509 454 | 977 509 454 |
-| + | 967 315 753 |  |  | 6 500 000 | 973 815 753 |  |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et | 1 111 380 282 |  | 103 396 324 |  | 1 214 776 606 | 1 214 776 606 |
-| + | 1 101 567 634 |  | 101 045 354 |  | 1 202 612 988 |  |
-| de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques | 981 985 219 |  | 608 907 |  | 982 594 126 | 982 594 126 |
-| + | 972 157 277 |  | 590 640 |  | 972 747 917 |  |
-| de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | 368 539 059 |  | 394 443 518 |  | 762 982 577 | 762 982 577 |
-| + | 364 576 103 |  | 389 226 850 |  | 753 802 953 |  |
-| l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | 1 069 860 966 |  | 54 632 400 |  | 1 124 493 366 | 1 124 493 366 |
-| + | 1 058 533 655 |  | 54 650 359 |  | 1 113 184 014 |  |
-| l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et | 403 855 031 |  | 1 190 191 |  | 405 045 222 | 405 045 222 |
-| + | 399 155 947 |  | 1 154 485 |  | 400 310 432 |  |
-| sciences sociales |  |  |  |  |  |  |
-| Total des AE prévues en LFI | 5 512 631 770 | 0 | 1 413 147 711 | 34 218 916 | 6 959 998 397 | 6 960 798 397 |
-| Ouvertures / annulations par FdC et AdP +862 180 (hors titre 2) |  |  |  |  | \+862 180 |  |
-| Ouvertures / annulations hors FdC et AdP -45 076 080 (hors titre 2) |  |  |  |  | -45 076 080 |  |
-| Total des AE ouvertes 6 915 784 497 (hors titre 2) |  |  |  |  | 6 915 784 497 |  |
-| Total des AE consommées | 5 439 472 459 | 1 752 375 | 1 440 878 860 | 32 502 464 | 6 914 606 158 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI 2020 | 124 745 939 |  | 103 049 270 | 34 218 916 | 262 014 125 | 262 814 125 |
+| + | Consommation 2020 | 107 778 658 | 1 752 375 | 169 235 285 | 26 002 464 | 304 768 781 |  |
+| 02 – Agence nationale de la recherche | Prévision LFI 2020 | 29 643 277 |  | 736 717 101 |  | 766 360 378 | 766 360 378 |
+| + | Consommation 2020 | 29 135 721 |  | 712 870 287 |  | 742 006 008 |  |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2020 | 62 657 661 |  |  |  | 62 657 661 | 62 657 661 |
+| + | Consommation 2020 | 62 096 218 |  |  |  | 62 096 218 |  |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2020 | 149 019 948 |  |  |  | 149 019 948 | 149 019 948 |
+| + | Consommation 2020 | 147 643 533 |  |  |  | 147 643 533 |  |
+| 13 – Grandes infrastructures de recherche | Prévision LFI 2020 | 233 434 934 |  | 19 110 000 |  | 252 544 934 | 252 544 934 |
+| + | Consommation 2020 | 229 511 960 |  | 12 105 600 |  | 241 617 560 |  |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2020 | 977 509 454 |  |  |  | 977 509 454 | 977 509 454 |
+| + | Consommation 2020 | 967 315 753 |  |  | 6 500 000 | 973 815 753 |  |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et | Prévision LFI 2020 | 1 111 380 282 |  | 103 396 324 |  | 1 214 776 606 | 1 214 776 606 |
+| + | Consommation 2020 | 1 101 567 634 |  | 101 045 354 |  | 1 202 612 988 |  |
+| + de la santé |  |  |  |  |  |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques | Prévision LFI 2020 | 981 985 219 |  | 608 907 |  | 982 594 126 | 982 594 126 |
+| + | Consommation 2020 | 972 157 277 |  | 590 640 |  | 972 747 917 |  |
+| + de l'information |  |  |  |  |  |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2020 | 368 539 059 |  | 394 443 518 |  | 762 982 577 | 762 982 577 |
+| + | Consommation 2020 | 364 576 103 |  | 389 226 850 |  | 753 802 953 |  |
+| + l'énergie |  |  |  |  |  |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2020 | 1 069 860 966 |  | 54 632 400 |  | 1 124 493 366 | 1 124 493 366 |
+| + | Consommation 2020 | 1 058 533 655 |  | 54 650 359 |  | 1 113 184 014 |  |
+| + l'environnement |  |  |  |  |  |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et | Prévision LFI 2020 | 403 855 031 |  | 1 190 191 |  | 405 045 222 | 405 045 222 |
+| + | Consommation 2020 | 399 155 947 |  | 1 154 485 |  | 400 310 432 |  |
+| + sciences sociales |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 5 512 631 770 | 0 | 1 413 147 711 | 34 218 916 | 6 959 998 397 | 6 960 798 397 |
+| Ouvertures / annulations par FdC et AdP +862 180 (hors titre 2) |  |  |  |  |  | \+862 180 |  |
+| Ouvertures / annulations hors FdC et AdP -45 076 080 (hors titre 2) |  |  |  |  |  | -45 076 080 |  |
+| Total des AE ouvertes 6 915 784 497 (hors titre 2) |  |  |  |  |  | 6 915 784 497 |  |
+| Total des AE consommées |  | 5 439 472 459 | 1 752 375 | 1 440 878 860 | 32 502 464 | 6 914 606 158 |  |
 <!-- /tableau -->
 
 <!-- p. 248 -->
@@ -9768,43 +9768,43 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p248-t164 pages=248 -->
+<!-- tableau id=p248-t164 pages=248 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 122 751 877 |  | 101 005 270 | 34 218 916 | 257 976 063 | 258 776 063 |
-| + | 105 585 562 | 1 127 900 | 170 138 106 | 25 035 137 | 301 886 704 |  |
-| 02 – Agence nationale de la recherche | 29 643 277 |  | 708 402 235 |  | 738 045 512 | 738 045 512 |
-| + | 29 135 721 |  | 685 688 016 |  | 714 823 737 |  |
-| 11 – Recherches interdisciplinaires et transversales | 62 657 661 |  |  |  | 62 657 661 | 62 657 661 |
-| + | 62 096 218 |  |  |  | 62 096 218 |  |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 149 019 948 |  |  |  | 149 019 948 | 149 019 948 |
-| + | 147 643 533 |  |  |  | 147 643 533 |  |
-| 13 – Grandes infrastructures de recherche | 233 434 934 |  | 19 110 000 |  | 252 544 934 | 252 544 934 |
-| + | 229 511 960 |  | 12 105 600 |  | 241 617 560 |  |
-| 14 – Moyens généraux et d'appui à la recherche | 977 509 454 |  |  |  | 977 509 454 | 977 509 454 |
-| + | 967 315 753 |  |  | 6 500 000 | 973 815 753 |  |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et | 1 111 380 282 |  | 105 246 324 |  | 1 216 626 606 | 1 216 626 606 |
-| + | 1 101 567 634 |  | 101 045 354 |  | 1 202 612 988 |  |
-| de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques | 981 985 219 |  | 608 907 |  | 982 594 126 | 982 594 126 |
-| + | 972 157 277 |  | 590 640 |  | 972 747 917 |  |
-| de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | 368 539 059 |  | 406 067 518 |  | 774 606 577 | 774 606 577 |
-| + | 364 576 103 |  | 407 981 850 |  | 772 557 953 |  |
-| l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | 1 069 860 966 |  | 54 632 400 |  | 1 124 493 366 | 1 124 493 366 |
-| + | 1 058 533 655 |  | 54 650 359 |  | 1 113 184 014 |  |
-| l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et | 403 855 031 |  | 1 190 191 |  | 405 045 222 | 405 045 222 |
-| + | 399 155 947 |  | 1 154 485 |  | 400 310 432 |  |
-| sciences sociales |  |  |  |  |  |  |
-| Total des CP prévus en LFI | 5 510 637 708 | 0 | 1 396 262 845 | 34 218 916 | 6 941 119 469 | 6 941 919 469 |
-| Ouvertures / annulations par FdC et AdP +862 180 (hors titre 2) |  |  |  |  | \+862 180 |  |
-| Ouvertures / annulations hors FdC et AdP -38 518 912 (hors titre 2) |  |  |  |  | -38 518 912 |  |
-| Total des CP ouverts 6 903 462 737 (hors titre 2) |  |  |  |  | 6 903 462 737 |  |
-| Total des CP consommés | 5 437 279 363 | 1 127 900 | 1 433 354 410 | 31 535 137 | 6 903 296 809 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI 2020 | 122 751 877 |  | 101 005 270 | 34 218 916 | 257 976 063 | 258 776 063 |
+| + | Consommation 2020 | 105 585 562 | 1 127 900 | 170 138 106 | 25 035 137 | 301 886 704 |  |
+| 02 – Agence nationale de la recherche | Prévision LFI 2020 | 29 643 277 |  | 708 402 235 |  | 738 045 512 | 738 045 512 |
+| + | Consommation 2020 | 29 135 721 |  | 685 688 016 |  | 714 823 737 |  |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2020 | 62 657 661 |  |  |  | 62 657 661 | 62 657 661 |
+| + | Consommation 2020 | 62 096 218 |  |  |  | 62 096 218 |  |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2020 | 149 019 948 |  |  |  | 149 019 948 | 149 019 948 |
+| + | Consommation 2020 | 147 643 533 |  |  |  | 147 643 533 |  |
+| 13 – Grandes infrastructures de recherche | Prévision LFI 2020 | 233 434 934 |  | 19 110 000 |  | 252 544 934 | 252 544 934 |
+| + | Consommation 2020 | 229 511 960 |  | 12 105 600 |  | 241 617 560 |  |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2020 | 977 509 454 |  |  |  | 977 509 454 | 977 509 454 |
+| + | Consommation 2020 | 967 315 753 |  |  | 6 500 000 | 973 815 753 |  |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et | Prévision LFI 2020 | 1 111 380 282 |  | 105 246 324 |  | 1 216 626 606 | 1 216 626 606 |
+| + | Consommation 2020 | 1 101 567 634 |  | 101 045 354 |  | 1 202 612 988 |  |
+| + de la santé |  |  |  |  |  |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques | Prévision LFI 2020 | 981 985 219 |  | 608 907 |  | 982 594 126 | 982 594 126 |
+| + | Consommation 2020 | 972 157 277 |  | 590 640 |  | 972 747 917 |  |
+| + de l'information |  |  |  |  |  |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2020 | 368 539 059 |  | 406 067 518 |  | 774 606 577 | 774 606 577 |
+| + | Consommation 2020 | 364 576 103 |  | 407 981 850 |  | 772 557 953 |  |
+| + l'énergie |  |  |  |  |  |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2020 | 1 069 860 966 |  | 54 632 400 |  | 1 124 493 366 | 1 124 493 366 |
+| + | Consommation 2020 | 1 058 533 655 |  | 54 650 359 |  | 1 113 184 014 |  |
+| + l'environnement |  |  |  |  |  |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et | Prévision LFI 2020 | 403 855 031 |  | 1 190 191 |  | 405 045 222 | 405 045 222 |
+| + | Consommation 2020 | 399 155 947 |  | 1 154 485 |  | 400 310 432 |  |
+| + sciences sociales |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 5 510 637 708 | 0 | 1 396 262 845 | 34 218 916 | 6 941 119 469 | 6 941 919 469 |
+| Ouvertures / annulations par FdC et AdP +862 180 (hors titre 2) |  |  |  |  |  | \+862 180 |  |
+| Ouvertures / annulations hors FdC et AdP -38 518 912 (hors titre 2) |  |  |  |  |  | -38 518 912 |  |
+| Total des CP ouverts 6 903 462 737 (hors titre 2) |  |  |  |  |  | 6 903 462 737 |  |
+| Total des CP consommés |  | 5 437 279 363 | 1 127 900 | 1 433 354 410 | 31 535 137 | 6 903 296 809 |  |
 <!-- /tableau -->
 
 <!-- p. 249 -->
@@ -9814,68 +9814,68 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p249-t263 pages=249 -->
+<!-- tableau id=p249-t263 pages=249 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 69 533 686 | 101 652 874 | 34 218 916 | 205 405 476 | 206 405 476 |
-| + | 69 611 115 | 121 779 524 | 24 477 511 |  | 215 868 150 |
-| 02 – Agence nationale de la recherche | 30 217 916 | 738 621 291 |  | 768 839 207 | 768 839 207 |
-| + | 29 191 499 | 684 531 588 |  |  | 713 723 087 |
-| 11 – Recherches interdisciplinaires et transversales | 62 657 661 |  |  | 62 657 661 | 62 657 661 |
-| + | 62 657 661 |  |  |  | 62 657 661 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 149 019 948 |  |  | 149 019 948 | 149 019 948 |
-| + | 149 019 948 |  |  |  | 149 019 948 |
-| 13 – Grandes infrastructures de recherche | 245 032 892 | 19 110 000 |  | 264 142 892 | 264 142 892 |
-| + | 240 428 408 | 12 610 000 | 2 717 705 |  | 255 756 113 |
-| 14 – Moyens généraux et d'appui à la recherche | 917 134 836 |  |  | 917 134 836 | 917 134 836 |
-| + | 885 594 918 |  | 4 100 000 |  | 889 694 918 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | 1 111 488 555 | 107 953 878 |  | 1 219 442 433 | 1 219 442 433 |
-| + | 1 111 316 482 | 101 151 464 |  |  | 1 212 467 946 |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
-| + | 981 985 219 | 590 640 |  |  | 982 575 859 |
-| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | 368 539 059 | 375 302 402 |  | 743 841 461 | 743 841 461 |
-| + | 368 538 951 | 374 681 067 |  |  | 743 220 018 |
-| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | 1 069 860 966 | 53 085 530 |  | 1 122 946 496 | 1 122 946 496 |
-| + | 1 068 880 832 | 54 161 919 |  |  | 1 123 042 751 |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
-| + | 403 855 031 | 1 154 485 |  |  | 405 009 516 |
-| Total des AE prévues en LFI 5 409 325 769 1 397 622 850 34 218 916 |  |  |  | 6 841 167 535 | 6 842 167 535 |
-| Total des AE consommées 5 371 080 064 1 350 660 687 31 295 216 |  |  |  |  | 6 753 035 967 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI 2019 | 69 533 686 | 101 652 874 | 34 218 916 | 205 405 476 | 206 405 476 |
+| + | Consommation 2019 | 69 611 115 | 121 779 524 | 24 477 511 |  | 215 868 150 |
+| 02 – Agence nationale de la recherche | Prévision LFI 2019 | 30 217 916 | 738 621 291 |  | 768 839 207 | 768 839 207 |
+| + | Consommation 2019 | 29 191 499 | 684 531 588 |  |  | 713 723 087 |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2019 | 62 657 661 |  |  | 62 657 661 | 62 657 661 |
+| + | Consommation 2019 | 62 657 661 |  |  |  | 62 657 661 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2019 | 149 019 948 |  |  | 149 019 948 | 149 019 948 |
+| + | Consommation 2019 | 149 019 948 |  |  |  | 149 019 948 |
+| 13 – Grandes infrastructures de recherche | Prévision LFI 2019 | 245 032 892 | 19 110 000 |  | 264 142 892 | 264 142 892 |
+| + | Consommation 2019 | 240 428 408 | 12 610 000 | 2 717 705 |  | 255 756 113 |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2019 | 917 134 836 |  |  | 917 134 836 | 917 134 836 |
+| + | Consommation 2019 | 885 594 918 |  | 4 100 000 |  | 889 694 918 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI 2019 | 1 111 488 555 | 107 953 878 |  | 1 219 442 433 | 1 219 442 433 |
+| + | Consommation 2019 | 1 111 316 482 | 101 151 464 |  |  | 1 212 467 946 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI 2019 | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
+| + | Consommation 2019 | 981 985 219 | 590 640 |  |  | 982 575 859 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI 2019 | 368 539 059 | 375 302 402 |  | 743 841 461 | 743 841 461 |
+| + | Consommation 2019 | 368 538 951 | 374 681 067 |  |  | 743 220 018 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI 2019 | 1 069 860 966 | 53 085 530 |  | 1 122 946 496 | 1 122 946 496 |
+| + | Consommation 2019 | 1 068 880 832 | 54 161 919 |  |  | 1 123 042 751 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI 2019 | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
+| + | Consommation 2019 | 403 855 031 | 1 154 485 |  |  | 405 009 516 |
+| Total des AE prévues en LFI 5 409 325 769 1 397 622 850 34 218 916 |  |  |  |  | 6 841 167 535 | 6 842 167 535 |
+| Total des AE consommées 5 371 080 064 1 350 660 687 31 295 216 |  |  |  |  |  | 6 753 035 967 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p249-t627 pages=249-250 -->
+<!-- tableau id=p249-t627 pages=249-250 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 71 342 216 | 101 652 874 | 34 218 916 | 207 214 006 | 208 214 006 |
-| + | 69 682 058 | 128 606 871 | 24 033 777 |  | 222 322 706 |
-| 02 – Agence nationale de la recherche | 30 217 916 | 829 289 716 |  | 859 507 632 | 859 507 632 |
-| + | 29 191 499 | 767 946 539 |  |  | 797 138 038 |
-| 11 – Recherches interdisciplinaires et transversales | 62 657 661 |  |  | 62 657 661 | 62 657 661 |
-| + | 62 657 661 |  |  |  | 62 657 661 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 149 019 948 |  |  | 149 019 948 | 149 019 948 |
-| + | 149 019 948 |  |  |  | 149 019 948 |
-| 13 – Grandes infrastructures de recherche | 245 032 892 | 19 110 000 |  | 264 142 892 | 264 142 892 |
-| + | 240 428 408 | 12 610 000 | 2 717 705 |  | 255 756 113 |
-| 14 – Moyens généraux et d'appui à la recherche | 917 134 836 |  |  | 917 134 836 | 917 134 836 |
-| + | 885 594 918 |  | 7 100 000 |  | 892 694 918 |
-| 15 – Recherches scientifiques et technologiques en sciences | 1 111 488 555 | 109 553 878 |  | 1 221 042 433 | 1 221 042 433 |
-| + de la vie et de la santé | 1 111 316 482 | 101 151 464 |  |  | 1 212 467 946 |
-| 16 – Recherches scientifiques et technologiques en sciences | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
-| + et techniques de l'information | 981 985 219 | 590 640 |  |  | 982 575 859 |
-| 17 – Recherches scientifiques et technologiques dans le | 368 539 059 | 381 136 402 |  | 749 675 461 | 749 675 461 |
-| + domaine de l'énergie | 368 539 059 | 380 689 075 |  |  | 749 228 134 |
-| 18 – Recherches scientifiques et technologiques dans le | 1 069 860 966 | 53 085 530 |  | 1 122 946 496 | 1 122 946 496 |
-| + domaine de l'environnement | 1 068 880 832 | 54 161 919 |  |  | 1 123 042 751 |
-| 19 – Recherches scientifiques et technologiques en sciences | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
-| + humaines et sciences sociales | 403 855 031 | 1 154 485 |  |  | 405 009 516 |
-| Total des CP prévus en LFI 5 411 134 299 1 495 725 275 34 218 916 |  |  |  | 6 941 078 490 | 6 942 078 490 |
-| Total des CP consommés 5 371 151 115 1 446 910 993 33 851 482 |  |  |  |  | 6 851 913 590 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI 2019 | 71 342 216 | 101 652 874 | 34 218 916 | 207 214 006 | 208 214 006 |
+| + | Consommation 2019 | 69 682 058 | 128 606 871 | 24 033 777 |  | 222 322 706 |
+| 02 – Agence nationale de la recherche | Prévision LFI 2019 | 30 217 916 | 829 289 716 |  | 859 507 632 | 859 507 632 |
+| + | Consommation 2019 | 29 191 499 | 767 946 539 |  |  | 797 138 038 |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2019 | 62 657 661 |  |  | 62 657 661 | 62 657 661 |
+| + | Consommation 2019 | 62 657 661 |  |  |  | 62 657 661 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2019 | 149 019 948 |  |  | 149 019 948 | 149 019 948 |
+| + | Consommation 2019 | 149 019 948 |  |  |  | 149 019 948 |
+| 13 – Grandes infrastructures de recherche | Prévision LFI 2019 | 245 032 892 | 19 110 000 |  | 264 142 892 | 264 142 892 |
+| + | Consommation 2019 | 240 428 408 | 12 610 000 | 2 717 705 |  | 255 756 113 |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2019 | 917 134 836 |  |  | 917 134 836 | 917 134 836 |
+| + | Consommation 2019 | 885 594 918 |  | 7 100 000 |  | 892 694 918 |
+| 15 – Recherches scientifiques et technologiques en sciences | Prévision LFI 2019 | 1 111 488 555 | 109 553 878 |  | 1 221 042 433 | 1 221 042 433 |
+| + de la vie et de la santé | Consommation 2019 | 1 111 316 482 | 101 151 464 |  |  | 1 212 467 946 |
+| 16 – Recherches scientifiques et technologiques en sciences | Prévision LFI 2019 | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
+| + et techniques de l'information | Consommation 2019 | 981 985 219 | 590 640 |  |  | 982 575 859 |
+| 17 – Recherches scientifiques et technologiques dans le | Prévision LFI 2019 | 368 539 059 | 381 136 402 |  | 749 675 461 | 749 675 461 |
+| + domaine de l'énergie | Consommation 2019 | 368 539 059 | 380 689 075 |  |  | 749 228 134 |
+| 18 – Recherches scientifiques et technologiques dans le | Prévision LFI 2019 | 1 069 860 966 | 53 085 530 |  | 1 122 946 496 | 1 122 946 496 |
+| + domaine de l'environnement | Consommation 2019 | 1 068 880 832 | 54 161 919 |  |  | 1 123 042 751 |
+| 19 – Recherches scientifiques et technologiques en sciences | Prévision LFI 2019 | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
+| + humaines et sciences sociales | Consommation 2019 | 403 855 031 | 1 154 485 |  |  | 405 009 516 |
+| Total des CP prévus en LFI 5 411 134 299 1 495 725 275 34 218 916 |  |  |  |  | 6 941 078 490 | 6 942 078 490 |
+| Total des CP consommés 5 371 151 115 1 446 910 993 33 851 482 |  |  |  |  |  | 6 851 913 590 |
 <!-- /tableau -->
 
 <!-- p. 250 -->
@@ -10047,43 +10047,43 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p254-t272 pages=254 -->
+<!-- tableau id=p254-t272 pages=254 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation |  | 262 014 125 | 262 814 125 |  | 257 976 063 | 258 776 063 |
-| + |  | 304 768 781 | 304 768 781 |  | 301 886 704 | 301 886 704 |
-| 02 – Agence nationale de la recherche |  | 766 360 378 | 766 360 378 |  | 738 045 512 | 738 045 512 |
-| + |  | 742 006 008 | 742 006 008 |  | 714 823 737 | 714 823 737 |
-| 11 – Recherches interdisciplinaires et transversales |  | 62 657 661 | 62 657 661 |  | 62 657 661 | 62 657 661 |
-| + |  | 62 096 218 | 62 096 218 |  | 62 096 218 | 62 096 218 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies |  | 149 019 948 | 149 019 948 |  | 149 019 948 | 149 019 948 |
-| + |  | 147 643 533 | 147 643 533 |  | 147 643 533 | 147 643 533 |
-| 13 – Grandes infrastructures de recherche |  | 252 544 934 | 252 544 934 |  | 252 544 934 | 252 544 934 |
-| + |  | 241 617 560 | 241 617 560 |  | 241 617 560 | 241 617 560 |
-| 14 – Moyens généraux et d'appui à la recherche |  | 977 509 454 | 977 509 454 |  | 977 509 454 | 977 509 454 |
-| + |  | 973 815 753 | 973 815 753 |  | 973 815 753 | 973 815 753 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et de |  | 1 214 776 606 | 1 214 776 606 |  | 1 216 626 606 | 1 216 626 606 |
-| + |  | 1 202 612 988 | 1 202 612 988 |  | 1 202 612 988 | 1 202 612 988 |
-| la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques |  | 982 594 126 | 982 594 126 |  | 982 594 126 | 982 594 126 |
-| + |  | 972 747 917 | 972 747 917 |  | 972 747 917 | 972 747 917 |
-| de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de |  | 762 982 577 | 762 982 577 |  | 774 606 577 | 774 606 577 |
-| + |  | 753 802 953 | 753 802 953 |  | 772 557 953 | 772 557 953 |
-| l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de |  | 1 124 493 366 | 1 124 493 366 |  | 1 124 493 366 | 1 124 493 366 |
-| + |  | 1 113 184 014 | 1 113 184 014 |  | 1 113 184 014 | 1 113 184 014 |
-| l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et |  | 405 045 222 | 405 045 222 |  | 405 045 222 | 405 045 222 |
-| + |  | 400 310 432 | 400 310 432 |  | 400 310 432 | 400 310 432 |
-| sciences sociales |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 | 6 959 998 397 | 6 959 998 397 | 0 | 6 941 119 469 | 6 941 119 469 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -44 213 900 | -44 213 900 |  | -37 656 732 | -37 656 732 |
-| Total des crédits ouverts | 0 | 6 915 784 497 | 6 915 784 497 | 0 | 6 903 462 737 | 6 903 462 737 |
-| Total des crédits consommés | 0 | 6 914 606 158 | 6 914 606 158 | 0 | 6 903 296 809 | 6 903 296 809 |
-| Crédits ouverts - crédits consommés |  | \+1 178 339 | \+1 178 339 |  | \+165 928 | \+165 928 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI |  | 262 014 125 | 262 814 125 |  | 257 976 063 | 258 776 063 |
+| + | Consommation |  | 304 768 781 | 304 768 781 |  | 301 886 704 | 301 886 704 |
+| 02 – Agence nationale de la recherche | Prévision LFI |  | 766 360 378 | 766 360 378 |  | 738 045 512 | 738 045 512 |
+| + | Consommation |  | 742 006 008 | 742 006 008 |  | 714 823 737 | 714 823 737 |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI |  | 62 657 661 | 62 657 661 |  | 62 657 661 | 62 657 661 |
+| + | Consommation |  | 62 096 218 | 62 096 218 |  | 62 096 218 | 62 096 218 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI |  | 149 019 948 | 149 019 948 |  | 149 019 948 | 149 019 948 |
+| + | Consommation |  | 147 643 533 | 147 643 533 |  | 147 643 533 | 147 643 533 |
+| 13 – Grandes infrastructures de recherche | Prévision LFI |  | 252 544 934 | 252 544 934 |  | 252 544 934 | 252 544 934 |
+| + | Consommation |  | 241 617 560 | 241 617 560 |  | 241 617 560 | 241 617 560 |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI |  | 977 509 454 | 977 509 454 |  | 977 509 454 | 977 509 454 |
+| + | Consommation |  | 973 815 753 | 973 815 753 |  | 973 815 753 | 973 815 753 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de | Prévision LFI |  | 1 214 776 606 | 1 214 776 606 |  | 1 216 626 606 | 1 216 626 606 |
+| + | Consommation |  | 1 202 612 988 | 1 202 612 988 |  | 1 202 612 988 | 1 202 612 988 |
+| + la santé |  |  |  |  |  |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques | Prévision LFI |  | 982 594 126 | 982 594 126 |  | 982 594 126 | 982 594 126 |
+| + | Consommation |  | 972 747 917 | 972 747 917 |  | 972 747 917 | 972 747 917 |
+| + de l'information |  |  |  |  |  |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI |  | 762 982 577 | 762 982 577 |  | 774 606 577 | 774 606 577 |
+| + | Consommation |  | 753 802 953 | 753 802 953 |  | 772 557 953 | 772 557 953 |
+| + l'énergie |  |  |  |  |  |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI |  | 1 124 493 366 | 1 124 493 366 |  | 1 124 493 366 | 1 124 493 366 |
+| + | Consommation |  | 1 113 184 014 | 1 113 184 014 |  | 1 113 184 014 | 1 113 184 014 |
+| + l'environnement |  |  |  |  |  |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et | Prévision LFI |  | 405 045 222 | 405 045 222 |  | 405 045 222 | 405 045 222 |
+| + | Consommation |  | 400 310 432 | 400 310 432 |  | 400 310 432 | 400 310 432 |
+| + sciences sociales |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  | 0 | 6 959 998 397 | 6 959 998 397 | 0 | 6 941 119 469 | 6 941 119 469 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -44 213 900 | -44 213 900 |  | -37 656 732 | -37 656 732 |
+| Total des crédits ouverts |  | 0 | 6 915 784 497 | 6 915 784 497 | 0 | 6 903 462 737 | 6 903 462 737 |
+| Total des crédits consommés |  | 0 | 6 914 606 158 | 6 914 606 158 | 0 | 6 903 296 809 | 6 903 296 809 |
+| Crédits ouverts - crédits consommés |  |  | \+1 178 339 | \+1 178 339 |  | \+165 928 | \+165 928 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -11758,20 +11758,20 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p290-t568 pages=290 unite="(en milliers d'euros)" -->
+<!-- tableau id=p290-t568 pages=290 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diffusion de la culture technique et | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 7 | 128 | 141 | 0 | 0 | 1 | 1 | 137 | 150 |
-| technologique |  |  |  |  |  |  |  |  |  |
-| Fonction support | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 244 | 3 528 | 301 | 0 | 0 | 158 | 147 | 3 930 | 692 |
-| Production Académique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 185 | 174 | 194 | 0 | 0 | 0 | 0 | 359 | 379 |
-| Total | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 436 | 3 829 | 637 | 0 | 0 | 159 | 148 | 4 425 | 1 222 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion de la culture technique et | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 7 | 128 | 141 | 0 | 0 | 1 | 1 | 137 | 150 |
+| + technologique |  |  |  |  |  |  |  |  |  |  |
+| Fonction support | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 244 | 3 528 | 301 | 0 | 0 | 158 | 147 | 3 930 | 692 |
+| Production Académique | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 185 | 174 | 194 | 0 | 0 | 0 | 0 | 359 | 379 |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 436 | 3 829 | 637 | 0 | 0 | 159 | 148 | 4 425 | 1 222 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11976,23 +11976,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p295-t142 pages=295 unite="(en milliers d'euros)" -->
+<!-- tableau id=p295-t142 pages=295 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAP Générique | 6 560 | 2 601 | 2 590 | 473 111 | 453 648 | 0 | 0 | 482 272 | 462 798 |
-| + | 5 202 | 951 | 1 051 | 499 731 | 484 615 | 0 | 0 | 505 884 | 490 868 |
-| AAP spécifique | 1 230 | 623 | 623 | 113 301 | 109 102 | 0 | 0 | 115 154 | 110 955 |
-| + | 1 199 | 228 | 212 | 120 095 | 97 591 | 0 | 0 | 121 523 | 99 001 |
-| Fonction support | 10 157 | 9 742 | 11 802 | 0 | 0 | 2 090 | 2 144 | 21 989 | 24 103 |
-| + | 11 098 | 7 829 | 10 669 | 0 | 0 | 2 198 | 1 268 | 21 125 | 23 035 |
-| Hors AAP | 583 | 880 | 891 | 160 000 | 156 000 | 0 | 0 | 161 462 | 157 473 |
-| + | 568 | 306 | 333 | 160 626 | 153 779 | 0 | 0 | 161 500 | 154 680 |
-| IA - DGPIE | 3 817 | 3 985 | 3 735 | 0 | 0 | 0 | 0 | 7 802 | 7 552 |
-| + | 3 722 | 5 403 | 5 208 | 0 | 0 | 0 | 0 | 9 125 | 8 930 |
-| Total | 22 346 | 17 832 | 19 641 | 746 412 | 718 750 | 2 090 | 2 144 | 788 680 | 762 881 |
-| + | 21 789 | 14 717 | 17 473 | 780 452 | 735 984 | 2 198 | 1 268 | 819 156 | 776 514 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AAP Générique | Budget initial | 6 560 | 2 601 | 2 590 | 473 111 | 453 648 | 0 | 0 | 482 272 | 462 798 |
+| + | Compte financier * | 5 202 | 951 | 1 051 | 499 731 | 484 615 | 0 | 0 | 505 884 | 490 868 |
+| AAP spécifique | Budget initial | 1 230 | 623 | 623 | 113 301 | 109 102 | 0 | 0 | 115 154 | 110 955 |
+| + | Compte financier * | 1 199 | 228 | 212 | 120 095 | 97 591 | 0 | 0 | 121 523 | 99 001 |
+| Fonction support | Budget initial | 10 157 | 9 742 | 11 802 | 0 | 0 | 2 090 | 2 144 | 21 989 | 24 103 |
+| + | Compte financier * | 11 098 | 7 829 | 10 669 | 0 | 0 | 2 198 | 1 268 | 21 125 | 23 035 |
+| Hors AAP | Budget initial | 583 | 880 | 891 | 160 000 | 156 000 | 0 | 0 | 161 462 | 157 473 |
+| + | Compte financier * | 568 | 306 | 333 | 160 626 | 153 779 | 0 | 0 | 161 500 | 154 680 |
+| IA - DGPIE | Budget initial | 3 817 | 3 985 | 3 735 | 0 | 0 | 0 | 0 | 7 802 | 7 552 |
+| + | Compte financier * | 3 722 | 5 403 | 5 208 | 0 | 0 | 0 | 0 | 9 125 | 8 930 |
+| Total | Budget initial | 22 346 | 17 832 | 19 641 | 746 412 | 718 750 | 2 090 | 2 144 | 788 680 | 762 881 |
+| + | Compte financier * | 21 789 | 14 717 | 17 473 | 780 452 | 735 984 | 2 198 | 1 268 | 819 156 | 776 514 |
 
 * Voté
 <!-- /tableau -->
@@ -12243,24 +12243,24 @@ COMPTE DE RÉSULTAT
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p301-t142 pages=301 unite="(en milliers d'euros)" -->
+<!-- tableau id=p301-t142 pages=301 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Activités de service | 5 397 | 3 317 | 0 | 0 | 8 714 |
-| + | 6 340 | 3 142 | 0 | 0 | 9 482 |
-| Mission "Après-mine" | 4 688 | 23 109 | 0 | 1 526 | 29 323 |
-| + | 4 015 | 23 812 | 0 | 136 | 27 963 |
-| Opérations non répartissables par destination | 0 | 0 | 0 | 11 472 | 11 472 |
-| + | 0 | 0 | 0 | 7 027 | 7 027 |
-| Recherche scientifique | 31 710 | 19 489 | 0 | 0 | 51 199 |
-| + | 28 963 | 14 355 | 0 | 0 | 43 318 |
-| Recherche scientifique, appui aux politiques publiques, | 29 121 | 17 897 | 0 | 0 | 47 019 |
-| + | 28 521 | 14 137 | 0 | 0 | 42 658 |
-| ENAG |  |  |  |  |  |
-| Total | 70 916 | 63 812 | 0 | 12 998 | 147 726 |
-| + | 67 839 | 55 446 | 0 | 7 163 | 130 448 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Activités de service | Budget initial | 5 397 | 3 317 | 0 | 0 | 8 714 |
+| + | Compte financier * | 6 340 | 3 142 | 0 | 0 | 9 482 |
+| Mission "Après-mine" | Budget initial | 4 688 | 23 109 | 0 | 1 526 | 29 323 |
+| + | Compte financier * | 4 015 | 23 812 | 0 | 136 | 27 963 |
+| Opérations non répartissables par destination | Budget initial | 0 | 0 | 0 | 11 472 | 11 472 |
+| + | Compte financier * | 0 | 0 | 0 | 7 027 | 7 027 |
+| Recherche scientifique | Budget initial | 31 710 | 19 489 | 0 | 0 | 51 199 |
+| + | Compte financier * | 28 963 | 14 355 | 0 | 0 | 43 318 |
+| Recherche scientifique, appui aux politiques publiques, | Budget initial | 29 121 | 17 897 | 0 | 0 | 47 019 |
+| + | Compte financier * | 28 521 | 14 137 | 0 | 0 | 42 658 |
+| + ENAG |  |  |  |  |  |  |
+| Total | Budget initial | 70 916 | 63 812 | 0 | 12 998 | 147 726 |
+| + | Compte financier * | 67 839 | 55 446 | 0 | 7 163 | 130 448 |
 
 * Soumis à certification du commissaire aux comptes
 <!-- /tableau -->
@@ -12542,41 +12542,41 @@ COMPTE DE RÉSULTAT
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p308-t370 pages=308 unite="(en milliers d'euros)" -->
+<!-- tableau id=p308-t370 pages=308 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| CEA Civil - Assainissement-démantelement | 0 | 0 | 0 | 0 | 0 |
-| + | 98 787 | 452 558 | 0 | 22 104 | 573 449 |
-| CEA Civil - Enseignement | 0 | 0 | 0 | 0 | 0 |
-| + | 26 731 | 841 | 0 | 247 | 27 819 |
-| CEA Civil - ITER | 0 | 0 | 0 | 0 | 0 |
-| + | 84 | 154 214 | 0 | 0 | 154 298 |
-| CEA Civil - NRBC | 0 | 0 | 0 | 0 | 0 |
-| + | 4 620 | 3 680 | 0 | 632 | 8 933 |
-| CEA Civil - Nucléaire civil au profit des programmes de | 0 | 0 | 0 | 0 | 0 |
-| + | 27 950 | -25 542 | 0 | 3 891 | 6 298 |
-| défense |  |  |  |  |  |
-| CEA Civil - Patrimoine | 0 | 0 | 0 | 0 | 0 |
-| + | 25 742 | 84 661 | 0 | 27 898 | 138 302 |
-| CEA Civil - Socle de recherche fondamentale hors TGIR et | 0 | 0 | 0 | 0 | 0 |
-| + | 126 729 | 19 649 | 0 | 21 314 | 167 693 |
-| TGCC |  |  |  |  |  |
-| CEA Civil - Soutien | 0 | 0 | 0 | 0 | 0 |
-| + | 313 302 | 23 415 | 0 | 7 654 | 344 371 |
-| CEA Civil - Technologies pour la médecine du futur | 0 | 0 | 0 | 0 | 0 |
-| + | 61 960 | 32 253 | 0 | 2 749 | 96 963 |
-| CEA Civil - TGIR et TGCC | 0 | 0 | 0 | 0 | 0 |
-| + | 15 960 | 86 897 | 0 | 3 953 | 106 810 |
-| CEA Civil - Transition énergétique | 0 | 0 | 0 | 0 | 0 |
-| + | 207 653 | 127 122 | 0 | 242 757 | 577 532 |
-| CEA Civil - Transition numérique | 0 | 0 | 0 | 0 | 0 |
-| + | 197 757 | 147 498 | 0 | 49 552 | 394 807 |
-| CEA Défense | 0 | 0 | 0 | 0 | 0 |
-| + | 402 389 | 1 247 577 | 0 | 497 193 | 2 147 159 |
-| Total | 0 | 0 | 0 | 0 | 0 |
-| + | 1 509 664 | 2 354 825 | 0 | 879 944 | 4 744 433 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| CEA Civil - Assainissement-démantelement | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 98 787 | 452 558 | 0 | 22 104 | 573 449 |
+| CEA Civil - Enseignement | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 26 731 | 841 | 0 | 247 | 27 819 |
+| CEA Civil - ITER | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 84 | 154 214 | 0 | 0 | 154 298 |
+| CEA Civil - NRBC | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 4 620 | 3 680 | 0 | 632 | 8 933 |
+| CEA Civil - Nucléaire civil au profit des programmes de | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 27 950 | -25 542 | 0 | 3 891 | 6 298 |
+| + défense |  |  |  |  |  |  |
+| CEA Civil - Patrimoine | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 25 742 | 84 661 | 0 | 27 898 | 138 302 |
+| CEA Civil - Socle de recherche fondamentale hors TGIR et | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 126 729 | 19 649 | 0 | 21 314 | 167 693 |
+| + TGCC |  |  |  |  |  |  |
+| CEA Civil - Soutien | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 313 302 | 23 415 | 0 | 7 654 | 344 371 |
+| CEA Civil - Technologies pour la médecine du futur | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 61 960 | 32 253 | 0 | 2 749 | 96 963 |
+| CEA Civil - TGIR et TGCC | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 15 960 | 86 897 | 0 | 3 953 | 106 810 |
+| CEA Civil - Transition énergétique | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 207 653 | 127 122 | 0 | 242 757 | 577 532 |
+| CEA Civil - Transition numérique | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 197 757 | 147 498 | 0 | 49 552 | 394 807 |
+| CEA Défense | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 402 389 | 1 247 577 | 0 | 497 193 | 2 147 159 |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 1 509 664 | 2 354 825 | 0 | 879 944 | 4 744 433 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -13290,33 +13290,33 @@ COMPTE DE RÉSULTAT
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p325-t370 pages=325 unite="(en milliers d'euros)" -->
+<!-- tableau id=p325-t370 pages=325 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Administration & Direction générale | 4 372 | 1 472 | 0 | 5 456 | 11 300 |
-| + | 3 823 | 1 705 | 0 | 1 322 | 6 850 |
-| Animation du campus | 0 | 219 | 0 | 0 | 219 |
-| + | 0 | 49 | 0 | 0 | 49 |
-| CERFE | 166 | 1 528 | 0 | 363 | 2 057 |
-| + | 183 | 1 491 | 0 | 200 | 1 874 |
-| Genopole communication | 0 | 301 | 0 | 0 | 301 |
-| + | 0 | 158 | 0 | 0 | 158 |
-| Genopole entreprises | 0 | 821 | 0 | 0 | 821 |
-| + | 0 | 731 | 0 | 0 | 731 |
-| Genopole Europe et international | 0 | 97 | 0 | 0 | 97 |
-| + | 0 | 22 | 0 | 0 | 22 |
-| Genopole Recherche | 0 | 1 787 | 0 | 194 | 1 981 |
-| + | 0 | 1 427 | 0 | 135 | 1 562 |
-| Grandes plates-formes | 0 | 40 | 0 | 1 594 | 1 634 |
-| + | 0 | 86 | 0 | 1 121 | 1 207 |
-| Plate-forme d'extraction et de conservation d'ADN | 0 | 60 | 0 | 0 | 60 |
-| + | 0 | 141 | 0 | 0 | 141 |
-| Services mutualisés | 35 | 231 | 0 | 0 | 266 |
-| + | 39 | 264 | 0 | 0 | 303 |
-| Total | 4 573 | 6 556 | 0 | 7 607 | 18 736 |
-| + | 4 045 | 6 074 | 0 | 2 778 | 12 897 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Administration & Direction générale | Budget initial | 4 372 | 1 472 | 0 | 5 456 | 11 300 |
+| + | Compte financier * | 3 823 | 1 705 | 0 | 1 322 | 6 850 |
+| Animation du campus | Budget initial | 0 | 219 | 0 | 0 | 219 |
+| + | Compte financier * | 0 | 49 | 0 | 0 | 49 |
+| CERFE | Budget initial | 166 | 1 528 | 0 | 363 | 2 057 |
+| + | Compte financier * | 183 | 1 491 | 0 | 200 | 1 874 |
+| Genopole communication | Budget initial | 0 | 301 | 0 | 0 | 301 |
+| + | Compte financier * | 0 | 158 | 0 | 0 | 158 |
+| Genopole entreprises | Budget initial | 0 | 821 | 0 | 0 | 821 |
+| + | Compte financier * | 0 | 731 | 0 | 0 | 731 |
+| Genopole Europe et international | Budget initial | 0 | 97 | 0 | 0 | 97 |
+| + | Compte financier * | 0 | 22 | 0 | 0 | 22 |
+| Genopole Recherche | Budget initial | 0 | 1 787 | 0 | 194 | 1 981 |
+| + | Compte financier * | 0 | 1 427 | 0 | 135 | 1 562 |
+| Grandes plates-formes | Budget initial | 0 | 40 | 0 | 1 594 | 1 634 |
+| + | Compte financier * | 0 | 86 | 0 | 1 121 | 1 207 |
+| Plate-forme d'extraction et de conservation d'ADN | Budget initial | 0 | 60 | 0 | 0 | 60 |
+| + | Compte financier * | 0 | 141 | 0 | 0 | 141 |
+| Services mutualisés | Budget initial | 35 | 231 | 0 | 0 | 266 |
+| + | Compte financier * | 39 | 264 | 0 | 0 | 303 |
+| Total | Budget initial | 4 573 | 6 556 | 0 | 7 607 | 18 736 |
+| + | Compte financier * | 4 045 | 6 074 | 0 | 2 778 | 12 897 |
 
 * Soumis à certification du commissaire aux comptes
 <!-- /tableau -->
@@ -13520,21 +13520,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p330-t568 pages=330 unite="(en milliers d'euros)" -->
+<!-- tableau id=p330-t568 pages=330 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres | 580 | 0 | 0 | 0 | 0 | 200 | 2 300 | 780 | 2 880 |
-| + | 165 | 191 | 17 | 0 | 0 | 257 | 1 271 | 613 | 1 453 |
-| Flotte | 6 965 | 64 726 | 57 285 | 0 | 0 | 15 102 | 8 941 | 86 792 | 73 191 |
-| + | 5 791 | 57 247 | 55 072 | 0 | 0 | 7 028 | 5 708 | 70 066 | 66 571 |
-| Sciences | 80 602 | 25 119 | 23 393 | 0 | 0 | 7 697 | 9 906 | 113 418 | 113 901 |
-| + | 78 019 | 23 429 | 21 645 | 0 | 0 | 7 859 | 9 210 | 109 307 | 108 874 |
-| Support | 23 259 | 21 890 | 20 515 | 0 | 0 | 17 081 | 9 850 | 62 230 | 53 624 |
-| + | 21 930 | 20 326 | 18 692 | 0 | 0 | 21 559 | 10 727 | 63 815 | 51 349 |
-| Total | 111 406 | 111 735 | 101 193 | 0 | 0 | 40 080 | 30 997 | 263 220 | 243 595 |
-| + | 105 905 | 101 193 | 95 426 | 0 | 0 | 36 703 | 26 916 | 243 801 | 228 247 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres | Budget initial | 580 | 0 | 0 | 0 | 0 | 200 | 2 300 | 780 | 2 880 |
+| + | Compte financier * | 165 | 191 | 17 | 0 | 0 | 257 | 1 271 | 613 | 1 453 |
+| Flotte | Budget initial | 6 965 | 64 726 | 57 285 | 0 | 0 | 15 102 | 8 941 | 86 792 | 73 191 |
+| + | Compte financier * | 5 791 | 57 247 | 55 072 | 0 | 0 | 7 028 | 5 708 | 70 066 | 66 571 |
+| Sciences | Budget initial | 80 602 | 25 119 | 23 393 | 0 | 0 | 7 697 | 9 906 | 113 418 | 113 901 |
+| + | Compte financier * | 78 019 | 23 429 | 21 645 | 0 | 0 | 7 859 | 9 210 | 109 307 | 108 874 |
+| Support | Budget initial | 23 259 | 21 890 | 20 515 | 0 | 0 | 17 081 | 9 850 | 62 230 | 53 624 |
+| + | Compte financier * | 21 930 | 20 326 | 18 692 | 0 | 0 | 21 559 | 10 727 | 63 815 | 51 349 |
+| Total | Budget initial | 111 406 | 111 735 | 101 193 | 0 | 0 | 40 080 | 30 997 | 263 220 | 243 595 |
+| + | Compte financier * | 105 905 | 101 193 | 95 426 | 0 | 0 | 36 703 | 26 916 | 243 801 | 228 247 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -13736,19 +13736,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p335-t142 pages=335 unite="(en milliers d'euros)" -->
+<!-- tableau id=p335-t142 pages=335 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cycle national | 445 | 655 | 655 | 0 | 0 | 0 | 0 | 1 100 | 1 100 |
-| + | 428 | 485 | 485 | 0 | 0 | 0 | 0 | 912 | 912 |
-| Fonctionnement général | 468 | 279 | 279 | 0 | 0 | 10 | 10 | 757 | 757 |
-| + | 418 | 303 | 303 | 0 | 0 | 4 | 4 | 725 | 725 |
-| Recettes fléchées | 68 | 41 | 41 | 0 | 0 | 0 | 0 | 109 | 109 |
-| + | 68 | 12 | 12 | 0 | 0 | 0 | 0 | 80 | 80 |
-| Total | 980 | 975 | 975 | 0 | 0 | 10 | 10 | 1 965 | 1 965 |
-| + | 913 | 800 | 800 | 0 | 0 | 4 | 4 | 1 717 | 1 717 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Cycle national | Budget initial | 445 | 655 | 655 | 0 | 0 | 0 | 0 | 1 100 | 1 100 |
+| + | Compte financier * | 428 | 485 | 485 | 0 | 0 | 0 | 0 | 912 | 912 |
+| Fonctionnement général | Budget initial | 468 | 279 | 279 | 0 | 0 | 10 | 10 | 757 | 757 |
+| + | Compte financier * | 418 | 303 | 303 | 0 | 0 | 4 | 4 | 725 | 725 |
+| Recettes fléchées | Budget initial | 68 | 41 | 41 | 0 | 0 | 0 | 0 | 109 | 109 |
+| + | Compte financier * | 68 | 12 | 12 | 0 | 0 | 0 | 0 | 80 | 80 |
+| Total | Budget initial | 980 | 975 | 975 | 0 | 0 | 10 | 10 | 1 965 | 1 965 |
+| + | Compte financier * | 913 | 800 | 800 | 0 | 0 | 4 | 4 | 1 717 | 1 717 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -15001,21 +15001,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p362-t568 pages=362 unite="(en milliers d'euros)" -->
+<!-- tableau id=p362-t568 pages=362 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moyens généraux et appui à la recherche | 862 | 1 204 | 1 220 | 0 | 0 | 103 | 103 | 2 169 | 2 185 |
-| + | 775 | 1 056 | 1 014 | 0 | 0 | 114 | 86 | 1 946 | 1 876 |
-| Station polaire | 1 460 | 2 811 | 4 711 | 0 | 0 | 1 510 | 1 650 | 5 781 | 7 821 |
-| + "Concordia" | 1 599 | 2 774 | 4 846 | 0 | 0 | 1 939 | 2 129 | 6 313 | 8 575 |
-| Support logistique et technique | 1 373 | 3 903 | 3 970 | 0 | 0 | 775 | 945 | 6 051 | 6 288 |
-| + | 1 546 | 4 210 | 4 513 | 0 | 0 | 1 908 | 1 703 | 7 664 | 7 762 |
-| Support scientifique | 670 | 980 | 980 | 0 | 0 | 293 | 293 | 1 943 | 1 943 |
-| + | 653 | 708 | 711 | 0 | 0 | 269 | 255 | 1 629 | 1 619 |
-| Total | 4 365 | 8 898 | 10 881 | 0 | 0 | 2 681 | 2 991 | 15 944 | 18 237 |
-| + | 4 573 | 8 748 | 11 085 | 0 | 0 | 4 230 | 4 173 | 17 551 | 19 832 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyens généraux et appui à la recherche | Budget initial | 862 | 1 204 | 1 220 | 0 | 0 | 103 | 103 | 2 169 | 2 185 |
+| + | Compte financier * | 775 | 1 056 | 1 014 | 0 | 0 | 114 | 86 | 1 946 | 1 876 |
+| Station polaire | Budget initial | 1 460 | 2 811 | 4 711 | 0 | 0 | 1 510 | 1 650 | 5 781 | 7 821 |
+| + "Concordia" | Compte financier * | 1 599 | 2 774 | 4 846 | 0 | 0 | 1 939 | 2 129 | 6 313 | 8 575 |
+| Support logistique et technique | Budget initial | 1 373 | 3 903 | 3 970 | 0 | 0 | 775 | 945 | 6 051 | 6 288 |
+| + | Compte financier * | 1 546 | 4 210 | 4 513 | 0 | 0 | 1 908 | 1 703 | 7 664 | 7 762 |
+| Support scientifique | Budget initial | 670 | 980 | 980 | 0 | 0 | 293 | 293 | 1 943 | 1 943 |
+| + | Compte financier * | 653 | 708 | 711 | 0 | 0 | 269 | 255 | 1 629 | 1 619 |
+| Total | Budget initial | 4 365 | 8 898 | 10 881 | 0 | 0 | 2 681 | 2 991 | 15 944 | 18 237 |
+| + | Compte financier * | 4 573 | 8 748 | 11 085 | 0 | 0 | 4 230 | 4 173 | 17 551 | 19 832 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -15703,30 +15703,30 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p382-t262 pages=382 -->
+<!-- tableau id=p382-t262 pages=382 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science | 71 908 684 | 190 266 257 | 262 174 941 | 262 174 941 |
-| + | 53 724 527 | 190 266 257 | 243 990 784 |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 166 828 148 | 191 441 257 | 358 269 405 | 358 269 405 |
-| + | 124 640 904 | 191 441 257 | 316 082 161 |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | 30 657 120 | 149 500 898 | 180 158 018 | 180 158 018 |
-| + | 22 904 595 | 149 500 898 | 172 405 493 |  |
-| 04 – Maîtrise de l'accès à l'espace | 140 662 172 | 643 289 129 | 783 951 301 | 783 951 301 |
-| + | 105 091 740 | 643 289 129 | 748 380 869 |  |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 120 224 092 | 182 131 167 | 302 355 259 | 302 355 259 |
-| + | 89 822 011 | 182 131 167 | 271 953 178 |  |
-| 06 – Moyens généraux et d'appui à la recherche | 44 274 523 | 44 380 269 | 88 654 792 | 88 654 792 |
-| + | 33 078 450 | 44 380 269 | 77 458 719 |  |
-| 07 – Développement des satellites de météorologie |  | 46 062 000 | 46 062 000 | 46 062 000 |
-| + |  | 44 219 520 | 44 219 520 |  |
-| Total des AE prévues en LFI | 574 554 739 | 1 447 070 977 | 2 021 625 716 | 2 021 625 716 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -147 134 992 (hors titre 2) |  |  | -147 134 992 |  |
-| Total des AE ouvertes 1 874 490 724 (hors titre 2) |  |  | 1 874 490 724 |  |
-| Total des AE consommées | 429 262 227 | 1 445 228 497 | 1 874 490 724 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2020 | 71 908 684 | 190 266 257 | 262 174 941 | 262 174 941 |
+| + | Consommation 2020 | 53 724 527 | 190 266 257 | 243 990 784 |  |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2020 | 166 828 148 | 191 441 257 | 358 269 405 | 358 269 405 |
+| + | Consommation 2020 | 124 640 904 | 191 441 257 | 316 082 161 |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2020 | 30 657 120 | 149 500 898 | 180 158 018 | 180 158 018 |
+| + | Consommation 2020 | 22 904 595 | 149 500 898 | 172 405 493 |  |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2020 | 140 662 172 | 643 289 129 | 783 951 301 | 783 951 301 |
+| + | Consommation 2020 | 105 091 740 | 643 289 129 | 748 380 869 |  |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2020 | 120 224 092 | 182 131 167 | 302 355 259 | 302 355 259 |
+| + | Consommation 2020 | 89 822 011 | 182 131 167 | 271 953 178 |  |
+| 06 – Moyens généraux et d'appui à la recherche | Prévision LFI 2020 | 44 274 523 | 44 380 269 | 88 654 792 | 88 654 792 |
+| + | Consommation 2020 | 33 078 450 | 44 380 269 | 77 458 719 |  |
+| 07 – Développement des satellites de météorologie | Prévision LFI 2020 |  | 46 062 000 | 46 062 000 | 46 062 000 |
+| + | Consommation 2020 |  | 44 219 520 | 44 219 520 |  |
+| Total des AE prévues en LFI |  | 574 554 739 | 1 447 070 977 | 2 021 625 716 | 2 021 625 716 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -147 134 992 (hors titre 2) |  |  |  | -147 134 992 |  |
+| Total des AE ouvertes 1 874 490 724 (hors titre 2) |  |  |  | 1 874 490 724 |  |
+| Total des AE consommées |  | 429 262 227 | 1 445 228 497 | 1 874 490 724 |  |
 <!-- /tableau -->
 
 <!-- p. 383 -->
@@ -15734,57 +15734,57 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p383-t164 pages=383 -->
+<!-- tableau id=p383-t164 pages=383 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science | 71 908 684 | 190 266 257 | 262 174 941 | 262 174 941 |
-| + | 53 724 527 | 190 266 257 | 243 990 784 |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 166 828 148 | 191 441 257 | 358 269 405 | 358 269 405 |
-| + | 124 640 904 | 191 441 257 | 316 082 161 |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | 30 657 120 | 149 500 898 | 180 158 018 | 180 158 018 |
-| + | 22 904 595 | 149 500 898 | 172 405 493 |  |
-| 04 – Maîtrise de l'accès à l'espace | 140 662 172 | 643 289 129 | 783 951 301 | 783 951 301 |
-| + | 105 091 740 | 643 289 129 | 748 380 869 |  |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 120 224 092 | 182 131 167 | 302 355 259 | 302 355 259 |
-| + | 89 822 011 | 182 131 167 | 271 953 178 |  |
-| 06 – Moyens généraux et d'appui à la recherche | 44 274 523 | 44 380 269 | 88 654 792 | 88 654 792 |
-| + | 33 078 450 | 44 380 269 | 77 458 719 |  |
-| 07 – Développement des satellites de météorologie |  | 46 062 000 | 46 062 000 | 46 062 000 |
-| + |  | 44 219 520 | 44 219 520 |  |
-| Total des CP prévus en LFI 574 554 739 1 447 070 977 |  |  | 2 021 625 716 | 2 021 625 716 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -147 134 992 (hors titre 2) |  | -147 134 992 |  |
-| Total des CP ouverts | 1 874 490 724 (hors titre 2) |  | 1 874 490 724 |  |
-| Total des CP consommés 429 262 227 1 445 228 497 |  |  | 1 874 490 724 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2020 | 71 908 684 | 190 266 257 | 262 174 941 | 262 174 941 |
+| + | Consommation 2020 | 53 724 527 | 190 266 257 | 243 990 784 |  |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2020 | 166 828 148 | 191 441 257 | 358 269 405 | 358 269 405 |
+| + | Consommation 2020 | 124 640 904 | 191 441 257 | 316 082 161 |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2020 | 30 657 120 | 149 500 898 | 180 158 018 | 180 158 018 |
+| + | Consommation 2020 | 22 904 595 | 149 500 898 | 172 405 493 |  |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2020 | 140 662 172 | 643 289 129 | 783 951 301 | 783 951 301 |
+| + | Consommation 2020 | 105 091 740 | 643 289 129 | 748 380 869 |  |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2020 | 120 224 092 | 182 131 167 | 302 355 259 | 302 355 259 |
+| + | Consommation 2020 | 89 822 011 | 182 131 167 | 271 953 178 |  |
+| 06 – Moyens généraux et d'appui à la recherche | Prévision LFI 2020 | 44 274 523 | 44 380 269 | 88 654 792 | 88 654 792 |
+| + | Consommation 2020 | 33 078 450 | 44 380 269 | 77 458 719 |  |
+| 07 – Développement des satellites de météorologie | Prévision LFI 2020 |  | 46 062 000 | 46 062 000 | 46 062 000 |
+| + | Consommation 2020 |  | 44 219 520 | 44 219 520 |  |
+| Total des CP prévus en LFI 574 554 739 1 447 070 977 |  |  |  | 2 021 625 716 | 2 021 625 716 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -147 134 992 (hors titre 2) |  | -147 134 992 |  |
+| Total des CP ouverts |  | 1 874 490 724 (hors titre 2) |  | 1 874 490 724 |  |
+| Total des CP consommés 429 262 227 1 445 228 497 |  |  |  | 1 874 490 724 |  |
 <!-- /tableau -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p383-t551 pages=383 -->
+<!-- tableau id=p383-t551 pages=383 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science | 71 876 044 | 158 625 000 | 230 501 044 | 230 501 044 |
-| + | 66 876 044 | 158 625 000 |  | 225 501 044 |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 166 752 423 | 159 800 000 | 326 552 423 | 326 552 423 |
-| + | 155 152 423 | 159 800 000 |  | 314 952 423 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | 29 325 426 | 126 900 000 | 156 225 426 | 156 225 426 |
-| + | 27 285 426 | 126 900 000 |  | 154 185 426 |
-| 04 – Maîtrise de l'accès à l'espace | 134 551 954 | 539 325 000 | 673 876 954 | 673 876 954 |
-| + | 125 191 954 | 539 325 000 |  | 664 516 954 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 115 001 670 | 152 750 000 | 267 751 670 | 267 751 670 |
-| + | 107 001 670 | 200 750 000 |  | 307 751 670 |
-| 06 – Moyens généraux et d'appui à la recherche | 49 047 222 | 37 600 000 | 86 647 222 | 86 647 222 |
-| + | 30 649 368 | 37 600 000 |  | 68 249 368 |
-| 07 – Développement des satellites de météorologie |  | 78 458 050 | 78 458 050 | 78 458 050 |
-| + |  | 75 704 933 |  | 75 704 933 |
-| Total des AE prévues en LFI 566 554 739 1 253 458 050 |  |  | 1 820 012 789 | 1 820 012 789 |
-| Total des AE consommées 512 156 885 1 298 704 933 |  |  |  | 1 810 861 818 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2019 | 71 876 044 | 158 625 000 | 230 501 044 | 230 501 044 |
+| + | Consommation 2019 | 66 876 044 | 158 625 000 |  | 225 501 044 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2019 | 166 752 423 | 159 800 000 | 326 552 423 | 326 552 423 |
+| + | Consommation 2019 | 155 152 423 | 159 800 000 |  | 314 952 423 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2019 | 29 325 426 | 126 900 000 | 156 225 426 | 156 225 426 |
+| + | Consommation 2019 | 27 285 426 | 126 900 000 |  | 154 185 426 |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2019 | 134 551 954 | 539 325 000 | 673 876 954 | 673 876 954 |
+| + | Consommation 2019 | 125 191 954 | 539 325 000 |  | 664 516 954 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2019 | 115 001 670 | 152 750 000 | 267 751 670 | 267 751 670 |
+| + | Consommation 2019 | 107 001 670 | 200 750 000 |  | 307 751 670 |
+| 06 – Moyens généraux et d'appui à la recherche | Prévision LFI 2019 | 49 047 222 | 37 600 000 | 86 647 222 | 86 647 222 |
+| + | Consommation 2019 | 30 649 368 | 37 600 000 |  | 68 249 368 |
+| 07 – Développement des satellites de météorologie | Prévision LFI 2019 |  | 78 458 050 | 78 458 050 | 78 458 050 |
+| + | Consommation 2019 |  | 75 704 933 |  | 75 704 933 |
+| Total des AE prévues en LFI 566 554 739 1 253 458 050 |  |  |  | 1 820 012 789 | 1 820 012 789 |
+| Total des AE consommées 512 156 885 1 298 704 933 |  |  |  |  | 1 810 861 818 |
 <!-- /tableau -->
 
 <!-- p. 384 -->
@@ -15792,27 +15792,27 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p384-t164 pages=384 -->
+<!-- tableau id=p384-t164 pages=384 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science | 71 876 044 | 158 625 000 | 230 501 044 | 230 501 044 |
-| + | 66 876 044 | 158 625 000 |  | 225 501 044 |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 166 752 423 | 159 800 000 | 326 552 423 | 326 552 423 |
-| + | 155 152 423 | 159 800 000 |  | 314 952 423 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | 29 325 426 | 126 900 000 | 156 225 426 | 156 225 426 |
-| + | 27 285 426 | 126 900 000 |  | 154 185 426 |
-| 04 – Maîtrise de l'accès à l'espace | 134 551 954 | 539 325 000 | 673 876 954 | 673 876 954 |
-| + | 125 191 954 | 539 325 000 |  | 664 516 954 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 115 001 670 | 152 750 000 | 267 751 670 | 267 751 670 |
-| + | 107 001 670 | 200 750 000 |  | 307 751 670 |
-| 06 – Moyens généraux et d'appui à la recherche | 49 047 222 | 37 600 000 | 86 647 222 | 86 647 222 |
-| + | 30 649 368 | 37 600 000 |  | 68 249 368 |
-| 07 – Développement des satellites de météorologie |  | 78 458 050 | 78 458 050 | 78 458 050 |
-| + |  | 75 704 933 |  | 75 704 933 |
-| Total des CP prévus en LFI 566 554 739 1 253 458 050 |  |  | 1 820 012 789 | 1 820 012 789 |
-| Total des CP consommés 512 156 885 1 298 704 933 |  |  |  | 1 810 861 818 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2019 | 71 876 044 | 158 625 000 | 230 501 044 | 230 501 044 |
+| + | Consommation 2019 | 66 876 044 | 158 625 000 |  | 225 501 044 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2019 | 166 752 423 | 159 800 000 | 326 552 423 | 326 552 423 |
+| + | Consommation 2019 | 155 152 423 | 159 800 000 |  | 314 952 423 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2019 | 29 325 426 | 126 900 000 | 156 225 426 | 156 225 426 |
+| + | Consommation 2019 | 27 285 426 | 126 900 000 |  | 154 185 426 |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2019 | 134 551 954 | 539 325 000 | 673 876 954 | 673 876 954 |
+| + | Consommation 2019 | 125 191 954 | 539 325 000 |  | 664 516 954 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2019 | 115 001 670 | 152 750 000 | 267 751 670 | 267 751 670 |
+| + | Consommation 2019 | 107 001 670 | 200 750 000 |  | 307 751 670 |
+| 06 – Moyens généraux et d'appui à la recherche | Prévision LFI 2019 | 49 047 222 | 37 600 000 | 86 647 222 | 86 647 222 |
+| + | Consommation 2019 | 30 649 368 | 37 600 000 |  | 68 249 368 |
+| 07 – Développement des satellites de météorologie | Prévision LFI 2019 |  | 78 458 050 | 78 458 050 | 78 458 050 |
+| + | Consommation 2019 |  | 75 704 933 |  | 75 704 933 |
+| Total des CP prévus en LFI 566 554 739 1 253 458 050 |  |  |  | 1 820 012 789 | 1 820 012 789 |
+| Total des CP consommés 512 156 885 1 298 704 933 |  |  |  |  | 1 810 861 818 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15868,32 +15868,32 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p386-t272 pages=386 -->
+<!-- tableau id=p386-t272 pages=386 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science |  | 262 174 941 | 262 174 941 |  | 262 174 941 | 262 174 941 |
-| + |  | 243 990 784 | 243 990 784 |  | 243 990 784 | 243 990 784 |
-| 02 – Développement de la technologie spatiale au service de l'observation de la |  | 358 269 405 | 358 269 405 |  | 358 269 405 | 358 269 405 |
-| + |  | 316 082 161 | 316 082 161 |  | 316 082 161 | 316 082 161 |
-| terre |  |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en |  | 180 158 018 | 180 158 018 |  | 180 158 018 | 180 158 018 |
-| + |  | 172 405 493 | 172 405 493 |  | 172 405 493 | 172 405 493 |
-| sciences de l'information et de la communication |  |  |  |  |  |  |
-| 04 – Maîtrise de l'accès à l'espace |  | 783 951 301 | 783 951 301 |  | 783 951 301 | 783 951 301 |
-| + |  | 748 380 869 | 748 380 869 |  | 748 380 869 | 748 380 869 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique |  | 302 355 259 | 302 355 259 |  | 302 355 259 | 302 355 259 |
-| + |  | 271 953 178 | 271 953 178 |  | 271 953 178 | 271 953 178 |
-| 06 – Moyens généraux et d'appui à la recherche |  | 88 654 792 | 88 654 792 |  | 88 654 792 | 88 654 792 |
-| + |  | 77 458 719 | 77 458 719 |  | 77 458 719 | 77 458 719 |
-| 07 – Développement des satellites de météorologie |  | 46 062 000 | 46 062 000 |  | 46 062 000 | 46 062 000 |
-| + |  | 44 219 520 | 44 219 520 |  | 44 219 520 | 44 219 520 |
-| Total des crédits prévus en LFI * | 0 | 2 021 625 716 | 2 021 625 716 | 0 | 2 021 625 716 | 2 021 625 716 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -147 134 992 | -147 134 992 |  | -147 134 992 | -147 134 992 |
-| Total des crédits ouverts | 0 | 1 874 490 724 | 1 874 490 724 | 0 | 1 874 490 724 | 1 874 490 724 |
-| Total des crédits consommés | 0 | 1 874 490 724 | 1 874 490 724 | 0 | 1 874 490 724 | 1 874 490 724 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | Prévision LFI |  | 262 174 941 | 262 174 941 |  | 262 174 941 | 262 174 941 |
+| + | Consommation |  | 243 990 784 | 243 990 784 |  | 243 990 784 | 243 990 784 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la | Prévision LFI |  | 358 269 405 | 358 269 405 |  | 358 269 405 | 358 269 405 |
+| + | Consommation |  | 316 082 161 | 316 082 161 |  | 316 082 161 | 316 082 161 |
+| + terre |  |  |  |  |  |  |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI |  | 180 158 018 | 180 158 018 |  | 180 158 018 | 180 158 018 |
+| + | Consommation |  | 172 405 493 | 172 405 493 |  | 172 405 493 | 172 405 493 |
+| + sciences de l'information et de la communication |  |  |  |  |  |  |  |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI |  | 783 951 301 | 783 951 301 |  | 783 951 301 | 783 951 301 |
+| + | Consommation |  | 748 380 869 | 748 380 869 |  | 748 380 869 | 748 380 869 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI |  | 302 355 259 | 302 355 259 |  | 302 355 259 | 302 355 259 |
+| + | Consommation |  | 271 953 178 | 271 953 178 |  | 271 953 178 | 271 953 178 |
+| 06 – Moyens généraux et d'appui à la recherche | Prévision LFI |  | 88 654 792 | 88 654 792 |  | 88 654 792 | 88 654 792 |
+| + | Consommation |  | 77 458 719 | 77 458 719 |  | 77 458 719 | 77 458 719 |
+| 07 – Développement des satellites de météorologie | Prévision LFI |  | 46 062 000 | 46 062 000 |  | 46 062 000 | 46 062 000 |
+| + | Consommation |  | 44 219 520 | 44 219 520 |  | 44 219 520 | 44 219 520 |
+| Total des crédits prévus en LFI * |  | 0 | 2 021 625 716 | 2 021 625 716 | 0 | 2 021 625 716 | 2 021 625 716 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -147 134 992 | -147 134 992 |  | -147 134 992 | -147 134 992 |
+| Total des crédits ouverts |  | 0 | 1 874 490 724 | 1 874 490 724 | 0 | 1 874 490 724 | 1 874 490 724 |
+| Total des crédits consommés |  | 0 | 1 874 490 724 | 1 874 490 724 | 0 | 1 874 490 724 | 1 874 490 724 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -16470,17 +16470,17 @@ Suite au dégel de la réserve de précaution dans le cadre de la loi n° 2020-1
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p399-t379 pages=399 -->
+<!-- tableau id=p399-t379 pages=399 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CNES - Centre national d'études spatiales | 0 | 2 301 | 240 | 0 | 0 | 0 |
-| + | 2 417 | 2 417 | 230 | 0 | 0 | 0 |
-| + | 0 | 2 301 | 221 | 0 | 0 | 0 |
-| Total | 0 | 2 301 | 240 | 0 | 0 | 0 |
-| + | 2 417 | 2 417 | 230 | 0 | 0 | 0 |
-| + | 0 | 2 301 | 221 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNES - Centre national d'études spatiales | Réalisation 2019 | 0 | 2 301 | 240 | 0 | 0 | 0 |
+| + | Prévision 2020 | 2 417 | 2 417 | 230 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 2 301 | 221 | 0 | 0 | 0 |
+| Total | Réalisation 2019 | 0 | 2 301 | 240 | 0 | 0 | 0 |
+| + | Prévision 2020 | 2 417 | 2 417 | 230 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 2 301 | 221 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -16707,32 +16707,32 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p405-t568 pages=405-406 unite="(en milliers d'euros)" -->
+<!-- tableau id=p405-t568 pages=405-406 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ariane | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 42 490 | 246 620 | 306 930 | 0 | 0 | 13 430 | 13 270 | 302 540 | 362 690 |
-| Défense | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 18 800 | 176 450 | 151 100 | 0 | 0 | 310 | 290 | 195 560 | 170 190 |
-| Innovation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 81 080 | 120 110 | 100 640 | 0 | 0 | 2 540 | 1 120 | 203 730 | 182 840 |
-| Observation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 25 320 | 150 790 | 135 790 | 0 | 0 | 1 000 | 870 | 177 110 | 161 980 |
-| Projets et investissements | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 17 060 | 35 500 | 26 430 | 0 | 0 | 19 170 | 19 960 | 71 730 | 63 450 |
-| mutualisés |  |  |  |  |  |  |  |  |  |
-| Sciences | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 13 310 | 45 410 | 48 320 | 0 | 0 | 2 300 | 760 | 61 020 | 62 390 |
-| Support indirect aux missions | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 38 790 | 151 280 | 123 410 | 0 | 0 | 390 | 0 | 190 460 | 162 200 |
-| Taxes et divers | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 24 560 | 24 460 | 0 | 0 | 2 320 | 2 280 | 26 880 | 26 740 |
-| Télécommunications | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 7 280 | 49 030 | 27 410 | 0 | 0 | 420 | 490 | 56 730 | 35 180 |
-| Total | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 244 130 | 999 750 | 944 490 | 0 | 0 | 41 880 | 39 040 | 1 285 760 | 1 227 660 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ariane | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 42 490 | 246 620 | 306 930 | 0 | 0 | 13 430 | 13 270 | 302 540 | 362 690 |
+| Défense | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 18 800 | 176 450 | 151 100 | 0 | 0 | 310 | 290 | 195 560 | 170 190 |
+| Innovation | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 81 080 | 120 110 | 100 640 | 0 | 0 | 2 540 | 1 120 | 203 730 | 182 840 |
+| Observation | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 25 320 | 150 790 | 135 790 | 0 | 0 | 1 000 | 870 | 177 110 | 161 980 |
+| Projets et investissements | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 17 060 | 35 500 | 26 430 | 0 | 0 | 19 170 | 19 960 | 71 730 | 63 450 |
+| + mutualisés |  |  |  |  |  |  |  |  |  |  |
+| Sciences | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 13 310 | 45 410 | 48 320 | 0 | 0 | 2 300 | 760 | 61 020 | 62 390 |
+| Support indirect aux missions | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 38 790 | 151 280 | 123 410 | 0 | 0 | 390 | 0 | 190 460 | 162 200 |
+| Taxes et divers | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 24 560 | 24 460 | 0 | 0 | 2 320 | 2 280 | 26 880 | 26 740 |
+| Télécommunications | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 7 280 | 49 030 | 27 410 | 0 | 0 | 420 | 490 | 56 730 | 35 180 |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 244 130 | 999 750 | 944 490 | 0 | 0 | 41 880 | 39 040 | 1 285 760 | 1 227 660 |
 
 * Voté
 <!-- /tableau -->
@@ -17346,73 +17346,73 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p424-t262 pages=424-425 -->
+<!-- tableau id=p424-t262 pages=424-425 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques | 176 285 201 |  |  | 176 285 201 | 176 285 201 |
-| + | 172 811 982 |  |  | 172 811 982 |  |
-| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
-| + | 6 267 515 |  |  | 6 267 515 |  |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | 169 912 091 |  |  | 169 912 091 | 169 912 091 |
-| + (IRSN) | 166 544 467 |  |  | 166 544 467 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 87 204 815 |  | 16 223 403 | 103 428 218 | 103 428 218 |
-| + | 86 126 560 |  | 15 574 467 | 101 701 027 |  |
-| › 12.01 – Université Gustave Eiffel | 87 204 815 |  |  | 87 204 815 | 87 204 815 |
-| + | 86 126 560 |  |  | 86 126 560 |  |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) |  |  | 16 223 403 | 16 223 403 | 16 223 403 |
-| + |  |  | 15 574 467 | 15 574 467 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
-| + | 1 527 087 | -497 240 |  | 1 029 847 |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
-| + | 1 527 087 |  |  | 1 527 087 |  |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  |  |  | 0 | 0 |
-| + |  | -9 066 |  | -9 066 |  |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  | 0 | 0 |
-| + |  | -4 496 |  | -4 496 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  |  |  | 0 | 0 |
-| + |  | -2 589 |  | -2 589 |  |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  |  | 0 | 0 |
-| + |  | 3 774 |  | 3 774 |  |
-| › 13.08 – Risque, santé, environnement |  |  |  | 0 | 0 |
-| + |  | -285 795 |  | -285 795 |  |
-| › 13.09 – Biodiversité |  |  |  | 0 | 0 |
-| + |  | -176 548 |  | -176 548 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  |  |  | 0 | 0 |
-| + |  | -22 521 |  | -22 521 |  |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 120 000 000 | 15 000 000 | 135 000 000 | 135 000 000 |
-| + |  | 277 953 310 | 22 034 000 | 299 987 310 |  |
-| › 14.01 – Recherches en amont |  | 120 000 000 |  | 120 000 000 | 120 000 000 |
-| + |  | 277 825 310 |  | 277 825 310 |  |
-| › 14.02 – Subventions à des organismes de recherche |  |  |  | 0 | 0 |
-| + |  | 128 000 |  | 128 000 |  |
-| › 14.03 – Equipementier |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
-| + |  |  |  | 0 |  |
-| › 14.04 – Avions |  |  |  | 0 | 0 |
-| + |  |  | 22 034 000 | 22 034 000 |  |
-| › 14.05 – Moteurs |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| › 14.06 – Hélicoptères |  |  |  | 0 0 | 0 |
-| › 15 – Charges nucléaires de long terme des installations du | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
-| + CEA | 740 000 000 |  |  | 740 000 000 |  |
-| › 16 – Recherche dans le domaine de l'énergie nucléaire | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
-| + | 444 197 363 |  |  | 444 197 363 |  |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
-| + | 444 197 363 |  |  | 444 197 363 |  |
-| › 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 173 130 867 |  |  | 173 130 867 | 173 130 867 |
-| + | 171 541 040 |  |  | 171 541 040 |  |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | 50 385 635 |  |  | 50 385 635 | 50 385 635 |
-| + (CEA) | 51 000 000 |  |  | 51 000 000 |  |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | 122 745 232 |  |  | 122 745 232 | 122 745 232 |
-| + (IFPEN) | 120 541 040 |  |  | 120 541 040 |  |
-| Total des AE prévues en LFI | 1 635 097 323 | 120 000 000 | 31 223 403 | 1 786 320 726 | 1 786 320 726 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +145 646 114 (hors titre 2) |  |  |  | \+145 646 114 |  |
-| Total des AE ouvertes 1 931 966 840 (hors titre 2) |  |  |  | 1 931 966 840 |  |
-| Total des AE consommées | 1 616 204 032 | 277 456 070 | 37 608 467 | 1 931 268 569 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques | Prévision LFI 2020 | 176 285 201 |  |  | 176 285 201 | 176 285 201 |
+| + | Consommation 2020 | 172 811 982 |  |  | 172 811 982 |  |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2020 | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
+| + | Consommation 2020 | 6 267 515 |  |  | 6 267 515 |  |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire | Prévision LFI 2020 | 169 912 091 |  |  | 169 912 091 | 169 912 091 |
+| + (IRSN) | Consommation 2020 | 166 544 467 |  |  | 166 544 467 |  |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2020 | 87 204 815 |  | 16 223 403 | 103 428 218 | 103 428 218 |
+| + | Consommation 2020 | 86 126 560 |  | 15 574 467 | 101 701 027 |  |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI 2020 | 87 204 815 |  |  | 87 204 815 | 87 204 815 |
+| + | Consommation 2020 | 86 126 560 |  |  | 86 126 560 |  |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2020 |  |  | 16 223 403 | 16 223 403 | 16 223 403 |
+| + | Consommation 2020 |  |  | 15 574 467 | 15 574 467 |  |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2020 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2020 | 1 527 087 | -497 240 |  | 1 029 847 |  |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2020 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2020 | 1 527 087 |  |  | 1 527 087 |  |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -9 066 |  | -9 066 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -4 496 |  | -4 496 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -2 589 |  | -2 589 |  |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 3 774 |  | 3 774 |  |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -285 795 |  | -285 795 |  |
+| › 13.09 – Biodiversité | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -176 548 |  | -176 548 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -22 521 |  | -22 521 |  |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2020 |  | 120 000 000 | 15 000 000 | 135 000 000 | 135 000 000 |
+| + | Consommation 2020 |  | 277 953 310 | 22 034 000 | 299 987 310 |  |
+| › 14.01 – Recherches en amont | Prévision LFI 2020 |  | 120 000 000 |  | 120 000 000 | 120 000 000 |
+| + | Consommation 2020 |  | 277 825 310 |  | 277 825 310 |  |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 128 000 |  | 128 000 |  |
+| › 14.03 – Equipementier | Prévision LFI 2020 |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2020 |  |  |  | 0 |  |
+| › 14.04 – Avions | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 22 034 000 | 22 034 000 |  |
+| › 14.05 – Moteurs | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
+| › 14.06 – Hélicoptères |  |  |  |  | 0 0 | 0 |
+| › 15 – Charges nucléaires de long terme des installations du | Prévision LFI 2020 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| + CEA | Consommation 2020 | 740 000 000 |  |  | 740 000 000 |  |
+| › 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2020 | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
+| + | Consommation 2020 | 444 197 363 |  |  | 444 197 363 |  |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2020 | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
+| + | Consommation 2020 | 444 197 363 |  |  | 444 197 363 |  |
+| › 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2020 | 173 130 867 |  |  | 173 130 867 | 173 130 867 |
+| + | Consommation 2020 | 171 541 040 |  |  | 171 541 040 |  |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie | Prévision LFI 2020 | 50 385 635 |  |  | 50 385 635 | 50 385 635 |
+| + (CEA) | Consommation 2020 | 51 000 000 |  |  | 51 000 000 |  |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie | Prévision LFI 2020 | 122 745 232 |  |  | 122 745 232 | 122 745 232 |
+| + (IFPEN) | Consommation 2020 | 120 541 040 |  |  | 120 541 040 |  |
+| Total des AE prévues en LFI |  | 1 635 097 323 | 120 000 000 | 31 223 403 | 1 786 320 726 | 1 786 320 726 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +145 646 114 (hors titre 2) |  |  |  |  | \+145 646 114 |  |
+| Total des AE ouvertes 1 931 966 840 (hors titre 2) |  |  |  |  | 1 931 966 840 |  |
+| Total des AE consommées |  | 1 616 204 032 | 277 456 070 | 37 608 467 | 1 931 268 569 |  |
 <!-- /tableau -->
 
 <!-- p. 425 -->
@@ -17420,74 +17420,74 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p425-t430 pages=425-426 -->
+<!-- tableau id=p425-t430 pages=425-426 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques | 176 285 201 |  |  | 176 285 201 | 176 285 201 |
-| + | 172 811 982 |  |  | 172 811 982 |  |
-| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
-| + | 6 267 515 |  |  | 6 267 515 |  |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | 169 912 091 |  |  | 169 912 091 | 169 912 091 |
-| + (IRSN) | 166 544 467 |  |  | 166 544 467 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 87 204 815 |  | 16 223 403 | 103 428 218 | 103 428 218 |
-| + | 86 126 560 |  | 15 574 467 | 101 701 027 |  |
-| › 12.01 – Université Gustave Eiffel | 87 204 815 |  |  | 87 204 815 | 87 204 815 |
-| + | 86 126 560 |  |  | 86 126 560 |  |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) |  |  | 16 223 403 | 16 223 403 | 16 223 403 |
-| + |  |  | 15 574 467 | 15 574 467 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 | 300 000 |  | 1 851 198 | 1 851 198 |
-| + | 1 527 087 | 211 006 |  | 1 738 093 |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
-| + | 1 527 087 |  |  | 1 527 087 |  |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | 48 287 |  | 48 287 | 48 287 |
-| + |  | 13 146 |  | 13 146 |  |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 13 855 |  | 13 855 | 13 855 |
-| + |  | 15 504 |  | 15 504 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | 56 007 |  | 56 007 | 56 007 |
-| + |  | 45 369 |  | 45 369 |  |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  | 37 634 |  | 37 634 | 37 634 |
-| + |  | 51 475 |  | 51 475 |  |
-| › 13.08 – Risque, santé, environnement |  | 88 537 |  | 88 537 | 88 537 |
-| + |  | 63 026 |  | 63 026 |  |
-| › 13.09 – Biodiversité |  | 34 942 |  | 34 942 | 34 942 |
-| + |  | 14 952 |  | 14 952 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | 20 738 |  | 20 738 | 20 738 |
-| + |  | 7 535 |  | 7 535 |  |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 98 512 209 | 11 597 110 | 110 109 319 | 110 109 319 |
-| + |  | 179 244 280 | 15 724 853 | 194 969 133 |  |
-| › 14.01 – Recherches en amont |  | 98 512 209 |  | 98 512 209 | 98 512 209 |
-| + |  | 179 116 280 |  | 179 116 280 |  |
-| › 14.02 – Subventions à des organismes de recherche |  |  |  | 0 | 0 |
-| + |  | 128 000 |  | 128 000 |  |
-| › 14.03 – Equipementier |  |  | 11 597 110 | 11 597 110 | 11 597 110 |
-| + |  |  | 9 114 653 | 9 114 653 |  |
-| › 14.04 – Avions |  |  |  | 0 | 0 |
-| + |  |  | 6 610 200 | 6 610 200 |  |
-| › 14.05 – Moteurs |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| › 14.06 – Hélicoptères |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| 15 – Charges nucléaires de long terme des installations du | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
-| + CEA | 740 000 000 |  |  | 740 000 000 |  |
-| 16 – Recherche dans le domaine de l'énergie nucléaire | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
-| + | 444 197 363 |  |  | 444 197 363 |  |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
-| + | 444 197 363 |  |  | 444 197 363 |  |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 173 130 867 |  |  | 173 130 867 | 173 130 867 |
-| + | 171 541 040 |  |  | 171 541 040 |  |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | 50 385 635 |  |  | 50 385 635 | 50 385 635 |
-| + (CEA) | 51 000 000 |  |  | 51 000 000 |  |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | 122 745 232 |  |  | 122 745 232 | 122 745 232 |
-| + (IFPEN) | 120 541 040 |  |  | 120 541 040 |  |
-| Total des CP prévus en LFI | 1 635 097 323 | 98 812 209 | 27 820 513 | 1 761 730 045 | 1 761 730 045 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +66 407 957 (hors titre 2) |  |  |  | \+66 407 957 |  |
-| Total des CP ouverts 1 828 138 002 (hors titre 2) |  |  |  | 1 828 138 002 |  |
-| Total des CP consommés | 1 616 204 032 | 179 455 286 | 31 299 320 | 1 826 958 638 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques | Prévision LFI 2020 | 176 285 201 |  |  | 176 285 201 | 176 285 201 |
+| + | Consommation 2020 | 172 811 982 |  |  | 172 811 982 |  |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2020 | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
+| + | Consommation 2020 | 6 267 515 |  |  | 6 267 515 |  |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire | Prévision LFI 2020 | 169 912 091 |  |  | 169 912 091 | 169 912 091 |
+| + (IRSN) | Consommation 2020 | 166 544 467 |  |  | 166 544 467 |  |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2020 | 87 204 815 |  | 16 223 403 | 103 428 218 | 103 428 218 |
+| + | Consommation 2020 | 86 126 560 |  | 15 574 467 | 101 701 027 |  |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI 2020 | 87 204 815 |  |  | 87 204 815 | 87 204 815 |
+| + | Consommation 2020 | 86 126 560 |  |  | 86 126 560 |  |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2020 |  |  | 16 223 403 | 16 223 403 | 16 223 403 |
+| + | Consommation 2020 |  |  | 15 574 467 | 15 574 467 |  |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2020 | 1 551 198 | 300 000 |  | 1 851 198 | 1 851 198 |
+| + | Consommation 2020 | 1 527 087 | 211 006 |  | 1 738 093 |  |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2020 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2020 | 1 527 087 |  |  | 1 527 087 |  |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2020 |  | 48 287 |  | 48 287 | 48 287 |
+| + | Consommation 2020 |  | 13 146 |  | 13 146 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2020 |  | 13 855 |  | 13 855 | 13 855 |
+| + | Consommation 2020 |  | 15 504 |  | 15 504 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2020 |  | 56 007 |  | 56 007 | 56 007 |
+| + | Consommation 2020 |  | 45 369 |  | 45 369 |  |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2020 |  | 37 634 |  | 37 634 | 37 634 |
+| + | Consommation 2020 |  | 51 475 |  | 51 475 |  |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2020 |  | 88 537 |  | 88 537 | 88 537 |
+| + | Consommation 2020 |  | 63 026 |  | 63 026 |  |
+| › 13.09 – Biodiversité | Prévision LFI 2020 |  | 34 942 |  | 34 942 | 34 942 |
+| + | Consommation 2020 |  | 14 952 |  | 14 952 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2020 |  | 20 738 |  | 20 738 | 20 738 |
+| + | Consommation 2020 |  | 7 535 |  | 7 535 |  |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2020 |  | 98 512 209 | 11 597 110 | 110 109 319 | 110 109 319 |
+| + | Consommation 2020 |  | 179 244 280 | 15 724 853 | 194 969 133 |  |
+| › 14.01 – Recherches en amont | Prévision LFI 2020 |  | 98 512 209 |  | 98 512 209 | 98 512 209 |
+| + | Consommation 2020 |  | 179 116 280 |  | 179 116 280 |  |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 128 000 |  | 128 000 |  |
+| › 14.03 – Equipementier | Prévision LFI 2020 |  |  | 11 597 110 | 11 597 110 | 11 597 110 |
+| + | Consommation 2020 |  |  | 9 114 653 | 9 114 653 |  |
+| › 14.04 – Avions | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 6 610 200 | 6 610 200 |  |
+| › 14.05 – Moteurs | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
+| › 14.06 – Hélicoptères | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
+| 15 – Charges nucléaires de long terme des installations du | Prévision LFI 2020 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| + CEA | Consommation 2020 | 740 000 000 |  |  | 740 000 000 |  |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2020 | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
+| + | Consommation 2020 | 444 197 363 |  |  | 444 197 363 |  |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2020 | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
+| + | Consommation 2020 | 444 197 363 |  |  | 444 197 363 |  |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2020 | 173 130 867 |  |  | 173 130 867 | 173 130 867 |
+| + | Consommation 2020 | 171 541 040 |  |  | 171 541 040 |  |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie | Prévision LFI 2020 | 50 385 635 |  |  | 50 385 635 | 50 385 635 |
+| + (CEA) | Consommation 2020 | 51 000 000 |  |  | 51 000 000 |  |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie | Prévision LFI 2020 | 122 745 232 |  |  | 122 745 232 | 122 745 232 |
+| + (IFPEN) | Consommation 2020 | 120 541 040 |  |  | 120 541 040 |  |
+| Total des CP prévus en LFI |  | 1 635 097 323 | 98 812 209 | 27 820 513 | 1 761 730 045 | 1 761 730 045 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +66 407 957 (hors titre 2) |  |  |  |  | \+66 407 957 |  |
+| Total des CP ouverts 1 828 138 002 (hors titre 2) |  |  |  |  | 1 828 138 002 |  |
+| Total des CP consommés |  | 1 616 204 032 | 179 455 286 | 31 299 320 | 1 826 958 638 |  |
 <!-- /tableau -->
 
 <!-- p. 426 -->
@@ -17500,52 +17500,52 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p427-t263 pages=427-428 -->
+<!-- tableau id=p427-t263 pages=427-428 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques 177 148 134 174 396 683 |  |  |  | 177 148 134 | 177 148 134 174 396 683 |
-| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 287 679 |  |  |  | 6 373 110 | 6 373 110 6 287 679 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 775 024 (IRSN) 168 109 004 |  |  |  | 170 775 024 | 170 775 024 168 109 004 |
-| 12 – Recherche dans le domaine des transports, de la 87 424 350 14 416 435 construction et de l'aménagement 85 531 624 13 983 944 |  |  |  | 101 840 785 | 101 840 785 99 515 568 |
-| › 12.01 – Université Gustave Eiffel 87 424 350 85 531 624 |  |  |  | 87 424 350 | 87 424 350 85 531 624 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 14 416 435 13 983 944 |  |  |  | 14 416 435 | 14 416 435 13 983 944 |
-| 13 – Recherche partenariale dans le développement et 1 551 198 l'aménagement durable 215 240 -541 292 |  |  |  | 1 551 198 | 1 551 198 -326 052 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de 1 551 198 l'alimentation, de l'environnement et du travail (ANSES) 1 531 661 |  |  |  | 1 551 198 | 1 551 198 1 531 661 |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| › 13.04 – Recherche en matière de transport (PREDIT) -1 253 521 -334 810 |  |  |  | 0 | 0 -1 588 331 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) -39 923 |  |  |  | 0 | 0 -39 923 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) -5 994 -49 339 |  |  |  | 0 | 0 -55 333 |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| › 13.08 – Risque, santé, environnement -21 801 -20 450 |  |  |  | 0 | 0 -42 251 |
-| › 13.09 – Biodiversité -46 207 |  |  |  | 0 | 0 -46 207 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable -35 105 -50 562 |  |  |  | 0 | 0 -85 667 |
-| 14 – Recherche et développement dans le domaine de 120 000 000 15 000 000 l'aéronautique civile 119 325 427 14 975 442 |  |  |  | 135 000 000 | 135 000 000 134 300 869 |
-| › 14.01 – Recherches en amont 120 000 000 119 197 427 |  |  |  | 120 000 000 | 120 000 000 119 197 427 |
-| › 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  | 0 | 0 128 000 |
-| › 14.03 – Equipementier 15 000 000 14 975 442 |  |  |  | 15 000 000 | 15 000 000 14 975 442 |
-| › 14.04 – Avions |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| › 14.05 – Moteurs |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| › 14.06 – Hélicoptères |  |  |  | 0 | 0 0 |
-| 15 – Charges nucléaires de long terme des installations du | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
-| › CEA | 740 000 000 |  |  |  | 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
-| + | 422 709 517 |  |  |  | 422 709 517 |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
-| + | 422 709 517 |  |  |  | 422 709 517 |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 176 289 936 |  |  | 176 289 936 | 176 289 936 |
-| + | 175 514 718 |  |  |  | 175 514 718 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
-| + (CEA) | 51 000 000 |  |  |  | 51 000 000 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | 125 289 936 |  |  | 125 289 936 | 125 289 936 |
-| + (IFPEN) | 124 514 718 |  |  |  | 124 514 718 |
-| Total des AE prévues en LFI 1 613 347 323 120 000 000 29 416 435 |  |  |  | 1 762 763 758 | 1 762 763 758 |
-| Total des AE consommées 1 598 367 782 118 784 135 28 959 386 |  |  |  |  | 1 746 111 303 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques 177 148 134 174 396 683 |  |  |  |  | 177 148 134 | 177 148 134 174 396 683 |
+| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 287 679 |  |  |  |  | 6 373 110 | 6 373 110 6 287 679 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 775 024 (IRSN) 168 109 004 |  |  |  |  | 170 775 024 | 170 775 024 168 109 004 |
+| 12 – Recherche dans le domaine des transports, de la 87 424 350 14 416 435 construction et de l'aménagement 85 531 624 13 983 944 |  |  |  |  | 101 840 785 | 101 840 785 99 515 568 |
+| › 12.01 – Université Gustave Eiffel 87 424 350 85 531 624 |  |  |  |  | 87 424 350 | 87 424 350 85 531 624 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 14 416 435 13 983 944 |  |  |  |  | 14 416 435 | 14 416 435 13 983 944 |
+| 13 – Recherche partenariale dans le développement et 1 551 198 l'aménagement durable 215 240 -541 292 |  |  |  |  | 1 551 198 | 1 551 198 -326 052 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de 1 551 198 l'alimentation, de l'environnement et du travail (ANSES) 1 531 661 |  |  |  |  | 1 551 198 | 1 551 198 1 531 661 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 13.04 – Recherche en matière de transport (PREDIT) -1 253 521 -334 810 |  |  |  |  | 0 | 0 -1 588 331 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) -39 923 |  |  |  |  | 0 | 0 -39 923 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) -5 994 -49 339 |  |  |  |  | 0 | 0 -55 333 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 13.08 – Risque, santé, environnement -21 801 -20 450 |  |  |  |  | 0 | 0 -42 251 |
+| › 13.09 – Biodiversité -46 207 |  |  |  |  | 0 | 0 -46 207 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable -35 105 -50 562 |  |  |  |  | 0 | 0 -85 667 |
+| 14 – Recherche et développement dans le domaine de 120 000 000 15 000 000 l'aéronautique civile 119 325 427 14 975 442 |  |  |  |  | 135 000 000 | 135 000 000 134 300 869 |
+| › 14.01 – Recherches en amont 120 000 000 119 197 427 |  |  |  |  | 120 000 000 | 120 000 000 119 197 427 |
+| › 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  |  | 0 | 0 128 000 |
+| › 14.03 – Equipementier 15 000 000 14 975 442 |  |  |  |  | 15 000 000 | 15 000 000 14 975 442 |
+| › 14.04 – Avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 14.05 – Moteurs | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 14.06 – Hélicoptères |  |  |  |  | 0 | 0 0 |
+| 15 – Charges nucléaires de long terme des installations du |  | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| › CEA |  | 740 000 000 |  |  |  | 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
+| + | Consommation 2019 | 422 709 517 |  |  |  | 422 709 517 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
+| + | Consommation 2019 | 422 709 517 |  |  |  | 422 709 517 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2019 | 176 289 936 |  |  | 176 289 936 | 176 289 936 |
+| + | Consommation 2019 | 175 514 718 |  |  |  | 175 514 718 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie | Prévision LFI 2019 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
+| + (CEA) | Consommation 2019 | 51 000 000 |  |  |  | 51 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie | Prévision LFI 2019 | 125 289 936 |  |  | 125 289 936 | 125 289 936 |
+| + (IFPEN) | Consommation 2019 | 124 514 718 |  |  |  | 124 514 718 |
+| Total des AE prévues en LFI 1 613 347 323 120 000 000 29 416 435 |  |  |  |  | 1 762 763 758 | 1 762 763 758 |
+| Total des AE consommées 1 598 367 782 118 784 135 28 959 386 |  |  |  |  |  | 1 746 111 303 |
 <!-- /tableau -->
 
 <!-- p. 428 -->
@@ -17553,46 +17553,46 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p428-t389 pages=428-429 -->
+<!-- tableau id=p428-t389 pages=428-429 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques 177 148 134 174 396 683 |  |  |  | 177 148 134 | 177 148 134 174 396 683 |
-| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 287 679 |  |  |  | 6 373 110 | 6 373 110 6 287 679 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 775 024 (IRSN) 168 109 004 |  |  |  | 170 775 024 | 170 775 024 168 109 004 |
-| 12 – Recherche dans le domaine des transports, de la 87 424 350 14 416 435 construction et de l'aménagement 85 531 624 13 983 944 |  |  |  | 101 840 785 | 101 840 785 99 515 568 |
-| › 12.01 – Université Gustave Eiffel 87 424 350 85 531 624 |  |  |  | 87 424 350 | 87 424 350 85 531 624 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 14 416 435 13 983 944 |  |  |  | 14 416 435 | 14 416 435 13 983 944 |
-| 13 – Recherche partenariale dans le développement et 1 551 198 2 000 000 l'aménagement durable 1 589 810 1 121 750 |  |  |  | 3 551 198 | 3 551 198 2 711 560 |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de 1 551 198 l'alimentation, de l'environnement et du travail (ANSES) 1 531 661 |  |  |  | 1 551 198 | 1 551 198 1 531 661 |
-| 13.02 – Agence de l'environnement et de la maîtrise de |  |  |  | 0 | 0 |
-| + l'énergie (ADEME) |  |  |  |  | 0 |
-| 13.04 – Recherche en matière de transport (PREDIT) 321 912 323 821 |  |  |  | 321 912 | 321 912 323 821 |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) 92 033 64 993 |  |  |  | 92 033 | 92 033 64 993 |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) 373 378 46 506 |  |  |  | 373 378 | 373 378 46 506 |
-| 13.07 – Changement global (GMES, adaptation au 251 224 changement climatique) 60 017 |  |  |  | 251 224 | 251 224 60 017 |
-| 13.08 – Risque, santé, environnement 590 248 58 149 536 190 |  |  |  | 590 248 | 590 248 594 339 |
-| 13.09 – Biodiversité 232 949 90 222 |  |  |  | 232 949 | 232 949 90 222 |
-| 13.10 – Innovation et prospective dans le domaine du 138 256 développement et de l'aménagement durable |  |  |  | 138 256 | 138 256 0 |
-| 14 – Recherche et développement dans le domaine de 74 035 059 18 628 625 l'aéronautique civile 83 056 734 9 606 352 |  |  |  | 92 663 684 | 92 663 684 92 663 086 |
-| 14.01 – Recherches en amont 74 035 059 82 928 734 |  |  |  | 74 035 059 | 74 035 059 82 928 734 |
-| 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  | 0 | 0 128 000 |
-| 14.03 – Equipementier 18 628 625 9 606 352 |  |  |  | 18 628 625 | 18 628 625 9 606 352 |
-| 14.04 – Avions |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 14.05 – Moteurs |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 14.06 – Hélicoptères |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 15 – Charges nucléaires de long terme des installations du 740 000 000 CEA 740 000 000 |  |  |  | 740 000 000 | 740 000 000 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire 430 933 705 422 709 517 |  |  |  | 430 933 705 | 430 933 705 422 709 517 |
-| 16.01 – Soutien aux activités nucléaires du CEA 430 933 705 422 709 517 |  |  |  | 430 933 705 | 430 933 705 422 709 517 |
-| 17 – Recherche dans le domaine des nouvelles technologies 176 289 936 de l'énergie 175 514 718 |  |  |  | 176 289 936 | 176 289 936 175 514 718 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie 51 000 000 (CEA) 51 000 000 |  |  |  | 51 000 000 | 51 000 000 51 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie 125 289 936 (IFPEN) 124 514 718 |  |  |  | 125 289 936 | 125 289 936 124 514 718 |
-| Total des CP prévus en LFI 1 613 347 323 76 035 059 33 045 060 |  |  |  | 1 722 427 442 | 1 722 427 442 |
-| Total des CP consommés 1 599 742 352 84 178 484 23 590 296 |  |  |  |  | 1 707 511 131 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques 177 148 134 174 396 683 |  |  |  |  | 177 148 134 | 177 148 134 174 396 683 |
+| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 287 679 |  |  |  |  | 6 373 110 | 6 373 110 6 287 679 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 775 024 (IRSN) 168 109 004 |  |  |  |  | 170 775 024 | 170 775 024 168 109 004 |
+| 12 – Recherche dans le domaine des transports, de la 87 424 350 14 416 435 construction et de l'aménagement 85 531 624 13 983 944 |  |  |  |  | 101 840 785 | 101 840 785 99 515 568 |
+| › 12.01 – Université Gustave Eiffel 87 424 350 85 531 624 |  |  |  |  | 87 424 350 | 87 424 350 85 531 624 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 14 416 435 13 983 944 |  |  |  |  | 14 416 435 | 14 416 435 13 983 944 |
+| 13 – Recherche partenariale dans le développement et 1 551 198 2 000 000 l'aménagement durable 1 589 810 1 121 750 |  |  |  |  | 3 551 198 | 3 551 198 2 711 560 |
+| 13.01 – Agence nationale chargée de la sécurité sanitaire de 1 551 198 l'alimentation, de l'environnement et du travail (ANSES) 1 531 661 |  |  |  |  | 1 551 198 | 1 551 198 1 531 661 |
+| 13.02 – Agence de l'environnement et de la maîtrise de | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + l'énergie (ADEME) | Consommation 2019 |  |  |  |  | 0 |
+| 13.04 – Recherche en matière de transport (PREDIT) 321 912 323 821 |  |  |  |  | 321 912 | 321 912 323 821 |
+| 13.05 – Construction (PREBAT, C2D2, RGCU) 92 033 64 993 |  |  |  |  | 92 033 | 92 033 64 993 |
+| 13.06 – Urbanisme et territoire (PUCA, MUTS) 373 378 46 506 |  |  |  |  | 373 378 | 373 378 46 506 |
+| 13.07 – Changement global (GMES, adaptation au 251 224 changement climatique) 60 017 |  |  |  |  | 251 224 | 251 224 60 017 |
+| 13.08 – Risque, santé, environnement 590 248 58 149 536 190 |  |  |  |  | 590 248 | 590 248 594 339 |
+| 13.09 – Biodiversité 232 949 90 222 |  |  |  |  | 232 949 | 232 949 90 222 |
+| 13.10 – Innovation et prospective dans le domaine du 138 256 développement et de l'aménagement durable |  |  |  |  | 138 256 | 138 256 0 |
+| 14 – Recherche et développement dans le domaine de 74 035 059 18 628 625 l'aéronautique civile 83 056 734 9 606 352 |  |  |  |  | 92 663 684 | 92 663 684 92 663 086 |
+| 14.01 – Recherches en amont 74 035 059 82 928 734 |  |  |  |  | 74 035 059 | 74 035 059 82 928 734 |
+| 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  |  | 0 | 0 128 000 |
+| 14.03 – Equipementier 18 628 625 9 606 352 |  |  |  |  | 18 628 625 | 18 628 625 9 606 352 |
+| 14.04 – Avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| 14.05 – Moteurs | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| 14.06 – Hélicoptères | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| 15 – Charges nucléaires de long terme des installations du 740 000 000 CEA 740 000 000 |  |  |  |  | 740 000 000 | 740 000 000 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire 430 933 705 422 709 517 |  |  |  |  | 430 933 705 | 430 933 705 422 709 517 |
+| 16.01 – Soutien aux activités nucléaires du CEA 430 933 705 422 709 517 |  |  |  |  | 430 933 705 | 430 933 705 422 709 517 |
+| 17 – Recherche dans le domaine des nouvelles technologies 176 289 936 de l'énergie 175 514 718 |  |  |  |  | 176 289 936 | 176 289 936 175 514 718 |
+| 17.01 – Soutien aux nouvelles technologies de l'énergie 51 000 000 (CEA) 51 000 000 |  |  |  |  | 51 000 000 | 51 000 000 51 000 000 |
+| 17.02 – Soutien aux nouvelles technologies de l'énergie 125 289 936 (IFPEN) 124 514 718 |  |  |  |  | 125 289 936 | 125 289 936 124 514 718 |
+| Total des CP prévus en LFI 1 613 347 323 76 035 059 33 045 060 |  |  |  |  | 1 722 427 442 | 1 722 427 442 |
+| Total des CP consommés 1 599 742 352 84 178 484 23 590 296 |  |  |  |  |  | 1 707 511 131 |
 <!-- /tableau -->
 
 <!-- p. 429 -->
@@ -17679,77 +17679,77 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p431-t272 pages=431-432 -->
+<!-- tableau id=p431-t272 pages=431-432 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques |  | 176 285 201 | 176 285 201 |  | 176 285 201 | 176 285 201 |
-| + |  | 172 811 982 | 172 811 982 |  | 172 811 982 | 172 811 982 |
-| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) |  | 6 373 110 | 6 373 110 |  | 6 373 110 | 6 373 110 |
-| + |  | 6 267 515 | 6 267 515 |  | 6 267 515 | 6 267 515 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) |  | 169 912 091 | 169 912 091 |  | 169 912 091 | 169 912 091 |
-| + |  | 166 544 467 | 166 544 467 |  | 166 544 467 | 166 544 467 |
-| 12 – Recherche dans le domaine des transports, de la construction et de |  | 103 428 218 | 103 428 218 |  | 103 428 218 | 103 428 218 |
-| + |  | 101 701 027 | 101 701 027 |  | 101 701 027 | 101 701 027 |
-| l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Université Gustave Eiffel |  | 87 204 815 | 87 204 815 |  | 87 204 815 | 87 204 815 |
-| + |  | 86 126 560 | 86 126 560 |  | 86 126 560 | 86 126 560 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) |  | 16 223 403 | 16 223 403 |  | 16 223 403 | 16 223 403 |
-| + |  | 15 574 467 | 15 574 467 |  | 15 574 467 | 15 574 467 |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable |  | 1 551 198 | 1 551 198 |  | 1 851 198 | 1 851 198 |
-| + |  | 1 029 847 | 1 029 847 |  | 1 738 093 | 1 738 093 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
-| + |  | 1 527 087 | 1 527 087 |  | 1 527 087 | 1 527 087 |
-| › l'environnement et du travail (ANSES) |  |  |  |  |  |  |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| › 13.04 – Recherche en matière de transport |  |  | 0 |  | 48 287 | 48 287 |
-| + (PREDIT) |  | -9 066 | -9 066 |  | 13 146 | 13 146 |
-| › 13.05 – Construction (PREBAT, C2D2, |  |  | 0 |  | 13 855 | 13 855 |
-| + RGCU) |  | -4 496 | -4 496 |  | 15 504 | 15 504 |
-| › 13.06 – Urbanisme et territoire (PUCA, |  |  | 0 |  | 56 007 | 56 007 |
-| + MUTS) |  | -2 589 | -2 589 |  | 45 369 | 45 369 |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | 0 |  | 37 634 | 37 634 |
-| + |  | 3 774 | 3 774 |  | 51 475 | 51 475 |
-| › 13.08 – Risque, santé, environnement |  |  | 0 |  | 88 537 | 88 537 |
-| + |  | -285 795 | -285 795 |  | 63 026 | 63 026 |
-| › 13.09 – Biodiversité |  |  | 0 |  | 34 942 | 34 942 |
-| + |  | -176 548 | -176 548 |  | 14 952 | 14 952 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de |  |  | 0 |  | 20 738 | 20 738 |
-| + |  | -22 521 | -22 521 |  | 7 535 | 7 535 |
-| › l'aménagement durable |  |  |  |  |  |  |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 135 000 000 | 135 000 000 |  | 110 109 319 | 110 109 319 |
-| + |  | 299 987 310 | 299 987 310 |  | 194 969 133 | 194 969 133 |
-| › 14.01 – Recherches en amont |  | 120 000 000 | 120 000 000 |  | 98 512 209 | 98 512 209 |
-| + |  | 277 825 310 | 277 825 310 |  | 179 116 280 | 179 116 280 |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 0 |  |  | 0 |
-| + |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
-| › 14.03 – Equipementier |  | 15 000 000 | 15 000 000 |  | 11 597 110 | 11 597 110 |
-| + |  |  | 0 |  | 9 114 653 | 9 114 653 |
-| › 14.04 – Avions |  |  | 0 |  |  | 0 |
-| + |  | 22 034 000 | 22 034 000 |  | 6 610 200 | 6 610 200 |
-| › 14.05 – Moteurs |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| › 14.06 – Hélicoptères |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| 15 – Charges nucléaires de long terme des installations du CEA |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |
-| + |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
-| + |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
-| › 16.01 – Soutien aux activités nucléaires du |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
-| + CEA |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie |  | 173 130 867 | 173 130 867 |  | 173 130 867 | 173 130 867 |
-| + |  | 171 541 040 | 171 541 040 |  | 171 541 040 | 171 541 040 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) |  | 50 385 635 | 50 385 635 |  | 50 385 635 | 50 385 635 |
-| + |  | 51 000 000 | 51 000 000 |  | 51 000 000 | 51 000 000 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) |  | 122 745 232 | 122 745 232 |  | 122 745 232 | 122 745 232 |
-| + |  | 120 541 040 | 120 541 040 |  | 120 541 040 | 120 541 040 |
-| Total des crédits prévus en LFI * | 0 | 1 786 320 726 | 1 786 320 726 | 0 | 1 761 730 045 | 1 761 730 045 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+145 646 114 | \+145 646 114 |  | \+66 407 957 | \+66 407 957 |
-| Total des crédits ouverts | 0 | 1 931 966 840 | 1 931 966 840 | 0 | 1 828 138 002 | 1 828 138 002 |
-| Total des crédits consommés | 0 | 1 931 268 569 | 1 931 268 569 | 0 | 1 826 958 638 | 1 826 958 638 |
-| Crédits ouverts - crédits consommés |  | \+698 271 | \+698 271 |  | \+1 179 364 | \+1 179 364 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques | Prévision LFI |  | 176 285 201 | 176 285 201 |  | 176 285 201 | 176 285 201 |
+| + | Consommation |  | 172 811 982 | 172 811 982 |  | 172 811 982 | 172 811 982 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI |  | 6 373 110 | 6 373 110 |  | 6 373 110 | 6 373 110 |
+| + | Consommation |  | 6 267 515 | 6 267 515 |  | 6 267 515 | 6 267 515 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 169 912 091 | 169 912 091 |  | 169 912 091 | 169 912 091 |
+| + | Consommation |  | 166 544 467 | 166 544 467 |  | 166 544 467 | 166 544 467 |
+| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 103 428 218 | 103 428 218 |  | 103 428 218 | 103 428 218 |
+| + | Consommation |  | 101 701 027 | 101 701 027 |  | 101 701 027 | 101 701 027 |
+| l'aménagement |  |  |  |  |  |  |  |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI |  | 87 204 815 | 87 204 815 |  | 87 204 815 | 87 204 815 |
+| + | Consommation |  | 86 126 560 | 86 126 560 |  | 86 126 560 | 86 126 560 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 16 223 403 | 16 223 403 |  | 16 223 403 | 16 223 403 |
+| + | Consommation |  | 15 574 467 | 15 574 467 |  | 15 574 467 | 15 574 467 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 1 851 198 | 1 851 198 |
+| + | Consommation |  | 1 029 847 | 1 029 847 |  | 1 738 093 | 1 738 093 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
+| + | Consommation |  | 1 527 087 | 1 527 087 |  | 1 527 087 | 1 527 087 |
+| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |  |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| › 13.04 – Recherche en matière de transport | Prévision LFI |  |  | 0 |  | 48 287 | 48 287 |
+| + (PREDIT) | Consommation |  | -9 066 | -9 066 |  | 13 146 | 13 146 |
+| › 13.05 – Construction (PREBAT, C2D2, | Prévision LFI |  |  | 0 |  | 13 855 | 13 855 |
+| + RGCU) | Consommation |  | -4 496 | -4 496 |  | 15 504 | 15 504 |
+| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI |  |  | 0 |  | 56 007 | 56 007 |
+| + MUTS) | Consommation |  | -2 589 | -2 589 |  | 45 369 | 45 369 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  |  | 0 |  | 37 634 | 37 634 |
+| + | Consommation |  | 3 774 | 3 774 |  | 51 475 | 51 475 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI |  |  | 0 |  | 88 537 | 88 537 |
+| + | Consommation |  | -285 795 | -285 795 |  | 63 026 | 63 026 |
+| › 13.09 – Biodiversité | Prévision LFI |  |  | 0 |  | 34 942 | 34 942 |
+| + | Consommation |  | -176 548 | -176 548 |  | 14 952 | 14 952 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI |  |  | 0 |  | 20 738 | 20 738 |
+| + | Consommation |  | -22 521 | -22 521 |  | 7 535 | 7 535 |
+| + l'aménagement durable |  |  |  |  |  |  |  |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI |  | 135 000 000 | 135 000 000 |  | 110 109 319 | 110 109 319 |
+| + | Consommation |  | 299 987 310 | 299 987 310 |  | 194 969 133 | 194 969 133 |
+| › 14.01 – Recherches en amont | Prévision LFI |  | 120 000 000 | 120 000 000 |  | 98 512 209 | 98 512 209 |
+| + | Consommation |  | 277 825 310 | 277 825 310 |  | 179 116 280 | 179 116 280 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 11 597 110 | 11 597 110 |
+| + | Consommation |  |  | 0 |  | 9 114 653 | 9 114 653 |
+| › 14.04 – Avions | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 22 034 000 | 22 034 000 |  | 6 610 200 | 6 610 200 |
+| › 14.05 – Moteurs | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |
+| + | Consommation |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
+| + | Consommation |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
+| › 16.01 – Soutien aux activités nucléaires du | Prévision LFI |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
+| + CEA | Consommation |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI |  | 173 130 867 | 173 130 867 |  | 173 130 867 | 173 130 867 |
+| + | Consommation |  | 171 541 040 | 171 541 040 |  | 171 541 040 | 171 541 040 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI |  | 50 385 635 | 50 385 635 |  | 50 385 635 | 50 385 635 |
+| + | Consommation |  | 51 000 000 | 51 000 000 |  | 51 000 000 | 51 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI |  | 122 745 232 | 122 745 232 |  | 122 745 232 | 122 745 232 |
+| + | Consommation |  | 120 541 040 | 120 541 040 |  | 120 541 040 | 120 541 040 |
+| Total des crédits prévus en LFI * |  | 0 | 1 786 320 726 | 1 786 320 726 | 0 | 1 761 730 045 | 1 761 730 045 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+145 646 114 | \+145 646 114 |  | \+66 407 957 | \+66 407 957 |
+| Total des crédits ouverts |  | 0 | 1 931 966 840 | 1 931 966 840 | 0 | 1 828 138 002 | 1 828 138 002 |
+| Total des crédits consommés |  | 0 | 1 931 268 569 | 1 931 268 569 | 0 | 1 826 958 638 | 1 826 958 638 |
+| Crédits ouverts - crédits consommés |  |  | \+698 271 | \+698 271 |  | \+1 179 364 | \+1 179 364 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -17854,17 +17854,17 @@ L'année 2020 a vu l'ouverture de 165 M€ en AE et de 85 M€ en LFR, ce qui 
 
 ### 11 – Recherche dans le domaine des risques
 
-<!-- tableau id=p436-t242 pages=436 -->
+<!-- tableau id=p436-t242 pages=436 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 11 – Recherche dans le domaine des risques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des |  | 176 285 201 | 176 285 201 |  | 176 285 201 | 176 285 201 |
-| + risques |  | 172 811 982 | 172 811 982 |  | 172 811 982 | 172 811 982 |
-| › 11.01 – Institut national de |  | 6 373 110 | 6 373 110 |  | 6 373 110 | 6 373 110 |
-| + l'environnement industriel et des risques (INERIS) |  | 6 267 515 | 6 267 515 |  | 6 267 515 | 6 267 515 |
-| › 11.02 – Institut de radioprotection et de |  | 169 912 091 | 169 912 091 |  | 169 912 091 | 169 912 091 |
-| + sûreté nucléaire (IRSN) |  | 166 544 467 | 166 544 467 |  | 166 544 467 | 166 544 467 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des | Prévision LFI y.c. FdC et AdP |  | 176 285 201 | 176 285 201 |  | 176 285 201 | 176 285 201 |
+| + risques | Réalisation |  | 172 811 982 | 172 811 982 |  | 172 811 982 | 172 811 982 |
+| › 11.01 – Institut national de | Prévision LFI y.c. FdC et AdP |  | 6 373 110 | 6 373 110 |  | 6 373 110 | 6 373 110 |
+| + l'environnement industriel et des risques (INERIS) | Réalisation |  | 6 267 515 | 6 267 515 |  | 6 267 515 | 6 267 515 |
+| › 11.02 – Institut de radioprotection et de | Prévision LFI y.c. FdC et AdP |  | 169 912 091 | 169 912 091 |  | 169 912 091 | 169 912 091 |
+| + sûreté nucléaire (IRSN) | Réalisation |  | 166 544 467 | 166 544 467 |  | 166 544 467 | 166 544 467 |
 <!-- /tableau -->
 
 L'action 11 « Recherche dans le domaine des risques » a pour but de développer la connaissance des risques industriels tels que le rayonnement ionisant ou les substances toxiques, par les travaux de recherche de l’Institut de radioprotection et de sûreté nucléaire (IRSN) et de l’Institut national de l’environnement industriel et des risques (INERIS). Les résultats obtenus permettent d’optimiser les systèmes de prévention des risques et de renforcer la qualité des activités d’expertise de ces deux organismes, en appui aux pouvoirs publics.
@@ -18101,21 +18101,21 @@ Il convient de noter que la diminution sur la période 2015-2019 de la subventi
 
 ### 13 – Recherche partenariale dans le développement et l'aménagement durable
 
-<!-- tableau id=p443-t646 pages=443-444 -->
+<!-- tableau id=p443-t646 pages=443-444 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 13 – Recherche partenariale dans le développement et l'aménagement durable
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Recherche partenariale dans le |  | 1 551 198 | 1 551 198 |  | 1 851 198 | 1 851 198 |
-| + développement et l'aménagement durable |  | 1 029 847 | 1 029 847 |  | 1 738 093 | 1 738 093 |
-| › 13.01 – Agence nationale chargée de la |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
-| + sécurité sanitaire de l'alimentation, de l'environnement et du travail |  | 1 527 087 | 1 527 087 |  | 1 527 087 | 1 527 087 |
-| › (ANSES) |  |  |  |  |  |  |
-| › 13.02 – Agence de l'environnement et |  |  | 0 |  |  | 0 |
-| + de la maîtrise de l'énergie (ADEME) |  |  | 0 |  |  | 0 |
-| › 13.04 – Recherche en matière de |  |  | 0 |  | 48 287 | 48 287 |
-| + transport (PREDIT) |  | -9 066 | -9 066 |  | 13 146 | 13 146 |
-| › Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation 13.05 – Construction (PREBAT, C2D2, RGCU) 13.06 – Urbanisme et territoire (PUCA, MUTS) 13.07 – Changement global (GMES, adaptation au changement climatique) 13.08 – Risque, santé, environnement 13.09 – Biodiversité 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Titre 2 Autres titres -4 496 -2 589 3 774 -285 795 -176 548 -22 521 |  | Total 0 -4 496 0 -2 589 0 3 774 0 -285 795 0 -176 548 0 -22 521 | Titre 2 Autres titres 13 855 15 504 56 007 45 369 37 634 51 475 88 537 63 026 34 942 14 952 20 738 7 535 |  | Total 13 855 15 504 56 007 45 369 37 634 51 475 88 537 63 026 34 942 14 952 20 738 7 535 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Recherche partenariale dans le | Prévision LFI y.c. FdC et AdP |  | 1 551 198 | 1 551 198 |  | 1 851 198 | 1 851 198 |
+| + développement et l'aménagement durable | Réalisation |  | 1 029 847 | 1 029 847 |  | 1 738 093 | 1 738 093 |
+| › 13.01 – Agence nationale chargée de la | Prévision LFI y.c. FdC et AdP |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
+| + sécurité sanitaire de l'alimentation, de l'environnement et du travail | Réalisation |  | 1 527 087 | 1 527 087 |  | 1 527 087 | 1 527 087 |
+| + (ANSES) |  |  |  |  |  |  |  |
+| › 13.02 – Agence de l'environnement et | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + de la maîtrise de l'énergie (ADEME) | Réalisation |  |  | 0 |  |  | 0 |
+| › 13.04 – Recherche en matière de | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 48 287 | 48 287 |
+| + transport (PREDIT) | Réalisation |  | -9 066 | -9 066 |  | 13 146 | 13 146 |
+| › Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation 13.05 – Construction (PREBAT, C2D2, RGCU) 13.06 – Urbanisme et territoire (PUCA, MUTS) 13.07 – Changement global (GMES, adaptation au changement climatique) 13.08 – Risque, santé, environnement 13.09 – Biodiversité 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | Titre 2 Autres titres -4 496 -2 589 3 774 -285 795 -176 548 -22 521 |  | Total 0 -4 496 0 -2 589 0 3 774 0 -285 795 0 -176 548 0 -22 521 | Titre 2 Autres titres 13 855 15 504 56 007 45 369 37 634 51 475 88 537 63 026 34 942 14 952 20 738 7 535 |  | Total 13 855 15 504 56 007 45 369 37 634 51 475 88 537 63 026 34 942 14 952 20 738 7 535 |
 <!-- /tableau -->
 
 <!-- p. 444 -->
@@ -18166,25 +18166,25 @@ Comme chaque année, l’Anses a lancé fin 2019 le millésime 2020 de son appel
 
 ### 14 – Recherche et développement dans le domaine de l'aéronautique civile
 
-<!-- tableau id=p445-t388 pages=445 -->
+<!-- tableau id=p445-t388 pages=445 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 14 – Recherche et développement dans le domaine de l'aéronautique civile
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 135 000 000 | 135 000 000 |  | 110 109 319 | 110 109 319 |
-| + |  | 299 987 310 | 299 987 310 |  | 194 969 133 | 194 969 133 |
-| › 14.01 – Recherches en amont |  | 120 000 000 | 120 000 000 |  | 98 512 209 | 98 512 209 |
-| + |  | 277 825 310 | 277 825 310 |  | 179 116 280 | 179 116 280 |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 0 |  |  | 0 |
-| + |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
-| › 14.03 – Equipementier |  | 15 000 000 | 15 000 000 |  | 11 597 110 | 11 597 110 |
-| + |  |  | 0 |  | 9 114 653 | 9 114 653 |
-| › 14.04 – Avions |  |  | 0 |  |  | 0 |
-| + |  | 22 034 000 | 22 034 000 |  | 6 610 200 | 6 610 200 |
-| › 14.05 – Moteurs |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| › 14.06 – Hélicoptères |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI y.c. FdC et AdP |  | 135 000 000 | 135 000 000 |  | 110 109 319 | 110 109 319 |
+| + | Réalisation |  | 299 987 310 | 299 987 310 |  | 194 969 133 | 194 969 133 |
+| › 14.01 – Recherches en amont | Prévision LFI y.c. FdC et AdP |  | 120 000 000 | 120 000 000 |  | 98 512 209 | 98 512 209 |
+| + | Réalisation |  | 277 825 310 | 277 825 310 |  | 179 116 280 | 179 116 280 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI y.c. FdC et AdP |  | 15 000 000 | 15 000 000 |  | 11 597 110 | 11 597 110 |
+| + | Réalisation |  |  | 0 |  | 9 114 653 | 9 114 653 |
+| › 14.04 – Avions | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 22 034 000 | 22 034 000 |  | 6 610 200 | 6 610 200 |
+| › 14.05 – Moteurs | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 La dotation initiale 2020 de cette action sur le programme 190 était de 135 M € d’AE. La LFR3 l’a portée à 300 M € d’AE, qui ont été intégralement engagés dans l’année. 54 projets ont été ainsi engagés.
@@ -18353,15 +18353,15 @@ Cette situation devrait être transitoire compte-tenu :
 
 ### 16 – Recherche dans le domaine de l'énergie nucléaire
 
-<!-- tableau id=p449-t640 pages=449 -->
+<!-- tableau id=p449-t640 pages=449 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 16 – Recherche dans le domaine de l'énergie nucléaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Recherche dans le domaine de |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
-| + l'énergie nucléaire |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
-| › 16.01 – Soutien aux activités nucléaires |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
-| + du CEA |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Recherche dans le domaine de | Prévision LFI y.c. FdC et AdP |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
+| + l'énergie nucléaire | Réalisation |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
+| › 16.01 – Soutien aux activités nucléaires | Prévision LFI y.c. FdC et AdP |  | 456 925 242 | 456 925 242 |  | 456 925 242 | 456 925 242 |
+| + du CEA | Réalisation |  | 444 197 363 | 444 197 363 |  | 444 197 363 | 444 197 363 |
 <!-- /tableau -->
 
 Cette action a pour principal objectif de financer les activités de recherche du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) dans le domaine de l’énergie nucléaire. Elles portent essentiellement sur le nucléaire civil et sur l'alerte aux tsunamis.
@@ -18479,17 +18479,17 @@ Le CEA héberge un centre d’alerte (CENALT), à Bruyères-le-Châtel, qui surv
 
 ### 17 – Recherche dans le domaine des nouvelles technologies de l'énergie
 
-<!-- tableau id=p453-t506 pages=453 -->
+<!-- tableau id=p453-t506 pages=453 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 17 – Recherche dans le domaine des nouvelles technologies de l'énergie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 17 – Recherche dans le domaine des |  | 173 130 867 | 173 130 867 |  | 173 130 867 | 173 130 867 |
-| + nouvelles technologies de l'énergie |  | 171 541 040 | 171 541 040 |  | 171 541 040 | 171 541 040 |
-| › 17.01 – Soutien aux nouvelles |  | 50 385 635 | 50 385 635 |  | 50 385 635 | 50 385 635 |
-| + technologies de l'énergie (CEA) |  | 51 000 000 | 51 000 000 |  | 51 000 000 | 51 000 000 |
-| › 17.02 – Soutien aux nouvelles |  | 122 745 232 | 122 745 232 |  | 122 745 232 | 122 745 232 |
-| + technologies de l'énergie (IFPEN) |  | 120 541 040 | 120 541 040 |  | 120 541 040 | 120 541 040 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 17 – Recherche dans le domaine des | Prévision LFI y.c. FdC et AdP |  | 173 130 867 | 173 130 867 |  | 173 130 867 | 173 130 867 |
+| + nouvelles technologies de l'énergie | Réalisation |  | 171 541 040 | 171 541 040 |  | 171 541 040 | 171 541 040 |
+| › 17.01 – Soutien aux nouvelles | Prévision LFI y.c. FdC et AdP |  | 50 385 635 | 50 385 635 |  | 50 385 635 | 50 385 635 |
+| + technologies de l'énergie (CEA) | Réalisation |  | 51 000 000 | 51 000 000 |  | 51 000 000 | 51 000 000 |
+| › 17.02 – Soutien aux nouvelles | Prévision LFI y.c. FdC et AdP |  | 122 745 232 | 122 745 232 |  | 122 745 232 | 122 745 232 |
+| + technologies de l'énergie (IFPEN) | Réalisation |  | 120 541 040 | 120 541 040 |  | 120 541 040 | 120 541 040 |
 <!-- /tableau -->
 
 L’action 17 Recherche dans le domaine des nouvelles technologies de l’énergie est suivie par la direction ≪ ≫ générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des actions de recherche menées par le CEA et par l’IFPEN pour les nouvelles technologies de l’énergie.
@@ -18714,20 +18714,20 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p460-t434 pages=460 -->
+<!-- tableau id=p460-t434 pages=460 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| IFPEN - IFP Energies Nouvelles | 0 | 1 726 | 129 | 0 | 0 | 0 |
-| + | 1 732 | 1 726 | 125 | 0 | 0 | 0 |
-| + | 0 | 1 702 | 144 | 0 | 0 | 9 |
-| IRSN - Institut de radioprotection et de sûreté nucléaire | 0 | 1 622 | 89 | 0 | 42 | 0 |
-| + | 1 647 | 1 645 | 105 | 0 | 46 | 0 |
-| + | 0 | 1 648 | 88 | 0 | 47 | 0 |
-| Total | 0 | 3 348 | 218 | 0 | 42 | 0 |
-| + | 3 379 | 3 371 | 230 | 0 | 46 | 0 |
-| + | 0 | 3 350 | 232 | 0 | 47 | 9 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| IFPEN - IFP Energies Nouvelles | Réalisation 2019 | 0 | 1 726 | 129 | 0 | 0 | 0 |
+| + | Prévision 2020 | 1 732 | 1 726 | 125 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 1 702 | 144 | 0 | 0 | 9 |
+| IRSN - Institut de radioprotection et de sûreté nucléaire | Réalisation 2019 | 0 | 1 622 | 89 | 0 | 42 | 0 |
+| + | Prévision 2020 | 1 647 | 1 645 | 105 | 0 | 46 | 0 |
+| + | Réalisation 2020 | 0 | 1 648 | 88 | 0 | 47 | 0 |
+| Total | Réalisation 2019 | 0 | 3 348 | 218 | 0 | 42 | 0 |
+| + | Prévision 2020 | 3 379 | 3 371 | 230 | 0 | 46 | 0 |
+| + | Réalisation 2020 | 0 | 3 350 | 232 | 0 | 47 | 9 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -18909,27 +18909,27 @@ En clôture 2020, le montant total des charges est de 343 M€ et celui des pro
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p465-t380 pages=465 unite="(en milliers d'euros)" -->
+<!-- tableau id=p465-t380 pages=465 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 1 - Mobilité durable | 23 954 | 14 911 | 0 | 0 | 38 864 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 2 - Energies nouvelles | 33 832 | 21 761 | 0 | 0 | 55 593 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 3 - Recherche fondamentale transverse | 29 917 | 14 007 | 0 | 0 | 43 924 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 4 - Activités filiales - | 4 949 | 2 102 | 0 | 0 | 7 051 |
-| Incubateur et PME-PMI | 0 | 0 | 0 | 0 | 0 |
-| 5 - Formation (CRF) | 8 460 | 6 396 | 0 | 0 | 14 855 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 6 - Activités hydrocarbures | 49 195 | 30 017 | 0 | 0 | 79 212 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 7 - Transverses et autres charges | 1 994 | 16 302 | 0 | 34 727 | 53 023 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| Total | 152 300 | 105 496 | 0 | 34 727 | 292 524 |
-| + | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 - Mobilité durable | Budget initial | 23 954 | 14 911 | 0 | 0 | 38 864 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| 2 - Energies nouvelles | Budget initial | 33 832 | 21 761 | 0 | 0 | 55 593 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| 3 - Recherche fondamentale transverse | Budget initial | 29 917 | 14 007 | 0 | 0 | 43 924 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| 4 - Activités filiales - |  | 4 949 | 2 102 | 0 | 0 | 7 051 |
+| Incubateur et PME-PMI |  | 0 | 0 | 0 | 0 | 0 |
+| 5 - Formation (CRF) | Budget initial | 8 460 | 6 396 | 0 | 0 | 14 855 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| 6 - Activités hydrocarbures | Budget initial | 49 195 | 30 017 | 0 | 0 | 79 212 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| 7 - Transverses et autres charges | Budget initial | 1 994 | 16 302 | 0 | 34 727 | 53 023 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 152 300 | 105 496 | 0 | 34 727 | 292 524 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Soumis à certification du commissaire aux comptes
 <!-- /tableau -->
@@ -19098,40 +19098,40 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p469-t568 pages=469-470 unite="(en milliers d'euros)" -->
+<!-- tableau id=p469-t568 pages=469-470 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 - Sûreté radioprotection des | 62 075 | 23 033 | 31 847 | 0 | 0 | 3 739 | 4 002 | 88 847 | 97 924 |
-| + | 59 618 | 20 982 | 28 327 | 0 | 0 | 3 860 | 3 639 | 84 460 | 91 584 |
-| installations |  |  |  |  |  |  |  |  |  |
-| 002 - Sécurité, non-prolifération | 7 217 | 2 512 | 2 360 | 0 | 0 | 223 | 223 | 9 952 | 9 800 |
-| + | 7 066 | 1 844 | 1 937 | 0 | 0 | 145 | 272 | 9 055 | 9 275 |
-| 003 - Radioprotection homme et | 36 287 | 20 647 | 20 146 | 0 | 0 | 5 206 | 3 969 | 62 140 | 60 402 |
-| + | 35 315 | 20 504 | 18 380 | 0 | 0 | 3 171 | 3 570 | 58 990 | 57 265 |
-| environnement |  |  |  |  |  |  |  |  |  |
-| 004 - Crise et post-accidentel | 4 750 | 2 983 | 2 999 | 0 | 0 | 4 998 | 2 028 | 12 731 | 9 777 |
-| + | 4 507 | 3 666 | 3 217 | 0 | 0 | 352 | 339 | 8 526 | 8 063 |
-| 005 - Transparence, ouv société, culture sûreté | 3 866 | 2 777 | 2 871 | 0 | 0 | 12 | 12 | 6 655 | 6 749 |
-| + | 4 090 | 2 486 | 2 096 | 0 | 0 | 81 | 82 | 6 656 | 6 267 |
-| 006 - Stratégie, excellence scientif. et | 3 886 | 1 964 | 1 964 | 0 | 0 | 0 | 0 | 5 850 | 5 850 |
-| + | 3 966 | 1 669 | 1 770 | 0 | 0 | 15 | 15 | 5 649 | 5 751 |
-| tech. |  |  |  |  |  |  |  |  |  |
-| 007 - Mises à disposition | 4 910 | 0 | 0 | 0 | 0 | 0 | 0 | 4 910 | 4 910 |
-| + | 5 607 | 0 | 2 | 0 | 0 | 0 | 0 | 5 607 | 5 609 |
-| CDC - Autre immobilier | 2 789 | 19 170 | 19 970 | 0 | 0 | 396 | 396 | 22 355 | 23 155 |
-| + | 2 326 | 22 894 | 19 919 | 0 | 0 | 1 089 | 727 | 26 309 | 22 973 |
-| CDC - Feursmétal | 93 | 0 | 950 | 0 | 0 | 0 | 0 | 93 | 1 043 |
-| + | 141 | 1 206 | 481 | 0 | 0 | 0 | 0 | 1 347 | 622 |
-| CDC - Fonctionnel et support | 28 141 | 11 062 | 11 875 | 0 | 0 | 2 269 | 1 269 | 41 472 | 41 285 |
-| + | 25 636 | 14 276 | 11 546 | 0 | 0 | 2 085 | 815 | 41 997 | 37 997 |
-| CDC - Informatique | 2 097 | 17 629 | 11 729 | 0 | 0 | 645 | 240 | 20 371 | 14 066 |
-| + | 2 645 | 14 428 | 14 602 | 0 | 0 | 300 | 289 | 17 373 | 17 536 |
-| CDC - Schéma directeur immobilier | 0 | 243 | 1 863 | 0 | 0 | 100 | 1 360 | 343 | 3 223 |
-| + | 21 | 659 | 2 003 | 0 | 0 | 0 | 1 448 | 680 | 3 471 |
-| Total | 156 111 | 102 020 | 108 574 | 0 | 0 | 17 588 | 13 499 | 275 719 | 278 184 |
-| + | 150 938 | 104 613 | 104 282 | 0 | 0 | 11 098 | 11 194 | 266 649 | 266 413 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 001 - Sûreté radioprotection des | Budget initial | 62 075 | 23 033 | 31 847 | 0 | 0 | 3 739 | 4 002 | 88 847 | 97 924 |
+| + | Compte financier * | 59 618 | 20 982 | 28 327 | 0 | 0 | 3 860 | 3 639 | 84 460 | 91 584 |
+| + installations |  |  |  |  |  |  |  |  |  |  |
+| 002 - Sécurité, non-prolifération | Budget initial | 7 217 | 2 512 | 2 360 | 0 | 0 | 223 | 223 | 9 952 | 9 800 |
+| + | Compte financier * | 7 066 | 1 844 | 1 937 | 0 | 0 | 145 | 272 | 9 055 | 9 275 |
+| 003 - Radioprotection homme et | Budget initial | 36 287 | 20 647 | 20 146 | 0 | 0 | 5 206 | 3 969 | 62 140 | 60 402 |
+| + | Compte financier * | 35 315 | 20 504 | 18 380 | 0 | 0 | 3 171 | 3 570 | 58 990 | 57 265 |
+| + environnement |  |  |  |  |  |  |  |  |  |  |
+| 004 - Crise et post-accidentel | Budget initial | 4 750 | 2 983 | 2 999 | 0 | 0 | 4 998 | 2 028 | 12 731 | 9 777 |
+| + | Compte financier * | 4 507 | 3 666 | 3 217 | 0 | 0 | 352 | 339 | 8 526 | 8 063 |
+| 005 - Transparence, ouv société, culture sûreté | Budget initial | 3 866 | 2 777 | 2 871 | 0 | 0 | 12 | 12 | 6 655 | 6 749 |
+| + | Compte financier * | 4 090 | 2 486 | 2 096 | 0 | 0 | 81 | 82 | 6 656 | 6 267 |
+| 006 - Stratégie, excellence scientif. et | Budget initial | 3 886 | 1 964 | 1 964 | 0 | 0 | 0 | 0 | 5 850 | 5 850 |
+| + | Compte financier * | 3 966 | 1 669 | 1 770 | 0 | 0 | 15 | 15 | 5 649 | 5 751 |
+| + tech. |  |  |  |  |  |  |  |  |  |  |
+| 007 - Mises à disposition | Budget initial | 4 910 | 0 | 0 | 0 | 0 | 0 | 0 | 4 910 | 4 910 |
+| + | Compte financier * | 5 607 | 0 | 2 | 0 | 0 | 0 | 0 | 5 607 | 5 609 |
+| CDC - Autre immobilier | Budget initial | 2 789 | 19 170 | 19 970 | 0 | 0 | 396 | 396 | 22 355 | 23 155 |
+| + | Compte financier * | 2 326 | 22 894 | 19 919 | 0 | 0 | 1 089 | 727 | 26 309 | 22 973 |
+| CDC - Feursmétal | Budget initial | 93 | 0 | 950 | 0 | 0 | 0 | 0 | 93 | 1 043 |
+| + | Compte financier * | 141 | 1 206 | 481 | 0 | 0 | 0 | 0 | 1 347 | 622 |
+| CDC - Fonctionnel et support | Budget initial | 28 141 | 11 062 | 11 875 | 0 | 0 | 2 269 | 1 269 | 41 472 | 41 285 |
+| + | Compte financier * | 25 636 | 14 276 | 11 546 | 0 | 0 | 2 085 | 815 | 41 997 | 37 997 |
+| CDC - Informatique | Budget initial | 2 097 | 17 629 | 11 729 | 0 | 0 | 645 | 240 | 20 371 | 14 066 |
+| + | Compte financier * | 2 645 | 14 428 | 14 602 | 0 | 0 | 300 | 289 | 17 373 | 17 536 |
+| CDC - Schéma directeur immobilier | Budget initial | 0 | 243 | 1 863 | 0 | 0 | 100 | 1 360 | 343 | 3 223 |
+| + | Compte financier * | 21 | 659 | 2 003 | 0 | 0 | 0 | 1 448 | 680 | 3 471 |
+| Total | Budget initial | 156 111 | 102 020 | 108 574 | 0 | 0 | 17 588 | 13 499 | 275 719 | 278 184 |
+| + | Compte financier * | 150 938 | 104 613 | 104 282 | 0 | 0 | 11 098 | 11 194 | 266 649 | 266 413 |
 
 * Soumis à certification du commissaire aux comptes
 <!-- /tableau -->
@@ -19542,42 +19542,42 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p482-t262 pages=482 -->
+<!-- tableau id=p482-t262 pages=482 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et | 93 936 004 | 217 098 718 | 6 872 195 | 1 454 000 | 319 360 917 | 319 360 917 |
-| + de recherche | 89 944 965 | 215 315 443 | 6 581 592 | 2 518 500 | 314 360 500 |  |
-| 02 – Soutien et diffusion de l'innovation |  | 16 944 671 | 301 237 140 | 2 476 908 | 320 658 719 | 320 658 719 |
-| + technologique |  | 16 742 437 | 315 958 045 | 2 380 819 | 335 081 301 |  |
-| 03 – Soutien de la recherche industrielle |  |  | 119 605 247 |  | 119 605 247 | 169 930 247 |
-| + stratégique |  | 146 | 297 880 330 |  | 297 880 476 |  |
-| Total des AE prévues en LFI | 93 936 004 | 234 043 389 | 427 714 582 | 3 930 908 | 759 624 883 | 809 949 883 |
-| Ouvertures / annulations par FdC et AdP +50 325 000 (hors titre 2) |  |  |  |  | \+50 325 000 |  |
-| Ouvertures / annulations hors FdC et AdP -1 213 489 +169 646 159 (hors titre 2) |  |  |  |  | \+168 432 670 |  |
-| Total des AE ouvertes 92 722 515 885 660 038 (hors titre 2) |  |  |  |  | 978 382 553 |  |
-| Total des AE consommées | 89 944 965 | 232 058 026 | 620 419 967 | 4 899 319 | 947 322 277 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et | Prévision LFI 2020 | 93 936 004 | 217 098 718 | 6 872 195 | 1 454 000 | 319 360 917 | 319 360 917 |
+| + de recherche | Consommation 2020 | 89 944 965 | 215 315 443 | 6 581 592 | 2 518 500 | 314 360 500 |  |
+| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2020 |  | 16 944 671 | 301 237 140 | 2 476 908 | 320 658 719 | 320 658 719 |
+| + technologique | Consommation 2020 |  | 16 742 437 | 315 958 045 | 2 380 819 | 335 081 301 |  |
+| 03 – Soutien de la recherche industrielle | Prévision LFI 2020 |  |  | 119 605 247 |  | 119 605 247 | 169 930 247 |
+| + stratégique | Consommation 2020 |  | 146 | 297 880 330 |  | 297 880 476 |  |
+| Total des AE prévues en LFI |  | 93 936 004 | 234 043 389 | 427 714 582 | 3 930 908 | 759 624 883 | 809 949 883 |
+| Ouvertures / annulations par FdC et AdP +50 325 000 (hors titre 2) |  |  |  |  |  | \+50 325 000 |  |
+| Ouvertures / annulations hors FdC et AdP -1 213 489 +169 646 159 (hors titre 2) |  |  |  |  |  | \+168 432 670 |  |
+| Total des AE ouvertes 92 722 515 885 660 038 (hors titre 2) |  |  |  |  |  | 978 382 553 |  |
+| Total des AE consommées |  | 89 944 965 | 232 058 026 | 620 419 967 | 4 899 319 | 947 322 277 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p482-t494 pages=482 -->
+<!-- tableau id=p482-t494 pages=482 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et | 93 936 004 | 217 098 719 | 6 872 195 | 1 454 000 | 319 360 918 | 319 360 918 |
-| + de recherche | 89 944 965 | 215 315 443 | 6 581 592 | 1 393 500 | 313 235 500 |  |
-| 02 – Soutien et diffusion de l'innovation |  | 16 944 671 | 303 737 140 | 2 476 908 | 323 158 719 | 323 158 719 |
-| + technologique |  | 16 742 437 | 317 398 045 | 2 380 819 | 336 521 301 |  |
-| 03 – Soutien de la recherche industrielle |  |  | 139 831 043 |  | 139 831 043 | 190 156 043 |
-| + stratégique |  | 65 735 | 239 816 848 |  | 239 882 583 |  |
-| Total des CP prévus en LFI | 93 936 004 | 234 043 390 | 450 440 378 | 3 930 908 | 782 350 680 | 832 675 680 |
-| Ouvertures / annulations par FdC et AdP +50 325 000 (hors titre 2) |  |  |  |  | \+50 325 000 |  |
-| Ouvertures / annulations hors FdC et AdP -1 213 489 +88 697 853 (hors titre 2) |  |  |  |  | \+87 484 364 |  |
-| Total des CP ouverts 92 722 515 827 437 529 (hors titre 2) |  |  |  |  | 920 160 044 |  |
-| Total des CP consommés | 89 944 965 | 232 123 615 | 563 796 485 | 3 774 319 | 889 639 384 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et | Prévision LFI 2020 | 93 936 004 | 217 098 719 | 6 872 195 | 1 454 000 | 319 360 918 | 319 360 918 |
+| + de recherche | Consommation 2020 | 89 944 965 | 215 315 443 | 6 581 592 | 1 393 500 | 313 235 500 |  |
+| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2020 |  | 16 944 671 | 303 737 140 | 2 476 908 | 323 158 719 | 323 158 719 |
+| + technologique | Consommation 2020 |  | 16 742 437 | 317 398 045 | 2 380 819 | 336 521 301 |  |
+| 03 – Soutien de la recherche industrielle | Prévision LFI 2020 |  |  | 139 831 043 |  | 139 831 043 | 190 156 043 |
+| + stratégique | Consommation 2020 |  | 65 735 | 239 816 848 |  | 239 882 583 |  |
+| Total des CP prévus en LFI |  | 93 936 004 | 234 043 390 | 450 440 378 | 3 930 908 | 782 350 680 | 832 675 680 |
+| Ouvertures / annulations par FdC et AdP +50 325 000 (hors titre 2) |  |  |  |  |  | \+50 325 000 |  |
+| Ouvertures / annulations hors FdC et AdP -1 213 489 +88 697 853 (hors titre 2) |  |  |  |  |  | \+87 484 364 |  |
+| Total des CP ouverts 92 722 515 827 437 529 (hors titre 2) |  |  |  |  |  | 920 160 044 |  |
+| Total des CP consommés |  | 89 944 965 | 232 123 615 | 563 796 485 | 3 774 319 | 889 639 384 |  |
 <!-- /tableau -->
 
 <!-- p. 483 -->
@@ -19587,36 +19587,36 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p483-t263 pages=483 -->
+<!-- tableau id=p483-t263 pages=483 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et | 105 851 219 | 210 140 035 | 6 681 480 | 704 000 | 323 376 734 | 323 376 734 |
-| + de recherche | 103 743 506 | 205 419 865 | 6 405 525 | 675 840 |  | 316 244 736 |
-| 02 – Soutien et diffusion de l'innovation |  | 21 784 996 | 312 196 906 | 2 600 000 | 336 581 902 | 336 581 902 |
-| + technologique |  | 17 011 000 | 304 766 123 | 2 518 939 |  | 324 296 062 |
-| 03 – Soutien de la recherche industrielle |  |  | 13 500 000 |  | 13 500 000 | 100 492 000 |
-| + stratégique |  | 95 854 | 119 307 656 |  |  | 119 403 510 |
-| Total des AE prévues en LFI 105 851 219 231 925 031 332 378 386 3 304 000 |  |  |  |  | 673 458 636 | 760 450 636 |
-| Total des AE consommées 103 743 506 222 526 719 430 479 304 3 194 779 |  |  |  |  |  | 759 944 308 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et | Prévision LFI 2019 | 105 851 219 | 210 140 035 | 6 681 480 | 704 000 | 323 376 734 | 323 376 734 |
+| + de recherche | Consommation 2019 | 103 743 506 | 205 419 865 | 6 405 525 | 675 840 |  | 316 244 736 |
+| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2019 |  | 21 784 996 | 312 196 906 | 2 600 000 | 336 581 902 | 336 581 902 |
+| + technologique | Consommation 2019 |  | 17 011 000 | 304 766 123 | 2 518 939 |  | 324 296 062 |
+| 03 – Soutien de la recherche industrielle | Prévision LFI 2019 |  |  | 13 500 000 |  | 13 500 000 | 100 492 000 |
+| + stratégique | Consommation 2019 |  | 95 854 | 119 307 656 |  |  | 119 403 510 |
+| Total des AE prévues en LFI 105 851 219 231 925 031 332 378 386 3 304 000 |  |  |  |  |  | 673 458 636 | 760 450 636 |
+| Total des AE consommées 103 743 506 222 526 719 430 479 304 3 194 779 |  |  |  |  |  |  | 759 944 308 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p483-t454 pages=483 -->
+<!-- tableau id=p483-t454 pages=483 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et | 105 851 219 | 210 140 035 | 6 681 480 | 704 000 | 323 376 734 | 323 376 734 |
-| + de recherche | 103 743 506 | 205 419 865 | 6 405 525 | 645 840 |  | 316 214 736 |
-| 02 – Soutien et diffusion de l'innovation |  | 21 784 996 | 312 196 906 | 2 600 000 | 336 581 902 | 336 581 902 |
-| + technologique |  | 17 011 000 | 304 866 123 | 2 518 939 |  | 324 396 062 |
-| 03 – Soutien de la recherche industrielle |  |  | 68 859 967 |  | 68 859 967 | 155 851 967 |
-| + stratégique |  | 29 401 | 196 135 211 |  |  | 196 164 612 |
-| Total des CP prévus en LFI 105 851 219 231 925 031 387 738 353 3 304 000 |  |  |  |  | 728 818 603 | 815 810 603 |
-| Total des CP consommés 103 743 506 222 460 266 507 406 859 3 164 779 |  |  |  |  |  | 836 775 410 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et | Prévision LFI 2019 | 105 851 219 | 210 140 035 | 6 681 480 | 704 000 | 323 376 734 | 323 376 734 |
+| + de recherche | Consommation 2019 | 103 743 506 | 205 419 865 | 6 405 525 | 645 840 |  | 316 214 736 |
+| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2019 |  | 21 784 996 | 312 196 906 | 2 600 000 | 336 581 902 | 336 581 902 |
+| + technologique | Consommation 2019 |  | 17 011 000 | 304 866 123 | 2 518 939 |  | 324 396 062 |
+| 03 – Soutien de la recherche industrielle | Prévision LFI 2019 |  |  | 68 859 967 |  | 68 859 967 | 155 851 967 |
+| + stratégique | Consommation 2019 |  | 29 401 | 196 135 211 |  |  | 196 164 612 |
+| Total des CP prévus en LFI 105 851 219 231 925 031 387 738 353 3 304 000 |  |  |  |  |  | 728 818 603 | 815 810 603 |
+| Total des CP consommés 103 743 506 222 460 266 507 406 859 3 164 779 |  |  |  |  |  |  | 836 775 410 |
 <!-- /tableau -->
 
 <!-- p. 484 -->
@@ -19785,22 +19785,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p489-t272 pages=489 -->
+<!-- tableau id=p489-t272 pages=489 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et | 93 936 004 | 225 424 913 | 319 360 917 | 93 936 004 | 225 424 914 | 319 360 918 |
-| + de recherche | 89 944 965 | 224 415 535 | 314 360 500 | 89 944 965 | 223 290 535 | 313 235 500 |
-| 02 – Soutien et diffusion de l'innovation |  | 320 658 719 | 320 658 719 |  | 323 158 719 | 323 158 719 |
-| + technologique |  | 335 081 301 | 335 081 301 |  | 336 521 301 | 336 521 301 |
-| 03 – Soutien de la recherche industrielle |  | 119 605 247 | 169 930 247 |  | 139 831 043 | 190 156 043 |
-| + stratégique |  | 297 880 476 | 297 880 476 |  | 239 882 583 | 239 882 583 |
-| Total des crédits prévus en LFI * | 93 936 004 | 665 688 879 | 759 624 883 | 93 936 004 | 688 414 676 | 782 350 680 |
-| Ouvertures / annulations y.c. FdC et AdP | -1 213 489 | \+219 971 159 | \+218 757 670 | -1 213 489 | \+139 022 853 | \+137 809 364 |
-| Total des crédits ouverts | 92 722 515 | 885 660 038 | 978 382 553 | 92 722 515 | 827 437 529 | 920 160 044 |
-| Total des crédits consommés | 89 944 965 | 857 377 312 | 947 322 277 | 89 944 965 | 799 694 419 | 889 639 384 |
-| Crédits ouverts - crédits consommés | \+2 777 550 | \+28 282 726 | \+31 060 276 | \+2 777 550 | \+27 743 110 | \+30 520 660 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et | Prévision LFI | 93 936 004 | 225 424 913 | 319 360 917 | 93 936 004 | 225 424 914 | 319 360 918 |
+| + de recherche | Consommation | 89 944 965 | 224 415 535 | 314 360 500 | 89 944 965 | 223 290 535 | 313 235 500 |
+| 02 – Soutien et diffusion de l'innovation | Prévision LFI |  | 320 658 719 | 320 658 719 |  | 323 158 719 | 323 158 719 |
+| + technologique | Consommation |  | 335 081 301 | 335 081 301 |  | 336 521 301 | 336 521 301 |
+| 03 – Soutien de la recherche industrielle | Prévision LFI |  | 119 605 247 | 169 930 247 |  | 139 831 043 | 190 156 043 |
+| + stratégique | Consommation |  | 297 880 476 | 297 880 476 |  | 239 882 583 | 239 882 583 |
+| Total des crédits prévus en LFI * |  | 93 936 004 | 665 688 879 | 759 624 883 | 93 936 004 | 688 414 676 | 782 350 680 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -1 213 489 | \+219 971 159 | \+218 757 670 | -1 213 489 | \+139 022 853 | \+137 809 364 |
+| Total des crédits ouverts |  | 92 722 515 | 885 660 038 | 978 382 553 | 92 722 515 | 827 437 529 | 920 160 044 |
+| Total des crédits consommés |  | 89 944 965 | 857 377 312 | 947 322 277 | 89 944 965 | 799 694 419 | 889 639 384 |
+| Crédits ouverts - crédits consommés |  | \+2 777 550 | \+28 282 726 | \+31 060 276 | \+2 777 550 | \+27 743 110 | \+30 520 660 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -20680,23 +20680,23 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p511-t498 pages=511 -->
+<!-- tableau id=p511-t498 pages=511 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| GENES - Groupe des écoles nationales d'économie et statistique | 123 | 59 | 18 | 0 | 0 | 123 |
-| + | 0 | 188 | 24 | 0 | 0 | 0 |
-| + | 0 | 185 | 21 | 0 | 0 | 0 |
-| Groupe Mines Télécom | 920 | 1 913 | 716 | 0 | 33 | 107 |
-| + | 924 | 1 941 | 720 | 0 | 33 | 0 |
-| + | 899 | 1 904 | 761 | 0 | 40 | 0 |
-| LNE - Laboratoire national de métrologie et d'essais | 0 | 282 | 334 | 15 | 0 | 0 |
-| + | 0 | 282 | 343 | 15 | 10 | 0 |
-| + | 0 | 282 | 338 | 14 | 12 | 0 |
-| Total | 1 043 | 2 254 | 1 068 | 15 | 33 | 230 |
-| + | 924 | 2 411 | 1 087 | 15 | 43 | 0 |
-| + | 899 | 2 371 | 1 120 | 14 | 52 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GENES - Groupe des écoles nationales d'économie et statistique | Réalisation 2019 | 123 | 59 | 18 | 0 | 0 | 123 |
+| + | Prévision 2020 | 0 | 188 | 24 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 185 | 21 | 0 | 0 | 0 |
+| Groupe Mines Télécom | Réalisation 2019 | 920 | 1 913 | 716 | 0 | 33 | 107 |
+| + | Prévision 2020 | 924 | 1 941 | 720 | 0 | 33 | 0 |
+| + | Réalisation 2020 | 899 | 1 904 | 761 | 0 | 40 | 0 |
+| LNE - Laboratoire national de métrologie et d'essais | Réalisation 2019 | 0 | 282 | 334 | 15 | 0 | 0 |
+| + | Prévision 2020 | 0 | 282 | 343 | 15 | 10 | 0 |
+| + | Réalisation 2020 | 0 | 282 | 338 | 14 | 12 | 0 |
+| Total | Réalisation 2019 | 1 043 | 2 254 | 1 068 | 15 | 33 | 230 |
+| + | Prévision 2020 | 924 | 2 411 | 1 087 | 15 | 43 | 0 |
+| + | Réalisation 2020 | 899 | 2 371 | 1 120 | 14 | 52 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -20896,23 +20896,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p516-t611 pages=516 unite="(en milliers d'euros)" -->
+<!-- tableau id=p516-t611 pages=516 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 7 455 | 1 972 | 1 972 | 740 | 740 | 0 | 0 | 10 167 | 10 167 |
-| + | 8 497 | 1 582 | 1 401 | 740 | 740 | 0 | 0 | 10 819 | 10 638 |
-| Fonction suport | 6 614 | 2 477 | 2 478 | 0 | 0 | 1 293 | 1 293 | 10 384 | 10 384 |
-| + | 5 179 | 3 275 | 2 577 | 0 | 0 | 886 | 1 038 | 9 340 | 8 794 |
-| Formation continue | 1 266 | 291 | 291 | 0 | 0 | 0 | 0 | 1 557 | 1 557 |
-| + | 903 | 508 | 131 | 0 | 0 | 0 | 0 | 1 411 | 1 034 |
-| Immobilier | 0 | 1 781 | 1 532 | 0 | 0 | 352 | 352 | 2 133 | 1 884 |
-| + | 0 | 2 165 | 1 045 | 0 | 0 | 620 | 548 | 2 785 | 1 593 |
-| Recherche | 4 584 | 774 | 774 | 0 | 0 | 112 | 112 | 5 470 | 5 470 |
-| + | 4 076 | 518 | 396 | 0 | 0 | 57 | 45 | 4 651 | 4 517 |
-| Total | 19 919 | 7 295 | 7 047 | 740 | 740 | 1 757 | 1 757 | 29 711 | 29 462 |
-| + | 18 655 | 8 048 | 5 550 | 740 | 740 | 1 563 | 1 631 | 29 006 | 26 576 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial | 7 455 | 1 972 | 1 972 | 740 | 740 | 0 | 0 | 10 167 | 10 167 |
+| + | Compte financier * | 8 497 | 1 582 | 1 401 | 740 | 740 | 0 | 0 | 10 819 | 10 638 |
+| Fonction suport | Budget initial | 6 614 | 2 477 | 2 478 | 0 | 0 | 1 293 | 1 293 | 10 384 | 10 384 |
+| + | Compte financier * | 5 179 | 3 275 | 2 577 | 0 | 0 | 886 | 1 038 | 9 340 | 8 794 |
+| Formation continue | Budget initial | 1 266 | 291 | 291 | 0 | 0 | 0 | 0 | 1 557 | 1 557 |
+| + | Compte financier * | 903 | 508 | 131 | 0 | 0 | 0 | 0 | 1 411 | 1 034 |
+| Immobilier | Budget initial | 0 | 1 781 | 1 532 | 0 | 0 | 352 | 352 | 2 133 | 1 884 |
+| + | Compte financier * | 0 | 2 165 | 1 045 | 0 | 0 | 620 | 548 | 2 785 | 1 593 |
+| Recherche | Budget initial | 4 584 | 774 | 774 | 0 | 0 | 112 | 112 | 5 470 | 5 470 |
+| + | Compte financier * | 4 076 | 518 | 396 | 0 | 0 | 57 | 45 | 4 651 | 4 517 |
+| Total | Budget initial | 19 919 | 7 295 | 7 047 | 740 | 740 | 1 757 | 1 757 | 29 711 | 29 462 |
+| + | Compte financier * | 18 655 | 8 048 | 5 550 | 740 | 740 | 1 563 | 1 631 | 29 006 | 26 576 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -21219,21 +21219,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p524-t636 pages=524 unite="(en milliers d'euros)" -->
+<!-- tableau id=p524-t636 pages=524 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation | 62 966 | 27 000 | 27 011 | 0 | 0 | 1 361 | 1 171 | 91 327 | 91 148 |
-| + | 61 304 | 21 725 | 21 037 | 0 | 0 | 616 | 494 | 83 644 | 82 835 |
-| Recherche et innovation | 87 485 | 25 361 | 26 472 | 0 | 0 | 7 551 | 7 145 | 120 397 | 121 102 |
-| + | 85 461 | 16 012 | 16 831 | 0 | 0 | 8 299 | 6 555 | 109 772 | 108 847 |
-| Support | 35 726 | 37 249 | 39 578 | 0 | 0 | 24 402 | 47 865 | 97 377 | 123 168 |
-| + | 31 105 | 41 649 | 41 313 | 0 | 0 | 17 815 | 41 109 | 90 569 | 113 528 |
-| Vie étudiante | 839 | 6 078 | 6 078 | 5 620 | 5 620 | 2 854 | 2 907 | 15 392 | 15 445 |
-| + | 764 | 5 984 | 5 893 | 5 650 | 5 650 | 3 328 | 2 803 | 15 727 | 15 111 |
-| Total | 187 015 | 95 688 | 99 139 | 5 620 | 5 620 | 36 169 | 59 089 | 324 492 | 350 863 |
-| + | 178 635 | 85 370 | 85 074 | 5 650 | 5 650 | 30 058 | 50 962 | 299 712 | 320 321 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation | Budget initial | 62 966 | 27 000 | 27 011 | 0 | 0 | 1 361 | 1 171 | 91 327 | 91 148 |
+| + | Compte financier * | 61 304 | 21 725 | 21 037 | 0 | 0 | 616 | 494 | 83 644 | 82 835 |
+| Recherche et innovation | Budget initial | 87 485 | 25 361 | 26 472 | 0 | 0 | 7 551 | 7 145 | 120 397 | 121 102 |
+| + | Compte financier * | 85 461 | 16 012 | 16 831 | 0 | 0 | 8 299 | 6 555 | 109 772 | 108 847 |
+| Support | Budget initial | 35 726 | 37 249 | 39 578 | 0 | 0 | 24 402 | 47 865 | 97 377 | 123 168 |
+| + | Compte financier * | 31 105 | 41 649 | 41 313 | 0 | 0 | 17 815 | 41 109 | 90 569 | 113 528 |
+| Vie étudiante | Budget initial | 839 | 6 078 | 6 078 | 5 620 | 5 620 | 2 854 | 2 907 | 15 392 | 15 445 |
+| + | Compte financier * | 764 | 5 984 | 5 893 | 5 650 | 5 650 | 3 328 | 2 803 | 15 727 | 15 111 |
+| Total | Budget initial | 187 015 | 95 688 | 99 139 | 5 620 | 5 620 | 36 169 | 59 089 | 324 492 | 350 863 |
+| + | Compte financier * | 178 635 | 85 370 | 85 074 | 5 650 | 5 650 | 30 058 | 50 962 | 299 712 | 320 321 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -21404,19 +21404,19 @@ Les dépenses de personnel sont inférieures aux prévisions en raison du gel de
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p528-t548 pages=528 unite="(en milliers d'euros)" -->
+<!-- tableau id=p528-t548 pages=528 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Domaine marchand | 18 010 | 8 297 | 0 | 1 400 | 27 707 |
-| + | 16 958 | 6 400 | 0 | 1 180 | 24 538 |
-| Domaine public | 12 403 | 4 562 | 4 400 | 1 500 | 22 865 |
-| + | 12 450 | 3 440 | 4 192 | 946 | 21 028 |
-| Fonctions support | 12 997 | 9 786 | 0 | 4 600 | 27 383 |
-| + | 12 520 | 8 742 | 0 | 3 733 | 24 995 |
-| Total | 43 410 | 22 645 | 4 400 | 7 500 | 77 955 |
-| + | 41 928 | 18 582 | 4 192 | 5 859 | 70 561 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Domaine marchand | Budget initial | 18 010 | 8 297 | 0 | 1 400 | 27 707 |
+| + | Compte financier * | 16 958 | 6 400 | 0 | 1 180 | 24 538 |
+| Domaine public | Budget initial | 12 403 | 4 562 | 4 400 | 1 500 | 22 865 |
+| + | Compte financier * | 12 450 | 3 440 | 4 192 | 946 | 21 028 |
+| Fonctions support | Budget initial | 12 997 | 9 786 | 0 | 4 600 | 27 383 |
+| + | Compte financier * | 12 520 | 8 742 | 0 | 3 733 | 24 995 |
+| Total | Budget initial | 43 410 | 22 645 | 4 400 | 7 500 | 77 955 |
+| + | Compte financier * | 41 928 | 18 582 | 4 192 | 5 859 | 70 561 |
 
 * Voté
 <!-- /tableau -->
@@ -21543,46 +21543,46 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p534-t262 pages=534 -->
+<!-- tableau id=p534-t262 pages=534 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du vivant | 6 350 566 |  | 6 350 566 | 6 350 566 |
-| + | 6 248 494 |  | 6 248 494 |  |
-| 02 – Recherche duale en sciences et techniques de l'information et de la communication | 4 891 343 |  | 4 891 343 | 4 891 343 |
-| + | 4 659 187 |  | 4 659 187 |  |
-| 03 – Recherche duale dans le domaine aérospatial | 39 060 341 | 91 140 795 | 130 201 136 | 130 201 136 |
-| + | 28 715 771 | 66 539 043 | 95 254 814 |  |
-| 04 – Autres recherches et développements technologiques duaux | 12 576 122 |  | 12 576 122 | 12 576 122 |
-| + | 12 349 435 |  | 12 349 435 |  |
-| Total des AE prévues en LFI | 62 878 372 | 91 140 795 | 154 019 167 | 154 019 167 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -35 507 237 (hors titre 2) |  |  | -35 507 237 |  |
-| Total des AE ouvertes 118 511 930 (hors titre 2) |  |  | 118 511 930 |  |
-| Total des AE consommées | 51 972 887 | 66 539 043 | 118 511 930 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2020 | 6 350 566 |  | 6 350 566 | 6 350 566 |
+| + | Consommation 2020 | 6 248 494 |  | 6 248 494 |  |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2020 | 4 891 343 |  | 4 891 343 | 4 891 343 |
+| + | Consommation 2020 | 4 659 187 |  | 4 659 187 |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2020 | 39 060 341 | 91 140 795 | 130 201 136 | 130 201 136 |
+| + | Consommation 2020 | 28 715 771 | 66 539 043 | 95 254 814 |  |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2020 | 12 576 122 |  | 12 576 122 | 12 576 122 |
+| + | Consommation 2020 | 12 349 435 |  | 12 349 435 |  |
+| Total des AE prévues en LFI |  | 62 878 372 | 91 140 795 | 154 019 167 | 154 019 167 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -35 507 237 (hors titre 2) |  |  |  | -35 507 237 |  |
+| Total des AE ouvertes 118 511 930 (hors titre 2) |  |  |  | 118 511 930 |  |
+| Total des AE consommées |  | 51 972 887 | 66 539 043 | 118 511 930 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p534-t516 pages=534 -->
+<!-- tableau id=p534-t516 pages=534 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du vivant | 6 350 566 |  | 6 350 566 | 6 350 566 |
-| + | 6 248 494 |  | 6 248 494 |  |
-| 02 – Recherche duale en sciences et techniques de l'information et de la communication | 4 891 343 |  | 4 891 343 | 4 891 343 |
-| + | 4 659 187 |  | 4 659 187 |  |
-| 03 – Recherche duale dans le domaine aérospatial | 39 060 341 | 91 140 795 | 130 201 136 | 130 201 136 |
-| + | 28 715 771 | 66 539 043 | 95 254 814 |  |
-| 04 – Autres recherches et développements technologiques duaux | 12 576 122 |  | 12 576 122 | 12 576 122 |
-| + | 12 349 435 |  | 12 349 435 |  |
-| Total des CP prévus en LFI | 62 878 372 | 91 140 795 | 154 019 167 | 154 019 167 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -35 507 237 (hors titre 2) |  |  | -35 507 237 |  |
-| Total des CP ouverts 118 511 930 (hors titre 2) |  |  | 118 511 930 |  |
-| Total des CP consommés | 51 972 887 | 66 539 043 | 118 511 930 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2020 | 6 350 566 |  | 6 350 566 | 6 350 566 |
+| + | Consommation 2020 | 6 248 494 |  | 6 248 494 |  |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2020 | 4 891 343 |  | 4 891 343 | 4 891 343 |
+| + | Consommation 2020 | 4 659 187 |  | 4 659 187 |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2020 | 39 060 341 | 91 140 795 | 130 201 136 | 130 201 136 |
+| + | Consommation 2020 | 28 715 771 | 66 539 043 | 95 254 814 |  |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2020 | 12 576 122 |  | 12 576 122 | 12 576 122 |
+| + | Consommation 2020 | 12 349 435 |  | 12 349 435 |  |
+| Total des CP prévus en LFI |  | 62 878 372 | 91 140 795 | 154 019 167 | 154 019 167 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -35 507 237 (hors titre 2) |  |  |  | -35 507 237 |  |
+| Total des CP ouverts 118 511 930 (hors titre 2) |  |  |  | 118 511 930 |  |
+| Total des CP consommés |  | 51 972 887 | 66 539 043 | 118 511 930 |  |
 <!-- /tableau -->
 
 <!-- p. 535 -->
@@ -21592,40 +21592,40 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p535-t263 pages=535 -->
+<!-- tableau id=p535-t263 pages=535 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du vivant | 7 850 566 |  | 7 850 566 | 7 850 566 |
-| + | 7 649 049 |  |  | 7 649 049 |
-| 02 – Recherche duale en sciences et techniques de l'information et de la communication | 8 891 343 |  | 8 891 343 | 8 891 343 |
-| + | 5 566 131 |  |  | 5 566 131 |
-| 03 – Recherche duale dans le domaine aérospatial | 43 827 014 | 106 374 122 | 150 201 136 | 150 201 136 |
-| + | 28 000 000 | 68 000 000 |  | 96 000 000 |
-| 04 – Autres recherches et développements technologiques duaux | 12 576 122 |  | 12 576 122 | 12 576 122 |
-| + | 12 312 471 |  |  | 12 312 471 |
-| Total des AE prévues en LFI 73 145 045 106 374 122 |  |  | 179 519 167 | 179 519 167 |
-| Total des AE consommées 53 527 651 68 000 000 |  |  |  | 121 527 651 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2019 | 7 850 566 |  | 7 850 566 | 7 850 566 |
+| + | Consommation 2019 | 7 649 049 |  |  | 7 649 049 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2019 | 8 891 343 |  | 8 891 343 | 8 891 343 |
+| + | Consommation 2019 | 5 566 131 |  |  | 5 566 131 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2019 | 43 827 014 | 106 374 122 | 150 201 136 | 150 201 136 |
+| + | Consommation 2019 | 28 000 000 | 68 000 000 |  | 96 000 000 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2019 | 12 576 122 |  | 12 576 122 | 12 576 122 |
+| + | Consommation 2019 | 12 312 471 |  |  | 12 312 471 |
+| Total des AE prévues en LFI 73 145 045 106 374 122 |  |  |  | 179 519 167 | 179 519 167 |
+| Total des AE consommées 53 527 651 68 000 000 |  |  |  |  | 121 527 651 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p535-t476 pages=535 -->
+<!-- tableau id=p535-t476 pages=535 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du vivant | 7 850 566 |  | 7 850 566 | 7 850 566 |
-| + | 7 649 049 |  |  | 7 649 049 |
-| 02 – Recherche duale en sciences et techniques de l'information et de la communication | 8 891 343 |  | 8 891 343 | 8 891 343 |
-| + | 5 566 131 |  |  | 5 566 131 |
-| 03 – Recherche duale dans le domaine aérospatial | 43 827 014 | 106 374 122 | 150 201 136 | 150 201 136 |
-| + | 28 000 000 | 68 000 000 |  | 96 000 000 |
-| 04 – Autres recherches et développements technologiques duaux | 12 576 122 |  | 12 576 122 | 12 576 122 |
-| + | 12 312 471 |  |  | 12 312 471 |
-| Total des CP prévus en LFI 73 145 045 106 374 122 |  |  | 179 519 167 | 179 519 167 |
-| Total des CP consommés 53 527 651 68 000 000 |  |  |  | 121 527 651 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2019 | 7 850 566 |  | 7 850 566 | 7 850 566 |
+| + | Consommation 2019 | 7 649 049 |  |  | 7 649 049 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2019 | 8 891 343 |  | 8 891 343 | 8 891 343 |
+| + | Consommation 2019 | 5 566 131 |  |  | 5 566 131 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2019 | 43 827 014 | 106 374 122 | 150 201 136 | 150 201 136 |
+| + | Consommation 2019 | 28 000 000 | 68 000 000 |  | 96 000 000 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2019 | 12 576 122 |  | 12 576 122 | 12 576 122 |
+| + | Consommation 2019 | 12 312 471 |  |  | 12 312 471 |
+| Total des CP prévus en LFI 73 145 045 106 374 122 |  |  |  | 179 519 167 | 179 519 167 |
+| Total des CP consommés 53 527 651 68 000 000 |  |  |  |  | 121 527 651 |
 <!-- /tableau -->
 
 <!-- p. 536 -->
@@ -21681,25 +21681,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p537-t272 pages=537 -->
+<!-- tableau id=p537-t272 pages=537 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du vivant |  | 6 350 566 | 6 350 566 |  | 6 350 566 | 6 350 566 |
-| + |  | 6 248 494 | 6 248 494 |  | 6 248 494 | 6 248 494 |
-| 02 – Recherche duale en sciences et techniques de l'information et de la |  | 4 891 343 | 4 891 343 |  | 4 891 343 | 4 891 343 |
-| + |  | 4 659 187 | 4 659 187 |  | 4 659 187 | 4 659 187 |
-| communication |  |  |  |  |  |  |
-| 03 – Recherche duale dans le domaine aérospatial |  | 130 201 136 | 130 201 136 |  | 130 201 136 | 130 201 136 |
-| + |  | 95 254 814 | 95 254 814 |  | 95 254 814 | 95 254 814 |
-| 04 – Autres recherches et développements technologiques duaux |  | 12 576 122 | 12 576 122 |  | 12 576 122 | 12 576 122 |
-| + |  | 12 349 435 | 12 349 435 |  | 12 349 435 | 12 349 435 |
-| Total des crédits prévus en LFI * | 0 | 154 019 167 | 154 019 167 | 0 | 154 019 167 | 154 019 167 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -35 507 237 | -35 507 237 |  | -35 507 237 | -35 507 237 |
-| Total des crédits ouverts | 0 | 118 511 930 | 118 511 930 | 0 | 118 511 930 | 118 511 930 |
-| Total des crédits consommés | 0 | 118 511 930 | 118 511 930 | 0 | 118 511 930 | 118 511 930 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI |  | 6 350 566 | 6 350 566 |  | 6 350 566 | 6 350 566 |
+| + | Consommation |  | 6 248 494 | 6 248 494 |  | 6 248 494 | 6 248 494 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la | Prévision LFI |  | 4 891 343 | 4 891 343 |  | 4 891 343 | 4 891 343 |
+| + | Consommation |  | 4 659 187 | 4 659 187 |  | 4 659 187 | 4 659 187 |
+| + communication |  |  |  |  |  |  |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI |  | 130 201 136 | 130 201 136 |  | 130 201 136 | 130 201 136 |
+| + | Consommation |  | 95 254 814 | 95 254 814 |  | 95 254 814 | 95 254 814 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI |  | 12 576 122 | 12 576 122 |  | 12 576 122 | 12 576 122 |
+| + | Consommation |  | 12 349 435 | 12 349 435 |  | 12 349 435 | 12 349 435 |
+| Total des crédits prévus en LFI * |  | 0 | 154 019 167 | 154 019 167 | 0 | 154 019 167 | 154 019 167 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -35 507 237 | -35 507 237 |  | -35 507 237 | -35 507 237 |
+| Total des crédits ouverts |  | 0 | 118 511 930 | 118 511 930 | 0 | 118 511 930 | 118 511 930 |
+| Total des crédits consommés |  | 0 | 118 511 930 | 118 511 930 | 0 | 118 511 930 | 118 511 930 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -22394,38 +22394,38 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p555-t262 pages=555 -->
+<!-- tableau id=p555-t262 pages=555 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche culturelle | 5 789 556 | 503 125 | 4 692 058 |  | 10 984 739 | 12 584 739 |
-| + | 4 715 776 | 2 073 971 | 4 471 657 |  | 11 261 403 |  |
-| 03 – Culture scientifique et technique | 98 445 397 |  |  | 1 148 190 | 99 593 587 | 99 593 587 |
-| + | 94 652 521 |  |  | 3 665 305 | 98 317 826 |  |
-| Total des AE prévues en LFI | 104 234 953 | 503 125 | 4 692 058 | 1 148 190 | 110 578 326 | 112 178 326 |
-| Ouvertures / annulations par FdC et AdP +1 610 364 (hors titre 2) |  |  |  |  | \+1 610 364 |  |
-| Ouvertures / annulations hors FdC et AdP +542 284 (hors titre 2) |  |  |  |  | \+542 284 |  |
-| Total des AE ouvertes 112 730 974 (hors titre 2) |  |  |  |  | 112 730 974 |  |
-| Total des AE consommées | 99 368 297 | 2 073 971 | 4 471 657 | 3 665 305 | 109 579 229 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche culturelle | Prévision LFI 2020 | 5 789 556 | 503 125 | 4 692 058 |  | 10 984 739 | 12 584 739 |
+| + | Consommation 2020 | 4 715 776 | 2 073 971 | 4 471 657 |  | 11 261 403 |  |
+| 03 – Culture scientifique et technique | Prévision LFI 2020 | 98 445 397 |  |  | 1 148 190 | 99 593 587 | 99 593 587 |
+| + | Consommation 2020 | 94 652 521 |  |  | 3 665 305 | 98 317 826 |  |
+| Total des AE prévues en LFI |  | 104 234 953 | 503 125 | 4 692 058 | 1 148 190 | 110 578 326 | 112 178 326 |
+| Ouvertures / annulations par FdC et AdP +1 610 364 (hors titre 2) |  |  |  |  |  | \+1 610 364 |  |
+| Ouvertures / annulations hors FdC et AdP +542 284 (hors titre 2) |  |  |  |  |  | \+542 284 |  |
+| Total des AE ouvertes 112 730 974 (hors titre 2) |  |  |  |  |  | 112 730 974 |  |
+| Total des AE consommées |  | 99 368 297 | 2 073 971 | 4 471 657 | 3 665 305 | 109 579 229 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p555-t473 pages=555 -->
+<!-- tableau id=p555-t473 pages=555 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche culturelle | 5 095 058 | 503 125 | 4 692 058 |  | 10 290 241 | 11 890 241 |
-| + | 4 624 805 | 914 179 | 4 370 100 |  | 9 909 084 |  |
-| 03 – Culture scientifique et technique | 98 445 397 |  |  | 1 148 190 | 99 593 587 | 99 593 587 |
-| + | 94 652 521 |  |  | 3 665 305 | 98 317 826 |  |
-| Total des CP prévus en LFI | 103 540 455 | 503 125 | 4 692 058 | 1 148 190 | 109 883 828 | 111 483 828 |
-| Ouvertures / annulations par FdC et AdP +1 610 364 (hors titre 2) |  |  |  |  | \+1 610 364 |  |
-| Ouvertures / annulations hors FdC et AdP +82 082 (hors titre 2) |  |  |  |  | \+82 082 |  |
-| Total des CP ouverts 111 576 274 (hors titre 2) |  |  |  |  | 111 576 274 |  |
-| Total des CP consommés | 99 277 326 | 914 179 | 4 370 100 | 3 665 305 | 108 226 910 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche culturelle | Prévision LFI 2020 | 5 095 058 | 503 125 | 4 692 058 |  | 10 290 241 | 11 890 241 |
+| + | Consommation 2020 | 4 624 805 | 914 179 | 4 370 100 |  | 9 909 084 |  |
+| 03 – Culture scientifique et technique | Prévision LFI 2020 | 98 445 397 |  |  | 1 148 190 | 99 593 587 | 99 593 587 |
+| + | Consommation 2020 | 94 652 521 |  |  | 3 665 305 | 98 317 826 |  |
+| Total des CP prévus en LFI |  | 103 540 455 | 503 125 | 4 692 058 | 1 148 190 | 109 883 828 | 111 483 828 |
+| Ouvertures / annulations par FdC et AdP +1 610 364 (hors titre 2) |  |  |  |  |  | \+1 610 364 |  |
+| Ouvertures / annulations hors FdC et AdP +82 082 (hors titre 2) |  |  |  |  |  | \+82 082 |  |
+| Total des CP ouverts 111 576 274 (hors titre 2) |  |  |  |  |  | 111 576 274 |  |
+| Total des CP consommés |  | 99 277 326 | 914 179 | 4 370 100 | 3 665 305 | 108 226 910 |  |
 <!-- /tableau -->
 
 <!-- p. 556 -->
@@ -22435,32 +22435,32 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p556-t263 pages=556 -->
+<!-- tableau id=p556-t263 pages=556 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche culturelle | 5 871 750 | 503 125 | 4 692 058 |  | 11 066 933 | 12 510 928 |
-| + | 5 810 546 | 425 236 | 4 379 764 |  |  | 10 615 546 |
-| 03 – Culture scientifique et technique | 98 543 542 |  |  | 1 148 190 | 99 691 732 | 99 691 732 |
-| + | 94 750 666 |  |  | 4 132 933 |  | 98 883 599 |
-| Total des AE prévues en LFI 104 415 292 503 125 4 692 058 1 148 190 |  |  |  |  | 110 758 665 | 112 202 660 |
-| Total des AE consommées 100 561 212 425 236 4 379 764 4 132 933 |  |  |  |  |  | 109 499 145 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche culturelle | Prévision LFI 2019 | 5 871 750 | 503 125 | 4 692 058 |  | 11 066 933 | 12 510 928 |
+| + | Consommation 2019 | 5 810 546 | 425 236 | 4 379 764 |  |  | 10 615 546 |
+| 03 – Culture scientifique et technique | Prévision LFI 2019 | 98 543 542 |  |  | 1 148 190 | 99 691 732 | 99 691 732 |
+| + | Consommation 2019 | 94 750 666 |  |  | 4 132 933 |  | 98 883 599 |
+| Total des AE prévues en LFI 104 415 292 503 125 4 692 058 1 148 190 |  |  |  |  |  | 110 758 665 | 112 202 660 |
+| Total des AE consommées 100 561 212 425 236 4 379 764 4 132 933 |  |  |  |  |  |  | 109 499 145 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p556-t433 pages=556 -->
+<!-- tableau id=p556-t433 pages=556 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche culturelle | 5 095 058 | 503 125 | 4 692 058 |  | 10 290 241 | 11 734 236 |
-| + | 5 319 789 | 502 931 | 4 502 098 |  |  | 10 324 818 |
-| 03 – Culture scientifique et technique | 98 543 542 |  |  | 1 148 190 | 99 691 732 | 99 691 732 |
-| + | 94 750 666 |  |  | 4 132 933 |  | 98 883 599 |
-| Total des CP prévus en LFI 103 638 600 503 125 4 692 058 1 148 190 |  |  |  |  | 109 981 973 | 111 425 968 |
-| Total des CP consommés 100 070 455 502 931 4 502 098 4 132 933 |  |  |  |  |  | 109 208 417 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche culturelle | Prévision LFI 2019 | 5 095 058 | 503 125 | 4 692 058 |  | 10 290 241 | 11 734 236 |
+| + | Consommation 2019 | 5 319 789 | 502 931 | 4 502 098 |  |  | 10 324 818 |
+| 03 – Culture scientifique et technique | Prévision LFI 2019 | 98 543 542 |  |  | 1 148 190 | 99 691 732 | 99 691 732 |
+| + | Consommation 2019 | 94 750 666 |  |  | 4 132 933 |  | 98 883 599 |
+| Total des CP prévus en LFI 103 638 600 503 125 4 692 058 1 148 190 |  |  |  |  |  | 109 981 973 | 111 425 968 |
+| Total des CP consommés 100 070 455 502 931 4 502 098 4 132 933 |  |  |  |  |  |  | 109 208 417 |
 <!-- /tableau -->
 
 <!-- p. 557 -->
@@ -22618,20 +22618,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p560-t272 pages=560 -->
+<!-- tableau id=p560-t272 pages=560 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche culturelle |  | 10 984 739 | 12 584 739 |  | 10 290 241 | 11 890 241 |
-| + |  | 11 261 403 | 11 261 403 |  | 9 909 084 | 9 909 084 |
-| 03 – Culture scientifique et technique |  | 99 593 587 | 99 593 587 |  | 99 593 587 | 99 593 587 |
-| + |  | 98 317 826 | 98 317 826 |  | 98 317 826 | 98 317 826 |
-| Total des crédits prévus en LFI * | 0 | 110 578 326 | 110 578 326 | 0 | 109 883 828 | 109 883 828 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+2 152 648 | \+2 152 648 |  | \+1 692 446 | \+1 692 446 |
-| Total des crédits ouverts | 0 | 112 730 974 | 112 730 974 | 0 | 111 576 274 | 111 576 274 |
-| Total des crédits consommés | 0 | 109 579 229 | 109 579 229 | 0 | 108 226 910 | 108 226 910 |
-| Crédits ouverts - crédits consommés |  | \+3 151 744 | \+3 151 744 |  | \+3 349 364 | \+3 349 364 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche culturelle | Prévision LFI |  | 10 984 739 | 12 584 739 |  | 10 290 241 | 11 890 241 |
+| + | Consommation |  | 11 261 403 | 11 261 403 |  | 9 909 084 | 9 909 084 |
+| 03 – Culture scientifique et technique | Prévision LFI |  | 99 593 587 | 99 593 587 |  | 99 593 587 | 99 593 587 |
+| + | Consommation |  | 98 317 826 | 98 317 826 |  | 98 317 826 | 98 317 826 |
+| Total des crédits prévus en LFI * |  | 0 | 110 578 326 | 110 578 326 | 0 | 109 883 828 | 109 883 828 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+2 152 648 | \+2 152 648 |  | \+1 692 446 | \+1 692 446 |
+| Total des crédits ouverts |  | 0 | 112 730 974 | 112 730 974 | 0 | 111 576 274 | 111 576 274 |
+| Total des crédits consommés |  | 0 | 109 579 229 | 109 579 229 | 0 | 108 226 910 | 108 226 910 |
+| Crédits ouverts - crédits consommés |  |  | \+3 151 744 | \+3 151 744 |  | \+3 349 364 | \+3 349 364 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -23063,17 +23063,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p572-t345 pages=572 -->
+<!-- tableau id=p572-t345 pages=572 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Universcience | 0 | 1 004 | 6 | 0 | 0 | 0 |
-| + | 0 | 1 035 | 0 | 0 | 0 | 0 |
-| + | 0 | 990 | 9 | 0 | 0 | 0 |
-| Total | 0 | 1 004 | 6 | 0 | 0 | 0 |
-| + | 0 | 1 035 | 0 | 0 | 0 | 0 |
-| + | 0 | 990 | 9 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Universcience | Réalisation 2019 | 0 | 1 004 | 6 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 1 035 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 990 | 9 | 0 | 0 | 0 |
+| Total | Réalisation 2019 | 0 | 1 004 | 6 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 1 035 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 990 | 9 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -23258,27 +23258,27 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p576-t654 pages=576-577 unite="(en milliers d'euros)" -->
+<!-- tableau id=p576-t654 pages=576-577 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 38 853 | 21 351 | 0 | 0 | 24 634 | 16 934 | 63 487 | 38 285 |
-| + | 0 | 24 897 | 21 238 | 0 | 0 | 6 178 | 8 384 | 31 075 | 29 622 |
-| Collections - Activités scientifiques et de | 0 | 974 | 876 | 0 | 0 | 92 | 512 | 1 066 | 1 389 |
-| + | 0 | 695 | 685 | 0 | 0 | 59 | 330 | 754 | 1 015 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 0 | 8 795 | 9 624 | 0 | 0 | 616 | 689 | 9 412 | 10 313 |
-| + | 0 | 6 887 | 9 206 | 0 | 0 | 1 042 | 1 054 | 7 929 | 10 260 |
-| Personnel | 70 283 | 0 | 0 | 0 | 0 | 0 | 0 | 70 283 | 70 283 |
-| + | 68 730 | 0 | 0 | 0 | 0 | 0 | 0 | 68 730 | 68 730 |
-| Programmation - production culturelle et | 0 | 12 996 | 13 045 | 0 | 0 | 3 031 | 4 328 | 16 027 | 17 373 |
-| + | 0 | 7 890 | 8 129 | 0 | 0 | 2 160 | 2 445 | 10 050 | 10 574 |
-| scientifique |  |  |  |  |  |  |  |  |  |
-| Publics | 0 | 5 085 | 4 685 | 0 | 0 | 1 252 | 1 120 | 6 337 | 5 805 |
-| + | 0 | 3 367 | 3 821 | 0 | 0 | 938 | 407 | 4 305 | 4 228 |
-| Total | 70 283 | 66 703 | 49 581 | 0 | 0 | 29 625 | 23 584 | 166 611 | 143 447 |
-| + | 68 730 | 43 736 | 43 079 | 0 | 0 | 10 377 | 12 620 | 122 843 | 124 429 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 38 853 | 21 351 | 0 | 0 | 24 634 | 16 934 | 63 487 | 38 285 |
+| + | Compte financier * | 0 | 24 897 | 21 238 | 0 | 0 | 6 178 | 8 384 | 31 075 | 29 622 |
+| Collections - Activités scientifiques et de | Budget initial | 0 | 974 | 876 | 0 | 0 | 92 | 512 | 1 066 | 1 389 |
+| + | Compte financier * | 0 | 695 | 685 | 0 | 0 | 59 | 330 | 754 | 1 015 |
+| + recherche |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 0 | 8 795 | 9 624 | 0 | 0 | 616 | 689 | 9 412 | 10 313 |
+| + | Compte financier * | 0 | 6 887 | 9 206 | 0 | 0 | 1 042 | 1 054 | 7 929 | 10 260 |
+| Personnel | Budget initial | 70 283 | 0 | 0 | 0 | 0 | 0 | 0 | 70 283 | 70 283 |
+| + | Compte financier * | 68 730 | 0 | 0 | 0 | 0 | 0 | 0 | 68 730 | 68 730 |
+| Programmation - production culturelle et | Budget initial | 0 | 12 996 | 13 045 | 0 | 0 | 3 031 | 4 328 | 16 027 | 17 373 |
+| + | Compte financier * | 0 | 7 890 | 8 129 | 0 | 0 | 2 160 | 2 445 | 10 050 | 10 574 |
+| + scientifique |  |  |  |  |  |  |  |  |  |  |
+| Publics | Budget initial | 0 | 5 085 | 4 685 | 0 | 0 | 1 252 | 1 120 | 6 337 | 5 805 |
+| + | Compte financier * | 0 | 3 367 | 3 821 | 0 | 0 | 938 | 407 | 4 305 | 4 228 |
+| Total | Budget initial | 70 283 | 66 703 | 49 581 | 0 | 0 | 29 625 | 23 584 | 166 611 | 143 447 |
+| + | Compte financier * | 68 730 | 43 736 | 43 079 | 0 | 0 | 10 377 | 12 620 | 122 843 | 124 429 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -23530,38 +23530,38 @@ Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professi
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p586-t262 pages=586 -->
+<!-- tableau id=p586-t262 pages=586 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 222 237 052 | 37 533 951 | 42 101 576 | 15 279 220 | 317 151 799 | 317 151 799 |
-| + | 218 542 494 | 39 222 698 | 39 942 764 | 11 447 474 | 309 155 430 |  |
-| 02 – Recherche, développement et transfert de technologie | 2 809 785 | 31 690 538 | 4 221 317 |  | 38 721 640 | 38 721 640 |
-| + | 1 588 458 | 29 594 176 | 4 019 476 |  | 35 202 110 |  |
-| Total des AE prévues en LFI | 225 046 837 | 69 224 489 | 46 322 893 | 15 279 220 | 355 873 439 | 355 873 439 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -4 014 435 +82 082 295 (hors titre 2) |  |  |  |  | \+78 067 860 |  |
-| Total des AE ouvertes 221 032 402 212 908 897 (hors titre 2) |  |  |  |  | 433 941 299 |  |
-| Total des AE consommées | 220 130 952 | 68 816 874 | 43 962 240 | 11 447 474 | 344 357 540 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | Prévision LFI 2020 | 222 237 052 | 37 533 951 | 42 101 576 | 15 279 220 | 317 151 799 | 317 151 799 |
+| + | Consommation 2020 | 218 542 494 | 39 222 698 | 39 942 764 | 11 447 474 | 309 155 430 |  |
+| 02 – Recherche, développement et transfert de technologie | Prévision LFI 2020 | 2 809 785 | 31 690 538 | 4 221 317 |  | 38 721 640 | 38 721 640 |
+| + | Consommation 2020 | 1 588 458 | 29 594 176 | 4 019 476 |  | 35 202 110 |  |
+| Total des AE prévues en LFI |  | 225 046 837 | 69 224 489 | 46 322 893 | 15 279 220 | 355 873 439 | 355 873 439 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -4 014 435 +82 082 295 (hors titre 2) |  |  |  |  |  | \+78 067 860 |  |
+| Total des AE ouvertes 221 032 402 212 908 897 (hors titre 2) |  |  |  |  |  | 433 941 299 |  |
+| Total des AE consommées |  | 220 130 952 | 68 816 874 | 43 962 240 | 11 447 474 | 344 357 540 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p586-t473 pages=586 -->
+<!-- tableau id=p586-t473 pages=586 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 222 237 052 | 37 533 951 | 42 101 576 | 16 141 941 | 318 014 520 | 318 014 520 |
-| + | 218 542 494 | 39 222 698 | 39 942 764 | 12 487 260 | 310 195 216 |  |
-| 02 – Recherche, développement et transfert de technologie | 2 809 785 | 31 690 538 | 4 221 317 |  | 38 721 640 | 38 721 640 |
-| + | 1 588 458 | 29 594 176 | 4 019 476 |  | 35 202 110 |  |
-| Total des CP prévus en LFI | 225 046 837 | 69 224 489 | 46 322 893 | 16 141 941 | 356 736 160 | 356 736 160 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -4 014 435 -6 422 939 (hors titre 2) |  |  |  |  | -10 437 374 |  |
-| Total des CP ouverts 221 032 402 125 266 384 (hors titre 2) |  |  |  |  | 346 298 786 |  |
-| Total des CP consommés | 220 130 952 | 68 816 874 | 43 962 240 | 12 487 260 | 345 397 326 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | Prévision LFI 2020 | 222 237 052 | 37 533 951 | 42 101 576 | 16 141 941 | 318 014 520 | 318 014 520 |
+| + | Consommation 2020 | 218 542 494 | 39 222 698 | 39 942 764 | 12 487 260 | 310 195 216 |  |
+| 02 – Recherche, développement et transfert de technologie | Prévision LFI 2020 | 2 809 785 | 31 690 538 | 4 221 317 |  | 38 721 640 | 38 721 640 |
+| + | Consommation 2020 | 1 588 458 | 29 594 176 | 4 019 476 |  | 35 202 110 |  |
+| Total des CP prévus en LFI |  | 225 046 837 | 69 224 489 | 46 322 893 | 16 141 941 | 356 736 160 | 356 736 160 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -4 014 435 -6 422 939 (hors titre 2) |  |  |  |  |  | -10 437 374 |  |
+| Total des CP ouverts 221 032 402 125 266 384 (hors titre 2) |  |  |  |  |  | 346 298 786 |  |
+| Total des CP consommés |  | 220 130 952 | 68 816 874 | 43 962 240 | 12 487 260 | 345 397 326 |  |
 <!-- /tableau -->
 
 <!-- p. 587 -->
@@ -23571,32 +23571,32 @@ Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professi
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p587-t263 pages=587 -->
+<!-- tableau id=p587-t263 pages=587 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 219 116 044 | 37 413 215 | 42 389 864 | 15 780 263 | 314 699 386 | 314 699 386 |
-| + | 215 326 798 | 36 239 834 | 40 061 427 | 15 186 773 |  | 306 814 832 |
-| 02 – Recherche, développement et transfert de technologie | 3 128 404 | 29 700 628 | 4 424 819 |  | 37 253 851 | 37 253 851 |
-| + | 1 429 353 | 29 228 586 | 4 039 867 |  |  | 34 697 806 |
-| Total des AE prévues en LFI 222 244 448 67 113 843 46 814 683 15 780 263 |  |  |  |  | 351 953 237 | 351 953 237 |
-| Total des AE consommées 216 756 150 65 468 420 44 101 294 15 186 773 |  |  |  |  |  | 341 512 637 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | Prévision LFI 2019 | 219 116 044 | 37 413 215 | 42 389 864 | 15 780 263 | 314 699 386 | 314 699 386 |
+| + | Consommation 2019 | 215 326 798 | 36 239 834 | 40 061 427 | 15 186 773 |  | 306 814 832 |
+| 02 – Recherche, développement et transfert de technologie | Prévision LFI 2019 | 3 128 404 | 29 700 628 | 4 424 819 |  | 37 253 851 | 37 253 851 |
+| + | Consommation 2019 | 1 429 353 | 29 228 586 | 4 039 867 |  |  | 34 697 806 |
+| Total des AE prévues en LFI 222 244 448 67 113 843 46 814 683 15 780 263 |  |  |  |  |  | 351 953 237 | 351 953 237 |
+| Total des AE consommées 216 756 150 65 468 420 44 101 294 15 186 773 |  |  |  |  |  |  | 341 512 637 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p587-t433 pages=587 -->
+<!-- tableau id=p587-t433 pages=587 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 219 116 044 | 37 413 215 | 42 389 864 | 16 642 984 | 315 562 107 | 315 562 107 |
-| + | 215 326 798 | 36 236 081 | 40 061 427 | 15 972 725 |  | 307 597 031 |
-| 02 – Recherche, développement et transfert de technologie | 3 128 404 | 29 700 628 | 4 424 819 |  | 37 253 851 | 37 253 851 |
-| + | 1 429 353 | 29 228 586 | 4 039 867 |  |  | 34 697 806 |
-| Total des CP prévus en LFI 222 244 448 67 113 843 46 814 683 16 642 984 |  |  |  |  | 352 815 958 | 352 815 958 |
-| Total des CP consommés 216 756 150 65 464 667 44 101 294 15 972 725 |  |  |  |  |  | 342 294 837 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | Prévision LFI 2019 | 219 116 044 | 37 413 215 | 42 389 864 | 16 642 984 | 315 562 107 | 315 562 107 |
+| + | Consommation 2019 | 215 326 798 | 36 236 081 | 40 061 427 | 15 972 725 |  | 307 597 031 |
+| 02 – Recherche, développement et transfert de technologie | Prévision LFI 2019 | 3 128 404 | 29 700 628 | 4 424 819 |  | 37 253 851 | 37 253 851 |
+| + | Consommation 2019 | 1 429 353 | 29 228 586 | 4 039 867 |  |  | 34 697 806 |
+| Total des CP prévus en LFI 222 244 448 67 113 843 46 814 683 16 642 984 |  |  |  |  |  | 352 815 958 | 352 815 958 |
+| Total des CP consommés 216 756 150 65 464 667 44 101 294 15 972 725 |  |  |  |  |  |  | 342 294 837 |
 <!-- /tableau -->
 
 <!-- p. 588 -->
@@ -23725,20 +23725,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p591-t272 pages=591 -->
+<!-- tableau id=p591-t272 pages=591 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 222 237 052 | 94 914 747 | 317 151 799 | 222 237 052 | 95 777 468 | 318 014 520 |
-| + | 218 542 494 | 90 612 936 | 309 155 430 | 218 542 494 | 91 652 721 | 310 195 216 |
-| 02 – Recherche, développement et transfert de technologie | 2 809 785 | 35 911 855 | 38 721 640 | 2 809 785 | 35 911 855 | 38 721 640 |
-| + | 1 588 458 | 33 613 652 | 35 202 110 | 1 588 458 | 33 613 652 | 35 202 110 |
-| Total des crédits prévus en LFI * | 225 046 837 | 130 826 602 | 355 873 439 | 225 046 837 | 131 689 323 | 356 736 160 |
-| Ouvertures / annulations y.c. FdC et AdP | -4 014 435 | \+82 082 295 | \+78 067 860 | -4 014 435 | -6 422 939 | -10 437 374 |
-| Total des crédits ouverts | 221 032 402 | 212 908 897 | 433 941 299 | 221 032 402 | 125 266 384 | 346 298 786 |
-| Total des crédits consommés | 220 130 952 | 124 226 588 | 344 357 540 | 220 130 952 | 125 266 373 | 345 397 326 |
-| Crédits ouverts - crédits consommés | \+901 450 | \+88 682 309 | \+89 583 759 | \+901 450 | \+11 | \+901 460 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | Prévision LFI | 222 237 052 | 94 914 747 | 317 151 799 | 222 237 052 | 95 777 468 | 318 014 520 |
+| + | Consommation | 218 542 494 | 90 612 936 | 309 155 430 | 218 542 494 | 91 652 721 | 310 195 216 |
+| 02 – Recherche, développement et transfert de technologie | Prévision LFI | 2 809 785 | 35 911 855 | 38 721 640 | 2 809 785 | 35 911 855 | 38 721 640 |
+| + | Consommation | 1 588 458 | 33 613 652 | 35 202 110 | 1 588 458 | 33 613 652 | 35 202 110 |
+| Total des crédits prévus en LFI * |  | 225 046 837 | 130 826 602 | 355 873 439 | 225 046 837 | 131 689 323 | 356 736 160 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -4 014 435 | \+82 082 295 | \+78 067 860 | -4 014 435 | -6 422 939 | -10 437 374 |
+| Total des crédits ouverts |  | 221 032 402 | 212 908 897 | 433 941 299 | 221 032 402 | 125 266 384 | 346 298 786 |
+| Total des crédits consommés |  | 220 130 952 | 124 226 588 | 344 357 540 | 220 130 952 | 125 266 373 | 345 397 326 |
+| Crédits ouverts - crédits consommés |  | \+901 450 | \+88 682 309 | \+89 583 759 | \+901 450 | \+11 | \+901 460 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -24352,20 +24352,20 @@ S'agissant du financement des Associations de coordination technique agricole et
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p605-t182 pages=605 -->
+<!-- tableau id=p605-t182 pages=605 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Associations de coordination technique agricole et des industries agroalimentaires | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 51 | 0 | 0 | 0 |
-| Ecoles d'enseignement supérieur agricole et vétérinaire | 2 736 | 1 051 | 315 | 11 | 0 | 0 |
-| + | 2 747 | 1 202 | 314 | 14 | 0 | 0 |
-| + | 2 727 | 1 042 | 322 | 9 | 0 | 0 |
-| Total | 2 736 | 1 051 | 315 | 11 | 0 | 0 |
-| + | 2 747 | 1 202 | 314 | 14 | 0 | 0 |
-| + | 2 727 | 1 042 | 373 | 9 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Associations de coordination technique agricole et des industries agroalimentaires | Réalisation 2019 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 0 | 51 | 0 | 0 | 0 |
+| Ecoles d'enseignement supérieur agricole et vétérinaire | Réalisation 2019 | 2 736 | 1 051 | 315 | 11 | 0 | 0 |
+| + | Prévision 2020 | 2 747 | 1 202 | 314 | 14 | 0 | 0 |
+| + | Réalisation 2020 | 2 727 | 1 042 | 322 | 9 | 0 | 0 |
+| Total | Réalisation 2019 | 2 736 | 1 051 | 315 | 11 | 0 | 0 |
+| + | Prévision 2020 | 2 747 | 1 202 | 314 | 14 | 0 | 0 |
+| + | Réalisation 2020 | 2 727 | 1 042 | 373 | 9 | 0 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->

@@ -206,21 +206,21 @@ Source des données : Direction générale du Trésor.
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t243 pages=11 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune |  | 16 000 000 000 | 16 000 000 000 |  |
-| + |  | 14 330 000 000 | 13 488 509 371 |  |
-| Avances à des organismes distincts de l'État et gérant des services publics |  | 56 000 000 | 56 000 000 |  |
-| + |  | 52 914 421 | 27 914 421 |  |
-| Avances à des services de l'État |  | 112 612 547 | 112 612 547 |  |
-| + |  | 112 612 547 | 106 612 547 |  |
-| Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des |  | 15 000 000 | 15 000 000 |  |
-| + |  | 0 | 0 |  |
-| victimes du Benfluorex |  |  |  |  |
-| Total | 16 300 041 571 | 16 183 612 547 | 16 183 612 547 | \+116 429 024 |
-| + | 13 740 505 135 | 14 495 526 968 | 13 623 036 339 | \+117 468 796 |
-| Solde cumulé du compte depuis sa création |  |  |  | -2 052 467 978 |
+<!-- tableau id=p011-t243 pages=11 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 16 000 000 000 | 16 000 000 000 |  |
+| + | Exécution |  | 14 330 000 000 | 13 488 509 371 |  |
+| Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI |  | 56 000 000 | 56 000 000 |  |
+| + | Exécution |  | 52 914 421 | 27 914 421 |  |
+| Avances à des services de l'État | Prévision LFI |  | 112 612 547 | 112 612 547 |  |
+| + | Exécution |  | 112 612 547 | 106 612 547 |  |
+| Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
+| + | Exécution |  | 0 | 0 |  |
+| + victimes du Benfluorex |  |  |  |  |  |
+| Total | Prévision LFI | 16 300 041 571 | 16 183 612 547 | 16 183 612 547 | \+116 429 024 |
+| + | Exécution | 13 740 505 135 | 14 495 526 968 | 13 623 036 339 | \+117 468 796 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -2 052 467 978 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

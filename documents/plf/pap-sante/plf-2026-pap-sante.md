@@ -269,39 +269,39 @@ En France, l’espérance de vie s’allonge régulièrement. Ces années suppl�
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 219 499 664 |  |  | 211 729 644 |  |  |
-| + | 210 471 256 | -4,11 % |  | 213 801 236 | \+0,98 % |  |
-| 11 – Pilotage de la politique de santé publique | 52 747 240 |  |  | 52 777 220 |  |  |
-| + | 44 897 240 | -14,88 % |  | 44 927 220 | -14,87 % |  |
-| 12 – Santé des populations | 919 887 |  |  | 919 887 |  |  |
-| + | 919 887 |  |  | 919 887 |  |  |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 43 532 163 |  |  | 43 532 163 |  |  |
-| + | 53 132 163 | \+22,05 % |  | 53 132 163 | \+22,05 % |  |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 28 269 998 |  |  | 28 269 998 |  |  |
-| + | 28 109 998 | -0,57 % |  | 28 109 998 | -0,57 % |  |
-| 16 – Veille et sécurité sanitaire | 19 426 322 |  |  | 19 426 322 |  |  |
-| + | 7 607 914 | -60,84 % |  | 7 607 914 | -60,84 % |  |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 4 261 537 |  |  | 4 261 537 |  |  |
-| + | 4 261 537 |  |  | 4 261 537 |  |  |
-| 19 – Modernisation de l'offre de soins | 70 342 517 |  |  | 62 542 517 |  |  |
-| + | 71 542 517 | \+1,71 % |  | 74 842 517 | \+19,67 % |  |
-| 183 – Protection maladie | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| 02 – Aide médicale de l'Etat | 1 208 300 000 |  |  | 1 208 300 000 |  |  |
-| + | 1 208 300 000 |  |  | 1 208 300 000 |  |  |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 |  |  | 8 000 000 |  |  |
-| + | 8 000 000 |  |  | 8 000 000 |  |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | 54 000 000 |  |  | 54 000 000 |  |  |
-| + | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
-| Résilience (FRR) européenne au titre du volet « |  |  |  |  |  |  |
-| Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |  |
-| 02 – Ségur investissement du PNRR | 54 000 000 |  |  | 54 000 000 |  |  |
-| + | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
-| Totaux | 1 489 799 664 |  |  | 1 482 029 644 |  |  |
-| + | 1 668 771 256 | \+12,01 % |  | 1 672 101 236 | \+12,83 % |  |
+<!-- tableau id=p012-t239 pages=12 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | LFI 2025 | 219 499 664 |  |  | 211 729 644 |  |  |
+| + | PLF 2026 | 210 471 256 | -4,11 % |  | 213 801 236 | \+0,98 % |  |
+| 11 – Pilotage de la politique de santé publique | LFI 2025 | 52 747 240 |  |  | 52 777 220 |  |  |
+| + | PLF 2026 | 44 897 240 | -14,88 % |  | 44 927 220 | -14,87 % |  |
+| 12 – Santé des populations | LFI 2025 | 919 887 |  |  | 919 887 |  |  |
+| + | PLF 2026 | 919 887 |  |  | 919 887 |  |  |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | LFI 2025 | 43 532 163 |  |  | 43 532 163 |  |  |
+| + | PLF 2026 | 53 132 163 | \+22,05 % |  | 53 132 163 | \+22,05 % |  |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | LFI 2025 | 28 269 998 |  |  | 28 269 998 |  |  |
+| + | PLF 2026 | 28 109 998 | -0,57 % |  | 28 109 998 | -0,57 % |  |
+| 16 – Veille et sécurité sanitaire | LFI 2025 | 19 426 322 |  |  | 19 426 322 |  |  |
+| + | PLF 2026 | 7 607 914 | -60,84 % |  | 7 607 914 | -60,84 % |  |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | LFI 2025 | 4 261 537 |  |  | 4 261 537 |  |  |
+| + | PLF 2026 | 4 261 537 |  |  | 4 261 537 |  |  |
+| 19 – Modernisation de l'offre de soins | LFI 2025 | 70 342 517 |  |  | 62 542 517 |  |  |
+| + | PLF 2026 | 71 542 517 | \+1,71 % |  | 74 842 517 | \+19,67 % |  |
+| 183 – Protection maladie | LFI 2025 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | PLF 2026 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| 02 – Aide médicale de l'Etat | LFI 2025 | 1 208 300 000 |  |  | 1 208 300 000 |  |  |
+| + | PLF 2026 | 1 208 300 000 |  |  | 1 208 300 000 |  |  |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2025 | 8 000 000 |  |  | 8 000 000 |  |  |
+| + | PLF 2026 | 8 000 000 |  |  | 8 000 000 |  |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
+| + | PLF 2026 | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
+| + Résilience (FRR) européenne au titre du volet « |  |  |  |  |  |  |  |
+| + Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |  |  |
+| 02 – Ségur investissement du PNRR | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
+| + | PLF 2026 | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
+| Totaux | LFI 2025 | 1 489 799 664 |  |  | 1 482 029 644 |  |  |
+| + | PLF 2026 | 1 668 771 256 | \+12,01 % |  | 1 672 101 236 | \+12,83 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -719,52 +719,52 @@ Cette cible garantit enfin la poursuite de la démarche de sécurisation des pro
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p026-t267 pages=26 -->
+<!-- tableau id=p026-t267 pages=26 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique | 21 367 967 | 0 | 31 379 273 | 52 747 240 | 0 |
-| + | 3 233 300 | 0 | 41 663 940 | 44 897 240 | 0 |
-| 12 – Santé des populations | 0 | 0 | 919 887 | 919 887 | 0 |
-| + | 0 | 0 | 919 887 | 919 887 | 0 |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 43 532 163 | 0 | 0 | 43 532 163 | 0 |
-| + | 53 132 163 | 0 | 0 | 53 132 163 | 0 |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 28 269 998 | 0 | 0 | 28 269 998 | 0 |
-| + | 28 109 998 | 0 | 0 | 28 109 998 | 0 |
-| 16 – Veille et sécurité sanitaire | 19 426 322 | 0 | 0 | 19 426 322 | 0 |
-| + | 7 607 914 | 0 | 0 | 7 607 914 | 0 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
-| + | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
-| 19 – Modernisation de l'offre de soins | 4 242 517 | 700 000 | 65 400 000 | 70 342 517 | 0 |
-| + | 4 242 517 | 700 000 | 66 600 000 | 71 542 517 | 0 |
-| Totaux | 116 838 967 | 700 000 | 101 960 697 | 219 499 664 | 0 |
-| + | 96 325 892 | 700 000 | 113 445 364 | 210 471 256 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | LFI 2025 | 21 367 967 | 0 | 31 379 273 | 52 747 240 | 0 |
+| + | PLF 2026 | 3 233 300 | 0 | 41 663 940 | 44 897 240 | 0 |
+| 12 – Santé des populations | LFI 2025 | 0 | 0 | 919 887 | 919 887 | 0 |
+| + | PLF 2026 | 0 | 0 | 919 887 | 919 887 | 0 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | LFI 2025 | 43 532 163 | 0 | 0 | 43 532 163 | 0 |
+| + | PLF 2026 | 53 132 163 | 0 | 0 | 53 132 163 | 0 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | LFI 2025 | 28 269 998 | 0 | 0 | 28 269 998 | 0 |
+| + | PLF 2026 | 28 109 998 | 0 | 0 | 28 109 998 | 0 |
+| 16 – Veille et sécurité sanitaire | LFI 2025 | 19 426 322 | 0 | 0 | 19 426 322 | 0 |
+| + | PLF 2026 | 7 607 914 | 0 | 0 | 7 607 914 | 0 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | LFI 2025 | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
+| + | PLF 2026 | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
+| 19 – Modernisation de l'offre de soins | LFI 2025 | 4 242 517 | 700 000 | 65 400 000 | 70 342 517 | 0 |
+| + | PLF 2026 | 4 242 517 | 700 000 | 66 600 000 | 71 542 517 | 0 |
+| Totaux | LFI 2025 | 116 838 967 | 700 000 | 101 960 697 | 219 499 664 | 0 |
+| + | PLF 2026 | 96 325 892 | 700 000 | 113 445 364 | 210 471 256 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p026-t528 pages=26 -->
+<!-- tableau id=p026-t528 pages=26 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique | 21 397 947 | 0 | 31 379 273 | 52 777 220 | 0 |
-| + | 3 263 280 | 0 | 41 663 940 | 44 927 220 | 0 |
-| 12 – Santé des populations | 0 | 0 | 919 887 | 919 887 | 0 |
-| + | 0 | 0 | 919 887 | 919 887 | 0 |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 43 532 163 | 0 | 0 | 43 532 163 | 0 |
-| + | 53 132 163 | 0 | 0 | 53 132 163 | 0 |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 28 269 998 | 0 | 0 | 28 269 998 | 0 |
-| + | 28 109 998 | 0 | 0 | 28 109 998 | 0 |
-| 16 – Veille et sécurité sanitaire | 19 426 322 | 0 | 0 | 19 426 322 | 0 |
-| + | 7 607 914 | 0 | 0 | 7 607 914 | 0 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
-| + | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
-| 19 – Modernisation de l'offre de soins | 4 242 517 | 700 000 | 57 600 000 | 62 542 517 | 0 |
-| + | 4 242 517 | 700 000 | 69 900 000 | 74 842 517 | 0 |
-| Totaux | 116 868 947 | 700 000 | 94 160 697 | 211 729 644 | 0 |
-| + | 96 355 872 | 700 000 | 116 745 364 | 213 801 236 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | LFI 2025 | 21 397 947 | 0 | 31 379 273 | 52 777 220 | 0 |
+| + | PLF 2026 | 3 263 280 | 0 | 41 663 940 | 44 927 220 | 0 |
+| 12 – Santé des populations | LFI 2025 | 0 | 0 | 919 887 | 919 887 | 0 |
+| + | PLF 2026 | 0 | 0 | 919 887 | 919 887 | 0 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | LFI 2025 | 43 532 163 | 0 | 0 | 43 532 163 | 0 |
+| + | PLF 2026 | 53 132 163 | 0 | 0 | 53 132 163 | 0 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | LFI 2025 | 28 269 998 | 0 | 0 | 28 269 998 | 0 |
+| + | PLF 2026 | 28 109 998 | 0 | 0 | 28 109 998 | 0 |
+| 16 – Veille et sécurité sanitaire | LFI 2025 | 19 426 322 | 0 | 0 | 19 426 322 | 0 |
+| + | PLF 2026 | 7 607 914 | 0 | 0 | 7 607 914 | 0 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | LFI 2025 | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
+| + | PLF 2026 | 0 | 0 | 4 261 537 | 4 261 537 | 0 |
+| 19 – Modernisation de l'offre de soins | LFI 2025 | 4 242 517 | 700 000 | 57 600 000 | 62 542 517 | 0 |
+| + | PLF 2026 | 4 242 517 | 700 000 | 69 900 000 | 74 842 517 | 0 |
+| Totaux | LFI 2025 | 116 868 947 | 700 000 | 94 160 697 | 211 729 644 | 0 |
+| + | PLF 2026 | 96 355 872 | 700 000 | 116 745 364 | 213 801 236 | 0 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -772,58 +772,54 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p027-t152 pages=27 -->
+<!-- tableau id=p027-t152 pages=27 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 700 000 |  | 700 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| 3 - Dépenses de fonctionnement | 116 838 967 |  | 116 868 947 |  |
-| + | 96 325 892 |  | 96 355 872 |  |
-| + | 126 522 046 |  | 129 222 046 |  |
-| + | 116 622 046 |  | 123 622 046 |  |
-| 6 - Dépenses d’intervention | 101 960 697 |  | 94 160 697 |  |
-| + | 113 445 364 |  | 116 745 364 |  |
-| + | 70 457 710 |  | 70 487 690 |  |
-| + | 70 378 345 |  | 70 408 325 |  |
-| Totaux | 219 499 664 |  | 211 729 644 |  |
-| + | 210 471 256 |  | 213 801 236 |  |
-| + | 197 679 756 |  | 200 409 736 |  |
-| + | 187 700 391 |  | 194 730 371 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 700 000 |  | 700 000 |  |
+| + | PLF 2026 | 700 000 |  | 700 000 |  |
+| + | Prévision indicative 2027 | 700 000 |  | 700 000 |  |
+| + | Prévision indicative 2028 | 700 000 |  | 700 000 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 116 838 967 |  | 116 868 947 |  |
+| + | PLF 2026 | 96 325 892 |  | 96 355 872 |  |
+| + | Prévision indicative 2027 | 126 522 046 |  | 129 222 046 |  |
+| + | Prévision indicative 2028 | 116 622 046 |  | 123 622 046 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 101 960 697 |  | 94 160 697 |  |
+| + | PLF 2026 | 113 445 364 |  | 116 745 364 |  |
+| + | Prévision indicative 2027 | 70 457 710 |  | 70 487 690 |  |
+| + | Prévision indicative 2028 | 70 378 345 |  | 70 408 325 |  |
+| Totaux | LFI 2025 | 219 499 664 |  | 211 729 644 |  |
+| + | PLF 2026 | 210 471 256 |  | 213 801 236 |  |
+| + | Prévision indicative 2027 | 197 679 756 |  | 200 409 736 |  |
+| + | Prévision indicative 2028 | 187 700 391 |  | 194 730 371 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p027-t490 pages=27 -->
+<!-- tableau id=p027-t490 pages=27 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 700 000 | 0 | 700 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| 21 – Rémunérations d’activité | 700 000 | 0 | 700 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| › 3 – Dépenses de fonctionnement | 116 838 967 | 0 | 116 868 947 | 0 |
-| + | 96 325 892 | 0 | 96 355 872 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 61 359 438 | 0 | 61 389 418 | 0 |
-| + | 31 246 363 | 0 | 31 276 343 | 0 |
-| 32 – Subventions pour charges de service public | 55 479 529 | 0 | 55 479 529 | 0 |
-| + | 65 079 529 | 0 | 65 079 529 | 0 |
-| › 6 – Dépenses d’intervention | 101 960 697 | 0 | 94 160 697 | 0 |
-| + | 113 445 364 | 0 | 116 745 364 | 0 |
-| 61 – Transferts aux ménages | 30 379 273 | 0 | 30 379 273 | 0 |
-| + | 41 663 940 | 0 | 41 663 940 | 0 |
-| 64 – Transferts aux autres collectivités | 71 581 424 | 0 | 63 781 424 | 0 |
-| + | 71 781 424 | 0 | 75 081 424 | 0 |
-| Totaux | 219 499 664 | 0 | 211 729 644 | 0 |
-| + | 210 471 256 | 0 | 213 801 236 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 700 000 | 0 | 700 000 | 0 |
+| + | PLF 2026 | 700 000 | 0 | 700 000 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 700 000 | 0 | 700 000 | 0 |
+| + | PLF 2026 | 700 000 | 0 | 700 000 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2025 | 116 838 967 | 0 | 116 868 947 | 0 |
+| + | PLF 2026 | 96 325 892 | 0 | 96 355 872 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 61 359 438 | 0 | 61 389 418 | 0 |
+| + | PLF 2026 | 31 246 363 | 0 | 31 276 343 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 55 479 529 | 0 | 55 479 529 | 0 |
+| + | PLF 2026 | 65 079 529 | 0 | 65 079 529 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 101 960 697 | 0 | 94 160 697 | 0 |
+| + | PLF 2026 | 113 445 364 | 0 | 116 745 364 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 30 379 273 | 0 | 30 379 273 | 0 |
+| + | PLF 2026 | 41 663 940 | 0 | 41 663 940 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 71 581 424 | 0 | 63 781 424 | 0 |
+| + | PLF 2026 | 71 781 424 | 0 | 75 081 424 | 0 |
+| Totaux | LFI 2025 | 219 499 664 | 0 | 211 729 644 | 0 |
+| + | PLF 2026 | 210 471 256 | 0 | 213 801 236 | 0 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -2157,53 +2153,49 @@ La crise sanitaire avait eu un impact limité sur cet indicateur compte tenu de 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p073-t267 pages=73 -->
+<!-- tableau id=p073-t267 pages=73 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Aide médicale de l'Etat | 1 208 300 000 | 0 |
-| + | 1 208 300 000 | 0 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 | 0 |
-| + | 8 000 000 | 0 |
-| Totaux | 1 216 300 000 | 0 |
-| + | 1 216 300 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | LFI 2025 | 1 208 300 000 | 0 |
+| + | PLF 2026 | 1 208 300 000 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2025 | 8 000 000 | 0 |
+| + | PLF 2026 | 8 000 000 | 0 |
+| Totaux | LFI 2025 | 1 216 300 000 | 0 |
+| + | PLF 2026 | 1 216 300 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p073-t420 pages=73 -->
+<!-- tableau id=p073-t420 pages=73 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Aide médicale de l'Etat | 1 208 300 000 | 0 |
-| + | 1 208 300 000 | 0 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 | 0 |
-| + | 8 000 000 | 0 |
-| Totaux | 1 216 300 000 | 0 |
-| + | 1 216 300 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | LFI 2025 | 1 208 300 000 | 0 |
+| + | PLF 2026 | 1 208 300 000 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2025 | 8 000 000 | 0 |
+| + | PLF 2026 | 8 000 000 | 0 |
+| Totaux | LFI 2025 | 1 216 300 000 | 0 |
+| + | PLF 2026 | 1 216 300 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p073-t618 pages=73 -->
+<!-- tableau id=p073-t618 pages=73 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 1 216 300 000 |  | 1 216 300 000 |  |
-| + | 1 216 300 000 |  | 1 216 300 000 |  |
-| + | 1 216 300 000 |  | 1 216 300 000 |  |
-| + | 1 216 300 000 |  | 1 216 300 000 |  |
-| Totaux | 1 216 300 000 |  | 1 216 300 000 |  |
-| + | 1 216 300 000 |  | 1 216 300 000 |  |
-| + | 1 216 300 000 |  | 1 216 300 000 |  |
-| + | 1 216 300 000 |  | 1 216 300 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 1 216 300 000 |  | 1 216 300 000 |  |
+| + | PLF 2026 | 1 216 300 000 |  | 1 216 300 000 |  |
+| + | Prévision indicative 2027 | 1 216 300 000 |  | 1 216 300 000 |  |
+| + | Prévision indicative 2028 | 1 216 300 000 |  | 1 216 300 000 |  |
+| Totaux | LFI 2025 | 1 216 300 000 |  | 1 216 300 000 |  |
+| + | PLF 2026 | 1 216 300 000 |  | 1 216 300 000 |  |
+| + | Prévision indicative 2027 | 1 216 300 000 |  | 1 216 300 000 |  |
+| + | Prévision indicative 2028 | 1 216 300 000 |  | 1 216 300 000 |  |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2211,17 +2203,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p074-t209 pages=74 -->
+<!-- tableau id=p074-t209 pages=74 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
-| + | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
-| 61 – Transferts aux ménages | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
-| + | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
-| Totaux | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
-| + | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
+| + | PLF 2026 | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
+| + | PLF 2026 | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
+| Totaux | LFI 2025 | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
+| + | PLF 2026 | 1 216 300 000 | 0 | 1 216 300 000 | 0 |
 <!-- /tableau -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
@@ -2800,23 +2792,19 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p093-t599 pages=93 -->
+<!-- tableau id=p093-t599 pages=93 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 54 000 000 |  | 54 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| Totaux | 54 000 000 |  | 54 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 54 000 000 |  | 54 000 000 |  |
+| + | PLF 2026 | 242 000 000 |  | 242 000 000 |  |
+| + | Prévision indicative 2027 | 242 000 000 |  | 242 000 000 |  |
+| + | Prévision indicative 2028 | 242 000 000 |  | 242 000 000 |  |
+| Totaux | LFI 2025 | 54 000 000 |  | 54 000 000 |  |
+| + | PLF 2026 | 242 000 000 |  | 242 000 000 |  |
+| + | Prévision indicative 2027 | 242 000 000 |  | 242 000 000 |  |
+| + | Prévision indicative 2028 | 242 000 000 |  | 242 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -2824,17 +2812,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p094-t152 pages=94 -->
+<!-- tableau id=p094-t152 pages=94 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 54 000 000 | 0 | 54 000 000 | 0 |
-| + | 242 000 000 | 0 | 242 000 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 54 000 000 | 0 | 54 000 000 | 0 |
-| + | 242 000 000 | 0 | 242 000 000 | 0 |
-| Totaux | 54 000 000 | 0 | 54 000 000 | 0 |
-| + | 242 000 000 | 0 | 242 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 54 000 000 | 0 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 | 242 000 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 54 000 000 | 0 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 | 242 000 000 | 0 |
+| Totaux | LFI 2025 | 54 000 000 | 0 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 | 242 000 000 | 0 |
 <!-- /tableau -->
 
 ## Justification au premier euro

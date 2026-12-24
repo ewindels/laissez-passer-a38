@@ -286,46 +286,45 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t231 pages=13 -->
+<!-- tableau id=p013-t231 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 177 – Prévention de l'exclusion et insertion des personnes vulnérables | 1 315 843 037 | 1 365 960 333 | 1 315 843 037 | 1 365 960 333 |
-| + | 1 470 336 500 | 1 590 260 397 | 1 469 242 068 | 1 591 274 923 |
-| › 11 – Prévention de l'exclusion | 56 256 650 | 60 911 798 | 56 256 650 | 60 911 798 |
-| + | 65 296 205 | 64 999 745 | 65 309 555 | 65 020 323 |
-| › 12 – Hébergement et logement adapté | 1 242 455 421 | 1 289 364 935 | 1 242 455 421 | 1 289 364 935 |
-| + | 1 387 153 682 | 1 508 474 086 | 1 386 197 786 | 1 508 951 894 |
-| › 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 17 130 966 | 15 683 600 | 17 130 966 | 15 683 600 |
-| + | 17 886 613 | 16 786 566 | 17 734 727 | 17 302 706 |
-| 109 – Aide à l'accès au logement | 5 104 782 759 | 10 984 317 723 | 5 104 782 759 | 10 984 317 723 |
-| + | 5 192 617 471 | 10 754 317 721 | 5 192 617 471 | 10 754 317 721 |
-| › 01 – Aides personnelles | 5 087 688 259 | 10 966 949 723 | 5 087 688 259 | 10 966 949 723 |
-| + | 5 176 723 940 | 10 743 115 591 | 5 176 723 940 | 10 743 115 591 |
-| › 02 – Information relative au logement et accompagnement des publics en difficulté | 8 094 500 | 8 068 000 | 8 094 500 | 8 068 000 |
-| + | 7 545 505 | 7 427 998 | 7 545 505 | 7 427 998 |
-| › 03 – Sécurisation des risques locatifs(libellé modifié) | 9 000 000 | 9 300 000 | 9 000 000 | 9 300 000 |
-| + | 8 348 026 | 3 774 132 | 8 348 026 | 3 774 132 |
-| 135 – Urbanisme, territoires et amélioration de l'habitat | 584 427 131 | 606 490 043 | 582 355 631 | 503 890 043 |
-| + | 469 644 033 | 465 463 544 | 514 024 929 | 457 831 740 |
-| › 01 – Construction locative et amélioration du parc | 459 647 256 | 388 816 848 | 457 829 666 | 371 216 848 |
-| + | 391 833 270 | 293 569 981 | 413 110 187 | 306 916 195 |
-| › 02 – Soutien à l'accession à la propriété | 4 100 000 | 3 895 000 | 4 100 000 | 3 895 000 |
-| + | 4 076 000 | 3 583 400 | 4 076 000 | 3 583 400 |
-| › 03 – Lutte contre l'habitat indigne | 6 502 500 | 4 820 000 | 6 502 500 | 4 820 000 |
-| + | 5 495 751 | 4 781 729 | 5 125 076 | 5 078 307 |
-| › 04 – Réglementation, politique technique et qualité de la construction | 51 227 247 | 48 875 565 | 51 177 399 | 48 875 565 |
-| + | 18 527 883 | 72 409 320 | 27 151 087 | 68 577 061 |
-| › 05 – Soutien | 17 189 087 | 15 058 000 | 17 189 087 | 15 058 000 |
-| + | 16 379 086 | 17 477 454 | 17 507 594 | 17 960 713 |
-| › 07 – Urbanisme et aménagement | 45 761 041 | 145 024 630 | 45 556 979 | 60 024 630 |
-| + | 33 332 043 | 73 641 660 | 47 054 985 | 55 716 064 |
-| › 08 – Grand Paris |  |  |  |  |
-| 337 – Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
-| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat | 689 341 454 | 660 619 702 | 689 341 454 | 660 619 702 |
-| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires "(libellé modifié) | 114 745 887 | 116 573 150 | 114 745 887 | 116 573 150 |
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 177 – Prévention de l'exclusion et insertion des personnes vulnérables | Prévision LFI y.c. FDC et ADP | 1 315 843 037 | 1 365 960 333 | 1 315 843 037 | 1 365 960 333 |
+| + | Consommation | 1 470 336 500 | 1 590 260 397 | 1 469 242 068 | 1 591 274 923 |
+| › 11 – Prévention de l'exclusion | Prévision LFI y.c. FDC et ADP | 56 256 650 | 60 911 798 | 56 256 650 | 60 911 798 |
+| + | Consommation | 65 296 205 | 64 999 745 | 65 309 555 | 65 020 323 |
+| › 12 – Hébergement et logement adapté | Prévision LFI y.c. FDC et ADP | 1 242 455 421 | 1 289 364 935 | 1 242 455 421 | 1 289 364 935 |
+| + | Consommation | 1 387 153 682 | 1 508 474 086 | 1 386 197 786 | 1 508 951 894 |
+| › 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI y.c. FDC et ADP | 17 130 966 | 15 683 600 | 17 130 966 | 15 683 600 |
+| + | Consommation | 17 886 613 | 16 786 566 | 17 734 727 | 17 302 706 |
+| 109 – Aide à l'accès au logement | Prévision LFI y.c. FDC et ADP | 5 104 782 759 | 10 984 317 723 | 5 104 782 759 | 10 984 317 723 |
+| + | Consommation | 5 192 617 471 | 10 754 317 721 | 5 192 617 471 | 10 754 317 721 |
+| › 01 – Aides personnelles | Prévision LFI y.c. FDC et ADP | 5 087 688 259 | 10 966 949 723 | 5 087 688 259 | 10 966 949 723 |
+| + | Consommation | 5 176 723 940 | 10 743 115 591 | 5 176 723 940 | 10 743 115 591 |
+| › 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI y.c. FDC et ADP | 8 094 500 | 8 068 000 | 8 094 500 | 8 068 000 |
+| + | Consommation | 7 545 505 | 7 427 998 | 7 545 505 | 7 427 998 |
+| › 03 – Sécurisation des risques locatifs(libellé modifié) | Prévision LFI y.c. FDC et ADP | 9 000 000 | 9 300 000 | 9 000 000 | 9 300 000 |
+| + | Consommation | 8 348 026 | 3 774 132 | 8 348 026 | 3 774 132 |
+| 135 – Urbanisme, territoires et amélioration de l'habitat | Prévision LFI y.c. FDC et ADP | 584 427 131 | 606 490 043 | 582 355 631 | 503 890 043 |
+| + | Consommation | 469 644 033 | 465 463 544 | 514 024 929 | 457 831 740 |
+| › 01 – Construction locative et amélioration du parc | Prévision LFI y.c. FDC et ADP | 459 647 256 | 388 816 848 | 457 829 666 | 371 216 848 |
+| + | Consommation | 391 833 270 | 293 569 981 | 413 110 187 | 306 916 195 |
+| › 02 – Soutien à l'accession à la propriété | Prévision LFI y.c. FDC et ADP | 4 100 000 | 3 895 000 | 4 100 000 | 3 895 000 |
+| + | Consommation | 4 076 000 | 3 583 400 | 4 076 000 | 3 583 400 |
+| › 03 – Lutte contre l'habitat indigne | Prévision LFI y.c. FDC et ADP | 6 502 500 | 4 820 000 | 6 502 500 | 4 820 000 |
+| + | Consommation | 5 495 751 | 4 781 729 | 5 125 076 | 5 078 307 |
+| › 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI y.c. FDC et ADP | 51 227 247 | 48 875 565 | 51 177 399 | 48 875 565 |
+| + | Consommation | 18 527 883 | 72 409 320 | 27 151 087 | 68 577 061 |
+| › 05 – Soutien | Prévision LFI y.c. FDC et ADP | 17 189 087 | 15 058 000 | 17 189 087 | 15 058 000 |
+| + | Consommation | 16 379 086 | 17 477 454 | 17 507 594 | 17 960 713 |
+| › 07 – Urbanisme et aménagement | Prévision LFI y.c. FDC et ADP | 45 761 041 | 145 024 630 | 45 556 979 | 60 024 630 |
+| + | Consommation | 33 332 043 | 73 641 660 | 47 054 985 | 55 716 064 |
+| › 08 – Grand Paris |  |  |  |  |  |
+| 337 – Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) |  | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
+| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat |  | 689 341 454 | 660 619 702 | 689 341 454 | 660 619 702 |
+| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires "(libellé modifié) |  | 114 745 887 | 116 573 150 | 114 745 887 | 116 573 150 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -333,38 +332,38 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t243 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| 177 / Prévention de l'exclusion et insertion des personnes vulnérables | 1 315 843 037 | 1 365 960 333 | 1 315 843 037 | 1 365 960 333 |
-| + | 1 470 336 500 | 1 590 260 397 | 1 469 242 068 | 1 591 274 923 |
-| › Titre 3. Dépenses de fonctionnement | 200 000 | 200 000 | 200 000 | 200 000 |
-| + | 2 879 664 | 8 494 399 | 1 618 191 | 9 774 151 |
-| › Titre 6. Dépenses d’intervention | 1 315 643 037 | 1 365 760 333 | 1 315 643 037 | 1 365 760 333 |
-| + | 1 467 456 836 | 1 581 765 998 | 1 467 623 877 | 1 581 500 772 |
-| 109 / Aide à l'accès au logement | 5 104 782 759 | 10 984 317 723 | 5 104 782 759 | 10 984 317 723 |
-| + | 5 192 617 471 | 10 754 317 721 | 5 192 617 471 | 10 754 317 721 |
-| › Titre 6. Dépenses d’intervention | 5 104 782 759 | 10 984 317 723 | 5 104 782 759 | 10 984 317 723 |
-| + | 5 192 617 471 | 10 754 317 721 | 5 192 617 471 | 10 754 317 721 |
-| 135 / Urbanisme, territoires et amélioration de l'habitat | 584 427 131 | 606 490 043 | 582 355 631 | 503 890 043 |
-| + | 469 644 033 | 465 463 544 | 514 024 929 | 457 831 740 |
-| › Titre 3. Dépenses de fonctionnement | 83 854 086 | 80 491 844 | 256 795 366 | 296 491 844 |
-| + | 43 698 342 | 12 070 451 | 51 774 689 | 12 387 399 |
-| › Titre 5. Dépenses d’investissement | 4 965 510 | 4 655 595 | 4 965 510 | 4 655 595 |
-| + | -3 696 928 | 3 180 968 | 619 776 | 2 211 615 |
-| › Titre 6. Dépenses d’intervention | 495 607 535 | 521 342 604 | 320 594 755 | 202 742 604 |
-| + | 429 642 619 | 449 824 125 | 461 630 464 | 443 232 726 |
-| › Titre 7. Dépenses d’opérations financières |  | 388 000 |  | 0 |
-| 337 / Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
-| Total des crédits prévus | 7 809 140 268 | 13 733 960 951 | 7 807 068 768 | 13 631 360 951 |
-| Total des crédits consommés dont : | 7 132 598 004 | 12 810 041 662 | 7 175 884 468 | 12 803 424 384 |
-| Titre 3. Dépenses de fonctionnement | 84 054 086 | 80 691 844 | 256 995 366 | 296 691 844 |
-| + | 46 578 006 | 20 564 850 | 53 392 880 | 22 161 550 |
-| Titre 5. Dépenses d’investissement | 4 965 510 | 4 655 595 | 4 965 510 | 4 655 595 |
-| + | -3 696 928 | 3 180 968 | 619 776 | 2 211 615 |
-| Titre 6. Dépenses d’intervention | 6 916 033 331 | 12 871 420 660 | 6 741 020 551 | 12 552 820 660 |
-| + | 7 089 716 926 | 12 785 907 844 | 7 121 871 812 | 12 779 051 219 |
-| Titre 7. Dépenses d’opérations financières |  | 388 000 |  | 0 |
+<!-- tableau id=p014-t243 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 177 / Prévention de l'exclusion et insertion des personnes vulnérables | Prévision LFI y.c. FDC et ADP | 1 315 843 037 | 1 365 960 333 | 1 315 843 037 | 1 365 960 333 |
+| + | Consommation | 1 470 336 500 | 1 590 260 397 | 1 469 242 068 | 1 591 274 923 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 200 000 | 200 000 | 200 000 | 200 000 |
+| + | Consommation | 2 879 664 | 8 494 399 | 1 618 191 | 9 774 151 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 315 643 037 | 1 365 760 333 | 1 315 643 037 | 1 365 760 333 |
+| + | Consommation | 1 467 456 836 | 1 581 765 998 | 1 467 623 877 | 1 581 500 772 |
+| 109 / Aide à l'accès au logement | Prévision LFI y.c. FDC et ADP | 5 104 782 759 | 10 984 317 723 | 5 104 782 759 | 10 984 317 723 |
+| + | Consommation | 5 192 617 471 | 10 754 317 721 | 5 192 617 471 | 10 754 317 721 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 5 104 782 759 | 10 984 317 723 | 5 104 782 759 | 10 984 317 723 |
+| + | Consommation | 5 192 617 471 | 10 754 317 721 | 5 192 617 471 | 10 754 317 721 |
+| 135 / Urbanisme, territoires et amélioration de l'habitat | Prévision LFI y.c. FDC et ADP | 584 427 131 | 606 490 043 | 582 355 631 | 503 890 043 |
+| + | Consommation | 469 644 033 | 465 463 544 | 514 024 929 | 457 831 740 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 83 854 086 | 80 491 844 | 256 795 366 | 296 491 844 |
+| + | Consommation | 43 698 342 | 12 070 451 | 51 774 689 | 12 387 399 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 4 965 510 | 4 655 595 | 4 965 510 | 4 655 595 |
+| + | Consommation | -3 696 928 | 3 180 968 | 619 776 | 2 211 615 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 495 607 535 | 521 342 604 | 320 594 755 | 202 742 604 |
+| + | Consommation | 429 642 619 | 449 824 125 | 461 630 464 | 443 232 726 |
+| › Titre 7. Dépenses d’opérations financières |  |  | 388 000 |  | 0 |
+| 337 / Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) |  | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
+| Total des crédits prévus |  | 7 809 140 268 | 13 733 960 951 | 7 807 068 768 | 13 631 360 951 |
+| Total des crédits consommés dont : |  | 7 132 598 004 | 12 810 041 662 | 7 175 884 468 | 12 803 424 384 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 84 054 086 | 80 691 844 | 256 995 366 | 296 691 844 |
+| + | Consommation | 46 578 006 | 20 564 850 | 53 392 880 | 22 161 550 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 4 965 510 | 4 655 595 | 4 965 510 | 4 655 595 |
+| + | Consommation | -3 696 928 | 3 180 968 | 619 776 | 2 211 615 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 6 916 033 331 | 12 871 420 660 | 6 741 020 551 | 12 552 820 660 |
+| + | Consommation | 7 089 716 926 | 12 785 907 844 | 7 121 871 812 | 12 779 051 219 |
+| Titre 7. Dépenses d’opérations financières |  |  | 388 000 |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -737,44 +736,44 @@ Indicateur 1.5 « Écart type des coûts moyens régionaux d’une place en CHRS
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p033-t255 pages=33 -->
+<!-- tableau id=p033-t255 pages=33 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 60 911 798 | 60 911 798 | 60 911 798 |
-| + | 107 833 | 64 891 912 | 64 999 745 |  |
-| 12 – Hébergement et logement adapté |  | 1 289 364 935 | 1 289 364 935 | 1 289 364 935 |
-| + | 6 882 969 | 1 501 591 117 | 1 508 474 086 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | 200 000 | 15 483 600 | 15 683 600 | 15 683 600 |
-| + | 1 503 597 | 15 282 969 | 16 786 566 |  |
-| sociale |  |  |  |  |
-| Total des AE prévues en LFI | 200 000 | 1 365 760 333 | 1 365 960 333 | 1 365 960 333 |
-| Ouvertures par voie de FDC et ADP | \+688 591 |  | \+688 591 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+224 631 095 |  | \+224 631 095 |  |
-| Total des AE ouvertes | 1 591 280 019 |  | 1 591 280 019 |  |
-| Total des AE consommées | 8 494 399 | 1 581 765 998 | 1 590 260 397 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2015 |  | 60 911 798 | 60 911 798 | 60 911 798 |
+| + | Consommation 2015 | 107 833 | 64 891 912 | 64 999 745 |  |
+| 12 – Hébergement et logement adapté | Prévision LFI 2015 |  | 1 289 364 935 | 1 289 364 935 | 1 289 364 935 |
+| + | Consommation 2015 | 6 882 969 | 1 501 591 117 | 1 508 474 086 |  |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2015 | 200 000 | 15 483 600 | 15 683 600 | 15 683 600 |
+| + | Consommation 2015 | 1 503 597 | 15 282 969 | 16 786 566 |  |
+| + sociale |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 200 000 | 1 365 760 333 | 1 365 960 333 | 1 365 960 333 |
+| Ouvertures par voie de FDC et ADP |  | \+688 591 |  | \+688 591 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+224 631 095 |  | \+224 631 095 |  |
+| Total des AE ouvertes |  | 1 591 280 019 |  | 1 591 280 019 |  |
+| Total des AE consommées |  | 8 494 399 | 1 581 765 998 | 1 590 260 397 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t488 pages=33 -->
+<!-- tableau id=p033-t488 pages=33 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 60 911 798 | 60 911 798 | 60 911 798 |
-| + | 85 830 | 64 934 493 | 65 020 323 |  |
-| 12 – Hébergement et logement adapté |  | 1 289 364 935 | 1 289 364 935 | 1 289 364 935 |
-| + | 7 442 293 | 1 501 509 601 | 1 508 951 894 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | 200 000 | 15 483 600 | 15 683 600 | 15 683 600 |
-| + | 2 246 028 | 15 056 678 | 17 302 706 |  |
-| sociale |  |  |  |  |
-| Total des CP prévus en LFI | 200 000 | 1 365 760 333 | 1 365 960 333 | 1 365 960 333 |
-| Ouvertures par voie de FDC et ADP | \+688 591 |  | \+688 591 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+226 668 884 |  | \+226 668 884 |  |
-| Total des CP ouverts | 1 593 317 808 |  | 1 593 317 808 |  |
-| Total des CP consommés | 9 774 151 | 1 581 500 772 | 1 591 274 923 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2015 |  | 60 911 798 | 60 911 798 | 60 911 798 |
+| + | Consommation 2015 | 85 830 | 64 934 493 | 65 020 323 |  |
+| 12 – Hébergement et logement adapté | Prévision LFI 2015 |  | 1 289 364 935 | 1 289 364 935 | 1 289 364 935 |
+| + | Consommation 2015 | 7 442 293 | 1 501 509 601 | 1 508 951 894 |  |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2015 | 200 000 | 15 483 600 | 15 683 600 | 15 683 600 |
+| + | Consommation 2015 | 2 246 028 | 15 056 678 | 17 302 706 |  |
+| + sociale |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 200 000 | 1 365 760 333 | 1 365 960 333 | 1 365 960 333 |
+| Ouvertures par voie de FDC et ADP |  | \+688 591 |  | \+688 591 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+226 668 884 |  | \+226 668 884 |  |
+| Total des CP ouverts |  | 1 593 317 808 |  | 1 593 317 808 |  |
+| Total des CP consommés |  | 9 774 151 | 1 581 500 772 | 1 591 274 923 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -784,38 +783,38 @@ Indicateur 1.5 « Écart type des coûts moyens régionaux d’une place en CHRS
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 56 256 650 | 56 256 650 | 56 256 650 |
-| + | 55 150 | 65 241 055 |  | 65 296 205 |
-| 12 – Hébergement et logement adapté |  | 1 242 455 421 | 1 242 455 421 | 1 242 455 421 |
-| + | 1 421 568 | 1 385 732 114 |  | 1 387 153 682 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
-| + | 1 402 946 | 16 483 667 |  | 17 886 613 |
-| sociale |  |  |  |  |
-| Total des AE prévues en LFI | 200 000 | 1 315 643 037 | 1 315 843 037 | 1 315 843 037 |
-| Total des AE consommées | 2 879 664 | 1 467 456 836 |  | 1 470 336 500 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2014 |  | 56 256 650 | 56 256 650 | 56 256 650 |
+| + | Consommation 2014 | 55 150 | 65 241 055 |  | 65 296 205 |
+| 12 – Hébergement et logement adapté | Prévision LFI 2014 |  | 1 242 455 421 | 1 242 455 421 | 1 242 455 421 |
+| + | Consommation 2014 | 1 421 568 | 1 385 732 114 |  | 1 387 153 682 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2014 | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
+| + | Consommation 2014 | 1 402 946 | 16 483 667 |  | 17 886 613 |
+| + sociale |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 200 000 | 1 315 643 037 | 1 315 843 037 | 1 315 843 037 |
+| Total des AE consommées |  | 2 879 664 | 1 467 456 836 |  | 1 470 336 500 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t450 pages=34 -->
+<!-- tableau id=p034-t450 pages=34 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 56 256 650 | 56 256 650 | 56 256 650 |
-| + | 56 750 | 65 252 805 |  | 65 309 555 |
-| 12 – Hébergement et logement adapté |  | 1 242 455 421 | 1 242 455 421 | 1 242 455 421 |
-| + | 375 381 | 1 385 822 405 |  | 1 386 197 786 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
-| + | 1 186 060 | 16 548 667 |  | 17 734 727 |
-| sociale |  |  |  |  |
-| Total des CP prévus en LFI | 200 000 | 1 315 643 037 | 1 315 843 037 | 1 315 843 037 |
-| Total des CP consommés | 1 618 191 | 1 467 623 877 |  | 1 469 242 068 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2014 |  | 56 256 650 | 56 256 650 | 56 256 650 |
+| + | Consommation 2014 | 56 750 | 65 252 805 |  | 65 309 555 |
+| 12 – Hébergement et logement adapté | Prévision LFI 2014 |  | 1 242 455 421 | 1 242 455 421 | 1 242 455 421 |
+| + | Consommation 2014 | 375 381 | 1 385 822 405 |  | 1 386 197 786 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2014 | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
+| + | Consommation 2014 | 1 186 060 | 16 548 667 |  | 17 734 727 |
+| + sociale |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 200 000 | 1 315 643 037 | 1 315 843 037 | 1 315 843 037 |
+| Total des CP consommés |  | 1 618 191 | 1 467 623 877 |  | 1 469 242 068 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -973,23 +972,23 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (10)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p040-t224 pages=40 -->
+<!-- tableau id=p040-t224 pages=40 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 60 911 798 | 60 911 798 |  | 60 911 798 | 60 911 798 |
-| + |  | 64 999 745 | 64 999 745 |  | 65 020 323 | 65 020 323 |
-| 12 – Hébergement et logement adapté |  | 1 289 364 935 | 1 289 364 935 |  | 1 289 364 935 | 1 289 364 935 |
-| + |  | 1 508 474 086 | 1 508 474 086 |  | 1 508 951 894 | 1 508 951 894 |
-| 14 – Conduite et animation des politiques de l'hébergement et de |  | 15 683 600 | 15 683 600 |  | 15 683 600 | 15 683 600 |
-| + |  | 16 786 566 | 16 786 566 |  | 17 302 706 | 17 302 706 |
-| l'inclusion sociale |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 1 365 960 333 | 1 365 960 333 |  | 1 365 960 333 | 1 365 960 333 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+225 319 686 | \+225 319 686 | 0 | \+227 357 475 | \+227 357 475 |
-| Total des crédits ouverts | 0 | 1 591 280 019 | 1 591 280 019 | 0 | 1 593 317 808 | 1 593 317 808 |
-| Total des crédits consommés |  | 1 590 260 397 | 1 590 260 397 |  | 1 591 274 923 | 1 591 274 923 |
-| Crédits ouverts - crédits consommés | 0 | \+1 019 622 | \+1 019 622 | 0 | \+2 042 885 | \+2 042 885 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI |  | 60 911 798 | 60 911 798 |  | 60 911 798 | 60 911 798 |
+| + | Consommation |  | 64 999 745 | 64 999 745 |  | 65 020 323 | 65 020 323 |
+| 12 – Hébergement et logement adapté | Prévision LFI |  | 1 289 364 935 | 1 289 364 935 |  | 1 289 364 935 | 1 289 364 935 |
+| + | Consommation |  | 1 508 474 086 | 1 508 474 086 |  | 1 508 951 894 | 1 508 951 894 |
+| 14 – Conduite et animation des politiques de l'hébergement et de | Prévision LFI |  | 15 683 600 | 15 683 600 |  | 15 683 600 | 15 683 600 |
+| + | Consommation |  | 16 786 566 | 16 786 566 |  | 17 302 706 | 17 302 706 |
+| + l'inclusion sociale |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 1 365 960 333 | 1 365 960 333 |  | 1 365 960 333 | 1 365 960 333 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+225 319 686 | \+225 319 686 | 0 | \+227 357 475 | \+227 357 475 |
+| Total des crédits ouverts |  | 0 | 1 591 280 019 | 1 591 280 019 | 0 | 1 593 317 808 | 1 593 317 808 |
+| Total des crédits consommés |  |  | 1 590 260 397 | 1 590 260 397 |  | 1 591 274 923 | 1 591 274 923 |
+| Crédits ouverts - crédits consommés |  | 0 | \+1 019 622 | \+1 019 622 | 0 | \+2 042 885 | \+2 042 885 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1566,44 +1565,44 @@ Cependant, seule une reprise économique durable se traduisant par un retour à 
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p065-t255 pages=65 -->
+<!-- tableau id=p065-t255 pages=65 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Aides personnelles | 10 966 949 723 | 10 966 949 723 |
-| + | 10 743 115 591 |  |
-| 02 – Information relative au logement et accompagnement des publics en | 8 068 000 | 8 068 000 |
-| + | 7 427 998 |  |
-| difficulté |  |  |
-| 03 – Sécurisation des risques locatifs(libellé modifié) | 9 300 000 | 9 300 000 |
-| + | 3 774 132 |  |
-| Total des AE prévues en LFI | 10 984 317 723 | 10 984 317 723 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+70 443 477 |  |
-| Total des AE ouvertes | 11 054 761 200 |  |
-| Total des AE consommées | 10 754 317 721 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2015 | 10 966 949 723 | 10 966 949 723 |
+| + | Consommation 2015 | 10 743 115 591 |  |
+| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2015 | 8 068 000 | 8 068 000 |
+| + | Consommation 2015 | 7 427 998 |  |
+| + difficulté |  |  |  |
+| 03 – Sécurisation des risques locatifs(libellé modifié) | Prévision LFI 2015 | 9 300 000 | 9 300 000 |
+| + | Consommation 2015 | 3 774 132 |  |
+| Total des AE prévues en LFI |  | 10 984 317 723 | 10 984 317 723 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+70 443 477 |  |
+| Total des AE ouvertes |  | 11 054 761 200 |  |
+| Total des AE consommées |  | 10 754 317 721 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p065-t494 pages=65 -->
+<!-- tableau id=p065-t494 pages=65 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Aides personnelles | 10 966 949 723 | 10 966 949 723 |
-| + | 10 743 115 591 |  |
-| 02 – Information relative au logement et accompagnement des publics en | 8 068 000 | 8 068 000 |
-| + | 7 427 998 |  |
-| difficulté |  |  |
-| 03 – Sécurisation des risques locatifs(libellé modifié) | 9 300 000 | 9 300 000 |
-| + | 3 774 132 |  |
-| Total des CP prévus en LFI | 10 984 317 723 | 10 984 317 723 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+70 443 477 |  |
-| Total des CP ouverts | 11 054 761 200 |  |
-| Total des CP consommés | 10 754 317 721 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2015 | 10 966 949 723 | 10 966 949 723 |
+| + | Consommation 2015 | 10 743 115 591 |  |
+| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2015 | 8 068 000 | 8 068 000 |
+| + | Consommation 2015 | 7 427 998 |  |
+| + difficulté |  |  |  |
+| 03 – Sécurisation des risques locatifs(libellé modifié) | Prévision LFI 2015 | 9 300 000 | 9 300 000 |
+| + | Consommation 2015 | 3 774 132 |  |
+| Total des CP prévus en LFI |  | 10 984 317 723 | 10 984 317 723 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+70 443 477 |  |
+| Total des CP ouverts |  | 11 054 761 200 |  |
+| Total des CP consommés |  | 10 754 317 721 |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -1613,38 +1612,38 @@ Cependant, seule une reprise économique durable se traduisant par un retour à 
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p066-t255 pages=66 -->
+<!-- tableau id=p066-t255 pages=66 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Aides personnelles | 5 087 688 259 | 5 087 688 259 |
-| + | 5 176 723 940 | 5 176 723 940 |
-| 02 – Information relative au logement et accompagnement des publics en | 8 094 500 | 8 094 500 |
-| + | 7 545 505 | 7 545 505 |
-| difficulté |  |  |
-| 03 – Sécurisation des risques locatifs(libellé modifié) | 9 000 000 | 9 000 000 |
-| + | 8 348 026 | 8 348 026 |
-| Total des AE prévues en LFI | 5 104 782 759 | 5 104 782 759 |
-| Total des AE consommées | 5 192 617 471 | 5 192 617 471 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2014 | 5 087 688 259 | 5 087 688 259 |
+| + | Consommation 2014 | 5 176 723 940 | 5 176 723 940 |
+| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2014 | 8 094 500 | 8 094 500 |
+| + | Consommation 2014 | 7 545 505 | 7 545 505 |
+| + difficulté |  |  |  |
+| 03 – Sécurisation des risques locatifs(libellé modifié) | Prévision LFI 2014 | 9 000 000 | 9 000 000 |
+| + | Consommation 2014 | 8 348 026 | 8 348 026 |
+| Total des AE prévues en LFI |  | 5 104 782 759 | 5 104 782 759 |
+| Total des AE consommées |  | 5 192 617 471 | 5 192 617 471 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p066-t450 pages=66 -->
+<!-- tableau id=p066-t450 pages=66 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Aides personnelles | 5 087 688 259 | 5 087 688 259 |
-| + | 5 176 723 940 | 5 176 723 940 |
-| 02 – Information relative au logement et accompagnement des publics en | 8 094 500 | 8 094 500 |
-| + | 7 545 505 | 7 545 505 |
-| difficulté |  |  |
-| 03 – Sécurisation des risques locatifs(libellé modifié) | 9 000 000 | 9 000 000 |
-| + | 8 348 026 | 8 348 026 |
-| Total des CP prévus en LFI | 5 104 782 759 | 5 104 782 759 |
-| Total des CP consommés | 5 192 617 471 | 5 192 617 471 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2014 | 5 087 688 259 | 5 087 688 259 |
+| + | Consommation 2014 | 5 176 723 940 | 5 176 723 940 |
+| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2014 | 8 094 500 | 8 094 500 |
+| + | Consommation 2014 | 7 545 505 | 7 545 505 |
+| + difficulté |  |  |  |
+| 03 – Sécurisation des risques locatifs(libellé modifié) | Prévision LFI 2014 | 9 000 000 | 9 000 000 |
+| + | Consommation 2014 | 8 348 026 | 8 348 026 |
+| Total des CP prévus en LFI |  | 5 104 782 759 | 5 104 782 759 |
+| Total des CP consommés |  | 5 192 617 471 | 5 192 617 471 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -1752,23 +1751,23 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p071-t224 pages=71 -->
+<!-- tableau id=p071-t224 pages=71 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 10 966 949 723 | 10 966 949 723 |  | 10 966 949 723 | 10 966 949 723 |
-| + |  | 10 743 115 591 | 10 743 115 591 |  | 10 743 115 591 | 10 743 115 591 |
-| 02 – Information relative au logement et accompagnement des publics en |  | 8 068 000 | 8 068 000 |  | 8 068 000 | 8 068 000 |
-| + |  | 7 427 998 | 7 427 998 |  | 7 427 998 | 7 427 998 |
-| difficulté |  |  |  |  |  |  |
-| 03 – Sécurisation des risques locatifs(libellé modifié) |  | 9 300 000 | 9 300 000 |  | 9 300 000 | 9 300 000 |
-| + |  | 3 774 132 | 3 774 132 |  | 3 774 132 | 3 774 132 |
-| Total des crédits prévus en LFI |  | 10 984 317 723 | 10 984 317 723 |  | 10 984 317 723 | 10 984 317 723 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+70 443 477 | \+70 443 477 | 0 | \+70 443 477 | \+70 443 477 |
-| Total des crédits ouverts | 0 | 11 054 761 200 | 11 054 761 200 | 0 | 11 054 761 200 | 11 054 761 200 |
-| Total des crédits consommés |  | 10 754 317 721 | 10 754 317 721 |  | 10 754 317 721 | 10 754 317 721 |
-| Crédits ouverts - crédits consommés | 0 | \+300 443 479 | \+300 443 479 | 0 | \+300 443 479 | \+300 443 479 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI |  | 10 966 949 723 | 10 966 949 723 |  | 10 966 949 723 | 10 966 949 723 |
+| + | Consommation |  | 10 743 115 591 | 10 743 115 591 |  | 10 743 115 591 | 10 743 115 591 |
+| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 8 068 000 | 8 068 000 |  | 8 068 000 | 8 068 000 |
+| + | Consommation |  | 7 427 998 | 7 427 998 |  | 7 427 998 | 7 427 998 |
+| + difficulté |  |  |  |  |  |  |  |
+| 03 – Sécurisation des risques locatifs(libellé modifié) | Prévision LFI |  | 9 300 000 | 9 300 000 |  | 9 300 000 | 9 300 000 |
+| + | Consommation |  | 3 774 132 | 3 774 132 |  | 3 774 132 | 3 774 132 |
+| Total des crédits prévus en LFI |  |  | 10 984 317 723 | 10 984 317 723 |  | 10 984 317 723 | 10 984 317 723 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+70 443 477 | \+70 443 477 | 0 | \+70 443 477 | \+70 443 477 |
+| Total des crédits ouverts |  | 0 | 11 054 761 200 | 11 054 761 200 | 0 | 11 054 761 200 | 11 054 761 200 |
+| Total des crédits consommés |  |  | 10 754 317 721 | 10 754 317 721 |  | 10 754 317 721 | 10 754 317 721 |
+| Crédits ouverts - crédits consommés |  | 0 | \+300 443 479 | \+300 443 479 | 0 | \+300 443 479 | \+300 443 479 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2504,29 +2503,29 @@ S'agissant de l'indicateur de sécurité juridique, l'objectif fixé de ne pas d
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p096-t255 pages=96 -->
+<!-- tableau id=p096-t255 pages=96 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc | 5 000 000 |  | 375 816 848 |  | 380 816 848 | 388 816 848 |
-| + | 344 072 |  | 293 225 909 |  | 293 569 981 |  |
-| 02 – Soutien à l'accession à la propriété | 3 895 000 |  |  |  | 3 895 000 | 3 895 000 |
-| + | 3 583 400 |  |  |  | 3 583 400 |  |
-| 03 – Lutte contre l'habitat indigne | 804 000 |  | 4 016 000 |  | 4 820 000 | 4 820 000 |
-| + | 2 171 525 |  | 2 610 204 |  | 4 781 729 |  |
-| 04 – Réglementation, politique technique et qualité de la construction | 44 098 914 |  | 4 776 651 |  | 48 875 565 | 48 875 565 |
-| + | -13 125 141 |  | 85 147 461 | 387 000 | 72 409 320 |  |
-| 05 – Soutien | 10 229 405 | 4 655 595 | 13 000 |  | 14 898 000 | 15 058 000 |
-| + | 12 663 560 | 3 180 968 | 1 631 926 | 1 000 | 17 477 454 |  |
-| 07 – Urbanisme et aménagement | 8 204 525 |  | 136 720 105 |  | 144 924 630 | 145 024 630 |
-| + | 6 433 035 |  | 67 208 625 |  | 73 641 660 |  |
-| 08 – Grand Paris |  |  |  |  |  |  |
-| Total des AE prévues en LFI | 72 231 844 | 4 655 595 | 521 342 604 |  | 598 230 043 | 606 490 043 |
-| Ouvertures par voie de FDC et ADP | \+223 556 885 |  |  |  | \+223 556 885 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+104 233 503 |  |  |  | \+104 233 503 |  |
-| Total des AE ouvertes | 926 020 431 |  |  |  | 926 020 431 |  |
-| Total des AE consommées | 12 070 451 | 3 180 968 | 449 824 125 | 388 000 | 465 463 544 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2015 | 5 000 000 |  | 375 816 848 |  | 380 816 848 | 388 816 848 |
+| + | Consommation 2015 | 344 072 |  | 293 225 909 |  | 293 569 981 |  |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2015 | 3 895 000 |  |  |  | 3 895 000 | 3 895 000 |
+| + | Consommation 2015 | 3 583 400 |  |  |  | 3 583 400 |  |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2015 | 804 000 |  | 4 016 000 |  | 4 820 000 | 4 820 000 |
+| + | Consommation 2015 | 2 171 525 |  | 2 610 204 |  | 4 781 729 |  |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2015 | 44 098 914 |  | 4 776 651 |  | 48 875 565 | 48 875 565 |
+| + | Consommation 2015 | -13 125 141 |  | 85 147 461 | 387 000 | 72 409 320 |  |
+| 05 – Soutien | Prévision LFI 2015 | 10 229 405 | 4 655 595 | 13 000 |  | 14 898 000 | 15 058 000 |
+| + | Consommation 2015 | 12 663 560 | 3 180 968 | 1 631 926 | 1 000 | 17 477 454 |  |
+| 07 – Urbanisme et aménagement | Prévision LFI 2015 | 8 204 525 |  | 136 720 105 |  | 144 924 630 | 145 024 630 |
+| + | Consommation 2015 | 6 433 035 |  | 67 208 625 |  | 73 641 660 |  |
+| 08 – Grand Paris |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 72 231 844 | 4 655 595 | 521 342 604 |  | 598 230 043 | 606 490 043 |
+| Ouvertures par voie de FDC et ADP |  | \+223 556 885 |  |  |  | \+223 556 885 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+104 233 503 |  |  |  | \+104 233 503 |  |
+| Total des AE ouvertes |  | 926 020 431 |  |  |  | 926 020 431 |  |
+| Total des AE consommées |  | 12 070 451 | 3 180 968 | 449 824 125 | 388 000 | 465 463 544 |  |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -2534,29 +2533,29 @@ S'agissant de l'indicateur de sécurité juridique, l'objectif fixé de ne pas d
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p097-t256 pages=97 -->
+<!-- tableau id=p097-t256 pages=97 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc | 5 000 000 |  | 142 216 848 |  | 147 216 848 | 371 216 848 |
-| + | 2 346 414 |  | 304 569 781 |  | 306 916 195 |  |
-| 02 – Soutien à l'accession à la propriété | 3 895 000 |  |  |  | 3 895 000 | 3 895 000 |
-| + | 3 583 400 |  |  |  | 3 583 400 |  |
-| 03 – Lutte contre l'habitat indigne | 804 000 |  | 4 016 000 |  | 4 820 000 | 4 820 000 |
-| + | 2 559 115 |  | 2 519 192 |  | 5 078 307 |  |
-| 04 – Réglementation, politique technique et qualité de la construction | 44 098 914 |  | 4 776 651 |  | 48 875 565 | 48 875 565 |
-| + | -16 769 447 |  | 85 346 508 | 0 | 68 577 061 |  |
-| 05 – Soutien | 10 229 405 | 4 655 595 | 13 000 |  | 14 898 000 | 15 058 000 |
-| + | 13 412 139 | 2 211 615 | 2 336 959 | 0 | 17 960 713 |  |
-| 07 – Urbanisme et aménagement | 8 204 525 |  | 51 720 105 |  | 59 924 630 | 60 024 630 |
-| + | 7 255 778 |  | 48 460 286 |  | 55 716 064 |  |
-| 08 – Grand Paris |  |  |  |  |  |  |
-| Total des CP prévus en LFI | 72 231 844 | 4 655 595 | 202 742 604 |  | 279 630 043 | 503 890 043 |
-| Ouvertures par voie de FDC et ADP | \+223 556 885 |  |  |  | \+223 556 885 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+107 539 951 |  |  |  | \+107 539 951 |  |
-| Total des CP ouverts | 610 726 879 |  |  |  | 610 726 879 |  |
-| Total des CP consommés | 12 387 399 | 2 211 615 | 443 232 726 | 0 | 457 831 740 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2015 | 5 000 000 |  | 142 216 848 |  | 147 216 848 | 371 216 848 |
+| + | Consommation 2015 | 2 346 414 |  | 304 569 781 |  | 306 916 195 |  |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2015 | 3 895 000 |  |  |  | 3 895 000 | 3 895 000 |
+| + | Consommation 2015 | 3 583 400 |  |  |  | 3 583 400 |  |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2015 | 804 000 |  | 4 016 000 |  | 4 820 000 | 4 820 000 |
+| + | Consommation 2015 | 2 559 115 |  | 2 519 192 |  | 5 078 307 |  |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2015 | 44 098 914 |  | 4 776 651 |  | 48 875 565 | 48 875 565 |
+| + | Consommation 2015 | -16 769 447 |  | 85 346 508 | 0 | 68 577 061 |  |
+| 05 – Soutien | Prévision LFI 2015 | 10 229 405 | 4 655 595 | 13 000 |  | 14 898 000 | 15 058 000 |
+| + | Consommation 2015 | 13 412 139 | 2 211 615 | 2 336 959 | 0 | 17 960 713 |  |
+| 07 – Urbanisme et aménagement | Prévision LFI 2015 | 8 204 525 |  | 51 720 105 |  | 59 924 630 | 60 024 630 |
+| + | Consommation 2015 | 7 255 778 |  | 48 460 286 |  | 55 716 064 |  |
+| 08 – Grand Paris |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 72 231 844 | 4 655 595 | 202 742 604 |  | 279 630 043 | 503 890 043 |
+| Ouvertures par voie de FDC et ADP |  | \+223 556 885 |  |  |  | \+223 556 885 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+107 539 951 |  |  |  | \+107 539 951 |  |
+| Total des CP ouverts |  | 610 726 879 |  |  |  | 610 726 879 |  |
+| Total des CP consommés |  | 12 387 399 | 2 211 615 | 443 232 726 | 0 | 457 831 740 |  |
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -2566,48 +2565,48 @@ S'agissant de l'indicateur de sécurité juridique, l'objectif fixé de ne pas d
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p098-t255 pages=98 -->
+<!-- tableau id=p098-t255 pages=98 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc | 5 000 000 |  | 446 647 256 | 451 647 256 | 459 647 256 |
-| + | 4 538 083 |  | 387 295 187 |  | 391 833 270 |
-| 02 – Soutien à l'accession à la propriété | 4 100 000 |  |  | 4 100 000 | 4 100 000 |
-| + | 4 076 000 |  |  |  | 4 076 000 |
-| 03 – Lutte contre l'habitat indigne | 1 240 000 |  | 5 262 500 | 6 502 500 | 6 502 500 |
-| + | 2 693 605 | -2 100 | 2 804 246 |  | 5 495 751 |
-| 04 – Réglementation, politique technique et qualité de la construction | 46 242 090 |  | 4 985 157 | 51 227 247 | 51 227 247 |
-| + | 15 221 711 |  | 3 306 172 |  | 18 527 883 |
-| 05 – Soutien | 12 063 577 | 4 965 510 |  | 17 029 087 | 17 189 087 |
-| + | 12 999 319 | 1 264 304 | 2 115 463 |  | 16 379 086 |
-| 07 – Urbanisme et aménagement | 6 948 419 |  | 38 712 622 | 45 661 041 | 45 761 041 |
-| + | 4 169 624 | -4 959 132 | 34 121 551 |  | 33 332 043 |
-| Total des AE prévues en LFI | 75 594 086 | 4 965 510 | 495 607 535 | 576 167 131 | 584 427 131 |
-| Total des AE consommées | 43 698 342 | -3 696 928 | 429 642 619 |  | 469 644 033 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2014 | 5 000 000 |  | 446 647 256 | 451 647 256 | 459 647 256 |
+| + | Consommation 2014 | 4 538 083 |  | 387 295 187 |  | 391 833 270 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2014 | 4 100 000 |  |  | 4 100 000 | 4 100 000 |
+| + | Consommation 2014 | 4 076 000 |  |  |  | 4 076 000 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2014 | 1 240 000 |  | 5 262 500 | 6 502 500 | 6 502 500 |
+| + | Consommation 2014 | 2 693 605 | -2 100 | 2 804 246 |  | 5 495 751 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2014 | 46 242 090 |  | 4 985 157 | 51 227 247 | 51 227 247 |
+| + | Consommation 2014 | 15 221 711 |  | 3 306 172 |  | 18 527 883 |
+| 05 – Soutien | Prévision LFI 2014 | 12 063 577 | 4 965 510 |  | 17 029 087 | 17 189 087 |
+| + | Consommation 2014 | 12 999 319 | 1 264 304 | 2 115 463 |  | 16 379 086 |
+| 07 – Urbanisme et aménagement | Prévision LFI 2014 | 6 948 419 |  | 38 712 622 | 45 661 041 | 45 761 041 |
+| + | Consommation 2014 | 4 169 624 | -4 959 132 | 34 121 551 |  | 33 332 043 |
+| Total des AE prévues en LFI |  | 75 594 086 | 4 965 510 | 495 607 535 | 576 167 131 | 584 427 131 |
+| Total des AE consommées |  | 43 698 342 | -3 696 928 | 429 642 619 |  | 469 644 033 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p098-t513 pages=98 -->
+<!-- tableau id=p098-t513 pages=98 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc | 5 000 000 |  | 271 829 666 | 276 829 666 | 457 829 666 |
-| + | 4 090 985 |  | 409 019 202 |  | 413 110 187 |
-| 02 – Soutien à l'accession à la propriété | 4 100 000 |  |  | 4 100 000 | 4 100 000 |
-| + | 4 076 000 |  |  |  | 4 076 000 |
-| 03 – Lutte contre l'habitat indigne | 1 240 000 |  | 5 262 500 | 6 502 500 | 6 502 500 |
-| + | 2 095 594 | -2 100 | 3 031 582 |  | 5 125 076 |
-| 04 – Réglementation, politique technique et qualité de la construction | 46 214 423 |  | 4 962 976 | 51 177 399 | 51 177 399 |
-| + | 23 338 672 |  | 3 812 415 |  | 27 151 087 |
-| 05 – Soutien | 12 063 577 | 4 965 510 |  | 17 029 087 | 17 189 087 |
-| + | 12 853 547 | 590 752 | 4 063 295 |  | 17 507 594 |
-| 07 – Urbanisme et aménagement | 6 917 366 |  | 38 539 613 | 45 456 979 | 45 556 979 |
-| + | 5 319 891 | 31 124 | 41 703 970 |  | 47 054 985 |
-| Total des CP prévus en LFI | 75 535 366 | 4 965 510 | 320 594 755 | 401 095 631 | 582 355 631 |
-| Total des CP consommés | 51 774 689 | 619 776 | 461 630 464 |  | 514 024 929 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2014 | 5 000 000 |  | 271 829 666 | 276 829 666 | 457 829 666 |
+| + | Consommation 2014 | 4 090 985 |  | 409 019 202 |  | 413 110 187 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2014 | 4 100 000 |  |  | 4 100 000 | 4 100 000 |
+| + | Consommation 2014 | 4 076 000 |  |  |  | 4 076 000 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2014 | 1 240 000 |  | 5 262 500 | 6 502 500 | 6 502 500 |
+| + | Consommation 2014 | 2 095 594 | -2 100 | 3 031 582 |  | 5 125 076 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2014 | 46 214 423 |  | 4 962 976 | 51 177 399 | 51 177 399 |
+| + | Consommation 2014 | 23 338 672 |  | 3 812 415 |  | 27 151 087 |
+| 05 – Soutien | Prévision LFI 2014 | 12 063 577 | 4 965 510 |  | 17 029 087 | 17 189 087 |
+| + | Consommation 2014 | 12 853 547 | 590 752 | 4 063 295 |  | 17 507 594 |
+| 07 – Urbanisme et aménagement | Prévision LFI 2014 | 6 917 366 |  | 38 539 613 | 45 456 979 | 45 556 979 |
+| + | Consommation 2014 | 5 319 891 | 31 124 | 41 703 970 |  | 47 054 985 |
+| Total des CP prévus en LFI |  | 75 535 366 | 4 965 510 | 320 594 755 | 401 095 631 | 582 355 631 |
+| Total des CP consommés |  | 51 774 689 | 619 776 | 461 630 464 |  | 514 024 929 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -2883,30 +2882,30 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p111-t224 pages=111 -->
+<!-- tableau id=p111-t224 pages=111 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc |  | 380 816 848 | 388 816 848 |  | 147 216 848 | 371 216 848 |
-| + |  | 293 569 981 | 293 569 981 |  | 306 916 195 | 306 916 195 |
-| 02 – Soutien à l'accession à la propriété |  | 3 895 000 | 3 895 000 |  | 3 895 000 | 3 895 000 |
-| + |  | 3 583 400 | 3 583 400 |  | 3 583 400 | 3 583 400 |
-| 03 – Lutte contre l'habitat indigne |  | 4 820 000 | 4 820 000 |  | 4 820 000 | 4 820 000 |
-| + |  | 4 781 729 | 4 781 729 |  | 5 078 307 | 5 078 307 |
-| 04 – Réglementation, politique technique et qualité de la |  | 48 875 565 | 48 875 565 |  | 48 875 565 | 48 875 565 |
-| + |  | 72 409 320 | 72 409 320 |  | 68 577 061 | 68 577 061 |
-| construction |  |  |  |  |  |  |
-| 05 – Soutien |  | 14 898 000 | 15 058 000 |  | 14 898 000 | 15 058 000 |
-| + |  | 17 477 454 | 17 477 454 |  | 17 960 713 | 17 960 713 |
-| 07 – Urbanisme et aménagement |  | 144 924 630 | 145 024 630 |  | 59 924 630 | 60 024 630 |
-| + |  | 73 641 660 | 73 641 660 |  | 55 716 064 | 55 716 064 |
-| 08 – Grand Paris |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 598 230 043 | 606 490 043 |  | 279 630 043 | 503 890 043 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+327 790 388 | \+327 790 388 | 0 | \+331 096 836 | \+331 096 836 |
-| Total des crédits ouverts | 0 | 926 020 431 | 926 020 431 | 0 | 610 726 879 | 610 726 879 |
-| Total des crédits consommés |  | 465 463 544 | 465 463 544 |  | 457 831 740 | 457 831 740 |
-| Crédits ouverts - crédits consommés | 0 | \+460 556 887 | \+460 556 887 | 0 | \+152 895 139 | \+152 895 139 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI |  | 380 816 848 | 388 816 848 |  | 147 216 848 | 371 216 848 |
+| + | Consommation |  | 293 569 981 | 293 569 981 |  | 306 916 195 | 306 916 195 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI |  | 3 895 000 | 3 895 000 |  | 3 895 000 | 3 895 000 |
+| + | Consommation |  | 3 583 400 | 3 583 400 |  | 3 583 400 | 3 583 400 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI |  | 4 820 000 | 4 820 000 |  | 4 820 000 | 4 820 000 |
+| + | Consommation |  | 4 781 729 | 4 781 729 |  | 5 078 307 | 5 078 307 |
+| 04 – Réglementation, politique technique et qualité de la | Prévision LFI |  | 48 875 565 | 48 875 565 |  | 48 875 565 | 48 875 565 |
+| + | Consommation |  | 72 409 320 | 72 409 320 |  | 68 577 061 | 68 577 061 |
+| + construction |  |  |  |  |  |  |  |
+| 05 – Soutien | Prévision LFI |  | 14 898 000 | 15 058 000 |  | 14 898 000 | 15 058 000 |
+| + | Consommation |  | 17 477 454 | 17 477 454 |  | 17 960 713 | 17 960 713 |
+| 07 – Urbanisme et aménagement | Prévision LFI |  | 144 924 630 | 145 024 630 |  | 59 924 630 | 60 024 630 |
+| + | Consommation |  | 73 641 660 | 73 641 660 |  | 55 716 064 | 55 716 064 |
+| 08 – Grand Paris |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 598 230 043 | 606 490 043 |  | 279 630 043 | 503 890 043 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+327 790 388 | \+327 790 388 | 0 | \+331 096 836 | \+331 096 836 |
+| Total des crédits ouverts |  | 0 | 926 020 431 | 926 020 431 | 0 | 610 726 879 | 610 726 879 |
+| Total des crédits consommés |  |  | 465 463 544 | 465 463 544 |  | 457 831 740 | 457 831 740 |
+| Crédits ouverts - crédits consommés |  | 0 | \+460 556 887 | \+460 556 887 | 0 | \+152 895 139 | \+152 895 139 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

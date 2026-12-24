@@ -241,18 +241,18 @@ La prévision pour 2024 et les objectifs 2025-2026 sont baissiers, dans la logiq
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Section / Programme 2024 2025 2026 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 721 - Contribution des cessions immobilières au désendettement de l'État |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 723 - Opérations immobilières et entretien des bâtiments de l'État |  | 340 000 000 | 340 000 000 |  |
-| + |  | 340 000 000 | 340 000 000 |  |
-| + |  | 340 000 000 | 340 000 000 |  |
-| Total | 340 000 000 | 340 000 000 | 340 000 000 |  |
-| + | 340 000 000 | 340 000 000 | 340 000 000 |  |
-| + | 340 000 000 | 340 000 000 | 340 000 000 |  |
+<!-- tableau id=p012-t250 pages=12 lignes=2024|2025|2026 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 721 - Contribution des cessions immobilières au désendettement de l'État | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| 723 - Opérations immobilières et entretien des bâtiments de l'État | 2024 |  | 340 000 000 | 340 000 000 |  |
+| + | 2025 |  | 340 000 000 | 340 000 000 |  |
+| + | 2026 |  | 340 000 000 | 340 000 000 |  |
+| Total | 2024 | 340 000 000 | 340 000 000 | 340 000 000 |  |
+| + | 2025 | 340 000 000 | 340 000 000 | 340 000 000 |  |
+| + | 2026 | 340 000 000 | 340 000 000 | 340 000 000 |  |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -301,21 +301,21 @@ Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 480 000 000 |  |  | 340 000 000 |  |  |
-| + | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
-| 11 – Opérations structurantes et cessions | 310 000 000 |  |  | 170 000 000 |  |  |
-| + | 140 000 000 | -54,84 % |  | 140 000 000 | -17,65 % |  |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 16 000 000 |  |  | 19 000 000 |  |  |
-| + | 15 000 000 | -6,25 % |  | 17 000 000 | -10,53 % |  |
-| 13 – Maintenance à la charge du propriétaire | 51 000 000 |  |  | 45 000 000 |  |  |
-| + | 48 000 000 | -5,88 % |  | 45 000 000 |  |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 103 000 000 |  |  | 106 000 000 |  |  |
-| + | 137 000 000 | \+33,01 % |  | 138 000 000 | \+30,19 % |  |
-| Totaux | 480 000 000 |  |  | 340 000 000 |  |  |
-| + | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
+<!-- tableau id=p014-t250 pages=14 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2023 | 480 000 000 |  |  | 340 000 000 |  |  |
+| + | PLF 2024 | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
+| 11 – Opérations structurantes et cessions | LFI 2023 | 310 000 000 |  |  | 170 000 000 |  |  |
+| + | PLF 2024 | 140 000 000 | -54,84 % |  | 140 000 000 | -17,65 % |  |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2023 | 16 000 000 |  |  | 19 000 000 |  |  |
+| + | PLF 2024 | 15 000 000 | -6,25 % |  | 17 000 000 | -10,53 % |  |
+| 13 – Maintenance à la charge du propriétaire | LFI 2023 | 51 000 000 |  |  | 45 000 000 |  |  |
+| + | PLF 2024 | 48 000 000 | -5,88 % |  | 45 000 000 |  |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2023 | 103 000 000 |  |  | 106 000 000 |  |  |
+| + | PLF 2024 | 137 000 000 | \+33,01 % |  | 138 000 000 | \+30,19 % |  |
+| Totaux | LFI 2023 | 480 000 000 |  |  | 340 000 000 |  |  |
+| + | PLF 2024 | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -323,26 +323,26 @@ Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 480 000 000 |  |  | 340 000 000 |  |  |
-| + | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
-| + | 340 000 000 |  |  | 340 000 000 |  |  |
-| + | 340 000 000 |  |  | 340 000 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 173 000 000 |  |  | 127 000 000 |  |  |
-| + | 126 000 000 | -27,17 % |  | 122 000 000 | -3,94 % |  |
-| + | 145 000 000 | \+15,08 % |  | 134 000 000 | \+9,84 % |  |
-| + | 145 000 000 |  |  | 134 000 000 |  |  |
-| › Titre 5 – Dépenses d’investissement | 304 000 000 |  |  | 210 000 000 |  |  |
-| + | 214 000 000 | -29,61 % |  | 218 000 000 | \+3,81 % |  |
-| + | 195 000 000 | -8,88 % |  | 206 000 000 | -5,50 % |  |
-| + | 195 000 000 |  |  | 206 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 3 000 000 | -100,00 % |  | 3 000 000 | -100,00 % |  |
-| Totaux | 480 000 000 |  |  | 340 000 000 |  |  |
-| + | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
-| + | 340 000 000 |  |  | 340 000 000 |  |  |
-| + | 340 000 000 |  |  | 340 000 000 |  |  |
+<!-- tableau id=p015-t250 pages=15 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2023 | 480 000 000 |  |  | 340 000 000 |  |  |
+| + | PLF 2024 | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
+| + | Prévision indicative 2025 | 340 000 000 |  |  | 340 000 000 |  |  |
+| + | Prévision indicative 2026 | 340 000 000 |  |  | 340 000 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 173 000 000 |  |  | 127 000 000 |  |  |
+| + | PLF 2024 | 126 000 000 | -27,17 % |  | 122 000 000 | -3,94 % |  |
+| + | Prévision indicative 2025 | 145 000 000 | \+15,08 % |  | 134 000 000 | \+9,84 % |  |
+| + | Prévision indicative 2026 | 145 000 000 |  |  | 134 000 000 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2023 | 304 000 000 |  |  | 210 000 000 |  |  |
+| + | PLF 2024 | 214 000 000 | -29,61 % |  | 218 000 000 | \+3,81 % |  |
+| + | Prévision indicative 2025 | 195 000 000 | -8,88 % |  | 206 000 000 | -5,50 % |  |
+| + | Prévision indicative 2026 | 195 000 000 |  |  | 206 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières |  | 3 000 000 | -100,00 % |  | 3 000 000 | -100,00 % |  |
+| Totaux | LFI 2023 | 480 000 000 |  |  | 340 000 000 |  |  |
+| + | PLF 2024 | 340 000 000 | -29,17 % |  | 340 000 000 |  |  |
+| + | Prévision indicative 2025 | 340 000 000 |  |  | 340 000 000 |  |  |
+| + | Prévision indicative 2026 | 340 000 000 |  |  | 340 000 000 |  |  |
 <!-- /tableau -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
@@ -624,40 +624,40 @@ En effet, alors que les bureaux remis au Domaine (dénominateur de l’indicateu
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t265 pages=28 -->
+<!-- tableau id=p028-t265 pages=28 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 67 000 000 | 240 000 000 | 3 000 000 | 310 000 000 | 0 |
-| + | 17 000 000 | 123 000 000 | 0 | 140 000 000 | 0 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 15 000 000 | 1 000 000 | 0 | 16 000 000 | 0 |
-| + | 14 000 000 | 1 000 000 | 0 | 15 000 000 | 0 |
-| 13 – Maintenance à la charge du propriétaire | 48 000 000 | 3 000 000 | 0 | 51 000 000 | 0 |
-| + | 45 000 000 | 3 000 000 | 0 | 48 000 000 | 0 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 43 000 000 | 60 000 000 | 0 | 103 000 000 | 0 |
-| + | 50 000 000 | 87 000 000 | 0 | 137 000 000 | 0 |
-| Totaux | 173 000 000 | 304 000 000 | 3 000 000 | 480 000 000 | 0 |
-| + | 126 000 000 | 214 000 000 | 0 | 340 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | LFI 2023 | 67 000 000 | 240 000 000 | 3 000 000 | 310 000 000 | 0 |
+| + | PLF 2024 | 17 000 000 | 123 000 000 | 0 | 140 000 000 | 0 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2023 | 15 000 000 | 1 000 000 | 0 | 16 000 000 | 0 |
+| + | PLF 2024 | 14 000 000 | 1 000 000 | 0 | 15 000 000 | 0 |
+| 13 – Maintenance à la charge du propriétaire | LFI 2023 | 48 000 000 | 3 000 000 | 0 | 51 000 000 | 0 |
+| + | PLF 2024 | 45 000 000 | 3 000 000 | 0 | 48 000 000 | 0 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2023 | 43 000 000 | 60 000 000 | 0 | 103 000 000 | 0 |
+| + | PLF 2024 | 50 000 000 | 87 000 000 | 0 | 137 000 000 | 0 |
+| Totaux | LFI 2023 | 173 000 000 | 304 000 000 | 3 000 000 | 480 000 000 | 0 |
+| + | PLF 2024 | 126 000 000 | 214 000 000 | 0 | 340 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p028-t465 pages=28 -->
+<!-- tableau id=p028-t465 pages=28 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 32 000 000 | 135 000 000 | 3 000 000 | 170 000 000 | 0 |
-| + | 19 000 000 | 121 000 000 | 0 | 140 000 000 | 0 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 18 000 000 | 1 000 000 | 0 | 19 000 000 | 0 |
-| + | 16 000 000 | 1 000 000 | 0 | 17 000 000 | 0 |
-| 13 – Maintenance à la charge du propriétaire | 42 000 000 | 3 000 000 | 0 | 45 000 000 | 0 |
-| + | 42 000 000 | 3 000 000 | 0 | 45 000 000 | 0 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 35 000 000 | 71 000 000 | 0 | 106 000 000 | 0 |
-| + | 45 000 000 | 93 000 000 | 0 | 138 000 000 | 0 |
-| Totaux | 127 000 000 | 210 000 000 | 3 000 000 | 340 000 000 | 0 |
-| + | 122 000 000 | 218 000 000 | 0 | 340 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | LFI 2023 | 32 000 000 | 135 000 000 | 3 000 000 | 170 000 000 | 0 |
+| + | PLF 2024 | 19 000 000 | 121 000 000 | 0 | 140 000 000 | 0 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2023 | 18 000 000 | 1 000 000 | 0 | 19 000 000 | 0 |
+| + | PLF 2024 | 16 000 000 | 1 000 000 | 0 | 17 000 000 | 0 |
+| 13 – Maintenance à la charge du propriétaire | LFI 2023 | 42 000 000 | 3 000 000 | 0 | 45 000 000 | 0 |
+| + | PLF 2024 | 42 000 000 | 3 000 000 | 0 | 45 000 000 | 0 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2023 | 35 000 000 | 71 000 000 | 0 | 106 000 000 | 0 |
+| + | PLF 2024 | 45 000 000 | 93 000 000 | 0 | 138 000 000 | 0 |
+| Totaux | LFI 2023 | 127 000 000 | 210 000 000 | 3 000 000 | 340 000 000 | 0 |
+| + | PLF 2024 | 122 000 000 | 218 000 000 | 0 | 340 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -665,46 +665,46 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p029-t227 pages=29 -->
+<!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 173 000 000 |  | 127 000 000 |  |
-| + | 126 000 000 |  | 122 000 000 |  |
-| + | 145 000 000 |  | 134 000 000 |  |
-| + | 145 000 000 |  | 134 000 000 |  |
-| 5 - Dépenses d’investissement | 304 000 000 |  | 210 000 000 |  |
-| + | 214 000 000 |  | 218 000 000 |  |
-| + | 195 000 000 |  | 206 000 000 |  |
-| + | 195 000 000 |  | 206 000 000 |  |
-| 7 - Dépenses d’opérations financières | 3 000 000 |  | 3 000 000 |  |
-| Totaux | 480 000 000 |  | 340 000 000 |  |
-| + | 340 000 000 |  | 340 000 000 |  |
-| + | 340 000 000 |  | 340 000 000 |  |
-| + | 340 000 000 |  | 340 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 173 000 000 |  | 127 000 000 |  |
+| + | PLF 2024 | 126 000 000 |  | 122 000 000 |  |
+| + | Prévision indicative 2025 | 145 000 000 |  | 134 000 000 |  |
+| + | Prévision indicative 2026 | 145 000 000 |  | 134 000 000 |  |
+| 5 - Dépenses d’investissement | LFI 2023 | 304 000 000 |  | 210 000 000 |  |
+| + | PLF 2024 | 214 000 000 |  | 218 000 000 |  |
+| + | Prévision indicative 2025 | 195 000 000 |  | 206 000 000 |  |
+| + | Prévision indicative 2026 | 195 000 000 |  | 206 000 000 |  |
+| 7 - Dépenses d’opérations financières |  | 3 000 000 |  | 3 000 000 |  |
+| Totaux | LFI 2023 | 480 000 000 |  | 340 000 000 |  |
+| + | PLF 2024 | 340 000 000 |  | 340 000 000 |  |
+| + | Prévision indicative 2025 | 340 000 000 |  | 340 000 000 |  |
+| + | Prévision indicative 2026 | 340 000 000 |  | 340 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p029-t538 pages=29 -->
+<!-- tableau id=p029-t538 pages=29 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 173 000 000 |  | 127 000 000 |  |
-| + | 126 000 000 |  | 122 000 000 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 173 000 000 |  | 127 000 000 |  |
-| + | 126 000 000 |  | 122 000 000 |  |
-| 5 – Dépenses d’investissement | 304 000 000 |  | 210 000 000 |  |
-| + | 214 000 000 |  | 218 000 000 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 304 000 000 |  | 210 000 000 |  |
-| + | 211 000 000 |  | 217 000 000 |  |
-| 53 – Subventions pour charges d'investissement | 3 000 000 |  | 1 000 000 |  |
-| › 7 – Dépenses d’opérations financières | 3 000 000 |  | 3 000 000 |  |
-| 72 – Dotations en fonds propres | 3 000 000 |  | 3 000 000 |  |
-| Totaux | 480 000 000 |  | 340 000 000 |  |
-| + | 340 000 000 |  | 340 000 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 173 000 000 |  | 127 000 000 |  |
+| + | PLF 2024 | 126 000 000 |  | 122 000 000 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 173 000 000 |  | 127 000 000 |  |
+| + | PLF 2024 | 126 000 000 |  | 122 000 000 |  |
+| 5 – Dépenses d’investissement | LFI 2023 | 304 000 000 |  | 210 000 000 |  |
+| + | PLF 2024 | 214 000 000 |  | 218 000 000 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2023 | 304 000 000 |  | 210 000 000 |  |
+| + | PLF 2024 | 211 000 000 |  | 217 000 000 |  |
+| 53 – Subventions pour charges d'investissement | PLF 2024 | 3 000 000 |  | 1 000 000 |  |
+| › 7 – Dépenses d’opérations financières | PLF 2024 | 3 000 000 |  | 3 000 000 |  |
+| 72 – Dotations en fonds propres | PLF 2024 | 3 000 000 |  | 3 000 000 |  |
+| Totaux | LFI 2023 | 480 000 000 |  | 340 000 000 |  |
+| + | PLF 2024 | 340 000 000 |  | 340 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->

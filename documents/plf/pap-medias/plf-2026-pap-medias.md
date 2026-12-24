@@ -213,29 +213,29 @@ Enfin, le CNM a signé son premier contrat d’objectifs et de performance pour 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p012-t225 pages=12 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 370 148 320 |  |  | 369 165 408 |  |  |
-| + | 347 729 711 | -6,06 % |  | 346 746 799 | -6,07 % |  |
-| 01 – Relations financières avec l'AFP | 142 974 143 |  |  | 142 974 143 |  |  |
-| + | 147 185 233 | \+2,95 % |  | 147 185 233 | \+2,95 % |  |
-| 02 – Aides à la presse | 188 331 697 |  |  | 187 348 785 |  |  |
-| + | 177 438 360 | -5,78 % |  | 176 455 448 | -5,81 % |  |
-| 05 – Soutien aux médias de proximité | 1 831 660 |  |  | 1 831 660 |  |  |
-| + | 1 831 660 |  |  | 1 831 660 |  |  |
-| 06 – Soutien à l'expression radiophonique locale | 35 344 320 |  |  | 35 344 320 |  |  |
-| + | 19 607 958 | -44,52 % |  | 19 607 958 | -44,52 % |  |
-| 07 – Compagnie internationale de radio et télévision (CIRT) | 1 666 500 |  |  | 1 666 500 |  |  |
-| + | 1 666 500 |  |  | 1 666 500 |  |  |
-| 334 – Livre et industries culturelles | 357 984 759 |  |  | 350 837 551 |  |  |
-| + | 360 000 312 | \+0,56 % |  | 343 435 994 | -2,11 % |  |
-| 01 – Livre et lecture | 327 543 072 |  |  | 320 395 864 |  |  |
-| + | 338 342 678 | \+3,30 % |  | 321 778 360 | \+0,43 % |  |
-| 02 – Industries culturelles | 30 441 687 |  |  | 30 441 687 |  |  |
-| + | 21 657 634 | -28,86 % |  | 21 657 634 | -28,86 % |  |
-| Totaux | 728 133 079 |  |  | 720 002 959 |  |  |
-| + | 707 730 023 | -2,80 % |  | 690 182 793 | -4,14 % |  |
+<!-- tableau id=p012-t225 pages=12 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | LFI 2025 | 370 148 320 |  |  | 369 165 408 |  |  |
+| + | PLF 2026 | 347 729 711 | -6,06 % |  | 346 746 799 | -6,07 % |  |
+| 01 – Relations financières avec l'AFP | LFI 2025 | 142 974 143 |  |  | 142 974 143 |  |  |
+| + | PLF 2026 | 147 185 233 | \+2,95 % |  | 147 185 233 | \+2,95 % |  |
+| 02 – Aides à la presse | LFI 2025 | 188 331 697 |  |  | 187 348 785 |  |  |
+| + | PLF 2026 | 177 438 360 | -5,78 % |  | 176 455 448 | -5,81 % |  |
+| 05 – Soutien aux médias de proximité | LFI 2025 | 1 831 660 |  |  | 1 831 660 |  |  |
+| + | PLF 2026 | 1 831 660 |  |  | 1 831 660 |  |  |
+| 06 – Soutien à l'expression radiophonique locale | LFI 2025 | 35 344 320 |  |  | 35 344 320 |  |  |
+| + | PLF 2026 | 19 607 958 | -44,52 % |  | 19 607 958 | -44,52 % |  |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | LFI 2025 | 1 666 500 |  |  | 1 666 500 |  |  |
+| + | PLF 2026 | 1 666 500 |  |  | 1 666 500 |  |  |
+| 334 – Livre et industries culturelles | LFI 2025 | 357 984 759 |  |  | 350 837 551 |  |  |
+| + | PLF 2026 | 360 000 312 | \+0,56 % |  | 343 435 994 | -2,11 % |  |
+| 01 – Livre et lecture | LFI 2025 | 327 543 072 |  |  | 320 395 864 |  |  |
+| + | PLF 2026 | 338 342 678 | \+3,30 % |  | 321 778 360 | \+0,43 % |  |
+| 02 – Industries culturelles | LFI 2025 | 30 441 687 |  |  | 30 441 687 |  |  |
+| + | PLF 2026 | 21 657 634 | -28,86 % |  | 21 657 634 | -28,86 % |  |
+| Totaux | LFI 2025 | 728 133 079 |  |  | 720 002 959 |  |  |
+| + | PLF 2026 | 707 730 023 | -2,80 % |  | 690 182 793 | -4,14 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -243,45 +243,41 @@ Enfin, le CNM a signé son premier contrat d’objectifs et de performance pour 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p013-t159 pages=13 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 180 – Presse et médias | 370 148 320 |  |  | 369 165 408 |  |  |
-| + | 347 729 711 | -6,06 % |  | 346 746 799 | -6,07 % |  |
-| + | 340 210 309 | -2,16 % |  | 339 227 397 | -2,17 % |  |
-| + | 338 325 765 | -0,55 % |  | 337 342 853 | -0,56 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 23 092 525 |  |  | 23 092 525 |  |  |
-| + | 23 322 179 | \+0,99 % |  | 23 322 179 | \+0,99 % |  |
-| + | 22 817 854 | -2,16 % |  | 22 808 824 | -2,20 % |  |
-| + | 22 691 458 | -0,55 % |  | 22 680 165 | -0,56 % |  |
-| › Titre 6 – Dépenses d’intervention | 347 055 795 |  |  | 346 072 883 |  |  |
-| + | 324 407 532 | -6,53 % |  | 323 424 620 | -6,54 % |  |
-| + | 317 392 455 | -2,16 % |  | 316 418 573 | -2,17 % |  |
-| + | 315 634 307 | -0,55 % |  | 314 662 688 | -0,55 % |  |
-| 334 – Livre et industries culturelles | 357 984 759 |  |  | 350 837 551 |  |  |
-| + | 360 000 312 | \+0,56 % |  | 343 435 994 | -2,11 % |  |
-| + | 326 248 236 | -9,38 % |  | 343 764 726 | \+0,10 % |  |
-| + | 326 074 716 | -0,05 % |  | 344 286 482 | \+0,15 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 287 901 013 |  |  | 287 901 013 |  |  |
-| + | 276 490 020 | -3,96 % |  | 276 490 020 | -3,96 % |  |
-| + | 273 623 123 | -1,04 % |  | 274 917 731 | -0,57 % |  |
-| + | 273 975 900 | \+0,13 % |  | 275 297 873 | \+0,14 % |  |
-| › Titre 5 – Dépenses d’investissement | 44 146 243 |  |  | 36 229 035 |  |  |
-| + | 64 877 273 | \+46,96 % |  | 47 542 955 | \+31,23 % |  |
-| + | 35 752 286 | -44,89 % |  | 47 549 350 | \+0,01 % |  |
-| + | 35 234 963 | -1,45 % |  | 47 621 519 | \+0,15 % |  |
-| › Titre 6 – Dépenses d’intervention | 25 937 503 |  |  | 26 707 503 |  |  |
-| + | 18 633 019 | -28,16 % |  | 19 403 019 | -27,35 % |  |
-| + | 16 872 827 | -9,45 % |  | 21 297 645 | \+9,76 % |  |
-| + | 16 863 853 | -0,05 % |  | 21 367 090 | \+0,33 % |  |
-| Totaux | 728 133 079 |  |  | 720 002 959 |  |  |
-| + | 707 730 023 | -2,80 % |  | 690 182 793 | -4,14 % |  |
-| + | 666 458 545 | -5,83 % |  | 682 992 123 | -1,04 % |  |
-| + | 664 400 481 | -0,31 % |  | 681 629 335 | -0,20 % |  |
+<!-- tableau id=p013-t159 pages=13 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | LFI 2025 | 370 148 320 |  |  | 369 165 408 |  |  |
+| + | PLF 2026 | 347 729 711 | -6,06 % |  | 346 746 799 | -6,07 % |  |
+| + | Prévision indicative 2027 | 340 210 309 | -2,16 % |  | 339 227 397 | -2,17 % |  |
+| + | Prévision indicative 2028 | 338 325 765 | -0,55 % |  | 337 342 853 | -0,56 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 23 092 525 |  |  | 23 092 525 |  |  |
+| + | PLF 2026 | 23 322 179 | \+0,99 % |  | 23 322 179 | \+0,99 % |  |
+| + | Prévision indicative 2027 | 22 817 854 | -2,16 % |  | 22 808 824 | -2,20 % |  |
+| + | Prévision indicative 2028 | 22 691 458 | -0,55 % |  | 22 680 165 | -0,56 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 347 055 795 |  |  | 346 072 883 |  |  |
+| + | PLF 2026 | 324 407 532 | -6,53 % |  | 323 424 620 | -6,54 % |  |
+| + | Prévision indicative 2027 | 317 392 455 | -2,16 % |  | 316 418 573 | -2,17 % |  |
+| + | Prévision indicative 2028 | 315 634 307 | -0,55 % |  | 314 662 688 | -0,55 % |  |
+| 334 – Livre et industries culturelles | LFI 2025 | 357 984 759 |  |  | 350 837 551 |  |  |
+| + | PLF 2026 | 360 000 312 | \+0,56 % |  | 343 435 994 | -2,11 % |  |
+| + | Prévision indicative 2027 | 326 248 236 | -9,38 % |  | 343 764 726 | \+0,10 % |  |
+| + | Prévision indicative 2028 | 326 074 716 | -0,05 % |  | 344 286 482 | \+0,15 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 287 901 013 |  |  | 287 901 013 |  |  |
+| + | PLF 2026 | 276 490 020 | -3,96 % |  | 276 490 020 | -3,96 % |  |
+| + | Prévision indicative 2027 | 273 623 123 | -1,04 % |  | 274 917 731 | -0,57 % |  |
+| + | Prévision indicative 2028 | 273 975 900 | \+0,13 % |  | 275 297 873 | \+0,14 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2025 | 44 146 243 |  |  | 36 229 035 |  |  |
+| + | PLF 2026 | 64 877 273 | \+46,96 % |  | 47 542 955 | \+31,23 % |  |
+| + | Prévision indicative 2027 | 35 752 286 | -44,89 % |  | 47 549 350 | \+0,01 % |  |
+| + | Prévision indicative 2028 | 35 234 963 | -1,45 % |  | 47 621 519 | \+0,15 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 25 937 503 |  |  | 26 707 503 |  |  |
+| + | PLF 2026 | 18 633 019 | -28,16 % |  | 19 403 019 | -27,35 % |  |
+| + | Prévision indicative 2027 | 16 872 827 | -9,45 % |  | 21 297 645 | \+9,76 % |  |
+| + | Prévision indicative 2028 | 16 863 853 | -0,05 % |  | 21 367 090 | \+0,33 % |  |
+| Totaux | LFI 2025 | 728 133 079 |  |  | 720 002 959 |  |  |
+| + | PLF 2026 | 707 730 023 | -2,80 % |  | 690 182 793 | -4,14 % |  |
+| + | Prévision indicative 2027 | 666 458 545 | -5,83 % |  | 682 992 123 | -1,04 % |  |
+| + | Prévision indicative 2028 | 664 400 481 | -0,31 % |  | 681 629 335 | -0,20 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -594,44 +590,44 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p025-t251 pages=25 -->
+<!-- tableau id=p025-t251 pages=25 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 22 965 531 | 120 008 612 | 142 974 143 | 0 |
-| + | 23 195 185 | 123 990 048 | 147 185 233 | 0 |
-| 02 – Aides à la presse | 0 | 188 331 697 | 188 331 697 | 0 |
-| + | 0 | 177 438 360 | 177 438 360 | 0 |
-| 05 – Soutien aux médias de proximité | 0 | 1 831 660 | 1 831 660 | 0 |
-| + | 0 | 1 831 660 | 1 831 660 | 0 |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 35 217 326 | 35 344 320 | 0 |
-| + | 126 994 | 19 480 964 | 19 607 958 | 0 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) | 0 | 1 666 500 | 1 666 500 | 0 |
-| + | 0 | 1 666 500 | 1 666 500 | 0 |
-| Totaux | 23 092 525 | 347 055 795 | 370 148 320 | 0 |
-| + | 23 322 179 | 324 407 532 | 347 729 711 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | LFI 2025 | 22 965 531 | 120 008 612 | 142 974 143 | 0 |
+| + | PLF 2026 | 23 195 185 | 123 990 048 | 147 185 233 | 0 |
+| 02 – Aides à la presse | LFI 2025 | 0 | 188 331 697 | 188 331 697 | 0 |
+| + | PLF 2026 | 0 | 177 438 360 | 177 438 360 | 0 |
+| 05 – Soutien aux médias de proximité | LFI 2025 | 0 | 1 831 660 | 1 831 660 | 0 |
+| + | PLF 2026 | 0 | 1 831 660 | 1 831 660 | 0 |
+| 06 – Soutien à l'expression radiophonique locale | LFI 2025 | 126 994 | 35 217 326 | 35 344 320 | 0 |
+| + | PLF 2026 | 126 994 | 19 480 964 | 19 607 958 | 0 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | LFI 2025 | 0 | 1 666 500 | 1 666 500 | 0 |
+| + | PLF 2026 | 0 | 1 666 500 | 1 666 500 | 0 |
+| Totaux | LFI 2025 | 23 092 525 | 347 055 795 | 370 148 320 | 0 |
+| + | PLF 2026 | 23 322 179 | 324 407 532 | 347 729 711 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p025-t456 pages=25 -->
+<!-- tableau id=p025-t456 pages=25 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 22 965 531 | 120 008 612 | 142 974 143 | 0 |
-| + | 23 195 185 | 123 990 048 | 147 185 233 | 0 |
-| 02 – Aides à la presse | 0 | 187 348 785 | 187 348 785 | 0 |
-| + | 0 | 176 455 448 | 176 455 448 | 0 |
-| 05 – Soutien aux médias de proximité | 0 | 1 831 660 | 1 831 660 | 0 |
-| + | 0 | 1 831 660 | 1 831 660 | 0 |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 35 217 326 | 35 344 320 | 0 |
-| + | 126 994 | 19 480 964 | 19 607 958 | 0 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) | 0 | 1 666 500 | 1 666 500 | 0 |
-| + | 0 | 1 666 500 | 1 666 500 | 0 |
-| Totaux | 23 092 525 | 346 072 883 | 369 165 408 | 0 |
-| + | 23 322 179 | 323 424 620 | 346 746 799 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | LFI 2025 | 22 965 531 | 120 008 612 | 142 974 143 | 0 |
+| + | PLF 2026 | 23 195 185 | 123 990 048 | 147 185 233 | 0 |
+| 02 – Aides à la presse | LFI 2025 | 0 | 187 348 785 | 187 348 785 | 0 |
+| + | PLF 2026 | 0 | 176 455 448 | 176 455 448 | 0 |
+| 05 – Soutien aux médias de proximité | LFI 2025 | 0 | 1 831 660 | 1 831 660 | 0 |
+| + | PLF 2026 | 0 | 1 831 660 | 1 831 660 | 0 |
+| 06 – Soutien à l'expression radiophonique locale | LFI 2025 | 126 994 | 35 217 326 | 35 344 320 | 0 |
+| + | PLF 2026 | 126 994 | 19 480 964 | 19 607 958 | 0 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | LFI 2025 | 0 | 1 666 500 | 1 666 500 | 0 |
+| + | PLF 2026 | 0 | 1 666 500 | 1 666 500 | 0 |
+| Totaux | LFI 2025 | 23 092 525 | 346 072 883 | 369 165 408 | 0 |
+| + | PLF 2026 | 23 322 179 | 323 424 620 | 346 746 799 | 0 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -639,50 +635,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p026-t143 pages=26 -->
+<!-- tableau id=p026-t143 pages=26 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 23 092 525 |  | 23 092 525 |  |
-| + | 23 322 179 |  | 23 322 179 |  |
-| + | 22 817 854 |  | 22 808 824 |  |
-| + | 22 691 458 |  | 22 680 165 |  |
-| 6 - Dépenses d’intervention | 347 055 795 |  | 346 072 883 |  |
-| + | 324 407 532 |  | 323 424 620 |  |
-| + | 317 392 455 |  | 316 418 573 |  |
-| + | 315 634 307 |  | 314 662 688 |  |
-| Totaux | 370 148 320 |  | 369 165 408 |  |
-| + | 347 729 711 |  | 346 746 799 |  |
-| + | 340 210 309 |  | 339 227 397 |  |
-| + | 338 325 765 |  | 337 342 853 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 23 092 525 |  | 23 092 525 |  |
+| + | PLF 2026 | 23 322 179 |  | 23 322 179 |  |
+| + | Prévision indicative 2027 | 22 817 854 |  | 22 808 824 |  |
+| + | Prévision indicative 2028 | 22 691 458 |  | 22 680 165 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 347 055 795 |  | 346 072 883 |  |
+| + | PLF 2026 | 324 407 532 |  | 323 424 620 |  |
+| + | Prévision indicative 2027 | 317 392 455 |  | 316 418 573 |  |
+| + | Prévision indicative 2028 | 315 634 307 |  | 314 662 688 |  |
+| Totaux | LFI 2025 | 370 148 320 |  | 369 165 408 |  |
+| + | PLF 2026 | 347 729 711 |  | 346 746 799 |  |
+| + | Prévision indicative 2027 | 340 210 309 |  | 339 227 397 |  |
+| + | Prévision indicative 2028 | 338 325 765 |  | 337 342 853 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p026-t402 pages=26 -->
+<!-- tableau id=p026-t402 pages=26 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 3 – Dépenses de fonctionnement | 23 092 525 | 0 | 23 092 525 | 0 |
-| + | 23 322 179 | 0 | 23 322 179 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 23 092 525 | 0 | 23 092 525 | 0 |
-| + | 23 322 179 | 0 | 23 322 179 | 0 |
-| › 6 – Dépenses d’intervention | 347 055 795 | 0 | 346 072 883 | 0 |
-| + | 324 407 532 | 0 | 323 424 620 | 0 |
-| 62 – Transferts aux entreprises | 308 340 309 | 0 | 307 357 397 | 0 |
-| + | 301 428 408 | 0 | 300 445 496 | 0 |
-| 64 – Transferts aux autres collectivités | 38 715 486 | 0 | 38 715 486 | 0 |
-| + | 22 979 124 | 0 | 22 979 124 | 0 |
-| Totaux | 370 148 320 | 0 | 369 165 408 | 0 |
-| + | 347 729 711 | 0 | 346 746 799 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 23 092 525 | 0 | 23 092 525 | 0 |
+| + | PLF 2026 | 23 322 179 | 0 | 23 322 179 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 23 092 525 | 0 | 23 092 525 | 0 |
+| + | PLF 2026 | 23 322 179 | 0 | 23 322 179 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 347 055 795 | 0 | 346 072 883 | 0 |
+| + | PLF 2026 | 324 407 532 | 0 | 323 424 620 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 308 340 309 | 0 | 307 357 397 | 0 |
+| + | PLF 2026 | 301 428 408 | 0 | 300 445 496 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 38 715 486 | 0 | 38 715 486 | 0 |
+| + | PLF 2026 | 22 979 124 | 0 | 22 979 124 | 0 |
+| Totaux | LFI 2025 | 370 148 320 | 0 | 369 165 408 | 0 |
+| + | PLF 2026 | 347 729 711 | 0 | 346 746 799 | 0 |
 <!-- /tableau -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
@@ -1463,32 +1453,32 @@ L’indicateur 3.2 agrège les deux indicateurs de performance relatifs au souti
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p053-t251 pages=53 -->
+<!-- tableau id=p053-t251 pages=53 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 260 950 930 | 44 146 243 | 22 445 899 | 327 543 072 | 0 |
-| + | 256 490 020 | 64 877 273 | 16 975 385 | 338 342 678 | 0 |
-| 02 – Industries culturelles | 26 950 083 | 0 | 3 491 604 | 30 441 687 | 0 |
-| + | 20 000 000 | 0 | 1 657 634 | 21 657 634 | 0 |
-| Totaux | 287 901 013 | 44 146 243 | 25 937 503 | 357 984 759 | 0 |
-| + | 276 490 020 | 64 877 273 | 18 633 019 | 360 000 312 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | LFI 2025 | 260 950 930 | 44 146 243 | 22 445 899 | 327 543 072 | 0 |
+| + | PLF 2026 | 256 490 020 | 64 877 273 | 16 975 385 | 338 342 678 | 0 |
+| 02 – Industries culturelles | LFI 2025 | 26 950 083 | 0 | 3 491 604 | 30 441 687 | 0 |
+| + | PLF 2026 | 20 000 000 | 0 | 1 657 634 | 21 657 634 | 0 |
+| Totaux | LFI 2025 | 287 901 013 | 44 146 243 | 25 937 503 | 357 984 759 | 0 |
+| + | PLF 2026 | 276 490 020 | 64 877 273 | 18 633 019 | 360 000 312 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p053-t395 pages=53 -->
+<!-- tableau id=p053-t395 pages=53 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 260 950 930 | 36 229 035 | 23 215 899 | 320 395 864 | 0 |
-| + | 256 490 020 | 47 542 955 | 17 745 385 | 321 778 360 | 0 |
-| 02 – Industries culturelles | 26 950 083 | 0 | 3 491 604 | 30 441 687 | 0 |
-| + | 20 000 000 | 0 | 1 657 634 | 21 657 634 | 0 |
-| Totaux | 287 901 013 | 36 229 035 | 26 707 503 | 350 837 551 | 0 |
-| + | 276 490 020 | 47 542 955 | 19 403 019 | 343 435 994 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | LFI 2025 | 260 950 930 | 36 229 035 | 23 215 899 | 320 395 864 | 0 |
+| + | PLF 2026 | 256 490 020 | 47 542 955 | 17 745 385 | 321 778 360 | 0 |
+| 02 – Industries culturelles | LFI 2025 | 26 950 083 | 0 | 3 491 604 | 30 441 687 | 0 |
+| + | PLF 2026 | 20 000 000 | 0 | 1 657 634 | 21 657 634 | 0 |
+| Totaux | LFI 2025 | 287 901 013 | 36 229 035 | 26 707 503 | 350 837 551 | 0 |
+| + | PLF 2026 | 276 490 020 | 47 542 955 | 19 403 019 | 343 435 994 | 0 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1496,62 +1486,56 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p054-t197 pages=54 -->
+<!-- tableau id=p054-t197 pages=54 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 287 901 013 |  | 287 901 013 |  |
-| + | 276 490 020 |  | 276 490 020 |  |
-| + | 273 623 123 |  | 274 917 731 |  |
-| + | 273 975 900 |  | 275 297 873 |  |
-| 5 - Dépenses d’investissement | 44 146 243 |  | 36 229 035 |  |
-| + | 64 877 273 |  | 47 542 955 |  |
-| + | 35 752 286 |  | 47 549 350 |  |
-| + | 35 234 963 |  | 47 621 519 |  |
-| 6 - Dépenses d’intervention | 25 937 503 |  | 26 707 503 |  |
-| + | 18 633 019 |  | 19 403 019 |  |
-| + | 16 872 827 |  | 21 297 645 |  |
-| + | 16 863 853 |  | 21 367 090 |  |
-| Totaux | 357 984 759 |  | 350 837 551 |  |
-| + | 360 000 312 |  | 343 435 994 |  |
-| + | 326 248 236 |  | 343 764 726 |  |
-| + | 326 074 716 |  | 344 286 482 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 287 901 013 |  | 287 901 013 |  |
+| + | PLF 2026 | 276 490 020 |  | 276 490 020 |  |
+| + | Prévision indicative 2027 | 273 623 123 |  | 274 917 731 |  |
+| + | Prévision indicative 2028 | 273 975 900 |  | 275 297 873 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 44 146 243 |  | 36 229 035 |  |
+| + | PLF 2026 | 64 877 273 |  | 47 542 955 |  |
+| + | Prévision indicative 2027 | 35 752 286 |  | 47 549 350 |  |
+| + | Prévision indicative 2028 | 35 234 963 |  | 47 621 519 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 25 937 503 |  | 26 707 503 |  |
+| + | PLF 2026 | 18 633 019 |  | 19 403 019 |  |
+| + | Prévision indicative 2027 | 16 872 827 |  | 21 297 645 |  |
+| + | Prévision indicative 2028 | 16 863 853 |  | 21 367 090 |  |
+| Totaux | LFI 2025 | 357 984 759 |  | 350 837 551 |  |
+| + | PLF 2026 | 360 000 312 |  | 343 435 994 |  |
+| + | Prévision indicative 2027 | 326 248 236 |  | 343 764 726 |  |
+| + | Prévision indicative 2028 | 326 074 716 |  | 344 286 482 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p054-t491 pages=54 -->
+<!-- tableau id=p054-t491 pages=54 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 3 – Dépenses de fonctionnement | 287 901 013 | 0 | 287 901 013 | 0 |
-| + | 276 490 020 | 0 | 276 490 020 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 12 244 381 | 0 | 12 244 381 | 0 |
-| + | 13 684 963 | 0 | 13 684 963 | 0 |
-| 32 – Subventions pour charges de service public | 275 656 632 | 0 | 275 656 632 | 0 |
-| + | 262 805 057 | 0 | 262 805 057 | 0 |
-| › 5 – Dépenses d’investissement | 44 146 243 | 0 | 36 229 035 | 0 |
-| + | 64 877 273 | 0 | 47 542 955 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 11 917 208 | 0 | 0 | 0 |
-| + | 2 648 238 | 0 | 7 000 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 32 229 035 | 0 | 36 229 035 | 0 |
-| + | 62 229 035 | 0 | 40 542 955 | 0 |
-| › 6 – Dépenses d’intervention | 25 937 503 | 0 | 26 707 503 | 0 |
-| + | 18 633 019 | 0 | 19 403 019 | 0 |
-| 62 – Transferts aux entreprises | 2 042 813 | 0 | 2 042 813 | 0 |
-| + | 1 098 843 | 0 | 1 098 843 | 0 |
-| 64 – Transferts aux autres collectivités | 23 894 690 | 0 | 24 664 690 | 0 |
-| + | 17 534 176 | 0 | 18 304 176 | 0 |
-| Totaux | 357 984 759 | 0 | 350 837 551 | 0 |
-| + | 360 000 312 | 0 | 343 435 994 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 287 901 013 | 0 | 287 901 013 | 0 |
+| + | PLF 2026 | 276 490 020 | 0 | 276 490 020 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 12 244 381 | 0 | 12 244 381 | 0 |
+| + | PLF 2026 | 13 684 963 | 0 | 13 684 963 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 275 656 632 | 0 | 275 656 632 | 0 |
+| + | PLF 2026 | 262 805 057 | 0 | 262 805 057 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2025 | 44 146 243 | 0 | 36 229 035 | 0 |
+| + | PLF 2026 | 64 877 273 | 0 | 47 542 955 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 11 917 208 | 0 | 0 | 0 |
+| + | PLF 2026 | 2 648 238 | 0 | 7 000 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2025 | 32 229 035 | 0 | 36 229 035 | 0 |
+| + | PLF 2026 | 62 229 035 | 0 | 40 542 955 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 25 937 503 | 0 | 26 707 503 | 0 |
+| + | PLF 2026 | 18 633 019 | 0 | 19 403 019 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 2 042 813 | 0 | 2 042 813 | 0 |
+| + | PLF 2026 | 1 098 843 | 0 | 1 098 843 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 23 894 690 | 0 | 24 664 690 | 0 |
+| + | PLF 2026 | 17 534 176 | 0 | 18 304 176 | 0 |
+| Totaux | LFI 2025 | 357 984 759 | 0 | 350 837 551 | 0 |
+| + | PLF 2026 | 360 000 312 | 0 | 343 435 994 | 0 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
