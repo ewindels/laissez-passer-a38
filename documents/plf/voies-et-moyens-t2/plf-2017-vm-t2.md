@@ -18,7 +18,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 27
+  tableau: p027-t285
+  cellule:
+  - '230302'
+  - Nouveau numéro
+  imprime: '220104'
+  correct: '210204'
+  motif: numéro de dépense fiscale erroné
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 21
+  tableau: p021-t215
+  cellule:
+  - '1'
+  - Numéro de la mesure
+  imprime: '201324'
+  correct: '210324'
+  motif: numéro de dépense fiscale erroné
 ---
 
 <!-- p. 1 -->

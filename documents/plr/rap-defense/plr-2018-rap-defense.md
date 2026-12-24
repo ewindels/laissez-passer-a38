@@ -18,7 +18,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 487
+  tableau: p487-t192
+  cellule:
+  - Total
+  - CP › Ecart Consommation /prévision
+  imprime: -8,19
+  correct: 2,80
+  motif: total incohérent
 ---
 
 <!-- p. 1 -->
