@@ -363,79 +363,71 @@ En 2021, le montant de l’ensemble des cofinancements privés des bénéficiair
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p014-t169 pages=14-15 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| › 421 – Soutien des progrès de l'enseignement et de la recherche |  |  |  | 255 000 000 |  |  |
-| + |  |  |  | 219 000 000 | -14,12 % |  |
-| + |  |  |  | 235 000 000 | \+7,31 % |  |
-| + |  |  |  | 225 000 000 | -4,26 % |  |
-| ›› Titre 6 – Dépenses d’intervention |  |  |  | 255 000 000 |  |  |
-| + |  |  |  | 219 000 000 | -14,12 % |  |
-| + |  |  |  | 235 000 000 | \+7,31 % |  |
-| + |  |  |  | 225 000 000 | -4,26 % |  |
-| ›› 422 – Valorisation de la recherche |  |  |  | 88 200 000 |  |  |
-| + |  |  |  | 243 200 000 | \+175,74 % |  |
-| + |  |  |  | 36 675 000 | -84,92 % |  |
-| + |  |  |  | 17 600 000 | -52,01 % |  |
-| ›› Titre 3 – Dépenses de fonctionnement |  |  |  | 50 000 000 |  |  |
-| + |  |  |  | 200 000 000 | \+300,00 % |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| ›› Titre 6 – Dépenses d’intervention |  |  |  | 38 200 000 |  |  |
-| + |  |  |  | 38 200 000 |  |  |
-| + |  |  |  | 36 675 000 | -3,99 % |  |
-| + |  |  |  | 17 600 000 | -52,01 % |  |
-| ›› Titre 7 – Dépenses d’opérations financières |  |  |  | 5 000 000 | -100,00 % |  |
-| ›› 423 – Accélération de la modernisation des entreprises |  |  |  | 14 260 000 |  |  |
-| + |  |  |  | 185 760 000 | \+1 202,66 |  |
-| + |  |  |  | 136 660 000 | % |  |
-| + |  |  |  | 19 320 000 | -26,43 % |  |
-| ›› |  |  |  |  | -85,86 % |  |
-| ›› Titre 3 – Dépenses de fonctionnement |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 100 000 000 |  |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| ›› Titre 6 – Dépenses d’intervention |  |  |  | 14 260 000 |  |  |
-| + |  |  |  | 50 010 000 | \+250,70 % |  |
-| + |  |  |  | 23 160 000 | -53,69 % |  |
-| + |  |  |  | 19 320 000 | -16,58 % |  |
-| ›› Titre 7 – Dépenses d’opérations financières |  |  |  | 35 750 000 |  |  |
-| + |  |  |  | 13 500 000 | -62,24 % |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| ›› 424 – Financement des investissements stratégiques |  |  |  | 5 691 750 000 |  |  |
-| + |  |  |  | 4 373 405 899 | -23,16 % |  |
-| + |  |  |  | 5 690 436 609 | \+30,11 % |  |
-| + |  |  |  | 6 230 341 522 | \+9,49 % |  |
-| ››› Titre 3 – Dépenses de fonctionnement |  |  |  | 210 000 000 |  |  |
-| + |  |  |  | 810 005 899 | \+285,72 % |  |
-| + |  |  |  | 560 000 000 | -30,86 % |  |
-| + |  |  |  | 401 800 000 | -28,25 % |  |
-| ››› Titre 6 – Dépenses d’intervention |  |  |  | 5 481 750 000 |  |  |
-| + |  |  |  | 3 563 400 000 | -35,00 % |  |
-| + |  |  |  | 5 130 436 609 | \+43,98 % |  |
-| + |  |  |  | 5 828 541 522 | \+13,61 % |  |
-| ›› 425 – Financement structurel des écosystèmes d'innovation |  |  |  | 1 652 500 000 |  |  |
-| + |  |  |  | 778 634 101 | -52,88 % |  |
-| + |  |  |  | 551 228 391 | -29,21 % |  |
-| + |  |  |  | 157 738 478 | -71,38 % |  |
-| ›› Titre 3 – Dépenses de fonctionnement |  |  |  | 705 000 000 |  |  |
-| + |  |  |  | 195 000 000 | -72,34 % |  |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-|  |  |  |  |  | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention |  |  |  | 947 500 000 |  |  |
-| + |  |  |  | 583 634 101 | -38,40 % |  |
-| + |  |  |  | 551 228 391 | -5,55 % |  |
-| + |  |  |  | 157 738 478 | -71,38 % |  |
-| Totaux |  |  |  | 7 701 710 000 |  |  |
-| + |  |  |  | 5 800 000 000 | -24,69 % |  |
-| + |  |  |  | 6 650 000 000 | \+14,66 % |  |
-| + |  |  |  | 6 650 000 000 |  |  |
+<!-- tableau id=p014-t169 pages=14-15 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 421 – Soutien des progrès de l'enseignement et de la recherche | LFI 2024 |  |  |  | 255 000 000 |  |  |
+| + | PLF 2025 |  |  |  | 219 000 000 | -14,12 % |  |
+| + | Prévision indicative 2026 |  |  |  | 235 000 000 | \+7,31 % |  |
+| + | Prévision indicative 2027 |  |  |  | 225 000 000 | -4,26 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 255 000 000 |  |  |
+| + | PLF 2025 |  |  |  | 219 000 000 | -14,12 % |  |
+| + | Prévision indicative 2026 |  |  |  | 235 000 000 | \+7,31 % |  |
+| + | Prévision indicative 2027 |  |  |  | 225 000 000 | -4,26 % |  |
+| 422 – Valorisation de la recherche | LFI 2024 |  |  |  | 88 200 000 |  |  |
+| + | PLF 2025 |  |  |  | 243 200 000 | \+175,74 % |  |
+| + | Prévision indicative 2026 |  |  |  | 36 675 000 | -84,92 % |  |
+| + | Prévision indicative 2027 |  |  |  | 17 600 000 | -52,01 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 |  |  |  | 50 000 000 |  |  |
+| + | PLF 2025 |  |  |  | 200 000 000 | \+300,00 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 38 200 000 |  |  |
+| + | PLF 2025 |  |  |  | 38 200 000 |  |  |
+| + | Prévision indicative 2026 |  |  |  | 36 675 000 | -3,99 % |  |
+| + | Prévision indicative 2027 |  |  |  | 17 600 000 | -52,01 % |  |
+| › Titre 7 – Dépenses d’opérations financières | PLF 2025 |  |  |  | 5 000 000 |  |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| 423 – Accélération de la modernisation des entreprises | LFI 2024 |  |  |  | 14 260 000 |  |  |
+| + | PLF 2025 |  |  |  | 185 760 000 | \+1 202,66 % |  |
+| + | Prévision indicative 2026 |  |  |  | 136 660 000 | -26,43 % |  |
+| + | Prévision indicative 2027 |  |  |  | 19 320 000 | -85,86 % |  |
+| › Titre 3 – Dépenses de fonctionnement | PLF 2025 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2026 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2027 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 14 260 000 |  |  |
+| + | PLF 2025 |  |  |  | 50 010 000 | \+250,70 % |  |
+| + | Prévision indicative 2026 |  |  |  | 23 160 000 | -53,69 % |  |
+| + | Prévision indicative 2027 |  |  |  | 19 320 000 | -16,58 % |  |
+| › Titre 7 – Dépenses d’opérations financières | PLF 2025 |  |  |  | 35 750 000 |  |  |
+| + | Prévision indicative 2026 |  |  |  | 13 500 000 | -62,24 % |  |
+| + | Prévision indicative 2027 |  |  |  |  | -100,00 % |  |
+| 424 – Financement des investissements stratégiques | LFI 2024 |  |  |  | 5 691 750 000 |  |  |
+| + | PLF 2025 |  |  |  | 4 373 405 899 | -23,16 % |  |
+| + | Prévision indicative 2026 |  |  |  | 5 690 436 609 | \+30,11 % |  |
+| + | Prévision indicative 2027 |  |  |  | 6 230 341 522 | \+9,49 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 |  |  |  | 210 000 000 |  |  |
+| + | PLF 2025 |  |  |  | 810 005 899 | \+285,72 % |  |
+| + | Prévision indicative 2026 |  |  |  | 560 000 000 | -30,86 % |  |
+| + | Prévision indicative 2027 |  |  |  | 401 800 000 | -28,25 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 5 481 750 000 |  |  |
+| + | PLF 2025 |  |  |  | 3 563 400 000 | -35,00 % |  |
+| + | Prévision indicative 2026 |  |  |  | 5 130 436 609 | \+43,98 % |  |
+| + | Prévision indicative 2027 |  |  |  | 5 828 541 522 | \+13,61 % |  |
+| 425 – Financement structurel des écosystèmes d'innovation | LFI 2024 |  |  |  | 1 652 500 000 |  |  |
+| + | PLF 2025 |  |  |  | 778 634 101 | -52,88 % |  |
+| + | Prévision indicative 2026 |  |  |  | 551 228 391 | -29,21 % |  |
+| + | Prévision indicative 2027 |  |  |  | 157 738 478 | -71,38 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 |  |  |  | 705 000 000 |  |  |
+| + | PLF 2025 |  |  |  | 195 000 000 | -72,34 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 947 500 000 |  |  |
+| + | PLF 2025 |  |  |  | 583 634 101 | -38,40 % |  |
+| + | Prévision indicative 2026 |  |  |  | 551 228 391 | -5,55 % |  |
+| + | Prévision indicative 2027 |  |  |  | 157 738 478 | -71,38 % |  |
+| Totaux | LFI 2024 |  |  |  | 7 701 710 000 |  |  |
+| + | PLF 2025 |  |  |  | 5 800 000 000 | -24,69 % |  |
+| + | Prévision indicative 2026 |  |  |  | 6 650 000 000 | \+14,66 % |  |
+| + | Prévision indicative 2027 |  |  |  | 6 650 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
