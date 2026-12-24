@@ -10,7 +10,7 @@ import yaml
 
 SEP = " › "  # sépare les niveaux d'un en-tête de colonne
 NIVEAU = "›"  # en tête de libellé : un par niveau de rangée sous le premier
-SUITE = "+"  # en tête de libellé : la ligne suivante d'une même rangée
+SUITE = "+"  # seul dans la première cellule : la ligne suivante d'une même rangée
 
 _PAGE = re.compile(r"^<!-- p\. (\d+) -->$")
 _HORS_FLUX = re.compile(r"^<!-- (entete-page|pied-page): (.*) -->$")  # titre courant, pied de page
@@ -273,8 +273,10 @@ def _termes(attrs, chemins, lignes, rangees, grille):
     return termes, colonne
 
 
-def _lire_tableau(attrs, contenu, n0):
-    """La région d'un tableau : légende (paragraphes avant la grille), grille, notes (après)."""
+def _lire_tableau(attrs, contenu, n0, suite_avec_texte=False):
+    """La région d'un tableau : légende (paragraphes avant la grille), grille, notes (après).
+    suite_avec_texte : admettre une ligne « + » qui porte encore du texte, dans un tableau que l'import n'a pas
+    fini d'écrire (avant de joindre ses libellés) ; jamais pour un fichier du corpus."""
     avant, grille, apres, etat, para = [], [], [], 0, []
     for k, l in enumerate(contenu):
         n = n0 + k
@@ -324,6 +326,10 @@ def _lire_tableau(attrs, contenu, n0):
             if not rangees:
                 raise ErreurFormat(
                     n, "« + » continue la rangée du dessus : il n'y en a pas"
+                )
+            if c0 and not suite_avec_texte:
+                raise ErreurFormat(
+                    n, "« + » est seul : le libellé s'écrit entier sur la première ligne de la rangée"
                 )
         elif c0.startswith(NIVEAU):
             m = re.match(NIVEAU + "+", c0)

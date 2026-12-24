@@ -109,6 +109,10 @@ class TestFormatMarkdown(unittest.TestCase):
             "« + »",
         )
         self.refus(
+            "<!-- tableau id=t1 -->\n" + grille + "| a | 1 |\n| + suite | 2 |\n<!-- /tableau -->",
+            "le libellé s'écrit entier",
+        )
+        self.refus(
             "<!-- tableau id=t1 forme=x -->\n" + grille + "<!-- /tableau -->",
             "attribut inconnu",
         )
