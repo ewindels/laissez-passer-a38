@@ -41,8 +41,17 @@ class ErreurFormat(ValueError):
 # --- écriture -----------------------------------------------------------------------------------------
 
 
+_CONTROLE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")  # caractères de contrôle, sauf tabulation et fin de ligne
+
+
+def _propre(t):
+    """Retire le bruit d'extraction : fins de ligne `\r` ramenées à `\n`, caractères de contrôle ôtés."""
+    return _CONTROLE.sub("", (t or "").replace("\r\n", "\n").replace("\r", "\n"))
+
+
 def _echapper_cellule(c):
-    c = (c or "").replace("\\", "\\\\").replace("|", "\\|").replace("\n", "<br>")
+    # le lecteur rogne les cellules : on rogne avant de voir si elle commence par › ou +
+    c = _propre(c).strip().replace("\\", "\\\\").replace("|", "\\|").replace("\n", "<br>")
     return "\\" + c if c.startswith((NIVEAU, SUITE)) else c
 
 
@@ -52,7 +61,7 @@ def _echapper_segment(s):
 
 def _texte(t):
     """Un paragraphe : ses lignes, la première échappée si elle commence comme un autre bloc."""
-    lignes = [l.rstrip() for l in (t or "").split("\n")]
+    lignes = [l.rstrip() for l in _propre(t).split("\n")]
     lignes = [("\\" + l if _DEBUT_SPECIAL.match(l) else l) for l in lignes if l.strip()]
     return "\n".join(lignes)
 
@@ -110,6 +119,10 @@ def ecrire_tableau(t, legende=None, niveaux=None):
 
 
 def ecrire_document(meta, blocs):
+    return _CONTROLE.sub("", _ecrire_document(meta, blocs))
+
+
+def _ecrire_document(meta, blocs):
     """Le document entier. `meta` : l'en-tête (YAML plat) ; `blocs` : dans l'ordre, des dicts `type` parmi
     page, titre (niveau 1–6), paragraphe, liste, note (numero), champs, sommaire, tableau (le texte déjà
     écrit par `ecrire_tableau` sous `md`)."""
@@ -398,6 +411,9 @@ def lire(texte):
     """Lit un document : (meta, blocs). Chaque bloc a `type`, `page` et, selon son type, `texte`, `niveau`,
     `numero`, `champs`, `entrees` ou `tableau`. Lève `ErreurFormat` à la première ligne qui n'est pas
     au format, avec son numéro."""
+    if m := _CONTROLE.search(texte):
+        ligne = texte.count("\n", 0, m.start()) + 1
+        raise ErreurFormat(ligne, f"caractère de contrôle {m.group()!r} : du bruit d'extraction, à retirer")
     lignes = texte.split("\n")
     meta, i = _entete(lignes)
     blocs, page, para, ids = [], None, [], set()

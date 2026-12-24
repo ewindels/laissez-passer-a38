@@ -25,7 +25,7 @@ DOCUMENTS = RACINE / "documents"
 def entete(chemin):
     """Les lignes de l'en-tête seul, sans lire le reste du fichier."""
     lignes = []
-    with open(chemin, encoding="utf-8") as f:
+    with open(chemin, encoding="utf-8", newline="") as f:
         for ligne in f:
             lignes.append(ligne.rstrip("\n"))
             if len(lignes) > 1 and lignes[-1] == "---" or lignes[0] != "---":
@@ -151,7 +151,7 @@ def verifier(fichiers=None):
             continue
         if rel in metas:
             try:
-                fmt.lire(chemin.read_text(encoding="utf-8"))
+                fmt.lire(open(chemin, encoding="utf-8", newline="").read())
             except fmt.ErreurFormat as e:
                 erreurs[rel].append(str(e))
     return {rel: e for rel, e in erreurs.items() if e}, len(metas)

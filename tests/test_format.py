@@ -70,6 +70,12 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual(blocs[2]["legende_de"], "p012-t243")
         self.assertEqual(blocs[4]["note_de"], "p012-t243")
 
+    def test_bruit_d_extraction(self):
+        md = fmt.ecrire_tableau({"id": "t1", "chemins": [["A"]], "lignes": [["a\r\nb\x03"], ["  + c"]]})
+        _, blocs = fmt.lire(fmt.ecrire_document(META, [{"type": "paragraphe", "texte": "x\x02y\rz"}, {"type": "tableau", "md": md}]))
+        self.assertEqual(blocs[0]["texte"], "xy\nz")
+        self.assertEqual(blocs[1]["tableau"]["lignes"], [["a\nb"], ["+ c"]])
+
     def refus(self, md, morceau, entete=ENTETE + "---\n"):
         with self.assertRaises(fmt.ErreurFormat) as e:
             fmt.lire(entete + md)
@@ -102,6 +108,8 @@ class TestFormatMarkdown(unittest.TestCase):
             "<!-- tableau id=t1 -->\n| A |\n| -- |\n<!-- /tableau -->", "sépare l'en-tête"
         )
         self.refus("<!-- autre -->", "commentaire inconnu")
+        self.refus("Texte\x03 bruité", "caractère de contrôle")
+        self.refus("Fin de ligne Windows\r", "caractère de contrôle")
         self.refus(
             "<!-- tableau id=t1 pages=1 feuille=A -->\n" + grille + "<!-- /tableau -->", "pas les deux"
         )
