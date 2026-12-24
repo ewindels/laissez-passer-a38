@@ -180,39 +180,36 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi 
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t239 pages=11 -->
-| Section / Programme | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 2027 |  |  |  |  |
-| 2028 |  |  |  |  |
-| 2029 |  |  |  |  |
-| › Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 254 784 813 | 600 000 000 | 664 899 306 | -410 114 493 |
-| + | 229 857 530 | 600 000 000 | 696 170 531 | -466 313 001 |
-| + développement du commerce extérieur de la France | 223 915 791 | 600 000 000 | 605 854 927 | -381 939 136 |
-| › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au |  | 600 000 000 | 664 899 306 |  |
-| + |  | 600 000 000 | 696 170 531 |  |
-| + développement du commerce extérieur de la France |  | 600 000 000 | 605 854 927 |  |
-| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 38 503 338 | 11 018 639 | 11 018 639 | \+27 484 699 |
-| + | 38 904 057 | 0 | 0 | \+38 904 057 |
-| + | 36 379 804 | 0 | 0 | \+36 379 804 |
-| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France |  | 11 018 639 | 11 018 639 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| › Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 151 500 000 | 0 | 115 000 000 | \+36 500 000 |
-| + | 170 500 000 | 0 | 100 000 000 | \+70 500 000 |
-| + des États étrangers | 145 500 000 | 0 | 75 000 000 | \+70 500 000 |
-| › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des |  | 0 | 115 000 000 |  |
-| + |  | 0 | 100 000 000 |  |
-| ›› États étrangers |  | 0 | 75 000 000 |  |
-| ›› Section : Prêts aux États membres de la zone euro |  | 0 | 0 | 0 |
-| + |  | 0 | 0 | 0 |
-| + | 285 121 123 | 0 | 0 | \+285 121 123 |
-| › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Total | 444 788 151 | 611 018 639 | 790 917 945 | -346 129 794 |
-| + | 439 261 587 | 600 000 000 | 796 170 531 | -356 908 944 |
-| + | 690 916 718 | 600 000 000 | 680 854 927 | \+10 061 791 |
+<!-- tableau id=p011-t239 pages=11 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2027 | 254 784 813 | 600 000 000 | 664 899 306 | -410 114 493 |
+| + | 2028 | 229 857 530 | 600 000 000 | 696 170 531 | -466 313 001 |
+| + développement du commerce extérieur de la France | 2029 | 223 915 791 | 600 000 000 | 605 854 927 | -381 939 136 |
+| › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2027 |  | 600 000 000 | 664 899 306 |  |
+| + | 2028 |  | 600 000 000 | 696 170 531 |  |
+| + développement du commerce extérieur de la France | 2029 |  | 600 000 000 | 605 854 927 |  |
+| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2027 | 38 503 338 | 11 018 639 | 11 018 639 | \+27 484 699 |
+| + | 2028 | 38 904 057 | 0 | 0 | \+38 904 057 |
+| + | 2029 | 36 379 804 | 0 | 0 | \+36 379 804 |
+| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2027 |  | 11 018 639 | 11 018 639 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
+| › Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2027 | 151 500 000 | 0 | 115 000 000 | \+36 500 000 |
+| + | 2028 | 170 500 000 | 0 | 100 000 000 | \+70 500 000 |
+| + des États étrangers | 2029 | 145 500 000 | 0 | 75 000 000 | \+70 500 000 |
+| › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | 2027 |  | 0 | 115 000 000 |  |
+| + | 2028 |  | 0 | 100 000 000 |  |
+| + États étrangers | 2029 |  | 0 | 75 000 000 |  |
+| ›› Section : Prêts aux États membres de la zone euro | 2027 |  | 0 | 0 | 0 |
+| + | 2028 |  | 0 | 0 | 0 |
+| + | 2029 | 285 121 123 | 0 | 0 | \+285 121 123 |
+| › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
+| Total | 2027 | 444 788 151 | 611 018 639 | 790 917 945 | -346 129 794 |
+| + | 2028 | 439 261 587 | 600 000 000 | 796 170 531 | -356 908 944 |
+| + | 2029 | 690 916 718 | 600 000 000 | 680 854 927 | \+10 061 791 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -292,39 +289,35 @@ Le montant attendu en 2027 est de 0 €, la Grèce ayant remboursé en 2024 la t
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | 600 000 000 |  |  | 828 640 452 |  |  |
-| + | 600 000 000 |  |  | 664 899 306 | -19,76 % |  |
-| + concourant au développement du commerce extérieur de la France | 600 000 000 |  |  | 696 170 531 | \+4,70 % |  |
-| + | 600 000 000 |  |  | 605 854 927 | -12,97 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 600 000 000 |  |  | 828 640 452 |  |  |
-| + | 600 000 000 |  |  | 664 899 306 | -19,76 % |  |
-| + | 600 000 000 |  |  | 696 170 531 | \+4,70 % |  |
-| + | 600 000 000 |  |  | 605 854 927 | -12,97 % |  |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | 211 793 211 |  |  | 211 793 211 |  |  |
-| + | 11 018 639 | -94,80 % |  | 11 018 639 | -94,80 % |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 211 793 211 |  |  | 211 793 211 |  |  |
-| + | 11 018 639 | -94,80 % |  | 11 018 639 | -94,80 % |  |
-| › |  | -100,00 % |  |  | -100,00 % |  |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser le |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 115 000 000 | \+15,00 % |  |
-| + développement économique et social dans des |  |  |  | 100 000 000 | -13,04 % |  |
-| États étrangers |  |  |  | 75 000 000 | -25,00 % |  |
-| Titre 7 – Dépenses d’opérations financières |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 115 000 000 | \+15,00 % |  |
-| + |  |  |  | 100 000 000 | -13,04 % |  |
-| + |  |  |  | 75 000 000 | -25,00 % |  |
-| Totaux | 811 793 211 |  |  | 1 140 433 663 |  |  |
-| + | 611 018 639 | -24,73 % |  | 790 917 945 | -30,65 % |  |
-| + | 600 000 000 | -1,80 % |  | 796 170 531 | \+0,66 % |  |
-| + | 600 000 000 |  |  | 680 854 927 | -14,48 % |  |
+<!-- tableau id=p014-t169 pages=14 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | LFI 2026 | 600 000 000 |  |  | 828 640 452 |  |  |
+| + | PLF 2027 | 600 000 000 |  |  | 664 899 306 | -19,76 % |  |
+| + concourant au développement du commerce extérieur de la France | Prévision indicative 2028 | 600 000 000 |  |  | 696 170 531 | \+4,70 % |  |
+| + | Prévision indicative 2029 | 600 000 000 |  |  | 605 854 927 | -12,97 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 600 000 000 |  |  | 828 640 452 |  |  |
+| + | PLF 2027 | 600 000 000 |  |  | 664 899 306 | -19,76 % |  |
+| + | Prévision indicative 2028 | 600 000 000 |  |  | 696 170 531 | \+4,70 % |  |
+| + | Prévision indicative 2029 | 600 000 000 |  |  | 605 854 927 | -12,97 % |  |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | LFI 2026 | 211 793 211 |  |  | 211 793 211 |  |  |
+| + | PLF 2027 | 11 018 639 | -94,80 % |  | 11 018 639 | -94,80 % |  |
+| + | Prévision indicative 2028 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 211 793 211 |  |  | 211 793 211 |  |  |
+| + | PLF 2027 | 11 018 639 | -94,80 % |  | 11 018 639 | -94,80 % |  |
+| + | Prévision indicative 2028 |  | -100,00 % |  |  | -100,00 % |  |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le | LFI 2026 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2027 |  |  |  | 115 000 000 | \+15,00 % |  |
+| + développement économique et social dans des | Prévision indicative 2028 |  |  |  | 100 000 000 | -13,04 % |  |
+| + États étrangers | Prévision indicative 2029 |  |  |  | 75 000 000 | -25,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2026 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2027 |  |  |  | 115 000 000 | \+15,00 % |  |
+| + | Prévision indicative 2028 |  |  |  | 100 000 000 | -13,04 % |  |
+| + | Prévision indicative 2029 |  |  |  | 75 000 000 | -25,00 % |  |
+| Totaux | LFI 2026 | 811 793 211 |  |  | 1 140 433 663 |  |  |
+| + | PLF 2027 | 611 018 639 | -24,73 % |  | 790 917 945 | -30,65 % |  |
+| + | Prévision indicative 2028 | 600 000 000 | -1,80 % |  | 796 170 531 | \+0,66 % |  |
+| + | Prévision indicative 2029 | 600 000 000 |  |  | 680 854 927 | -14,48 % |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->

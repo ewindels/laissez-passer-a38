@@ -459,48 +459,44 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour l�
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p020-t169 pages=20 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 623 – Édition et diffusion | 40 283 915 |  |  | 42 052 388 |  |  |
-| + | 42 463 468 | \+5,41 % |  | 43 728 845 | \+3,99 % |  |
-| + | 42 121 340 | -0,81 % |  | 43 482 224 | -0,56 % |  |
-| + | 43 524 952 | \+3,33 % |  | 43 785 836 | \+0,70 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 31 628 915 |  |  | 31 952 797 |  |  |
-| + | 30 873 468 | -2,39 % |  | 30 608 845 | -4,21 % |  |
-| + | 30 851 694 | -0,07 % |  | 30 716 235 | \+0,35 % |  |
-| + | 30 451 694 | -1,30 % |  | 30 316 235 | -1,30 % |  |
-| › Titre 5 – Dépenses d’investissement | 8 655 000 |  |  | 10 099 591 |  |  |
-| + | 11 590 000 | \+33,91 % |  | 13 120 000 | \+29,91 % |  |
-| + | 11 269 646 | -2,76 % |  | 12 765 989 | -2,70 % |  |
-| + | 13 073 258 | \+16,00 % |  | 13 469 601 | \+5,51 % |  |
-| 624 – Pilotage et ressources humaines | 105 182 509 |  |  | 106 975 059 |  |  |
-| + | 103 230 826 | -1,86 % |  | 103 684 826 | -3,08 % |  |
-| + | 101 819 808 | -1,37 % |  | 102 553 808 | -1,09 % |  |
-| + | 100 344 247 | -1,45 % |  | 100 214 247 | -2,28 % |  |
-| Titre 2 – Dépenses de personnel | 66 537 821 |  |  | 66 537 821 |  |  |
-| + | 50 914 751 | -23,48 % |  | 50 914 751 | -23,48 % |  |
-| + | 50 376 733 | -1,06 % |  | 50 376 733 | -1,06 % |  |
-| + | 49 328 172 | -2,08 % |  | 49 328 172 | -2,08 % |  |
-| Titre 3 – Dépenses de fonctionnement | 36 522 318 |  |  | 35 811 618 |  |  |
-| + | 24 160 075 | -33,85 % |  | 24 454 075 | -31,71 % |  |
-| + | 23 986 075 | -0,72 % |  | 23 520 075 | -3,82 % |  |
-| + | 22 537 075 | -6,04 % |  | 22 447 075 | -4,56 % |  |
-| Titre 5 – Dépenses d’investissement | 2 122 370 |  |  | 4 625 620 |  |  |
-| + | 3 640 000 | \+71,51 % |  | 3 800 000 | -17,85 % |  |
-| + | 2 460 000 | -32,42 % |  | 3 660 000 | -3,68 % |  |
-| + | 3 100 000 | \+26,02 % |  | 3 060 000 | -16,39 % |  |
-| Titre 6 – Dépenses d’intervention | 24 516 000 |  |  | 24 516 000 |  |  |
-| + | 24 997 000 | \+1,96 % |  | 24 997 000 | \+1,96 % |  |
-| + | 25 379 000 | \+1,53 % |  | 25 379 000 | \+1,53 % |  |
-| Totaux | 145 466 424 |  |  | 149 027 447 |  |  |
-| + | 145 694 294 | \+0,16 % |  | 147 413 671 | -1,08 % |  |
-| + | 143 941 148 | -1,20 % |  | 146 036 032 | -0,93 % |  |
-| + | 143 869 199 | -0,05 % |  | 144 000 083 | -1,39 % |  |
+<!-- tableau id=p020-t169 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 623 – Édition et diffusion | LFI 2025 | 40 283 915 |  |  | 42 052 388 |  |  |
+| + | PLF 2026 | 42 463 468 | \+5,41 % |  | 43 728 845 | \+3,99 % |  |
+| + | Prévision indicative 2027 | 42 121 340 | -0,81 % |  | 43 482 224 | -0,56 % |  |
+| + | Prévision indicative 2028 | 43 524 952 | \+3,33 % |  | 43 785 836 | \+0,70 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 31 628 915 |  |  | 31 952 797 |  |  |
+| + | PLF 2026 | 30 873 468 | -2,39 % |  | 30 608 845 | -4,21 % |  |
+| + | Prévision indicative 2027 | 30 851 694 | -0,07 % |  | 30 716 235 | \+0,35 % |  |
+| + | Prévision indicative 2028 | 30 451 694 | -1,30 % |  | 30 316 235 | -1,30 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2025 | 8 655 000 |  |  | 10 099 591 |  |  |
+| + | PLF 2026 | 11 590 000 | \+33,91 % |  | 13 120 000 | \+29,91 % |  |
+| + | Prévision indicative 2027 | 11 269 646 | -2,76 % |  | 12 765 989 | -2,70 % |  |
+| + | Prévision indicative 2028 | 13 073 258 | \+16,00 % |  | 13 469 601 | \+5,51 % |  |
+| 624 – Pilotage et ressources humaines | LFI 2025 | 105 182 509 |  |  | 106 975 059 |  |  |
+| + | PLF 2026 | 103 230 826 | -1,86 % |  | 103 684 826 | -3,08 % |  |
+| + | Prévision indicative 2027 | 101 819 808 | -1,37 % |  | 102 553 808 | -1,09 % |  |
+| + | Prévision indicative 2028 | 100 344 247 | -1,45 % |  | 100 214 247 | -2,28 % |  |
+| Titre 2 – Dépenses de personnel | LFI 2025 | 66 537 821 |  |  | 66 537 821 |  |  |
+| + | PLF 2026 | 50 914 751 | -23,48 % |  | 50 914 751 | -23,48 % |  |
+| + | Prévision indicative 2027 | 50 376 733 | -1,06 % |  | 50 376 733 | -1,06 % |  |
+| + | Prévision indicative 2028 | 49 328 172 | -2,08 % |  | 49 328 172 | -2,08 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2025 | 36 522 318 |  |  | 35 811 618 |  |  |
+| + | PLF 2026 | 24 160 075 | -33,85 % |  | 24 454 075 | -31,71 % |  |
+| + | Prévision indicative 2027 | 23 986 075 | -0,72 % |  | 23 520 075 | -3,82 % |  |
+| + | Prévision indicative 2028 | 22 537 075 | -6,04 % |  | 22 447 075 | -4,56 % |  |
+| Titre 5 – Dépenses d’investissement | LFI 2025 | 2 122 370 |  |  | 4 625 620 |  |  |
+| + | PLF 2026 | 3 640 000 | \+71,51 % |  | 3 800 000 | -17,85 % |  |
+| + | Prévision indicative 2027 | 2 460 000 | -32,42 % |  | 3 660 000 | -3,68 % |  |
+| + | Prévision indicative 2028 | 3 100 000 | \+26,02 % |  | 3 060 000 | -16,39 % |  |
+| Titre 6 – Dépenses d’intervention | PLF 2026 | 24 516 000 |  |  | 24 516 000 |  |  |
+| + | Prévision indicative 2027 | 24 997 000 | \+1,96 % |  | 24 997 000 | \+1,96 % |  |
+| + | Prévision indicative 2028 | 25 379 000 | \+1,53 % |  | 25 379 000 | \+1,53 % |  |
+| Totaux | LFI 2025 | 145 466 424 |  |  | 149 027 447 |  |  |
+| + | PLF 2026 | 145 694 294 | \+0,16 % |  | 147 413 671 | -1,08 % |  |
+| + | Prévision indicative 2027 | 143 941 148 | -1,20 % |  | 146 036 032 | -0,93 % |  |
+| + | Prévision indicative 2028 | 143 869 199 | -0,05 % |  | 144 000 083 | -1,39 % |  |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -1371,34 +1367,30 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p053-t236 pages=53 -->
+<!-- tableau id=p053-t236 pages=53 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 66 537 821 |  | 66 537 821 |  |
-| + | 50 914 751 |  | 50 914 751 |  |
-| + | 50 376 733 |  | 50 376 733 |  |
-| + | 49 328 172 |  | 49 328 172 |  |
-| 3 - Dépenses de fonctionnement | 36 522 318 |  | 35 811 618 |  |
-| + | 24 160 075 |  | 24 454 075 |  |
-| + | 23 986 075 |  | 23 520 075 |  |
-| + | 22 537 075 |  | 22 447 075 |  |
-| 5 - Dépenses d’investissement | 2 122 370 |  | 4 625 620 |  |
-| + | 3 640 000 |  | 3 800 000 |  |
-| + | 2 460 000 |  | 3 660 000 |  |
-| + | 3 100 000 |  | 3 060 000 |  |
-| 6 - Dépenses d’intervention | 24 516 000 |  | 24 516 000 |  |
-| + | 24 997 000 |  | 24 997 000 |  |
-| + | 25 379 000 |  | 25 379 000 |  |
-| Totaux | 105 182 509 |  | 106 975 059 |  |
-| + | 103 230 826 |  | 103 684 826 |  |
-| + | 101 819 808 |  | 102 553 808 |  |
-| + | 100 344 247 |  | 100 214 247 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 66 537 821 |  | 66 537 821 |  |
+| + | PLF 2026 | 50 914 751 |  | 50 914 751 |  |
+| + | Prévision indicative 2027 | 50 376 733 |  | 50 376 733 |  |
+| + | Prévision indicative 2028 | 49 328 172 |  | 49 328 172 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 36 522 318 |  | 35 811 618 |  |
+| + | PLF 2026 | 24 160 075 |  | 24 454 075 |  |
+| + | Prévision indicative 2027 | 23 986 075 |  | 23 520 075 |  |
+| + | Prévision indicative 2028 | 22 537 075 |  | 22 447 075 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 2 122 370 |  | 4 625 620 |  |
+| + | PLF 2026 | 3 640 000 |  | 3 800 000 |  |
+| + | Prévision indicative 2027 | 2 460 000 |  | 3 660 000 |  |
+| + | Prévision indicative 2028 | 3 100 000 |  | 3 060 000 |  |
+| 6 - Dépenses d’intervention | PLF 2026 | 24 516 000 |  | 24 516 000 |  |
+| + | Prévision indicative 2027 | 24 997 000 |  | 24 997 000 |  |
+| + | Prévision indicative 2028 | 25 379 000 |  | 25 379 000 |  |
+| Totaux | LFI 2025 | 105 182 509 |  | 106 975 059 |  |
+| + | PLF 2026 | 103 230 826 |  | 103 684 826 |  |
+| + | Prévision indicative 2027 | 101 819 808 |  | 102 553 808 |  |
+| + | Prévision indicative 2028 | 100 344 247 |  | 100 214 247 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026

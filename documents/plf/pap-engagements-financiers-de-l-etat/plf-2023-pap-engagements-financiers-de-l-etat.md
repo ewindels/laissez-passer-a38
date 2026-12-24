@@ -301,67 +301,67 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p011-t250 pages=11-12 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
-| + (crédits évaluatifs) | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
-| + | 47 756 000 000 | -6,04 % |  | 47 756 000 000 | -6,04 % |  |
-| + | 51 243 000 000 | \+7,30 % |  | 51 243 000 000 | \+7,30 % |  |
-| › Titre 4 – Charges de la dette de l’État | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
-| + | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
-| + | 47 756 000 000 | -6,04 % |  | 47 756 000 000 | -6,04 % |  |
-| + | 51 243 000 000 | \+7,30 % |  | 51 243 000 000 | \+7,30 % |  |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 3 500 909 318 |  |  | 3 500 909 318 |  |  |
-| + | 2 482 736 463 | -29,08 % |  | 2 482 736 463 | -29,08 % |  |
-| + | 1 740 876 104 | -29,88 % |  | 1 740 876 104 | -29,88 % |  |
-| + | 1 196 448 849 | -31,27 % |  | 1 196 448 849 | -31,27 % |  |
-| › Titre 6 – Dépenses d’intervention | 3 500 909 318 |  |  | 3 500 909 318 |  |  |
-| + | 2 482 736 463 | -29,08 % |  | 2 482 736 463 | -29,08 % |  |
-| + | 1 740 876 104 | -29,88 % |  | 1 740 876 104 | -29,88 % |  |
-| + | 1 196 448 849 | -31,27 % |  | 1 196 448 849 | -31,27 % |  |
-| 145 – Épargne | 60 208 425 |  |  | 60 208 425 |  |  |
-| + | 59 210 034 | -1,66 % |  | 59 210 034 | -1,66 % |  |
-| + | 58 510 768 | -1,18 % |  | 58 510 768 | -1,18 % |  |
-| + | 58 055 373 | -0,78 % |  | 58 055 373 | -0,78 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 1 104 527 |  |  | 1 104 527 |  |  |
-| + | 1 650 000 | \+49,39 % |  | 1 650 000 | \+49,39 % |  |
-| + | 1 575 000 | -4,55 % |  | 1 575 000 | -4,55 % |  |
-| + | 1 575 000 |  |  | 1 575 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 59 103 898 |  |  | 59 103 898 |  |  |
-| + | 57 560 034 | -2,61 % |  | 57 560 034 | -2,61 % |  |
-| + | 56 935 768 | -1,08 % |  | 56 935 768 | -1,08 % |  |
-| + | 56 480 373 | -0,80 % |  | 56 480 373 | -0,80 % |  |
-| 336 – Dotation du Mécanisme européen de stabilité | 57 000 000 |  |  | 57 000 000 |  |  |
-| + | 50 000 000 | -12,28 % |  | 50 000 000 | -12,28 % |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | 57 000 000 |  |  | 57 000 000 |  |  |
-| + | 50 000 000 | -12,28 % |  | 50 000 000 | -12,28 % |  |
-| › |  | -100,00 % |  |  | -100,00 % |  |
-| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque |  |  | 11 500 000 | 185 644 664 |  | 11 500 000 |
-| + |  |  | 11 500 000 | 185 850 311 | \+0,11 % | 11 500 000 |
-| + |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
-| + |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
-| › Titre 3 – Dépenses de fonctionnement |  |  |  | 90 000 |  |  |
-| + |  |  |  | 90 000 |  |  |
-| + |  |  |  | 90 000 |  |  |
-| + |  |  |  | 90 000 |  |  |
-| › Titre 6 – Dépenses d’intervention |  |  | 11 500 000 | 185 554 664 |  | 11 500 000 |
-| + |  |  | 11 500 000 | 185 760 311 | \+0,11 % | 11 500 000 |
-| + |  |  | 11 500 000 | 185 760 311 |  | 11 500 000 |
-| + |  |  | 11 500 000 | 185 760 311 |  | 11 500 000 |
-| 369 – Amortissement de la dette de l'État liée à la covid-19 | 165 000 000 000 |  |  | 1 885 050 000 |  |  |
-| + |  | -100,00 % |  | 6 586 486 312 | \+249,41 % |  |
-| + |  |  |  | 5 681 441 151 | -13,74 % |  |
-| + |  |  |  | 6 129 412 781 | \+7,88 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 165 000 000 000 |  |  | 1 885 050 000 |  |  |
-| + |  | -100,00 % |  | 6 586 486 312 | \+249,41 % |  |
-| + |  |  |  | 5 681 441 151 | -13,74 % |  |
-| + |  |  |  | 6 129 412 781 | \+7,88 % |  |
-| Totaux | 207 274 117 743 |  | 11 500 000 | 44 344 812 407 |  | 11 500 000 |
-| + | 53 416 946 497 | -74,23 % | 11 500 000 | 60 189 283 120 | \+35,73 % | 11 500 000 |
-| + | 49 555 386 872 | -7,23 % | 11 500 000 | 55 422 678 334 | -7,92 % | 11 500 000 |
-| + | 52 497 504 222 | \+5,94 % | 11 500 000 | 58 812 767 314 | \+6,12 % | 11 500 000 |
+<!-- tableau id=p011-t250 pages=11-12 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
+| + (crédits évaluatifs) | PLF 2023 | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
+| + | Prévision indicative 2024 | 47 756 000 000 | -6,04 % |  | 47 756 000 000 | -6,04 % |  |
+| + | Prévision indicative 2025 | 51 243 000 000 | \+7,30 % |  | 51 243 000 000 | \+7,30 % |  |
+| › Titre 4 – Charges de la dette de l’État | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
+| + | PLF 2023 | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
+| + | Prévision indicative 2024 | 47 756 000 000 | -6,04 % |  | 47 756 000 000 | -6,04 % |  |
+| + | Prévision indicative 2025 | 51 243 000 000 | \+7,30 % |  | 51 243 000 000 | \+7,30 % |  |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | LFI 2022 | 3 500 909 318 |  |  | 3 500 909 318 |  |  |
+| + | PLF 2023 | 2 482 736 463 | -29,08 % |  | 2 482 736 463 | -29,08 % |  |
+| + | Prévision indicative 2024 | 1 740 876 104 | -29,88 % |  | 1 740 876 104 | -29,88 % |  |
+| + | Prévision indicative 2025 | 1 196 448 849 | -31,27 % |  | 1 196 448 849 | -31,27 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 3 500 909 318 |  |  | 3 500 909 318 |  |  |
+| + | PLF 2023 | 2 482 736 463 | -29,08 % |  | 2 482 736 463 | -29,08 % |  |
+| + | Prévision indicative 2024 | 1 740 876 104 | -29,88 % |  | 1 740 876 104 | -29,88 % |  |
+| + | Prévision indicative 2025 | 1 196 448 849 | -31,27 % |  | 1 196 448 849 | -31,27 % |  |
+| 145 – Épargne | LFI 2022 | 60 208 425 |  |  | 60 208 425 |  |  |
+| + | PLF 2023 | 59 210 034 | -1,66 % |  | 59 210 034 | -1,66 % |  |
+| + | Prévision indicative 2024 | 58 510 768 | -1,18 % |  | 58 510 768 | -1,18 % |  |
+| + | Prévision indicative 2025 | 58 055 373 | -0,78 % |  | 58 055 373 | -0,78 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 1 104 527 |  |  | 1 104 527 |  |  |
+| + | PLF 2023 | 1 650 000 | \+49,39 % |  | 1 650 000 | \+49,39 % |  |
+| + | Prévision indicative 2024 | 1 575 000 | -4,55 % |  | 1 575 000 | -4,55 % |  |
+| + | Prévision indicative 2025 | 1 575 000 |  |  | 1 575 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 59 103 898 |  |  | 59 103 898 |  |  |
+| + | PLF 2023 | 57 560 034 | -2,61 % |  | 57 560 034 | -2,61 % |  |
+| + | Prévision indicative 2024 | 56 935 768 | -1,08 % |  | 56 935 768 | -1,08 % |  |
+| + | Prévision indicative 2025 | 56 480 373 | -0,80 % |  | 56 480 373 | -0,80 % |  |
+| 336 – Dotation du Mécanisme européen de stabilité | LFI 2022 | 57 000 000 |  |  | 57 000 000 |  |  |
+| + | PLF 2023 | 50 000 000 | -12,28 % |  | 50 000 000 | -12,28 % |  |
+| + | Prévision indicative 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 57 000 000 |  |  | 57 000 000 |  |  |
+| + | PLF 2023 | 50 000 000 | -12,28 % |  | 50 000 000 | -12,28 % |  |
+| + | Prévision indicative 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2022 |  |  | 11 500 000 | 185 644 664 |  | 11 500 000 |
+| + | PLF 2023 |  |  | 11 500 000 | 185 850 311 | \+0,11 % | 11 500 000 |
+| + | Prévision indicative 2024 |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
+| + | Prévision indicative 2025 |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 |  |  |  | 90 000 |  |  |
+| + | PLF 2023 |  |  |  | 90 000 |  |  |
+| + | Prévision indicative 2024 |  |  |  | 90 000 |  |  |
+| + | Prévision indicative 2025 |  |  |  | 90 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 |  |  | 11 500 000 | 185 554 664 |  | 11 500 000 |
+| + | PLF 2023 |  |  | 11 500 000 | 185 760 311 | \+0,11 % | 11 500 000 |
+| + | Prévision indicative 2024 |  |  | 11 500 000 | 185 760 311 |  | 11 500 000 |
+| + | Prévision indicative 2025 |  |  | 11 500 000 | 185 760 311 |  | 11 500 000 |
+| 369 – Amortissement de la dette de l'État liée à la covid-19 | LFI 2022 | 165 000 000 000 |  |  | 1 885 050 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  | 6 586 486 312 | \+249,41 % |  |
+| + | Prévision indicative 2024 |  |  |  | 5 681 441 151 | -13,74 % |  |
+| + | Prévision indicative 2025 |  |  |  | 6 129 412 781 | \+7,88 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 165 000 000 000 |  |  | 1 885 050 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  | 6 586 486 312 | \+249,41 % |  |
+| + | Prévision indicative 2024 |  |  |  | 5 681 441 151 | -13,74 % |  |
+| + | Prévision indicative 2025 |  |  |  | 6 129 412 781 | \+7,88 % |  |
+| Totaux | LFI 2022 | 207 274 117 743 |  | 11 500 000 | 44 344 812 407 |  | 11 500 000 |
+| + | PLF 2023 | 53 416 946 497 | -74,23 % | 11 500 000 | 60 189 283 120 | \+35,73 % | 11 500 000 |
+| + | Prévision indicative 2024 | 49 555 386 872 | -7,23 % | 11 500 000 | 55 422 678 334 | -7,92 % | 11 500 000 |
+| + | Prévision indicative 2025 | 52 497 504 222 | \+5,94 % | 11 500 000 | 58 812 767 314 | \+6,12 % | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->

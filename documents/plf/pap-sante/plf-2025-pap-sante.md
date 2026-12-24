@@ -305,49 +305,45 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p013-t169 pages=13 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 267 281 268 |  |  | 270 581 268 |  |  |
-| + | 229 499 664 | -14,14 % |  | 221 729 644 | -18,05 % |  |
-| + | 200 770 395 | -12,52 % |  | 208 040 415 | -6,17 % |  |
-| + | 193 570 396 | -3,59 % |  | 199 870 395 | -3,93 % |  |
-| › Titre 2 – Dépenses de personnel | 1 300 000 |  |  | 1 300 000 |  |  |
-| + | 700 000 | -46,15 % |  | 700 000 | -46,15 % |  |
-| + | 700 000 |  |  | 700 000 |  |  |
-| + | 700 000 |  |  | 700 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 177 612 995 |  |  | 179 612 995 |  |  |
-| + | 126 838 967 | -28,59 % |  | 126 868 947 | -29,37 % |  |
-| + | 110 912 410 | -12,56 % |  | 119 011 458 | -6,19 % |  |
-| + | 106 920 969 | -3,60 % |  | 114 321 943 | -3,94 % |  |
-| › Titre 6 – Dépenses d’intervention | 88 368 273 |  |  | 89 668 273 |  |  |
-| + | 101 960 697 | \+15,38 % |  | 94 160 697 | \+5,01 % |  |
-| + | 89 157 985 | -12,56 % |  | 88 328 957 | -6,19 % |  |
-| + | 85 949 427 | -3,60 % |  | 84 848 452 | -3,94 % |  |
-| 183 – Protection maladie | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 327 592 126 | \+9,15 % |  | 1 327 592 126 | \+9,15 % |  |
-| + | 1 396 129 530 | \+5,16 % |  | 1 396 129 530 | \+5,16 % |  |
-| + | 1 493 023 987 | \+6,94 % |  | 1 493 023 987 | \+6,94 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 327 592 126 | \+9,15 % |  | 1 327 592 126 | \+9,15 % |  |
-| + | 1 396 129 530 | \+5,16 % |  | 1 396 129 530 | \+5,16 % |  |
-| + | 1 493 023 987 | \+6,94 % |  | 1 493 023 987 | \+6,94 % |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
-| + | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
-| Résilience (FRR) européenne au titre du volet « | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |
-| Ségur investissement » du plan national de relance et de résilience (PNRR) |  | -100,00 % |  |  | -100,00 % |  |
-| Titre 3 – Dépenses de fonctionnement | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
-| + | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
-| + | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| Totaux | 2 732 481 268 |  |  | 2 735 781 268 |  |  |
-| + | 1 651 091 790 | -39,58 % |  | 1 643 321 770 | -39,93 % |  |
-| + | 2 116 299 925 | \+28,18 % |  | 2 123 569 945 | \+29,22 % |  |
-| + | 1 686 594 383 | -20,30 % |  | 1 692 894 382 | -20,28 % |  |
+<!-- tableau id=p013-t169 pages=13 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | LFI 2024 | 267 281 268 |  |  | 270 581 268 |  |  |
+| + | PLF 2025 | 229 499 664 | -14,14 % |  | 221 729 644 | -18,05 % |  |
+| + | Prévision indicative 2026 | 200 770 395 | -12,52 % |  | 208 040 415 | -6,17 % |  |
+| + | Prévision indicative 2027 | 193 570 396 | -3,59 % |  | 199 870 395 | -3,93 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 1 300 000 |  |  | 1 300 000 |  |  |
+| + | PLF 2025 | 700 000 | -46,15 % |  | 700 000 | -46,15 % |  |
+| + | Prévision indicative 2026 | 700 000 |  |  | 700 000 |  |  |
+| + | Prévision indicative 2027 | 700 000 |  |  | 700 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 177 612 995 |  |  | 179 612 995 |  |  |
+| + | PLF 2025 | 126 838 967 | -28,59 % |  | 126 868 947 | -29,37 % |  |
+| + | Prévision indicative 2026 | 110 912 410 | -12,56 % |  | 119 011 458 | -6,19 % |  |
+| + | Prévision indicative 2027 | 106 920 969 | -3,60 % |  | 114 321 943 | -3,94 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 88 368 273 |  |  | 89 668 273 |  |  |
+| + | PLF 2025 | 101 960 697 | \+15,38 % |  | 94 160 697 | \+5,01 % |  |
+| + | Prévision indicative 2026 | 89 157 985 | -12,56 % |  | 88 328 957 | -6,19 % |  |
+| + | Prévision indicative 2027 | 85 949 427 | -3,60 % |  | 84 848 452 | -3,94 % |  |
+| 183 – Protection maladie | LFI 2024 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | PLF 2025 | 1 327 592 126 | \+9,15 % |  | 1 327 592 126 | \+9,15 % |  |
+| + | Prévision indicative 2026 | 1 396 129 530 | \+5,16 % |  | 1 396 129 530 | \+5,16 % |  |
+| + | Prévision indicative 2027 | 1 493 023 987 | \+6,94 % |  | 1 493 023 987 | \+6,94 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | PLF 2025 | 1 327 592 126 | \+9,15 % |  | 1 327 592 126 | \+9,15 % |  |
+| + | Prévision indicative 2026 | 1 396 129 530 | \+5,16 % |  | 1 396 129 530 | \+5,16 % |  |
+| + | Prévision indicative 2027 | 1 493 023 987 | \+6,94 % |  | 1 493 023 987 | \+6,94 % |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
+| + | PLF 2025 | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
+| + Résilience (FRR) européenne au titre du volet « | Prévision indicative 2026 | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |
+| + Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision indicative 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
+| + | PLF 2025 | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
+| + | Prévision indicative 2026 | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |
+| + | Prévision indicative 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| Totaux | LFI 2024 | 2 732 481 268 |  |  | 2 735 781 268 |  |  |
+| + | PLF 2025 | 1 651 091 790 | -39,58 % |  | 1 643 321 770 | -39,93 % |  |
+| + | Prévision indicative 2026 | 2 116 299 925 | \+28,18 % |  | 2 123 569 945 | \+29,22 % |  |
+| + | Prévision indicative 2027 | 1 686 594 383 | -20,30 % |  | 1 692 894 382 | -20,28 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -2700,21 +2696,17 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p091-t642 pages=91 -->
+<!-- tableau id=p091-t642 pages=91 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 1 248 900 000 |  | 1 248 900 000 |  |
-| + | 94 000 000 |  | 94 000 000 |  |
-| + | 519 400 000 |  | 519 400 000 |  |
-| Totaux | 1 248 900 000 |  | 1 248 900 000 |  |
-| + | 94 000 000 |  | 94 000 000 |  |
-| + | 519 400 000 |  | 519 400 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 1 248 900 000 |  | 1 248 900 000 |  |
+| + | PLF 2025 | 94 000 000 |  | 94 000 000 |  |
+| + | Prévision indicative 2026 | 519 400 000 |  | 519 400 000 |  |
+| Totaux | LFI 2024 | 1 248 900 000 |  | 1 248 900 000 |  |
+| + | PLF 2025 | 94 000 000 |  | 94 000 000 |  |
+| + | Prévision indicative 2026 | 519 400 000 |  | 519 400 000 |  |
 <!-- /tableau -->
 
 <!-- p. 92 -->

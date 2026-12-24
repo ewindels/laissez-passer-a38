@@ -316,39 +316,39 @@ Source des données : Direction générale du Trésor.
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Section / Programme 2024 2025 2026 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la |  | 10 000 000 000 | 10 000 000 000 |  |
-| + |  | 10 000 000 000 | 10 000 000 000 |  |
-| + politique agricole commune |  | 10 000 000 000 | 10 000 000 000 |  |
-| 823 - Avances à des organismes distincts de l'État et gérant des services publics |  | 210 000 000 | 210 000 000 |  |
-| + |  | 200 000 000 | 200 000 000 |  |
-| + |  | 200 000 000 | 200 000 000 |  |
-| 824 - Prêts et avances à des services de l'État |  | 238 217 124 | 238 217 124 |  |
-| + |  | 113 590 741 | 113 590 741 |  |
-| + |  | 93 384 535 | 93 384 535 |  |
-| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des |  | 15 000 000 | 15 000 000 |  |
-| + |  | 15 000 000 | 15 000 000 |  |
-| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  | 15 000 000 | 15 000 000 |  |
-| 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + covid-19 |  | 0 | 0 |  |
-| 829 - Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix- |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| › Marseille-Provence |  | 0 | 0 |  |
-| 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens |  | 70 000 000 | 70 000 000 |  |
-| + |  | 40 000 000 | 40 000 000 |  |
-| + |  | 10 000 000 | 10 000 000 |  |
-| Total | 10 819 214 091 | 10 533 217 124 | 10 533 217 124 | \+285 996 967 |
-| + | 10 705 598 174 | 10 368 590 741 | 10 368 590 741 | \+337 007 433 |
-| + | 10 687 567 604 | 10 318 384 535 | 10 318 384 535 | \+369 183 069 |
+<!-- tableau id=p014-t250 pages=14 lignes=2024|2025|2026 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la | 2024 |  | 10 000 000 000 | 10 000 000 000 |  |
+| + | 2025 |  | 10 000 000 000 | 10 000 000 000 |  |
+| + politique agricole commune | 2026 |  | 10 000 000 000 | 10 000 000 000 |  |
+| 823 - Avances à des organismes distincts de l'État et gérant des services publics | 2024 |  | 210 000 000 | 210 000 000 |  |
+| + | 2025 |  | 200 000 000 | 200 000 000 |  |
+| + | 2026 |  | 200 000 000 | 200 000 000 |  |
+| 824 - Prêts et avances à des services de l'État | 2024 |  | 238 217 124 | 238 217 124 |  |
+| + | 2025 |  | 113 590 741 | 113 590 741 |  |
+| + | 2026 |  | 93 384 535 | 93 384 535 |  |
+| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | 2024 |  | 15 000 000 | 15 000 000 |  |
+| + | 2025 |  | 15 000 000 | 15 000 000 |  |
+| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 2026 |  | 15 000 000 | 15 000 000 |  |
+| 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + covid-19 | 2026 |  | 0 | 0 |  |
+| 829 - Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix- | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + Marseille-Provence | 2026 |  | 0 | 0 |  |
+| 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 2024 |  | 70 000 000 | 70 000 000 |  |
+| + | 2025 |  | 40 000 000 | 40 000 000 |  |
+| + | 2026 |  | 10 000 000 | 10 000 000 |  |
+| Total | 2024 | 10 819 214 091 | 10 533 217 124 | 10 533 217 124 | \+285 996 967 |
+| + | 2025 | 10 705 598 174 | 10 368 590 741 | 10 368 590 741 | \+337 007 433 |
+| + | 2026 | 10 687 567 604 | 10 318 384 535 | 10 318 384 535 | \+369 183 069 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -572,58 +572,58 @@ Un remboursement de 6 M€ par FranceAgrimer est attendu en 2026 au titre d’u
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p020-t210 pages=20 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + communautaires de la politique agricole commune | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 228 800 000 |  |  | 228 800 000 |  |  |
-| + | 210 000 000 | -8,22 % |  | 210 000 000 | -8,22 % |  |
-| + | 200 000 000 | -4,76 % |  | 200 000 000 | -4,76 % |  |
-| + | 200 000 000 |  |  | 200 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 228 800 000 |  |  | 228 800 000 |  |  |
-| + | 210 000 000 | -8,22 % |  | 210 000 000 | -8,22 % |  |
-| + | 200 000 000 | -4,76 % |  | 200 000 000 | -4,76 % |  |
-| + | 200 000 000 |  |  | 200 000 000 |  |  |
-| 824 – Prêts et avances à des services de l'État | 256 619 989 |  |  | 256 619 989 |  |  |
-| + | 238 217 124 | -7,17 % |  | 238 217 124 | -7,17 % |  |
-| + | 113 590 741 | -52,32 % |  | 113 590 741 | -52,32 % |  |
-| + | 93 384 535 | -17,79 % |  | 93 384 535 | -17,79 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 256 619 989 |  |  | 256 619 989 |  |  |
-| + | 238 217 124 | -7,17 % |  | 238 217 124 | -7,17 % |  |
-| + | 113 590 741 | -52,32 % |  | 113 590 741 | -52,32 % |  |
-| + | 93 384 535 | -17,79 % |  | 93 384 535 | -17,79 % |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales | 15 000 000 |  |  | 15 000 000 |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 |  |  | 15 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du |  |  |  | 100 000 000 |  |  |
-|  |  |  |  |  | -100,00 % |  |
-| quotidien de la métropole d'Aix-Marseille- |  |  |  |  |  |  |
-| › Provence |  |  |  |  |  |  |
-| › Titre 7 – Dépenses d’opérations financières |  |  |  | 100 000 000 | -100,00 % |  |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 70 000 000 | -30,00 % |  | 70 000 000 | -30,00 % |  |
-| + | 40 000 000 | -42,86 % |  | 40 000 000 | -42,86 % |  |
-| + | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 70 000 000 | -30,00 % |  | 70 000 000 | -30,00 % |  |
-| + | 40 000 000 | -42,86 % |  | 40 000 000 | -42,86 % |  |
-| + | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
-| Totaux | 10 600 419 989 |  |  | 10 700 419 989 |  |  |
-| + | 10 533 217 124 | -0,63 % |  | 10 533 217 124 | -1,56 % |  |
-| + | 10 368 590 741 | -1,56 % |  | 10 368 590 741 | -1,56 % |  |
-| + | 10 318 384 535 | -0,48 % |  | 10 318 384 535 | -0,48 % |  |
+<!-- tableau id=p020-t210 pages=20 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | PLF 2024 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + communautaires de la politique agricole commune | Prévision indicative 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2026 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | PLF 2024 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2026 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2023 | 228 800 000 |  |  | 228 800 000 |  |  |
+| + | PLF 2024 | 210 000 000 | -8,22 % |  | 210 000 000 | -8,22 % |  |
+| + | Prévision indicative 2025 | 200 000 000 | -4,76 % |  | 200 000 000 | -4,76 % |  |
+| + | Prévision indicative 2026 | 200 000 000 |  |  | 200 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 228 800 000 |  |  | 228 800 000 |  |  |
+| + | PLF 2024 | 210 000 000 | -8,22 % |  | 210 000 000 | -8,22 % |  |
+| + | Prévision indicative 2025 | 200 000 000 | -4,76 % |  | 200 000 000 | -4,76 % |  |
+| + | Prévision indicative 2026 | 200 000 000 |  |  | 200 000 000 |  |  |
+| 824 – Prêts et avances à des services de l'État | LFI 2023 | 256 619 989 |  |  | 256 619 989 |  |  |
+| + | PLF 2024 | 238 217 124 | -7,17 % |  | 238 217 124 | -7,17 % |  |
+| + | Prévision indicative 2025 | 113 590 741 | -52,32 % |  | 113 590 741 | -52,32 % |  |
+| + | Prévision indicative 2026 | 93 384 535 | -17,79 % |  | 93 384 535 | -17,79 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 256 619 989 |  |  | 256 619 989 |  |  |
+| + | PLF 2024 | 238 217 124 | -7,17 % |  | 238 217 124 | -7,17 % |  |
+| + | Prévision indicative 2025 | 113 590 741 | -52,32 % |  | 113 590 741 | -52,32 % |  |
+| + | Prévision indicative 2026 | 93 384 535 | -17,79 % |  | 93 384 535 | -17,79 % |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + iatrogènes et des infections nosocomiales | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision indicative 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du | LFI 2023 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
+| + quotidien de la métropole d'Aix-Marseille- |  |  |  |  |  |  |  |
+| + Provence |  |  |  |  |  |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 |  |  |  | 100 000 000 | -100,00 % |  |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2024 | 70 000 000 | -30,00 % |  | 70 000 000 | -30,00 % |  |
+| + | Prévision indicative 2025 | 40 000 000 | -42,86 % |  | 40 000 000 | -42,86 % |  |
+| + | Prévision indicative 2026 | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2024 | 70 000 000 | -30,00 % |  | 70 000 000 | -30,00 % |  |
+| + | Prévision indicative 2025 | 40 000 000 | -42,86 % |  | 40 000 000 | -42,86 % |  |
+| + | Prévision indicative 2026 | 10 000 000 | -75,00 % |  | 10 000 000 | -75,00 % |  |
+| Totaux | LFI 2023 | 10 600 419 989 |  |  | 10 700 419 989 |  |  |
+| + | PLF 2024 | 10 533 217 124 | -0,63 % |  | 10 533 217 124 | -1,56 % |  |
+| + | Prévision indicative 2025 | 10 368 590 741 | -1,56 % |  | 10 368 590 741 | -1,56 % |  |
+| + | Prévision indicative 2026 | 10 318 384 535 | -0,48 % |  | 10 318 384 535 | -0,48 % |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->

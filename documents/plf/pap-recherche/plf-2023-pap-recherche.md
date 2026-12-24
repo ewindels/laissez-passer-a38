@@ -959,144 +959,144 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p028-t247 pages=28-30 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 14 160 219 812 |  | 5 000 000 | 14 212 837 812 |  | 24 437 000 |
-| + | 15 205 807 643 | \+7,38 % | 10 000 000 | 14 907 800 643 | \+4,89 % | 23 720 941 |
-| + | 15 092 620 359 | -0,74 % | 12 500 000 | 15 126 351 359 | \+1,47 % | 1 250 000 |
-| + | 15 257 551 544 | \+1,09 % | 16 000 000 | 15 320 937 544 | \+1,29 % | 1 600 000 |
-| › Titre 2 – Dépenses de personnel | 416 934 735 |  |  | 416 934 735 |  |  |
-| + | 422 468 964 | \+1,33 % |  | 422 468 964 | \+1,33 % |  |
-| + | 430 000 357 | \+1,78 % |  | 430 000 357 | \+1,78 % |  |
-| + | 436 993 384 | \+1,63 % |  | 436 993 384 | \+1,63 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 13 406 996 509 |  |  | 13 406 996 509 |  |  |
-| + | 14 063 693 809 | \+4,90 % |  | 14 063 693 809 | \+4,90 % |  |
-| + | 14 276 913 803 | \+1,52 % |  | 14 276 913 803 | \+1,52 % |  |
-| + | 14 456 032 789 | \+1,25 % |  | 14 456 032 789 | \+1,25 % |  |
-| › Titre 5 – Dépenses d’investissement | 34 048 782 |  | 5 000 000 | 41 917 082 |  | 24 437 000 |
-| + | 51 414 782 | \+51,00 % | 10 000 000 | 49 699 882 | \+18,57 % | 23 720 941 |
-| + | 50 994 936 | -0,82 % | 12 500 000 | 50 423 900 | \+1,46 % | 1 250 000 |
-| + | 39 214 062 | -23,10 % | 16 000 000 | 49 174 120 | -2,48 % | 1 600 000 |
-| › Titre 6 – Dépenses d’intervention | 148 454 042 |  |  | 148 454 042 |  |  |
-| + | 151 254 042 | \+1,89 % |  | 151 254 042 | \+1,89 % |  |
-| + | 151 254 042 |  |  | 151 254 042 |  |  |
-| + | 151 254 042 |  |  | 151 254 042 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 153 785 744 |  |  | 198 535 444 |  |  |
-| + | 516 976 046 | \+236,17 % |  | 220 683 946 | \+11,16 % |  |
-| + | 183 457 221 | -64,51 % |  | 217 759 257 | -1,33 % |  |
-| + | 174 057 267 | -5,12 % |  | 227 483 209 | \+4,47 % |  |
-| 231 – Vie étudiante | 3 088 988 669 |  | 1 000 000 | 3 079 958 669 |  | 1 200 000 |
-| + | 3 136 414 445 | \+1,54 % | 1 400 000 | 3 130 191 945 | \+1,63 % | 900 000 |
-| + | 3 136 414 445 |  |  | 3 130 191 945 |  |  |
-| + | 3 136 414 445 |  |  | 3 130 191 945 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 458 721 518 |  |  | 458 721 518 |  |  |
-| + | 502 701 836 | \+9,59 % |  | 502 701 836 | \+9,59 % |  |
-| + | 502 701 836 |  |  | 502 701 836 |  |  |
-| + | 502 701 836 |  |  | 502 701 836 |  |  |
-| › Titre 5 – Dépenses d’investissement | 16 600 000 |  | 500 000 | 15 570 000 |  | 700 000 |
-| + | 112 920 167 | \+580,24 % | 1 000 000 | 106 697 667 | \+585,28 % | 500 000 |
-| + | 112 920 167 |  |  | 106 697 667 |  |  |
-| + | 112 920 167 |  |  | 106 697 667 |  |  |
-| › Titre 6 – Dépenses d’intervention | 2 518 446 984 |  |  | 2 518 446 984 |  |  |
-| + | 2 520 792 442 | \+0,09 % |  | 2 520 792 442 | \+0,09 % |  |
-| + | 2 520 792 442 |  |  | 2 520 792 442 |  |  |
-| + | 2 520 792 442 |  |  | 2 520 792 442 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 95 220 167 |  | 500 000 | 87 220 167 |  | 500 000 |
-| + |  | -100,00 % | 400 000 |  | -100,00 % | 400 000 |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 7 740 247 222 |  |  | 7 503 175 364 |  |  |
-| + | 8 070 807 751 | \+4,27 % |  | 7 833 527 751 | \+4,40 % |  |
-| + | 8 607 975 622 | \+6,66 % |  | 8 166 677 751 | \+4,25 % |  |
-| + | 8 648 683 622 | \+0,47 % |  | 8 512 037 751 | \+4,23 % |  |
-| Titre 3 – Dépenses de fonctionnement | 5 843 207 359 |  |  | 5 842 341 524 |  |  |
-| + | 6 060 708 305 | \+3,72 % |  | 6 059 741 893 | \+3,72 % |  |
-| + | 6 241 334 459 | \+2,98 % |  | 6 186 468 876 | \+2,09 % |  |
-| + | 6 274 904 299 | \+0,54 % |  | 6 314 028 876 | \+2,06 % |  |
-| Titre 6 – Dépenses d’intervention | 1 760 920 947 |  |  | 1 583 584 924 |  |  |
-| + | 1 957 580 529 | \+11,17 % |  | 1 692 577 510 | \+6,88 % |  |
-| + | 2 157 240 991 | \+10,20 % |  | 1 868 819 110 | \+10,41 % |  |
-| + | 2 301 621 711 | \+6,69 % |  | 2 073 176 310 | \+10,94 % |  |
-| Titre 7 – Dépenses d’opérations financières | 136 118 916 |  |  | 77 248 916 |  |  |
-| + | 52 518 917 | -61,42 % |  | 81 208 348 | \+5,13 % |  |
-| + | 209 400 172 | \+298,71 % |  | 111 389 765 | \+37,17 % |  |
-| + | 72 157 612 | -65,54 % |  | 124 832 565 | \+12,07 % |  |
-| 193 – Recherche spatiale | 1 642 286 109 |  |  | 1 642 286 109 |  |  |
-| + | 1 865 683 825 | \+13,60 % |  | 1 865 683 825 | \+13,60 % |  |
-| + | 1 896 683 825 | \+1,66 % |  | 1 896 683 825 | \+1,66 % |  |
-| + | 1 927 683 825 | \+1,63 % |  | 1 927 683 825 | \+1,63 % |  |
-| Titre 3 – Dépenses de fonctionnement | 471 550 000 |  |  | 471 550 000 |  |  |
-| + | 641 550 000 | \+36,05 % |  | 641 550 000 | \+36,05 % |  |
-| + | 666 550 000 | \+3,90 % |  | 666 550 000 | \+3,90 % |  |
-| + | 686 550 000 | \+3,00 % |  | 686 550 000 | \+3,00 % |  |
-| Titre 6 – Dépenses d’intervention | 1 170 736 109 |  |  | 1 170 736 109 |  |  |
-| + | 1 224 133 825 | \+4,56 % |  | 1 224 133 825 | \+4,56 % |  |
-| + | 1 230 133 825 | \+0,49 % |  | 1 230 133 825 | \+0,49 % |  |
-| + | 1 241 133 825 | \+0,89 % |  | 1 241 133 825 | \+0,89 % |  |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 614 122 374 |  |  | 1 729 120 775 |  |  |
-| + | 1 675 829 878 | \+3,82 % |  | 1 800 829 878 | \+4,15 % |  |
-| + | 1 726 629 878 | \+3,03 % |  | 1 933 629 878 | \+7,37 % |  |
-| + | 1 867 979 878 | \+8,19 % |  | 1 976 779 878 | \+2,23 % |  |
-| Titre 3 – Dépenses de fonctionnement | 1 597 898 971 |  |  | 1 597 898 971 |  |  |
-| + | 1 659 606 475 | \+3,86 % |  | 1 659 606 475 | \+3,86 % |  |
-| + | 1 726 629 878 | \+4,04 % |  | 1 726 629 878 | \+4,04 % |  |
-| + | 1 732 979 878 | \+0,37 % |  | 1 732 979 878 | \+0,37 % |  |
-| Titre 6 – Dépenses d’intervention |  |  |  | 101 025 600 |  |  |
-| + |  |  |  | 109 000 000 | \+7,89 % |  |
-| + |  |  |  | 207 000 000 | \+89,91 % |  |
-| + | 135 000 000 |  |  | 243 800 000 | \+17,78 % |  |
-| Titre 7 – Dépenses d’opérations financières | 16 223 403 |  |  | 30 196 204 |  |  |
-| + | 16 223 403 |  |  | 32 223 403 | \+6,71 % |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 619 580 262 |  | 167 810 523 | 692 485 405 |  | 167 810 523 |
-| + | 681 599 180 | \+10,01 % |  | 693 736 238 | \+0,18 % |  |
-| + | 694 127 930 | \+1,84 % |  | 704 627 930 | \+1,57 % |  |
-| + | 685 216 194 | -1,28 % |  | 689 216 194 | -2,19 % |  |
-| Titre 3 – Dépenses de fonctionnement | 337 333 954 |  |  | 337 333 954 |  |  |
-| + | 344 603 000 | \+2,15 % |  | 344 603 000 | \+2,15 % |  |
-| + | 346 469 834 | \+0,54 % |  | 346 469 834 | \+0,54 % |  |
-| + | 348 374 334 | \+0,55 % |  | 348 374 334 | \+0,55 % |  |
-| Titre 5 – Dépenses d’investissement | 6 476 908 |  |  | 6 476 908 |  |  |
-| + | 2 476 908 | -61,76 % |  | 6 476 908 |  |  |
-| Titre 6 – Dépenses d’intervention | 275 769 400 |  | 167 810 523 | 352 674 543 |  | 167 810 523 |
-| + | 330 519 272 | \+19,85 % |  | 346 656 330 | -1,71 % |  |
-| + | 341 181 188 | \+3,23 % |  | 351 681 188 | \+1,45 % |  |
-| + | 334 364 952 | -2,00 % |  | 334 364 952 | -4,92 % |  |
-| Titre 7 – Dépenses d’opérations financières | 6 476 908 |  |  | 2 476 908 |  |  |
-| + | 6 476 908 |  |  | 2 476 908 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 191 – Recherche duale (civile et militaire) | 150 019 167 |  |  | 150 019 167 |  |  |
-| + | 150 019 167 |  |  | 150 019 167 |  |  |
-| + | 150 019 167 |  |  | 150 019 167 |  |  |
-| Titre 3 – Dépenses de fonctionnement | 60 628 372 |  |  | 60 628 372 |  |  |
-| + | 60 628 372 |  |  | 60 628 372 |  |  |
-| + | 60 628 372 |  |  | 60 628 372 |  |  |
-| Titre 5 – Dépenses d’investissement | 89 390 795 |  |  | 89 390 795 |  |  |
-| + | 89 390 795 |  |  | 89 390 795 |  |  |
-| + | 89 390 795 |  |  | 89 390 795 |  |  |
-| 142 – Enseignement supérieur et recherche agricoles | 382 498 634 |  |  | 377 978 973 |  |  |
-| + | 426 488 676 | \+11,50 % |  | 424 396 462 | \+12,28 % |  |
-| + | 432 362 390 | \+1,38 % |  | 430 978 289 | \+1,55 % |  |
-| + | 441 023 479 | \+2,00 % |  | 438 942 483 | \+1,85 % |  |
-| Titre 2 – Dépenses de personnel | 238 091 238 |  |  | 238 091 238 |  |  |
-| + | 251 492 994 | \+5,63 % |  | 251 492 994 | \+5,63 % |  |
-| + | 256 147 197 | \+1,85 % |  | 256 147 197 | \+1,85 % |  |
-| + | 261 424 261 | \+2,06 % |  | 261 424 261 | \+2,06 % |  |
-| Titre 3 – Dépenses de fonctionnement | 73 884 805 |  |  | 73 884 805 |  |  |
-| + | 77 957 830 | \+5,51 % |  | 77 957 830 | \+5,51 % |  |
-| + | 102 997 593 | \+32,12 % |  | 102 997 593 | \+32,12 % |  |
-| + | 104 009 879 | \+0,98 % |  | 104 009 879 | \+0,98 % |  |
-| Titre 5 – Dépenses d’investissement | 20 464 041 |  |  | 18 371 827 |  |  |
-| + | 20 612 331 | \+0,72 % |  | 19 228 230 | \+4,66 % |  |
-| + | 22 252 677 | \+7,96 % |  | 20 171 681 | \+4,91 % |  |
-| Titre 6 – Dépenses d’intervention | 49 138 286 |  |  | 49 138 286 |  |  |
-| + | 76 573 811 | \+55,83 % |  | 76 573 811 | \+55,83 % |  |
-| + | 52 605 269 | -31,30 % |  | 52 605 269 | -31,30 % |  |
-| + | 53 336 662 | \+1,39 % |  | 53 336 662 | \+1,39 % |  |
-| Titre 7 – Dépenses d’opérations financières | 21 384 305 | -100,00 % |  | 16 864 644 | -100,00 % |  |
-| Totaux | 29 247 943 082 |  | 173 810 523 | 29 237 843 107 |  | 193 447 523 |
-| + | 31 212 650 565 | \+6,72 % | 11 400 000 | 30 806 185 909 | \+5,36 % | 24 620 941 |
-| + | 31 736 833 616 | \+1,68 % | 12 500 000 | 31 539 160 144 | \+2,38 % | 1 250 000 |
-| + | 32 114 572 154 | \+1,19 % | 16 000 000 | 32 145 808 787 | \+1,92 % | 1 600 000 |
+<!-- tableau id=p028-t247 pages=28-30 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | LFI 2022 | 14 160 219 812 |  | 5 000 000 | 14 212 837 812 |  | 24 437 000 |
+| + | PLF 2023 | 15 205 807 643 | \+7,38 % | 10 000 000 | 14 907 800 643 | \+4,89 % | 23 720 941 |
+| + | Prévision indicative 2024 | 15 092 620 359 | -0,74 % | 12 500 000 | 15 126 351 359 | \+1,47 % | 1 250 000 |
+| + | Prévision indicative 2025 | 15 257 551 544 | \+1,09 % | 16 000 000 | 15 320 937 544 | \+1,29 % | 1 600 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 416 934 735 |  |  | 416 934 735 |  |  |
+| + | PLF 2023 | 422 468 964 | \+1,33 % |  | 422 468 964 | \+1,33 % |  |
+| + | Prévision indicative 2024 | 430 000 357 | \+1,78 % |  | 430 000 357 | \+1,78 % |  |
+| + | Prévision indicative 2025 | 436 993 384 | \+1,63 % |  | 436 993 384 | \+1,63 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 13 406 996 509 |  |  | 13 406 996 509 |  |  |
+| + | PLF 2023 | 14 063 693 809 | \+4,90 % |  | 14 063 693 809 | \+4,90 % |  |
+| + | Prévision indicative 2024 | 14 276 913 803 | \+1,52 % |  | 14 276 913 803 | \+1,52 % |  |
+| + | Prévision indicative 2025 | 14 456 032 789 | \+1,25 % |  | 14 456 032 789 | \+1,25 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 34 048 782 |  | 5 000 000 | 41 917 082 |  | 24 437 000 |
+| + | PLF 2023 | 51 414 782 | \+51,00 % | 10 000 000 | 49 699 882 | \+18,57 % | 23 720 941 |
+| + | Prévision indicative 2024 | 50 994 936 | -0,82 % | 12 500 000 | 50 423 900 | \+1,46 % | 1 250 000 |
+| + | Prévision indicative 2025 | 39 214 062 | -23,10 % | 16 000 000 | 49 174 120 | -2,48 % | 1 600 000 |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 148 454 042 |  |  | 148 454 042 |  |  |
+| + | PLF 2023 | 151 254 042 | \+1,89 % |  | 151 254 042 | \+1,89 % |  |
+| + | Prévision indicative 2024 | 151 254 042 |  |  | 151 254 042 |  |  |
+| + | Prévision indicative 2025 | 151 254 042 |  |  | 151 254 042 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 153 785 744 |  |  | 198 535 444 |  |  |
+| + | PLF 2023 | 516 976 046 | \+236,17 % |  | 220 683 946 | \+11,16 % |  |
+| + | Prévision indicative 2024 | 183 457 221 | -64,51 % |  | 217 759 257 | -1,33 % |  |
+| + | Prévision indicative 2025 | 174 057 267 | -5,12 % |  | 227 483 209 | \+4,47 % |  |
+| 231 – Vie étudiante | LFI 2022 | 3 088 988 669 |  | 1 000 000 | 3 079 958 669 |  | 1 200 000 |
+| + | PLF 2023 | 3 136 414 445 | \+1,54 % | 1 400 000 | 3 130 191 945 | \+1,63 % | 900 000 |
+| + | Prévision indicative 2024 | 3 136 414 445 |  |  | 3 130 191 945 |  |  |
+| + | Prévision indicative 2025 | 3 136 414 445 |  |  | 3 130 191 945 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 458 721 518 |  |  | 458 721 518 |  |  |
+| + | PLF 2023 | 502 701 836 | \+9,59 % |  | 502 701 836 | \+9,59 % |  |
+| + | Prévision indicative 2024 | 502 701 836 |  |  | 502 701 836 |  |  |
+| + | Prévision indicative 2025 | 502 701 836 |  |  | 502 701 836 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 16 600 000 |  | 500 000 | 15 570 000 |  | 700 000 |
+| + | PLF 2023 | 112 920 167 | \+580,24 % | 1 000 000 | 106 697 667 | \+585,28 % | 500 000 |
+| + | Prévision indicative 2024 | 112 920 167 |  |  | 106 697 667 |  |  |
+| + | Prévision indicative 2025 | 112 920 167 |  |  | 106 697 667 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 2 518 446 984 |  |  | 2 518 446 984 |  |  |
+| + | PLF 2023 | 2 520 792 442 | \+0,09 % |  | 2 520 792 442 | \+0,09 % |  |
+| + | Prévision indicative 2024 | 2 520 792 442 |  |  | 2 520 792 442 |  |  |
+| + | Prévision indicative 2025 | 2 520 792 442 |  |  | 2 520 792 442 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 95 220 167 |  | 500 000 | 87 220 167 |  | 500 000 |
+| + | PLF 2023 |  | -100,00 % | 400 000 |  | -100,00 % | 400 000 |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | LFI 2022 | 7 740 247 222 |  |  | 7 503 175 364 |  |  |
+| + | PLF 2023 | 8 070 807 751 | \+4,27 % |  | 7 833 527 751 | \+4,40 % |  |
+| + | Prévision indicative 2024 | 8 607 975 622 | \+6,66 % |  | 8 166 677 751 | \+4,25 % |  |
+| + | Prévision indicative 2025 | 8 648 683 622 | \+0,47 % |  | 8 512 037 751 | \+4,23 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 5 843 207 359 |  |  | 5 842 341 524 |  |  |
+| + | PLF 2023 | 6 060 708 305 | \+3,72 % |  | 6 059 741 893 | \+3,72 % |  |
+| + | Prévision indicative 2024 | 6 241 334 459 | \+2,98 % |  | 6 186 468 876 | \+2,09 % |  |
+| + | Prévision indicative 2025 | 6 274 904 299 | \+0,54 % |  | 6 314 028 876 | \+2,06 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 1 760 920 947 |  |  | 1 583 584 924 |  |  |
+| + | PLF 2023 | 1 957 580 529 | \+11,17 % |  | 1 692 577 510 | \+6,88 % |  |
+| + | Prévision indicative 2024 | 2 157 240 991 | \+10,20 % |  | 1 868 819 110 | \+10,41 % |  |
+| + | Prévision indicative 2025 | 2 301 621 711 | \+6,69 % |  | 2 073 176 310 | \+10,94 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 136 118 916 |  |  | 77 248 916 |  |  |
+| + | PLF 2023 | 52 518 917 | -61,42 % |  | 81 208 348 | \+5,13 % |  |
+| + | Prévision indicative 2024 | 209 400 172 | \+298,71 % |  | 111 389 765 | \+37,17 % |  |
+| + | Prévision indicative 2025 | 72 157 612 | -65,54 % |  | 124 832 565 | \+12,07 % |  |
+| 193 – Recherche spatiale | LFI 2022 | 1 642 286 109 |  |  | 1 642 286 109 |  |  |
+| + | PLF 2023 | 1 865 683 825 | \+13,60 % |  | 1 865 683 825 | \+13,60 % |  |
+| + | Prévision indicative 2024 | 1 896 683 825 | \+1,66 % |  | 1 896 683 825 | \+1,66 % |  |
+| + | Prévision indicative 2025 | 1 927 683 825 | \+1,63 % |  | 1 927 683 825 | \+1,63 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 471 550 000 |  |  | 471 550 000 |  |  |
+| + | PLF 2023 | 641 550 000 | \+36,05 % |  | 641 550 000 | \+36,05 % |  |
+| + | Prévision indicative 2024 | 666 550 000 | \+3,90 % |  | 666 550 000 | \+3,90 % |  |
+| + | Prévision indicative 2025 | 686 550 000 | \+3,00 % |  | 686 550 000 | \+3,00 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 1 170 736 109 |  |  | 1 170 736 109 |  |  |
+| + | PLF 2023 | 1 224 133 825 | \+4,56 % |  | 1 224 133 825 | \+4,56 % |  |
+| + | Prévision indicative 2024 | 1 230 133 825 | \+0,49 % |  | 1 230 133 825 | \+0,49 % |  |
+| + | Prévision indicative 2025 | 1 241 133 825 | \+0,89 % |  | 1 241 133 825 | \+0,89 % |  |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | LFI 2022 | 1 614 122 374 |  |  | 1 729 120 775 |  |  |
+| + | PLF 2023 | 1 675 829 878 | \+3,82 % |  | 1 800 829 878 | \+4,15 % |  |
+| + | Prévision indicative 2024 | 1 726 629 878 | \+3,03 % |  | 1 933 629 878 | \+7,37 % |  |
+| + | Prévision indicative 2025 | 1 867 979 878 | \+8,19 % |  | 1 976 779 878 | \+2,23 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 1 597 898 971 |  |  | 1 597 898 971 |  |  |
+| + | PLF 2023 | 1 659 606 475 | \+3,86 % |  | 1 659 606 475 | \+3,86 % |  |
+| + | Prévision indicative 2024 | 1 726 629 878 | \+4,04 % |  | 1 726 629 878 | \+4,04 % |  |
+| + | Prévision indicative 2025 | 1 732 979 878 | \+0,37 % |  | 1 732 979 878 | \+0,37 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 |  |  |  | 101 025 600 |  |  |
+| + | PLF 2023 |  |  |  | 109 000 000 | \+7,89 % |  |
+| + | Prévision indicative 2024 |  |  |  | 207 000 000 | \+89,91 % |  |
+| + | Prévision indicative 2025 | 135 000 000 |  |  | 243 800 000 | \+17,78 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 16 223 403 |  |  | 30 196 204 |  |  |
+| + | PLF 2023 | 16 223 403 |  |  | 32 223 403 | \+6,71 % |  |
+| + | Prévision indicative 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2022 | 619 580 262 |  | 167 810 523 | 692 485 405 |  | 167 810 523 |
+| + | PLF 2023 | 681 599 180 | \+10,01 % |  | 693 736 238 | \+0,18 % |  |
+| + | Prévision indicative 2024 | 694 127 930 | \+1,84 % |  | 704 627 930 | \+1,57 % |  |
+| + | Prévision indicative 2025 | 685 216 194 | -1,28 % |  | 689 216 194 | -2,19 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 337 333 954 |  |  | 337 333 954 |  |  |
+| + | PLF 2023 | 344 603 000 | \+2,15 % |  | 344 603 000 | \+2,15 % |  |
+| + | Prévision indicative 2024 | 346 469 834 | \+0,54 % |  | 346 469 834 | \+0,54 % |  |
+| + | Prévision indicative 2025 | 348 374 334 | \+0,55 % |  | 348 374 334 | \+0,55 % |  |
+| Titre 5 – Dépenses d’investissement | Prévision indicative 2024 | 6 476 908 |  |  | 6 476 908 |  |  |
+| + | Prévision indicative 2025 | 2 476 908 | -61,76 % |  | 6 476 908 |  |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 275 769 400 |  | 167 810 523 | 352 674 543 |  | 167 810 523 |
+| + | PLF 2023 | 330 519 272 | \+19,85 % |  | 346 656 330 | -1,71 % |  |
+| + | Prévision indicative 2024 | 341 181 188 | \+3,23 % |  | 351 681 188 | \+1,45 % |  |
+| + | Prévision indicative 2025 | 334 364 952 | -2,00 % |  | 334 364 952 | -4,92 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 6 476 908 |  |  | 2 476 908 |  |  |
+| + | PLF 2023 | 6 476 908 |  |  | 2 476 908 |  |  |
+| + | Prévision indicative 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 191 – Recherche duale (civile et militaire) | PLF 2023 | 150 019 167 |  |  | 150 019 167 |  |  |
+| + | Prévision indicative 2024 | 150 019 167 |  |  | 150 019 167 |  |  |
+| + | Prévision indicative 2025 | 150 019 167 |  |  | 150 019 167 |  |  |
+| Titre 3 – Dépenses de fonctionnement | PLF 2023 | 60 628 372 |  |  | 60 628 372 |  |  |
+| + | Prévision indicative 2024 | 60 628 372 |  |  | 60 628 372 |  |  |
+| + | Prévision indicative 2025 | 60 628 372 |  |  | 60 628 372 |  |  |
+| Titre 5 – Dépenses d’investissement | PLF 2023 | 89 390 795 |  |  | 89 390 795 |  |  |
+| + | Prévision indicative 2024 | 89 390 795 |  |  | 89 390 795 |  |  |
+| + | Prévision indicative 2025 | 89 390 795 |  |  | 89 390 795 |  |  |
+| 142 – Enseignement supérieur et recherche agricoles | LFI 2022 | 382 498 634 |  |  | 377 978 973 |  |  |
+| + | PLF 2023 | 426 488 676 | \+11,50 % |  | 424 396 462 | \+12,28 % |  |
+| + | Prévision indicative 2024 | 432 362 390 | \+1,38 % |  | 430 978 289 | \+1,55 % |  |
+| + | Prévision indicative 2025 | 441 023 479 | \+2,00 % |  | 438 942 483 | \+1,85 % |  |
+| Titre 2 – Dépenses de personnel | LFI 2022 | 238 091 238 |  |  | 238 091 238 |  |  |
+| + | PLF 2023 | 251 492 994 | \+5,63 % |  | 251 492 994 | \+5,63 % |  |
+| + | Prévision indicative 2024 | 256 147 197 | \+1,85 % |  | 256 147 197 | \+1,85 % |  |
+| + | Prévision indicative 2025 | 261 424 261 | \+2,06 % |  | 261 424 261 | \+2,06 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 73 884 805 |  |  | 73 884 805 |  |  |
+| + | PLF 2023 | 77 957 830 | \+5,51 % |  | 77 957 830 | \+5,51 % |  |
+| + | Prévision indicative 2024 | 102 997 593 | \+32,12 % |  | 102 997 593 | \+32,12 % |  |
+| + | Prévision indicative 2025 | 104 009 879 | \+0,98 % |  | 104 009 879 | \+0,98 % |  |
+| Titre 5 – Dépenses d’investissement | PLF 2023 | 20 464 041 |  |  | 18 371 827 |  |  |
+| + | Prévision indicative 2024 | 20 612 331 | \+0,72 % |  | 19 228 230 | \+4,66 % |  |
+| + | Prévision indicative 2025 | 22 252 677 | \+7,96 % |  | 20 171 681 | \+4,91 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 49 138 286 |  |  | 49 138 286 |  |  |
+| + | PLF 2023 | 76 573 811 | \+55,83 % |  | 76 573 811 | \+55,83 % |  |
+| + | Prévision indicative 2024 | 52 605 269 | -31,30 % |  | 52 605 269 | -31,30 % |  |
+| + | Prévision indicative 2025 | 53 336 662 | \+1,39 % |  | 53 336 662 | \+1,39 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 21 384 305 | -100,00 % |  | 16 864 644 | -100,00 % |  |
+| Totaux | LFI 2022 | 29 247 943 082 |  | 173 810 523 | 29 237 843 107 |  | 193 447 523 |
+| + | PLF 2023 | 31 212 650 565 | \+6,72 % | 11 400 000 | 30 806 185 909 | \+5,36 % | 24 620 941 |
+| + | Prévision indicative 2024 | 31 736 833 616 | \+1,68 % | 12 500 000 | 31 539 160 144 | \+2,38 % | 1 250 000 |
+| + | Prévision indicative 2025 | 32 114 572 154 | \+1,19 % | 16 000 000 | 32 145 808 787 | \+1,92 % | 1 600 000 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -5932,29 +5932,29 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p155-t226 pages=155 -->
+<!-- tableau id=p155-t226 pages=155 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 458 721 518 |  | 458 721 518 |  |
-| + | 502 701 836 |  | 502 701 836 |  |
-| + | 502 701 836 |  | 502 701 836 |  |
-| + | 502 701 836 |  | 502 701 836 |  |
-| 5 - Dépenses d’investissement | 16 600 000 | 500 000 | 15 570 000 | 700 000 |
-| + | 112 920 167 | 1 000 000 | 106 697 667 | 500 000 |
-| + | 112 920 167 |  | 106 697 667 |  |
-| + | 112 920 167 |  | 106 697 667 |  |
-| 6 - Dépenses d’intervention | 2 518 446 984 |  | 2 518 446 984 |  |
-| + | 2 520 792 442 |  | 2 520 792 442 |  |
-| + | 2 520 792 442 |  | 2 520 792 442 |  |
-| + | 2 520 792 442 |  | 2 520 792 442 |  |
-| 7 - Dépenses d’opérations financières | 95 220 167 | 500 000 | 87 220 167 | 500 000 |
-| + |  | 400 000 |  | 400 000 |
-| Totaux | 3 088 988 669 | 1 000 000 | 3 079 958 669 | 1 200 000 |
-| + | 3 136 414 445 | 1 400 000 | 3 130 191 945 | 900 000 |
-| + | 3 136 414 445 |  | 3 130 191 945 |  |
-| + | 3 136 414 445 |  | 3 130 191 945 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 458 721 518 |  | 458 721 518 |  |
+| + | PLF 2023 | 502 701 836 |  | 502 701 836 |  |
+| + | Prévision indicative 2024 | 502 701 836 |  | 502 701 836 |  |
+| + | Prévision indicative 2025 | 502 701 836 |  | 502 701 836 |  |
+| 5 - Dépenses d’investissement | LFI 2022 | 16 600 000 | 500 000 | 15 570 000 | 700 000 |
+| + | PLF 2023 | 112 920 167 | 1 000 000 | 106 697 667 | 500 000 |
+| + | Prévision indicative 2024 | 112 920 167 |  | 106 697 667 |  |
+| + | Prévision indicative 2025 | 112 920 167 |  | 106 697 667 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 2 518 446 984 |  | 2 518 446 984 |  |
+| + | PLF 2023 | 2 520 792 442 |  | 2 520 792 442 |  |
+| + | Prévision indicative 2024 | 2 520 792 442 |  | 2 520 792 442 |  |
+| + | Prévision indicative 2025 | 2 520 792 442 |  | 2 520 792 442 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 95 220 167 | 500 000 | 87 220 167 | 500 000 |
+| + | PLF 2023 |  | 400 000 |  | 400 000 |
+| Totaux | LFI 2022 | 3 088 988 669 | 1 000 000 | 3 079 958 669 | 1 200 000 |
+| + | PLF 2023 | 3 136 414 445 | 1 400 000 | 3 130 191 945 | 900 000 |
+| + | Prévision indicative 2024 | 3 136 414 445 |  | 3 130 191 945 |  |
+| + | Prévision indicative 2025 | 3 136 414 445 |  | 3 130 191 945 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -12776,25 +12776,25 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p341-t226 pages=341 -->
+<!-- tableau id=p341-t226 pages=341 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 1 597 898 971 |  | 1 597 898 971 |  |
-| + | 1 659 606 475 |  | 1 659 606 475 |  |
-| + | 1 726 629 878 |  | 1 726 629 878 |  |
-| + | 1 732 979 878 |  | 1 732 979 878 |  |
-| 6 - Dépenses d’intervention |  |  | 101 025 600 |  |
-| + |  |  | 109 000 000 |  |
-| + |  |  | 207 000 000 |  |
-| + | 135 000 000 |  | 243 800 000 |  |
-| 7 - Dépenses d’opérations financières | 16 223 403 |  | 30 196 204 |  |
-| + | 16 223 403 |  | 32 223 403 |  |
-| Totaux | 1 614 122 374 |  | 1 729 120 775 |  |
-| + | 1 675 829 878 |  | 1 800 829 878 |  |
-| + | 1 726 629 878 |  | 1 933 629 878 |  |
-| + | 1 867 979 878 |  | 1 976 779 878 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 1 597 898 971 |  | 1 597 898 971 |  |
+| + | PLF 2023 | 1 659 606 475 |  | 1 659 606 475 |  |
+| + | Prévision indicative 2024 | 1 726 629 878 |  | 1 726 629 878 |  |
+| + | Prévision indicative 2025 | 1 732 979 878 |  | 1 732 979 878 |  |
+| 6 - Dépenses d’intervention | LFI 2022 |  |  | 101 025 600 |  |
+| + | PLF 2023 |  |  | 109 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 207 000 000 |  |
+| + | Prévision indicative 2025 | 135 000 000 |  | 243 800 000 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 16 223 403 |  | 30 196 204 |  |
+| + | PLF 2023 | 16 223 403 |  | 32 223 403 |  |
+| Totaux | LFI 2022 | 1 614 122 374 |  | 1 729 120 775 |  |
+| + | PLF 2023 | 1 675 829 878 |  | 1 800 829 878 |  |
+| + | Prévision indicative 2024 | 1 726 629 878 |  | 1 933 629 878 |  |
+| + | Prévision indicative 2025 | 1 867 979 878 |  | 1 976 779 878 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -14234,27 +14234,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p383-t226 pages=383 -->
+<!-- tableau id=p383-t226 pages=383 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 337 333 954 |  | 337 333 954 |  |
-| + | 344 603 000 |  | 344 603 000 |  |
-| + | 346 469 834 |  | 346 469 834 |  |
-| + | 348 374 334 |  | 348 374 334 |  |
-| 5 - Dépenses d’investissement | 6 476 908 |  | 6 476 908 |  |
-| + | 2 476 908 |  | 6 476 908 |  |
-| 6 - Dépenses d’intervention | 275 769 400 | 167 810 523 | 352 674 543 | 167 810 523 |
-| + | 330 519 272 |  | 346 656 330 |  |
-| + | 341 181 188 |  | 351 681 188 |  |
-| + | 334 364 952 |  | 334 364 952 |  |
-| 7 - Dépenses d’opérations financières | 6 476 908 |  | 2 476 908 |  |
-| + | 6 476 908 |  | 2 476 908 |  |
-| Totaux | 619 580 262 | 167 810 523 | 692 485 405 | 167 810 523 |
-| + | 681 599 180 |  | 693 736 238 |  |
-| + | 694 127 930 |  | 704 627 930 |  |
-| + | 685 216 194 |  | 689 216 194 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 337 333 954 |  | 337 333 954 |  |
+| + | PLF 2023 | 344 603 000 |  | 344 603 000 |  |
+| + | Prévision indicative 2024 | 346 469 834 |  | 346 469 834 |  |
+| + | Prévision indicative 2025 | 348 374 334 |  | 348 374 334 |  |
+| 5 - Dépenses d’investissement | Prévision indicative 2024 | 6 476 908 |  | 6 476 908 |  |
+| + | Prévision indicative 2025 | 2 476 908 |  | 6 476 908 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 275 769 400 | 167 810 523 | 352 674 543 | 167 810 523 |
+| + | PLF 2023 | 330 519 272 |  | 346 656 330 |  |
+| + | Prévision indicative 2024 | 341 181 188 |  | 351 681 188 |  |
+| + | Prévision indicative 2025 | 334 364 952 |  | 334 364 952 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 6 476 908 |  | 2 476 908 |  |
+| + | PLF 2023 | 6 476 908 |  | 2 476 908 |  |
+| Totaux | LFI 2022 | 619 580 262 | 167 810 523 | 692 485 405 | 167 810 523 |
+| + | PLF 2023 | 681 599 180 |  | 693 736 238 |  |
+| + | Prévision indicative 2024 | 694 127 930 |  | 704 627 930 |  |
+| + | Prévision indicative 2025 | 685 216 194 |  | 689 216 194 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -15172,20 +15172,20 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p409-t226 pages=409 -->
+<!-- tableau id=p409-t226 pages=409 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 60 628 372 |  | 60 628 372 |  |
-| + | 60 628 372 |  | 60 628 372 |  |
-| + | 60 628 372 |  | 60 628 372 |  |
-| 5 - Dépenses d’investissement | 89 390 795 |  | 89 390 795 |  |
-| + | 89 390 795 |  | 89 390 795 |  |
-| + | 89 390 795 |  | 89 390 795 |  |
-| Totaux | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | PLF 2023 | 60 628 372 |  | 60 628 372 |  |
+| + | Prévision indicative 2024 | 60 628 372 |  | 60 628 372 |  |
+| + | Prévision indicative 2025 | 60 628 372 |  | 60 628 372 |  |
+| 5 - Dépenses d’investissement | PLF 2023 | 89 390 795 |  | 89 390 795 |  |
+| + | Prévision indicative 2024 | 89 390 795 |  | 89 390 795 |  |
+| + | Prévision indicative 2025 | 89 390 795 |  | 89 390 795 |  |
+| Totaux | PLF 2023 | 150 019 167 |  | 150 019 167 |  |
+| + | Prévision indicative 2024 | 150 019 167 |  | 150 019 167 |  |
+| + | Prévision indicative 2025 | 150 019 167 |  | 150 019 167 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -15908,31 +15908,31 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p429-t226 pages=429 -->
+<!-- tableau id=p429-t226 pages=429 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 238 091 238 |  | 238 091 238 |  |
-| + | 251 492 994 |  | 251 492 994 |  |
-| + | 256 147 197 |  | 256 147 197 |  |
-| + | 261 424 261 |  | 261 424 261 |  |
-| 3 - Dépenses de fonctionnement | 73 884 805 |  | 73 884 805 |  |
-| + | 77 957 830 |  | 77 957 830 |  |
-| + | 102 997 593 |  | 102 997 593 |  |
-| + | 104 009 879 |  | 104 009 879 |  |
-| 5 - Dépenses d’investissement | 20 464 041 |  | 18 371 827 |  |
-| + | 20 612 331 |  | 19 228 230 |  |
-| + | 22 252 677 |  | 20 171 681 |  |
-| 6 - Dépenses d’intervention | 49 138 286 |  | 49 138 286 |  |
-| + | 76 573 811 |  | 76 573 811 |  |
-| + | 52 605 269 |  | 52 605 269 |  |
-| + | 53 336 662 |  | 53 336 662 |  |
-| 7 - Dépenses d’opérations financières | 21 384 305 |  | 16 864 644 |  |
-| Totaux | 382 498 634 |  | 377 978 973 |  |
-| + | 426 488 676 |  | 424 396 462 |  |
-| + | 432 362 390 |  | 430 978 289 |  |
-| + | 441 023 479 |  | 438 942 483 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 238 091 238 |  | 238 091 238 |  |
+| + | PLF 2023 | 251 492 994 |  | 251 492 994 |  |
+| + | Prévision indicative 2024 | 256 147 197 |  | 256 147 197 |  |
+| + | Prévision indicative 2025 | 261 424 261 |  | 261 424 261 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 73 884 805 |  | 73 884 805 |  |
+| + | PLF 2023 | 77 957 830 |  | 77 957 830 |  |
+| + | Prévision indicative 2024 | 102 997 593 |  | 102 997 593 |  |
+| + | Prévision indicative 2025 | 104 009 879 |  | 104 009 879 |  |
+| 5 - Dépenses d’investissement | PLF 2023 | 20 464 041 |  | 18 371 827 |  |
+| + | Prévision indicative 2024 | 20 612 331 |  | 19 228 230 |  |
+| + | Prévision indicative 2025 | 22 252 677 |  | 20 171 681 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 49 138 286 |  | 49 138 286 |  |
+| + | PLF 2023 | 76 573 811 |  | 76 573 811 |  |
+| + | Prévision indicative 2024 | 52 605 269 |  | 52 605 269 |  |
+| + | Prévision indicative 2025 | 53 336 662 |  | 53 336 662 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 21 384 305 |  | 16 864 644 |  |
+| Totaux | LFI 2022 | 382 498 634 |  | 377 978 973 |  |
+| + | PLF 2023 | 426 488 676 |  | 424 396 462 |  |
+| + | Prévision indicative 2024 | 432 362 390 |  | 430 978 289 |  |
+| + | Prévision indicative 2025 | 441 023 479 |  | 438 942 483 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
