@@ -6997,20 +6997,22 @@ Personnes blessées dans les Outre-mer, selon le milieu routier
 | 2025 | 127 | 1 663 | 2 428 | 4 218 |
 <!-- /tableau -->
 
-<!-- tableau id=p073-t339 pages=73 -->
-Source : ONISR données définitives jusqu'en 2025 Personnes blessées dans les Outre-mer, selon l’âge et le sexe
+Source : ONISR données définitives jusqu'en 2025
 
-| Année 2017 2018 2019 2020 2021 | Blessés BAAC › 0-13 ans 269 294 316 263 270 | Blessés BAAC › 14-17 ans 273 312 257 255 291 | Blessés BAAC › 18-24 ans 750 681 779 716 797 | Blessés BAAC › 25-34 ans 829 752 806 771 857 | Blessés BAAC › 35-44 ans 526 509 541 503 580 | Blessés BAAC › 45-54 ans 396 390 434 387 434 | Blessés BAAC › 55-64 ans 243 262 295 323 309 | Blessés BAAC › 65-74 ans 116 113 147 121 167 | Blessés BAAC › 75 ans ou + 54 53 100 73 64 | Blessés BAAC › âge ind. 0 0 0 0 0 | Blessés BAAC › Total 3 456 3 366 3 675 3 412 3 769 | Année | Blessés BAAC › Femme | Blessés BAAC › Homme |
+<!-- tableau id=p073-t339 pages=73 -->
+Personnes blessées dans les Outre-mer, selon l’âge et le sexe
+
+| Année | Blessés BAAC › 0-13 ans | Blessés BAAC › 14-17 ans | Blessés BAAC › 18-24 ans | Blessés BAAC › 25-34 ans | Blessés BAAC › 35-44 ans | Blessés BAAC › 45-54 ans | Blessés BAAC › 55-64 ans | Blessés BAAC › 65-74 ans | Blessés BAAC › 75 ans ou + | Blessés BAAC › âge ind. | Blessés BAAC › Total | Année | Blessés BAAC › Femme | Blessés BAAC › Homme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  | 2017 | 1 085 | 2 371 |
-|  |  |  |  |  |  |  |  |  |  |  |  | 2018 | 1 077 | 2 289 |
-|  |  |  |  |  |  |  |  |  |  |  |  | 2019 | 1 174 | 2 501 |
-|  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 1 053 | 2 359 |
-|  |  |  |  |  |  |  |  |  |  |  |  | 2021 | 1 196 | 2 573 |
-| 2022 2023 | 295 308 | 249 301 | 793 841 | 839 903 | 633 718 | 437 500 | 309 365 | 176 177 | 80 87 | 0 0 | 3 811 4 200 | 2022 | 1 279 | 2 532 |
-| + |  |  |  |  |  |  |  |  |  |  |  | 2023 | 1 432 1 472 | 2 768 2 827 |
-| 2024 2025 | 334 308 | 287 296 | 885 832 | 980 932 | 670 672 | 504 513 | 365 360 | 191 189 | 83 116 | 1 0 | 4 299 4 218 | 2024 |  |  |
-| + |  |  |  |  |  |  |  |  |  |  |  | 2025 | 1 449 | 2 769 |
+| 2017 | 269 | 273 | 750 | 829 | 526 | 396 | 243 | 116 | 54 | 0 | 3 456 | 2017 | 1 085 | 2 371 |
+| 2018 | 294 | 312 | 681 | 752 | 509 | 390 | 262 | 113 | 53 | 0 | 3 366 | 2018 | 1 077 | 2 289 |
+| 2019 | 316 | 257 | 779 | 806 | 541 | 434 | 295 | 147 | 100 | 0 | 3 675 | 2019 | 1 174 | 2 501 |
+| 2020 | 263 | 255 | 716 | 771 | 503 | 387 | 323 | 121 | 73 | 0 | 3 412 | 2020 | 1 053 | 2 359 |
+| 2021 | 270 | 291 | 797 | 857 | 580 | 434 | 309 | 167 | 64 | 0 | 3 769 | 2021 | 1 196 | 2 573 |
+| 2022 | 295 | 249 | 793 | 839 | 633 | 437 | 309 | 176 | 80 | 0 | 3 811 | 2022 | 1 279 | 2 532 |
+| 2023 | 308 | 301 | 841 | 903 | 718 | 500 | 365 | 177 | 87 | 0 | 4 200 | 2023 | 1 432 | 2 768 |
+| 2024 | 334 | 287 | 885 | 980 | 670 | 504 | 365 | 191 | 83 | 1 | 4 299 | 2024 | 1 472 | 2 827 |
+| 2025 | 308 | 296 | 832 | 932 | 672 | 513 | 360 | 189 | 116 | 0 | 4 218 | 2025 | 1 449 | 2 769 |
 <!-- /tableau -->
 
 Source : ONISR données définitives jusqu'en 2025

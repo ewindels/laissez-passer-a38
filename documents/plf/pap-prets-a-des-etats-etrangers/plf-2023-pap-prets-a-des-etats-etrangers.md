@@ -175,30 +175,36 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t250 pages=9 -->
-| Section / Programme 2023 2024 2025 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 304 070 173 292 746 481 266 926 922 | 1 000 000 000 1 000 000 000 1 000 000 000 | 647 512 269 762 002 804 815 580 617 | -343 442 096 -469 256 323 -548 653 695 |
-| 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France |  | 1 000 000 000 647 512 269 1 000 000 000 762 002 804 1 000 000 000 815 580 617 |  |  |
-| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 69 037 045 | 217 111 952 | 217 111 952 | -148 074 907 |
-| + | 56 134 928 | 58 506 091 | 58 506 091 | -2 371 163 |
-| + | 33 764 921 | 40 329 174 | 40 329 174 | -6 564 253 |
-| 852 - Prêts à des États étrangers pour consolidation de dettes envers la |  | 217 111 952 | 217 111 952 |  |
-| France |  | 58 506 091 | 58 506 091 |  |
-| + |  | 40 329 174 | 40 329 174 |  |
-| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 171 500 000 131 500 000 121 500 000 | 0 0 0 | 150 000 000 110 000 000 100 000 000 | \+21 500 000 +21 500 000 +21 500 000 |
-| 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 0 | 150 000 000 |  |
-| + |  | 0 | 110 000 000 |  |
-| + |  | 0 | 100 000 000 |  |
-| › Section : Prêts aux États membres de la zone euro |  | 0 | 0 | \+570 242 247 |
-| + | 570 242 247 | 0 | 0 | \+570 242 247 |
-| + | 570 242 247 | 0 | 0 |  |
-| 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Total | 544 607 218 | 1 217 111 952 | 1 014 624 221 | -470 017 003 |
-| + | 1 050 623 656 | 1 058 506 091 | 930 508 895 | \+120 114 761 |
-| + | 992 434 090 | 1 040 329 174 | 955 909 791 | \+36 524 299 |
+<!-- tableau id=p009-t250 pages=9 lignes=2023|2024|2025 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 2023 | 304 070 173 | 1 000 000 000 | 647 512 269 | -343 442 096 |
+| + | 2024 | 292 746 481 | 1 000 000 000 | 762 002 804 | -469 256 323 |
+| + | 2025 | 266 926 922 | 1 000 000 000 | 815 580 617 | -548 653 695 |
+| › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 2023 |  | 1 000 000 000 | 647 512 269 |  |
+| + | 2024 |  | 1 000 000 000 | 762 002 804 |  |
+| + | 2025 |  | 1 000 000 000 | 815 580 617 |  |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2023 | 69 037 045 | 217 111 952 | 217 111 952 | -148 074 907 |
+| + | 2024 | 56 134 928 | 58 506 091 | 58 506 091 | -2 371 163 |
+| + | 2025 | 33 764 921 | 40 329 174 | 40 329 174 | -6 564 253 |
+| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la | 2023 |  | 217 111 952 | 217 111 952 |  |
+| + France | 2024 |  | 58 506 091 | 58 506 091 |  |
+| + | 2025 |  | 40 329 174 | 40 329 174 |  |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 2023 | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
+| + | 2024 | 131 500 000 | 0 | 110 000 000 | \+21 500 000 |
+| + | 2025 | 121 500 000 | 0 | 100 000 000 | \+21 500 000 |
+| › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 2023 |  | 0 | 150 000 000 |  |
+| + | 2024 |  | 0 | 110 000 000 |  |
+| + | 2025 |  | 0 | 100 000 000 |  |
+| Section : Prêts aux États membres de la zone euro | 2023 |  | 0 | 0 | \+570 242 247 |
+| + | 2024 | 570 242 247 | 0 | 0 | \+570 242 247 |
+| + | 2025 | 570 242 247 | 0 | 0 |  |
+| › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2023 |  | 0 | 0 |  |
+| + | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| Total | 2023 | 544 607 218 | 1 217 111 952 | 1 014 624 221 | -470 017 003 |
+| + | 2024 | 1 050 623 656 | 1 058 506 091 | 930 508 895 | \+120 114 761 |
+| + | 2025 | 992 434 090 | 1 040 329 174 | 955 909 791 | \+36 524 299 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -278,37 +284,37 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | 1 500 000 000 |  |  | 311 302 572 |  |  |
-| + | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
-| + concourant au développement du commerce extérieur de la France | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
-| + | 1 000 000 000 |  |  | 815 580 617 | \+7,03 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 1 500 000 000 |  |  | 311 302 572 |  |  |
-| + | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
-| + | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
-| + | 1 000 000 000 |  |  | 815 580 617 | \+7,03 % |  |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | 224 028 997 |  |  | 224 028 997 |  |  |
-| + | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
-| + | 58 506 091 | -73,05 % |  | 58 506 091 | -73,05 % |  |
-| + | 40 329 174 | -31,07 % |  | 40 329 174 | -31,07 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 224 028 997 |  |  | 224 028 997 |  |  |
-| + | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
-| + | 58 506 091 | -73,05 % |  | 58 506 091 | -73,05 % |  |
-| + | 40 329 174 | -31,07 % |  | 40 329 174 | -31,07 % |  |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser le |  |  |  | 190 000 000 |  |  |
-| + |  |  |  | 150 000 000 | -21,05 % |  |
-| + développement économique et social dans des |  |  |  | 110 000 000 | -26,67 % |  |
-| États étrangers |  |  |  | 100 000 000 | -9,09 % |  |
-| Titre 7 – Dépenses d’opérations financières |  |  |  | 190 000 000 |  |  |
-| + |  |  |  | 150 000 000 | -21,05 % |  |
-| + |  |  |  | 110 000 000 | -26,67 % |  |
-| + |  |  |  | 100 000 000 | -9,09 % |  |
-| Totaux | 1 724 028 997 |  |  | 725 331 569 |  |  |
-| + | 1 217 111 952 | -29,40 % |  | 1 014 624 221 | \+39,88 % |  |
-| + | 1 058 506 091 | -13,03 % |  | 930 508 895 | -8,29 % |  |
-| + | 1 040 329 174 | -1,72 % |  | 955 909 791 | \+2,73 % |  |
+<!-- tableau id=p012-t250 pages=12 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
+| + | PLF 2023 | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
+| + concourant au développement du commerce extérieur de la France | Prévision indicative 2024 | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
+| + | Prévision indicative 2025 | 1 000 000 000 |  |  | 815 580 617 | \+7,03 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
+| + | PLF 2023 | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
+| + | Prévision indicative 2024 | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
+| + | Prévision indicative 2025 | 1 000 000 000 |  |  | 815 580 617 | \+7,03 % |  |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | LFI 2022 | 224 028 997 |  |  | 224 028 997 |  |  |
+| + | PLF 2023 | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
+| + | Prévision indicative 2024 | 58 506 091 | -73,05 % |  | 58 506 091 | -73,05 % |  |
+| + | Prévision indicative 2025 | 40 329 174 | -31,07 % |  | 40 329 174 | -31,07 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 224 028 997 |  |  | 224 028 997 |  |  |
+| + | PLF 2023 | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
+| + | Prévision indicative 2024 | 58 506 091 | -73,05 % |  | 58 506 091 | -73,05 % |  |
+| + | Prévision indicative 2025 | 40 329 174 | -31,07 % |  | 40 329 174 | -31,07 % |  |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le | LFI 2022 |  |  |  | 190 000 000 |  |  |
+| + | PLF 2023 |  |  |  | 150 000 000 | -21,05 % |  |
+| + développement économique et social dans des | Prévision indicative 2024 |  |  |  | 110 000 000 | -26,67 % |  |
+| + États étrangers | Prévision indicative 2025 |  |  |  | 100 000 000 | -9,09 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 |  |  |  | 190 000 000 |  |  |
+| + | PLF 2023 |  |  |  | 150 000 000 | -21,05 % |  |
+| + | Prévision indicative 2024 |  |  |  | 110 000 000 | -26,67 % |  |
+| + | Prévision indicative 2025 |  |  |  | 100 000 000 | -9,09 % |  |
+| Totaux | LFI 2022 | 1 724 028 997 |  |  | 725 331 569 |  |  |
+| + | PLF 2023 | 1 217 111 952 | -29,40 % |  | 1 014 624 221 | \+39,88 % |  |
+| + | Prévision indicative 2024 | 1 058 506 091 | -13,03 % |  | 930 508 895 | -8,29 % |  |
+| + | Prévision indicative 2025 | 1 040 329 174 | -1,72 % |  | 955 909 791 | \+2,73 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->

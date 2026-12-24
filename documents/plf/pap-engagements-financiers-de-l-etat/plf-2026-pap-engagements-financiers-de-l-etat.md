@@ -257,73 +257,65 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p010-t169 pages=10-11 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 117 – Charge de la dette et trésorerie de l'État | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
-| + (crédits évaluatifs) | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
-| + | 68 660 000 000 | \+17,14 % |  | 68 660 000 000 | \+17,14 % |  |
-| + | 76 676 000 000 | \+11,67 % |  | 76 676 000 000 | \+11,67 % |  |
-| › Titre 4 – Charges de la dette de l’État | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
-| + | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
-| + | 68 660 000 000 | \+17,14 % |  | 68 660 000 000 | \+17,14 % |  |
-| + | 76 676 000 000 | \+11,67 % |  | 76 676 000 000 | \+11,67 % |  |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 985 272 597 |  |  | 985 272 597 |  |  |
-| + | 790 362 961 | -19,78 % |  | 790 362 961 | -19,78 % |  |
-| + | 468 856 767 | -40,68 % |  | 468 856 767 | -40,68 % |  |
-| + | 391 487 386 | -16,50 % |  | 391 487 386 | -16,50 % |  |
-| › Titre 6 – Dépenses d’intervention | 985 272 597 |  |  | 985 272 597 |  |  |
-| + | 790 362 961 | -19,78 % |  | 790 362 961 | -19,78 % |  |
-| + | 468 856 767 | -40,68 % |  | 468 856 767 | -40,68 % |  |
-| + | 391 487 386 | -16,50 % |  | 391 487 386 | -16,50 % |  |
-| 145 – Épargne | 113 165 287 |  |  | 113 165 287 |  |  |
-| + | 96 166 608 | -15,02 % |  | 96 166 608 | -15,02 % |  |
-| + | 90 888 559 | -5,49 % |  | 90 888 559 | -5,49 % |  |
-| + | 85 276 313 | -6,17 % |  | 85 276 313 | -6,17 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 1 320 000 |  |  | 1 320 000 |  |  |
-| + | 1 324 000 | \+0,30 % |  | 1 324 000 | \+0,30 % |  |
-| + | 1 331 200 | \+0,54 % |  | 1 331 200 | \+0,54 % |  |
-| + | 1 328 200 | -0,23 % |  | 1 328 200 | -0,23 % |  |
-| › Titre 6 – Dépenses d’intervention | 111 845 287 |  |  | 111 845 287 |  |  |
-| + | 94 842 608 | -15,20 % |  | 94 842 608 | -15,20 % |  |
-| + | 89 557 359 | -5,57 % |  | 89 557 359 | -5,57 % |  |
-| + | 83 948 113 | -6,26 % |  | 83 948 113 | -6,26 % |  |
-| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | 692 000 000 |  |  | 692 000 000 |  |  |
-| + | 661 000 000 | -4,48 % |  | 661 000 000 | -4,48 % |  |
-| + | 558 000 000 | -15,58 % |  | 558 000 000 | -15,58 % |  |
-| + | 551 000 000 | -1,25 % |  | 551 000 000 | -1,25 % |  |
-| › Titre 4 – Charges de la dette de l’État | 692 000 000 |  |  | 692 000 000 |  |  |
-| + | 661 000 000 | -4,48 % |  | 661 000 000 | -4,48 % |  |
-| + | 558 000 000 | -15,58 % |  | 558 000 000 | -15,58 % |  |
-| + | 551 000 000 | -1,25 % |  | 551 000 000 | -1,25 % |  |
-| 336 – Dotation du Mécanisme européen de |  |  |  |  |  |  |
-| › stabilité | 37 460 000 |  |  | 37 460 000 |  |  |
-| › |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 37 460 000 | -100,00 % |  | 37 460 000 | -100,00 % |  |
-| › 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque |  |  | 11 500 000 | 171 619 269 |  | 11 500 000 |
-| + |  |  | 11 500 000 | 178 679 630 | \+4,11 % | 11 500 000 |
-| + |  |  | 11 500 000 | 178 623 325 | -0,03 % | 11 500 000 |
-| + |  |  | 11 500 000 | 180 460 415 | \+1,03 % | 11 500 000 |
-| ›› Titre 3 – Dépenses de fonctionnement |  |  |  | 90 000 |  |  |
-| + |  |  |  | 90 000 |  |  |
-| + |  |  |  | 90 000 |  |  |
-| + |  |  |  | 90 000 |  |  |
-| ›› Titre 6 – Dépenses d’intervention |  |  | 11 500 000 | 171 529 269 |  | 11 500 000 |
-| + |  |  | 11 500 000 | 178 589 630 | \+4,12 % | 11 500 000 |
-| + |  |  | 11 500 000 | 178 533 325 | -0,03 % | 11 500 000 |
-| + |  |  | 11 500 000 | 180 370 415 | \+1,03 % | 11 500 000 |
-| Totaux | 55 997 437 884 |  | 11 500 000 | 56 169 057 153 |  | 11 500 000 |
-| + | 60 199 989 569 | \+7,50 % | 11 500 000 | 60 378 669 199 | \+7,49 % | 11 500 000 |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-|  | 69 777 745 326 | \+15,91 % | 11 500 000 | 69 956 368 651 | \+15,86 % | 11 500 000 |
-|  | 77 703 763 699 | \+11,36 % | 11 500 000 | 77 884 224 114 | \+11,33 % | 11 500 000 |
+<!-- tableau id=p010-t169 pages=10-11 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
+| + (crédits évaluatifs) | PLF 2026 | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
+| + | Prévision indicative 2027 | 68 660 000 000 | \+17,14 % |  | 68 660 000 000 | \+17,14 % |  |
+| + | Prévision indicative 2028 | 76 676 000 000 | \+11,67 % |  | 76 676 000 000 | \+11,67 % |  |
+| › Titre 4 – Charges de la dette de l’État | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
+| + | PLF 2026 | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
+| + | Prévision indicative 2027 | 68 660 000 000 | \+17,14 % |  | 68 660 000 000 | \+17,14 % |  |
+| + | Prévision indicative 2028 | 76 676 000 000 | \+11,67 % |  | 76 676 000 000 | \+11,67 % |  |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | LFI 2025 | 985 272 597 |  |  | 985 272 597 |  |  |
+| + | PLF 2026 | 790 362 961 | -19,78 % |  | 790 362 961 | -19,78 % |  |
+| + | Prévision indicative 2027 | 468 856 767 | -40,68 % |  | 468 856 767 | -40,68 % |  |
+| + | Prévision indicative 2028 | 391 487 386 | -16,50 % |  | 391 487 386 | -16,50 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 985 272 597 |  |  | 985 272 597 |  |  |
+| + | PLF 2026 | 790 362 961 | -19,78 % |  | 790 362 961 | -19,78 % |  |
+| + | Prévision indicative 2027 | 468 856 767 | -40,68 % |  | 468 856 767 | -40,68 % |  |
+| + | Prévision indicative 2028 | 391 487 386 | -16,50 % |  | 391 487 386 | -16,50 % |  |
+| 145 – Épargne | LFI 2025 | 113 165 287 |  |  | 113 165 287 |  |  |
+| + | PLF 2026 | 96 166 608 | -15,02 % |  | 96 166 608 | -15,02 % |  |
+| + | Prévision indicative 2027 | 90 888 559 | -5,49 % |  | 90 888 559 | -5,49 % |  |
+| + | Prévision indicative 2028 | 85 276 313 | -6,17 % |  | 85 276 313 | -6,17 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 1 320 000 |  |  | 1 320 000 |  |  |
+| + | PLF 2026 | 1 324 000 | \+0,30 % |  | 1 324 000 | \+0,30 % |  |
+| + | Prévision indicative 2027 | 1 331 200 | \+0,54 % |  | 1 331 200 | \+0,54 % |  |
+| + | Prévision indicative 2028 | 1 328 200 | -0,23 % |  | 1 328 200 | -0,23 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 111 845 287 |  |  | 111 845 287 |  |  |
+| + | PLF 2026 | 94 842 608 | -15,20 % |  | 94 842 608 | -15,20 % |  |
+| + | Prévision indicative 2027 | 89 557 359 | -5,57 % |  | 89 557 359 | -5,57 % |  |
+| + | Prévision indicative 2028 | 83 948 113 | -6,26 % |  | 83 948 113 | -6,26 % |  |
+| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | LFI 2025 | 692 000 000 |  |  | 692 000 000 |  |  |
+| + | PLF 2026 | 661 000 000 | -4,48 % |  | 661 000 000 | -4,48 % |  |
+| + | Prévision indicative 2027 | 558 000 000 | -15,58 % |  | 558 000 000 | -15,58 % |  |
+| + | Prévision indicative 2028 | 551 000 000 | -1,25 % |  | 551 000 000 | -1,25 % |  |
+| › Titre 4 – Charges de la dette de l’État | LFI 2025 | 692 000 000 |  |  | 692 000 000 |  |  |
+| + | PLF 2026 | 661 000 000 | -4,48 % |  | 661 000 000 | -4,48 % |  |
+| + | Prévision indicative 2027 | 558 000 000 | -15,58 % |  | 558 000 000 | -15,58 % |  |
+| + | Prévision indicative 2028 | 551 000 000 | -1,25 % |  | 551 000 000 | -1,25 % |  |
+| 336 – Dotation du Mécanisme européen de |  |  |  |  |  |  |  |
+| + stabilité | PLF 2026 | 37 460 000 |  |  | 37 460 000 |  |  |
+| + | Prévision indicative 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | PLF 2026 | 37 460 000 | -100,00 % |  | 37 460 000 | -100,00 % |  |
+| › 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2025 |  |  | 11 500 000 | 171 619 269 |  | 11 500 000 |
+| + | PLF 2026 |  |  | 11 500 000 | 178 679 630 | \+4,11 % | 11 500 000 |
+| + | Prévision indicative 2027 |  |  | 11 500 000 | 178 623 325 | -0,03 % | 11 500 000 |
+| + | Prévision indicative 2028 |  |  | 11 500 000 | 180 460 415 | \+1,03 % | 11 500 000 |
+| ›› Titre 3 – Dépenses de fonctionnement | LFI 2025 |  |  |  | 90 000 |  |  |
+| + | PLF 2026 |  |  |  | 90 000 |  |  |
+| + | Prévision indicative 2027 |  |  |  | 90 000 |  |  |
+| + | Prévision indicative 2028 |  |  |  | 90 000 |  |  |
+| ›› Titre 6 – Dépenses d’intervention | LFI 2025 |  |  | 11 500 000 | 171 529 269 |  | 11 500 000 |
+| + | PLF 2026 |  |  | 11 500 000 | 178 589 630 | \+4,12 % | 11 500 000 |
+| + | Prévision indicative 2027 |  |  | 11 500 000 | 178 533 325 | -0,03 % | 11 500 000 |
+| + | Prévision indicative 2028 |  |  | 11 500 000 | 180 370 415 | \+1,03 % | 11 500 000 |
+| Totaux | LFI 2025 | 55 997 437 884 |  | 11 500 000 | 56 169 057 153 |  | 11 500 000 |
+| + | PLF 2026 | 60 199 989 569 | \+7,50 % | 11 500 000 | 60 378 669 199 | \+7,49 % | 11 500 000 |
+| + | Prévision indicative 2027 | 69 777 745 326 | \+15,91 % | 11 500 000 | 69 956 368 651 | \+15,86 % | 11 500 000 |
+| + | Prévision indicative 2028 | 77 703 763 699 | \+11,36 % | 11 500 000 | 77 884 224 114 | \+11,33 % | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -3147,27 +3139,23 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p110-t586 pages=110 -->
+<!-- tableau id=p110-t586 pages=110 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| › 3 - Dépenses de fonctionnement |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| ›› 6 - Dépenses d’intervention |  | 11 500 000 | 171 529 269 | 11 500 000 |
-| + |  | 11 500 000 | 178 589 630 | 11 500 000 |
-| + |  | 11 500 000 | 178 533 325 | 11 500 000 |
-| + |  | 11 500 000 | 180 370 415 | 11 500 000 |
-| Totaux |  | 11 500 000 | 171 619 269 | 11 500 000 |
-| + |  | 11 500 000 | 178 679 630 | 11 500 000 |
-| + |  | 11 500 000 | 178 623 325 | 11 500 000 |
-| + |  | 11 500 000 | 180 460 415 | 11 500 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 |  |  | 90 000 |  |
+| + | PLF 2026 |  |  | 90 000 |  |
+| + | Prévision indicative 2027 |  |  | 90 000 |  |
+| + | Prévision indicative 2028 |  |  | 90 000 |  |
+| 6 - Dépenses d’intervention | LFI 2025 |  | 11 500 000 | 171 529 269 | 11 500 000 |
+| + | PLF 2026 |  | 11 500 000 | 178 589 630 | 11 500 000 |
+| + | Prévision indicative 2027 |  | 11 500 000 | 178 533 325 | 11 500 000 |
+| + | Prévision indicative 2028 |  | 11 500 000 | 180 370 415 | 11 500 000 |
+| Totaux | LFI 2025 |  | 11 500 000 | 171 619 269 | 11 500 000 |
+| + | PLF 2026 |  | 11 500 000 | 178 679 630 | 11 500 000 |
+| + | Prévision indicative 2027 |  | 11 500 000 | 178 623 325 | 11 500 000 |
+| + | Prévision indicative 2028 |  | 11 500 000 | 180 460 415 | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 111 -->

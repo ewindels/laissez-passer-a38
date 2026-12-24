@@ -183,33 +183,30 @@ La mission « Avances aux collectivités territoriales » retrace :
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t239 pages=11 -->
-| Section / Programme | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 2025 |  |  |  |  |
-| 2026 |  |  |  |  |
-| 2027 |  |  |  |  |
-| › Section : Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution |  | 6 000 000 | 6 000 000 | -6 000 000 |
-| + |  | 6 000 000 | 6 000 000 | -6 000 000 |
-| + |  | 6 000 000 | 6 000 000 | -6 000 000 |
-| › 832 - Avances aux collectivités et établissements publics, à la |  | 6 000 000 | 6 000 000 |  |
-| › Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution |  | 6 000 000 | 6 000 000 |  |
-| + |  | 6 000 000 | 6 000 000 |  |
-| › Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
-| + | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
-| + divers organismes | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
-| › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et |  | 134 087 586 081 | 134 087 586 081 |  |
-| + |  | 134 087 586 081 | 134 087 586 081 |  |
-| + divers organismes |  | 134 087 586 081 | 134 087 586 081 |  |
-| › Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + collectivités affectés par les conséquences économiques de l’épidémie de covid-19 |  | 0 | 0 |  |
-| › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + collectivités affectés par les conséquences économiques de l'épidémie de covid-19 |  | 0 | 0 |  |
-| Total | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
-| + | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
-| + | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
+<!-- tableau id=p011-t239 pages=11 lignes=2025|2026|2027 -->
+| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution | 2025 |  | 6 000 000 | 6 000 000 | -6 000 000 |
+| + | 2026 |  | 6 000 000 | 6 000 000 | -6 000 000 |
+| + | 2027 |  | 6 000 000 | 6 000 000 | -6 000 000 |
+| › 832 - Avances aux collectivités et établissements publics, à la | 2025 |  | 6 000 000 | 6 000 000 |  |
+| + Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | 2026 |  | 6 000 000 | 6 000 000 |  |
+| + | 2027 |  | 6 000 000 | 6 000 000 |  |
+| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2025 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
+| + | 2026 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
+| + divers organismes | 2027 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
+| › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2025 |  | 134 087 586 081 | 134 087 586 081 |  |
+| + | 2026 |  | 134 087 586 081 | 134 087 586 081 |  |
+| + divers organismes | 2027 |  | 134 087 586 081 | 134 087 586 081 |  |
+| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| + collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 2027 |  | 0 | 0 |  |
+| › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| + collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | 2027 |  | 0 | 0 |  |
+| Total | 2025 | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
+| + | 2026 | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
+| + | 2027 | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -278,29 +275,29 @@ La mission « Avances aux collectivités territoriales » retrace :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme / Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| + collectivités régies par l’article 74 de la | 6 000 000 |  |  | 6 000 000 |  |  |
-| Constitution | 6 000 000 |  |  | 6 000 000 |  |  |
-| Titre 7 – Dépenses d’opérations financières | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
-| + | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
-| + communes, établissements et divers organismes | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
-| + | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
-| + | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
-| + | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
-| + | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
-| Totaux | 132 900 352 566 |  |  | 132 900 352 566 |  |  |
-| + | 134 093 586 081 | \+0,90 % |  | 134 093 586 081 | \+0,90 % |  |
-| + | 134 093 586 081 |  |  | 134 093 586 081 |  |  |
-| + | 134 093 586 081 |  |  | 134 093 586 081 |  |  |
+<!-- tableau id=p014-t169 pages=14 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + collectivités régies par l’article 74 de la | Prévision indicative 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + Constitution | Prévision indicative 2027 | 6 000 000 |  |  | 6 000 000 |  |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | Prévision indicative 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | Prévision indicative 2027 | 6 000 000 |  |  | 6 000 000 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
+| + | PLF 2025 | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
+| + communes, établissements et divers organismes | Prévision indicative 2026 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
+| + | Prévision indicative 2027 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
+| + | PLF 2025 | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
+| + | Prévision indicative 2026 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
+| + | Prévision indicative 2027 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
+| Totaux | LFI 2024 | 132 900 352 566 |  |  | 132 900 352 566 |  |  |
+| + | PLF 2025 | 134 093 586 081 | \+0,90 % |  | 134 093 586 081 | \+0,90 % |  |
+| + | Prévision indicative 2026 | 134 093 586 081 |  |  | 134 093 586 081 |  |  |
+| + | Prévision indicative 2027 | 134 093 586 081 |  |  | 134 093 586 081 |  |  |
 <!-- /tableau -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024

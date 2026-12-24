@@ -1410,25 +1410,25 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p043-t226 pages=43 -->
+<!-- tableau id=p043-t226 pages=43 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement |  |  | 350 000 000 |  |
-| + |  |  | 200 000 000 |  |
-| + |  |  | 50 000 000 |  |
-| 6 - Dépenses d’intervention |  |  | 465 000 000 |  |
-| + |  |  | 33 000 000 |  |
-| + |  |  | 38 000 000 |  |
-| + |  |  | 33 000 000 |  |
-| 7 - Dépenses d’opérations financières |  |  | 31 000 000 |  |
-| + |  |  | 5 000 000 |  |
-| + |  |  | 20 000 000 |  |
-| Totaux |  |  | 846 000 000 |  |
-| + |  |  | 33 000 000 |  |
-| + |  |  | 243 000 000 |  |
-| + |  |  | 103 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 |  |  | 350 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 200 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 50 000 000 |  |
+| 6 - Dépenses d’intervention | LFI 2022 |  |  | 465 000 000 |  |
+| + | PLF 2023 |  |  | 33 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 38 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 33 000 000 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 |  |  | 31 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 5 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 20 000 000 |  |
+| Totaux | LFI 2022 |  |  | 846 000 000 |  |
+| + | PLF 2023 |  |  | 33 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 243 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 103 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023

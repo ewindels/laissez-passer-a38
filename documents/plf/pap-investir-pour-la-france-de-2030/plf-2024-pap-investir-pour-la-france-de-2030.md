@@ -396,70 +396,73 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p016-t250 pages=16-17 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 421 – Soutien des progrès de l'enseignement et de la recherche |  |  |  | 244 000 000 |  |  |
-| + |  |  |  | 255 000 000 | \+4,51 % |  |
-| + |  |  |  | 246 000 000 | -3,53 % |  |
-| + |  |  |  | 235 000 000 | -4,47 % |  |
-| › Titre 6 – Dépenses d’intervention |  |  |  | 244 000 000 |  |  |
-| + |  |  |  | 255 000 000 | \+4,51 % |  |
-| + |  |  |  | 246 000 000 | -3,53 % |  |
-| + |  |  |  | 235 000 000 | -4,47 % |  |
-| 422 – Valorisation de la recherche |  |  |  | 33 000 000 |  |  |
-| + |  |  |  | 88 200 000 | \+167,27 % |  |
-| + |  |  |  | 243 200 000 | \+175,74 % |  |
-| + |  |  |  | 36 675 000 | -84,92 % |  |
-| Titre 3 – Dépenses de fonctionnement |  |  |  | 50 000 000 |  |  |
-| + |  |  |  | 200 000 000 | \+300,00 % |  |
-|  |  |  |  |  | -100,00 % |  |
-| Titre 6 – Dépenses d’intervention |  |  |  | 33 000 000 |  |  |
-| + |  |  |  | 38 200 000 | \+15,76 % |  |
-| + |  |  |  | 23 200 000 | -39,27 % |  |
-| + |  |  |  | 36 675 000 | \+58,08 % |  |
-| Titre 7 – Dépenses d’opérations financières |  |  |  | 20 000 000 | -100,00 % |  |
-| 423 – Accélération de la modernisation des entreprises |  |  |  | 92 500 000 14 260 000 185 760 000 136 660 000 | -84,58 % +1 202,66 % -26,43 % |  |
-| Titre 3 – Dépenses de fonctionnement |  |  |  | 50 000 000 |  |  |
-|  |  |  |  |  | -100,00 % |  |
-| + |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 100 000 000 |  |  |
-| Titre 6 – Dépenses d’intervention |  |  |  | 21 250 000 |  |  |
-| + |  |  |  | 14 260 000 | -32,89 % |  |
-| + |  |  |  | 50 010 000 | \+250,70 % |  |
-| + |  |  |  | 23 160 000 | -53,69 % |  |
-| Titre 7 – Dépenses d’opérations financières |  |  |  | 21 250 000 |  |  |
-|  |  |  |  |  | -100,00 % |  |
-| + |  |  |  | 35 750 000 |  |  |
-| + |  |  |  | 13 500 000 | -62,24 % |  |
-| 424 – Financement des investissements stratégiques |  |  |  | 3 485 000 000 |  |  |
-| + |  |  |  | 5 691 750 000 | \+63,32 % |  |
-| + |  |  |  | 6 552 500 000 | \+15,12 % |  |
-| + |  |  |  | 6 064 750 000 | -7,44 % |  |
-| Titre 3 – Dépenses de fonctionnement |  |  |  | 450 000 000 |  |  |
-| + |  |  |  | 210 000 000 | -53,33 % |  |
-| + |  |  |  | 1 179 000 000 | \+461,43 % |  |
-|  |  |  |  |  | -100,00 % |  |
-| Titre 6 – Dépenses d’intervention |  |  |  | 3 035 000 000 |  |  |
-| + |  |  |  | 5 481 750 000 | \+80,62 % |  |
-| + |  |  |  | 5 373 500 000 | -1,97 % |  |
-| + |  |  |  | 6 064 750 000 | \+12,86 % |  |
-| 425 – Financement structurel des écosystèmes d'innovation | 262 500 000 |  |  | 2 233 128 199 |  |  |
-| + |  | -100,00 % |  | 1 652 500 000 | -26,00 % |  |
-| + |  |  |  | 1 283 500 000 | -22,33 % |  |
-| + |  |  |  | 1 199 999 300 | -6,51 % |  |
-| Titre 3 – Dépenses de fonctionnement |  |  |  | 1 500 000 000 |  |  |
-| + |  |  |  | 705 000 000 | -53,00 % |  |
-| + |  |  |  | 195 000 000 | -72,34 % |  |
-|  |  |  |  |  | -100,00 % |  |
-| Titre 6 – Dépenses d’intervention | 262 500 000 |  |  | 733 128 199 |  |  |
-| + |  | -100,00 % |  | 947 500 000 | \+29,24 % |  |
-| + |  |  |  | 1 088 500 000 | \+14,88 % |  |
-| + |  |  |  | 1 199 999 300 | \+10,24 % |  |
-| Totaux | 262 500 000 |  |  | 6 087 628 199 |  |  |
-| + |  | -100,00 % |  | 7 701 710 000 | \+26,51 % |  |
-| + |  |  |  | 8 510 960 000 | \+10,51 % |  |
-| + |  |  |  | 7 673 084 300 | -9,84 % |  |
+<!-- tableau id=p016-t250 pages=16-17 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 421 – Soutien des progrès de l'enseignement et de la recherche | LFI 2023 |  |  |  | 244 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 255 000 000 | \+4,51 % |  |
+| + | Prévision indicative 2025 |  |  |  | 246 000 000 | -3,53 % |  |
+| + | Prévision indicative 2026 |  |  |  | 235 000 000 | -4,47 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 |  |  |  | 244 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 255 000 000 | \+4,51 % |  |
+| + | Prévision indicative 2025 |  |  |  | 246 000 000 | -3,53 % |  |
+| + | Prévision indicative 2026 |  |  |  | 235 000 000 | -4,47 % |  |
+| 422 – Valorisation de la recherche | LFI 2023 |  |  |  | 33 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 88 200 000 | \+167,27 % |  |
+| + | Prévision indicative 2025 |  |  |  | 243 200 000 | \+175,74 % |  |
+| + | Prévision indicative 2026 |  |  |  | 36 675 000 | -84,92 % |  |
+| Titre 3 – Dépenses de fonctionnement | PLF 2024 |  |  |  | 50 000 000 |  |  |
+| + | Prévision indicative 2025 |  |  |  | 200 000 000 | \+300,00 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2023 |  |  |  | 33 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 38 200 000 | \+15,76 % |  |
+| + | Prévision indicative 2025 |  |  |  | 23 200 000 | -39,27 % |  |
+| + | Prévision indicative 2026 |  |  |  | 36 675 000 | \+58,08 % |  |
+| Titre 7 – Dépenses d’opérations financières | Prévision indicative 2025 |  |  |  | 20 000 000 | -100,00 % |  |
+| 423 – Accélération de la modernisation des entreprises | LFI 2023 |  |  |  | 92 500 000 |  |  |
+| + | PLF 2024 |  |  |  | 14 260 000 | -84,58 % |  |
+| + | Prévision indicative 2025 |  |  |  | 185 760 000 | \+1 202,66 % |  |
+| + | Prévision indicative 2026 |  |  |  | 136 660 000 | -26,43 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2023 |  |  |  | 50 000 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
+| + | Prévision indicative 2025 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2026 |  |  |  | 100 000 000 |  |  |
+| Titre 6 – Dépenses d’intervention | LFI 2023 |  |  |  | 21 250 000 |  |  |
+| + | PLF 2024 |  |  |  | 14 260 000 | -32,89 % |  |
+| + | Prévision indicative 2025 |  |  |  | 50 010 000 | \+250,70 % |  |
+| + | Prévision indicative 2026 |  |  |  | 23 160 000 | -53,69 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2023 |  |  |  | 21 250 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
+| + | Prévision indicative 2025 |  |  |  | 35 750 000 |  |  |
+| + | Prévision indicative 2026 |  |  |  | 13 500 000 | -62,24 % |  |
+| 424 – Financement des investissements stratégiques | LFI 2023 |  |  |  | 3 485 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 5 691 750 000 | \+63,32 % |  |
+| + | Prévision indicative 2025 |  |  |  | 6 552 500 000 | \+15,12 % |  |
+| + | Prévision indicative 2026 |  |  |  | 6 064 750 000 | -7,44 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2023 |  |  |  | 450 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 210 000 000 | -53,33 % |  |
+| + | Prévision indicative 2025 |  |  |  | 1 179 000 000 | \+461,43 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2023 |  |  |  | 3 035 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 5 481 750 000 | \+80,62 % |  |
+| + | Prévision indicative 2025 |  |  |  | 5 373 500 000 | -1,97 % |  |
+| + | Prévision indicative 2026 |  |  |  | 6 064 750 000 | \+12,86 % |  |
+| 425 – Financement structurel des écosystèmes d'innovation | LFI 2023 | 262 500 000 |  |  | 2 233 128 199 |  |  |
+| + | PLF 2024 |  | -100,00 % |  | 1 652 500 000 | -26,00 % |  |
+| + | Prévision indicative 2025 |  |  |  | 1 283 500 000 | -22,33 % |  |
+| + | Prévision indicative 2026 |  |  |  | 1 199 999 300 | -6,51 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2023 |  |  |  | 1 500 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 705 000 000 | -53,00 % |  |
+| + | Prévision indicative 2025 |  |  |  | 195 000 000 | -72,34 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2023 | 262 500 000 |  |  | 733 128 199 |  |  |
+| + | PLF 2024 |  | -100,00 % |  | 947 500 000 | \+29,24 % |  |
+| + | Prévision indicative 2025 |  |  |  | 1 088 500 000 | \+14,88 % |  |
+| + | Prévision indicative 2026 |  |  |  | 1 199 999 300 | \+10,24 % |  |
+| Totaux | LFI 2023 | 262 500 000 |  |  | 6 087 628 199 |  |  |
+| + | PLF 2024 |  | -100,00 % |  | 7 701 710 000 | \+26,51 % |  |
+| + | Prévision indicative 2025 |  |  |  | 8 510 960 000 | \+10,51 % |  |
+| + | Prévision indicative 2026 |  |  |  | 7 673 084 300 | -9,84 % |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1397,22 +1400,22 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p049-t227 pages=49 -->
+<!-- tableau id=p049-t227 pages=49 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement |  |  | 50 000 000 |  |
-| + |  |  | 200 000 000 |  |
-| 6 - Dépenses d’intervention |  |  | 33 000 000 |  |
-| + |  |  | 38 200 000 |  |
-| + |  |  | 23 200 000 |  |
-| + |  |  | 36 675 000 |  |
-| 7 - Dépenses d’opérations financières |  |  | 20 000 000 |  |
-| Totaux |  |  | 33 000 000 |  |
-| + |  |  | 88 200 000 |  |
-| + |  |  | 243 200 000 |  |
-| + |  |  | 36 675 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | PLF 2024 |  |  | 50 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 200 000 000 |  |
+| 6 - Dépenses d’intervention | LFI 2023 |  |  | 33 000 000 |  |
+| + | PLF 2024 |  |  | 38 200 000 |  |
+| + | Prévision indicative 2025 |  |  | 23 200 000 |  |
+| + | Prévision indicative 2026 |  |  | 36 675 000 |  |
+| 7 - Dépenses d’opérations financières | Prévision indicative 2025 |  |  | 20 000 000 |  |
+| Totaux | LFI 2023 |  |  | 33 000 000 |  |
+| + | PLF 2024 |  |  | 88 200 000 |  |
+| + | Prévision indicative 2025 |  |  | 243 200 000 |  |
+| + | Prévision indicative 2026 |  |  | 36 675 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1928,25 +1931,25 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p067-t227 pages=67 -->
+<!-- tableau id=p067-t227 pages=67 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement |  |  | 50 000 000 |  |
-| + |  |  | 100 000 000 |  |
-| + |  |  | 100 000 000 |  |
-| 6 - Dépenses d’intervention |  |  | 21 250 000 |  |
-| + |  |  | 14 260 000 |  |
-| + |  |  | 50 010 000 |  |
-| + |  |  | 23 160 000 |  |
-| 7 - Dépenses d’opérations financières |  |  | 21 250 000 |  |
-| + |  |  | 35 750 000 |  |
-| + |  |  | 13 500 000 |  |
-| Totaux |  |  | 92 500 000 |  |
-| + |  |  | 14 260 000 |  |
-| + |  |  | 185 760 000 |  |
-| + |  |  | 136 660 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 |  |  | 50 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 100 000 000 |  |
+| + | Prévision indicative 2026 |  |  | 100 000 000 |  |
+| 6 - Dépenses d’intervention | LFI 2023 |  |  | 21 250 000 |  |
+| + | PLF 2024 |  |  | 14 260 000 |  |
+| + | Prévision indicative 2025 |  |  | 50 010 000 |  |
+| + | Prévision indicative 2026 |  |  | 23 160 000 |  |
+| 7 - Dépenses d’opérations financières | LFI 2023 |  |  | 21 250 000 |  |
+| + | Prévision indicative 2025 |  |  | 35 750 000 |  |
+| + | Prévision indicative 2026 |  |  | 13 500 000 |  |
+| Totaux | LFI 2023 |  |  | 92 500 000 |  |
+| + | PLF 2024 |  |  | 14 260 000 |  |
+| + | Prévision indicative 2025 |  |  | 185 760 000 |  |
+| + | Prévision indicative 2026 |  |  | 136 660 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -2562,22 +2565,22 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p087-t227 pages=87 -->
+<!-- tableau id=p087-t227 pages=87 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement |  |  | 450 000 000 |  |
-| + |  |  | 210 000 000 |  |
-| + |  |  | 1 179 000 000 |  |
-| 6 - Dépenses d’intervention |  |  | 3 035 000 000 |  |
-| + |  |  | 5 481 750 000 |  |
-| + |  |  | 5 373 500 000 |  |
-| + |  |  | 6 064 750 000 |  |
-| Totaux |  |  | 3 485 000 000 |  |
-| + |  |  | 5 691 750 000 |  |
-| + |  |  | 6 552 500 000 |  |
-| + |  |  | 6 064 750 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 |  |  | 450 000 000 |  |
+| + | PLF 2024 |  |  | 210 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 1 179 000 000 |  |
+| 6 - Dépenses d’intervention | LFI 2023 |  |  | 3 035 000 000 |  |
+| + | PLF 2024 |  |  | 5 481 750 000 |  |
+| + | Prévision indicative 2025 |  |  | 5 373 500 000 |  |
+| + | Prévision indicative 2026 |  |  | 6 064 750 000 |  |
+| Totaux | LFI 2023 |  |  | 3 485 000 000 |  |
+| + | PLF 2024 |  |  | 5 691 750 000 |  |
+| + | Prévision indicative 2025 |  |  | 6 552 500 000 |  |
+| + | Prévision indicative 2026 |  |  | 6 064 750 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -3272,22 +3275,22 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p108-t227 pages=108 -->
+<!-- tableau id=p108-t227 pages=108 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement |  |  | 1 500 000 000 |  |
-| + |  |  | 705 000 000 |  |
-| + |  |  | 195 000 000 |  |
-| 6 - Dépenses d’intervention | 262 500 000 |  | 733 128 199 |  |
-| + |  |  | 947 500 000 |  |
-| + |  |  | 1 088 500 000 |  |
-| + |  |  | 1 199 999 300 |  |
-| Totaux | 262 500 000 |  | 2 233 128 199 |  |
-| + |  |  | 1 652 500 000 |  |
-| + |  |  | 1 283 500 000 |  |
-| + |  |  | 1 199 999 300 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 |  |  | 1 500 000 000 |  |
+| + | PLF 2024 |  |  | 705 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 195 000 000 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 262 500 000 |  | 733 128 199 |  |
+| + | PLF 2024 |  |  | 947 500 000 |  |
+| + | Prévision indicative 2025 |  |  | 1 088 500 000 |  |
+| + | Prévision indicative 2026 |  |  | 1 199 999 300 |  |
+| Totaux | LFI 2023 | 262 500 000 |  | 2 233 128 199 |  |
+| + | PLF 2024 |  |  | 1 652 500 000 |  |
+| + | Prévision indicative 2025 |  |  | 1 283 500 000 |  |
+| + | Prévision indicative 2026 |  |  | 1 199 999 300 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024

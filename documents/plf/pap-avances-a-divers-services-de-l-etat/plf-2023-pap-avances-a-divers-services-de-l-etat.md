@@ -491,63 +491,63 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p017-t250 pages=17-18 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + communautaires de la politique agricole commune | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 332 400 000 |  |  | 349 400 000 |  |  |
-| + | 208 800 000 | -37,18 % |  | 208 800 000 | -40,24 % |  |
-| + | 200 000 000 | -4,21 % |  | 200 000 000 | -4,21 % |  |
-| + | 200 000 000 |  |  | 200 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 332 400 000 |  |  | 349 400 000 |  |  |
-| + | 208 800 000 | -37,18 % |  | 208 800 000 | -40,24 % |  |
-| + | 200 000 000 | -4,21 % |  | 200 000 000 | -4,21 % |  |
-| + | 200 000 000 |  |  | 200 000 000 |  |  |
-| 824 – Prêts et avances à des services de l'État | 707 000 000 |  |  | 707 000 000 |  |  |
-| + | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
-| + | 35 865 027 | -81,92 % |  | 35 865 027 | -81,92 % |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 707 000 000 |  |  | 707 000 000 |  |  |
-| + | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
-| + | 35 865 027 | -81,92 % |  | 35 865 027 | -81,92 % |  |
-| › |  | -100,00 % |  |  | -100,00 % |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales | 15 000 000 |  |  | 15 000 000 |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 |  |  | 15 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 15 000 000 |  |  | 15 000 000 |  |  |
-| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses | 150 000 000 |  |  | 150 000 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| de sûreté-sécurité |  |  |  |  |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 150 000 000 | -100,00 % |  | 150 000 000 | -100,00 % |  |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du | 744 000 000 |  |  | 100 000 000 |  |  |
-| + |  | -100,00 % |  | 100 000 000 |  |  |
-| + quotidien de la métropole d'Aix-Marseille- |  |  |  | 100 000 000 |  |  |
-| › Provence |  |  |  | 100 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 744 000 000 |  |  | 100 000 000 |  |  |
-| + |  | -100,00 % |  | 100 000 000 |  |  |
-| + |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 100 000 000 |  |  |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 60 000 000 | -40,00 % |  | 60 000 000 | -40,00 % |  |
-| + | 30 000 000 | -50,00 % |  | 30 000 000 | -50,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 60 000 000 | -40,00 % |  | 60 000 000 | -40,00 % |  |
-| + | 30 000 000 | -50,00 % |  | 30 000 000 | -50,00 % |  |
-| Totaux | 11 948 400 000 |  |  | 11 321 400 000 |  |  |
-| + | 10 522 176 994 | -11,94 % |  | 10 622 176 994 | -6,18 % |  |
-| + | 10 310 865 027 | -2,01 % |  | 10 410 865 027 | -1,99 % |  |
-| + | 10 245 000 000 | -0,64 % |  | 10 345 000 000 | -0,63 % |  |
+<!-- tableau id=p017-t250 pages=17-18 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | PLF 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + communautaires de la politique agricole commune | Prévision indicative 2024 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | PLF 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2024 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2022 | 332 400 000 |  |  | 349 400 000 |  |  |
+| + | PLF 2023 | 208 800 000 | -37,18 % |  | 208 800 000 | -40,24 % |  |
+| + | Prévision indicative 2024 | 200 000 000 | -4,21 % |  | 200 000 000 | -4,21 % |  |
+| + | Prévision indicative 2025 | 200 000 000 |  |  | 200 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 332 400 000 |  |  | 349 400 000 |  |  |
+| + | PLF 2023 | 208 800 000 | -37,18 % |  | 208 800 000 | -40,24 % |  |
+| + | Prévision indicative 2024 | 200 000 000 | -4,21 % |  | 200 000 000 | -4,21 % |  |
+| + | Prévision indicative 2025 | 200 000 000 |  |  | 200 000 000 |  |  |
+| 824 – Prêts et avances à des services de l'État | LFI 2022 | 707 000 000 |  |  | 707 000 000 |  |  |
+| + | PLF 2023 | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
+| + | Prévision indicative 2024 | 35 865 027 | -81,92 % |  | 35 865 027 | -81,92 % |  |
+| + | Prévision indicative 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 707 000 000 |  |  | 707 000 000 |  |  |
+| + | PLF 2023 | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
+| + | Prévision indicative 2024 | 35 865 027 | -81,92 % |  | 35 865 027 | -81,92 % |  |
+| + | Prévision indicative 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + iatrogènes et des infections nosocomiales | Prévision indicative 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| + de sûreté-sécurité |  |  |  |  |  |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 150 000 000 | -100,00 % |  | 150 000 000 | -100,00 % |  |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
+| + quotidien de la métropole d'Aix-Marseille- | Prévision indicative 2024 |  |  |  | 100 000 000 |  |  |
+| + Provence | Prévision indicative 2025 |  |  |  | 100 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
+| + | Prévision indicative 2024 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2025 |  |  |  | 100 000 000 |  |  |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | PLF 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2024 | 60 000 000 | -40,00 % |  | 60 000 000 | -40,00 % |  |
+| + | Prévision indicative 2025 | 30 000 000 | -50,00 % |  | 30 000 000 | -50,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | PLF 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2024 | 60 000 000 | -40,00 % |  | 60 000 000 | -40,00 % |  |
+| + | Prévision indicative 2025 | 30 000 000 | -50,00 % |  | 30 000 000 | -50,00 % |  |
+| Totaux | LFI 2022 | 11 948 400 000 |  |  | 11 321 400 000 |  |  |
+| + | PLF 2023 | 10 522 176 994 | -11,94 % |  | 10 622 176 994 | -6,18 % |  |
+| + | Prévision indicative 2024 | 10 310 865 027 | -2,01 % |  | 10 410 865 027 | -1,99 % |  |
+| + | Prévision indicative 2025 | 10 245 000 000 | -0,64 % |  | 10 345 000 000 | -0,63 % |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -1064,17 +1064,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p040-t226 pages=40 -->
+<!-- tableau id=p040-t226 pages=40 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 707 000 000 |  | 707 000 000 |  |
-| + | 198 376 994 |  | 198 376 994 |  |
-| + | 35 865 027 |  | 35 865 027 |  |
-| Totaux | 707 000 000 |  | 707 000 000 |  |
-| + | 198 376 994 |  | 198 376 994 |  |
-| + | 35 865 027 |  | 35 865 027 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 707 000 000 |  | 707 000 000 |  |
+| + | PLF 2023 | 198 376 994 |  | 198 376 994 |  |
+| + | Prévision indicative 2024 | 35 865 027 |  | 35 865 027 |  |
+| Totaux | LFI 2022 | 707 000 000 |  | 707 000 000 |  |
+| + | PLF 2023 | 198 376 994 |  | 198 376 994 |  |
+| + | Prévision indicative 2024 | 35 865 027 |  | 35 865 027 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -2242,17 +2242,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p090-t226 pages=90 -->
+<!-- tableau id=p090-t226 pages=90 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 100 000 000 |  | 100 000 000 |  |
-| + | 60 000 000 |  | 60 000 000 |  |
-| + | 30 000 000 |  | 30 000 000 |  |
-| Totaux | 100 000 000 |  | 100 000 000 |  |
-| + | 60 000 000 |  | 60 000 000 |  |
-| + | 30 000 000 |  | 30 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | PLF 2023 | 100 000 000 |  | 100 000 000 |  |
+| + | Prévision indicative 2024 | 60 000 000 |  | 60 000 000 |  |
+| + | Prévision indicative 2025 | 30 000 000 |  | 30 000 000 |  |
+| Totaux | PLF 2023 | 100 000 000 |  | 100 000 000 |  |
+| + | Prévision indicative 2024 | 60 000 000 |  | 60 000 000 |  |
+| + | Prévision indicative 2025 | 30 000 000 |  | 30 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023

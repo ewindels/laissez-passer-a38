@@ -274,41 +274,41 @@ Aboutissement d’une démarche initiée par le président de la République au 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 350 759 363 |  |  | 350 759 363 |  |  |
-| + | 372 049 399 | \+6,07 % |  | 371 009 279 | \+5,77 % |  |
-| + | 361 664 959 | -2,79 % |  | 352 554 437 | -4,97 % |  |
-| + | 359 803 667 | -0,51 % |  | 357 478 617 | \+1,40 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 21 782 374 |  |  | 21 782 374 |  |  |
-| + | 21 782 374 |  |  | 21 782 374 |  |  |
-| + | 21 782 374 |  |  | 21 782 374 |  |  |
-| + | 21 782 374 |  |  | 21 782 374 |  |  |
-| › Titre 6 – Dépenses d’intervention | 328 976 989 |  |  | 328 976 989 |  |  |
-| + | 350 267 025 | \+6,47 % |  | 349 226 905 | \+6,16 % |  |
-| + | 339 882 585 | -2,96 % |  | 330 772 063 | -5,28 % |  |
-| + | 338 021 293 | -0,55 % |  | 335 696 243 | \+1,49 % |  |
-| 334 – Livre et industries culturelles | 347 413 280 |  |  | 324 388 626 |  |  |
-| + | 330 337 709 | -4,92 % |  | 333 851 042 | \+2,92 % |  |
-| + | 345 737 709 | \+4,66 % |  | 356 298 975 | \+6,72 % |  |
-| + | 339 877 709 | -1,69 % |  | 357 479 508 | \+0,33 % |  |
-| Titre 3 – Dépenses de fonctionnement | 263 682 995 |  |  | 263 682 995 |  |  |
-| + | 271 983 984 | \+3,15 % |  | 271 983 984 | \+3,15 % |  |
-| + | 279 483 984 | \+2,76 % |  | 279 483 984 | \+2,76 % |  |
-| + | 279 483 984 |  |  | 279 483 984 |  |  |
-| Titre 5 – Dépenses d’investissement | 30 829 035 |  |  | 36 652 368 |  |  |
-| + | 31 829 035 | \+3,24 % |  | 42 800 301 | \+16,77 % |  |
-| + | 31 829 035 |  |  | 47 480 834 | \+10,94 % |  |
-| Titre 6 – Dépenses d’intervention | 20 064 690 |  |  | 20 064 690 |  |  |
-| + | 27 524 690 | \+37,18 % |  | 25 214 690 | \+25,67 % |  |
-| + | 34 424 690 | \+25,07 % |  | 34 014 690 | \+34,90 % |  |
-| + | 28 564 690 | -17,02 % |  | 30 514 690 | -10,29 % |  |
-| Titre 7 – Dépenses d’opérations financières | 63 665 595 | -100,00 % |  | 40 640 941 | -100,00 % |  |
-| Totaux | 698 172 643 |  |  | 675 147 989 |  |  |
-| + | 702 387 108 | \+0,60 % |  | 704 860 321 | \+4,40 % |  |
-| + | 707 402 668 | \+0,71 % |  | 708 853 412 | \+0,57 % |  |
-| + | 699 681 376 | -1,09 % |  | 714 958 125 | \+0,86 % |  |
+<!-- tableau id=p014-t250 pages=14 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | LFI 2022 | 350 759 363 |  |  | 350 759 363 |  |  |
+| + | PLF 2023 | 372 049 399 | \+6,07 % |  | 371 009 279 | \+5,77 % |  |
+| + | Prévision indicative 2024 | 361 664 959 | -2,79 % |  | 352 554 437 | -4,97 % |  |
+| + | Prévision indicative 2025 | 359 803 667 | -0,51 % |  | 357 478 617 | \+1,40 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 21 782 374 |  |  | 21 782 374 |  |  |
+| + | PLF 2023 | 21 782 374 |  |  | 21 782 374 |  |  |
+| + | Prévision indicative 2024 | 21 782 374 |  |  | 21 782 374 |  |  |
+| + | Prévision indicative 2025 | 21 782 374 |  |  | 21 782 374 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 328 976 989 |  |  | 328 976 989 |  |  |
+| + | PLF 2023 | 350 267 025 | \+6,47 % |  | 349 226 905 | \+6,16 % |  |
+| + | Prévision indicative 2024 | 339 882 585 | -2,96 % |  | 330 772 063 | -5,28 % |  |
+| + | Prévision indicative 2025 | 338 021 293 | -0,55 % |  | 335 696 243 | \+1,49 % |  |
+| 334 – Livre et industries culturelles | LFI 2022 | 347 413 280 |  |  | 324 388 626 |  |  |
+| + | PLF 2023 | 330 337 709 | -4,92 % |  | 333 851 042 | \+2,92 % |  |
+| + | Prévision indicative 2024 | 345 737 709 | \+4,66 % |  | 356 298 975 | \+6,72 % |  |
+| + | Prévision indicative 2025 | 339 877 709 | -1,69 % |  | 357 479 508 | \+0,33 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 263 682 995 |  |  | 263 682 995 |  |  |
+| + | PLF 2023 | 271 983 984 | \+3,15 % |  | 271 983 984 | \+3,15 % |  |
+| + | Prévision indicative 2024 | 279 483 984 | \+2,76 % |  | 279 483 984 | \+2,76 % |  |
+| + | Prévision indicative 2025 | 279 483 984 |  |  | 279 483 984 |  |  |
+| Titre 5 – Dépenses d’investissement | PLF 2023 | 30 829 035 |  |  | 36 652 368 |  |  |
+| + | Prévision indicative 2024 | 31 829 035 | \+3,24 % |  | 42 800 301 | \+16,77 % |  |
+| + | Prévision indicative 2025 | 31 829 035 |  |  | 47 480 834 | \+10,94 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 20 064 690 |  |  | 20 064 690 |  |  |
+| + | PLF 2023 | 27 524 690 | \+37,18 % |  | 25 214 690 | \+25,67 % |  |
+| + | Prévision indicative 2024 | 34 424 690 | \+25,07 % |  | 34 014 690 | \+34,90 % |  |
+| + | Prévision indicative 2025 | 28 564 690 | -17,02 % |  | 30 514 690 | -10,29 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 63 665 595 | -100,00 % |  | 40 640 941 | -100,00 % |  |
+| Totaux | LFI 2022 | 698 172 643 |  |  | 675 147 989 |  |  |
+| + | PLF 2023 | 702 387 108 | \+0,60 % |  | 704 860 321 | \+4,40 % |  |
+| + | Prévision indicative 2024 | 707 402 668 | \+0,71 % |  | 708 853 412 | \+0,57 % |  |
+| + | Prévision indicative 2025 | 699 681 376 | -1,09 % |  | 714 958 125 | \+0,86 % |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -1790,27 +1790,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p064-t226 pages=64 -->
+<!-- tableau id=p064-t226 pages=64 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 263 682 995 |  | 263 682 995 |  |
-| + | 271 983 984 |  | 271 983 984 |  |
-| + | 279 483 984 |  | 279 483 984 |  |
-| + | 279 483 984 |  | 279 483 984 |  |
-| 5 - Dépenses d’investissement | 30 829 035 |  | 36 652 368 |  |
-| + | 31 829 035 |  | 42 800 301 |  |
-| + | 31 829 035 |  | 47 480 834 |  |
-| 6 - Dépenses d’intervention | 20 064 690 |  | 20 064 690 |  |
-| + | 27 524 690 |  | 25 214 690 |  |
-| + | 34 424 690 |  | 34 014 690 |  |
-| + | 28 564 690 |  | 30 514 690 |  |
-| 7 - Dépenses d’opérations financières | 63 665 595 |  | 40 640 941 |  |
-| Totaux | 347 413 280 |  | 324 388 626 |  |
-| + | 330 337 709 |  | 333 851 042 |  |
-| + | 345 737 709 |  | 356 298 975 |  |
-| + | 339 877 709 |  | 357 479 508 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 263 682 995 |  | 263 682 995 |  |
+| + | PLF 2023 | 271 983 984 |  | 271 983 984 |  |
+| + | Prévision indicative 2024 | 279 483 984 |  | 279 483 984 |  |
+| + | Prévision indicative 2025 | 279 483 984 |  | 279 483 984 |  |
+| 5 - Dépenses d’investissement | PLF 2023 | 30 829 035 |  | 36 652 368 |  |
+| + | Prévision indicative 2024 | 31 829 035 |  | 42 800 301 |  |
+| + | Prévision indicative 2025 | 31 829 035 |  | 47 480 834 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 20 064 690 |  | 20 064 690 |  |
+| + | PLF 2023 | 27 524 690 |  | 25 214 690 |  |
+| + | Prévision indicative 2024 | 34 424 690 |  | 34 014 690 |  |
+| + | Prévision indicative 2025 | 28 564 690 |  | 30 514 690 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 63 665 595 |  | 40 640 941 |  |
+| Totaux | LFI 2022 | 347 413 280 |  | 324 388 626 |  |
+| + | PLF 2023 | 330 337 709 |  | 333 851 042 |  |
+| + | Prévision indicative 2024 | 345 737 709 |  | 356 298 975 |  |
+| + | Prévision indicative 2025 | 339 877 709 |  | 357 479 508 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
