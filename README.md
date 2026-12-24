@@ -1,0 +1,48 @@
+# Laissez-passer A38
+
+Des documents publics français (rapports, annexes budgétaires, études, tableurs) transcrits en Markdown, un
+fichier par document, avec leur provenance. Tout le monde peut les lire, les réutiliser et les corriger.
+
+## Ce qu'il y a ici
+
+```
+documents/<collection>/<doc-id>.md   les documents
+referentiels/                        les correspondances qui relient les documents entre eux
+docs/format.md                       le format d'un document
+outils/                              le lecteur du format et la vérification de la CI
+```
+
+Chaque document commence par un en-tête qui dit d'où il vient : son éditeur, l'adresse officielle de la source,
+son empreinte SHA-256 et sa date de récupération. Le texte suit, page par page (`<!-- p. 12 -->`), avec ses
+titres, ses paragraphes, ses notes et ses tableaux.
+
+## Le principe
+
+- **Le fichier dit ce que dit la source.** La mise en page est normalisée (tableaux réunis, colonnes vides
+  retirées) ; le texte imprimé ne change pas. Une erreur sûre de la source se note dans l'en-tête (`errata`),
+  pas dans le texte.
+- **Chaque modification se vérifie à la source,** en ouvrant le document d'origine à la page indiquée.
+- **Les tableaux sont faits pour être lus par des programmes.** Leur forme est stricte (`docs/format.md`,
+  section 5) : en-têtes sur plusieurs niveaux, rangées imbriquées, unités. Les séries se calculent à partir de
+  ces tableaux et sont publiées en versions (*releases*).
+
+## Lire un document dans un programme
+
+```python
+from outils import format
+
+meta, blocs = format.lire(open("documents/…/….md", encoding="utf-8").read())
+tableaux = [b["tableau"] for b in blocs if b["type"] == "tableau"]
+```
+
+Le lecteur ne dépend que de PyYAML (`pip install -r requirements.txt`).
+
+## Contribuer
+
+Voir [CONTRIBUTING.md](CONTRIBUTING.md). Pour signaler une erreur sans la corriger soi-même, ouvrez une
+*issue*.
+
+## Licence
+
+Les documents et les données sont sous [Licence Ouverte 2.0](LICENCE-DOCUMENTS.md), sauf quand l'en-tête d'un
+document indique une autre licence. Le code d'`outils/` est sous licence [MIT](LICENSE).

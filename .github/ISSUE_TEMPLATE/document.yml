@@ -1,0 +1,23 @@
+name: Proposer un document
+description: Un document public à faire entrer dans le corpus.
+title: "Document : "
+labels: ["sav", "demande-document"]
+body:
+  - type: input
+    id: titre
+    attributes:
+      label: Titre exact du document
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Adresse officielle
+      description: La page de l'éditeur où le document se télécharge, pas un miroir.
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Pourquoi ce document
+      description: Facultatif. S'il appartient à une série (une édition par an), dites-le.

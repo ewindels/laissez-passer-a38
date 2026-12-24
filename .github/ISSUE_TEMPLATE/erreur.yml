@@ -1,0 +1,25 @@
+name: Signaler une erreur
+description: Un passage mal transcrit, un chiffre faux, un tableau déformé.
+title: "Erreur : "
+labels: ["sav", "anomalie"]
+body:
+  - type: input
+    id: adresse
+    attributes:
+      label: Document
+      description: Le chemin du fichier (documents/…/….md) ou l'adresse de la page. Ajoutez l'identifiant du tableau si vous le connaissez (ex. p136-t655).
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page du PDF d'origine
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: Ce qui est faux
+      description: Ce que dit le fichier, et ce que dit le document d'origine à cette page.
+    validations:
+      required: true

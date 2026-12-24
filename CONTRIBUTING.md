@@ -1,0 +1,47 @@
+# Contribuer
+
+Une contribution est une *pull request* qui modifie un ou plusieurs fichiers de `documents/` ou de
+`referentiels/`. La CI vérifie la forme ; une personne vérifie le fond, en ouvrant la source.
+
+## Corriger un document
+
+1. Ouvrez le document d'origine (l'adresse est dans l'en-tête, sous `source`) à la page du passage
+   (`<!-- p. 12 -->` au-dessus de lui).
+2. Modifiez le fichier pour qu'il dise ce que dit la page.
+3. Dans la description de la *pull request*, donnez la page et ce qui change.
+
+Ce qui se corrige dans le texte :
+
+- une transcription fausse : un mot, un chiffre, une cellule mal lus ;
+- une structure fausse : un titre qui n'en est pas un, un tableau coupé en deux, une rangée au mauvais niveau,
+  un encadré pris pour un tableau ;
+- un passage manquant.
+
+Ce qui ne se corrige pas dans le texte :
+
+- **une erreur de la source** (coquille, total faux) : le texte reste tel qu'imprimé, l'erreur s'ajoute à
+  `errata` dans l'en-tête, avec la page et un motif (`docs/format.md`, section 3.2) ;
+- **une erreur douteuse** : ouvrez une *issue* ;
+- **le fond** : le corpus transcrit ce que disent les documents, il ne les juge pas.
+
+## Ajouter un document
+
+1. Ouvrez une *issue* « Proposer un document » si vous ne voulez pas le transcrire vous-même.
+2. Sinon, créez `documents/<collection>/<doc-id>.md` en suivant `docs/format.md`. Le `doc-id` dit l'éditeur,
+   l'année et le document (`cour-des-comptes-2024-pinel`) ; il ne changera plus.
+3. Le document doit être une information publique réutilisable. L'en-tête donne sa licence.
+
+## Les règles qui ne bougent pas
+
+- Le `doc-id`, la collection et l'`id` d'un tableau ne changent jamais. Un tableau ajouté reçoit un `id` neuf ;
+  un tableau retiré ne rend pas le sien (`docs/format.md`, section 7).
+- Une modification qui touche beaucoup de documents à la fois (un nettoyage) est un script, décrit dans la
+  *pull request* : on doit pouvoir le relire et le relancer.
+
+## Vérifier avant d'envoyer
+
+```bash
+pip install -r requirements.txt
+python -m outils.verifier documents/…/….md
+python -m unittest discover -s tests
+```
