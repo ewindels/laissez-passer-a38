@@ -324,33 +324,35 @@ Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p015-t169 pages=15 -->
-| Programme / Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| + collectivités régies par l’article 74 de la | 206 000 000 |  |  | 206 000 000 |  |  |
-| Constitution | 206 000 000 |  |  | 206 000 000 |  |  |
-| Titre 7 – Dépenses d’opérations financières | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
-| + | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
-| + communes, établissements et divers organismes | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| + | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
-| + | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
-| + | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| + | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| 835 – Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes | 7 050 256 234 7 050 256 234 7 050 256 234 |  |  | 7 050 256 234 7 050 256 234 7 050 256 234 |  |  |
-| Titre 7 – Dépenses d’opérations financières | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
-| + | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
-| + | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
-| Totaux | 135 901 446 995 |  |  | 135 901 446 995 |  |  |
-| + | 147 482 318 220 | \+8,52 % |  | 147 482 318 220 | \+8,52 % |  |
-| + | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
-| + | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
+<!-- tableau id=p015-t169 pages=15 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2026 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | PLF 2027 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + collectivités régies par l’article 74 de la | Prévision indicative 2028 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + Constitution | Prévision indicative 2029 | 206 000 000 |  |  | 206 000 000 |  |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2026 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | PLF 2027 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | Prévision indicative 2028 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | Prévision indicative 2029 | 206 000 000 |  |  | 206 000 000 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2026 | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
+| + | PLF 2027 | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
+| + communes, établissements et divers organismes | Prévision indicative 2028 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| + | Prévision indicative 2029 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
+| + | PLF 2027 | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
+| + | Prévision indicative 2028 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| + | Prévision indicative 2029 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| 835 – Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes | PLF 2027 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2028 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2029 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| Titre 7 – Dépenses d’opérations financières | PLF 2027 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2028 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2029 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| Totaux | LFI 2026 | 135 901 446 995 |  |  | 135 901 446 995 |  |  |
+| + | PLF 2027 | 147 482 318 220 | \+8,52 % |  | 147 482 318 220 | \+8,52 % |  |
+| + | Prévision indicative 2028 | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
+| + | Prévision indicative 2029 | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->

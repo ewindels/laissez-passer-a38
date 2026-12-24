@@ -214,65 +214,68 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p013-t169 pages=13-14 -->
-| Programme / Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | 217 292 748 |  |  | 200 671 667 |  |  |
-| + | 57 141 756 | -73,70 % |  | 237 026 648 | \+18,12 % |  |
-| + | 40 660 279 | -28,84 % |  | 206 438 628 | -12,90 % |  |
-| + | 27 784 388 | -31,67 % |  | 154 715 623 | -25,05 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 6 000 000 |  |  | 8 831 521 |  |  |
-| + | 8 000 000 | \+33,33 % |  | 8 000 000 | -9,42 % |  |
-| + | 8 000 000 |  |  | 8 000 000 |  |  |
-| + | 8 000 000 |  |  | 8 000 000 |  |  |
-| › Titre 5 – Dépenses d’investissement | 211 292 748 |  |  | 191 840 146 |  |  |
-| + | 49 141 756 | -76,74 % |  | 229 026 648 | \+19,38 % |  |
-| + | 32 660 279 | -33,54 % |  | 198 438 628 | -13,36 % |  |
-| + | 19 784 388 | -39,42 % |  | 146 715 623 | -26,06 % |  |
-| 349 – Accès, qualité et transformation des services publics | 42 552 313 |  |  | 38 552 313 |  |  |
-| + | 44 856 031 | \+5,41 % |  | 52 519 031 | \+36,23 % |  |
-| + | 44 012 276 | -1,88 % |  | 44 012 276 | -16,20 % |  |
-| + | 43 258 276 | -1,71 % |  | 43 258 276 | -1,71 % |  |
-| Titre 2 – Dépenses de personnel | 1 500 000 22 886 031 23 042 276 23 288 276 | \+1 425,74 % +0,68 % +1,07 % |  | 1 500 000 22 886 031 23 042 276 23 288 276 | \+1 425,74 % +0,68 % +1,07 % |  |
-| Titre 3 – Dépenses de fonctionnement | 34 862 313 |  |  | 27 862 313 |  |  |
-| + | 18 490 000 | -46,96 % |  | 25 653 000 | -7,93 % |  |
-| + | 17 970 000 | -2,81 % |  | 17 970 000 | -29,95 % |  |
-| + | 16 970 000 | -5,56 % |  | 16 970 000 | -5,56 % |  |
-| Titre 5 – Dépenses d’investissement | 5 500 000 |  |  | 8 500 000 |  |  |
-| + | 3 000 000 | -45,45 % |  | 3 500 000 | -58,82 % |  |
-| + | 2 500 000 | -16,67 % |  | 2 500 000 | -28,57 % |  |
-| + | 2 500 000 |  |  | 2 500 000 |  |  |
-| Titre 6 – Dépenses d’intervention | 690 000 |  |  | 690 000 |  |  |
-| + | 480 000 | -30,43 % |  | 480 000 | -30,43 % |  |
-| + | 500 000 | \+4,17 % |  | 500 000 | \+4,17 % |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| 148 – Fonction publique | 224 511 084 |  | 6 000 000 | 226 212 084 |  | 6 000 000 |
-| + | 225 146 712 | \+0,28 % | 6 326 736 | 226 847 712 | \+0,28 % | 6 326 736 |
-| + | 215 446 712 | -4,31 % | 6 000 000 | 217 147 712 | -4,28 % | 6 000 000 |
-| + | 213 181 710 | -1,05 % | 6 000 000 | 214 882 710 | -1,04 % | 6 000 000 |
-| › Titre 2 – Dépenses de personnel | 290 000 |  |  | 290 000 |  |  |
-| + | 290 000 |  |  | 290 000 |  |  |
-| + | 290 000 |  |  | 290 000 |  |  |
-| + | 290 000 |  |  | 290 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 162 692 528 |  | 6 000 000 | 162 882 200 |  | 6 000 000 |
-| + | 173 928 156 | \+6,91 % | 6 326 736 | 174 117 828 | \+6,90 % | 6 326 736 |
-| + | 163 228 156 | -6,15 % | 6 000 000 | 163 417 828 | -6,15 % | 6 000 000 |
-| + | 159 963 154 | -2,00 % | 6 000 000 | 160 152 826 | -2,00 % | 6 000 000 |
-| › Titre 5 – Dépenses d’investissement | 10 222 950 |  |  | 11 734 323 |  |  |
-| + | 4 222 950 | -58,69 % |  | 5 734 323 | -51,13 % |  |
-| + | 4 222 950 |  |  | 5 734 323 |  |  |
-| + | 4 222 950 |  |  | 5 734 323 |  |  |
-| › Titre 6 – Dépenses d’intervention | 51 305 606 |  |  | 51 305 561 |  |  |
-| + | 46 705 606 | -8,97 % |  | 46 705 561 | -8,97 % |  |
-| + | 47 705 606 | \+2,14 % |  | 47 705 561 | \+2,14 % |  |
-| + | 48 705 606 | \+2,10 % |  | 48 705 561 | \+2,10 % |  |
-| 368 – Conduite et pilotage de la transformation et de la fonction publiques | 52 857 183 |  |  | 52 857 183 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 2 – Dépenses de personnel | 52 857 183 | -100,00 % |  | 52 857 183 | -100,00 % |  |
-| Totaux | 537 213 328 |  | 6 000 000 | 518 293 247 |  | 6 000 000 |
-| + | 327 144 499 | -39,10 % | 6 326 736 | 516 393 391 | -0,37 % | 6 326 736 |
-| + | 300 119 267 | -8,26 % | 6 000 000 | 467 598 616 | -9,45 % | 6 000 000 |
-| + | 284 224 374 | -5,30 % | 6 000 000 | 412 856 609 | -11,71 % | 6 000 000 |
+<!-- tableau id=p013-t169 pages=13-14 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | LFI 2026 | 217 292 748 |  |  | 200 671 667 |  |  |
+| + | PLF 2027 | 57 141 756 | -73,70 % |  | 237 026 648 | \+18,12 % |  |
+| + | Prévision indicative 2028 | 40 660 279 | -28,84 % |  | 206 438 628 | -12,90 % |  |
+| + | Prévision indicative 2029 | 27 784 388 | -31,67 % |  | 154 715 623 | -25,05 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 6 000 000 |  |  | 8 831 521 |  |  |
+| + | PLF 2027 | 8 000 000 | \+33,33 % |  | 8 000 000 | -9,42 % |  |
+| + | Prévision indicative 2028 | 8 000 000 |  |  | 8 000 000 |  |  |
+| + | Prévision indicative 2029 | 8 000 000 |  |  | 8 000 000 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2026 | 211 292 748 |  |  | 191 840 146 |  |  |
+| + | PLF 2027 | 49 141 756 | -76,74 % |  | 229 026 648 | \+19,38 % |  |
+| + | Prévision indicative 2028 | 32 660 279 | -33,54 % |  | 198 438 628 | -13,36 % |  |
+| + | Prévision indicative 2029 | 19 784 388 | -39,42 % |  | 146 715 623 | -26,06 % |  |
+| 349 – Accès, qualité et transformation des services publics | LFI 2026 | 42 552 313 |  |  | 38 552 313 |  |  |
+| + | PLF 2027 | 44 856 031 | \+5,41 % |  | 52 519 031 | \+36,23 % |  |
+| + | Prévision indicative 2028 | 44 012 276 | -1,88 % |  | 44 012 276 | -16,20 % |  |
+| + | Prévision indicative 2029 | 43 258 276 | -1,71 % |  | 43 258 276 | -1,71 % |  |
+| Titre 2 – Dépenses de personnel | LFI 2026 | 1 500 000 |  |  | 1 500 000 |  |  |
+| + | PLF 2027 | 22 886 031 | \+1 425,74 % |  | 22 886 031 | \+1 425,74 % |  |
+| + | Prévision indicative 2028 | 23 042 276 | \+0,68 % |  | 23 042 276 | \+0,68 % |  |
+| + | Prévision indicative 2029 | 23 288 276 | \+1,07 % |  | 23 288 276 | \+1,07 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2026 | 34 862 313 |  |  | 27 862 313 |  |  |
+| + | PLF 2027 | 18 490 000 | -46,96 % |  | 25 653 000 | -7,93 % |  |
+| + | Prévision indicative 2028 | 17 970 000 | -2,81 % |  | 17 970 000 | -29,95 % |  |
+| + | Prévision indicative 2029 | 16 970 000 | -5,56 % |  | 16 970 000 | -5,56 % |  |
+| Titre 5 – Dépenses d’investissement | LFI 2026 | 5 500 000 |  |  | 8 500 000 |  |  |
+| + | PLF 2027 | 3 000 000 | -45,45 % |  | 3 500 000 | -58,82 % |  |
+| + | Prévision indicative 2028 | 2 500 000 | -16,67 % |  | 2 500 000 | -28,57 % |  |
+| + | Prévision indicative 2029 | 2 500 000 |  |  | 2 500 000 |  |  |
+| Titre 6 – Dépenses d’intervention | LFI 2026 | 690 000 |  |  | 690 000 |  |  |
+| + | PLF 2027 | 480 000 | -30,43 % |  | 480 000 | -30,43 % |  |
+| + | Prévision indicative 2028 | 500 000 | \+4,17 % |  | 500 000 | \+4,17 % |  |
+| + | Prévision indicative 2029 | 500 000 |  |  | 500 000 |  |  |
+| 148 – Fonction publique | LFI 2026 | 224 511 084 |  | 6 000 000 | 226 212 084 |  | 6 000 000 |
+| + | PLF 2027 | 225 146 712 | \+0,28 % | 6 326 736 | 226 847 712 | \+0,28 % | 6 326 736 |
+| + | Prévision indicative 2028 | 215 446 712 | -4,31 % | 6 000 000 | 217 147 712 | -4,28 % | 6 000 000 |
+| + | Prévision indicative 2029 | 213 181 710 | -1,05 % | 6 000 000 | 214 882 710 | -1,04 % | 6 000 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2026 | 290 000 |  |  | 290 000 |  |  |
+| + | PLF 2027 | 290 000 |  |  | 290 000 |  |  |
+| + | Prévision indicative 2028 | 290 000 |  |  | 290 000 |  |  |
+| + | Prévision indicative 2029 | 290 000 |  |  | 290 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 162 692 528 |  | 6 000 000 | 162 882 200 |  | 6 000 000 |
+| + | PLF 2027 | 173 928 156 | \+6,91 % | 6 326 736 | 174 117 828 | \+6,90 % | 6 326 736 |
+| + | Prévision indicative 2028 | 163 228 156 | -6,15 % | 6 000 000 | 163 417 828 | -6,15 % | 6 000 000 |
+| + | Prévision indicative 2029 | 159 963 154 | -2,00 % | 6 000 000 | 160 152 826 | -2,00 % | 6 000 000 |
+| › Titre 5 – Dépenses d’investissement | LFI 2026 | 10 222 950 |  |  | 11 734 323 |  |  |
+| + | PLF 2027 | 4 222 950 | -58,69 % |  | 5 734 323 | -51,13 % |  |
+| + | Prévision indicative 2028 | 4 222 950 |  |  | 5 734 323 |  |  |
+| + | Prévision indicative 2029 | 4 222 950 |  |  | 5 734 323 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 51 305 606 |  |  | 51 305 561 |  |  |
+| + | PLF 2027 | 46 705 606 | -8,97 % |  | 46 705 561 | -8,97 % |  |
+| + | Prévision indicative 2028 | 47 705 606 | \+2,14 % |  | 47 705 561 | \+2,14 % |  |
+| + | Prévision indicative 2029 | 48 705 606 | \+2,10 % |  | 48 705 561 | \+2,10 % |  |
+| 368 – Conduite et pilotage de la transformation et de la fonction publiques | LFI 2026 | 52 857 183 |  |  | 52 857 183 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2026 | 52 857 183 | -100,00 % |  | 52 857 183 | -100,00 % |  |
+| Totaux | LFI 2026 | 537 213 328 |  | 6 000 000 | 518 293 247 |  | 6 000 000 |
+| + | PLF 2027 | 327 144 499 | -39,10 % | 6 326 736 | 516 393 391 | -0,37 % | 6 326 736 |
+| + | Prévision indicative 2028 | 300 119 267 | -8,26 % | 6 000 000 | 467 598 616 | -9,45 % | 6 000 000 |
+| + | Prévision indicative 2029 | 284 224 374 | -5,30 % | 6 000 000 | 412 856 609 | -11,71 % | 6 000 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

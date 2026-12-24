@@ -431,10 +431,6 @@ Dans leur conception, les actions du PIA et de France 2030 visent à financer de
 | + | Prévision indicative 2028 |  |  |  | 242 414 542 | -43,23 % |  |
 | Titre 6 – Dépenses d’intervention | LFI 2025 |  |  |  | 3 147 466 376 |  |  |
 | + | PLF 2026 |  |  |  | 3 318 311 564 | \+5,43 % |  |
-| + LFI 2025 |  |  |  |  |  |  |  |
-| + PLF 2026 |  |  |  |  |  |  |  |
-| + Prévision indicative 2027 |  |  |  |  |  |  |  |
-| + Prévision indicative 2028 |  |  |  |  |  |  |  |
 | + | Prévision indicative 2027 |  |  |  | 4 052 897 364 | \+22,14 % |  |
 | + | Prévision indicative 2028 |  |  |  | 3 364 301 779 | -16,99 % |  |
 | 425 – Financement structurel des écosystèmes d'innovation | LFI 2025 |  |  |  | 778 634 101 |  |  |

@@ -238,46 +238,45 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p012-t169 pages=12 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | 1 830 156 624 |  | 21 874 000 | 1 839 316 624 |  | 21 874 000 |
-| + | 1 816 528 043 | -0,74 % | 13 983 000 | 1 820 618 043 | -1,02 % | 13 983 000 |
-| › Nation | 1 690 666 652 | -6,93 % |  | 1 690 666 652 | -7,14 % |  |
-| + | 1 505 762 447 | -10,94 % |  | 1 505 762 447 | -10,94 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 131 245 794 |  | 21 649 000 | 131 245 794 |  | 21 649 000 |
-| + | 139 871 428 | \+6,57 % | 13 760 000 | 139 871 428 | \+6,57 % | 13 760 000 |
-| + | 123 061 470 | -12,02 % |  | 123 061 470 | -12,02 % |  |
-| + | 121 784 446 | -1,04 % |  | 121 784 446 | -1,04 % |  |
-| › Titre 5 – Dépenses d’investissement | 220 000 8 030 000 180 000 180 000 | \+3 550,00 % -97,76 % |  | 9 380 000 12 120 000 180 000 180 000 | \+29,21 % -98,51 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 698 690 830 |  | 225 000 | 1 698 690 830 |  | 225 000 |
-| + | 1 668 626 615 | -1,77 % | 223 000 | 1 668 626 615 | -1,77 % | 223 000 |
-| + | 1 567 425 182 | -6,06 % |  | 1 567 425 182 | -6,06 % |  |
-| + | 1 383 798 001 | -11,72 % |  | 1 383 798 001 | -11,72 % |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | 88 140 835 |  |  | 88 140 835 |  |  |
-| + | 85 354 059 | -3,16 % |  | 85 354 059 | -3,16 % |  |
-| + barbarie pendant la seconde guerre mondiale | 81 340 446 | -4,70 % |  | 81 340 446 | -4,70 % |  |
-| + | 80 587 032 | -0,93 % |  | 80 587 032 | -0,93 % |  |
-| › Titre 2 – Dépenses de personnel | 1 467 031 |  |  | 1 467 031 |  |  |
-| + | 1 589 256 | \+8,33 % |  | 1 589 256 | \+8,33 % |  |
-| + | 1 616 731 | \+1,73 % |  | 1 616 731 | \+1,73 % |  |
-| + | 1 643 779 | \+1,67 % |  | 1 643 779 | \+1,67 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 474 078 |  |  | 474 078 |  |  |
-| + | 464 884 | -1,94 % |  | 464 884 | -1,94 % |  |
-| + | 460 326 | -0,98 % |  | 460 326 | -0,98 % |  |
-| + | 455 860 | -0,97 % |  | 455 860 | -0,97 % |  |
-| › Titre 6 – Dépenses d’intervention | 86 199 726 |  |  | 86 199 726 |  |  |
-| + | 83 299 919 | -3,36 % |  | 83 299 919 | -3,36 % |  |
-| + | 79 263 389 | -4,85 % |  | 79 263 389 | -4,85 % |  |
-| + | 78 487 393 | -0,98 % |  | 78 487 393 | -0,98 % |  |
-| Totaux | 1 918 297 459 |  | 21 874 000 | 1 927 457 459 |  | 21 874 000 |
-| + | 1 901 882 102 | -0,86 % | 13 983 000 | 1 905 972 102 | -1,11 % | 13 983 000 |
-| + | 1 772 007 098 | -6,83 % |  | 1 772 007 098 | -7,03 % |  |
-| + | 1 586 349 479 | -10,48 % |  | 1 586 349 479 | -10,48 % |  |
+<!-- tableau id=p012-t169 pages=12 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2024 | 1 830 156 624 |  | 21 874 000 | 1 839 316 624 |  | 21 874 000 |
+| + | PLF 2025 | 1 816 528 043 | -0,74 % | 13 983 000 | 1 820 618 043 | -1,02 % | 13 983 000 |
+| + Nation | Prévision indicative 2026 | 1 690 666 652 | -6,93 % |  | 1 690 666 652 | -7,14 % |  |
+| + | Prévision indicative 2027 | 1 505 762 447 | -10,94 % |  | 1 505 762 447 | -10,94 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 131 245 794 |  | 21 649 000 | 131 245 794 |  | 21 649 000 |
+| + | PLF 2025 | 139 871 428 | \+6,57 % | 13 760 000 | 139 871 428 | \+6,57 % | 13 760 000 |
+| + | Prévision indicative 2026 | 123 061 470 | -12,02 % |  | 123 061 470 | -12,02 % |  |
+| + | Prévision indicative 2027 | 121 784 446 | -1,04 % |  | 121 784 446 | -1,04 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 220 000 |  |  | 9 380 000 |  |  |
+| + | PLF 2025 | 8 030 000 | \+3 550,00 % |  | 12 120 000 | \+29,21 % |  |
+| + | Prévision indicative 2026 | 180 000 | -97,76 % |  | 180 000 | -98,51 % |  |
+| + | Prévision indicative 2027 | 180 000 |  |  | 180 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 1 698 690 830 |  | 225 000 | 1 698 690 830 |  | 225 000 |
+| + | PLF 2025 | 1 668 626 615 | -1,77 % | 223 000 | 1 668 626 615 | -1,77 % | 223 000 |
+| + | Prévision indicative 2026 | 1 567 425 182 | -6,06 % |  | 1 567 425 182 | -6,06 % |  |
+| + | Prévision indicative 2027 | 1 383 798 001 | -11,72 % |  | 1 383 798 001 | -11,72 % |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | LFI 2024 | 88 140 835 |  |  | 88 140 835 |  |  |
+| + | PLF 2025 | 85 354 059 | -3,16 % |  | 85 354 059 | -3,16 % |  |
+| + barbarie pendant la seconde guerre mondiale | Prévision indicative 2026 | 81 340 446 | -4,70 % |  | 81 340 446 | -4,70 % |  |
+| + | Prévision indicative 2027 | 80 587 032 | -0,93 % |  | 80 587 032 | -0,93 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 1 467 031 |  |  | 1 467 031 |  |  |
+| + | PLF 2025 | 1 589 256 | \+8,33 % |  | 1 589 256 | \+8,33 % |  |
+| + | Prévision indicative 2026 | 1 616 731 | \+1,73 % |  | 1 616 731 | \+1,73 % |  |
+| + | Prévision indicative 2027 | 1 643 779 | \+1,67 % |  | 1 643 779 | \+1,67 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 474 078 |  |  | 474 078 |  |  |
+| + | PLF 2025 | 464 884 | -1,94 % |  | 464 884 | -1,94 % |  |
+| + | Prévision indicative 2026 | 460 326 | -0,98 % |  | 460 326 | -0,98 % |  |
+| + | Prévision indicative 2027 | 455 860 | -0,97 % |  | 455 860 | -0,97 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 86 199 726 |  |  | 86 199 726 |  |  |
+| + | PLF 2025 | 83 299 919 | -3,36 % |  | 83 299 919 | -3,36 % |  |
+| + | Prévision indicative 2026 | 79 263 389 | -4,85 % |  | 79 263 389 | -4,85 % |  |
+| + | Prévision indicative 2027 | 78 487 393 | -0,98 % |  | 78 487 393 | -0,98 % |  |
+| Totaux | LFI 2024 | 1 918 297 459 |  | 21 874 000 | 1 927 457 459 |  | 21 874 000 |
+| + | PLF 2025 | 1 901 882 102 | -0,86 % | 13 983 000 | 1 905 972 102 | -1,11 % | 13 983 000 |
+| + | Prévision indicative 2026 | 1 772 007 098 | -6,83 % |  | 1 772 007 098 | -7,03 % |  |
+| + | Prévision indicative 2027 | 1 586 349 479 | -10,48 % |  | 1 586 349 479 | -10,48 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
