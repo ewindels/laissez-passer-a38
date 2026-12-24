@@ -7,8 +7,6 @@ millesime: 2026
 type: note-analyse
 date_publication: null
 langue: fr
-relations:
-- partie-de: depp-2026-reduction-taille-classe
 source:
   sha256: 18d5465c0271166f2cb90f02b5f6136a73a652c8a65c564829c18ea580d704d6
   octets: 652611
