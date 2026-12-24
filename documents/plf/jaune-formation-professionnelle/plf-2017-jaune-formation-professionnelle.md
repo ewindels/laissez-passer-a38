@@ -454,46 +454,48 @@ L’effort financier de l’État doit aussi être mesuré au regard des dépens
 <!-- p. 18 -->
 <!-- entete-page: 18 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2017 -->
 
-<!-- tableau id=p018-t113 pages=18 -->
-| en M€ Variation 2016/2017 AE CP AE CP AE CP CP Programme 102 Financement de la formation professionnelle et de l'apprentissage - Crédits budgétaires de la mission Travail et Emploi Éxécution 2015 LFI 2016 PLF 2017 |  |  |  |  |  |  |  |  |  |
+<!-- tableau id=p018-t113 pages=18 unite="en M€" titre="Financement de la formation professionnelle et de l'apprentissage - Crédits budgétaires de la mission Travail et Emploi" -->
+|  |  |  | Éxécution 2015 › AE | Éxécution 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | PLF 2017 › AE | PLF 2017 › CP | Variation 2016/2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Programme 102 |  |  |  |  |  |  |  |  |  |
 | Action 1 | Sous action 1 | Rémunération des demandeurs d'emploi en formation (R2F + AFDEF) | 96,56 | 96,56 | 0,00 | 0,00 | 41,00 | 41,00 | 41,00 |
-| Action 2 | Sous action 2 | Accompagnement des jeunes Écoles de la deuxième chance (E2C) Établissement public d'insertion de la défense (EPIDE) Marché pour la mise en situation d'emploi des publics fragiles ou spécifiques | 305,45 | 279,68 | 327,40 | 300,80 | 462,50 | 384,06 | 83,26 |
-| + |  |  | 18,61 | 18,53 | 24,00 | 24,00 | 24,00 | 24,00 | 0,00 |
-| + |  |  | 45,00 | 45,00 | 50,81 | 50,81 | 57,69 | 57,69 | 6,88 |
-| + |  |  | 0,00 | 15,64 | 0,16 | 1,56 | 0,00 | 0,00 | -1,56 |
-| TOTAL P102 |  |  | 465,62 | 455,41 | 402,37 | 377,17 | 585,19 | 506,75 | 129,59 |
+| Action 2 | Sous action 2 | Accompagnement des jeunes | 305,45 | 279,68 | 327,40 | 300,80 | 462,50 | 384,06 | 83,26 |
+|  |  | Écoles de la deuxième chance (E2C) | 18,61 | 18,53 | 24,00 | 24,00 | 24,00 | 24,00 | 0,00 |
+|  |  | Établissement public d'insertion de la défense (EPIDE) | 45,00 | 45,00 | 50,81 | 50,81 | 57,69 | 57,69 | 6,88 |
+|  |  | Marché pour la mise en situation d'emploi des publics fragiles ou spécifiques | 0,00 | 15,64 | 0,16 | 1,56 | 0,00 | 0,00 | -1,56 |
+|  |  | TOTAL P102 | 465,62 | 455,41 | 402,37 | 377,17 | 585,19 | 506,75 | 129,59 |
 | Programme 103 |  |  |  |  |  |  |  |  |  |
-| Action 1 | Sous action 1 | Politique contractuelle GPEC/EDEC Appui au SPE - Accompagnement des mutations économiques | 38,06 | 65,56 | 34,00 | 47,50 | 32,40 | 35,78 | -11,72 |
-| + |  |  | 6,65 | 7,74 | 9,00 | 9,00 | 7,92 | 7,92 | -1,08 |
-| + | Sous action 2 | Aide à l'embauche des seniors en contrats de professionnalisation | 1,23 | 1,23 | 1,00 | 1,00 | 3,00 | 3,00 | 2,00 |
-| + | Sous action 3 | FNE-Formation Contrat et cellules d'appui à la sécurisation professionnelle (CSP + CASP) | 14,91 | 18,55 | 25,00 | 22,50 | 24,00 | 24,00 | 1,50 |
-|  |  |  | 126,28 | 126,33 | 90,30 | 92,80 | 69,00 | 69,00 | -23,80 |
+| Action 1 | Sous action 1 | Politique contractuelle GPEC/EDEC | 38,06 | 65,56 | 34,00 | 47,50 | 32,40 | 35,78 | -11,72 |
+|  |  | Appui au SPE - Accompagnement des mutations économiques | 6,65 | 7,74 | 9,00 | 9,00 | 7,92 | 7,92 | -1,08 |
+|  | Sous action 2 | Aide à l'embauche des seniors en contrats de professionnalisation | 1,23 | 1,23 | 1,00 | 1,00 | 3,00 | 3,00 | 2,00 |
+|  | Sous action 3 | FNE-Formation | 14,91 | 18,55 | 25,00 | 22,50 | 24,00 | 24,00 | 1,50 |
+|  |  | Contrat et cellules d'appui à la sécurisation professionnelle (CSP + CASP) | 126,28 | 126,33 | 90,30 | 92,80 | 69,00 | 69,00 | -23,80 |
 | Action 2 | Sous action 1 | Financement des dispositifs de VAE | 0,85 | 1,46 | 2,91 | 2,91 | 1,92 | 1,92 | -0,99 |
-| + | Sous action 2 | Plan 500 000 formations AFPA - Investissement (CPER) AFPA - Programme d'activité de service public Exonérations liées aux contrats d'apprentissage Exonérations liées aux contrats de professionnalisation Exonérations en faveur des contrats PACTE Aide TPE - Jeunes apprentis Mesure en faveur des jeunes apprentis Aide au recrutement d'un apprenti supplémentaire Rémunération des stagiaires de la formation professionnelle Subventions à divers organismes (CARIF, OREF, ARACT) Centre INFFO Programme "Compétences clés" Actions en faveur des personnes illétrées et des personnes sous main de justice Échanges franco-allemands Agence nationale de lutte contre l'illetrisme (ANLCI) Agence « Erasmus + France / Éducation Formation » (2E2F) Compte personnel de formation (CPF) Compte personnel d'activité (CPA) | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 196,48 | 196,48 |
-| + |  |  | 0,19 | 19,34 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + |  |  | 95,60 | 89,21 | 95,60 | 95,60 | 110,00 | 110,00 | 14,40 |
-|  |  |  | 1235,22 | 1291,36 | 1248,65 | 1248,65 | 1254,48 | 1254,48 | 5,83 |
-|  |  |  | 16,37 | 16,37 | 16,32 | 16,32 | 15,00 | 15,00 | -1,32 |
-|  |  |  | 0,00 | 0,01 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-|  |  |  | 1,75 | 1,75 | 308,00 | 221,84 | 204,34 | 164,84 | -57,00 |
-|  |  |  | 0,00 | 0,00 | 0,00 | 0,00 | 80,00 | 80,00 | 80,00 |
-|  |  |  | 36,35 | 36,35 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-|  |  |  | 13,36 | 13,36 | 23,63 | 23,63 | 16,18 | 16,18 | -7,45 |
-|  |  |  | 14,47 | 13,76 | 22,82 | 22,82 | 21,02 | 21,02 | -1,80 |
-|  |  |  | 5,66 | 6,99 | 5,64 | 5,64 | 4,61 | 4,61 | -1,03 |
-|  |  |  | 0,00 | 11,95 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-|  |  |  | 0,00 | 2,00 | 0,00 | 0,00 | 0,13 | 0,13 | 0,13 |
-|  |  |  | 0,53 | 0,62 | 0,85 | 0,85 | 0,70 | 0,70 | -0,15 |
-|  |  |  | 0,00 | 0,65 | 0,00 | 0,00 | 0,23 | 0,23 | 0,23 |
-|  |  |  | 0,52 | 0,43 | 0,36 | 0,36 | 0,33 | 0,33 | -0,03 |
-|  |  |  | 10,78 | 5,05 | 3,00 | 3,00 | 3,00 | 3,00 | 0,00 |
-|  |  |  | 0,00 | 0,00 | 0,00 | 0,00 | 5,00 | 5,00 | 5,00 |
-| TOTAL P 103 |  |  | 1618,76 | 1730,05 | 1887,07 | 1814,41 | 1848,24 | 2013,61 | 194,19 |
-|  | CAS FNDMA | TOTAL (P. 102 + P. 103) | 2084,39 | 2185,45 | 2289,44 | 2191,58 | 2433,44 | 2520,36 | 323,78 |
-| Programme | 787 | Part fixe de la ressource régionale pour l'apprentissage | 1387,82 | 1387,82 | 1395,78 | 1395,78 | 1393,40 | 1393,40 | -2,37 |
-| Programme | 790 | Part dynamique de la ressource régionale pour l'apprentissage | 95,18 | 95,18 | 95,08 | 95,08 | 179,56 | 179,56 | 84,48 |
-| + |  | TOTAL (P. 102 + P. 103 + CAS FNDMA) | 3567,39 | 3668,45 | 3780,29 | 3682,43 | 4006,40 | 4093,32 | 321,41 |
+|  | Sous action 2 | Plan 500 000 formations | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 196,48 | 196,48 |
+|  |  | AFPA - Investissement (CPER) | 0,19 | 19,34 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  |  | AFPA - Programme d'activité de service public | 95,60 | 89,21 | 95,60 | 95,60 | 110,00 | 110,00 | 14,40 |
+|  |  | Exonérations liées aux contrats d'apprentissage | 1235,22 | 1291,36 | 1248,65 | 1248,65 | 1254,48 | 1254,48 | 5,83 |
+|  |  | Exonérations liées aux contrats de professionnalisation | 16,37 | 16,37 | 16,32 | 16,32 | 15,00 | 15,00 | -1,32 |
+|  |  | Exonérations en faveur des contrats PACTE | 0,00 | 0,01 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  |  | Aide TPE - Jeunes apprentis | 1,75 | 1,75 | 308,00 | 221,84 | 204,34 | 164,84 | -57,00 |
+|  |  | Mesure en faveur des jeunes apprentis | 0,00 | 0,00 | 0,00 | 0,00 | 80,00 | 80,00 | 80,00 |
+|  |  | Aide au recrutement d'un apprenti supplémentaire | 36,35 | 36,35 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  |  | Rémunération des stagiaires de la formation professionnelle | 13,36 | 13,36 | 23,63 | 23,63 | 16,18 | 16,18 | -7,45 |
+|  |  | Subventions à divers organismes (CARIF, OREF, ARACT) | 14,47 | 13,76 | 22,82 | 22,82 | 21,02 | 21,02 | -1,80 |
+|  |  | Centre INFFO | 5,66 | 6,99 | 5,64 | 5,64 | 4,61 | 4,61 | -1,03 |
+|  |  | Programme "Compétences clés" | 0,00 | 11,95 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  |  | Actions en faveur des personnes illétrées et des personnes sous main de justice | 0,00 | 2,00 | 0,00 | 0,00 | 0,13 | 0,13 | 0,13 |
+|  |  | Échanges franco-allemands | 0,53 | 0,62 | 0,85 | 0,85 | 0,70 | 0,70 | -0,15 |
+|  |  | Agence nationale de lutte contre l'illetrisme (ANLCI) | 0,00 | 0,65 | 0,00 | 0,00 | 0,23 | 0,23 | 0,23 |
+|  |  | Agence « Erasmus + France / Éducation Formation » (2E2F) | 0,52 | 0,43 | 0,36 | 0,36 | 0,33 | 0,33 | -0,03 |
+|  |  | Compte personnel de formation (CPF) | 10,78 | 5,05 | 3,00 | 3,00 | 3,00 | 3,00 | 0,00 |
+|  |  | Compte personnel d'activité (CPA) | 0,00 | 0,00 | 0,00 | 0,00 | 5,00 | 5,00 | 5,00 |
+|  |  | TOTAL P 103 | 1618,76 | 1730,05 | 1887,07 | 1814,41 | 1848,24 | 2013,61 | 194,19 |
+|  |  | TOTAL (P. 102 + P. 103) | 2084,39 | 2185,45 | 2289,44 | 2191,58 | 2433,44 | 2520,36 | 323,78 |
+| CAS FNDMA |  |  |  |  |  |  |  |  |  |
+| Programme 787 |  | Part fixe de la ressource régionale pour l'apprentissage | 1387,82 | 1387,82 | 1395,78 | 1395,78 | 1393,40 | 1393,40 | -2,37 |
+| Programme 790 |  | Part dynamique de la ressource régionale pour l'apprentissage | 95,18 | 95,18 | 95,08 | 95,08 | 179,56 | 179,56 | 84,48 |
+|  |  | TOTAL (P. 102 + P. 103 + CAS FNDMA) | 3567,39 | 3668,45 | 3780,29 | 3682,43 | 4006,40 | 4093,32 | 321,41 |
 <!-- /tableau -->
 
 #### La dépense exécutée en 2015
