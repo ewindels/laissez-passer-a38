@@ -672,7 +672,7 @@ L’établissement public est enfin chargé d'établir, diffuser et actualiser d
 <!-- tableau id=p031-t122 pages=31 -->
 en millions d'euros
 
-|  | 2022 2023 2024 2025 2026 (P) |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 (P) |
 | --- | --- | --- | --- | --- | --- |
 | CUFPA, CSA, contribution au CPF des CDD | 9 943 | 10 544 | 10 795 | 11 062 | 11 552 |
 | CFP Intermittents du spectacle | 60 | 64 | 65 | 64 | 65 |

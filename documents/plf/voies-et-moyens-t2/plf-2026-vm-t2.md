@@ -441,7 +441,7 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- tableau id=p017-t231 pages=17-24 -->
 Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
 
-| Impôt | Numéro | Dépenses fiscales › Fondement juridique | 2025 | 2026 | Nature | Article | Texte |
+| Impôt | Numéro | Dépenses fiscales | 2025 | 2026 | Fondement juridique › Nature | Fondement juridique › Article | Fondement juridique › Texte |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Suppressions votées |  |  |  |  |  |  |  |
 |  |  | Régime micro-BIC - Abattement supplémentaire de 21 % pour les activités de locations meublées touristiques classées, lorsque |  |  |  |  | Loi n° 2024- |
