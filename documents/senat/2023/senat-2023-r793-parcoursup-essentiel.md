@@ -9,6 +9,7 @@ date_publication: null
 langue: fr
 relations:
 - partie-de: senat-2023-r793-parcoursup
+- remplace: senat-2023-r793-parcoursup-essentiel-bis
 source:
   sha256: 6ff218f4afcec4389d00f748731e9933f767a351c54aacb8bd29c088a7560bf8
   octets: 437991
