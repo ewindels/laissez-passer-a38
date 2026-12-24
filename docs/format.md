@@ -213,6 +213,7 @@ un paragraphe n'a pas d'identifiant.
 | `feuille`, `plage` | Pour un tableur, à la place de `pages` : le nom de l'onglet et la plage (`A3:H469`). |
 | `unite` | L'unité telle qu'imprimée (« (en millions d'euros) »). Le code d'unité (« M€ ») vient de `referentiels/`. |
 | `titre` | Un titre que le tableau imprime dans son propre cadre, quand ce n'est ni une légende ni un en-tête. |
+| `lignes` | Quand une rangée imprime plusieurs lignes de montants : les termes de la légende qui dit le sens de chaque ligne, tels qu'imprimés et dans l'ordre, séparés par `\|` (`lignes="Prévision LFI 2025\|Consommation 2025"`, `lignes="2026\|2027\|2028"`). Voir section 5.5. |
 
 Tout autre attribut est refusé. Une valeur s'écrit entre guillemets dès qu'elle a une espace (`&quot;` pour un
 guillemet).
@@ -226,8 +227,9 @@ guillemet).
   chemin des deux.
 - Une cellule d'en-tête qui coiffe toutes les colonnes n'est pas un en-tête : c'est la légende.
 - Un tableau sans en-tête imprimé a une rangée d'en-tête vide.
-- Ce que l'en-tête imprime sur le sens des lignes d'une rangée (« Prévision LFI / Consommation » des PAP et RAP)
-  reste où il est imprimé, en-tête ou rangée de texte : les outils qui lisent ces tableaux le lisent là.
+- La légende qui dit le sens des lignes d'une rangée (« Prévision LFI / Consommation » des PAP et RAP,
+  « 2026 / 2027 / 2028 ») ne s'écrit pas dans l'en-tête : elle va dans l'attribut `lignes` et dans la colonne
+  des termes (section 5.5).
 
 ### 5.5 Les rangées
 
@@ -238,6 +240,32 @@ guillemet).
   C'est ce que la source dit par le retrait, le gras ou le code.
 - **Ligne suivante d'une même rangée** : `+` en tête de la première cellule, suivi d'une espace s'il y a du
   texte (`+ France`). C'est la forme des PAP et RAP qui impriment deux lignes de montants par action.
+- **Terme de chaque ligne** : quand la source imprime plusieurs lignes de montants par rangée et dit leur sens
+  une fois, par une légende, chaque ligne écrit son terme dans une colonne à elle, la **colonne des termes**.
+  Le tableau donne la légende dans son attribut `lignes`. La colonne des termes a un en-tête vide : c'est la
+  première colonne, après celle des libellés, dont l'en-tête est vide et dont chaque cellule est vide ou un des
+  termes. Ainsi, chaque ligne dit son sens par elle-même, comme une cellule fusionnée de l'en-tête se répète
+  dans le chemin de chaque colonne.
+  - Une ligne qui a des montants a son terme. Une ligne dont la source laisse les montants en blanc garde le
+    sien.
+  - Une ligne qui ne porte que la suite d'un libellé est un `+` sans terme et sans montant.
+  - Dans une rangée, les termes suivent l'ordre de `lignes`, chacun une fois au plus. Une rangée a moins de
+    lignes que de termes quand la source n'imprime pas les autres : le terme écrit dit laquelle est là.
+  - La légende ne s'écrit nulle part ailleurs : ni en rangées de texte, ni dans l'en-tête de la colonne des
+    libellés.
+
+  ```markdown
+  <!-- tableau id=p010-t225 pages=10 lignes="2026|2027|2028" -->
+  | Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+  | --- | --- | --- | --- | --- | --- |
+  | Section : Prêts à des États étrangers pour consolidation de | 2026 | 42 805 044 | 211 793 211 | 211 793 211 | -168 988 167 |
+  | + dettes envers la France | 2027 | 38 556 184 | 11 018 639 | 11 018 639 | \+27 537 545 |
+  | + | 2028 | 33 072 390 | 0 | 0 | \+33 072 390 |
+  | › 852 - Prêts à des États étrangers pour consolidation de dettes | 2026 |  | 211 793 211 | 211 793 211 |  |
+  | + envers la France | 2027 |  | 11 018 639 | 11 018 639 |  |
+  | + | 2028 |  | 0 | 0 |  |
+  <!-- /tableau -->
+  ```
 - Le libellé d'une rangée est ce que ses cellules de texte impriment (code et intitulé, même en deux colonnes) ;
   ses parents sont ceux que donnent les `›`.
 - Une rangée sans montant n'est un groupe que si la rangée suivante est un niveau sous elle.
@@ -288,7 +316,9 @@ change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
   relation ou un identifiant inconnus, un erratum incomplet ; une grille hors d'une région, une région non
   fermée, un attribut inconnu, un `id` de tableau absent ou employé deux fois, `pages` mal formé ou avec
   `feuille` ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal formée,
-  un niveau qui saute, un `+` sans rangée au-dessus ; un commentaire inconnu ; un caractère de contrôle (sauf la
+  un niveau qui saute, un `+` sans rangée au-dessus ; avec `lignes`, moins de deux termes ou un terme répété,
+  aucune colonne des termes, une ligne à montants sans terme, des termes hors d'ordre ou répétés dans une
+  rangée ; un commentaire inconnu ; un caractère de contrôle (sauf la
   tabulation), qui n'est que du bruit d'extraction.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
   un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
@@ -321,7 +351,7 @@ les sources.
 
 | Perdu | Conséquence |
 | --- | --- |
-| Positions sur la page, retrait, gras | La structure ne se devine plus de la géométrie : les niveaux `›` et les lignes `+` la disent. |
+| Positions sur la page, retrait, gras | La structure ne se devine plus de la géométrie : les niveaux `›`, les lignes `+` et leurs termes la disent. |
 | Identifiants des paragraphes | Un renvoi se fait à la page et au titre. |
 | Défauts d'extraction attachés aux cellules | Le fichier se corrige : une cellule = un montant. |
 | Plus de six niveaux de titre | Les niveaux en trop se fondent dans le sixième. |
