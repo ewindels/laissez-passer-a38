@@ -327,10 +327,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | › Titre 6 – Dépenses d’intervention | PLF 2027 | 137 820 000 |  |  | 137 820 000 |  |  |
 | + | Prévision indicative 2028 | 185 780 000 | \+34,80 % |  | 185 780 000 | \+34,80 % |  |
 | + | Prévision indicative 2029 | 263 750 000 | \+41,97 % |  | 263 750 000 | \+41,97 % |  |
-| + LFI 2026 |  |  |  |  |  |  |  |
-| + PLF 2027 |  |  |  |  |  |  |  |
-| + Prévision indicative 2028 |  |  |  |  |  |  |  |
-| + Prévision indicative 2029 |  |  |  |  |  |  |  |
 | 336 – Dotation du Mécanisme européen de stabilité |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 60 162 529 569 |  | 11 500 000 | 60 341 209 199 |  | 11 500 000 |
 | + | PLF 2027 | 74 276 479 623 | \+23,46 % | 11 500 000 | 74 451 969 739 | \+23,38 % | 11 500 000 |

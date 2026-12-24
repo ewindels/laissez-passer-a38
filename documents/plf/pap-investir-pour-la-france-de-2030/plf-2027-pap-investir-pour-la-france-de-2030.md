@@ -455,12 +455,10 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 | + | PLF 2027 |  | -100,00 % |  | 655 000 000 | -52,34 % |  |
 | + | Prévision indicative 2028 |  |  |  | 676 562 392 | \+3,29 % |  |
 | + | Prévision indicative 2029 |  |  |  | 482 000 000 | -28,76 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2026 |  |  |  | 85 000 000 | -100,00 % |  |
-| + LFI 2026 |  |  |  |  |  |  |  |
-| + PLF 2027 |  |  |  |  |  |  |  |
-| + Prévision indicative 2028 |  |  |  |  |  |  |  |
-| + Prévision indicative 2029 |  |  |  |  |  |  |  |
-| + | Prévision indicative 2028 |  |  |  | 60 000 000 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 |  |  |  | 85 000 000 |  |  |
+| + | PLF 2027 |  |  |  |  | -100,00 % |  |
+| + | Prévision indicative 2028 |  |  |  | 60 000 000 |  |  |
+| + | Prévision indicative 2029 |  |  |  |  | -100,00 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2026 | 450 000 000 |  |  | 1 289 439 597 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 655 000 000 | -49,20 % |  |
 | + | Prévision indicative 2028 |  |  |  | 616 562 392 | -5,87 % |  |

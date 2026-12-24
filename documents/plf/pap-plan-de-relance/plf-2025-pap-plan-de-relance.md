@@ -275,40 +275,41 @@ Ces différents résultats devraient être complétés à l’automne par une é
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| › 362 – Écologie |  |  |  | 1 169 075 442 |  |  |
-| + |  |  |  | 100 000 000 | -91,45 % |  |
-| + |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 100 000 000 |  |  |
-| ›› Titre 5 – Dépenses d’investissement |  |  |  | 271 040 395 | -100,00 % |  |
-| ››› Titre 6 – Dépenses d’intervention |  |  |  | 795 218 356 |  |  |
-| + |  |  |  | 100 000 000 | -87,42 % |  |
-| + |  |  |  | 100 000 000 |  |  |
-| + |  |  |  | 100 000 000 |  |  |
-| ››› Titre 7 – Dépenses d’opérations financières |  |  |  | 102 816 691 | -100,00 % |  |
-| ›› 363 – Compétitivité |  |  |  | 65 985 600 |  |  |
-| + |  |  |  | 69 000 000 | \+4,57 % |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| Titre 3 – Dépenses de fonctionnement |  |  |  | 231 982 7 040 176 | \+2 934,79 % -100,00 % |  |
-| › Titre 5 – Dépenses d’investissement |  |  |  | 28 691 485 |  |  |
-| + |  |  |  | 48 422 488 | \+68,77 % |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| ›› Titre 6 – Dépenses d’intervention |  |  |  | 37 062 133 |  |  |
-| + |  |  |  | 13 537 336 | -63,47 % |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| ›› 364 – Cohésion |  |  |  | 178 900 000 |  |  |
-| ›› |  |  |  |  | -100,00 % |  |
-| ››› Titre 6 – Dépenses d’intervention |  |  |  | 178 900 000 | -100,00 % |  |
-| Totaux |  |  |  | 1 413 961 042 |  |  |
-| + |  |  |  | 169 000 000 | -88,05 % |  |
-| + |  |  |  | 100 000 000 | -40,83 % |  |
-| + |  |  |  | 100 000 000 |  |  |
+<!-- tableau id=p014-t169 pages=14 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 362 – Écologie | LFI 2024 |  |  |  | 1 169 075 442 |  |  |
+| + | PLF 2025 |  |  |  | 100 000 000 | -91,45 % |  |
+| + | Prévision indicative 2026 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2027 |  |  |  | 100 000 000 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 |  |  |  | 271 040 395 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 795 218 356 |  |  |
+| + | PLF 2025 |  |  |  | 100 000 000 | -87,42 % |  |
+| + | Prévision indicative 2026 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2027 |  |  |  | 100 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 102 816 691 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| 363 – Compétitivité | LFI 2024 |  |  |  | 65 985 600 |  |  |
+| + | PLF 2025 |  |  |  | 69 000 000 | \+4,57 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 |  |  |  | 231 982 |  |  |
+| + | PLF 2025 |  |  |  | 7 040 176 | \+2 934,79 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 |  |  |  | 28 691 485 |  |  |
+| + | PLF 2025 |  |  |  | 48 422 488 | \+68,77 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 37 062 133 |  |  |
+| + | PLF 2025 |  |  |  | 13 537 336 | -63,47 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| 364 – Cohésion | LFI 2024 |  |  |  | 178 900 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 |  |  |  | 178 900 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| Totaux | LFI 2024 |  |  |  | 1 413 961 042 |  |  |
+| + | PLF 2025 |  |  |  | 169 000 000 | -88,05 % |  |
+| + | Prévision indicative 2026 |  |  |  | 100 000 000 | -40,83 % |  |
+| + | Prévision indicative 2027 |  |  |  | 100 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
