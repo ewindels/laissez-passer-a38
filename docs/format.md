@@ -304,6 +304,8 @@ L'import (le parseur de l'atelier, lancé une fois par document) écrit le premi
 
 - un tableau coupé entre plusieurs pages est réuni, ses en-têtes répétés retirés ;
 - une cellule d'en-tête qui coiffe toutes les colonnes devient la légende ;
+- une colonne vide, sans en-tête ni cellule, est une colonne d'espacement de la mise en page : elle est retirée
+  (69 577 colonnes dans 24 422 tableaux à l'export du corpus) ;
 - le niveau de chaque rangée vient de la structure qu'il a lue (retrait, gras, codes, totaux) ;
 - les niveaux de titre se classent dans l'ordre, et ceux au-delà du sixième se fondent dans le sixième
   (475 documents du corpus actuel). Seul le nom dérivé d'un tableau (le chemin des titres au-dessus de lui) en
@@ -311,7 +313,7 @@ L'import (le parseur de l'atelier, lancé une fois par document) écrit le premi
 - les titres courants des pages intérieures d'un tableau sur plusieurs pages ne sont pas gardés ; le marqueur
   de la dernière page se réécrit après la région, avec ses titres courants.
 
-Une amélioration qui touche beaucoup de documents (colonnes vides, encadrés pris pour des tableaux) est un
+Une amélioration qui touche beaucoup de documents (encadrés pris pour des tableaux, par exemple) est un
 script qui lit et réécrit le Markdown, lancé une fois et proposé en *pull request* : jamais une règle rejouée sur
 les sources.
 
