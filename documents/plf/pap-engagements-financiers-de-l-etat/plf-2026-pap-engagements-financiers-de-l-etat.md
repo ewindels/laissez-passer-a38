@@ -3147,27 +3147,23 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p110-t586 pages=110 -->
+<!-- tableau id=p110-t586 pages=110 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| › 3 - Dépenses de fonctionnement |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| ›› 6 - Dépenses d’intervention |  | 11 500 000 | 171 529 269 | 11 500 000 |
-| + |  | 11 500 000 | 178 589 630 | 11 500 000 |
-| + |  | 11 500 000 | 178 533 325 | 11 500 000 |
-| + |  | 11 500 000 | 180 370 415 | 11 500 000 |
-| Totaux |  | 11 500 000 | 171 619 269 | 11 500 000 |
-| + |  | 11 500 000 | 178 679 630 | 11 500 000 |
-| + |  | 11 500 000 | 178 623 325 | 11 500 000 |
-| + |  | 11 500 000 | 180 460 415 | 11 500 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 |  |  | 90 000 |  |
+| + | PLF 2026 |  |  | 90 000 |  |
+| + | Prévision indicative 2027 |  |  | 90 000 |  |
+| + | Prévision indicative 2028 |  |  | 90 000 |  |
+| 6 - Dépenses d’intervention | LFI 2025 |  | 11 500 000 | 171 529 269 | 11 500 000 |
+| + | PLF 2026 |  | 11 500 000 | 178 589 630 | 11 500 000 |
+| + | Prévision indicative 2027 |  | 11 500 000 | 178 533 325 | 11 500 000 |
+| + | Prévision indicative 2028 |  | 11 500 000 | 180 370 415 | 11 500 000 |
+| Totaux | LFI 2025 |  | 11 500 000 | 171 619 269 | 11 500 000 |
+| + | PLF 2026 |  | 11 500 000 | 178 679 630 | 11 500 000 |
+| + | Prévision indicative 2027 |  | 11 500 000 | 178 623 325 | 11 500 000 |
+| + | Prévision indicative 2028 |  | 11 500 000 | 180 460 415 | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 111 -->

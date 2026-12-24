@@ -2802,24 +2802,20 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p107-t236 pages=107 -->
+<!-- tableau id=p107-t236 pages=107 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| › 3 - Dépenses de fonctionnement |  |  | 90 000 |  |
-| + |  |  | 90 000 |  |
-| + |  |  | 130 000 |  |
-| ›› 6 - Dépenses d’intervention |  | 11 500 000 | 178 589 630 | 11 500 000 |
-| + |  | 11 500 000 | 175 400 116 | 11 500 000 |
-| + |  | 11 500 000 | 174 473 067 | 11 500 000 |
-| Totaux |  | 11 500 000 | 178 679 630 | 11 500 000 |
-| + |  | 11 500 000 | 175 490 116 | 11 500 000 |
-| + |  | 11 500 000 | 174 603 067 | 11 500 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 |  |  | 90 000 |  |
+| + | PLF 2027 |  |  | 90 000 |  |
+| + | Prévision indicative 2028 |  |  | 130 000 |  |
+| 6 - Dépenses d’intervention | LFI 2026 |  | 11 500 000 | 178 589 630 | 11 500 000 |
+| + | PLF 2027 |  | 11 500 000 | 175 400 116 | 11 500 000 |
+| + | Prévision indicative 2028 |  | 11 500 000 | 174 473 067 | 11 500 000 |
+| Totaux | LFI 2026 |  | 11 500 000 | 178 679 630 | 11 500 000 |
+| + | PLF 2027 |  | 11 500 000 | 175 490 116 | 11 500 000 |
+| + | Prévision indicative 2028 |  | 11 500 000 | 174 603 067 | 11 500 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
