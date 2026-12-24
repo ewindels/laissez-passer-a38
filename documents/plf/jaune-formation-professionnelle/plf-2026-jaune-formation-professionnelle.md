@@ -1314,7 +1314,7 @@ La nouvelle COP entre l’État et l’opérateur devrait être signée pour la 
 <!-- tableau id=p065-t110 pages=65 -->
 en millions d'euros
 
-|  | 2022 2023 2024 2025 Comptes Comptes Comptes Budget clos clos clos initial |  |  |  |
+|  | 2022 › Comptes clos | 2023 › Comptes clos | 2024 › Comptes clos | 2025 › Budget initial |
 | --- | --- | --- | --- | --- |
 | CUFPA, CSA, contribution au CPF des CDD | 9 943 | 10 544 | 10 798 | 11 096 |
 | CFP Intermittents du spectacle | 60 | 64 | 65 | 68 |
