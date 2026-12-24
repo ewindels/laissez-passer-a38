@@ -146,23 +146,21 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| Exécution |  |  |  |  |
-| › France Télévisions |  | 2 131 399 421 | 2 131 399 421 |  |
-| + |  | 2 135 483 421 | 2 135 483 421 |  |
-| ›› ARTE France |  | 269 166 230 | 269 166 230 |  |
-| + |  | 268 145 230 | 268 145 230 |  |
-| ›› Radio France |  | 627 721 010 | 627 721 010 |  |
-| + |  | 622 973 360 | 622 973 360 |  |
-| ›› Contribution au financement de l’action audiovisuelle extérieure |  | 169 243 179 | 169 243 179 |  |
-| + |  | 171 438 329 | 171 438 329 |  |
-| ›› Institut national de l’audiovisuel |  | 92 870 160 | 92 870 160 |  |
-| + |  | 92 359 660 | 92 359 660 |  |
-| › Total | 3 290 400 000 3 290 449 964 | 3 290 400 000 | 3 290 400 000 3 290 400 000 | 0 +49 964 |
-| + |  | 3 290 400 000 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| France Télévisions | Prévision LFI |  | 2 131 399 421 | 2 131 399 421 |  |
+| + | Exécution |  | 2 135 483 421 | 2 135 483 421 |  |
+| › ARTE France | Prévision LFI |  | 269 166 230 | 269 166 230 |  |
+| + | Exécution |  | 268 145 230 | 268 145 230 |  |
+| › Radio France | Prévision LFI |  | 627 721 010 | 627 721 010 |  |
+| + | Exécution |  | 622 973 360 | 622 973 360 |  |
+| › Contribution au financement de l’action audiovisuelle extérieure | Prévision LFI |  | 169 243 179 | 169 243 179 |  |
+| + | Exécution |  | 171 438 329 | 171 438 329 |  |
+| › Institut national de l’audiovisuel | Prévision LFI |  | 92 870 160 | 92 870 160 |  |
+| + | Exécution |  | 92 359 660 | 92 359 660 |  |
+| Total | Prévision LFI | 3 290 400 000 3 290 449 964 | 3 290 400 000 | 3 290 400 000 3 290 400 000 | 0 +49 964 |
+| + | Exécution |  | 3 290 400 000 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

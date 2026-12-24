@@ -169,17 +169,17 @@ b) Le reversement de recettes indûment perçues au titre des années antérieu
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t249 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 787 – Répartition régionale de la ressource consacrée au développement de l'apprentissage |  | 1 384 542 387 | 1 384 542 387 |  |
-| + |  | 1 384 542 387 | 1 384 542 387 |  |
-| 790 – Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de |  | 325 172 102 | 325 172 102 |  |
-| + |  | 324 763 044 | 325 172 101 |  |
-| l'apprentissage |  |  |  |  |
-| Total | 1 709 714 489 | 1 709 714 489 | 1 709 714 489 | 0 |
-| + | 1 732 451 193 | 1 709 305 431 | 1 709 714 488 | \+22 736 705 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+52 920 542 |
+<!-- tableau id=p009-t249 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 787 – Répartition régionale de la ressource consacrée au développement de l'apprentissage | Prévision LFI |  | 1 384 542 387 | 1 384 542 387 |  |
+| + | Exécution |  | 1 384 542 387 | 1 384 542 387 |  |
+| 790 – Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de | Prévision LFI |  | 325 172 102 | 325 172 102 |  |
+| + | Exécution |  | 324 763 044 | 325 172 101 |  |
+| + l'apprentissage |  |  |  |  |  |
+| Total | Prévision LFI | 1 709 714 489 | 1 709 714 489 | 1 709 714 489 | 0 |
+| + | Exécution | 1 732 451 193 | 1 709 305 431 | 1 709 714 488 | \+22 736 705 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+52 920 542 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -247,17 +247,17 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 787 – Répartition régionale de la ressource consacrée au développement | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| + de l'apprentissage | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| 03 – Répartition régionale de la ressource consacrée au développement | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| + de l'apprentissage | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| 790 – Correction financière des disparités régionales de taxe | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
-| + d'apprentissage et incitations au développement de l'apprentissage | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
-| 01 – Correction financière des disparités régionales de taxe | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
-| + d'apprentissage et incitations au développement de l'apprentissage | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
+<!-- tableau id=p012-t249 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 787 – Répartition régionale de la ressource consacrée au développement | Prévision LFI y.c. FdC et AdP | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| + de l'apprentissage | Consommation | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| 03 – Répartition régionale de la ressource consacrée au développement | Prévision LFI y.c. FdC et AdP | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| + de l'apprentissage | Consommation | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| 790 – Correction financière des disparités régionales de taxe | Prévision LFI y.c. FdC et AdP | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
+| + d'apprentissage et incitations au développement de l'apprentissage | Consommation | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
+| 01 – Correction financière des disparités régionales de taxe | Prévision LFI y.c. FdC et AdP | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
+| + d'apprentissage et incitations au développement de l'apprentissage | Consommation | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -265,21 +265,21 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 787 – Répartition régionale de la ressource consacrée au développement de l'apprentissage | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| + | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| › Titre 6. Dépenses d’intervention | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| + | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
-| 790 – Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
-| + | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
-| › Titre 6. Dépenses d’intervention | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
-| + | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
-| Total | 1 632 732 284 | 1 709 714 489 | 1 632 732 284 | 1 709 714 489 |
-| + | 1 689 905 029 | 1 709 305 431 | 1 689 937 831 | 1 709 714 488 |
-| Titre 6. Dépenses d’intervention | 1 632 732 284 | 1 709 714 489 | 1 632 732 284 | 1 709 714 489 |
-| + | 1 689 905 029 | 1 709 305 431 | 1 689 937 831 | 1 709 714 488 |
+<!-- tableau id=p013-t249 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 787 – Répartition régionale de la ressource consacrée au développement de l'apprentissage | Prévision LFI y.c. FdC et AdP | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| + | Consommation | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| + | Consommation | 1 389 937 832 | 1 384 542 387 | 1 389 937 832 | 1 384 542 387 |
+| 790 – Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage | Prévision LFI y.c. FdC et AdP | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
+| + | Consommation | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 242 794 452 | 325 172 102 | 242 794 452 | 325 172 102 |
+| + | Consommation | 299 967 197 | 324 763 044 | 299 999 999 | 325 172 101 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 632 732 284 | 1 709 714 489 | 1 632 732 284 | 1 709 714 489 |
+| + | Consommation | 1 689 905 029 | 1 709 305 431 | 1 689 937 831 | 1 709 714 488 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 632 732 284 | 1 709 714 489 | 1 632 732 284 | 1 709 714 489 |
+| + | Consommation | 1 689 905 029 | 1 709 305 431 | 1 689 937 831 | 1 709 714 488 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

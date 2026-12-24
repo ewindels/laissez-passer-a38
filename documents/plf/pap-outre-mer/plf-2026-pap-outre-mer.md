@@ -155,39 +155,39 @@ Les déterminants de l’évolution des moyens de la mission outre-mer par rappo
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p010-t225 pages=10 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 138 – Emploi outre-mer | 2 164 971 516 |  | 40 000 000 | 2 141 371 138 |  | 40 000 000 |
-| + | 1 822 301 072 | -15,83 % | 52 000 000 | 1 800 443 127 | -15,92 % | 52 000 000 |
-| 01 – Soutien aux entreprises | 1 822 859 609 |  |  | 1 822 859 609 |  |  |
-| + | 1 479 150 990 | -18,86 % |  | 1 479 150 990 | -18,86 % |  |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 318 377 460 |  | 40 000 000 | 298 043 653 |  | 40 000 000 |
-| + | 318 415 635 | \+0,01 % | 52 000 000 | 297 824 261 | -0,07 % | 52 000 000 |
-| 03 – Pilotage des politiques des outre-mer | 3 610 000 |  |  | 3 373 101 |  |  |
-| + | 3 610 000 |  |  | 3 373 101 |  |  |
-| 04 – Financement de l'économie | 20 124 447 |  |  | 17 094 775 |  |  |
-| + | 21 124 447 | \+4,97 % |  | 20 094 775 | \+17,55 % |  |
-| 123 – Conditions de vie outre-mer | 1 372 516 912 |  | 331 500 | 838 759 748 |  | 331 500 |
-| + | 1 087 343 623 | -20,78 % | 331 500 | 1 026 527 519 | \+22,39 % | 331 500 |
-| 01 – Logement | 261 954 982 |  |  | 186 132 123 |  |  |
-| + | 236 250 000 | -9,81 % |  | 211 271 857 | \+13,51 % |  |
-| 02 – Aménagement du territoire | 185 099 669 |  | 331 500 | 91 611 021 |  | 331 500 |
-| + | 158 484 216 | -14,38 % | 331 500 | 181 734 704 | \+98,38 % | 331 500 |
-| 03 – Continuité territoriale | 74 906 485 |  |  | 74 801 512 |  |  |
-| + | 76 906 485 | \+2,67 % |  | 76 801 512 | \+2,67 % |  |
-| 04 – Sanitaire, social, culture, jeunesse et sports | 13 150 000 |  |  | 10 150 000 |  |  |
-| + | 13 150 000 |  |  | 13 150 000 | \+29,56 % |  |
-| 06 – Collectivités territoriales | 657 099 947 |  |  | 347 220 993 |  |  |
-| + | 490 247 093 | -25,39 % |  | 452 693 694 | \+30,38 % |  |
-| 07 – Insertion économique et coopération régionales | 969 500 |  |  | 969 500 |  |  |
-| + | 969 500 |  |  | 969 500 |  |  |
-| 08 – Fonds exceptionnel d'investissement | 101 990 000 |  |  | 62 930 491 |  |  |
-| + | 49 990 000 | -50,99 % |  | 32 030 491 | -49,10 % |  |
-| 09 – Appui à l'accès aux financements bancaires | 77 346 329 |  |  | 64 944 108 |  |  |
-| + | 61 346 329 | -20,69 % |  | 57 875 761 | -10,88 % |  |
-| Totaux | 3 537 488 428 |  | 40 331 500 | 2 980 130 886 |  | 40 331 500 |
-| + | 2 909 644 695 | -17,75 % | 52 331 500 | 2 826 970 646 | -5,14 % | 52 331 500 |
+<!-- tableau id=p010-t225 pages=10 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 138 – Emploi outre-mer | LFI 2025 | 2 164 971 516 |  | 40 000 000 | 2 141 371 138 |  | 40 000 000 |
+| + | PLF 2026 | 1 822 301 072 | -15,83 % | 52 000 000 | 1 800 443 127 | -15,92 % | 52 000 000 |
+| 01 – Soutien aux entreprises | LFI 2025 | 1 822 859 609 |  |  | 1 822 859 609 |  |  |
+| + | PLF 2026 | 1 479 150 990 | -18,86 % |  | 1 479 150 990 | -18,86 % |  |
+| 02 – Aide à l'insertion et à la qualification professionnelle | LFI 2025 | 318 377 460 |  | 40 000 000 | 298 043 653 |  | 40 000 000 |
+| + | PLF 2026 | 318 415 635 | \+0,01 % | 52 000 000 | 297 824 261 | -0,07 % | 52 000 000 |
+| 03 – Pilotage des politiques des outre-mer | LFI 2025 | 3 610 000 |  |  | 3 373 101 |  |  |
+| + | PLF 2026 | 3 610 000 |  |  | 3 373 101 |  |  |
+| 04 – Financement de l'économie | LFI 2025 | 20 124 447 |  |  | 17 094 775 |  |  |
+| + | PLF 2026 | 21 124 447 | \+4,97 % |  | 20 094 775 | \+17,55 % |  |
+| 123 – Conditions de vie outre-mer | LFI 2025 | 1 372 516 912 |  | 331 500 | 838 759 748 |  | 331 500 |
+| + | PLF 2026 | 1 087 343 623 | -20,78 % | 331 500 | 1 026 527 519 | \+22,39 % | 331 500 |
+| 01 – Logement | LFI 2025 | 261 954 982 |  |  | 186 132 123 |  |  |
+| + | PLF 2026 | 236 250 000 | -9,81 % |  | 211 271 857 | \+13,51 % |  |
+| 02 – Aménagement du territoire | LFI 2025 | 185 099 669 |  | 331 500 | 91 611 021 |  | 331 500 |
+| + | PLF 2026 | 158 484 216 | -14,38 % | 331 500 | 181 734 704 | \+98,38 % | 331 500 |
+| 03 – Continuité territoriale | LFI 2025 | 74 906 485 |  |  | 74 801 512 |  |  |
+| + | PLF 2026 | 76 906 485 | \+2,67 % |  | 76 801 512 | \+2,67 % |  |
+| 04 – Sanitaire, social, culture, jeunesse et sports | LFI 2025 | 13 150 000 |  |  | 10 150 000 |  |  |
+| + | PLF 2026 | 13 150 000 |  |  | 13 150 000 | \+29,56 % |  |
+| 06 – Collectivités territoriales | LFI 2025 | 657 099 947 |  |  | 347 220 993 |  |  |
+| + | PLF 2026 | 490 247 093 | -25,39 % |  | 452 693 694 | \+30,38 % |  |
+| 07 – Insertion économique et coopération régionales | LFI 2025 | 969 500 |  |  | 969 500 |  |  |
+| + | PLF 2026 | 969 500 |  |  | 969 500 |  |  |
+| 08 – Fonds exceptionnel d'investissement | LFI 2025 | 101 990 000 |  |  | 62 930 491 |  |  |
+| + | PLF 2026 | 49 990 000 | -50,99 % |  | 32 030 491 | -49,10 % |  |
+| 09 – Appui à l'accès aux financements bancaires | LFI 2025 | 77 346 329 |  |  | 64 944 108 |  |  |
+| + | PLF 2026 | 61 346 329 | -20,69 % |  | 57 875 761 | -10,88 % |  |
+| Totaux | LFI 2025 | 3 537 488 428 |  | 40 331 500 | 2 980 130 886 |  | 40 331 500 |
+| + | PLF 2026 | 2 909 644 695 | -17,75 % | 52 331 500 | 2 826 970 646 | -5,14 % | 52 331 500 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -495,40 +495,40 @@ La mise en œuvre d’un partenariat aussi structurant pour les deux opérateurs
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p021-t251 pages=21 -->
+<!-- tableau id=p021-t251 pages=21 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises | 0 | 0 | 1 822 859 609 | 0 | 1 822 859 609 | 0 |
-| + | 0 | 0 | 1 479 150 990 | 0 | 1 479 150 990 | 0 |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 55 100 583 | 28 260 396 | 23 226 000 | 211 790 481 | 318 377 460 | 40 000 000 |
-| + | 53 382 921 | 28 754 953 | 23 226 000 | 213 051 761 | 318 415 635 | 52 000 000 |
-| 03 – Pilotage des politiques des outre-mer | 3 610 000 | 0 | 0 | 0 | 3 610 000 | 0 |
-| + | 3 610 000 | 0 | 0 | 0 | 3 610 000 | 0 |
-| 04 – Financement de l'économie | 0 | 0 | 20 124 447 | 0 | 20 124 447 | 0 |
-| + | 0 | 0 | 21 124 447 | 0 | 21 124 447 | 0 |
-| Totaux | 58 710 583 | 28 260 396 | 1 866 210 056 | 211 790 481 | 2 164 971 516 | 40 000 000 |
-| + | 56 992 921 | 28 754 953 | 1 523 501 437 | 213 051 761 | 1 822 301 072 | 52 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | LFI 2025 | 0 | 0 | 1 822 859 609 | 0 | 1 822 859 609 | 0 |
+| + | PLF 2026 | 0 | 0 | 1 479 150 990 | 0 | 1 479 150 990 | 0 |
+| 02 – Aide à l'insertion et à la qualification professionnelle | LFI 2025 | 55 100 583 | 28 260 396 | 23 226 000 | 211 790 481 | 318 377 460 | 40 000 000 |
+| + | PLF 2026 | 53 382 921 | 28 754 953 | 23 226 000 | 213 051 761 | 318 415 635 | 52 000 000 |
+| 03 – Pilotage des politiques des outre-mer | LFI 2025 | 3 610 000 | 0 | 0 | 0 | 3 610 000 | 0 |
+| + | PLF 2026 | 3 610 000 | 0 | 0 | 0 | 3 610 000 | 0 |
+| 04 – Financement de l'économie | LFI 2025 | 0 | 0 | 20 124 447 | 0 | 20 124 447 | 0 |
+| + | PLF 2026 | 0 | 0 | 21 124 447 | 0 | 21 124 447 | 0 |
+| Totaux | LFI 2025 | 58 710 583 | 28 260 396 | 1 866 210 056 | 211 790 481 | 2 164 971 516 | 40 000 000 |
+| + | PLF 2026 | 56 992 921 | 28 754 953 | 1 523 501 437 | 213 051 761 | 1 822 301 072 | 52 000 000 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p021-t436 pages=21 -->
+<!-- tableau id=p021-t436 pages=21 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises | 0 | 0 | 1 822 859 609 | 0 | 1 822 859 609 | 0 |
-| + | 0 | 0 | 1 479 150 990 | 0 | 1 479 150 990 | 0 |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 54 221 311 | 14 421 598 | 17 610 263 | 211 790 481 | 298 043 653 | 40 000 000 |
-| + | 52 488 261 | 14 673 976 | 17 610 263 | 213 051 761 | 297 824 261 | 52 000 000 |
-| 03 – Pilotage des politiques des outre-mer | 3 373 101 | 0 | 0 | 0 | 3 373 101 | 0 |
-| + | 3 373 101 | 0 | 0 | 0 | 3 373 101 | 0 |
-| 04 – Financement de l'économie | 0 | 0 | 17 094 775 | 0 | 17 094 775 | 0 |
-| + | 0 | 0 | 20 094 775 | 0 | 20 094 775 | 0 |
-| Totaux | 57 594 412 | 14 421 598 | 1 857 564 647 | 211 790 481 | 2 141 371 138 | 40 000 000 |
-| + | 55 861 362 | 14 673 976 | 1 516 856 028 | 213 051 761 | 1 800 443 127 | 52 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | LFI 2025 | 0 | 0 | 1 822 859 609 | 0 | 1 822 859 609 | 0 |
+| + | PLF 2026 | 0 | 0 | 1 479 150 990 | 0 | 1 479 150 990 | 0 |
+| 02 – Aide à l'insertion et à la qualification professionnelle | LFI 2025 | 54 221 311 | 14 421 598 | 17 610 263 | 211 790 481 | 298 043 653 | 40 000 000 |
+| + | PLF 2026 | 52 488 261 | 14 673 976 | 17 610 263 | 213 051 761 | 297 824 261 | 52 000 000 |
+| 03 – Pilotage des politiques des outre-mer | LFI 2025 | 3 373 101 | 0 | 0 | 0 | 3 373 101 | 0 |
+| + | PLF 2026 | 3 373 101 | 0 | 0 | 0 | 3 373 101 | 0 |
+| 04 – Financement de l'économie | LFI 2025 | 0 | 0 | 17 094 775 | 0 | 17 094 775 | 0 |
+| + | PLF 2026 | 0 | 0 | 20 094 775 | 0 | 20 094 775 | 0 |
+| Totaux | LFI 2025 | 57 594 412 | 14 421 598 | 1 857 564 647 | 211 790 481 | 2 141 371 138 | 40 000 000 |
+| + | PLF 2026 | 55 861 362 | 14 673 976 | 1 516 856 028 | 213 051 761 | 1 800 443 127 | 52 000 000 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -536,35 +536,31 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p022-t222 pages=22 -->
+<!-- tableau id=p022-t222 pages=22 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 211 790 481 |  | 211 790 481 |  |
-| + | 213 051 761 |  | 213 051 761 |  |
-| + | 216 207 888 |  | 216 207 888 |  |
-| + | 219 009 074 |  | 219 009 074 |  |
-| 3 - Dépenses de fonctionnement | 58 710 583 | 32 000 000 | 57 594 412 | 32 000 000 |
-| + | 56 992 921 | 40 000 000 | 55 861 362 | 40 000 000 |
-| + | 54 356 612 | 27 000 000 | 53 224 784 | 27 000 000 |
-| + | 54 370 542 | 27 000 000 | 53 238 440 | 27 000 000 |
-| 5 - Dépenses d’investissement | 28 260 396 | 8 000 000 | 14 421 598 | 8 000 000 |
-| + | 28 754 953 | 12 000 000 | 14 673 976 | 12 000 000 |
-| + | 28 763 608 | 8 000 000 | 14 678 392 | 8 000 000 |
-| + | 28 772 414 | 8 000 000 | 14 682 886 | 8 000 000 |
-| 6 - Dépenses d’intervention | 1 866 210 056 |  | 1 857 564 647 |  |
-| + | 1 523 501 437 |  | 1 516 856 028 |  |
-| + | 1 580 281 888 |  | 1 572 636 479 |  |
-| + | 1 567 402 529 |  | 1 559 757 120 |  |
-| Totaux | 2 164 971 516 | 40 000 000 | 2 141 371 138 | 40 000 000 |
-| + | 1 822 301 072 | 52 000 000 | 1 800 443 127 | 52 000 000 |
-| + | 1 879 609 996 | 35 000 000 | 1 856 747 543 | 35 000 000 |
-| + | 1 869 554 559 | 35 000 000 | 1 846 687 520 | 35 000 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 211 790 481 |  | 211 790 481 |  |
+| + | PLF 2026 | 213 051 761 |  | 213 051 761 |  |
+| + | Prévision indicative 2027 | 216 207 888 |  | 216 207 888 |  |
+| + | Prévision indicative 2028 | 219 009 074 |  | 219 009 074 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 58 710 583 | 32 000 000 | 57 594 412 | 32 000 000 |
+| + | PLF 2026 | 56 992 921 | 40 000 000 | 55 861 362 | 40 000 000 |
+| + | Prévision indicative 2027 | 54 356 612 | 27 000 000 | 53 224 784 | 27 000 000 |
+| + | Prévision indicative 2028 | 54 370 542 | 27 000 000 | 53 238 440 | 27 000 000 |
+| 5 - Dépenses d’investissement | LFI 2025 | 28 260 396 | 8 000 000 | 14 421 598 | 8 000 000 |
+| + | PLF 2026 | 28 754 953 | 12 000 000 | 14 673 976 | 12 000 000 |
+| + | Prévision indicative 2027 | 28 763 608 | 8 000 000 | 14 678 392 | 8 000 000 |
+| + | Prévision indicative 2028 | 28 772 414 | 8 000 000 | 14 682 886 | 8 000 000 |
+| 6 - Dépenses d’intervention | LFI 2025 | 1 866 210 056 |  | 1 857 564 647 |  |
+| + | PLF 2026 | 1 523 501 437 |  | 1 516 856 028 |  |
+| + | Prévision indicative 2027 | 1 580 281 888 |  | 1 572 636 479 |  |
+| + | Prévision indicative 2028 | 1 567 402 529 |  | 1 559 757 120 |  |
+| Totaux | LFI 2025 | 2 164 971 516 | 40 000 000 | 2 141 371 138 | 40 000 000 |
+| + | PLF 2026 | 1 822 301 072 | 52 000 000 | 1 800 443 127 | 52 000 000 |
+| + | Prévision indicative 2027 | 1 879 609 996 | 35 000 000 | 1 856 747 543 | 35 000 000 |
+| + | Prévision indicative 2028 | 1 869 554 559 | 35 000 000 | 1 846 687 520 | 35 000 000 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -572,41 +568,41 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p023-t143 pages=23 -->
+<!-- tableau id=p023-t143 pages=23 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 211 790 481 | 0 | 211 790 481 | 0 |
-| + | 213 051 761 | 0 | 213 051 761 | 0 |
-| 21 – Rémunérations d’activité | 133 675 684 | 0 | 133 675 684 | 0 |
-| + | 136 207 555 | 0 | 136 207 555 | 0 |
-| 22 – Cotisations et contributions sociales | 73 687 284 | 0 | 73 687 284 | 0 |
-| + | 73 963 900 | 0 | 73 963 900 | 0 |
-| 23 – Prestations sociales et allocations diverses | 4 427 513 | 0 | 4 427 513 | 0 |
-| + | 2 880 306 | 0 | 2 880 306 | 0 |
-| 3 – Dépenses de fonctionnement | 58 710 583 | 32 000 000 | 57 594 412 | 32 000 000 |
-| + | 56 992 921 | 40 000 000 | 55 861 362 | 40 000 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 48 465 000 | 32 000 000 | 47 348 829 | 32 000 000 |
-| + | 49 247 338 | 40 000 000 | 48 115 779 | 40 000 000 |
-| 32 – Subventions pour charges de service public | 10 245 583 | 0 | 10 245 583 | 0 |
-| + | 7 745 583 | 0 | 7 745 583 | 0 |
-| 5 – Dépenses d’investissement | 28 260 396 | 8 000 000 | 14 421 598 | 8 000 000 |
-| + | 28 754 953 | 12 000 000 | 14 673 976 | 12 000 000 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 28 260 396 | 8 000 000 | 14 421 598 | 8 000 000 |
-| + | 28 754 953 | 12 000 000 | 14 673 976 | 12 000 000 |
-| 6 – Dépenses d’intervention | 1 866 210 056 | 0 | 1 857 564 647 | 0 |
-| + | 1 523 501 437 | 0 | 1 516 856 028 | 0 |
-| 61 – Transferts aux ménages | 9 934 654 | 0 | 7 310 763 | 0 |
-| + | 9 934 654 | 0 | 7 310 763 | 0 |
-| 62 – Transferts aux entreprises | 1 840 324 056 | 0 | 1 837 334 384 | 0 |
-| + | 1 497 615 437 | 0 | 1 496 625 765 | 0 |
-| 63 – Transferts aux collectivités territoriales | 10 552 746 | 0 | 7 560 900 | 0 |
-| + | 10 552 746 | 0 | 7 560 900 | 0 |
-| 64 – Transferts aux autres collectivités | 5 398 600 | 0 | 5 358 600 | 0 |
-| + | 5 398 600 | 0 | 5 358 600 | 0 |
-| Totaux | 2 164 971 516 | 40 000 000 | 2 141 371 138 | 40 000 000 |
-| + | 1 822 301 072 | 52 000 000 | 1 800 443 127 | 52 000 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 211 790 481 | 0 | 211 790 481 | 0 |
+| + | PLF 2026 | 213 051 761 | 0 | 213 051 761 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 133 675 684 | 0 | 133 675 684 | 0 |
+| + | PLF 2026 | 136 207 555 | 0 | 136 207 555 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 73 687 284 | 0 | 73 687 284 | 0 |
+| + | PLF 2026 | 73 963 900 | 0 | 73 963 900 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2025 | 4 427 513 | 0 | 4 427 513 | 0 |
+| + | PLF 2026 | 2 880 306 | 0 | 2 880 306 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 58 710 583 | 32 000 000 | 57 594 412 | 32 000 000 |
+| + | PLF 2026 | 56 992 921 | 40 000 000 | 55 861 362 | 40 000 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 48 465 000 | 32 000 000 | 47 348 829 | 32 000 000 |
+| + | PLF 2026 | 49 247 338 | 40 000 000 | 48 115 779 | 40 000 000 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 10 245 583 | 0 | 10 245 583 | 0 |
+| + | PLF 2026 | 7 745 583 | 0 | 7 745 583 | 0 |
+| 5 – Dépenses d’investissement | LFI 2025 | 28 260 396 | 8 000 000 | 14 421 598 | 8 000 000 |
+| + | PLF 2026 | 28 754 953 | 12 000 000 | 14 673 976 | 12 000 000 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 28 260 396 | 8 000 000 | 14 421 598 | 8 000 000 |
+| + | PLF 2026 | 28 754 953 | 12 000 000 | 14 673 976 | 12 000 000 |
+| 6 – Dépenses d’intervention | LFI 2025 | 1 866 210 056 | 0 | 1 857 564 647 | 0 |
+| + | PLF 2026 | 1 523 501 437 | 0 | 1 516 856 028 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 9 934 654 | 0 | 7 310 763 | 0 |
+| + | PLF 2026 | 9 934 654 | 0 | 7 310 763 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 1 840 324 056 | 0 | 1 837 334 384 | 0 |
+| + | PLF 2026 | 1 497 615 437 | 0 | 1 496 625 765 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 10 552 746 | 0 | 7 560 900 | 0 |
+| + | PLF 2026 | 10 552 746 | 0 | 7 560 900 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 5 398 600 | 0 | 5 358 600 | 0 |
+| + | PLF 2026 | 5 398 600 | 0 | 5 358 600 | 0 |
+| Totaux | LFI 2025 | 2 164 971 516 | 40 000 000 | 2 141 371 138 | 40 000 000 |
+| + | PLF 2026 | 1 822 301 072 | 52 000 000 | 1 800 443 127 | 52 000 000 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -1884,56 +1880,56 @@ La progression des cibles fixées pour les années 2026 à 2028 correspond à un
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p062-t251 pages=62 -->
+<!-- tableau id=p062-t251 pages=62 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Logement | 0 | 0 | 261 954 982 | 261 954 982 | 0 |
-| + | 0 | 0 | 236 250 000 | 236 250 000 | 0 |
-| 02 – Aménagement du territoire | 970 000 | 0 | 184 129 669 | 185 099 669 | 331 500 |
-| + | 970 000 | 0 | 157 514 216 | 158 484 216 | 331 500 |
-| 03 – Continuité territoriale | 0 | 0 | 74 906 485 | 74 906 485 | 0 |
-| + | 0 | 0 | 76 906 485 | 76 906 485 | 0 |
-| 04 – Sanitaire, social, culture, jeunesse et sports | 0 | 0 | 13 150 000 | 13 150 000 | 0 |
-| + | 0 | 0 | 13 150 000 | 13 150 000 | 0 |
-| 06 – Collectivités territoriales | 2 932 101 | 0 | 654 167 846 | 657 099 947 | 0 |
-| + | 2 932 101 | 6 780 000 | 480 534 992 | 490 247 093 | 0 |
-| 07 – Insertion économique et coopération régionales | 80 000 | 0 | 889 500 | 969 500 | 0 |
-| + | 80 000 | 0 | 889 500 | 969 500 | 0 |
-| 08 – Fonds exceptionnel d'investissement | 0 | 0 | 101 990 000 | 101 990 000 | 0 |
-| + | 0 | 0 | 49 990 000 | 49 990 000 | 0 |
-| 09 – Appui à l'accès aux financements bancaires | 0 | 0 | 77 346 329 | 77 346 329 | 0 |
-| + | 0 | 0 | 61 346 329 | 61 346 329 | 0 |
-| Totaux | 3 982 101 | 0 | 1 368 534 811 | 1 372 516 912 | 331 500 |
-| + | 3 982 101 | 6 780 000 | 1 076 581 522 | 1 087 343 623 | 331 500 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | LFI 2025 | 0 | 0 | 261 954 982 | 261 954 982 | 0 |
+| + | PLF 2026 | 0 | 0 | 236 250 000 | 236 250 000 | 0 |
+| 02 – Aménagement du territoire | LFI 2025 | 970 000 | 0 | 184 129 669 | 185 099 669 | 331 500 |
+| + | PLF 2026 | 970 000 | 0 | 157 514 216 | 158 484 216 | 331 500 |
+| 03 – Continuité territoriale | LFI 2025 | 0 | 0 | 74 906 485 | 74 906 485 | 0 |
+| + | PLF 2026 | 0 | 0 | 76 906 485 | 76 906 485 | 0 |
+| 04 – Sanitaire, social, culture, jeunesse et sports | LFI 2025 | 0 | 0 | 13 150 000 | 13 150 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 13 150 000 | 13 150 000 | 0 |
+| 06 – Collectivités territoriales | LFI 2025 | 2 932 101 | 0 | 654 167 846 | 657 099 947 | 0 |
+| + | PLF 2026 | 2 932 101 | 6 780 000 | 480 534 992 | 490 247 093 | 0 |
+| 07 – Insertion économique et coopération régionales | LFI 2025 | 80 000 | 0 | 889 500 | 969 500 | 0 |
+| + | PLF 2026 | 80 000 | 0 | 889 500 | 969 500 | 0 |
+| 08 – Fonds exceptionnel d'investissement | LFI 2025 | 0 | 0 | 101 990 000 | 101 990 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 49 990 000 | 49 990 000 | 0 |
+| 09 – Appui à l'accès aux financements bancaires | LFI 2025 | 0 | 0 | 77 346 329 | 77 346 329 | 0 |
+| + | PLF 2026 | 0 | 0 | 61 346 329 | 61 346 329 | 0 |
+| Totaux | LFI 2025 | 3 982 101 | 0 | 1 368 534 811 | 1 372 516 912 | 331 500 |
+| + | PLF 2026 | 3 982 101 | 6 780 000 | 1 076 581 522 | 1 087 343 623 | 331 500 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p062-t518 pages=62 -->
+<!-- tableau id=p062-t518 pages=62 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Logement | 0 | 0 | 186 132 123 | 186 132 123 | 0 |
-| + | 0 | 0 | 211 271 857 | 211 271 857 | 0 |
-| 02 – Aménagement du territoire | 970 000 | 0 | 90 641 021 | 91 611 021 | 331 500 |
-| + | 970 000 | 0 | 180 764 704 | 181 734 704 | 331 500 |
-| 03 – Continuité territoriale | 0 | 0 | 74 801 512 | 74 801 512 | 0 |
-| + | 0 | 0 | 76 801 512 | 76 801 512 | 0 |
-| 04 – Sanitaire, social, culture, jeunesse et sports | 0 | 0 | 10 150 000 | 10 150 000 | 0 |
-| + | 0 | 0 | 13 150 000 | 13 150 000 | 0 |
-| 06 – Collectivités territoriales | 2 932 101 | 0 | 344 288 892 | 347 220 993 | 0 |
-| + | 2 932 101 | 2 370 000 | 447 391 593 | 452 693 694 | 0 |
-| 07 – Insertion économique et coopération régionales | 80 000 | 0 | 889 500 | 969 500 | 0 |
-| + | 80 000 | 0 | 889 500 | 969 500 | 0 |
-| 08 – Fonds exceptionnel d'investissement | 0 | 0 | 62 930 491 | 62 930 491 | 0 |
-| + | 0 | 0 | 32 030 491 | 32 030 491 | 0 |
-| 09 – Appui à l'accès aux financements bancaires | 0 | 0 | 64 944 108 | 64 944 108 | 0 |
-| + | 0 | 0 | 57 875 761 | 57 875 761 | 0 |
-| Totaux | 3 982 101 | 0 | 834 777 647 | 838 759 748 | 331 500 |
-| + | 3 982 101 | 2 370 000 | 1 020 175 418 | 1 026 527 519 | 331 500 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | LFI 2025 | 0 | 0 | 186 132 123 | 186 132 123 | 0 |
+| + | PLF 2026 | 0 | 0 | 211 271 857 | 211 271 857 | 0 |
+| 02 – Aménagement du territoire | LFI 2025 | 970 000 | 0 | 90 641 021 | 91 611 021 | 331 500 |
+| + | PLF 2026 | 970 000 | 0 | 180 764 704 | 181 734 704 | 331 500 |
+| 03 – Continuité territoriale | LFI 2025 | 0 | 0 | 74 801 512 | 74 801 512 | 0 |
+| + | PLF 2026 | 0 | 0 | 76 801 512 | 76 801 512 | 0 |
+| 04 – Sanitaire, social, culture, jeunesse et sports | LFI 2025 | 0 | 0 | 10 150 000 | 10 150 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 13 150 000 | 13 150 000 | 0 |
+| 06 – Collectivités territoriales | LFI 2025 | 2 932 101 | 0 | 344 288 892 | 347 220 993 | 0 |
+| + | PLF 2026 | 2 932 101 | 2 370 000 | 447 391 593 | 452 693 694 | 0 |
+| 07 – Insertion économique et coopération régionales | LFI 2025 | 80 000 | 0 | 889 500 | 969 500 | 0 |
+| + | PLF 2026 | 80 000 | 0 | 889 500 | 969 500 | 0 |
+| 08 – Fonds exceptionnel d'investissement | LFI 2025 | 0 | 0 | 62 930 491 | 62 930 491 | 0 |
+| + | PLF 2026 | 0 | 0 | 32 030 491 | 32 030 491 | 0 |
+| 09 – Appui à l'accès aux financements bancaires | LFI 2025 | 0 | 0 | 64 944 108 | 64 944 108 | 0 |
+| + | PLF 2026 | 0 | 0 | 57 875 761 | 57 875 761 | 0 |
+| Totaux | LFI 2025 | 3 982 101 | 0 | 834 777 647 | 838 759 748 | 331 500 |
+| + | PLF 2026 | 3 982 101 | 2 370 000 | 1 020 175 418 | 1 026 527 519 | 331 500 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -1967,31 +1963,31 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | 819 720 766 | 331 500 | 822 817 936 | 331 500 |
 <!-- /tableau -->
 
-<!-- tableau id=p063-t463 pages=63 -->
+<!-- tableau id=p063-t463 pages=63 lignes="LFI 2025|PLF 2026" -->
 Présentation des crédits par titre et catégorie pour 2025 et 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
-| + | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
-| + | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
-| 5 – Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 6 780 000 | 0 | 2 370 000 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 0 | 0 | 0 | 0 |
-| + | 6 780 000 | 0 | 2 370 000 | 0 |
-| › 6 – Dépenses d’intervention | 1 368 534 811 | 0 | 834 777 647 | 0 |
-| + | 1 076 581 522 | 0 | 1 020 175 418 | 0 |
-| 61 – Transferts aux ménages | 125 423 434 | 0 | 108 898 461 | 0 |
-| + | 125 423 434 | 0 | 108 898 461 | 0 |
-| 62 – Transferts aux entreprises | 210 178 883 | 0 | 160 358 816 | 0 |
-| + | 182 441 047 | 0 | 185 124 869 | 0 |
-| 63 – Transferts aux collectivités territoriales | 1 000 462 994 | 0 | 532 071 974 | 0 |
-| + | 734 747 541 | 0 | 691 203 692 | 0 |
-| 64 – Transferts aux autres collectivités | 32 469 500 | 0 | 33 448 396 | 0 |
-| + | 33 969 500 | 0 | 34 948 396 | 0 |
-| Totaux | 1 372 516 912 | 331 500 | 838 759 748 | 331 500 |
-| + | 1 087 343 623 | 331 500 | 1 026 527 519 | 331 500 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
+| + | PLF 2026 | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
+| + | PLF 2026 | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
+| 5 – Dépenses d’investissement | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 6 780 000 | 0 | 2 370 000 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 6 780 000 | 0 | 2 370 000 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 1 368 534 811 | 0 | 834 777 647 | 0 |
+| + | PLF 2026 | 1 076 581 522 | 0 | 1 020 175 418 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 125 423 434 | 0 | 108 898 461 | 0 |
+| + | PLF 2026 | 125 423 434 | 0 | 108 898 461 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 210 178 883 | 0 | 160 358 816 | 0 |
+| + | PLF 2026 | 182 441 047 | 0 | 185 124 869 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 1 000 462 994 | 0 | 532 071 974 | 0 |
+| + | PLF 2026 | 734 747 541 | 0 | 691 203 692 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 32 469 500 | 0 | 33 448 396 | 0 |
+| + | PLF 2026 | 33 969 500 | 0 | 34 948 396 | 0 |
+| Totaux | LFI 2025 | 1 372 516 912 | 331 500 | 838 759 748 | 331 500 |
+| + | PLF 2026 | 1 087 343 623 | 331 500 | 1 026 527 519 | 331 500 |
 <!-- /tableau -->
 
 <!-- p. 64 -->

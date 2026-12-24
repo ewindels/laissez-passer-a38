@@ -127,19 +127,17 @@ Il est débité du montant des avances accordées et crédité des remboursement
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| Exécution |  |  |  |  |
-| › Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune |  | 7 500 000 000 | 7 500 000 000 |  |
-| + |  | 6 726 210 326 | 6 726 210 326 |  |
-| ›› Avances à des organismes distincts de l’État et gérant des services publics |  | 62 600 000 | 62 600 000 |  |
-| + |  | -140 024 418 | -140 024 418 |  |
-| ›› Avances à des services de l’État |  | 250 291 607 | 250 291 607 |  |
-| + |  | 250 291 607 | 250 291 607 |  |
-| › Total | 7 687 371 109 6 868 338 702 | 7 812 891 607 | 7 812 891 607 6 836 477 515 | -125 520 498 +31 861 187 |
-| + |  | 6 836 477 515 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 7 500 000 000 | 7 500 000 000 |  |
+| + | Exécution |  | 6 726 210 326 | 6 726 210 326 |  |
+| › Avances à des organismes distincts de l’État et gérant des services publics | Prévision LFI |  | 62 600 000 | 62 600 000 |  |
+| + | Exécution |  | -140 024 418 | -140 024 418 |  |
+| › Avances à des services de l’État | Prévision LFI |  | 250 291 607 | 250 291 607 |  |
+| + | Exécution |  | 250 291 607 | 250 291 607 |  |
+| Total | Prévision LFI | 7 687 371 109 6 868 338 702 | 7 812 891 607 | 7 812 891 607 6 836 477 515 | -125 520 498 +31 861 187 |
+| + | Exécution |  | 6 836 477 515 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

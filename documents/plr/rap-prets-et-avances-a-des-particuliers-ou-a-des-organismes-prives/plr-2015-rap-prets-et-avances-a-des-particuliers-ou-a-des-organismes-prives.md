@@ -125,21 +125,21 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 450 000 | 500 000 | 500 000 | -50 000 |
-| + | 226 786 | 162 675 | 162 675 | \+64 111 |
-| Prêts et avances pour le logement des agents de l'État |  | 500 000 | 500 000 |  |
-| + |  | 162 675 | 162 675 |  |
-| Section : Prêts pour le développement économique et social | 35 792 000 | 200 000 000 | 200 000 000 | -164 208 000 |
-| + | 81 954 008 | 114 116 000 | 114 116 000 | -32 161 992 |
-| Prêts pour le développement économique et social |  | 200 000 000 | 200 000 000 |  |
-| + |  | 111 116 000 | 111 116 000 |  |
-| Prêts à la filière automobile |  | 0 | 0 |  |
-| + |  | 3 000 000 | 3 000 000 |  |
-| Total | 36 242 000 | 200 500 000 | 200 500 000 | -164 258 000 |
-| + | 82 180 794 | 114 278 675 | 114 278 675 | -32 097 881 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 450 000 | 500 000 | 500 000 | -50 000 |
+| + | Exécution | 226 786 | 162 675 | 162 675 | \+64 111 |
+| Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 500 000 | 500 000 |  |
+| + | Exécution |  | 162 675 | 162 675 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 35 792 000 | 200 000 000 | 200 000 000 | -164 208 000 |
+| + | Exécution | 81 954 008 | 114 116 000 | 114 116 000 | -32 161 992 |
+| Prêts pour le développement économique et social | Prévision LFI |  | 200 000 000 | 200 000 000 |  |
+| + | Exécution |  | 111 116 000 | 111 116 000 |  |
+| Prêts à la filière automobile | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 3 000 000 | 3 000 000 |  |
+| Total | Prévision LFI | 36 242 000 | 200 500 000 | 200 500 000 | -164 258 000 |
+| + | Exécution | 82 180 794 | 114 278 675 | 114 278 675 | -32 097 881 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

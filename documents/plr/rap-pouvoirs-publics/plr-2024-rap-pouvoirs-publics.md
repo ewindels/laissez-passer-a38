@@ -69,41 +69,41 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p007-t239 pages=7 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 501 – Présidence de la République | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
-| + | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
-| 01 – Présidence de la République | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
-| + | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
-| 511 – Assemblée nationale | 571 005 584 | 607 647 569 | 571 005 584 | 607 647 569 |
-| + | 571 005 584 | 627 181 842 | 571 005 584 | 627 181 842 |
-| 01 – Assemblée nationale | 571 005 584 | 607 647 569 | 571 005 584 | 607 647 569 |
-| + | 571 005 584 | 627 181 842 | 571 005 584 | 627 181 842 |
-| 521 – Sénat | 346 294 600 | 353 470 900 | 346 294 600 | 353 470 900 |
-| + | 346 294 600 | 353 470 900 | 346 294 600 | 353 470 900 |
-| 01 – Sénat | 334 687 700 | 341 864 000 | 334 687 700 | 341 864 000 |
-| + | 334 687 700 | 341 864 000 | 334 687 700 | 341 864 000 |
-| 02 – Jardin du Luxembourg | 11 606 900 | 11 606 900 | 11 606 900 | 11 606 900 |
-| + | 11 606 900 | 11 606 900 | 11 606 900 | 11 606 900 |
-| 541 – La Chaîne parlementaire | 34 495 822 | 35 245 822 | 34 495 822 | 35 245 822 |
-| + | 34 495 822 | 35 245 822 | 34 495 822 | 35 245 822 |
-| 01 – La Chaîne parlementaire - Assemblée nationale | 16 847 822 | 17 597 822 | 16 847 822 | 17 597 822 |
-| + | 16 847 822 | 17 597 822 | 16 847 822 | 17 597 822 |
-| 02 – Public Sénat | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 |
-| + | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 |
-| 542 – Indemnités des représentants français au Parlement européen | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 531 – Conseil constitutionnel | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
-| + | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
-| 01 – Conseil constitutionnel | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
-| + | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
-| 532 – Haute Cour | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 533 – Cour de justice de la République | 984 000 | 984 000 | 984 000 | 984 000 |
-| + | 984 000 | 984 000 | 984 000 | 984 000 |
-| 01 – Cour de justice de la République | 984 000 | 984 000 | 984 000 | 984 000 |
-| + | 984 000 | 984 000 | 984 000 | 984 000 |
+<!-- tableau id=p007-t239 pages=7 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 501 – Présidence de la République | Prévision LFI y.c. FdC et AdP | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
+| + | Consommation | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
+| 01 – Présidence de la République | Prévision LFI y.c. FdC et AdP | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
+| + | Consommation | 110 459 700 | 122 563 852 | 110 459 700 | 122 563 852 |
+| 511 – Assemblée nationale | Prévision LFI y.c. FdC et AdP | 571 005 584 | 607 647 569 | 571 005 584 | 607 647 569 |
+| + | Consommation | 571 005 584 | 627 181 842 | 571 005 584 | 627 181 842 |
+| 01 – Assemblée nationale | Prévision LFI y.c. FdC et AdP | 571 005 584 | 607 647 569 | 571 005 584 | 607 647 569 |
+| + | Consommation | 571 005 584 | 627 181 842 | 571 005 584 | 627 181 842 |
+| 521 – Sénat | Prévision LFI y.c. FdC et AdP | 346 294 600 | 353 470 900 | 346 294 600 | 353 470 900 |
+| + | Consommation | 346 294 600 | 353 470 900 | 346 294 600 | 353 470 900 |
+| 01 – Sénat | Prévision LFI y.c. FdC et AdP | 334 687 700 | 341 864 000 | 334 687 700 | 341 864 000 |
+| + | Consommation | 334 687 700 | 341 864 000 | 334 687 700 | 341 864 000 |
+| 02 – Jardin du Luxembourg | Prévision LFI y.c. FdC et AdP | 11 606 900 | 11 606 900 | 11 606 900 | 11 606 900 |
+| + | Consommation | 11 606 900 | 11 606 900 | 11 606 900 | 11 606 900 |
+| 541 – La Chaîne parlementaire | Prévision LFI y.c. FdC et AdP | 34 495 822 | 35 245 822 | 34 495 822 | 35 245 822 |
+| + | Consommation | 34 495 822 | 35 245 822 | 34 495 822 | 35 245 822 |
+| 01 – La Chaîne parlementaire - Assemblée nationale | Prévision LFI y.c. FdC et AdP | 16 847 822 | 17 597 822 | 16 847 822 | 17 597 822 |
+| + | Consommation | 16 847 822 | 17 597 822 | 16 847 822 | 17 597 822 |
+| 02 – Public Sénat | Prévision LFI y.c. FdC et AdP | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 |
+| + | Consommation | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 |
+| 542 – Indemnités des représentants français au Parlement européen | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 531 – Conseil constitutionnel | Prévision LFI y.c. FdC et AdP | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
+| + | Consommation | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
+| 01 – Conseil constitutionnel | Prévision LFI y.c. FdC et AdP | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
+| + | Consommation | 13 295 000 | 17 930 000 | 13 295 000 | 17 930 000 |
+| 532 – Haute Cour | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 533 – Cour de justice de la République | Prévision LFI y.c. FdC et AdP | 984 000 | 984 000 | 984 000 | 984 000 |
+| + | Consommation | 984 000 | 984 000 | 984 000 | 984 000 |
+| 01 – Cour de justice de la République | Prévision LFI y.c. FdC et AdP | 984 000 | 984 000 | 984 000 | 984 000 |
+| + | Consommation | 984 000 | 984 000 | 984 000 | 984 000 |
 <!-- /tableau -->
 
 <!-- p. 8 -->

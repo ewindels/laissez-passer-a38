@@ -212,32 +212,32 @@ L'ensemble du programme 876 est labellisé "Grand plan d'investissement". Aucune
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t249 pages=10 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 37 000 | 50 000 | 50 000 | -13 000 |
-| + | 38 585 | 42 740 | 42 740 | -4 155 |
-| 861 – Prêts et avances pour le logement des agents de l'État |  | 50 000 | 50 000 |  |
-| + |  | 42 740 | 42 740 |  |
-| Section : Prêts pour le développement économique et social | 6 000 000 | 275 000 000 | 175 000 000 | -169 000 000 |
-| + | 746 712 048 | 605 671 500 | 413 371 500 | \+333 340 548 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 200 000 000 | 100 000 000 |  |
-| + |  | 200 000 000 | 100 000 000 |  |
-| 868 – Prêts et avances pour le développement du commerce avec l'Iran |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 862 – Prêts pour le développement économique et social |  | 75 000 000 | 75 000 000 |  |
-| + |  | 405 671 500 | 313 371 500 |  |
-| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 0 | 450 000 000 | -450 000 000 |
-| + |  | 0 | 326 231 410 | -326 231 410 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 0 | 450 000 000 |  |
-| + |  | 0 | 326 231 410 |  |
-| › Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 |  | 0 | 0 | 0 |
-| + |  | 40 696 899 | 40 696 899 | -40 696 899 |
-| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 |  | 0 | 0 |  |
-| + |  | 40 696 899 | 40 696 899 |  |
-| Total | 6 037 000 | 275 050 000 | 625 050 000 | -619 013 000 |
-| + | 746 750 633 | 646 411 139 | 780 342 549 | -33 591 916 |
-| Solde cumulé du compte depuis sa création |  |  |  | -2 888 533 587 |
+<!-- tableau id=p010-t249 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 37 000 | 50 000 | 50 000 | -13 000 |
+| + | Exécution | 38 585 | 42 740 | 42 740 | -4 155 |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 50 000 | 50 000 |  |
+| + | Exécution |  | 42 740 | 42 740 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 6 000 000 | 275 000 000 | 175 000 000 | -169 000 000 |
+| + | Exécution | 746 712 048 | 605 671 500 | 413 371 500 | \+333 340 548 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI |  | 200 000 000 | 100 000 000 |  |
+| + | Exécution |  | 200 000 000 | 100 000 000 |  |
+| 868 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| 862 – Prêts pour le développement économique et social | Prévision LFI |  | 75 000 000 | 75 000 000 |  |
+| + | Exécution |  | 405 671 500 | 313 371 500 |  |
+| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 0 | 450 000 000 | -450 000 000 |
+| + | Exécution |  | 0 | 326 231 410 | -326 231 410 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 0 | 450 000 000 |  |
+| + | Exécution |  | 0 | 326 231 410 |  |
+| › Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI |  | 0 | 0 | 0 |
+| + | Exécution |  | 40 696 899 | 40 696 899 | -40 696 899 |
+| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 40 696 899 | 40 696 899 |  |
+| Total | Prévision LFI | 6 037 000 | 275 050 000 | 625 050 000 | -619 013 000 |
+| + | Exécution | 746 750 633 | 646 411 139 | 780 342 549 | -33 591 916 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -2 888 533 587 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -363,31 +363,31 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t249 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 47 691 | 42 740 | 47 691 | 42 740 |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 47 691 | 42 740 | 47 691 | 42 740 |
-| 862 – Prêts pour le développement économique et social | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
-| + | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
-| 01 – Prêts pour le développement économique et social | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
-| + | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
-| 868 – Prêts et avances pour le développement du commerce avec l'Iran | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 200 000 000 | 0 | 100 000 000 |
-| + | 0 | 200 000 000 | 0 | 100 000 000 |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 200 000 000 | 0 | 100 000 000 |
-| + | 0 | 200 000 000 | 0 | 100 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre | 0 | 0 | 275 000 000 | 450 000 000 |
-| + Paris et l'aéroport Paris-Charles de Gaulle | 0 | 0 | 251 225 160 | 326 231 410 |
-| 01 – Prêts à la société concessionnaire de la liaison express entre | 0 | 0 | 275 000 000 | 450 000 000 |
-| + Paris et l'aéroport Paris-Charles de Gaulle | 0 | 0 | 251 225 160 | 326 231 410 |
-| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 40 696 899 | 0 | 40 696 899 |
-| 01 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 40 696 899 | 0 | 40 696 899 |
+<!-- tableau id=p015-t249 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 47 691 | 42 740 | 47 691 | 42 740 |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 47 691 | 42 740 | 47 691 | 42 740 |
+| 862 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
+| + | Consommation | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
+| + | Consommation | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
+| 868 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 0 | 100 000 000 |
+| + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 0 | 100 000 000 |
+| + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
+| + Paris et l'aéroport Paris-Charles de Gaulle | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
+| 01 – Prêts à la société concessionnaire de la liaison express entre | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
+| + Paris et l'aéroport Paris-Charles de Gaulle | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
+| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 40 696 899 | 0 | 40 696 899 |
+| 01 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 40 696 899 | 0 | 40 696 899 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -395,35 +395,35 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 47 691 | 42 740 | 47 691 | 42 740 |
-| › Titre 7. Dépenses d’opérations financières | 50 000 | 50 000 | 50 000 | 50 000 |
-| + | 47 691 | 42 740 | 47 691 | 42 740 |
-| 862 – Prêts pour le développement économique et social | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
-| + | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
-| › Titre 7. Dépenses d’opérations financières | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
-| + | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
-| 868 – Prêts et avances pour le développement du commerce avec l'Iran | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 200 000 000 | 0 | 100 000 000 |
-| + | 0 | 200 000 000 | 0 | 100 000 000 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 200 000 000 | 0 | 100 000 000 |
-| + | 0 | 200 000 000 | 0 | 100 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre | 0 | 0 | 275 000 000 | 450 000 000 |
-| › Paris et l'aéroport Paris-Charles de Gaulle | 0 | 0 | 251 225 160 | 326 231 410 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 275 000 000 | 450 000 000 |
-| + | 0 | 0 | 251 225 160 | 326 231 410 |
-| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 40 696 899 | 0 | 40 696 899 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 40 696 899 | 0 | 40 696 899 |
-| Total | 50 050 000 | 275 050 000 | 325 050 000 | 625 050 000 |
-| + | 41 047 691 | 646 411 139 | 312 272 851 | 780 342 549 |
-| Titre 7. Dépenses d’opérations financières | 50 050 000 | 275 050 000 | 325 050 000 | 625 050 000 |
-| + | 41 047 691 | 646 411 139 | 312 272 851 | 780 342 549 |
+<!-- tableau id=p016-t249 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 47 691 | 42 740 | 47 691 | 42 740 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 50 000 | 50 000 | 50 000 | 50 000 |
+| + | Consommation | 47 691 | 42 740 | 47 691 | 42 740 |
+| 862 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
+| + | Consommation | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 50 000 000 | 75 000 000 | 50 000 000 | 75 000 000 |
+| + | Consommation | 41 000 000 | 405 671 500 | 61 000 000 | 313 371 500 |
+| 868 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 0 | 100 000 000 |
+| + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 0 | 100 000 000 |
+| + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre |  | 0 | 0 | 275 000 000 | 450 000 000 |
+| › Paris et l'aéroport Paris-Charles de Gaulle |  | 0 | 0 | 251 225 160 | 326 231 410 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
+| + | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
+| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 40 696 899 | 0 | 40 696 899 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 40 696 899 | 0 | 40 696 899 |
+| Total | Prévision LFI y.c. FdC et AdP | 50 050 000 | 275 050 000 | 325 050 000 | 625 050 000 |
+| + | Consommation | 41 047 691 | 646 411 139 | 312 272 851 | 780 342 549 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 50 050 000 | 275 050 000 | 325 050 000 | 625 050 000 |
+| + | Consommation | 41 047 691 | 646 411 139 | 312 272 851 | 780 342 549 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -777,38 +777,38 @@ Pour 2020, la réalisation est de 0 %, dans la mesure où un seul prêt de 0,13 
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t262 pages=30 -->
+<!-- tableau id=p030-t262 pages=30 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 405 671 500 | 405 671 500 |  |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-| + |  | 0 |  |
-| Total des AE prévues en LFI | 75 000 000 | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+925 000 000 | \+925 000 000 |  |
-| Total des AE ouvertes | 1 000 000 000 | 1 000 000 000 |  |
-| Total des AE consommées | 405 671 500 | 405 671 500 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2020 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2020 | 405 671 500 | 405 671 500 |  |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  | 0 |  |
+| Total des AE prévues en LFI |  | 75 000 000 | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+925 000 000 | \+925 000 000 |  |
+| Total des AE ouvertes |  | 1 000 000 000 | 1 000 000 000 |  |
+| Total des AE consommées |  | 405 671 500 | 405 671 500 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t473 pages=30 -->
+<!-- tableau id=p030-t473 pages=30 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-| + | 313 371 500 | 313 371 500 |  |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-| + |  | 0 |  |
-| Total des CP prévus en LFI | 75 000 000 | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+930 000 000 | \+930 000 000 |  |
-| Total des CP ouverts | 1 005 000 000 | 1 005 000 000 |  |
-| Total des CP consommés | 313 371 500 | 313 371 500 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2020 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2020 | 313 371 500 | 313 371 500 |  |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  | 0 |  |
+| Total des CP prévus en LFI |  | 75 000 000 | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+930 000 000 | \+930 000 000 |  |
+| Total des CP ouverts |  | 1 005 000 000 | 1 005 000 000 |  |
+| Total des CP consommés |  | 313 371 500 | 313 371 500 |  |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -906,20 +906,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p033-t272 pages=33 -->
+<!-- tableau id=p033-t272 pages=33 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + économique et social |  | 405 671 500 | 405 671 500 |  | 313 371 500 | 313 371 500 |
-| 02 – Prêts participatifs pour le |  |  | 0 |  |  | 0 |
-| + développement économique et social |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+925 000 000 | \+925 000 000 |  | \+930 000 000 | \+930 000 000 |
-| Total des crédits ouverts | 0 | 1 000 000 000 | 1 000 000 000 | 0 | 1 005 000 000 | 1 005 000 000 |
-| Total des crédits consommés | 0 | 405 671 500 | 405 671 500 | 0 | 313 371 500 | 313 371 500 |
-| Crédits ouverts - crédits consommés |  | \+594 328 500 | \+594 328 500 |  | \+691 628 500 | \+691 628 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + économique et social | Consommation |  | 405 671 500 | 405 671 500 |  | 313 371 500 | 313 371 500 |
+| 02 – Prêts participatifs pour le | Prévision LFI |  |  | 0 |  |  | 0 |
+| + développement économique et social | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+925 000 000 | \+925 000 000 |  | \+930 000 000 | \+930 000 000 |
+| Total des crédits ouverts |  | 0 | 1 000 000 000 | 1 000 000 000 | 0 | 1 005 000 000 | 1 005 000 000 |
+| Total des crédits consommés |  | 0 | 405 671 500 | 405 671 500 | 0 | 313 371 500 | 313 371 500 |
+| Crédits ouverts - crédits consommés |  |  | \+594 328 500 | \+594 328 500 |  | \+691 628 500 | \+691 628 500 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

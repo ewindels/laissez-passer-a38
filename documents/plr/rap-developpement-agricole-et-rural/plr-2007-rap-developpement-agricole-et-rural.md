@@ -735,38 +735,38 @@ En terme de calendrier, les premiers UMT et RMT ont été labellisés en 2006 et
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t254 pages=34 -->
+<!-- tableau id=p034-t254 pages=34 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Innovation et partenariat (nouveau) |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
-| + |  |  |  | 11 223 160 | 11 223 160 |  |
-| 02 | Fonction support (nouveau) | 300 000 |  |  | 300 000 | 300 000 |
-| + |  | 100 721 | 23 482 |  | 124 203 |  |
-| Totaux des AE prévues en LFI |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+9 703 571 |  |  | \+9 703 571 |  |
-| Totaux des AE ouvertes |  | 19 753 571 |  |  | 19 753 571 |  |
-| Totaux des AE consommées |  | 100 721 | 23 482 | 11 223 160 | 11 347 363 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Innovation et partenariat (nouveau) | Prévision LFI 2007 |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
+| + |  | Consommation 2007 |  |  | 11 223 160 | 11 223 160 |  |
+| 02 | Fonction support (nouveau) | Prévision LFI 2007 | 300 000 |  |  | 300 000 | 300 000 |
+| + |  | Consommation 2007 | 100 721 | 23 482 |  | 124 203 |  |
+| Totaux des AE prévues en LFI |  |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+9 703 571 |  |  | \+9 703 571 |  |
+| Totaux des AE ouvertes |  |  | 19 753 571 |  |  | 19 753 571 |  |
+| Totaux des AE consommées |  |  | 100 721 | 23 482 | 11 223 160 | 11 347 363 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t456 pages=34 -->
+<!-- tableau id=p034-t456 pages=34 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Innovation et partenariat (nouveau) |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
-| + |  |  |  | 6 485 859 | 6 485 859 |  |
-| 02 | Fonction support (nouveau) | 300 000 |  |  | 300 000 | 300 000 |
-| + |  | 100 721 | 23 482 |  | 124 203 |  |
-| Totaux des CP prévus en LFI |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+9 703 571 |  |  | \+9 703 571 |  |
-| Totaux des CP ouverts |  | 19 753 571 |  |  | 19 753 571 |  |
-| Totaux des CP consommés |  | 100 721 | 23 482 | 6 485 859 | 6 610 062 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Innovation et partenariat (nouveau) | Prévision LFI 2007 |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
+| + |  | Consommation 2007 |  |  | 6 485 859 | 6 485 859 |  |
+| 02 | Fonction support (nouveau) | Prévision LFI 2007 | 300 000 |  |  | 300 000 | 300 000 |
+| + |  | Consommation 2007 | 100 721 | 23 482 |  | 124 203 |  |
+| Totaux des CP prévus en LFI |  |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+9 703 571 |  |  | \+9 703 571 |  |
+| Totaux des CP ouverts |  |  | 19 753 571 |  |  | 19 753 571 |  |
+| Totaux des CP consommés |  |  | 100 721 | 23 482 | 6 485 859 | 6 610 062 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -929,20 +929,20 @@ A partir du PLF 2008, les deux sous-indicateurs sont remplacés par un seul, qui
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p041-t221 pages=41 -->
+<!-- tableau id=p041-t221 pages=41 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Innovation et partenariat |  | 9 750 000 | 9 750 000 |  | 9 750 000 | 9 750 000 |
-| + | (nouveau) |  | 11 223 160 | 11 223 160 |  | 6 485 859 | 6 485 859 |
-| 02 | Fonction support (nouveau) |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
-| + |  |  | 124 203 | 124 203 |  | 124 203 | 124 203 |
-| Totaux des crédits prévus en LFI |  |  | 10 050 000 | 10 050 000 |  | 10 050 000 | 10 050 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+9 703 571 | \+9 703 571 | 0 | \+9 703 571 | \+9 703 571 |
-| Totaux des crédits ouverts |  | 0 | 19 753 571 | 19 753 571 | 0 | 19 753 571 | 19 753 571 |
-| Totaux des crédits consommés |  |  | 11 347 363 | 11 347 363 |  | 6 610 062 | 6 610 062 |
-| Crédits consommés - crédits ouverts |  | 0 | -8 406 208 | -8 406 208 | 0 | -13 143 509 | -13 143 509 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Innovation et partenariat | Prévision LFI |  | 9 750 000 | 9 750 000 |  | 9 750 000 | 9 750 000 |
+| + | (nouveau) | Consommation |  | 11 223 160 | 11 223 160 |  | 6 485 859 | 6 485 859 |
+| 02 | Fonction support (nouveau) | Prévision LFI |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
+| + |  | Consommation |  | 124 203 | 124 203 |  | 124 203 | 124 203 |
+| Totaux des crédits prévus en LFI |  |  |  | 10 050 000 | 10 050 000 |  | 10 050 000 | 10 050 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+9 703 571 | \+9 703 571 | 0 | \+9 703 571 | \+9 703 571 |
+| Totaux des crédits ouverts |  |  | 0 | 19 753 571 | 19 753 571 | 0 | 19 753 571 | 19 753 571 |
+| Totaux des crédits consommés |  |  |  | 11 347 363 | 11 347 363 |  | 6 610 062 | 6 610 062 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -8 406 208 | -8 406 208 | 0 | -13 143 509 | -13 143 509 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

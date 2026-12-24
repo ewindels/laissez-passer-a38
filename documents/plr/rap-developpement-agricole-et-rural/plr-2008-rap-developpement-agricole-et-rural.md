@@ -774,36 +774,32 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Innovation et partenariat |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
-| + |  |  |  | 11 223 160 |  | 11 223 160 |
-| 02 | Fonction support | 300 000 |  |  | 300 000 | 300 000 |
-| + |  | 100 721 | 23 482 |  |  | 124 203 |
-| Total des AE prévues en LFI |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
-| Total des AE consommées |  | 100 721 | 23 482 | 11 223 160 |  | 11 347 363 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Innovation et partenariat | Prévision LFI 2007 |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
+| + |  | Consommation 2007 |  |  | 11 223 160 |  | 11 223 160 |
+| 02 | Fonction support | Prévision LFI 2007 | 300 000 |  |  | 300 000 | 300 000 |
+| + |  | Consommation 2007 | 100 721 | 23 482 |  |  | 124 203 |
+| Total des AE prévues en LFI |  |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
+| Total des AE consommées |  |  | 100 721 | 23 482 | 11 223 160 |  | 11 347 363 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t418 pages=34 -->
+<!-- tableau id=p034-t418 pages=34 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Innovation et partenariat |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
-| + |  |  |  | 6 485 859 |  | 6 485 859 |
-| 02 | Fonction support | 300 000 |  |  | 300 000 | 300 000 |
-| + |  | 100 721 | 23 482 |  |  | 124 203 |
-| Total des CP prévus en LFI |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
-| Total des CP consommés |  | 100 721 | 23 482 | 6 485 859 |  | 6 610 062 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Innovation et partenariat | Prévision LFI 2007 |  |  | 9 750 000 | 9 750 000 | 9 750 000 |
+| + |  | Consommation 2007 |  |  | 6 485 859 |  | 6 485 859 |
+| 02 | Fonction support | Prévision LFI 2007 | 300 000 |  |  | 300 000 | 300 000 |
+| + |  | Consommation 2007 | 100 721 | 23 482 |  |  | 124 203 |
+| Total des CP prévus en LFI |  |  | 300 000 |  | 9 750 000 | 10 050 000 | 10 050 000 |
+| Total des CP consommés |  |  | 100 721 | 23 482 | 6 485 859 |  | 6 610 062 |
 <!-- /tableau -->
 
 <!-- p. 35 -->

@@ -132,17 +132,15 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Exploitation des services nationaux de transport conventionnés |  | 217 400 000 | 217 400 000 |  |
-| + |  | 217 396 947 | 204 444 803 |  |
-| › Matériel roulant des services nationaux de transport conventionnés |  | 107 600 000 | 107 600 000 |  |
-| + |  | 107 600 000 | 107 600 000 |  |
-| Total | 325 000 000 325 019 115 | 325 000 000 | 325 000 000 312 044 803 | 0 +12 974 312 |
-| + |  | 324 996 947 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 217 400 000 | 217 400 000 |  |
+| + | Exécution |  | 217 396 947 | 204 444 803 |  |
+| › Matériel roulant des services nationaux de transport conventionnés | Prévision LFI |  | 107 600 000 | 107 600 000 |  |
+| + | Exécution |  | 107 600 000 | 107 600 000 |  |
+| Total | Prévision LFI | 325 000 000 325 019 115 | 325 000 000 | 325 000 000 312 044 803 | 0 +12 974 312 |
+| + | Exécution |  | 324 996 947 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -368,42 +366,38 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t254 pages=20 -->
+<!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |  |  |
-| Consommation 2013 |  |  |  |  |  |
-| 01 | Contribution à l’exploitation des |  | 217 200 000 | 217 200 000 | 217 200 000 |
-| + | services nationaux de transport conventionnés |  | 217 265 028 | 217 265 028 |  |
-| 02 | Frais d’enquêtes, d’études et de | 200 000 |  | 200 000 | 200 000 |
-| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | 131 919 |  | 131 919 |  |
-| Total des AE prévues en LFI |  | 200 000 | 217 200 000 | 217 400 000 | 217 400 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 000 000 |  | \+10 000 000 |  |
-| Total des AE ouvertes |  | 227 400 000 |  | 227 400 000 |  |
-| Total des AE consommées |  | 131 919 | 217 265 028 | 217 396 947 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution à l’exploitation des | Prévision LFI 2013 |  | 217 200 000 | 217 200 000 | 217 200 000 |
+| + | services nationaux de transport conventionnés | Consommation 2013 |  | 217 265 028 | 217 265 028 |  |
+| 02 | Frais d’enquêtes, d’études et de | Prévision LFI 2013 | 200 000 |  | 200 000 | 200 000 |
+| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Consommation 2013 | 131 919 |  | 131 919 |  |
+| Total des AE prévues en LFI |  |  | 200 000 | 217 200 000 | 217 400 000 | 217 400 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 000 000 |  | \+10 000 000 |  |
+| Total des AE ouvertes |  |  | 227 400 000 |  | 227 400 000 |  |
+| Total des AE consommées |  |  | 131 919 | 217 265 028 | 217 396 947 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t475 pages=20 -->
+<!-- tableau id=p020-t475 pages=20 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |  |  |
-| Consommation 2013 |  |  |  |  |  |
-| 01 | Contribution à l’exploitation des |  | 217 200 000 | 217 200 000 | 217 200 000 |
-| + | services nationaux de transport conventionnés |  | 204 356 000 | 204 356 000 |  |
-| 02 | Frais d’enquêtes, d’études et de | 200 000 |  | 200 000 | 200 000 |
-| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | 88 803 |  | 88 803 |  |
-| Total des CP prévus en LFI |  | 200 000 | 217 200 000 | 217 400 000 | 217 400 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+35 000 000 |  | \+35 000 000 |  |
-| Total des CP ouverts |  | 252 400 000 |  | 252 400 000 |  |
-| Total des CP consommés |  | 88 803 | 204 356 000 | 204 444 803 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution à l’exploitation des | Prévision LFI 2013 |  | 217 200 000 | 217 200 000 | 217 200 000 |
+| + | services nationaux de transport conventionnés | Consommation 2013 |  | 204 356 000 | 204 356 000 |  |
+| 02 | Frais d’enquêtes, d’études et de | Prévision LFI 2013 | 200 000 |  | 200 000 | 200 000 |
+| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Consommation 2013 | 88 803 |  | 88 803 |  |
+| Total des CP prévus en LFI |  |  | 200 000 | 217 200 000 | 217 400 000 | 217 400 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+35 000 000 |  | \+35 000 000 |  |
+| Total des CP ouverts |  |  | 252 400 000 |  | 252 400 000 |  |
+| Total des CP consommés |  |  | 88 803 | 204 356 000 | 204 444 803 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -506,20 +500,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p024-t221 pages=24 -->
+<!-- tableau id=p024-t221 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des |  | 217 200 000 | 217 200 000 |  | 217 200 000 | 217 200 000 |
-| + | services nationaux de transport conventionnés |  | 217 265 028 | 217 265 028 |  | 204 356 000 | 204 356 000 |
-| 02 | Frais d’enquêtes, d’études et de |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
-| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés |  | 131 919 | 131 919 |  | 88 803 | 88 803 |
-| Total des crédits prévus en LFI |  |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+10 000 000 | \+10 000 000 | 0 | \+35 000 000 | \+35 000 000 |
-| Total des crédits ouverts |  | 0 | 227 400 000 | 227 400 000 | 0 | 252 400 000 | 252 400 000 |
-| Total des crédits consommés |  |  | 217 396 947 | 217 396 947 |  | 204 444 803 | 204 444 803 |
-| Crédits ouverts - crédits consommés |  | 0 | \+10 003 053 | \+10 003 053 | 0 | \+47 955 197 | \+47 955 197 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution à l’exploitation des | Prévision LFI |  | 217 200 000 | 217 200 000 |  | 217 200 000 | 217 200 000 |
+| + | services nationaux de transport conventionnés | Consommation |  | 217 265 028 | 217 265 028 |  | 204 356 000 | 204 356 000 |
+| 02 | Frais d’enquêtes, d’études et de | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
+| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Consommation |  | 131 919 | 131 919 |  | 88 803 | 88 803 |
+| Total des crédits prévus en LFI |  |  |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+10 000 000 | \+10 000 000 | 0 | \+35 000 000 | \+35 000 000 |
+| Total des crédits ouverts |  |  | 0 | 227 400 000 | 227 400 000 | 0 | 252 400 000 | 252 400 000 |
+| Total des crédits consommés |  |  |  | 217 396 947 | 217 396 947 |  | 204 444 803 | 204 444 803 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+10 003 053 | \+10 003 053 | 0 | \+47 955 197 | \+47 955 197 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI Les modalités de paiement de la compensation à la SNCF pour l’exploitation des trains d’équilibre du territoire prévoient que le solde de la compensation dû au titre de l’année n-1 est versé en année n. Aussi, en année n-1, l’ensemble de la compensation prévisionnelle est engagé, mais les crédits de paiement sont consommés en année n-1 pour verser un acompte à la compensation et en année n pour le paiement du solde de la compensation. En 2013, le solde pour la compensation dû au titre de 2012 a été inférieur de 13 M€, au montant de 35 M€ prévisionnel qui avait été engagé en 2012. Aussi, l’ouverture d’autorisations d’engagement à hauteur de 10 M€, actée par la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, a pour but de rendre possible la consommation de 10 M€ de crédits de paiement qui avaient été ouverts en 2012 mais n’ont, pour autant, pas été consommés en 2013. Par ailleurs, le fonctionnement du compte d’affectation spéciale explique l’inscription en ouvertures de 35 M€ de crédits : ces crédits proviennent de crédits non consommés la première année de fonctionnement du compte d’affectation spéciale et qui depuis lors ont été reportés. L’ensemble de ces éléments et en particulier les écarts entre les prévisions LFI et la consommation des crédits sont exposés en détail au point suivant relatif à la justification par action.

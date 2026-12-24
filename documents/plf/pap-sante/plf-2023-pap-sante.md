@@ -315,35 +315,35 @@ Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, aux derni
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 209 477 535 |  |  | 212 777 535 |  |  |
-| + | 212 791 268 | \+1,58 % |  | 216 091 268 | \+1,56 % |  |
-| 11 – Pilotage de la politique de santé publique | 68 634 965 |  |  | 70 634 965 |  |  |
-| + | 66 478 090 | -3,14 % |  | 68 478 090 | -3,05 % |  |
-| 12 – Santé des populations | 1 230 000 |  |  | 1 230 000 |  |  |
-| + | 1 230 000 |  |  | 1 230 000 |  |  |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 50 808 959 |  |  | 50 808 959 |  |  |
-| + | 52 068 567 | \+2,48 % |  | 52 068 567 | \+2,48 % |  |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 27 863 046 |  |  | 27 863 046 |  |  |
-| + | 29 874 046 | \+7,22 % |  | 29 874 046 | \+7,22 % |  |
-| 16 – Veille et sécurité sanitaire | 1 610 000 |  |  | 1 610 000 |  |  |
-| + | 3 610 000 | \+124,22 % |  | 3 610 000 | \+124,22 % |  |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 4 179 000 |  |  | 4 179 000 |  |  |
-| + | 4 379 000 | \+4,79 % |  | 4 379 000 | \+4,79 % |  |
-| 19 – Modernisation de l'offre de soins | 55 151 565 |  |  | 56 451 565 |  |  |
-| + | 55 151 565 |  |  | 56 451 565 |  |  |
-| 183 – Protection maladie | 1 086 950 000 |  |  | 1 086 950 000 |  |  |
-| + | 1 220 300 000 | \+12,27 % |  | 1 220 300 000 | \+12,27 % |  |
-| 02 – Aide médicale de l'Etat | 1 078 950 000 |  |  | 1 078 950 000 |  |  |
-| + | 1 212 300 000 | \+12,36 % |  | 1 212 300 000 | \+12,36 % |  |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 |  |  | 8 000 000 |  |  |
-| + | 8 000 000 |  |  | 8 000 000 |  |  |
-| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
-| 02 – Ségur investissement du PNRR | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
-| Totaux | 1 296 427 535 |  |  | 1 299 727 535 |  |  |
-| + | 3 363 491 268 | \+159,44 % |  | 3 366 791 268 | \+159,04 % |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2022|PLF 2023" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | LFI 2022 | 209 477 535 |  |  | 212 777 535 |  |  |
+| + | PLF 2023 | 212 791 268 | \+1,58 % |  | 216 091 268 | \+1,56 % |  |
+| 11 – Pilotage de la politique de santé publique | LFI 2022 | 68 634 965 |  |  | 70 634 965 |  |  |
+| + | PLF 2023 | 66 478 090 | -3,14 % |  | 68 478 090 | -3,05 % |  |
+| 12 – Santé des populations | LFI 2022 | 1 230 000 |  |  | 1 230 000 |  |  |
+| + | PLF 2023 | 1 230 000 |  |  | 1 230 000 |  |  |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | LFI 2022 | 50 808 959 |  |  | 50 808 959 |  |  |
+| + | PLF 2023 | 52 068 567 | \+2,48 % |  | 52 068 567 | \+2,48 % |  |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | LFI 2022 | 27 863 046 |  |  | 27 863 046 |  |  |
+| + | PLF 2023 | 29 874 046 | \+7,22 % |  | 29 874 046 | \+7,22 % |  |
+| 16 – Veille et sécurité sanitaire | LFI 2022 | 1 610 000 |  |  | 1 610 000 |  |  |
+| + | PLF 2023 | 3 610 000 | \+124,22 % |  | 3 610 000 | \+124,22 % |  |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | LFI 2022 | 4 179 000 |  |  | 4 179 000 |  |  |
+| + | PLF 2023 | 4 379 000 | \+4,79 % |  | 4 379 000 | \+4,79 % |  |
+| 19 – Modernisation de l'offre de soins | LFI 2022 | 55 151 565 |  |  | 56 451 565 |  |  |
+| + | PLF 2023 | 55 151 565 |  |  | 56 451 565 |  |  |
+| 183 – Protection maladie | LFI 2022 | 1 086 950 000 |  |  | 1 086 950 000 |  |  |
+| + | PLF 2023 | 1 220 300 000 | \+12,27 % |  | 1 220 300 000 | \+12,27 % |  |
+| 02 – Aide médicale de l'Etat | LFI 2022 | 1 078 950 000 |  |  | 1 078 950 000 |  |  |
+| + | PLF 2023 | 1 212 300 000 | \+12,36 % |  | 1 212 300 000 | \+12,36 % |  |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2022 | 8 000 000 |  |  | 8 000 000 |  |  |
+| + | PLF 2023 | 8 000 000 |  |  | 8 000 000 |  |  |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | PLF 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
+| 02 – Ségur investissement du PNRR | PLF 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
+| Totaux | LFI 2022 | 1 296 427 535 |  |  | 1 299 727 535 |  |  |
+| + | PLF 2023 | 3 363 491 268 | \+159,44 % |  | 3 366 791 268 | \+159,04 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -782,52 +782,52 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t263 pages=28 -->
+<!-- tableau id=p028-t263 pages=28 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique | 0 | 16 325 612 | 52 309 353 | 68 634 965 | 0 |
-| + | 0 | 29 565 434 | 36 912 656 | 66 478 090 | 0 |
-| 12 – Santé des populations | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
-| + | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 0 | 40 917 959 | 9 891 000 | 50 808 959 | 0 |
-| + | 0 | 40 917 959 | 11 150 608 | 52 068 567 | 0 |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 0 | 24 953 046 | 2 910 000 | 27 863 046 | 0 |
-| + | 0 | 26 193 046 | 3 681 000 | 29 874 046 | 0 |
-| 16 – Veille et sécurité sanitaire | 0 | 1 110 000 | 500 000 | 1 610 000 | 0 |
-| + | 0 | 3 210 000 | 400 000 | 3 610 000 | 0 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 0 | 0 | 4 179 000 | 4 179 000 | 0 |
-| + | 0 | 0 | 4 379 000 | 4 379 000 | 0 |
-| 19 – Modernisation de l'offre de soins | 1 000 000 | 3 802 471 | 50 349 094 | 55 151 565 | 0 |
-| + | 1 000 000 | 3 802 471 | 50 349 094 | 55 151 565 | 0 |
-| Totaux | 1 000 000 | 87 109 088 | 121 368 447 | 209 477 535 | 0 |
-| + | 1 000 000 | 103 688 910 | 108 102 358 | 212 791 268 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | LFI 2022 | 0 | 16 325 612 | 52 309 353 | 68 634 965 | 0 |
+| + | PLF 2023 | 0 | 29 565 434 | 36 912 656 | 66 478 090 | 0 |
+| 12 – Santé des populations | LFI 2022 | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | LFI 2022 | 0 | 40 917 959 | 9 891 000 | 50 808 959 | 0 |
+| + | PLF 2023 | 0 | 40 917 959 | 11 150 608 | 52 068 567 | 0 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | LFI 2022 | 0 | 24 953 046 | 2 910 000 | 27 863 046 | 0 |
+| + | PLF 2023 | 0 | 26 193 046 | 3 681 000 | 29 874 046 | 0 |
+| 16 – Veille et sécurité sanitaire | LFI 2022 | 0 | 1 110 000 | 500 000 | 1 610 000 | 0 |
+| + | PLF 2023 | 0 | 3 210 000 | 400 000 | 3 610 000 | 0 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | LFI 2022 | 0 | 0 | 4 179 000 | 4 179 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 4 379 000 | 4 379 000 | 0 |
+| 19 – Modernisation de l'offre de soins | LFI 2022 | 1 000 000 | 3 802 471 | 50 349 094 | 55 151 565 | 0 |
+| + | PLF 2023 | 1 000 000 | 3 802 471 | 50 349 094 | 55 151 565 | 0 |
+| Totaux | LFI 2022 | 1 000 000 | 87 109 088 | 121 368 447 | 209 477 535 | 0 |
+| + | PLF 2023 | 1 000 000 | 103 688 910 | 108 102 358 | 212 791 268 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p028-t527 pages=28 -->
+<!-- tableau id=p028-t527 pages=28 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé publique | 0 | 16 325 612 | 54 309 353 | 70 634 965 | 0 |
-| + | 0 | 29 565 434 | 38 912 656 | 68 478 090 | 0 |
-| 12 – Santé des populations | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
-| + | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
-| 14 – Prévention des maladies chroniques et qualité de vie des malades | 0 | 40 917 959 | 9 891 000 | 50 808 959 | 0 |
-| + | 0 | 40 917 959 | 11 150 608 | 52 068 567 | 0 |
-| 15 – Prévention des risques liés à l'environnement et à l'alimentation | 0 | 24 953 046 | 2 910 000 | 27 863 046 | 0 |
-| + | 0 | 26 193 046 | 3 681 000 | 29 874 046 | 0 |
-| 16 – Veille et sécurité sanitaire | 0 | 1 110 000 | 500 000 | 1 610 000 | 0 |
-| + | 0 | 3 210 000 | 400 000 | 3 610 000 | 0 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | 0 | 0 | 4 179 000 | 4 179 000 | 0 |
-| + | 0 | 0 | 4 379 000 | 4 379 000 | 0 |
-| 19 – Modernisation de l'offre de soins | 1 000 000 | 3 802 471 | 51 649 094 | 56 451 565 | 0 |
-| + | 1 000 000 | 3 802 471 | 51 649 094 | 56 451 565 | 0 |
-| Totaux | 1 000 000 | 87 109 088 | 124 668 447 | 212 777 535 | 0 |
-| + | 1 000 000 | 103 688 910 | 111 402 358 | 216 091 268 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé publique | LFI 2022 | 0 | 16 325 612 | 54 309 353 | 70 634 965 | 0 |
+| + | PLF 2023 | 0 | 29 565 434 | 38 912 656 | 68 478 090 | 0 |
+| 12 – Santé des populations | LFI 2022 | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 1 230 000 | 1 230 000 | 0 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | LFI 2022 | 0 | 40 917 959 | 9 891 000 | 50 808 959 | 0 |
+| + | PLF 2023 | 0 | 40 917 959 | 11 150 608 | 52 068 567 | 0 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | LFI 2022 | 0 | 24 953 046 | 2 910 000 | 27 863 046 | 0 |
+| + | PLF 2023 | 0 | 26 193 046 | 3 681 000 | 29 874 046 | 0 |
+| 16 – Veille et sécurité sanitaire | LFI 2022 | 0 | 1 110 000 | 500 000 | 1 610 000 | 0 |
+| + | PLF 2023 | 0 | 3 210 000 | 400 000 | 3 610 000 | 0 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | LFI 2022 | 0 | 0 | 4 179 000 | 4 179 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 4 379 000 | 4 379 000 | 0 |
+| 19 – Modernisation de l'offre de soins | LFI 2022 | 1 000 000 | 3 802 471 | 51 649 094 | 56 451 565 | 0 |
+| + | PLF 2023 | 1 000 000 | 3 802 471 | 51 649 094 | 56 451 565 | 0 |
+| Totaux | LFI 2022 | 1 000 000 | 87 109 088 | 124 668 447 | 212 777 535 | 0 |
+| + | PLF 2023 | 1 000 000 | 103 688 910 | 111 402 358 | 216 091 268 | 0 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -835,58 +835,58 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p029-t226 pages=29 -->
+<!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| 3 - Dépenses de fonctionnement | 87 109 088 |  | 87 109 088 |  |
-| + | 103 688 910 |  | 103 688 910 |  |
-| + | 110 188 910 |  | 110 188 910 |  |
-| + | 110 888 910 |  | 110 888 910 |  |
-| 6 - Dépenses d’intervention | 121 368 447 |  | 124 668 447 |  |
-| + | 108 102 358 |  | 111 402 358 |  |
-| + | 119 612 233 |  | 122 912 233 |  |
-| + | 119 312 233 |  | 122 612 233 |  |
-| Totaux | 209 477 535 |  | 212 777 535 |  |
-| + | 212 791 268 |  | 216 091 268 |  |
-| + | 230 801 143 |  | 234 101 143 |  |
-| + | 231 201 143 |  | 234 501 143 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 1 000 000 |  | 1 000 000 |  |
+| + | PLF 2023 | 1 000 000 |  | 1 000 000 |  |
+| + | Prévision indicative 2024 | 1 000 000 |  | 1 000 000 |  |
+| + | Prévision indicative 2025 | 1 000 000 |  | 1 000 000 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 87 109 088 |  | 87 109 088 |  |
+| + | PLF 2023 | 103 688 910 |  | 103 688 910 |  |
+| + | Prévision indicative 2024 | 110 188 910 |  | 110 188 910 |  |
+| + | Prévision indicative 2025 | 110 888 910 |  | 110 888 910 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 121 368 447 |  | 124 668 447 |  |
+| + | PLF 2023 | 108 102 358 |  | 111 402 358 |  |
+| + | Prévision indicative 2024 | 119 612 233 |  | 122 912 233 |  |
+| + | Prévision indicative 2025 | 119 312 233 |  | 122 612 233 |  |
+| Totaux | LFI 2022 | 209 477 535 |  | 212 777 535 |  |
+| + | PLF 2023 | 212 791 268 |  | 216 091 268 |  |
+| + | Prévision indicative 2024 | 230 801 143 |  | 234 101 143 |  |
+| + | Prévision indicative 2025 | 231 201 143 |  | 234 501 143 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p029-t554 pages=29-30 -->
+<!-- tableau id=p029-t554 pages=29-30 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| 21 – Rémunérations d’activité | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| 3 – Dépenses de fonctionnement | 87 109 088 |  | 87 109 088 |  |
-| + | 103 688 910 |  | 103 688 910 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 20 278 083 |  | 20 278 083 |  |
-| + | 36 237 905 |  | 36 237 905 |  |
-| 32 – Subventions pour charges de service public | 66 831 005 |  | 66 831 005 |  |
-| + | 67 451 005 |  | 67 451 005 |  |
-| 6 – Dépenses d’intervention | 121 368 447 |  | 124 668 447 |  |
-| + | 108 102 358 |  | 111 402 358 |  |
-| 61 – Transferts aux ménages | 43 236 148 |  | 43 236 148 |  |
-| + | 32 379 273 |  | 32 379 273 |  |
-| 62 – Transferts aux entreprises | 2 060 000 |  | 2 060 000 |  |
-| + | 2 520 000 |  | 2 520 000 |  |
-| 63 – Transferts aux collectivités territoriales | 666 667 |  | 2 666 667 |  |
-| + |  |  | 2 000 000 |  |
-| 64 – Transferts aux autres collectivités | 75 405 632 |  | 76 705 632 |  |
-| + | 73 203 085 |  | 74 503 085 |  |
-| Totaux | 209 477 535 |  | 212 777 535 |  |
-| + | 212 791 268 |  | 216 091 268 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 1 000 000 |  | 1 000 000 |  |
+| + | PLF 2023 | 1 000 000 |  | 1 000 000 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 1 000 000 |  | 1 000 000 |  |
+| + | PLF 2023 | 1 000 000 |  | 1 000 000 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 87 109 088 |  | 87 109 088 |  |
+| + | PLF 2023 | 103 688 910 |  | 103 688 910 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 20 278 083 |  | 20 278 083 |  |
+| + | PLF 2023 | 36 237 905 |  | 36 237 905 |  |
+| 32 – Subventions pour charges de service public | LFI 2022 | 66 831 005 |  | 66 831 005 |  |
+| + | PLF 2023 | 67 451 005 |  | 67 451 005 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 121 368 447 |  | 124 668 447 |  |
+| + | PLF 2023 | 108 102 358 |  | 111 402 358 |  |
+| 61 – Transferts aux ménages | LFI 2022 | 43 236 148 |  | 43 236 148 |  |
+| + | PLF 2023 | 32 379 273 |  | 32 379 273 |  |
+| 62 – Transferts aux entreprises | LFI 2022 | 2 060 000 |  | 2 060 000 |  |
+| + | PLF 2023 | 2 520 000 |  | 2 520 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 666 667 |  | 2 666 667 |  |
+| + | PLF 2023 |  |  | 2 000 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 75 405 632 |  | 76 705 632 |  |
+| + | PLF 2023 | 73 203 085 |  | 74 503 085 |  |
+| Totaux | LFI 2022 | 209 477 535 |  | 212 777 535 |  |
+| + | PLF 2023 | 212 791 268 |  | 216 091 268 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -2227,32 +2227,32 @@ Au-delà d’une cible légèrement relevée à 97 % à partir de 2024, il deme
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p071-t263 pages=71 -->
+<!-- tableau id=p071-t263 pages=71 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Aide médicale de l'Etat | 1 078 950 000 | 0 |
-| + | 1 212 300 000 | 0 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 | 0 |
-| + | 8 000 000 | 0 |
-| Totaux | 1 086 950 000 | 0 |
-| + | 1 220 300 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | LFI 2022 | 1 078 950 000 | 0 |
+| + | PLF 2023 | 1 212 300 000 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2022 | 8 000 000 | 0 |
+| + | PLF 2023 | 8 000 000 | 0 |
+| Totaux | LFI 2022 | 1 086 950 000 | 0 |
+| + | PLF 2023 | 1 220 300 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p071-t419 pages=71 -->
+<!-- tableau id=p071-t419 pages=71 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Aide médicale de l'Etat | 1 078 950 000 | 0 |
-| + | 1 212 300 000 | 0 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante | 8 000 000 | 0 |
-| + | 8 000 000 | 0 |
-| Totaux | 1 086 950 000 | 0 |
-| + | 1 220 300 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | LFI 2022 | 1 078 950 000 | 0 |
+| + | PLF 2023 | 1 212 300 000 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2022 | 8 000 000 | 0 |
+| + | PLF 2023 | 8 000 000 | 0 |
+| Totaux | LFI 2022 | 1 086 950 000 | 0 |
+| + | PLF 2023 | 1 220 300 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2260,34 +2260,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p072-t226 pages=72 -->
+<!-- tableau id=p072-t226 pages=72 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 - Dépenses d’intervention | 1 086 950 000 |  | 1 086 950 000 |  |
-| + | 1 220 300 000 |  | 1 220 300 000 |  |
-| + | 1 272 300 000 |  | 1 272 300 000 |  |
-| + | 1 328 300 000 |  | 1 328 300 000 |  |
-| Totaux | 1 086 950 000 |  | 1 086 950 000 |  |
-| + | 1 220 300 000 |  | 1 220 300 000 |  |
-| + | 1 272 300 000 |  | 1 272 300 000 |  |
-| + | 1 328 300 000 |  | 1 328 300 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2022 | 1 086 950 000 |  | 1 086 950 000 |  |
+| + | PLF 2023 | 1 220 300 000 |  | 1 220 300 000 |  |
+| + | Prévision indicative 2024 | 1 272 300 000 |  | 1 272 300 000 |  |
+| + | Prévision indicative 2025 | 1 328 300 000 |  | 1 328 300 000 |  |
+| Totaux | LFI 2022 | 1 086 950 000 |  | 1 086 950 000 |  |
+| + | PLF 2023 | 1 220 300 000 |  | 1 220 300 000 |  |
+| + | Prévision indicative 2024 | 1 272 300 000 |  | 1 272 300 000 |  |
+| + | Prévision indicative 2025 | 1 328 300 000 |  | 1 328 300 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p072-t479 pages=72 -->
+<!-- tableau id=p072-t479 pages=72 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 1 086 950 000 |  | 1 086 950 000 |  |
-| + | 1 220 300 000 |  | 1 220 300 000 |  |
-| 61 – Transferts aux ménages | 1 086 950 000 |  | 1 086 950 000 |  |
-| + | 1 220 300 000 |  | 1 220 300 000 |  |
-| Totaux | 1 086 950 000 |  | 1 086 950 000 |  |
-| + | 1 220 300 000 |  | 1 220 300 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2022 | 1 086 950 000 |  | 1 086 950 000 |  |
+| + | PLF 2023 | 1 220 300 000 |  | 1 220 300 000 |  |
+| 61 – Transferts aux ménages | LFI 2022 | 1 086 950 000 |  | 1 086 950 000 |  |
+| + | PLF 2023 | 1 220 300 000 |  | 1 220 300 000 |  |
+| Totaux | LFI 2022 | 1 086 950 000 |  | 1 086 950 000 |  |
+| + | PLF 2023 | 1 220 300 000 |  | 1 220 300 000 |  |
 <!-- /tableau -->
 
 <!-- p. 73 -->

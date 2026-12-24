@@ -138,16 +138,16 @@ Afin d'aider les ménages propriétaires de véhicules anciens et polluants à a
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t243 pages=10 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres |  | 266 000 000 | 266 000 000 |  |
-| + |  | 183 577 066 | 185 818 093 |  |
-| Contribution au financement de l'attribution d'aides au retrait de véhicules polluants |  | 122 000 000 | 122 000 000 |  |
-| + |  | 365 000 000 | 365 000 000 |  |
-| Total | 388 000 000 | 388 000 000 | 388 000 000 | 0 |
-| + | 596 939 284 | 548 577 066 | 550 818 093 | \+46 121 191 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+46 121 191 |
+<!-- tableau id=p010-t243 pages=10 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres | Prévision LFI |  | 266 000 000 | 266 000 000 |  |
+| + | Exécution |  | 183 577 066 | 185 818 093 |  |
+| Contribution au financement de l'attribution d'aides au retrait de véhicules polluants | Prévision LFI |  | 122 000 000 | 122 000 000 |  |
+| + | Exécution |  | 365 000 000 | 365 000 000 |  |
+| Total | Prévision LFI | 388 000 000 | 388 000 000 | 388 000 000 | 0 |
+| + | Exécution | 596 939 284 | 548 577 066 | 550 818 093 | \+46 121 191 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+46 121 191 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

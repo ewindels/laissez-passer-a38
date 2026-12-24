@@ -94,17 +94,17 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 #### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t539 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 01 – Provision relative aux rémunérations publiques | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 552 – Dépenses accidentelles et imprévisibles | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 01 – Dépenses accidentelles et imprévisibles | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
-| + | 0 | 0 | 0 | 0 |
+<!-- tableau id=p008-t539 pages=8 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | Prévision LFI y.c. FdC et AdP | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Provision relative aux rémunérations publiques | Prévision LFI y.c. FdC et AdP | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 552 – Dépenses accidentelles et imprévisibles | Prévision LFI y.c. FdC et AdP | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Dépenses accidentelles et imprévisibles | Prévision LFI y.c. FdC et AdP | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -112,25 +112,25 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 #### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t239 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| › Titre 2. Dépenses de personnel | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 552 – Dépenses accidentelles et imprévisibles | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| › Titre 3. Dépenses de fonctionnement | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| Total | 810 526 298 | 525 000 000 | 510 526 298 | 225 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| Titre 2. Dépenses de personnel | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| Autres dépenses : | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| › Titre 3. Dépenses de fonctionnement | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
-| + | 0 | 0 | 0 | 0 |
+<!-- tableau id=p009-t239 pages=9 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | Prévision LFI y.c. FdC et AdP | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| › Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 552 – Dépenses accidentelles et imprévisibles | Prévision LFI y.c. FdC et AdP | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Total | Prévision LFI y.c. FdC et AdP | 810 526 298 | 525 000 000 | 510 526 298 | 225 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 285 526 298 | 100 000 000 | 285 526 298 | 100 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

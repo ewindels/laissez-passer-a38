@@ -81,47 +81,47 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 
 Avertissement
 
-<!-- tableau id=p008-t271 pages=8 -->
+<!-- tableau id=p008-t271 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 L'ensemble des dépenses de la dotation du Sénat a été techniquement imputé sur l'action 1. La ventilation effective des dépenses est présentée page 13.
 
-| Numéro et intitulé de la dotation et de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 501 Présidence de la République | 32 465 683 | 31 783 605 | 32 465 683 | 31 783 605 |
-| + | 32 465 683 | 34 283 605 | 32 465 683 | 34 283 605 |
-| › 01 Présidence de la République | 32 465 683 | 31 783 605 | 32 465 683 | 31 783 605 |
-| + | 32 465 683 | 34 283 605 | 32 465 683 | 34 283 605 |
-| 511 Assemblée nationale | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
-| + | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
-| › 01 Assemblée nationale | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
-| + | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
-| 521 Sénat | 308 917 700 | 314 487 165 | 308 917 700 | 314 487 165 |
-| + | 308 917 700 | 314 487 165 | 308 917 700 | 314 487 165 |
-| › 01 Sénat | 295 903 800 | 301 865 785 | 295 903 800 | 301 865 785 |
-| + | 295 903 800 | 314 487 165 | 295 903 800 | 314 487 165 |
-| › 02 Jardin du Luxembourg | 11 514 000 | 11 405 380 | 11 514 000 | 11 405 380 |
-| + | 11 514 000 |  | 11 514 000 |  |
-| › 03 Musée du Luxembourg | 1 499 900 | 1 216 000 | 1 499 900 | 1 216 000 |
-| + | 1 499 900 |  | 1 499 900 |  |
-| 541 La chaîne parlementaire | 21 741 000 | 26 345 000 | 21 741 000 | 26 345 000 |
-| + | 21 741 000 | 26 345 000 | 21 741 000 | 26 345 000 |
-| › 01 La chaîne parlementaire - Assemblée nationale | 11 000 000 | 12 750 000 | 11 000 000 | 12 750 000 |
-| + | 11 000 000 | 12 750 000 | 11 000 000 | 12 750 000 |
-| › 02 Public Sénat | 10 741 000 | 13 595 000 | 10 741 000 | 13 595 000 |
-| + | 10 741 000 | 13 595 000 | 10 741 000 | 13 595 000 |
-| 531 Conseil constitutionnel | 5 732 000 | 7 242 000 | 5 732 000 | 7 242 000 |
-| + | 6 309 473 | 7 242 000 | 6 309 473 | 7 242 000 |
-| › 01 Conseil constitutionnel | 5 732 000 | 7 242 000 | 5 732 000 | 7 242 000 |
-| + | 6 309 473 | 7 242 000 | 6 309 473 | 7 242 000 |
-| 532 Haute Cour de justice | 0 | 0 | 0 | 0 |
-| › 01 Haute Cour de Justice | 0 | 0 | 0 | 0 |
-| 533 Cour de justice de la République | 945 900 | 886 680 | 945 900 | 886 680 |
-| + | 945 900 | 746 680 | 677 363 | 694 004 |
-| › 01 Cour de justice de la République | 945 900 | 886 680 | 945 900 | 886 680 |
-| + | 945 900 | 746 680 | 677 363 | 694 004 |
-| 542 Indemnités des représentants français au Parlement européen |  | 8 022 500 |  | 8 022 500 |
-| + (nouveau) |  | 8 022 500 |  | 8 022 500 |
-| › 01 Indemnités des représentants français au Parlement européen (nouveau) |  | 8 022 500 |  | 8 022 500 |
-| + |  | 8 022 500 |  | 8 022 500 |
+| Numéro et intitulé de la dotation et de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 501 Présidence de la République | Prévision LFI y.c. FDC et ADP | 32 465 683 | 31 783 605 | 32 465 683 | 31 783 605 |
+| + | Consommation | 32 465 683 | 34 283 605 | 32 465 683 | 34 283 605 |
+| › 01 Présidence de la République | Prévision LFI y.c. FDC et ADP | 32 465 683 | 31 783 605 | 32 465 683 | 31 783 605 |
+| + | Consommation | 32 465 683 | 34 283 605 | 32 465 683 | 34 283 605 |
+| 511 Assemblée nationale | Prévision LFI y.c. FDC et ADP | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
+| + | Consommation | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
+| › 01 Assemblée nationale | Prévision LFI y.c. FDC et ADP | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
+| + | Consommation | 502 179 400 | 529 935 000 | 502 179 400 | 529 935 000 |
+| 521 Sénat | Prévision LFI y.c. FDC et ADP | 308 917 700 | 314 487 165 | 308 917 700 | 314 487 165 |
+| + | Consommation | 308 917 700 | 314 487 165 | 308 917 700 | 314 487 165 |
+| › 01 Sénat | Prévision LFI y.c. FDC et ADP | 295 903 800 | 301 865 785 | 295 903 800 | 301 865 785 |
+| + | Consommation | 295 903 800 | 314 487 165 | 295 903 800 | 314 487 165 |
+| › 02 Jardin du Luxembourg | Prévision LFI y.c. FDC et ADP | 11 514 000 | 11 405 380 | 11 514 000 | 11 405 380 |
+| + | Consommation | 11 514 000 |  | 11 514 000 |  |
+| › 03 Musée du Luxembourg | Prévision LFI y.c. FDC et ADP | 1 499 900 | 1 216 000 | 1 499 900 | 1 216 000 |
+| + | Consommation | 1 499 900 |  | 1 499 900 |  |
+| 541 La chaîne parlementaire | Prévision LFI y.c. FDC et ADP | 21 741 000 | 26 345 000 | 21 741 000 | 26 345 000 |
+| + | Consommation | 21 741 000 | 26 345 000 | 21 741 000 | 26 345 000 |
+| › 01 La chaîne parlementaire - Assemblée nationale | Prévision LFI y.c. FDC et ADP | 11 000 000 | 12 750 000 | 11 000 000 | 12 750 000 |
+| + | Consommation | 11 000 000 | 12 750 000 | 11 000 000 | 12 750 000 |
+| › 02 Public Sénat | Prévision LFI y.c. FDC et ADP | 10 741 000 | 13 595 000 | 10 741 000 | 13 595 000 |
+| + | Consommation | 10 741 000 | 13 595 000 | 10 741 000 | 13 595 000 |
+| 531 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 5 732 000 | 7 242 000 | 5 732 000 | 7 242 000 |
+| + | Consommation | 6 309 473 | 7 242 000 | 6 309 473 | 7 242 000 |
+| › 01 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 5 732 000 | 7 242 000 | 5 732 000 | 7 242 000 |
+| + | Consommation | 6 309 473 | 7 242 000 | 6 309 473 | 7 242 000 |
+| 532 Haute Cour de justice |  | 0 | 0 | 0 | 0 |
+| › 01 Haute Cour de Justice |  | 0 | 0 | 0 | 0 |
+| 533 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 945 900 | 886 680 | 945 900 | 886 680 |
+| + | Consommation | 945 900 | 746 680 | 677 363 | 694 004 |
+| › 01 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 945 900 | 886 680 | 945 900 | 886 680 |
+| + | Consommation | 945 900 | 746 680 | 677 363 | 694 004 |
+| 542 Indemnités des représentants français au Parlement européen | Prévision LFI y.c. FDC et ADP |  | 8 022 500 |  | 8 022 500 |
+| + (nouveau) | Consommation |  | 8 022 500 |  | 8 022 500 |
+| › 01 Indemnités des représentants français au Parlement européen (nouveau) | Prévision LFI y.c. FDC et ADP |  | 8 022 500 |  | 8 022 500 |
+| + | Consommation |  | 8 022 500 |  | 8 022 500 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

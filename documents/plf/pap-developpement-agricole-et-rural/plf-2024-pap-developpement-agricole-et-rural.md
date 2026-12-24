@@ -190,18 +190,18 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Section / Programme 2024 2025 2026 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 775 - Développement et transfert en agriculture |  | 62 930 000 | 62 930 000 |  |
-| + |  | 62 930 000 | 62 930 000 |  |
-| + |  | 62 930 000 | 62 930 000 |  |
-| 776 - Recherche appliquée et innovation en agriculture |  | 78 070 000 | 78 070 000 |  |
-| + |  | 78 070 000 | 78 070 000 |  |
-| + |  | 78 070 000 | 78 070 000 |  |
-| Total | 141 000 000 | 141 000 000 | 141 000 000 |  |
-| + | 141 000 000 | 141 000 000 | 141 000 000 |  |
-| + | 141 000 000 | 141 000 000 | 141 000 000 |  |
+<!-- tableau id=p012-t250 pages=12 lignes=2024|2025|2026 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 775 - Développement et transfert en agriculture | 2024 |  | 62 930 000 | 62 930 000 |  |
+| + | 2025 |  | 62 930 000 | 62 930 000 |  |
+| + | 2026 |  | 62 930 000 | 62 930 000 |  |
+| 776 - Recherche appliquée et innovation en agriculture | 2024 |  | 78 070 000 | 78 070 000 |  |
+| + | 2025 |  | 78 070 000 | 78 070 000 |  |
+| + | 2026 |  | 78 070 000 | 78 070 000 |  |
+| Total | 2024 | 141 000 000 | 141 000 000 | 141 000 000 |  |
+| + | 2025 | 141 000 000 | 141 000 000 | 141 000 000 |  |
+| + | 2026 | 141 000 000 | 141 000 000 | 141 000 000 |  |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -223,23 +223,23 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 60 480 000 |  |  | 60 480 000 |  |  |
-| + | 62 930 000 | \+4,05 % |  | 62 930 000 | \+4,05 % |  |
-| 01 – Développement et transfert | 60 405 600 |  |  | 60 405 600 |  |  |
-| + | 62 855 600 | \+4,06 % |  | 62 855 600 | \+4,06 % |  |
-| 02 – Fonction support | 74 400 |  |  | 74 400 |  |  |
-| + | 74 400 |  |  | 74 400 |  |  |
-| 776 – Recherche appliquée et innovation en agriculture | 65 520 000 |  |  | 65 520 000 |  |  |
-| + | 78 070 000 | \+19,15 % |  | 78 070 000 | \+19,15 % |  |
-| 01 – Recherche appliquée et innovation | 65 020 000 |  |  | 65 020 000 |  |  |
-| + | 77 570 000 | \+19,30 % |  | 77 570 000 | \+19,30 % |  |
-| 02 – Fonction support | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| Totaux | 126 000 000 |  |  | 126 000 000 |  |  |
-| + | 141 000 000 | \+11,90 % |  | 141 000 000 | \+11,90 % |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | LFI 2023 | 60 480 000 |  |  | 60 480 000 |  |  |
+| + | PLF 2024 | 62 930 000 | \+4,05 % |  | 62 930 000 | \+4,05 % |  |
+| 01 – Développement et transfert | LFI 2023 | 60 405 600 |  |  | 60 405 600 |  |  |
+| + | PLF 2024 | 62 855 600 | \+4,06 % |  | 62 855 600 | \+4,06 % |  |
+| 02 – Fonction support | LFI 2023 | 74 400 |  |  | 74 400 |  |  |
+| + | PLF 2024 | 74 400 |  |  | 74 400 |  |  |
+| 776 – Recherche appliquée et innovation en agriculture | LFI 2023 | 65 520 000 |  |  | 65 520 000 |  |  |
+| + | PLF 2024 | 78 070 000 | \+19,15 % |  | 78 070 000 | \+19,15 % |  |
+| 01 – Recherche appliquée et innovation | LFI 2023 | 65 020 000 |  |  | 65 020 000 |  |  |
+| + | PLF 2024 | 77 570 000 | \+19,30 % |  | 77 570 000 | \+19,30 % |  |
+| 02 – Fonction support | LFI 2023 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2024 | 500 000 |  |  | 500 000 |  |  |
+| Totaux | LFI 2023 | 126 000 000 |  |  | 126 000 000 |  |  |
+| + | PLF 2024 | 141 000 000 | \+11,90 % |  | 141 000 000 | \+11,90 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -247,37 +247,37 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 60 480 000 |  |  | 60 480 000 |  |  |
-| + | 62 930 000 | \+4,05 % |  | 62 930 000 | \+4,05 % |  |
-| + | 62 930 000 |  |  | 62 930 000 |  |  |
-| + | 62 930 000 |  |  | 62 930 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 74 400 |  |  | 74 400 |  |  |
-| + | 74 400 |  |  | 74 400 |  |  |
-| + | 74 400 |  |  | 74 400 |  |  |
-| + | 74 400 |  |  | 74 400 |  |  |
-| › Titre 6 – Dépenses d’intervention | 60 405 600 |  |  | 60 405 600 |  |  |
-| + | 62 855 600 | \+4,06 % |  | 62 855 600 | \+4,06 % |  |
-| + | 62 855 600 |  |  | 62 855 600 |  |  |
-| + | 62 855 600 |  |  | 62 855 600 |  |  |
-| 776 – Recherche appliquée et innovation en agriculture | 65 520 000 |  |  | 65 520 000 |  |  |
-| + | 78 070 000 | \+19,15 % |  | 78 070 000 | \+19,15 % |  |
-| + | 78 070 000 |  |  | 78 070 000 |  |  |
-| + | 78 070 000 |  |  | 78 070 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 65 020 000 |  |  | 65 020 000 |  |  |
-| + | 77 570 000 | \+19,30 % |  | 77 570 000 | \+19,30 % |  |
-| + | 77 570 000 |  |  | 77 570 000 |  |  |
-| + | 77 570 000 |  |  | 77 570 000 |  |  |
-| Totaux | 126 000 000 |  |  | 126 000 000 |  |  |
-| + | 141 000 000 | \+11,90 % |  | 141 000 000 | \+11,90 % |  |
-| + | 141 000 000 |  |  | 141 000 000 |  |  |
-| + | 141 000 000 |  |  | 141 000 000 |  |  |
+<!-- tableau id=p014-t250 pages=14 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | LFI 2023 | 60 480 000 |  |  | 60 480 000 |  |  |
+| + | PLF 2024 | 62 930 000 | \+4,05 % |  | 62 930 000 | \+4,05 % |  |
+| + | Prévision indicative 2025 | 62 930 000 |  |  | 62 930 000 |  |  |
+| + | Prévision indicative 2026 | 62 930 000 |  |  | 62 930 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 74 400 |  |  | 74 400 |  |  |
+| + | PLF 2024 | 74 400 |  |  | 74 400 |  |  |
+| + | Prévision indicative 2025 | 74 400 |  |  | 74 400 |  |  |
+| + | Prévision indicative 2026 | 74 400 |  |  | 74 400 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 60 405 600 |  |  | 60 405 600 |  |  |
+| + | PLF 2024 | 62 855 600 | \+4,06 % |  | 62 855 600 | \+4,06 % |  |
+| + | Prévision indicative 2025 | 62 855 600 |  |  | 62 855 600 |  |  |
+| + | Prévision indicative 2026 | 62 855 600 |  |  | 62 855 600 |  |  |
+| 776 – Recherche appliquée et innovation en agriculture | LFI 2023 | 65 520 000 |  |  | 65 520 000 |  |  |
+| + | PLF 2024 | 78 070 000 | \+19,15 % |  | 78 070 000 | \+19,15 % |  |
+| + | Prévision indicative 2025 | 78 070 000 |  |  | 78 070 000 |  |  |
+| + | Prévision indicative 2026 | 78 070 000 |  |  | 78 070 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2024 | 500 000 |  |  | 500 000 |  |  |
+| + | Prévision indicative 2025 | 500 000 |  |  | 500 000 |  |  |
+| + | Prévision indicative 2026 | 500 000 |  |  | 500 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 65 020 000 |  |  | 65 020 000 |  |  |
+| + | PLF 2024 | 77 570 000 | \+19,30 % |  | 77 570 000 | \+19,30 % |  |
+| + | Prévision indicative 2025 | 77 570 000 |  |  | 77 570 000 |  |  |
+| + | Prévision indicative 2026 | 77 570 000 |  |  | 77 570 000 |  |  |
+| Totaux | LFI 2023 | 126 000 000 |  |  | 126 000 000 |  |  |
+| + | PLF 2024 | 141 000 000 | \+11,90 % |  | 141 000 000 | \+11,90 % |  |
+| + | Prévision indicative 2025 | 141 000 000 |  |  | 141 000 000 |  |  |
+| + | Prévision indicative 2026 | 141 000 000 |  |  | 141 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -417,32 +417,32 @@ Après deux années de suivi de cet indicateur, sa croissance annuelle moyenne p
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t265 pages=22 -->
+<!-- tableau id=p022-t265 pages=22 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert | 0 | 60 405 600 | 60 405 600 | 0 |
-| + | 0 | 62 855 600 | 62 855 600 | 0 |
-| 02 – Fonction support | 74 400 | 0 | 74 400 | 0 |
-| + | 74 400 | 0 | 74 400 | 0 |
-| Totaux | 74 400 | 60 405 600 | 60 480 000 | 0 |
-| + | 74 400 | 62 855 600 | 62 930 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | LFI 2023 | 0 | 60 405 600 | 60 405 600 | 0 |
+| + | PLF 2024 | 0 | 62 855 600 | 62 855 600 | 0 |
+| 02 – Fonction support | LFI 2023 | 74 400 | 0 | 74 400 | 0 |
+| + | PLF 2024 | 74 400 | 0 | 74 400 | 0 |
+| Totaux | LFI 2023 | 74 400 | 60 405 600 | 60 480 000 | 0 |
+| + | PLF 2024 | 74 400 | 62 855 600 | 62 930 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p022-t422 pages=22 -->
+<!-- tableau id=p022-t422 pages=22 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert | 0 | 60 405 600 | 60 405 600 | 0 |
-| + | 0 | 62 855 600 | 62 855 600 | 0 |
-| 02 – Fonction support | 74 400 | 0 | 74 400 | 0 |
-| + | 74 400 | 0 | 74 400 | 0 |
-| Totaux | 74 400 | 60 405 600 | 60 480 000 | 0 |
-| + | 74 400 | 62 855 600 | 62 930 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | LFI 2023 | 0 | 60 405 600 | 60 405 600 | 0 |
+| + | PLF 2024 | 0 | 62 855 600 | 62 855 600 | 0 |
+| 02 – Fonction support | LFI 2023 | 74 400 | 0 | 74 400 | 0 |
+| + | PLF 2024 | 74 400 | 0 | 74 400 | 0 |
+| Totaux | LFI 2023 | 74 400 | 60 405 600 | 60 480 000 | 0 |
+| + | PLF 2024 | 74 400 | 62 855 600 | 62 930 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -450,42 +450,42 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p023-t227 pages=23 -->
+<!-- tableau id=p023-t227 pages=23 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 74 400 |  | 74 400 |  |
-| + | 74 400 |  | 74 400 |  |
-| + | 74 400 |  | 74 400 |  |
-| + | 74 400 |  | 74 400 |  |
-| 6 - Dépenses d’intervention | 60 405 600 |  | 60 405 600 |  |
-| + | 62 855 600 |  | 62 855 600 |  |
-| + | 62 855 600 |  | 62 855 600 |  |
-| + | 62 855 600 |  | 62 855 600 |  |
-| Totaux | 60 480 000 |  | 60 480 000 |  |
-| + | 62 930 000 |  | 62 930 000 |  |
-| + | 62 930 000 |  | 62 930 000 |  |
-| + | 62 930 000 |  | 62 930 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 74 400 |  | 74 400 |  |
+| + | PLF 2024 | 74 400 |  | 74 400 |  |
+| + | Prévision indicative 2025 | 74 400 |  | 74 400 |  |
+| + | Prévision indicative 2026 | 74 400 |  | 74 400 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 60 405 600 |  | 60 405 600 |  |
+| + | PLF 2024 | 62 855 600 |  | 62 855 600 |  |
+| + | Prévision indicative 2025 | 62 855 600 |  | 62 855 600 |  |
+| + | Prévision indicative 2026 | 62 855 600 |  | 62 855 600 |  |
+| Totaux | LFI 2023 | 60 480 000 |  | 60 480 000 |  |
+| + | PLF 2024 | 62 930 000 |  | 62 930 000 |  |
+| + | Prévision indicative 2025 | 62 930 000 |  | 62 930 000 |  |
+| + | Prévision indicative 2026 | 62 930 000 |  | 62 930 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p023-t520 pages=23 -->
+<!-- tableau id=p023-t520 pages=23 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 74 400 |  | 74 400 |  |
-| + | 74 400 |  | 74 400 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 74 400 |  | 74 400 |  |
-| + | 74 400 |  | 74 400 |  |
-| 6 – Dépenses d’intervention | 60 405 600 |  | 60 405 600 |  |
-| + | 62 855 600 |  | 62 855 600 |  |
-| 64 – Transferts aux autres collectivités | 60 405 600 |  | 60 405 600 |  |
-| + | 62 855 600 |  | 62 855 600 |  |
-| Totaux | 60 480 000 |  | 60 480 000 |  |
-| + | 62 930 000 |  | 62 930 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 74 400 |  | 74 400 |  |
+| + | PLF 2024 | 74 400 |  | 74 400 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 74 400 |  | 74 400 |  |
+| + | PLF 2024 | 74 400 |  | 74 400 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 60 405 600 |  | 60 405 600 |  |
+| + | PLF 2024 | 62 855 600 |  | 62 855 600 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 60 405 600 |  | 60 405 600 |  |
+| + | PLF 2024 | 62 855 600 |  | 62 855 600 |  |
+| Totaux | LFI 2023 | 60 480 000 |  | 60 480 000 |  |
+| + | PLF 2024 | 62 930 000 |  | 62 930 000 |  |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -851,32 +851,32 @@ Les outils de mesure de la fréquentation des sites internet ont été adaptés 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p036-t265 pages=36 -->
+<!-- tableau id=p036-t265 pages=36 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation | 0 | 65 020 000 | 65 020 000 | 0 |
-| + | 0 | 77 570 000 | 77 570 000 | 0 |
-| 02 – Fonction support | 500 000 | 0 | 500 000 | 0 |
-| + | 500 000 | 0 | 500 000 | 0 |
-| Totaux | 500 000 | 65 020 000 | 65 520 000 | 0 |
-| + | 500 000 | 77 570 000 | 78 070 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | LFI 2023 | 0 | 65 020 000 | 65 020 000 | 0 |
+| + | PLF 2024 | 0 | 77 570 000 | 77 570 000 | 0 |
+| 02 – Fonction support | LFI 2023 | 500 000 | 0 | 500 000 | 0 |
+| + | PLF 2024 | 500 000 | 0 | 500 000 | 0 |
+| Totaux | LFI 2023 | 500 000 | 65 020 000 | 65 520 000 | 0 |
+| + | PLF 2024 | 500 000 | 77 570 000 | 78 070 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p036-t422 pages=36 -->
+<!-- tableau id=p036-t422 pages=36 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation | 0 | 65 020 000 | 65 020 000 | 0 |
-| + | 0 | 77 570 000 | 77 570 000 | 0 |
-| 02 – Fonction support | 500 000 | 0 | 500 000 | 0 |
-| + | 500 000 | 0 | 500 000 | 0 |
-| Totaux | 500 000 | 65 020 000 | 65 520 000 | 0 |
-| + | 500 000 | 77 570 000 | 78 070 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | LFI 2023 | 0 | 65 020 000 | 65 020 000 | 0 |
+| + | PLF 2024 | 0 | 77 570 000 | 77 570 000 | 0 |
+| 02 – Fonction support | LFI 2023 | 500 000 | 0 | 500 000 | 0 |
+| + | PLF 2024 | 500 000 | 0 | 500 000 | 0 |
+| Totaux | LFI 2023 | 500 000 | 65 020 000 | 65 520 000 | 0 |
+| + | PLF 2024 | 500 000 | 77 570 000 | 78 070 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -884,42 +884,42 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p037-t227 pages=37 -->
+<!-- tableau id=p037-t227 pages=37 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| 6 - Dépenses d’intervention | 65 020 000 |  | 65 020 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| Totaux | 65 520 000 |  | 65 520 000 |  |
-| + | 78 070 000 |  | 78 070 000 |  |
-| + | 78 070 000 |  | 78 070 000 |  |
-| + | 78 070 000 |  | 78 070 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 500 000 |  | 500 000 |  |
+| + | PLF 2024 | 500 000 |  | 500 000 |  |
+| + | Prévision indicative 2025 | 500 000 |  | 500 000 |  |
+| + | Prévision indicative 2026 | 500 000 |  | 500 000 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 65 020 000 |  | 65 020 000 |  |
+| + | PLF 2024 | 77 570 000 |  | 77 570 000 |  |
+| + | Prévision indicative 2025 | 77 570 000 |  | 77 570 000 |  |
+| + | Prévision indicative 2026 | 77 570 000 |  | 77 570 000 |  |
+| Totaux | LFI 2023 | 65 520 000 |  | 65 520 000 |  |
+| + | PLF 2024 | 78 070 000 |  | 78 070 000 |  |
+| + | Prévision indicative 2025 | 78 070 000 |  | 78 070 000 |  |
+| + | Prévision indicative 2026 | 78 070 000 |  | 78 070 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p037-t520 pages=37 -->
+<!-- tableau id=p037-t520 pages=37 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| 6 – Dépenses d’intervention | 65 020 000 |  | 65 020 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| 64 – Transferts aux autres collectivités | 65 020 000 |  | 65 020 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| Totaux | 65 520 000 |  | 65 520 000 |  |
-| + | 78 070 000 |  | 78 070 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 | 500 000 |  | 500 000 |  |
+| + | PLF 2024 | 500 000 |  | 500 000 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 | 500 000 |  | 500 000 |  |
+| + | PLF 2024 | 500 000 |  | 500 000 |  |
+| 6 – Dépenses d’intervention | LFI 2023 | 65 020 000 |  | 65 020 000 |  |
+| + | PLF 2024 | 77 570 000 |  | 77 570 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 | 65 020 000 |  | 65 020 000 |  |
+| + | PLF 2024 | 77 570 000 |  | 77 570 000 |  |
+| Totaux | LFI 2023 | 65 520 000 |  | 65 520 000 |  |
+| + | PLF 2024 | 78 070 000 |  | 78 070 000 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->

@@ -438,51 +438,51 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 354 – Administration territoriale de l'État | 2 504 757 054 | 2 832 169 400 | 2 453 568 762 | 2 621 021 198 |
-| + | 2 486 263 996 | 2 668 345 006 | 2 497 542 342 | 2 607 620 515 |
-| 01 – Coordination de la sécurité des personnes et des biens | 164 409 849 | 189 332 460 | 164 409 849 | 189 332 460 |
-| + | 174 379 921 | 183 315 206 | 174 345 652 | 183 315 206 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | 599 326 581 | 512 786 129 | 599 326 581 | 512 786 129 |
-| + | 457 349 103 | 501 389 439 | 459 156 334 | 501 452 862 |
-| 03 – Contrôle de légalité et conseil aux collectivités territoriales | 122 546 625 | 141 819 289 | 122 546 625 | 141 819 289 |
-| + | 133 962 415 | 140 376 093 | 133 962 415 | 140 376 093 |
-| 04 – Pilotage territorial des politiques gouvernementales | 604 276 189 | 780 356 220 | 604 276 189 | 780 356 220 |
-| + | 749 629 320 | 776 089 307 | 749 599 847 | 776 095 901 |
-| 05 – Fonctionnement courant de l'administration territoriale | 666 381 005 | 680 136 059 | 659 307 539 | 673 042 841 |
-| + | 667 177 155 | 696 916 126 | 666 310 200 | 669 081 285 |
-| 06 – Dépenses immobilières de l'administration territoriale | 347 816 805 | 527 739 243 | 303 701 979 | 323 684 259 |
-| + | 303 766 082 | 370 258 836 | 314 167 893 | 337 299 168 |
-| 232 – Vie politique | 491 291 225 | 113 358 103 | 488 607 225 | 119 610 368 |
-| + | 487 814 755 | 146 505 891 | 488 949 804 | 159 336 700 |
-| 01 – Financement des partis | 68 670 672 | 68 670 672 | 68 670 672 | 68 670 672 |
-| + | 66 156 013 | 66 489 338 | 66 156 013 | 66 401 388 |
-| 02 – Organisation des élections | 414 789 353 | 37 706 700 | 411 054 353 | 42 606 700 |
-| + | 414 399 992 | 73 294 047 | 414 231 017 | 84 980 598 |
-| 03 – Commission nationale des comptes de campagne et des financements politiques | 7 831 200 | 6 980 731 | 8 882 200 | 8 332 996 |
-| + | 7 258 750 | 6 722 506 | 8 562 773 | 7 954 714 |
-| 216 – Conduite et pilotage des politiques de l'intérieur | 1 472 192 740 | 1 983 172 556 | 1 508 722 962 | 1 897 236 276 |
-| + | 1 813 726 596 | 1 862 529 759 | 1 615 518 724 | 1 845 865 377 |
-| 01 – État-major et services centraux | 652 565 961 | 723 939 726 | 651 605 441 | 722 979 207 |
-| + | 677 986 120 | 694 540 696 | 671 115 977 | 700 068 122 |
-| 03 – Numérique | 314 575 791 | 566 767 054 | 291 872 189 | 513 543 717 |
-| + | 462 799 918 | 504 621 994 | 376 810 581 | 494 861 934 |
-| 04 – Action sociale et formation | 71 917 223 | 82 840 974 | 72 693 750 | 83 617 502 |
-| + | 62 813 480 | 83 296 355 | 59 531 697 | 80 439 900 |
-| 05 – Affaires immobilières | 105 169 363 | 263 082 798 | 164 548 177 | 230 514 843 |
-| + | 263 353 035 | 188 028 679 | 160 730 179 | 186 332 250 |
-| 06 – Affaires juridiques et contentieuses | 87 934 039 | 90 532 299 | 87 973 042 | 90 571 302 |
-| + | 101 233 139 | 133 053 537 | 101 260 722 | 132 728 897 |
-| 07 – Cultes et laïcité | 2 109 848 | 2 109 848 | 2 109 848 | 2 109 848 |
-| + | 2 175 146 | 1 990 302 | 2 133 299 | 2 039 388 |
-| 08 – Immigration, asile et intégration | 41 226 709 | 41 938 210 | 41 226 709 | 41 938 210 |
-| + | 38 868 705 | 39 519 641 | 38 868 705 | 39 519 641 |
-| 09 – Sécurité et éducation routières | 127 304 937 | 127 604 085 | 127 304 937 | 127 604 085 |
-| + | 129 766 052 | 134 031 784 | 129 766 052 | 134 031 784 |
-| 10 – Fonds interministériel de prévention de la délinquance | 69 388 869 | 84 357 562 | 69 388 869 | 84 357 562 |
-| + | 74 731 000 | 83 446 770 | 75 301 513 | 75 843 460 |
+<!-- tableau id=p015-t239 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 354 – Administration territoriale de l'État | Prévision LFI y.c. FdC et AdP | 2 504 757 054 | 2 832 169 400 | 2 453 568 762 | 2 621 021 198 |
+| + | Consommation | 2 486 263 996 | 2 668 345 006 | 2 497 542 342 | 2 607 620 515 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI y.c. FdC et AdP | 164 409 849 | 189 332 460 | 164 409 849 | 189 332 460 |
+| + | Consommation | 174 379 921 | 183 315 206 | 174 345 652 | 183 315 206 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI y.c. FdC et AdP | 599 326 581 | 512 786 129 | 599 326 581 | 512 786 129 |
+| + | Consommation | 457 349 103 | 501 389 439 | 459 156 334 | 501 452 862 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI y.c. FdC et AdP | 122 546 625 | 141 819 289 | 122 546 625 | 141 819 289 |
+| + | Consommation | 133 962 415 | 140 376 093 | 133 962 415 | 140 376 093 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI y.c. FdC et AdP | 604 276 189 | 780 356 220 | 604 276 189 | 780 356 220 |
+| + | Consommation | 749 629 320 | 776 089 307 | 749 599 847 | 776 095 901 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI y.c. FdC et AdP | 666 381 005 | 680 136 059 | 659 307 539 | 673 042 841 |
+| + | Consommation | 667 177 155 | 696 916 126 | 666 310 200 | 669 081 285 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI y.c. FdC et AdP | 347 816 805 | 527 739 243 | 303 701 979 | 323 684 259 |
+| + | Consommation | 303 766 082 | 370 258 836 | 314 167 893 | 337 299 168 |
+| 232 – Vie politique | Prévision LFI y.c. FdC et AdP | 491 291 225 | 113 358 103 | 488 607 225 | 119 610 368 |
+| + | Consommation | 487 814 755 | 146 505 891 | 488 949 804 | 159 336 700 |
+| 01 – Financement des partis | Prévision LFI y.c. FdC et AdP | 68 670 672 | 68 670 672 | 68 670 672 | 68 670 672 |
+| + | Consommation | 66 156 013 | 66 489 338 | 66 156 013 | 66 401 388 |
+| 02 – Organisation des élections | Prévision LFI y.c. FdC et AdP | 414 789 353 | 37 706 700 | 411 054 353 | 42 606 700 |
+| + | Consommation | 414 399 992 | 73 294 047 | 414 231 017 | 84 980 598 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI y.c. FdC et AdP | 7 831 200 | 6 980 731 | 8 882 200 | 8 332 996 |
+| + | Consommation | 7 258 750 | 6 722 506 | 8 562 773 | 7 954 714 |
+| 216 – Conduite et pilotage des politiques de l'intérieur | Prévision LFI y.c. FdC et AdP | 1 472 192 740 | 1 983 172 556 | 1 508 722 962 | 1 897 236 276 |
+| + | Consommation | 1 813 726 596 | 1 862 529 759 | 1 615 518 724 | 1 845 865 377 |
+| 01 – État-major et services centraux | Prévision LFI y.c. FdC et AdP | 652 565 961 | 723 939 726 | 651 605 441 | 722 979 207 |
+| + | Consommation | 677 986 120 | 694 540 696 | 671 115 977 | 700 068 122 |
+| 03 – Numérique | Prévision LFI y.c. FdC et AdP | 314 575 791 | 566 767 054 | 291 872 189 | 513 543 717 |
+| + | Consommation | 462 799 918 | 504 621 994 | 376 810 581 | 494 861 934 |
+| 04 – Action sociale et formation | Prévision LFI y.c. FdC et AdP | 71 917 223 | 82 840 974 | 72 693 750 | 83 617 502 |
+| + | Consommation | 62 813 480 | 83 296 355 | 59 531 697 | 80 439 900 |
+| 05 – Affaires immobilières | Prévision LFI y.c. FdC et AdP | 105 169 363 | 263 082 798 | 164 548 177 | 230 514 843 |
+| + | Consommation | 263 353 035 | 188 028 679 | 160 730 179 | 186 332 250 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI y.c. FdC et AdP | 87 934 039 | 90 532 299 | 87 973 042 | 90 571 302 |
+| + | Consommation | 101 233 139 | 133 053 537 | 101 260 722 | 132 728 897 |
+| 07 – Cultes et laïcité | Prévision LFI y.c. FdC et AdP | 2 109 848 | 2 109 848 | 2 109 848 | 2 109 848 |
+| + | Consommation | 2 175 146 | 1 990 302 | 2 133 299 | 2 039 388 |
+| 08 – Immigration, asile et intégration | Prévision LFI y.c. FdC et AdP | 41 226 709 | 41 938 210 | 41 226 709 | 41 938 210 |
+| + | Consommation | 38 868 705 | 39 519 641 | 38 868 705 | 39 519 641 |
+| 09 – Sécurité et éducation routières | Prévision LFI y.c. FdC et AdP | 127 304 937 | 127 604 085 | 127 304 937 | 127 604 085 |
+| + | Consommation | 129 766 052 | 134 031 784 | 129 766 052 | 134 031 784 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI y.c. FdC et AdP | 69 388 869 | 84 357 562 | 69 388 869 | 84 357 562 |
+| + | Consommation | 74 731 000 | 83 446 770 | 75 301 513 | 75 843 460 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -490,67 +490,67 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t239 pages=16-17 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 354 – Administration territoriale de l'État | 2 504 757 054 | 2 832 169 400 | 2 453 568 762 | 2 621 021 198 |
-| + | 2 486 263 996 | 2 668 345 006 | 2 497 542 342 | 2 607 620 515 |
-| Titre 2. Dépenses de personnel | 1 878 871 648 | 2 020 976 507 | 1 878 871 648 | 2 020 976 507 |
-| + | 1 917 990 325 | 1 989 183 096 | 1 917 990 325 | 1 989 183 096 |
-| Autres dépenses : | 625 885 406 | 811 192 893 | 574 697 114 | 600 044 691 |
-| + | 568 273 670 | 679 161 910 | 579 552 016 | 618 437 419 |
-| Titre 3. Dépenses de fonctionnement | 526 327 447 | 684 069 335 | 473 386 655 | 491 668 526 |
-| + | 482 850 721 | 602 312 444 | 501 006 686 | 535 144 296 |
-| Titre 4. Charges de la dette de l’État | 0 | 0 | 0 | 0 |
-| + | 4 | 117 | 1 830 | 117 |
-| Titre 5. Dépenses d’investissement | 67 557 959 | 99 123 558 | 69 310 459 | 80 376 165 |
-| + | 59 636 560 | 43 256 880 | 52 759 637 | 49 700 673 |
-| Titre 6. Dépenses d’intervention | 32 000 000 | 28 000 000 | 32 000 000 | 28 000 000 |
-| + | 25 853 136 | 33 583 445 | 25 853 814 | 33 583 445 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | -66 751 | 9 023 | -69 951 | 8 888 |
-| 232 – Vie politique | 491 291 225 | 113 358 103 | 488 607 225 | 119 610 368 |
-| + | 487 814 755 | 146 505 891 | 488 949 804 | 159 336 700 |
-| Titre 2. Dépenses de personnel | 77 967 500 | 6 263 700 | 77 967 500 | 6 263 700 |
-| + | 38 802 499 | 6 412 468 | 38 802 499 | 6 412 468 |
-| Autres dépenses : | 413 323 725 | 107 094 403 | 410 639 725 | 113 346 668 |
-| + | 449 012 256 | 140 093 423 | 450 147 304 | 152 924 232 |
-| Titre 3. Dépenses de fonctionnement | 310 873 053 | 37 512 985 | 307 566 053 | 43 683 285 |
-| + | 350 518 453 | 72 126 178 | 351 258 220 | 85 064 224 |
-| Titre 5. Dépenses d’investissement | 50 000 | 390 746 | 673 000 | 472 711 |
-| + | 102 487 | 393 142 | 463 947 | 426 326 |
-| Titre 6. Dépenses d’intervention | 102 400 672 | 69 190 672 | 102 400 672 | 69 190 672 |
-| + | 98 391 316 | 67 574 103 | 98 425 138 | 67 433 682 |
-| 216 – Conduite et pilotage des politiques de l'intérieur | 1 472 192 740 | 1 983 172 556 | 1 508 722 962 | 1 897 236 276 |
-| + | 1 813 726 596 | 1 862 529 759 | 1 615 518 724 | 1 845 865 377 |
-| Titre 2. Dépenses de personnel | 765 159 609 | 830 807 282 | 765 159 609 | 830 807 282 |
-| + | 774 121 430 | 804 400 125 | 774 121 430 | 804 400 125 |
-| Autres dépenses : | 707 033 131 | 1 152 365 274 | 743 563 353 | 1 066 428 994 |
-| + | 1 039 605 166 | 1 058 129 634 | 841 397 294 | 1 041 465 252 |
-| Titre 3. Dépenses de fonctionnement | 559 161 712 | 717 072 758 | 573 070 933 | 656 561 551 |
-| + | 855 074 236 | 731 435 632 | 688 780 940 | 751 300 207 |
-| Titre 5. Dépenses d’investissement | 76 642 702 | 349 095 106 | 99 263 703 | 323 670 033 |
-| + | 107 255 862 | 131 045 408 | 74 944 091 | 102 119 723 |
-| Titre 6. Dépenses d’intervention | 71 228 717 | 86 197 410 | 71 228 717 | 86 197 410 |
-| + | 77 275 068 | 103 140 373 | 77 672 263 | 95 537 101 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 92 508 221 | 0 | 92 508 221 |
-| Total | 4 468 241 019 | 4 928 700 059 | 4 450 898 949 | 4 637 867 842 |
-| + | 4 787 805 347 | 4 677 380 656 | 4 602 010 870 | 4 612 822 592 |
-| Titre 2. Dépenses de personnel | 2 721 998 757 | 2 858 047 489 | 2 721 998 757 | 2 858 047 489 |
-| + | 2 730 914 255 | 2 799 995 689 | 2 730 914 255 | 2 799 995 689 |
-| Autres dépenses : | 1 746 242 262 | 2 070 652 570 | 1 728 900 192 | 1 779 820 353 |
-| + | 2 056 891 093 | 1 877 384 967 | 1 871 096 615 | 1 812 826 903 |
-| Titre 3. Dépenses de fonctionnement | 1 396 362 212 | 1 438 655 078 | 1 354 023 641 | 1 191 913 362 |
-| + | 1 688 443 411 | 1 405 874 254 | 1 541 045 846 | 1 371 508 726 |
-| Titre 4. Charges de la dette de l’État | 0 | 0 | 0 | 0 |
-| + | 4 | 117 | 1 830 | 117 |
-| Titre 5. Dépenses d’investissement | 144 250 661 | 448 609 410 | 169 247 162 | 404 518 909 |
-| + | 166 994 909 | 174 695 429 | 128 167 675 | 152 246 722 |
-| Titre 6. Dépenses d’intervention | 205 629 389 | 183 388 082 | 205 629 389 | 183 388 082 |
-| + | 201 519 520 | 204 297 922 | 201 951 215 | 196 554 229 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | -66 751 | 92 517 244 | -69 951 | 92 517 109 |
+<!-- tableau id=p016-t239 pages=16-17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 354 – Administration territoriale de l'État | Prévision LFI y.c. FdC et AdP | 2 504 757 054 | 2 832 169 400 | 2 453 568 762 | 2 621 021 198 |
+| + | Consommation | 2 486 263 996 | 2 668 345 006 | 2 497 542 342 | 2 607 620 515 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 878 871 648 | 2 020 976 507 | 1 878 871 648 | 2 020 976 507 |
+| + | Consommation | 1 917 990 325 | 1 989 183 096 | 1 917 990 325 | 1 989 183 096 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 625 885 406 | 811 192 893 | 574 697 114 | 600 044 691 |
+| + | Consommation | 568 273 670 | 679 161 910 | 579 552 016 | 618 437 419 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 526 327 447 | 684 069 335 | 473 386 655 | 491 668 526 |
+| + | Consommation | 482 850 721 | 602 312 444 | 501 006 686 | 535 144 296 |
+| Titre 4. Charges de la dette de l’État | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 4 | 117 | 1 830 | 117 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 67 557 959 | 99 123 558 | 69 310 459 | 80 376 165 |
+| + | Consommation | 59 636 560 | 43 256 880 | 52 759 637 | 49 700 673 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 32 000 000 | 28 000 000 | 32 000 000 | 28 000 000 |
+| + | Consommation | 25 853 136 | 33 583 445 | 25 853 814 | 33 583 445 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | -66 751 | 9 023 | -69 951 | 8 888 |
+| 232 – Vie politique | Prévision LFI y.c. FdC et AdP | 491 291 225 | 113 358 103 | 488 607 225 | 119 610 368 |
+| + | Consommation | 487 814 755 | 146 505 891 | 488 949 804 | 159 336 700 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 77 967 500 | 6 263 700 | 77 967 500 | 6 263 700 |
+| + | Consommation | 38 802 499 | 6 412 468 | 38 802 499 | 6 412 468 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 413 323 725 | 107 094 403 | 410 639 725 | 113 346 668 |
+| + | Consommation | 449 012 256 | 140 093 423 | 450 147 304 | 152 924 232 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 310 873 053 | 37 512 985 | 307 566 053 | 43 683 285 |
+| + | Consommation | 350 518 453 | 72 126 178 | 351 258 220 | 85 064 224 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 50 000 | 390 746 | 673 000 | 472 711 |
+| + | Consommation | 102 487 | 393 142 | 463 947 | 426 326 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 102 400 672 | 69 190 672 | 102 400 672 | 69 190 672 |
+| + | Consommation | 98 391 316 | 67 574 103 | 98 425 138 | 67 433 682 |
+| 216 – Conduite et pilotage des politiques de l'intérieur | Prévision LFI y.c. FdC et AdP | 1 472 192 740 | 1 983 172 556 | 1 508 722 962 | 1 897 236 276 |
+| + | Consommation | 1 813 726 596 | 1 862 529 759 | 1 615 518 724 | 1 845 865 377 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 765 159 609 | 830 807 282 | 765 159 609 | 830 807 282 |
+| + | Consommation | 774 121 430 | 804 400 125 | 774 121 430 | 804 400 125 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 707 033 131 | 1 152 365 274 | 743 563 353 | 1 066 428 994 |
+| + | Consommation | 1 039 605 166 | 1 058 129 634 | 841 397 294 | 1 041 465 252 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 559 161 712 | 717 072 758 | 573 070 933 | 656 561 551 |
+| + | Consommation | 855 074 236 | 731 435 632 | 688 780 940 | 751 300 207 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 76 642 702 | 349 095 106 | 99 263 703 | 323 670 033 |
+| + | Consommation | 107 255 862 | 131 045 408 | 74 944 091 | 102 119 723 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 71 228 717 | 86 197 410 | 71 228 717 | 86 197 410 |
+| + | Consommation | 77 275 068 | 103 140 373 | 77 672 263 | 95 537 101 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 92 508 221 | 0 | 92 508 221 |
+| Total | Prévision LFI y.c. FdC et AdP | 4 468 241 019 | 4 928 700 059 | 4 450 898 949 | 4 637 867 842 |
+| + | Consommation | 4 787 805 347 | 4 677 380 656 | 4 602 010 870 | 4 612 822 592 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 2 721 998 757 | 2 858 047 489 | 2 721 998 757 | 2 858 047 489 |
+| + | Consommation | 2 730 914 255 | 2 799 995 689 | 2 730 914 255 | 2 799 995 689 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 746 242 262 | 2 070 652 570 | 1 728 900 192 | 1 779 820 353 |
+| + | Consommation | 2 056 891 093 | 1 877 384 967 | 1 871 096 615 | 1 812 826 903 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 396 362 212 | 1 438 655 078 | 1 354 023 641 | 1 191 913 362 |
+| + | Consommation | 1 688 443 411 | 1 405 874 254 | 1 541 045 846 | 1 371 508 726 |
+| Titre 4. Charges de la dette de l’État | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 4 | 117 | 1 830 | 117 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 144 250 661 | 448 609 410 | 169 247 162 | 404 518 909 |
+| + | Consommation | 166 994 909 | 174 695 429 | 128 167 675 | 152 246 722 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 205 629 389 | 183 388 082 | 205 629 389 | 183 388 082 |
+| + | Consommation | 201 519 520 | 204 297 922 | 201 951 215 | 196 554 229 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | -66 751 | 92 517 244 | -69 951 | 92 517 109 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1409,54 +1409,54 @@ La part des primo-nominations féminines en 2023 est supérieure aux objectifs f
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t244 pages=39 -->
+<!-- tableau id=p039-t244 pages=39 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | 189 332 460 |  |  |  |  |  | 189 332 460 | 189 332 460 |
-| + sécurité des personnes et des biens | 183 312 918 | 2 288 |  |  |  |  | 183 315 206 |  |
-| 02 – Réglementation | 474 990 620 | 9 795 509 |  |  |  |  | 484 786 129 | 512 786 129 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | 449 583 686 | 18 332 616 |  | 57 932 | 33 415 205 |  | 501 389 439 |  |
-| 03 – Contrôle de légalité et | 141 819 289 |  |  |  |  |  | 141 819 289 | 141 819 289 |
-| + conseil aux collectivités territoriales | 140 375 736 | 357 |  |  |  |  | 140 376 093 |  |
-| 04 – Pilotage territorial des | 780 356 220 |  |  |  |  |  | 780 356 220 | 780 356 220 |
-| + politiques gouvernementales | 775 979 711 | 109 595 |  |  |  |  | 776 089 307 |  |
-| 05 – Fonctionnement | 434 477 918 | 208 447 640 |  | 23 300 501 |  |  | 666 226 059 | 680 136 059 |
-| + courant de l'administration territoriale | 439 931 045 | 244 825 502 | 117 | 12 017 292 | 141 906 | 263 | 696 916 126 |  |
-| 06 – Dépenses immobilières |  | 451 916 186 |  | 75 623 057 |  |  | 527 539 243 | 527 739 243 |
-| + de l'administration territoriale |  | 339 042 086 |  | 31 181 656 | 26 335 | 8 760 | 370 258 836 |  |
-| Total des AE prévues en 2 020 976 507 670 159 335 0 98 923 558 0 0 LFI |  |  |  |  |  |  | 2 790 059 400 | 2 832 169 400 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+46 298 727 (hors titre 2) |  |  |  | \+46 298 727 |  |
-| Ouvertures / annulations +10 431 961 +45 909 481 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+56 341 442 |  |
-| Total des AE ouvertes 2 031 408 468 861 291 101 (hors titre 2) |  |  |  |  |  |  | 2 892 699 569 |  |
-| Total des AE consommées 1 989 183 096 602 312 444 117 43 256 880 33 583 445 9 023 |  |  |  |  |  |  | 2 668 345 006 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de la | Prévision LFI 2023 | 189 332 460 |  |  |  |  |  | 189 332 460 | 189 332 460 |
+| + sécurité des personnes et des biens | Consommation 2023 | 183 312 918 | 2 288 |  |  |  |  | 183 315 206 |  |
+| 02 – Réglementation | Prévision LFI 2023 | 474 990 620 | 9 795 509 |  |  |  |  | 484 786 129 | 512 786 129 |
+| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2023 | 449 583 686 | 18 332 616 |  | 57 932 | 33 415 205 |  | 501 389 439 |  |
+| 03 – Contrôle de légalité et | Prévision LFI 2023 | 141 819 289 |  |  |  |  |  | 141 819 289 | 141 819 289 |
+| + conseil aux collectivités territoriales | Consommation 2023 | 140 375 736 | 357 |  |  |  |  | 140 376 093 |  |
+| 04 – Pilotage territorial des | Prévision LFI 2023 | 780 356 220 |  |  |  |  |  | 780 356 220 | 780 356 220 |
+| + politiques gouvernementales | Consommation 2023 | 775 979 711 | 109 595 |  |  |  |  | 776 089 307 |  |
+| 05 – Fonctionnement | Prévision LFI 2023 | 434 477 918 | 208 447 640 |  | 23 300 501 |  |  | 666 226 059 | 680 136 059 |
+| + courant de l'administration territoriale | Consommation 2023 | 439 931 045 | 244 825 502 | 117 | 12 017 292 | 141 906 | 263 | 696 916 126 |  |
+| 06 – Dépenses immobilières | Prévision LFI 2023 |  | 451 916 186 |  | 75 623 057 |  |  | 527 539 243 | 527 739 243 |
+| + de l'administration territoriale | Consommation 2023 |  | 339 042 086 |  | 31 181 656 | 26 335 | 8 760 | 370 258 836 |  |
+| Total des AE prévues en 2 020 976 507 670 159 335 0 98 923 558 0 0 LFI |  |  |  |  |  |  |  | 2 790 059 400 | 2 832 169 400 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+46 298 727 (hors titre 2) |  |  |  | \+46 298 727 |  |
+| Ouvertures / annulations +10 431 961 +45 909 481 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  |  | \+56 341 442 |  |
+| Total des AE ouvertes 2 031 408 468 861 291 101 (hors titre 2) |  |  |  |  |  |  |  | 2 892 699 569 |  |
+| Total des AE consommées 1 989 183 096 602 312 444 117 43 256 880 33 583 445 9 023 |  |  |  |  |  |  |  | 2 668 345 006 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p039-t627 pages=39-40 -->
+<!-- tableau id=p039-t627 pages=39-40 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | 189 332 460 |  |  |  |  |  | 189 332 460 | 189 332 460 |
-| + sécurité des personnes et des biens | 183 312 918 | 2 288 |  |  |  |  | 183 315 206 |  |
-| 02 – Réglementation | 474 990 620 | 9 795 509 |  |  |  |  | 484 786 129 | 512 786 129 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | 449 583 686 | 18 425 039 |  | 28 932 | 33 415 205 |  | 501 452 862 |  |
-| 03 – Contrôle de légalité et | 141 819 289 |  |  |  |  |  | 141 819 289 | 141 819 289 |
-| + conseil aux collectivités territoriales | 140 375 736 | 357 |  |  |  |  | 140 376 093 |  |
-| 04 – Pilotage territorial des | 780 356 220 |  |  |  |  |  | 780 356 220 | 780 356 220 |
-| + politiques gouvernementales | 775 979 711 | 116 190 |  |  |  |  | 776 095 901 |  |
-| 05 – Fonctionnement | 434 477 918 | 201 475 157 |  | 23 179 766 |  |  | 659 132 841 | 673 042 841 |
-| + courant de l'administration territoriale | 439 931 045 | 217 206 063 | 117 | 11 802 022 | 141 906 | 132 | 669 081 285 |  |
-| 06 – Dépenses immobilières |  | 266 487 860 |  | 56 996 399 |  |  | 323 484 259 | 323 684 259 |
-| + de l'administration territoriale |  | 299 394 359 |  | 37 869 719 | 26 335 | 8 756 | 337 299 168 |  |
-| Total des CP prévus en 2 020 976 507 477 758 526 0 80 176 165 0 0 LFI |  |  |  |  |  |  | 2 578 911 198 | 2 621 021 198 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+46 298 727 (hors titre 2) |  |  |  | \+46 298 727 |  |
-| Ouvertures / annulations +10 431 961 +35 431 805 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+45 863 766 |  |
-| Total des CP ouverts 2 031 408 468 639 665 223 (hors titre 2) |  |  |  |  |  |  | 2 671 073 691 |  |
-| Total des CP consommés 1 989 183 096 535 144 296 117 49 700 673 33 583 445 8 888 |  |  |  |  |  |  | 2 607 620 515 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de la | Prévision LFI 2023 | 189 332 460 |  |  |  |  |  | 189 332 460 | 189 332 460 |
+| + sécurité des personnes et des biens | Consommation 2023 | 183 312 918 | 2 288 |  |  |  |  | 183 315 206 |  |
+| 02 – Réglementation | Prévision LFI 2023 | 474 990 620 | 9 795 509 |  |  |  |  | 484 786 129 | 512 786 129 |
+| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2023 | 449 583 686 | 18 425 039 |  | 28 932 | 33 415 205 |  | 501 452 862 |  |
+| 03 – Contrôle de légalité et | Prévision LFI 2023 | 141 819 289 |  |  |  |  |  | 141 819 289 | 141 819 289 |
+| + conseil aux collectivités territoriales | Consommation 2023 | 140 375 736 | 357 |  |  |  |  | 140 376 093 |  |
+| 04 – Pilotage territorial des | Prévision LFI 2023 | 780 356 220 |  |  |  |  |  | 780 356 220 | 780 356 220 |
+| + politiques gouvernementales | Consommation 2023 | 775 979 711 | 116 190 |  |  |  |  | 776 095 901 |  |
+| 05 – Fonctionnement | Prévision LFI 2023 | 434 477 918 | 201 475 157 |  | 23 179 766 |  |  | 659 132 841 | 673 042 841 |
+| + courant de l'administration territoriale | Consommation 2023 | 439 931 045 | 217 206 063 | 117 | 11 802 022 | 141 906 | 132 | 669 081 285 |  |
+| 06 – Dépenses immobilières | Prévision LFI 2023 |  | 266 487 860 |  | 56 996 399 |  |  | 323 484 259 | 323 684 259 |
+| + de l'administration territoriale | Consommation 2023 |  | 299 394 359 |  | 37 869 719 | 26 335 | 8 756 | 337 299 168 |  |
+| Total des CP prévus en 2 020 976 507 477 758 526 0 80 176 165 0 0 LFI |  |  |  |  |  |  |  | 2 578 911 198 | 2 621 021 198 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+46 298 727 (hors titre 2) |  |  |  | \+46 298 727 |  |
+| Ouvertures / annulations +10 431 961 +35 431 805 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  |  | \+45 863 766 |  |
+| Total des CP ouverts 2 031 408 468 639 665 223 (hors titre 2) |  |  |  |  |  |  |  | 2 671 073 691 |  |
+| Total des CP consommés 1 989 183 096 535 144 296 117 49 700 673 33 583 445 8 888 |  |  |  |  |  |  |  | 2 607 620 515 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1466,25 +1466,25 @@ La part des primo-nominations féminines en 2023 est supérieure aux objectifs f
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p040-t468 pages=40 -->
+<!-- tableau id=p040-t468 pages=40 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
-| + sécurité des personnes et des biens | 174 344 626 | 35 294 |  |  |  |  |  | 174 379 921 |
-| 02 – Réglementation | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | 430 929 902 | 854 684 |  |  | 25 564 516 |  |  | 457 349 103 |
-| 03 – Contrôle de légalité et | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
-| + conseil aux collectivités territoriales | 133 961 787 | 628 |  |  |  |  |  | 133 962 415 |
-| 04 – Pilotage territorial des | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
-| + politiques gouvernementales | 749 410 022 | 194 004 |  | 25 294 |  |  |  | 749 629 320 |
-| 05 – Fonctionnement | 430 107 913 | 204 615 171 |  | 23 247 921 |  |  | 657 971 005 | 666 381 005 |
-| + courant de l'administration territoriale | 429 343 988 | 223 467 056 | 4 | 14 225 238 | 137 621 | 3 249 |  | 667 177 155 |
-| 06 – Dépenses immobilières |  | 303 506 767 |  | 43 910 038 |  |  | 347 416 805 | 347 816 805 |
-| + de l'administration territoriale |  | 258 299 055 |  | 45 386 028 | 150 999 | -70 000 |  | 303 766 082 |
-| Total des AE prévues 1 878 621 648 517 917 447 0 67 157 959 0 0 en LFI |  |  |  |  |  |  | 2 463 697 054 | 2 504 757 054 |
-| Total des AE consommées 1 917 990 325 482 850 721 4 59 636 560 25 853 136 -66 751 |  |  |  |  |  |  |  | 2 486 263 996 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de la | Prévision LFI 2022 | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
+| + sécurité des personnes et des biens | Consommation 2022 | 174 344 626 | 35 294 |  |  |  |  |  | 174 379 921 |
+| 02 – Réglementation | Prévision LFI 2022 | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
+| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2022 | 430 929 902 | 854 684 |  |  | 25 564 516 |  |  | 457 349 103 |
+| 03 – Contrôle de légalité et | Prévision LFI 2022 | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
+| + conseil aux collectivités territoriales | Consommation 2022 | 133 961 787 | 628 |  |  |  |  |  | 133 962 415 |
+| 04 – Pilotage territorial des | Prévision LFI 2022 | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
+| + politiques gouvernementales | Consommation 2022 | 749 410 022 | 194 004 |  | 25 294 |  |  |  | 749 629 320 |
+| 05 – Fonctionnement | Prévision LFI 2022 | 430 107 913 | 204 615 171 |  | 23 247 921 |  |  | 657 971 005 | 666 381 005 |
+| + courant de l'administration territoriale | Consommation 2022 | 429 343 988 | 223 467 056 | 4 | 14 225 238 | 137 621 | 3 249 |  | 667 177 155 |
+| 06 – Dépenses immobilières | Prévision LFI 2022 |  | 303 506 767 |  | 43 910 038 |  |  | 347 416 805 | 347 816 805 |
+| + de l'administration territoriale | Consommation 2022 |  | 258 299 055 |  | 45 386 028 | 150 999 | -70 000 |  | 303 766 082 |
+| Total des AE prévues 1 878 621 648 517 917 447 0 67 157 959 0 0 en LFI |  |  |  |  |  |  |  | 2 463 697 054 | 2 504 757 054 |
+| Total des AE consommées 1 917 990 325 482 850 721 4 59 636 560 25 853 136 -66 751 |  |  |  |  |  |  |  |  | 2 486 263 996 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1492,25 +1492,25 @@ La part des primo-nominations féminines en 2023 est supérieure aux objectifs f
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p041-t136 pages=41 -->
+<!-- tableau id=p041-t136 pages=41 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
-| + sécurité des personnes et des biens | 174 344 626 | 1 026 |  |  |  |  |  | 174 345 652 |
-| 02 – Réglementation | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | 430 929 902 | 2 661 915 |  |  | 25 564 516 |  |  | 459 156 334 |
-| 03 – Contrôle de légalité et | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
-| + conseil aux collectivités territoriales | 133 961 787 | 628 |  |  |  |  |  | 133 962 415 |
-| 04 – Pilotage territorial des | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
-| + politiques gouvernementales | 749 410 022 | 164 531 |  | 25 294 |  |  |  | 749 599 847 |
-| 05 – Fonctionnement | 430 107 913 | 197 662 624 |  | 23 127 002 |  |  | 650 897 539 | 659 307 539 |
-| + courant de l'administration territoriale | 429 343 988 | 222 615 811 | 1 830 | 14 210 223 | 138 299 | 49 |  | 666 310 200 |
-| 06 – Dépenses immobilières |  | 257 518 522 |  | 45 283 457 |  |  | 302 801 979 | 303 701 979 |
-| + de l'administration territoriale |  | 275 562 775 |  | 38 524 119 | 150 999 | -70 000 |  | 314 167 893 |
-| Total des CP prévus 1 878 621 648 464 976 655 0 68 410 459 0 0 en LFI |  |  |  |  |  |  | 2 412 008 762 | 2 453 568 762 |
-| Total des CP consommés 1 917 990 325 501 006 686 1 830 52 759 637 25 853 814 -69 951 |  |  |  |  |  |  |  | 2 497 542 342 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de la | Prévision LFI 2022 | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
+| + sécurité des personnes et des biens | Consommation 2022 | 174 344 626 | 1 026 |  |  |  |  |  | 174 345 652 |
+| 02 – Réglementation | Prévision LFI 2022 | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
+| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2022 | 430 929 902 | 2 661 915 |  |  | 25 564 516 |  |  | 459 156 334 |
+| 03 – Contrôle de légalité et | Prévision LFI 2022 | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
+| + conseil aux collectivités territoriales | Consommation 2022 | 133 961 787 | 628 |  |  |  |  |  | 133 962 415 |
+| 04 – Pilotage territorial des | Prévision LFI 2022 | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
+| + politiques gouvernementales | Consommation 2022 | 749 410 022 | 164 531 |  | 25 294 |  |  |  | 749 599 847 |
+| 05 – Fonctionnement | Prévision LFI 2022 | 430 107 913 | 197 662 624 |  | 23 127 002 |  |  | 650 897 539 | 659 307 539 |
+| + courant de l'administration territoriale | Consommation 2022 | 429 343 988 | 222 615 811 | 1 830 | 14 210 223 | 138 299 | 49 |  | 666 310 200 |
+| 06 – Dépenses immobilières | Prévision LFI 2022 |  | 257 518 522 |  | 45 283 457 |  |  | 302 801 979 | 303 701 979 |
+| + de l'administration territoriale | Consommation 2022 |  | 275 562 775 |  | 38 524 119 | 150 999 | -70 000 |  | 314 167 893 |
+| Total des CP prévus 1 878 621 648 464 976 655 0 68 410 459 0 0 en LFI |  |  |  |  |  |  |  | 2 412 008 762 | 2 453 568 762 |
+| Total des CP consommés 1 917 990 325 501 006 686 1 830 52 759 637 25 853 814 -69 951 |  |  |  |  |  |  |  |  | 2 497 542 342 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1711,28 +1711,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p045-t254 pages=45 -->
+<!-- tableau id=p045-t254 pages=45 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité des | 189 332 460 |  | 189 332 460 | 189 332 460 |  | 189 332 460 |
-| + personnes et des biens | 183 312 918 | 2 288 | 183 315 206 | 183 312 918 | 2 288 | 183 315 206 |
-| 02 – Réglementation générale, garantie de | 474 990 620 | 9 795 509 | 512 786 129 | 474 990 620 | 9 795 509 | 512 786 129 |
-| + l'identité et de la nationalité et délivrance des titres | 449 583 686 | 51 805 753 | 501 389 439 | 449 583 686 | 51 869 176 | 501 452 862 |
-| 03 – Contrôle de légalité et conseil aux | 141 819 289 |  | 141 819 289 | 141 819 289 |  | 141 819 289 |
-| + collectivités territoriales | 140 375 736 | 357 | 140 376 093 | 140 375 736 | 357 | 140 376 093 |
-| 04 – Pilotage territorial des politiques | 780 356 220 |  | 780 356 220 | 780 356 220 |  | 780 356 220 |
-| + gouvernementales | 775 979 711 | 109 595 | 776 089 307 | 775 979 711 | 116 190 | 776 095 901 |
-| 05 – Fonctionnement courant de | 434 477 918 | 231 748 141 | 680 136 059 | 434 477 918 | 224 654 923 | 673 042 841 |
-| + l'administration territoriale | 439 931 045 | 256 985 081 | 696 916 126 | 439 931 045 | 229 150 240 | 669 081 285 |
-| 06 – Dépenses immobilières de |  | 527 539 243 | 527 739 243 |  | 323 484 259 | 323 684 259 |
-| + l'administration territoriale |  | 370 258 836 | 370 258 836 |  | 337 299 168 | 337 299 168 |
-| Total des crédits prévus en LFI * | 2 020 976 507 | 769 082 893 | 2 790 059 400 | 2 020 976 507 | 557 934 691 | 2 578 911 198 |
-| Ouvertures / annulations y.c. FdC et AdP | \+10 431 961 | \+92 208 208 | \+102 640 169 | \+10 431 961 | \+81 730 532 | \+92 162 493 |
-| Total des crédits ouverts | 2 031 408 468 | 861 291 101 | 2 892 699 569 | 2 031 408 468 | 639 665 223 | 2 671 073 691 |
-| Total des crédits consommés | 1 989 183 096 | 679 161 910 | 2 668 345 006 | 1 989 183 096 | 618 437 419 | 2 607 620 515 |
-| Crédits ouverts - crédits consommés | \+42 225 372 | \+182 129 191 | \+224 354 563 | \+42 225 372 | \+21 227 804 | \+63 453 176 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de la sécurité des | Prévision LFI | 189 332 460 |  | 189 332 460 | 189 332 460 |  | 189 332 460 |
+| + personnes et des biens | Consommation | 183 312 918 | 2 288 | 183 315 206 | 183 312 918 | 2 288 | 183 315 206 |
+| 02 – Réglementation générale, garantie de | Prévision LFI | 474 990 620 | 9 795 509 | 512 786 129 | 474 990 620 | 9 795 509 | 512 786 129 |
+| + l'identité et de la nationalité et délivrance des titres | Consommation | 449 583 686 | 51 805 753 | 501 389 439 | 449 583 686 | 51 869 176 | 501 452 862 |
+| 03 – Contrôle de légalité et conseil aux | Prévision LFI | 141 819 289 |  | 141 819 289 | 141 819 289 |  | 141 819 289 |
+| + collectivités territoriales | Consommation | 140 375 736 | 357 | 140 376 093 | 140 375 736 | 357 | 140 376 093 |
+| 04 – Pilotage territorial des politiques | Prévision LFI | 780 356 220 |  | 780 356 220 | 780 356 220 |  | 780 356 220 |
+| + gouvernementales | Consommation | 775 979 711 | 109 595 | 776 089 307 | 775 979 711 | 116 190 | 776 095 901 |
+| 05 – Fonctionnement courant de | Prévision LFI | 434 477 918 | 231 748 141 | 680 136 059 | 434 477 918 | 224 654 923 | 673 042 841 |
+| + l'administration territoriale | Consommation | 439 931 045 | 256 985 081 | 696 916 126 | 439 931 045 | 229 150 240 | 669 081 285 |
+| 06 – Dépenses immobilières de | Prévision LFI |  | 527 539 243 | 527 739 243 |  | 323 484 259 | 323 684 259 |
+| + l'administration territoriale | Consommation |  | 370 258 836 | 370 258 836 |  | 337 299 168 | 337 299 168 |
+| Total des crédits prévus en LFI * |  | 2 020 976 507 | 769 082 893 | 2 790 059 400 | 2 020 976 507 | 557 934 691 | 2 578 911 198 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+10 431 961 | \+92 208 208 | \+102 640 169 | \+10 431 961 | \+81 730 532 | \+92 162 493 |
+| Total des crédits ouverts |  | 2 031 408 468 | 861 291 101 | 2 892 699 569 | 2 031 408 468 | 639 665 223 | 2 671 073 691 |
+| Total des crédits consommés |  | 1 989 183 096 | 679 161 910 | 2 668 345 006 | 1 989 183 096 | 618 437 419 | 2 607 620 515 |
+| Crédits ouverts - crédits consommés |  | \+42 225 372 | \+182 129 191 | \+224 354 563 | \+42 225 372 | \+21 227 804 | \+63 453 176 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 272 073 €.
 <!-- /tableau -->
@@ -3633,44 +3633,44 @@ Pour les élections sénatoriales de 2023, le taux des plis non distribués par 
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t244 pages=93 -->
+<!-- tableau id=p093-t244 pages=93 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
-| + |  |  |  | 66 489 338 | 66 489 338 |  |
-| 02 – Organisation des élections | 943 700 | 36 243 000 |  | 520 000 | 37 706 700 | 37 706 700 |
-| + | 1 334 206 | 70 875 076 |  | 1 084 765 | 73 294 047 |  |
-| 03 – Commission nationale des comptes de campagne et des financements | 5 320 000 | 1 269 985 | 390 746 |  | 6 980 731 | 6 980 731 |
-| + | 5 078 262 | 1 251 102 | 393 142 |  | 6 722 506 |  |
-| politiques |  |  |  |  |  |  |
-| Total des AE prévues en LFI 6 263 700 37 512 985 390 746 69 190 672 |  |  |  |  | 113 358 103 | 113 358 103 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations +814 424 +57 956 332 (hors titre 2) hors FdC et AdP |  |  |  |  | \+58 770 756 |  |
-| Total des AE ouvertes 7 078 124 165 050 735 (hors titre 2) |  |  |  |  | 172 128 859 |  |
-| Total des AE consommées 6 412 468 72 126 178 393 142 67 574 103 |  |  |  |  | 146 505 891 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI 2023 |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
+| + | Consommation 2023 |  |  |  | 66 489 338 | 66 489 338 |  |
+| 02 – Organisation des élections | Prévision LFI 2023 | 943 700 | 36 243 000 |  | 520 000 | 37 706 700 | 37 706 700 |
+| + | Consommation 2023 | 1 334 206 | 70 875 076 |  | 1 084 765 | 73 294 047 |  |
+| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2023 | 5 320 000 | 1 269 985 | 390 746 |  | 6 980 731 | 6 980 731 |
+| + | Consommation 2023 | 5 078 262 | 1 251 102 | 393 142 |  | 6 722 506 |  |
+| + politiques |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 6 263 700 37 512 985 390 746 69 190 672 |  |  |  |  |  | 113 358 103 | 113 358 103 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations +814 424 +57 956 332 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+58 770 756 |  |
+| Total des AE ouvertes 7 078 124 165 050 735 (hors titre 2) |  |  |  |  |  | 172 128 859 |  |
+| Total des AE consommées 6 412 468 72 126 178 393 142 67 574 103 |  |  |  |  |  | 146 505 891 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p093-t489 pages=93 -->
+<!-- tableau id=p093-t489 pages=93 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
-| + |  |  |  | 66 401 388 | 66 401 388 |  |
-| 02 – Organisation des élections | 943 700 | 41 143 000 |  | 520 000 | 42 606 700 | 42 606 700 |
-| + | 1 334 206 | 82 614 098 |  | 1 032 294 | 84 980 598 |  |
-| 03 – Commission nationale des comptes de campagne et des financements | 5 320 000 | 2 540 285 | 472 711 |  | 8 332 996 | 8 332 996 |
-| + | 5 078 262 | 2 450 125 | 426 326 |  | 7 954 714 |  |
-| politiques |  |  |  |  |  |  |
-| Total des CP prévus en LFI 6 263 700 43 683 285 472 711 69 190 672 |  |  |  |  | 119 610 368 | 119 610 368 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations +814 424 +54 865 120 (hors titre 2) hors FdC et AdP |  |  |  |  | \+55 679 544 |  |
-| Total des CP ouverts 7 078 124 168 211 788 (hors titre 2) |  |  |  |  | 175 289 912 |  |
-| Total des CP consommés 6 412 468 85 064 224 426 326 67 433 682 |  |  |  |  | 159 336 700 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI 2023 |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
+| + | Consommation 2023 |  |  |  | 66 401 388 | 66 401 388 |  |
+| 02 – Organisation des élections | Prévision LFI 2023 | 943 700 | 41 143 000 |  | 520 000 | 42 606 700 | 42 606 700 |
+| + | Consommation 2023 | 1 334 206 | 82 614 098 |  | 1 032 294 | 84 980 598 |  |
+| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2023 | 5 320 000 | 2 540 285 | 472 711 |  | 8 332 996 | 8 332 996 |
+| + | Consommation 2023 | 5 078 262 | 2 450 125 | 426 326 |  | 7 954 714 |  |
+| + politiques |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 6 263 700 43 683 285 472 711 69 190 672 |  |  |  |  |  | 119 610 368 | 119 610 368 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations +814 424 +54 865 120 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+55 679 544 |  |
+| Total des CP ouverts 7 078 124 168 211 788 (hors titre 2) |  |  |  |  |  | 175 289 912 |  |
+| Total des CP consommés 6 412 468 85 064 224 426 326 67 433 682 |  |  |  |  |  | 159 336 700 |  |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -3680,38 +3680,38 @@ Pour les élections sénatoriales de 2023, le taux des plis non distribués par 
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p094-t245 pages=94 -->
+<!-- tableau id=p094-t245 pages=94 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
-| + |  | 626 |  | 66 155 388 |  | 66 156 013 |
-| 02 – Organisation des élections | 72 067 500 | 308 991 853 |  | 33 730 000 | 414 789 353 | 414 789 353 |
-| + | 33 283 955 | 348 880 110 |  | 32 235 928 |  | 414 399 992 |
-| 03 – Commission nationale des comptes de campagne et des financements | 5 900 000 | 1 881 200 | 50 000 |  | 7 831 200 | 7 831 200 |
-| + | 5 518 545 | 1 637 718 | 102 487 |  |  | 7 258 750 |
-| politiques |  |  |  |  |  |  |
-| Total des AE prévues en LFI 77 967 500 310 873 053 50 000 102 400 672 |  |  |  |  | 491 291 225 | 491 291 225 |
-| Total des AE consommées 38 802 499 350 518 453 102 487 98 391 316 |  |  |  |  |  | 487 814 755 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI 2022 |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
+| + | Consommation 2022 |  | 626 |  | 66 155 388 |  | 66 156 013 |
+| 02 – Organisation des élections | Prévision LFI 2022 | 72 067 500 | 308 991 853 |  | 33 730 000 | 414 789 353 | 414 789 353 |
+| + | Consommation 2022 | 33 283 955 | 348 880 110 |  | 32 235 928 |  | 414 399 992 |
+| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2022 | 5 900 000 | 1 881 200 | 50 000 |  | 7 831 200 | 7 831 200 |
+| + | Consommation 2022 | 5 518 545 | 1 637 718 | 102 487 |  |  | 7 258 750 |
+| + politiques |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 77 967 500 310 873 053 50 000 102 400 672 |  |  |  |  |  | 491 291 225 | 491 291 225 |
+| Total des AE consommées 38 802 499 350 518 453 102 487 98 391 316 |  |  |  |  |  |  | 487 814 755 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p094-t441 pages=94 -->
+<!-- tableau id=p094-t441 pages=94 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
-| + |  | 626 |  | 66 155 388 |  | 66 156 013 |
-| 02 – Organisation des élections | 72 067 500 | 305 256 853 |  | 33 730 000 | 411 054 353 | 411 054 353 |
-| + | 33 283 955 | 348 677 312 |  | 32 269 750 |  | 414 231 017 |
-| 03 – Commission nationale des comptes de campagne et des financements | 5 900 000 | 2 309 200 | 673 000 |  | 8 882 200 | 8 882 200 |
-| + | 5 518 545 | 2 580 282 | 463 947 |  |  | 8 562 773 |
-| politiques |  |  |  |  |  |  |
-| Total des CP prévus en LFI 77 967 500 307 566 053 673 000 102 400 672 |  |  |  |  | 488 607 225 | 488 607 225 |
-| Total des CP consommés 38 802 499 351 258 220 463 947 98 425 138 |  |  |  |  |  | 488 949 804 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI 2022 |  |  |  | 68 670 672 | 68 670 672 | 68 670 672 |
+| + | Consommation 2022 |  | 626 |  | 66 155 388 |  | 66 156 013 |
+| 02 – Organisation des élections | Prévision LFI 2022 | 72 067 500 | 305 256 853 |  | 33 730 000 | 411 054 353 | 411 054 353 |
+| + | Consommation 2022 | 33 283 955 | 348 677 312 |  | 32 269 750 |  | 414 231 017 |
+| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2022 | 5 900 000 | 2 309 200 | 673 000 |  | 8 882 200 | 8 882 200 |
+| + | Consommation 2022 | 5 518 545 | 2 580 282 | 463 947 |  |  | 8 562 773 |
+| + politiques |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 77 967 500 307 566 053 673 000 102 400 672 |  |  |  |  |  | 488 607 225 | 488 607 225 |
+| Total des CP consommés 38 802 499 351 258 220 463 947 98 425 138 |  |  |  |  |  |  | 488 949 804 |
 <!-- /tableau -->
 
 <!-- p. 95 -->
@@ -3826,23 +3826,23 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p097-t254 pages=97 -->
+<!-- tableau id=p097-t254 pages=97 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis |  | 68 670 672 | 68 670 672 |  | 68 670 672 | 68 670 672 |
-| + |  | 66 489 338 | 66 489 338 |  | 66 401 388 | 66 401 388 |
-| 02 – Organisation des élections | 943 700 | 36 763 000 | 37 706 700 | 943 700 | 41 663 000 | 42 606 700 |
-| + | 1 334 206 | 71 959 841 | 73 294 047 | 1 334 206 | 83 646 392 | 84 980 598 |
-| 03 – Commission nationale des comptes de campagne et des financements | 5 320 000 | 1 660 731 | 6 980 731 | 5 320 000 | 3 012 996 | 8 332 996 |
-| + | 5 078 262 | 1 644 244 | 6 722 506 | 5 078 262 | 2 876 452 | 7 954 714 |
-| politiques |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 6 263 700 | 107 094 403 | 113 358 103 | 6 263 700 | 113 346 668 | 119 610 368 |
-| Ouvertures / annulations y.c. FdC et AdP | \+814 424 | \+57 956 332 | \+58 770 756 | \+814 424 | \+54 865 120 | \+55 679 544 |
-| Total des crédits ouverts | 7 078 124 | 165 050 735 | 172 128 859 | 7 078 124 | 168 211 788 | 175 289 912 |
-| Total des crédits consommés | 6 412 468 | 140 093 423 | 146 505 891 | 6 412 468 | 152 924 232 | 159 336 700 |
-| Crédits ouverts - crédits consommés | \+665 656 | \+24 957 312 | \+25 622 968 | \+665 656 | \+15 287 556 | \+15 953 212 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI |  | 68 670 672 | 68 670 672 |  | 68 670 672 | 68 670 672 |
+| + | Consommation |  | 66 489 338 | 66 489 338 |  | 66 401 388 | 66 401 388 |
+| 02 – Organisation des élections | Prévision LFI | 943 700 | 36 763 000 | 37 706 700 | 943 700 | 41 663 000 | 42 606 700 |
+| + | Consommation | 1 334 206 | 71 959 841 | 73 294 047 | 1 334 206 | 83 646 392 | 84 980 598 |
+| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI | 5 320 000 | 1 660 731 | 6 980 731 | 5 320 000 | 3 012 996 | 8 332 996 |
+| + | Consommation | 5 078 262 | 1 644 244 | 6 722 506 | 5 078 262 | 2 876 452 | 7 954 714 |
+| + politiques |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  | 6 263 700 | 107 094 403 | 113 358 103 | 6 263 700 | 113 346 668 | 119 610 368 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+814 424 | \+57 956 332 | \+58 770 756 | \+814 424 | \+54 865 120 | \+55 679 544 |
+| Total des crédits ouverts |  | 7 078 124 | 165 050 735 | 172 128 859 | 7 078 124 | 168 211 788 | 175 289 912 |
+| Total des crédits consommés |  | 6 412 468 | 140 093 423 | 146 505 891 | 6 412 468 | 152 924 232 | 159 336 700 |
+| Crédits ouverts - crédits consommés |  | \+665 656 | \+24 957 312 | \+25 622 968 | \+665 656 | \+15 287 556 | \+15 953 212 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4790,66 +4790,66 @@ Au regard de ce contexte, la cible 2024 à 25,24 % ne devrait pas être maintenu
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p124-t244 pages=124 -->
+<!-- tableau id=p124-t244 pages=124 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 660 244 987 | 58 974 739 | 3 700 000 |  |  | 722 919 726 | 723 939 726 |
-| + | 630 769 523 | 57 055 094 | 5 750 293 | 680 785 | 285 000 | 694 540 696 |  |
-| 03 – Numérique |  | 301 915 115 | 241 095 988 |  |  | 543 011 103 | 566 767 054 |
-| + |  | 290 738 066 | 104 912 576 | 16 748 131 | 92 223 221 | 504 621 994 |  |
-| 04 – Action sociale et formation |  | 80 625 432 |  |  |  | 80 625 432 | 82 840 974 |
-| + | 79 176 | 81 455 868 | 48 693 | 1 712 617 |  | 83 296 355 |  |
-| 05 – Affaires immobilières |  | 160 086 724 | 102 996 074 |  |  | 263 082 798 | 263 082 798 |
-| + |  | 167 700 632 | 20 328 047 |  |  | 188 028 679 |  |
-| 06 – Affaires juridiques et contentieuses |  | 90 532 299 |  |  |  | 90 532 299 | 90 532 299 |
-| + |  | 133 043 568 | 5 798 | 4 170 |  | 133 053 537 |  |
-| 07 – Cultes et laïcité |  |  |  | 2 109 848 |  | 2 109 848 | 2 109 848 |
-| + |  | 725 236 |  | 1 265 066 |  | 1 990 302 |  |
-| 08 – Immigration, asile et intégration | 41 938 210 |  |  |  |  | 41 938 210 | 41 938 210 |
-| + | 39 519 641 |  |  |  |  | 39 519 641 |  |
-| 09 – Sécurité et éducation routières | 127 604 085 |  |  |  |  | 127 604 085 | 127 604 085 |
-| + | 134 031 784 |  |  |  |  | 134 031 784 |  |
-| 10 – Fonds interministériel de prévention de la délinquance |  | 270 000 |  | 84 087 562 |  | 84 357 562 | 84 357 562 |
-| + |  | 717 166 |  | 82 729 604 |  | 83 446 770 |  |
-| Total des AE prévues en LFI 829 787 282 692 404 309 347 792 062 86 197 410 0 |  |  |  |  |  | 1 956 181 063 | 1 983 172 556 |
-| Ouvertures / annulations +1 040 323 +20 533 079 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+21 573 401 |  |
-| Ouvertures / annulations -8 246 282 +113 201 462 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+104 955 180 |  |
-| Total des AE ouvertes 822 581 323 1 260 128 322 (hors titre 2) |  |  |  |  |  | 2 082 709 645 |  |
-| Total des AE consommées 804 400 125 731 435 632 131 045 408 103 140 373 92 508 221 |  |  |  |  |  | 1 862 529 759 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux | Prévision LFI 2023 | 660 244 987 | 58 974 739 | 3 700 000 |  |  | 722 919 726 | 723 939 726 |
+| + | Consommation 2023 | 630 769 523 | 57 055 094 | 5 750 293 | 680 785 | 285 000 | 694 540 696 |  |
+| 03 – Numérique | Prévision LFI 2023 |  | 301 915 115 | 241 095 988 |  |  | 543 011 103 | 566 767 054 |
+| + | Consommation 2023 |  | 290 738 066 | 104 912 576 | 16 748 131 | 92 223 221 | 504 621 994 |  |
+| 04 – Action sociale et formation | Prévision LFI 2023 |  | 80 625 432 |  |  |  | 80 625 432 | 82 840 974 |
+| + | Consommation 2023 | 79 176 | 81 455 868 | 48 693 | 1 712 617 |  | 83 296 355 |  |
+| 05 – Affaires immobilières | Prévision LFI 2023 |  | 160 086 724 | 102 996 074 |  |  | 263 082 798 | 263 082 798 |
+| + | Consommation 2023 |  | 167 700 632 | 20 328 047 |  |  | 188 028 679 |  |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI 2023 |  | 90 532 299 |  |  |  | 90 532 299 | 90 532 299 |
+| + | Consommation 2023 |  | 133 043 568 | 5 798 | 4 170 |  | 133 053 537 |  |
+| 07 – Cultes et laïcité | Prévision LFI 2023 |  |  |  | 2 109 848 |  | 2 109 848 | 2 109 848 |
+| + | Consommation 2023 |  | 725 236 |  | 1 265 066 |  | 1 990 302 |  |
+| 08 – Immigration, asile et intégration | Prévision LFI 2023 | 41 938 210 |  |  |  |  | 41 938 210 | 41 938 210 |
+| + | Consommation 2023 | 39 519 641 |  |  |  |  | 39 519 641 |  |
+| 09 – Sécurité et éducation routières | Prévision LFI 2023 | 127 604 085 |  |  |  |  | 127 604 085 | 127 604 085 |
+| + | Consommation 2023 | 134 031 784 |  |  |  |  | 134 031 784 |  |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2023 |  | 270 000 |  | 84 087 562 |  | 84 357 562 | 84 357 562 |
+| + | Consommation 2023 |  | 717 166 |  | 82 729 604 |  | 83 446 770 |  |
+| Total des AE prévues en LFI 829 787 282 692 404 309 347 792 062 86 197 410 0 |  |  |  |  |  |  | 1 956 181 063 | 1 983 172 556 |
+| Ouvertures / annulations +1 040 323 +20 533 079 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+21 573 401 |  |
+| Ouvertures / annulations -8 246 282 +113 201 462 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+104 955 180 |  |
+| Total des AE ouvertes 822 581 323 1 260 128 322 (hors titre 2) |  |  |  |  |  |  | 2 082 709 645 |  |
+| Total des AE consommées 804 400 125 731 435 632 131 045 408 103 140 373 92 508 221 |  |  |  |  |  |  | 1 862 529 759 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p124-t620 pages=124-125 -->
+<!-- tableau id=p124-t620 pages=124-125 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 660 244 987 | 58 014 220 | 3 700 000 |  |  | 721 959 207 | 722 979 207 |
-| + | 630 769 523 | 62 808 579 | 5 524 511 | 680 508 | 285 000 | 700 068 122 |  |
-| 03 – Numérique |  | 262 893 268 | 226 894 498 |  |  | 489 787 766 | 513 543 717 |
-| + |  | 309 347 478 | 76 543 105 | 16 748 131 | 92 223 221 | 494 861 934 |  |
-| 04 – Action sociale et formation |  | 81 401 960 |  |  |  | 81 401 960 | 83 617 502 |
-| + | 79 176 | 78 570 420 | 77 688 | 1 712 617 |  | 80 439 900 |  |
-| 05 – Affaires immobilières |  | 138 742 352 | 91 772 491 |  |  | 230 514 843 | 230 514 843 |
-| + |  | 166 498 161 | 19 834 089 |  |  | 186 332 250 |  |
-| 06 – Affaires juridiques et contentieuses |  | 90 571 302 |  |  |  | 90 571 302 | 90 571 302 |
-| + |  | 132 584 396 | 140 330 | 4 170 |  | 132 728 897 |  |
-| 07 – Cultes et laïcité |  |  |  | 2 109 848 |  | 2 109 848 | 2 109 848 |
-| + |  | 774 322 |  | 1 265 066 |  | 2 039 388 |  |
-| 08 – Immigration, asile et | 41 938 210 |  |  |  |  | 41 938 210 | 41 938 210 |
-| + intégration | 39 519 641 |  |  |  |  | 39 519 641 |  |
-| 09 – Sécurité et éducation | 127 604 085 |  |  |  |  | 127 604 085 | 127 604 085 |
-| + routières | 134 031 784 |  |  |  |  | 134 031 784 |  |
-| 10 – Fonds interministériel de |  | 270 000 |  | 84 087 562 |  | 84 357 562 | 84 357 562 |
-| + prévention de la délinquance |  | 716 850 |  | 75 126 609 |  | 75 843 460 |  |
-| Total des CP prévus en LFI 829 787 282 631 893 102 322 366 989 86 197 410 0 |  |  |  |  |  | 1 870 244 783 | 1 897 236 276 |
-| Ouvertures / annulations +1 040 323 +20 533 079 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+21 573 401 |  |
-| Ouvertures / annulations -8 246 282 +142 800 146 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+134 553 864 |  |
-| Total des CP ouverts 822 581 323 1 203 790 726 (hors titre 2) |  |  |  |  |  | 2 026 372 048 |  |
-| Total des CP consommés 804 400 125 751 300 207 102 119 723 95 537 101 92 508 221 |  |  |  |  |  | 1 845 865 377 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux | Prévision LFI 2023 | 660 244 987 | 58 014 220 | 3 700 000 |  |  | 721 959 207 | 722 979 207 |
+| + | Consommation 2023 | 630 769 523 | 62 808 579 | 5 524 511 | 680 508 | 285 000 | 700 068 122 |  |
+| 03 – Numérique | Prévision LFI 2023 |  | 262 893 268 | 226 894 498 |  |  | 489 787 766 | 513 543 717 |
+| + | Consommation 2023 |  | 309 347 478 | 76 543 105 | 16 748 131 | 92 223 221 | 494 861 934 |  |
+| 04 – Action sociale et formation | Prévision LFI 2023 |  | 81 401 960 |  |  |  | 81 401 960 | 83 617 502 |
+| + | Consommation 2023 | 79 176 | 78 570 420 | 77 688 | 1 712 617 |  | 80 439 900 |  |
+| 05 – Affaires immobilières | Prévision LFI 2023 |  | 138 742 352 | 91 772 491 |  |  | 230 514 843 | 230 514 843 |
+| + | Consommation 2023 |  | 166 498 161 | 19 834 089 |  |  | 186 332 250 |  |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI 2023 |  | 90 571 302 |  |  |  | 90 571 302 | 90 571 302 |
+| + | Consommation 2023 |  | 132 584 396 | 140 330 | 4 170 |  | 132 728 897 |  |
+| 07 – Cultes et laïcité | Prévision LFI 2023 |  |  |  | 2 109 848 |  | 2 109 848 | 2 109 848 |
+| + | Consommation 2023 |  | 774 322 |  | 1 265 066 |  | 2 039 388 |  |
+| 08 – Immigration, asile et | Prévision LFI 2023 | 41 938 210 |  |  |  |  | 41 938 210 | 41 938 210 |
+| + intégration | Consommation 2023 | 39 519 641 |  |  |  |  | 39 519 641 |  |
+| 09 – Sécurité et éducation | Prévision LFI 2023 | 127 604 085 |  |  |  |  | 127 604 085 | 127 604 085 |
+| + routières | Consommation 2023 | 134 031 784 |  |  |  |  | 134 031 784 |  |
+| 10 – Fonds interministériel de | Prévision LFI 2023 |  | 270 000 |  | 84 087 562 |  | 84 357 562 | 84 357 562 |
+| + prévention de la délinquance | Consommation 2023 |  | 716 850 |  | 75 126 609 |  | 75 843 460 |  |
+| Total des CP prévus en LFI 829 787 282 631 893 102 322 366 989 86 197 410 0 |  |  |  |  |  |  | 1 870 244 783 | 1 897 236 276 |
+| Ouvertures / annulations +1 040 323 +20 533 079 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+21 573 401 |  |
+| Ouvertures / annulations -8 246 282 +142 800 146 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+134 553 864 |  |
+| Total des CP ouverts 822 581 323 1 203 790 726 (hors titre 2) |  |  |  |  |  |  | 2 026 372 048 |  |
+| Total des CP consommés 804 400 125 751 300 207 102 119 723 95 537 101 92 508 221 |  |  |  |  |  |  | 1 845 865 377 |  |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -4859,31 +4859,31 @@ Au regard de ce contexte, la cible 2024 à 25,24 % ne devrait pas être maintenu
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p125-t466 pages=125 -->
+<!-- tableau id=p125-t466 pages=125 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 595 607 963 | 54 967 998 |  |  | 650 575 961 | 652 565 961 |
-| + | 605 430 336 | 68 978 774 | 3 302 295 | 274 715 |  | 677 986 120 |
-| 03 – Numérique |  | 238 950 465 | 57 524 637 |  | 296 475 102 | 314 575 791 |
-| + |  | 393 487 842 | 68 931 677 | 380 400 |  | 462 799 918 |
-| 04 – Action sociale et formation |  | 69 875 173 |  |  | 69 875 173 | 71 917 223 |
-| + | 56 337 | 60 903 528 | 133 590 | 1 720 026 |  | 62 813 480 |
-| 05 – Affaires immobilières |  | 86 786 724 | 18 382 639 |  | 105 169 363 | 105 169 363 |
-| + |  | 228 599 267 | 34 753 768 |  |  | 263 353 035 |
-| 06 – Affaires juridiques et contentieuses |  | 87 934 039 |  |  | 87 934 039 | 87 934 039 |
-| + |  | 101 098 427 | 134 532 | 180 |  | 101 233 139 |
-| 07 – Cultes et laïcité |  |  |  | 2 109 848 | 2 109 848 | 2 109 848 |
-| + |  | 786 080 |  | 1 389 066 |  | 2 175 146 |
-| 08 – Immigration, asile et intégration | 41 226 709 |  |  |  | 41 226 709 | 41 226 709 |
-| + | 38 868 705 |  |  |  |  | 38 868 705 |
-| 09 – Sécurité et éducation routières | 127 304 937 |  |  |  | 127 304 937 | 127 304 937 |
-| + | 129 766 052 |  |  |  |  | 129 766 052 |
-| 10 – Fonds interministériel de prévention de la délinquance |  | 270 000 |  | 69 118 869 | 69 388 869 | 69 388 869 |
-| + |  | 1 220 318 |  | 73 510 682 |  | 74 731 000 |
-| Total des AE prévues en LFI 764 139 609 538 784 399 75 907 276 71 228 717 |  |  |  |  | 1 450 060 001 | 1 472 192 740 |
-| Total des AE consommées 774 121 430 855 074 236 107 255 862 77 275 068 |  |  |  |  |  | 1 813 726 596 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux | Prévision LFI 2022 | 595 607 963 | 54 967 998 |  |  | 650 575 961 | 652 565 961 |
+| + | Consommation 2022 | 605 430 336 | 68 978 774 | 3 302 295 | 274 715 |  | 677 986 120 |
+| 03 – Numérique | Prévision LFI 2022 |  | 238 950 465 | 57 524 637 |  | 296 475 102 | 314 575 791 |
+| + | Consommation 2022 |  | 393 487 842 | 68 931 677 | 380 400 |  | 462 799 918 |
+| 04 – Action sociale et formation | Prévision LFI 2022 |  | 69 875 173 |  |  | 69 875 173 | 71 917 223 |
+| + | Consommation 2022 | 56 337 | 60 903 528 | 133 590 | 1 720 026 |  | 62 813 480 |
+| 05 – Affaires immobilières | Prévision LFI 2022 |  | 86 786 724 | 18 382 639 |  | 105 169 363 | 105 169 363 |
+| + | Consommation 2022 |  | 228 599 267 | 34 753 768 |  |  | 263 353 035 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI 2022 |  | 87 934 039 |  |  | 87 934 039 | 87 934 039 |
+| + | Consommation 2022 |  | 101 098 427 | 134 532 | 180 |  | 101 233 139 |
+| 07 – Cultes et laïcité | Prévision LFI 2022 |  |  |  | 2 109 848 | 2 109 848 | 2 109 848 |
+| + | Consommation 2022 |  | 786 080 |  | 1 389 066 |  | 2 175 146 |
+| 08 – Immigration, asile et intégration | Prévision LFI 2022 | 41 226 709 |  |  |  | 41 226 709 | 41 226 709 |
+| + | Consommation 2022 | 38 868 705 |  |  |  |  | 38 868 705 |
+| 09 – Sécurité et éducation routières | Prévision LFI 2022 | 127 304 937 |  |  |  | 127 304 937 | 127 304 937 |
+| + | Consommation 2022 | 129 766 052 |  |  |  |  | 129 766 052 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2022 |  | 270 000 |  | 69 118 869 | 69 388 869 | 69 388 869 |
+| + | Consommation 2022 |  | 1 220 318 |  | 73 510 682 |  | 74 731 000 |
+| Total des AE prévues en LFI 764 139 609 538 784 399 75 907 276 71 228 717 |  |  |  |  |  | 1 450 060 001 | 1 472 192 740 |
+| Total des AE consommées 774 121 430 855 074 236 107 255 862 77 275 068 |  |  |  |  |  |  | 1 813 726 596 |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -4891,31 +4891,31 @@ Au regard de ce contexte, la cible 2024 à 25,24 % ne devrait pas être maintenu
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p126-t136 pages=126 -->
+<!-- tableau id=p126-t136 pages=126 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 595 607 963 | 54 007 478 |  |  | 649 615 441 | 651 605 441 |
-| + | 605 430 336 | 62 549 762 | 2 861 163 | 274 715 |  | 671 115 977 |
-| 03 – Numérique |  | 214 149 048 | 59 622 452 |  | 273 771 500 | 291 872 189 |
-| + |  | 314 235 196 | 62 194 985 | 380 400 |  | 376 810 581 |
-| 04 – Action sociale et formation |  | 70 651 700 |  |  | 70 651 700 | 72 693 750 |
-| + | 56 337 | 57 644 933 | 109 099 | 1 721 328 |  | 59 531 697 |
-| 05 – Affaires immobilières |  | 125 642 352 | 38 905 825 |  | 164 548 177 | 164 548 177 |
-| + |  | 150 951 335 | 9 778 844 |  |  | 160 730 179 |
-| 06 – Affaires juridiques et contentieuses |  | 87 973 042 |  |  | 87 973 042 | 87 973 042 |
-| + |  | 101 260 542 |  | 180 |  | 101 260 722 |
-| 07 – Cultes et laïcité |  |  |  | 2 109 848 | 2 109 848 | 2 109 848 |
-| + |  | 729 233 |  | 1 404 066 |  | 2 133 299 |
-| 08 – Immigration, asile et intégration | 41 226 709 |  |  |  | 41 226 709 | 41 226 709 |
-| + | 38 868 705 |  |  |  |  | 38 868 705 |
-| 09 – Sécurité et éducation routières | 127 304 937 |  |  |  | 127 304 937 | 127 304 937 |
-| + | 129 766 052 |  |  |  |  | 129 766 052 |
-| 10 – Fonds interministériel de prévention de la délinquance |  | 270 000 |  | 69 118 869 | 69 388 869 | 69 388 869 |
-| + |  | 1 409 938 |  | 73 891 575 |  | 75 301 513 |
-| Total des CP prévus en LFI 764 139 609 552 693 620 98 528 277 71 228 717 |  |  |  |  | 1 486 590 223 | 1 508 722 962 |
-| Total des CP consommés 774 121 430 688 780 940 74 944 091 77 672 263 |  |  |  |  |  | 1 615 518 724 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux | Prévision LFI 2022 | 595 607 963 | 54 007 478 |  |  | 649 615 441 | 651 605 441 |
+| + | Consommation 2022 | 605 430 336 | 62 549 762 | 2 861 163 | 274 715 |  | 671 115 977 |
+| 03 – Numérique | Prévision LFI 2022 |  | 214 149 048 | 59 622 452 |  | 273 771 500 | 291 872 189 |
+| + | Consommation 2022 |  | 314 235 196 | 62 194 985 | 380 400 |  | 376 810 581 |
+| 04 – Action sociale et formation | Prévision LFI 2022 |  | 70 651 700 |  |  | 70 651 700 | 72 693 750 |
+| + | Consommation 2022 | 56 337 | 57 644 933 | 109 099 | 1 721 328 |  | 59 531 697 |
+| 05 – Affaires immobilières | Prévision LFI 2022 |  | 125 642 352 | 38 905 825 |  | 164 548 177 | 164 548 177 |
+| + | Consommation 2022 |  | 150 951 335 | 9 778 844 |  |  | 160 730 179 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI 2022 |  | 87 973 042 |  |  | 87 973 042 | 87 973 042 |
+| + | Consommation 2022 |  | 101 260 542 |  | 180 |  | 101 260 722 |
+| 07 – Cultes et laïcité | Prévision LFI 2022 |  |  |  | 2 109 848 | 2 109 848 | 2 109 848 |
+| + | Consommation 2022 |  | 729 233 |  | 1 404 066 |  | 2 133 299 |
+| 08 – Immigration, asile et intégration | Prévision LFI 2022 | 41 226 709 |  |  |  | 41 226 709 | 41 226 709 |
+| + | Consommation 2022 | 38 868 705 |  |  |  |  | 38 868 705 |
+| 09 – Sécurité et éducation routières | Prévision LFI 2022 | 127 304 937 |  |  |  | 127 304 937 | 127 304 937 |
+| + | Consommation 2022 | 129 766 052 |  |  |  |  | 129 766 052 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2022 |  | 270 000 |  | 69 118 869 | 69 388 869 | 69 388 869 |
+| + | Consommation 2022 |  | 1 409 938 |  | 73 891 575 |  | 75 301 513 |
+| Total des CP prévus en LFI 764 139 609 552 693 620 98 528 277 71 228 717 |  |  |  |  |  | 1 486 590 223 | 1 508 722 962 |
+| Total des CP consommés 774 121 430 688 780 940 74 944 091 77 672 263 |  |  |  |  |  |  | 1 615 518 724 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5115,28 +5115,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p130-t254 pages=130 -->
+<!-- tableau id=p130-t254 pages=130 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 660 244 987 62 674 739 630 769 523 63 771 173 |  | 723 939 726 694 540 696 | 660 244 987 61 714 220 630 769 523 69 298 598 |  | 722 979 207 700 068 122 |
-| 03 – Numérique | 543 011 103 504 621 994 |  | 566 767 054 504 621 994 | 489 787 766 494 861 934 |  | 513 543 717 494 861 934 |
-| 04 – Action sociale et formation | 80 625 432 79 176 83 217 178 |  | 82 840 974 83 296 355 | 81 401 960 79 176 80 360 724 |  | 83 617 502 80 439 900 |
-| 05 – Affaires immobilières | 263 082 798 188 028 679 |  | 263 082 798 188 028 679 | 230 514 843 186 332 250 |  | 230 514 843 186 332 250 |
-| 06 – Affaires juridiques et contentieuses | 90 532 299 133 053 537 |  | 90 532 299 133 053 537 | 90 571 302 132 728 897 |  | 90 571 302 132 728 897 |
-| 07 – Cultes et laïcité | 2 109 848 1 990 302 |  | 2 109 848 1 990 302 | 2 109 848 2 039 388 |  | 2 109 848 2 039 388 |
-| 08 – Immigration, asile et intégration | 41 938 210 |  | 41 938 210 | 41 938 210 |  | 41 938 210 |
-| + | 39 519 641 |  | 39 519 641 | 39 519 641 |  | 39 519 641 |
-| 09 – Sécurité et éducation routières | 127 604 085 |  | 127 604 085 | 127 604 085 |  | 127 604 085 |
-| + | 134 031 784 |  | 134 031 784 | 134 031 784 |  | 134 031 784 |
-| 10 – Fonds interministériel de prévention de la délinquance | 84 357 562 |  | 84 357 562 | 84 357 562 |  | 84 357 562 |
-| + | 83 446 770 |  | 83 446 770 | 75 843 460 |  | 75 843 460 |
-| Total des crédits prévus en LFI * | 829 787 282 1 126 393 781 |  | 1 956 181 063 | 829 787 282 1 040 457 501 |  | 1 870 244 783 |
-| Ouvertures / annulations y.c. FdC et AdP | -7 205 959 +133 734 541 |  | \+126 528 582 | -7 205 959 +163 333 225 |  | \+156 127 265 |
-| Total des crédits ouverts | 822 581 323 1 260 128 322 |  | 2 082 709 645 | 822 581 323 1 203 790 726 |  | 2 026 372 048 |
-| Total des crédits consommés | 804 400 125 1 058 129 634 |  | 1 862 529 759 | 804 400 125 1 041 465 252 |  | 1 845 865 377 |
-| Crédits ouverts - crédits consommés | \+18 181 198 +201 998 688 |  | \+220 179 886 | \+18 181 198 +162 325 474 |  | \+180 506 671 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux |  | 660 244 987 62 674 739 630 769 523 63 771 173 |  | 723 939 726 694 540 696 | 660 244 987 61 714 220 630 769 523 69 298 598 |  | 722 979 207 700 068 122 |
+| 03 – Numérique |  | 543 011 103 504 621 994 |  | 566 767 054 504 621 994 | 489 787 766 494 861 934 |  | 513 543 717 494 861 934 |
+| 04 – Action sociale et formation |  | 80 625 432 79 176 83 217 178 |  | 82 840 974 83 296 355 | 81 401 960 79 176 80 360 724 |  | 83 617 502 80 439 900 |
+| 05 – Affaires immobilières |  | 263 082 798 188 028 679 |  | 263 082 798 188 028 679 | 230 514 843 186 332 250 |  | 230 514 843 186 332 250 |
+| 06 – Affaires juridiques et contentieuses |  | 90 532 299 133 053 537 |  | 90 532 299 133 053 537 | 90 571 302 132 728 897 |  | 90 571 302 132 728 897 |
+| 07 – Cultes et laïcité |  | 2 109 848 1 990 302 |  | 2 109 848 1 990 302 | 2 109 848 2 039 388 |  | 2 109 848 2 039 388 |
+| 08 – Immigration, asile et intégration | Prévision LFI | 41 938 210 |  | 41 938 210 | 41 938 210 |  | 41 938 210 |
+| + | Consommation | 39 519 641 |  | 39 519 641 | 39 519 641 |  | 39 519 641 |
+| 09 – Sécurité et éducation routières | Prévision LFI | 127 604 085 |  | 127 604 085 | 127 604 085 |  | 127 604 085 |
+| + | Consommation | 134 031 784 |  | 134 031 784 | 134 031 784 |  | 134 031 784 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI | 84 357 562 |  | 84 357 562 | 84 357 562 |  | 84 357 562 |
+| + | Consommation | 83 446 770 |  | 83 446 770 | 75 843 460 |  | 75 843 460 |
+| Total des crédits prévus en LFI * |  | 829 787 282 1 126 393 781 |  | 1 956 181 063 | 829 787 282 1 040 457 501 |  | 1 870 244 783 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -7 205 959 +133 734 541 |  | \+126 528 582 | -7 205 959 +163 333 225 |  | \+156 127 265 |
+| Total des crédits ouverts |  | 822 581 323 1 260 128 322 |  | 2 082 709 645 | 822 581 323 1 203 790 726 |  | 2 026 372 048 |
+| Total des crédits consommés |  | 804 400 125 1 058 129 634 |  | 1 862 529 759 | 804 400 125 1 041 465 252 |  | 1 845 865 377 |
+| Crédits ouverts - crédits consommés |  | \+18 181 198 +201 998 688 |  | \+220 179 886 | \+18 181 198 +162 325 474 |  | \+180 506 671 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 737 866 €.
 <!-- /tableau -->

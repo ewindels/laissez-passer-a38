@@ -386,53 +386,53 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 176 – Police nationale | 13 409 619 700 | 13 880 828 771 | 13 004 252 764 | 13 522 652 118 |
-| + | 13 276 757 402 | 13 547 260 620 | 13 443 240 127 | 13 489 754 141 |
-| 01 – Ordre public et protection de la souveraineté | 1 587 797 645 | 1 831 861 889 | 1 587 797 645 | 1 831 861 889 |
-| + | 1 746 219 304 | 1 725 225 899 | 1 746 219 304 | 1 725 225 899 |
-| 02 – Sécurité et paix publiques | 3 723 536 751 | 4 068 378 197 | 3 723 536 751 | 4 068 378 197 |
-| + | 3 981 759 448 | 4 130 342 018 | 3 981 759 448 | 4 130 342 018 |
-| 03 – Sécurité routière | 459 419 220 | 437 401 058 | 459 419 220 | 437 401 058 |
-| + | 425 032 691 | 390 022 845 | 425 032 691 | 390 022 845 |
-| 04 – Police des étrangers et sûreté des transports internationaux | 1 146 306 980 | 1 226 211 658 | 1 146 306 980 | 1 226 211 658 |
-| + | 1 296 307 078 | 1 258 223 979 | 1 296 307 078 | 1 258 223 979 |
-| 05 – Police judiciaire | 3 446 764 685 | 3 197 720 770 | 3 446 764 685 | 3 197 720 770 |
-| + | 3 070 376 127 | 3 178 891 220 | 3 070 376 127 | 3 178 891 220 |
-| 06 – Commandement, ressources humaines et logistique | 3 045 794 419 | 3 119 255 199 | 2 640 427 483 | 2 761 078 546 |
-| + | 2 757 062 753 | 2 864 554 660 | 2 923 545 479 | 2 807 048 181 |
-| 152 – Gendarmerie nationale | 11 273 228 549 | 11 625 468 907 | 10 634 661 863 | 11 189 986 681 |
-| + | 11 118 361 224 | 11 658 928 809 | 11 009 866 788 | 11 271 600 149 |
-| 01 – Ordre et sécurité publics | 4 169 681 650 | 4 203 465 886 | 4 169 681 650 | 4 203 465 886 |
-| + | 4 305 145 362 | 4 135 815 594 | 4 305 145 362 | 4 135 515 508 |
-| 02 – Sécurité routière | 815 062 202 | 808 532 329 | 815 062 202 | 808 532 329 |
-| + | 819 147 644 | 849 347 572 | 819 147 644 | 849 347 572 |
-| 03 – Missions de police judiciaire et concours à la justice | 2 588 654 725 | 2 596 823 602 | 2 588 654 725 | 2 596 823 602 |
-| + | 2 605 699 955 | 2 731 510 096 | 2 605 699 955 | 2 731 510 096 |
-| 04 – Commandement, ressources humaines et logistique | 3 526 183 754 | 3 843 290 498 | 2 887 617 068 | 3 407 808 272 |
-| + | 3 221 168 677 | 3 777 757 848 | 3 112 674 242 | 3 390 729 273 |
-| 05 – Exercice des missions militaires | 173 646 218 | 173 356 592 | 173 646 218 | 173 356 592 |
-| + | 167 199 585 | 164 497 699 | 167 199 585 | 164 497 699 |
-| 207 – Sécurité et éducation routières | 110 507 203 | 83 622 634 | 108 999 721 | 82 115 152 |
-| + | 73 037 691 | 64 991 327 | 70 078 389 | 60 134 752 |
-| 01 – Observation, prospective, réglementation et soutien au programme | 13 253 773 | 7 893 342 | 13 253 773 | 7 893 342 |
-| + | 7 138 260 | 4 772 569 | 5 382 637 | 4 805 041 |
-| 02 – Démarches interministérielles et communication | 67 321 857 | 49 270 237 | 66 709 375 | 48 657 755 |
-| + | 42 682 206 | 34 121 799 | 40 836 944 | 34 902 485 |
-| 03 – Éducation routière | 29 931 573 | 26 459 055 | 29 036 573 | 25 564 055 |
-| + | 23 217 224 | 26 096 959 | 23 858 807 | 20 427 226 |
-| 161 – Sécurité civile | 916 402 018 | 876 896 444 | 895 224 352 | 847 296 080 |
-| + | 980 451 858 | 811 240 893 | 962 616 284 | 967 525 500 |
-| 11 – Prévention et gestion de crises | 57 327 476 | 72 180 291 | 83 653 691 | 61 980 291 |
-| + | 76 526 955 | 68 959 611 | 82 704 031 | 72 529 110 |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 621 113 153 | 584 313 023 | 541 649 281 | 513 907 472 |
-| + | 669 850 247 | 516 771 846 | 608 848 085 | 638 542 916 |
-| 13 – Soutien aux acteurs de la sécurité civile | 190 350 177 | 172 978 590 | 223 134 070 | 222 007 678 |
-| + | 189 130 968 | 176 784 771 | 225 438 724 | 211 616 908 |
-| 14 – Fonctionnement, soutien et logistique | 47 611 212 | 47 424 540 | 46 787 310 | 49 400 639 |
-| + | 44 943 688 | 48 724 664 | 45 625 444 | 44 836 566 |
+<!-- tableau id=p013-t239 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 176 – Police nationale | Prévision LFI y.c. FdC et AdP | 13 409 619 700 | 13 880 828 771 | 13 004 252 764 | 13 522 652 118 |
+| + | Consommation | 13 276 757 402 | 13 547 260 620 | 13 443 240 127 | 13 489 754 141 |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI y.c. FdC et AdP | 1 587 797 645 | 1 831 861 889 | 1 587 797 645 | 1 831 861 889 |
+| + | Consommation | 1 746 219 304 | 1 725 225 899 | 1 746 219 304 | 1 725 225 899 |
+| 02 – Sécurité et paix publiques | Prévision LFI y.c. FdC et AdP | 3 723 536 751 | 4 068 378 197 | 3 723 536 751 | 4 068 378 197 |
+| + | Consommation | 3 981 759 448 | 4 130 342 018 | 3 981 759 448 | 4 130 342 018 |
+| 03 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 459 419 220 | 437 401 058 | 459 419 220 | 437 401 058 |
+| + | Consommation | 425 032 691 | 390 022 845 | 425 032 691 | 390 022 845 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI y.c. FdC et AdP | 1 146 306 980 | 1 226 211 658 | 1 146 306 980 | 1 226 211 658 |
+| + | Consommation | 1 296 307 078 | 1 258 223 979 | 1 296 307 078 | 1 258 223 979 |
+| 05 – Police judiciaire | Prévision LFI y.c. FdC et AdP | 3 446 764 685 | 3 197 720 770 | 3 446 764 685 | 3 197 720 770 |
+| + | Consommation | 3 070 376 127 | 3 178 891 220 | 3 070 376 127 | 3 178 891 220 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FdC et AdP | 3 045 794 419 | 3 119 255 199 | 2 640 427 483 | 2 761 078 546 |
+| + | Consommation | 2 757 062 753 | 2 864 554 660 | 2 923 545 479 | 2 807 048 181 |
+| 152 – Gendarmerie nationale | Prévision LFI y.c. FdC et AdP | 11 273 228 549 | 11 625 468 907 | 10 634 661 863 | 11 189 986 681 |
+| + | Consommation | 11 118 361 224 | 11 658 928 809 | 11 009 866 788 | 11 271 600 149 |
+| 01 – Ordre et sécurité publics | Prévision LFI y.c. FdC et AdP | 4 169 681 650 | 4 203 465 886 | 4 169 681 650 | 4 203 465 886 |
+| + | Consommation | 4 305 145 362 | 4 135 815 594 | 4 305 145 362 | 4 135 515 508 |
+| 02 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 815 062 202 | 808 532 329 | 815 062 202 | 808 532 329 |
+| + | Consommation | 819 147 644 | 849 347 572 | 819 147 644 | 849 347 572 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI y.c. FdC et AdP | 2 588 654 725 | 2 596 823 602 | 2 588 654 725 | 2 596 823 602 |
+| + | Consommation | 2 605 699 955 | 2 731 510 096 | 2 605 699 955 | 2 731 510 096 |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FdC et AdP | 3 526 183 754 | 3 843 290 498 | 2 887 617 068 | 3 407 808 272 |
+| + | Consommation | 3 221 168 677 | 3 777 757 848 | 3 112 674 242 | 3 390 729 273 |
+| 05 – Exercice des missions militaires | Prévision LFI y.c. FdC et AdP | 173 646 218 | 173 356 592 | 173 646 218 | 173 356 592 |
+| + | Consommation | 167 199 585 | 164 497 699 | 167 199 585 | 164 497 699 |
+| 207 – Sécurité et éducation routières | Prévision LFI y.c. FdC et AdP | 110 507 203 | 83 622 634 | 108 999 721 | 82 115 152 |
+| + | Consommation | 73 037 691 | 64 991 327 | 70 078 389 | 60 134 752 |
+| 01 – Observation, prospective, réglementation et soutien au programme | Prévision LFI y.c. FdC et AdP | 13 253 773 | 7 893 342 | 13 253 773 | 7 893 342 |
+| + | Consommation | 7 138 260 | 4 772 569 | 5 382 637 | 4 805 041 |
+| 02 – Démarches interministérielles et communication | Prévision LFI y.c. FdC et AdP | 67 321 857 | 49 270 237 | 66 709 375 | 48 657 755 |
+| + | Consommation | 42 682 206 | 34 121 799 | 40 836 944 | 34 902 485 |
+| 03 – Éducation routière | Prévision LFI y.c. FdC et AdP | 29 931 573 | 26 459 055 | 29 036 573 | 25 564 055 |
+| + | Consommation | 23 217 224 | 26 096 959 | 23 858 807 | 20 427 226 |
+| 161 – Sécurité civile | Prévision LFI y.c. FdC et AdP | 916 402 018 | 876 896 444 | 895 224 352 | 847 296 080 |
+| + | Consommation | 980 451 858 | 811 240 893 | 962 616 284 | 967 525 500 |
+| 11 – Prévention et gestion de crises | Prévision LFI y.c. FdC et AdP | 57 327 476 | 72 180 291 | 83 653 691 | 61 980 291 |
+| + | Consommation | 76 526 955 | 68 959 611 | 82 704 031 | 72 529 110 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI y.c. FdC et AdP | 621 113 153 | 584 313 023 | 541 649 281 | 513 907 472 |
+| + | Consommation | 669 850 247 | 516 771 846 | 608 848 085 | 638 542 916 |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI y.c. FdC et AdP | 190 350 177 | 172 978 590 | 223 134 070 | 222 007 678 |
+| + | Consommation | 189 130 968 | 176 784 771 | 225 438 724 | 211 616 908 |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI y.c. FdC et AdP | 47 611 212 | 47 424 540 | 46 787 310 | 49 400 639 |
+| + | Consommation | 44 943 688 | 48 724 664 | 45 625 444 | 44 836 566 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -440,75 +440,75 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t239 pages=14-15 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 176 – Police nationale | 13 409 619 700 | 13 880 828 771 | 13 004 252 764 | 13 522 652 118 |
-| + | 13 276 757 402 | 13 547 260 620 | 13 443 240 127 | 13 489 754 141 |
-| Titre 2. Dépenses de personnel | 11 205 346 827 | 11 718 796 031 | 11 205 346 827 | 11 718 796 031 |
-| + | 11 528 797 143 | 11 703 853 758 | 11 528 797 143 | 11 703 853 758 |
-| Autres dépenses : | 2 204 272 873 | 2 162 032 740 | 1 798 905 937 | 1 803 856 087 |
-| + | 1 747 960 259 | 1 843 406 862 | 1 914 442 985 | 1 785 900 383 |
-| Titre 3. Dépenses de fonctionnement | 1 394 074 485 | 1 575 973 106 | 1 310 333 462 | 1 278 805 600 |
-| + | 1 542 333 970 | 1 493 135 719 | 1 544 309 064 | 1 381 013 785 |
-| Titre 5. Dépenses d’investissement | 776 428 220 | 551 281 033 | 454 802 307 | 490 271 886 |
-| + | 158 853 216 | 242 491 259 | 324 535 319 | 355 677 269 |
-| Titre 6. Dépenses d’intervention | 33 770 168 | 34 778 601 | 33 770 168 | 34 778 601 |
-| + | 45 641 604 | 98 979 130 | 44 418 602 | 40 408 576 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 1 131 470 | 8 800 754 | 1 180 000 | 8 800 754 |
-| 152 – Gendarmerie nationale | 11 273 228 549 | 11 625 468 907 | 10 634 661 863 | 11 189 986 681 |
-| + | 11 118 361 224 | 11 658 928 809 | 11 009 866 788 | 11 271 600 149 |
-| Titre 2. Dépenses de personnel | 9 087 467 558 | 9 154 805 914 | 9 087 467 558 | 9 154 805 914 |
-| + | 9 082 977 530 | 9 163 163 645 | 9 082 977 530 | 9 163 163 645 |
-| Autres dépenses : | 2 185 760 991 | 2 470 662 993 | 1 547 194 305 | 2 035 180 767 |
-| + | 2 035 383 694 | 2 495 765 165 | 1 926 889 258 | 2 108 436 504 |
-| Titre 3. Dépenses de fonctionnement | 1 989 432 491 | 2 065 697 446 | 1 358 342 171 | 1 721 933 843 |
-| + | 1 864 369 959 | 2 034 224 092 | 1 718 726 173 | 1 778 014 434 |
-| Titre 5. Dépenses d’investissement | 192 728 500 | 392 365 547 | 180 570 784 | 301 246 924 |
-| + | 154 532 238 | 448 840 174 | 185 555 776 | 321 518 965 |
-| Titre 6. Dépenses d’intervention | 3 600 000 | 12 600 000 | 8 281 350 | 12 000 000 |
-| + | 16 481 496 | 12 698 898 | 22 607 309 | 8 903 105 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 2 000 | 0 | 0 |
-| 207 – Sécurité et éducation routières | 110 507 203 | 83 622 634 | 108 999 721 | 82 115 152 |
-| + | 73 037 691 | 64 991 327 | 70 078 389 | 60 134 752 |
-| › Titre 3. Dépenses de fonctionnement | 79 081 302 | 64 688 941 | 78 186 302 | 63 596 128 |
-| + | 54 367 452 | 49 030 930 | 52 635 626 | 46 720 412 |
-| › Titre 5. Dépenses d’investissement | 19 008 158 | 7 115 950 | 18 395 676 | 6 701 281 |
-| + | 4 630 825 | 6 426 300 | 4 384 536 | 4 573 058 |
-| › Titre 6. Dépenses d’intervention | 12 417 743 | 11 817 743 | 12 417 743 | 11 817 743 |
-| + | 14 039 414 | 9 532 097 | 13 058 227 | 8 841 282 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 2 000 | 0 | 0 |
-| 161 – Sécurité civile | 916 402 018 | 876 896 444 | 895 224 352 | 847 296 080 |
-| + | 980 451 858 | 811 240 893 | 962 616 284 | 967 525 500 |
-| Titre 2. Dépenses de personnel | 231 060 710 | 240 665 646 | 231 060 710 | 240 665 646 |
-| + | 216 062 292 | 230 745 539 | 216 062 292 | 230 745 539 |
-| Autres dépenses : | 685 341 308 | 636 230 798 | 664 163 642 | 606 630 434 |
-| + | 764 389 566 | 580 495 354 | 746 553 992 | 736 779 961 |
-| Titre 3. Dépenses de fonctionnement | 289 905 237 | 425 071 275 | 260 757 432 | 257 745 130 |
-| + | 381 757 986 | 344 995 499 | 330 533 808 | 373 847 789 |
-| Titre 5. Dépenses d’investissement | 223 182 081 | 49 999 794 | 198 368 327 | 138 696 488 |
-| + | 192 365 652 | 58 174 599 | 191 986 963 | 150 520 018 |
-| Titre 6. Dépenses d’intervention | 169 928 227 | 158 491 184 | 202 712 120 | 207 520 271 |
-| + | 190 265 928 | 177 325 256 | 224 033 221 | 212 412 154 |
-| Titre 7. Dépenses d’opérations financières | 2 325 763 | 2 668 545 | 2 325 763 | 2 668 545 |
-| + | 0 | 0 | 0 | 0 |
-| Total | 25 709 757 470 | 26 466 816 756 | 24 643 138 700 | 25 642 050 031 |
-| + | 25 448 608 174 | 26 082 421 649 | 25 485 801 587 | 25 789 014 541 |
-| Titre 2. Dépenses de personnel | 20 523 875 095 | 21 114 267 591 | 20 523 875 095 | 21 114 267 591 |
-| + | 20 827 836 965 | 21 097 762 941 | 20 827 836 965 | 21 097 762 941 |
-| Autres dépenses : | 5 185 882 375 | 5 352 549 165 | 4 119 263 605 | 4 527 782 440 |
-| + | 4 620 771 210 | 4 984 658 708 | 4 657 964 623 | 4 691 251 600 |
-| › Titre 3. Dépenses de fonctionnement | 3 752 493 515 | 4 131 430 768 | 3 007 619 367 | 3 322 080 701 |
-| + | 3 842 829 367 | 3 921 386 241 | 3 646 204 670 | 3 579 596 420 |
-| › Titre 5. Dépenses d’investissement | 1 211 346 959 | 1 000 762 324 | 852 137 094 | 936 916 579 |
-| + | 510 381 932 | 755 932 331 | 706 462 594 | 832 289 309 |
-| › Titre 6. Dépenses d’intervention | 219 716 138 | 217 687 528 | 257 181 381 | 266 116 615 |
-| + | 266 428 441 | 298 535 381 | 304 117 359 | 270 565 117 |
-| › Titre 7. Dépenses d’opérations financières | 2 325 763 | 2 668 545 | 2 325 763 | 2 668 545 |
-| + | 1 131 470 | 8 804 754 | 1 180 000 | 8 800 754 |
+<!-- tableau id=p014-t239 pages=14-15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 176 – Police nationale | Prévision LFI y.c. FdC et AdP | 13 409 619 700 | 13 880 828 771 | 13 004 252 764 | 13 522 652 118 |
+| + | Consommation | 13 276 757 402 | 13 547 260 620 | 13 443 240 127 | 13 489 754 141 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 11 205 346 827 | 11 718 796 031 | 11 205 346 827 | 11 718 796 031 |
+| + | Consommation | 11 528 797 143 | 11 703 853 758 | 11 528 797 143 | 11 703 853 758 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 2 204 272 873 | 2 162 032 740 | 1 798 905 937 | 1 803 856 087 |
+| + | Consommation | 1 747 960 259 | 1 843 406 862 | 1 914 442 985 | 1 785 900 383 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 394 074 485 | 1 575 973 106 | 1 310 333 462 | 1 278 805 600 |
+| + | Consommation | 1 542 333 970 | 1 493 135 719 | 1 544 309 064 | 1 381 013 785 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 776 428 220 | 551 281 033 | 454 802 307 | 490 271 886 |
+| + | Consommation | 158 853 216 | 242 491 259 | 324 535 319 | 355 677 269 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 33 770 168 | 34 778 601 | 33 770 168 | 34 778 601 |
+| + | Consommation | 45 641 604 | 98 979 130 | 44 418 602 | 40 408 576 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 131 470 | 8 800 754 | 1 180 000 | 8 800 754 |
+| 152 – Gendarmerie nationale | Prévision LFI y.c. FdC et AdP | 11 273 228 549 | 11 625 468 907 | 10 634 661 863 | 11 189 986 681 |
+| + | Consommation | 11 118 361 224 | 11 658 928 809 | 11 009 866 788 | 11 271 600 149 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 9 087 467 558 | 9 154 805 914 | 9 087 467 558 | 9 154 805 914 |
+| + | Consommation | 9 082 977 530 | 9 163 163 645 | 9 082 977 530 | 9 163 163 645 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 2 185 760 991 | 2 470 662 993 | 1 547 194 305 | 2 035 180 767 |
+| + | Consommation | 2 035 383 694 | 2 495 765 165 | 1 926 889 258 | 2 108 436 504 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 989 432 491 | 2 065 697 446 | 1 358 342 171 | 1 721 933 843 |
+| + | Consommation | 1 864 369 959 | 2 034 224 092 | 1 718 726 173 | 1 778 014 434 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 192 728 500 | 392 365 547 | 180 570 784 | 301 246 924 |
+| + | Consommation | 154 532 238 | 448 840 174 | 185 555 776 | 321 518 965 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 3 600 000 | 12 600 000 | 8 281 350 | 12 000 000 |
+| + | Consommation | 16 481 496 | 12 698 898 | 22 607 309 | 8 903 105 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 2 000 | 0 | 0 |
+| 207 – Sécurité et éducation routières | Prévision LFI y.c. FdC et AdP | 110 507 203 | 83 622 634 | 108 999 721 | 82 115 152 |
+| + | Consommation | 73 037 691 | 64 991 327 | 70 078 389 | 60 134 752 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 79 081 302 | 64 688 941 | 78 186 302 | 63 596 128 |
+| + | Consommation | 54 367 452 | 49 030 930 | 52 635 626 | 46 720 412 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 19 008 158 | 7 115 950 | 18 395 676 | 6 701 281 |
+| + | Consommation | 4 630 825 | 6 426 300 | 4 384 536 | 4 573 058 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 12 417 743 | 11 817 743 | 12 417 743 | 11 817 743 |
+| + | Consommation | 14 039 414 | 9 532 097 | 13 058 227 | 8 841 282 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 2 000 | 0 | 0 |
+| 161 – Sécurité civile | Prévision LFI y.c. FdC et AdP | 916 402 018 | 876 896 444 | 895 224 352 | 847 296 080 |
+| + | Consommation | 980 451 858 | 811 240 893 | 962 616 284 | 967 525 500 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 231 060 710 | 240 665 646 | 231 060 710 | 240 665 646 |
+| + | Consommation | 216 062 292 | 230 745 539 | 216 062 292 | 230 745 539 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 685 341 308 | 636 230 798 | 664 163 642 | 606 630 434 |
+| + | Consommation | 764 389 566 | 580 495 354 | 746 553 992 | 736 779 961 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 289 905 237 | 425 071 275 | 260 757 432 | 257 745 130 |
+| + | Consommation | 381 757 986 | 344 995 499 | 330 533 808 | 373 847 789 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 223 182 081 | 49 999 794 | 198 368 327 | 138 696 488 |
+| + | Consommation | 192 365 652 | 58 174 599 | 191 986 963 | 150 520 018 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 169 928 227 | 158 491 184 | 202 712 120 | 207 520 271 |
+| + | Consommation | 190 265 928 | 177 325 256 | 224 033 221 | 212 412 154 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 2 325 763 | 2 668 545 | 2 325 763 | 2 668 545 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Total | Prévision LFI y.c. FdC et AdP | 25 709 757 470 | 26 466 816 756 | 24 643 138 700 | 25 642 050 031 |
+| + | Consommation | 25 448 608 174 | 26 082 421 649 | 25 485 801 587 | 25 789 014 541 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 20 523 875 095 | 21 114 267 591 | 20 523 875 095 | 21 114 267 591 |
+| + | Consommation | 20 827 836 965 | 21 097 762 941 | 20 827 836 965 | 21 097 762 941 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 5 185 882 375 | 5 352 549 165 | 4 119 263 605 | 4 527 782 440 |
+| + | Consommation | 4 620 771 210 | 4 984 658 708 | 4 657 964 623 | 4 691 251 600 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 3 752 493 515 | 4 131 430 768 | 3 007 619 367 | 3 322 080 701 |
+| + | Consommation | 3 842 829 367 | 3 921 386 241 | 3 646 204 670 | 3 579 596 420 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 1 211 346 959 | 1 000 762 324 | 852 137 094 | 936 916 579 |
+| + | Consommation | 510 381 932 | 755 932 331 | 706 462 594 | 832 289 309 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 219 716 138 | 217 687 528 | 257 181 381 | 266 116 615 |
+| + | Consommation | 266 428 441 | 298 535 381 | 304 117 359 | 270 565 117 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 2 325 763 | 2 668 545 | 2 325 763 | 2 668 545 |
+| + | Consommation | 1 131 470 | 8 804 754 | 1 180 000 | 8 800 754 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -1310,73 +1310,73 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p038-t244 pages=38-39 -->
+<!-- tableau id=p038-t244 pages=38-39 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 831 861 889 |  |  |  |  | 1 831 861 889 | 1 831 861 889 |
-| + | 1 725 225 899 |  |  |  |  | 1 725 225 899 |  |
-| › 01.01 – Ordre public et protection de la souveraineté - | 83 899 275 |  |  |  |  | 83 899 275 | 83 899 275 |
-| + | 75 083 887 |  |  |  |  | 75 083 887 |  |
-| › Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | 1 747 962 614 |  |  |  |  | 1 747 962 614 | 1 747 962 614 |
-| + | 1 650 142 011 |  |  |  |  | 1 650 142 011 |  |
-| › administration centrale et cabinets |  |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 4 068 378 197 |  |  |  |  | 4 068 378 197 | 4 068 378 197 |
-| + | 4 130 342 018 |  |  |  |  | 4 130 342 018 |  |
-| › 02.01 – Sécurité et paix publiques | 186 331 721 |  |  |  |  | 186 331 721 | 186 331 721 |
-| + - Administration centrale et cabinets | 179 756 400 |  |  |  |  | 179 756 400 |  |
-| › 02.02 – Sécurité et paix publiques | 3 882 046 476 |  |  |  |  | 3 882 046 476 | 3 882 046 476 |
-| + - Hors administration centrale et cabinet | 3 950 585 618 |  |  |  |  | 3 950 585 618 |  |
-| 03 – Sécurité routière | 437 401 058 |  |  |  |  | 437 401 058 | 437 401 058 |
-| + | 390 022 845 |  |  |  |  | 390 022 845 |  |
-| › 03.01 – Sécurité routière - | 20 032 968 |  |  |  |  | 20 032 968 | 20 032 968 |
-| + Administration centrale et cabinet | 16 974 316 |  |  |  |  | 16 974 316 |  |
-| › 03.02 – Sécurité routière - Hors administration centrale et | 417 368 090 |  |  |  |  | 417 368 090 | 417 368 090 |
-| + | 373 048 529 |  |  |  |  | 373 048 529 |  |
-| › cabinets |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports | 1 226 211 658 |  |  |  |  | 1 226 211 658 | 1 226 211 658 |
-| + | 1 258 223 979 |  |  |  |  | 1 258 223 979 |  |
-| internationaux |  |  |  |  |  |  |  |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | 56 160 494 |  |  |  |  | 56 160 494 | 56 160 494 |
-| + | 54 759 509 |  |  |  |  | 54 759 509 |  |
-| › sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | 1 170 051 164 |  |  |  |  | 1 170 051 164 | 1 170 051 164 |
-| + | 1 203 464 470 |  |  |  |  | 1 203 464 470 |  |
-| › sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05 – Police judiciaire | 3 197 720 770 |  |  |  |  | 3 197 720 770 | 3 197 720 770 |
-| + | 3 178 891 220 |  |  |  |  | 3 178 891 220 |  |
-| 05.01 – Police judiciaire - | 146 455 610 |  |  |  |  | 146 455 610 | 146 455 610 |
-| + Administration centrale et cabinets | 138 348 644 |  |  |  |  | 138 348 644 |  |
-| 05.02 – Police judiciaire - Hors administration centrale et | 3 051 265 160 |  |  |  |  | 3 051 265 160 | 3 051 265 160 |
-| + | 3 040 542 576 |  |  |  |  | 3 040 542 576 |  |
-| cabinets |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 957 222 459 | 1 537 094 775 | 538 031 033 | 34 778 601 |  | 3 067 126 868 | 3 119 255 199 |
-| + | 1 021 147 797 | 1 493 135 719 | 242 491 259 | 98 979 130 | 8 800 754 | 2 864 554 660 |  |
-| 06.01 – Fonctionnement courant des services |  | 483 304 998 |  |  |  | 483 304 998 | 497 984 998 |
-| + |  | 349 623 369 | 311 374 | 99 358 | 664 | 350 034 686 |  |
-| 06.02 – Action sociale |  | 35 849 580 |  |  |  | 35 849 580 | 36 349 580 |
-| + |  | 57 122 277 |  | -3 180 | 90 | 57 119 187 |  |
-| 06.03 – Immobilier |  | 374 751 991 | 347 993 165 |  |  | 722 745 156 | 735 995 156 |
-| + |  | 311 872 852 | 70 972 031 | 61 550 000 |  | 444 394 883 |  |
-| 06.05 – Système d'information et de communication |  | 310 415 229 | 122 512 868 |  |  | 432 928 097 | 432 928 097 |
-| + |  | 284 109 872 | 38 776 739 | -15 |  | 322 886 596 |  |
-| 06.07 – Soutien (autres dépenses) | 759 268 855 |  |  |  |  | 759 268 855 | 759 268 855 |
-| + | 828 349 864 | 207 426 689 | 6 057 969 | 5 428 815 | 8 800 000 | 1 056 063 337 |  |
-| 06.08 – Soutien (autres dépenses) | 197 953 604 |  |  |  |  | 197 953 604 | 197 953 604 |
-| + - Administration centrale et cabinets | 192 797 934 | 318 |  |  |  | 192 798 252 |  |
-| 06.09 – Moyens mobiles |  | 140 597 327 | 65 000 000 |  |  | 205 597 327 | 208 097 327 |
-| + |  | 120 359 393 | 115 748 915 | 269 999 |  | 236 378 308 |  |
-| 06.10 – Équipements |  | 157 054 586 | 2 525 000 |  |  | 159 579 586 | 180 777 917 |
-| + |  | 131 705 164 | 8 324 230 |  |  | 140 029 473 |  |
-| 06.11 – Subventions et contributions aux opérateurs |  | 35 121 064 |  | 34 778 601 |  | 69 899 665 | 69 899 665 |
-| + |  | 30 915 786 | 2 300 000 | 31 634 153 |  | 64 849 939 |  |
-| Total des AE prévues en LFI 11 718 796 031 1 537 094 775 538 031 033 34 778 601 0 |  |  |  |  |  | 13 828 700 440 | 13 880 828 771 |
-| Ouvertures / annulations +24 932 635 +95 084 400 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+120 017 035 |  |
-| Ouvertures / annulations +1 742 863 +133 033 173 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+134 776 036 |  |
-| Total des AE ouvertes 11 745 471 529 2 338 021 982 (hors titre 2) |  |  |  |  |  | 14 083 493 511 |  |
-| Total des AE consommées 11 703 853 758 1 493 135 719 242 491 259 98 979 130 8 800 754 |  |  |  |  |  | 13 547 260 620 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2025 | 1 831 861 889 |  |  |  |  | 1 831 861 889 | 1 831 861 889 |
+| + | Consommation 2025 | 1 725 225 899 |  |  |  |  | 1 725 225 899 |  |
+| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2025 | 83 899 275 |  |  |  |  | 83 899 275 | 83 899 275 |
+| + | Consommation 2025 | 75 083 887 |  |  |  |  | 75 083 887 |  |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2025 | 1 747 962 614 |  |  |  |  | 1 747 962 614 | 1 747 962 614 |
+| + | Consommation 2025 | 1 650 142 011 |  |  |  |  | 1 650 142 011 |  |
+| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | Prévision LFI 2025 | 4 068 378 197 |  |  |  |  | 4 068 378 197 | 4 068 378 197 |
+| + | Consommation 2025 | 4 130 342 018 |  |  |  |  | 4 130 342 018 |  |
+| › 02.01 – Sécurité et paix publiques | Prévision LFI 2025 | 186 331 721 |  |  |  |  | 186 331 721 | 186 331 721 |
+| + - Administration centrale et cabinets | Consommation 2025 | 179 756 400 |  |  |  |  | 179 756 400 |  |
+| › 02.02 – Sécurité et paix publiques | Prévision LFI 2025 | 3 882 046 476 |  |  |  |  | 3 882 046 476 | 3 882 046 476 |
+| + - Hors administration centrale et cabinet | Consommation 2025 | 3 950 585 618 |  |  |  |  | 3 950 585 618 |  |
+| 03 – Sécurité routière | Prévision LFI 2025 | 437 401 058 |  |  |  |  | 437 401 058 | 437 401 058 |
+| + | Consommation 2025 | 390 022 845 |  |  |  |  | 390 022 845 |  |
+| › 03.01 – Sécurité routière - | Prévision LFI 2025 | 20 032 968 |  |  |  |  | 20 032 968 | 20 032 968 |
+| + Administration centrale et cabinet | Consommation 2025 | 16 974 316 |  |  |  |  | 16 974 316 |  |
+| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2025 | 417 368 090 |  |  |  |  | 417 368 090 | 417 368 090 |
+| + | Consommation 2025 | 373 048 529 |  |  |  |  | 373 048 529 |  |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 04 – Police des étrangers et sûreté des transports | Prévision LFI 2025 | 1 226 211 658 |  |  |  |  | 1 226 211 658 | 1 226 211 658 |
+| + | Consommation 2025 | 1 258 223 979 |  |  |  |  | 1 258 223 979 |  |
+| internationaux |  |  |  |  |  |  |  |  |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2025 | 56 160 494 |  |  |  |  | 56 160 494 | 56 160 494 |
+| + | Consommation 2025 | 54 759 509 |  |  |  |  | 54 759 509 |  |
+| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2025 | 1 170 051 164 |  |  |  |  | 1 170 051 164 | 1 170 051 164 |
+| + | Consommation 2025 | 1 203 464 470 |  |  |  |  | 1 203 464 470 |  |
+| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05 – Police judiciaire | Prévision LFI 2025 | 3 197 720 770 |  |  |  |  | 3 197 720 770 | 3 197 720 770 |
+| + | Consommation 2025 | 3 178 891 220 |  |  |  |  | 3 178 891 220 |  |
+| 05.01 – Police judiciaire - | Prévision LFI 2025 | 146 455 610 |  |  |  |  | 146 455 610 | 146 455 610 |
+| + Administration centrale et cabinets | Consommation 2025 | 138 348 644 |  |  |  |  | 138 348 644 |  |
+| 05.02 – Police judiciaire - Hors administration centrale et | Prévision LFI 2025 | 3 051 265 160 |  |  |  |  | 3 051 265 160 | 3 051 265 160 |
+| + | Consommation 2025 | 3 040 542 576 |  |  |  |  | 3 040 542 576 |  |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2025 | 957 222 459 | 1 537 094 775 | 538 031 033 | 34 778 601 |  | 3 067 126 868 | 3 119 255 199 |
+| + | Consommation 2025 | 1 021 147 797 | 1 493 135 719 | 242 491 259 | 98 979 130 | 8 800 754 | 2 864 554 660 |  |
+| 06.01 – Fonctionnement courant des services | Prévision LFI 2025 |  | 483 304 998 |  |  |  | 483 304 998 | 497 984 998 |
+| + | Consommation 2025 |  | 349 623 369 | 311 374 | 99 358 | 664 | 350 034 686 |  |
+| 06.02 – Action sociale | Prévision LFI 2025 |  | 35 849 580 |  |  |  | 35 849 580 | 36 349 580 |
+| + | Consommation 2025 |  | 57 122 277 |  | -3 180 | 90 | 57 119 187 |  |
+| 06.03 – Immobilier | Prévision LFI 2025 |  | 374 751 991 | 347 993 165 |  |  | 722 745 156 | 735 995 156 |
+| + | Consommation 2025 |  | 311 872 852 | 70 972 031 | 61 550 000 |  | 444 394 883 |  |
+| 06.05 – Système d'information et de communication | Prévision LFI 2025 |  | 310 415 229 | 122 512 868 |  |  | 432 928 097 | 432 928 097 |
+| + | Consommation 2025 |  | 284 109 872 | 38 776 739 | -15 |  | 322 886 596 |  |
+| 06.07 – Soutien (autres dépenses) | Prévision LFI 2025 | 759 268 855 |  |  |  |  | 759 268 855 | 759 268 855 |
+| + | Consommation 2025 | 828 349 864 | 207 426 689 | 6 057 969 | 5 428 815 | 8 800 000 | 1 056 063 337 |  |
+| 06.08 – Soutien (autres dépenses) | Prévision LFI 2025 | 197 953 604 |  |  |  |  | 197 953 604 | 197 953 604 |
+| + - Administration centrale et cabinets | Consommation 2025 | 192 797 934 | 318 |  |  |  | 192 798 252 |  |
+| 06.09 – Moyens mobiles | Prévision LFI 2025 |  | 140 597 327 | 65 000 000 |  |  | 205 597 327 | 208 097 327 |
+| + | Consommation 2025 |  | 120 359 393 | 115 748 915 | 269 999 |  | 236 378 308 |  |
+| 06.10 – Équipements | Prévision LFI 2025 |  | 157 054 586 | 2 525 000 |  |  | 159 579 586 | 180 777 917 |
+| + | Consommation 2025 |  | 131 705 164 | 8 324 230 |  |  | 140 029 473 |  |
+| 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2025 |  | 35 121 064 |  | 34 778 601 |  | 69 899 665 | 69 899 665 |
+| + | Consommation 2025 |  | 30 915 786 | 2 300 000 | 31 634 153 |  | 64 849 939 |  |
+| Total des AE prévues en LFI 11 718 796 031 1 537 094 775 538 031 033 34 778 601 0 |  |  |  |  |  |  | 13 828 700 440 | 13 880 828 771 |
+| Ouvertures / annulations +24 932 635 +95 084 400 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+120 017 035 |  |
+| Ouvertures / annulations +1 742 863 +133 033 173 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+134 776 036 |  |
+| Total des AE ouvertes 11 745 471 529 2 338 021 982 (hors titre 2) |  |  |  |  |  |  | 14 083 493 511 |  |
+| Total des AE consommées 11 703 853 758 1 493 135 719 242 491 259 98 979 130 8 800 754 |  |  |  |  |  |  | 13 547 260 620 |  |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1384,73 +1384,73 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p039-t520 pages=39-40 -->
+<!-- tableau id=p039-t520 pages=39-40 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 831 861 889 |  |  |  |  | 1 831 861 889 | 1 831 861 889 |
-| + | 1 725 225 899 |  |  |  |  | 1 725 225 899 |  |
-| › 01.01 – Ordre public et protection de la souveraineté - | 83 899 275 |  |  |  |  | 83 899 275 | 83 899 275 |
-| + | 75 083 887 |  |  |  |  | 75 083 887 |  |
-| › Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | 1 747 962 614 |  |  |  |  | 1 747 962 614 | 1 747 962 614 |
-| + | 1 650 142 011 |  |  |  |  | 1 650 142 011 |  |
-| › administration centrale et cabinets |  |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 4 068 378 197 |  |  |  |  | 4 068 378 197 | 4 068 378 197 |
-| + | 4 130 342 018 |  |  |  |  | 4 130 342 018 |  |
-| › 02.01 – Sécurité et paix publiques | 186 331 721 |  |  |  |  | 186 331 721 | 186 331 721 |
-| + - Administration centrale et cabinets | 179 756 400 |  |  |  |  | 179 756 400 |  |
-| › 02.02 – Sécurité et paix publiques | 3 882 046 476 |  |  |  |  | 3 882 046 476 | 3 882 046 476 |
-| + - Hors administration centrale et cabinet | 3 950 585 618 |  |  |  |  | 3 950 585 618 |  |
-| 03 – Sécurité routière | 437 401 058 |  |  |  |  | 437 401 058 | 437 401 058 |
-| + | 390 022 845 |  |  |  |  | 390 022 845 |  |
-| › 03.01 – Sécurité routière - | 20 032 968 |  |  |  |  | 20 032 968 | 20 032 968 |
-| + Administration centrale et cabinet | 16 974 316 |  |  |  |  | 16 974 316 |  |
-| › 03.02 – Sécurité routière - Hors administration centrale et | 417 368 090 |  |  |  |  | 417 368 090 | 417 368 090 |
-| + | 373 048 529 |  |  |  |  | 373 048 529 |  |
-| › cabinets |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports | 1 226 211 658 |  |  |  |  | 1 226 211 658 | 1 226 211 658 |
-| + | 1 258 223 979 |  |  |  |  | 1 258 223 979 |  |
-| internationaux |  |  |  |  |  |  |  |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | 56 160 494 |  |  |  |  | 56 160 494 | 56 160 494 |
-| + | 54 759 509 |  |  |  |  | 54 759 509 |  |
-| › sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | 1 170 051 164 |  |  |  |  | 1 170 051 164 | 1 170 051 164 |
-| + | 1 203 464 470 |  |  |  |  | 1 203 464 470 |  |
-| › sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05 – Police judiciaire | 3 197 720 770 |  |  |  |  | 3 197 720 770 | 3 197 720 770 |
-| + | 3 178 891 220 |  |  |  |  | 3 178 891 220 |  |
-| › 05.01 – Police judiciaire - | 146 455 610 |  |  |  |  | 146 455 610 | 146 455 610 |
-| + Administration centrale et cabinets | 138 348 644 |  |  |  |  | 138 348 644 |  |
-| › 05.02 – Police judiciaire - Hors administration centrale et | 3 051 265 160 |  |  |  |  | 3 051 265 160 | 3 051 265 160 |
-| + | 3 040 542 576 |  |  |  |  | 3 040 542 576 |  |
-| › cabinets |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 957 222 459 | 1 239 927 269 | 460 031 232 | 34 778 601 |  | 2 691 959 561 | 2 761 078 546 |
-| + | 1 021 147 797 | 1 381 013 785 | 355 677 269 | 40 408 576 | 8 800 754 | 2 807 048 181 |  |
-| › 06.01 – Fonctionnement courant des services |  | 344 034 135 |  |  |  | 344 034 135 | 358 714 135 |
-| + |  | 267 293 901 | 347 570 | 3 358 | 664 | 267 645 415 |  |
-| › 06.02 – Action sociale |  | 34 971 427 |  |  |  | 34 971 427 | 35 471 427 |
-| + |  | 59 072 904 |  | 1 250 | 90 | 59 074 244 |  |
-| › 06.03 – Immobilier |  | 246 978 156 | 280 121 921 |  |  | 527 100 077 | 557 340 731 |
-| + |  | 280 443 218 | 185 420 844 | 4 652 360 |  | 470 516 422 |  |
-| › 06.05 – Système d'information et de communication |  | 268 269 812 | 102 384 311 |  |  | 370 654 123 | 370 654 123 |
-| + |  | 254 101 667 | 43 174 895 |  |  | 297 276 562 |  |
-| › 06.07 – Soutien (autres dépenses) | 759 268 855 |  |  |  |  | 759 268 855 | 759 268 855 |
-| + | 828 349 864 | 223 051 890 | 10 578 143 | 1 109 845 | 8 800 000 | 1 071 889 742 |  |
-| › 06.08 – Soutien (autres dépenses) | 197 953 604 |  |  |  |  | 197 953 604 | 197 953 604 |
-| + - Administration centrale et cabinets | 192 797 934 | 318 |  |  |  | 192 798 252 |  |
-| › 06.09 – Moyens mobiles |  | 136 332 498 | 75 000 000 |  |  | 211 332 498 | 213 832 498 |
-| + |  | 127 404 697 | 106 409 427 | 269 999 |  | 234 084 123 |  |
-| › 06.10 – Équipements |  | 174 220 177 | 2 525 000 |  |  | 176 745 177 | 197 943 508 |
-| + |  | 138 665 245 | 7 446 389 |  |  | 146 111 713 |  |
-| › 06.11 – Subventions et contributions aux opérateurs |  | 35 121 064 |  | 34 778 601 |  | 69 899 665 | 69 899 665 |
-| + |  | 30 979 945 | 2 300 000 | 34 371 763 |  | 67 651 708 |  |
-| Total des CP prévus en LFI 11 718 796 031 1 239 927 269 460 031 232 34 778 601 0 |  |  |  |  |  | 13 453 533 133 | 13 522 652 118 |
-| Ouvertures / annulations +24 932 635 +95 084 400 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+120 017 035 |  |
-| Ouvertures / annulations +1 742 863 -10 716 470 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -8 973 607 |  |
-| Total des CP ouverts 11 745 471 529 1 819 105 032 (hors titre 2) |  |  |  |  |  | 13 564 576 561 |  |
-| Total des CP consommés 11 703 853 758 1 381 013 785 355 677 269 40 408 576 8 800 754 |  |  |  |  |  | 13 489 754 141 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2025 | 1 831 861 889 |  |  |  |  | 1 831 861 889 | 1 831 861 889 |
+| + | Consommation 2025 | 1 725 225 899 |  |  |  |  | 1 725 225 899 |  |
+| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2025 | 83 899 275 |  |  |  |  | 83 899 275 | 83 899 275 |
+| + | Consommation 2025 | 75 083 887 |  |  |  |  | 75 083 887 |  |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2025 | 1 747 962 614 |  |  |  |  | 1 747 962 614 | 1 747 962 614 |
+| + | Consommation 2025 | 1 650 142 011 |  |  |  |  | 1 650 142 011 |  |
+| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | Prévision LFI 2025 | 4 068 378 197 |  |  |  |  | 4 068 378 197 | 4 068 378 197 |
+| + | Consommation 2025 | 4 130 342 018 |  |  |  |  | 4 130 342 018 |  |
+| › 02.01 – Sécurité et paix publiques | Prévision LFI 2025 | 186 331 721 |  |  |  |  | 186 331 721 | 186 331 721 |
+| + - Administration centrale et cabinets | Consommation 2025 | 179 756 400 |  |  |  |  | 179 756 400 |  |
+| › 02.02 – Sécurité et paix publiques | Prévision LFI 2025 | 3 882 046 476 |  |  |  |  | 3 882 046 476 | 3 882 046 476 |
+| + - Hors administration centrale et cabinet | Consommation 2025 | 3 950 585 618 |  |  |  |  | 3 950 585 618 |  |
+| 03 – Sécurité routière | Prévision LFI 2025 | 437 401 058 |  |  |  |  | 437 401 058 | 437 401 058 |
+| + | Consommation 2025 | 390 022 845 |  |  |  |  | 390 022 845 |  |
+| › 03.01 – Sécurité routière - | Prévision LFI 2025 | 20 032 968 |  |  |  |  | 20 032 968 | 20 032 968 |
+| + Administration centrale et cabinet | Consommation 2025 | 16 974 316 |  |  |  |  | 16 974 316 |  |
+| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2025 | 417 368 090 |  |  |  |  | 417 368 090 | 417 368 090 |
+| + | Consommation 2025 | 373 048 529 |  |  |  |  | 373 048 529 |  |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 04 – Police des étrangers et sûreté des transports | Prévision LFI 2025 | 1 226 211 658 |  |  |  |  | 1 226 211 658 | 1 226 211 658 |
+| + | Consommation 2025 | 1 258 223 979 |  |  |  |  | 1 258 223 979 |  |
+| internationaux |  |  |  |  |  |  |  |  |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2025 | 56 160 494 |  |  |  |  | 56 160 494 | 56 160 494 |
+| + | Consommation 2025 | 54 759 509 |  |  |  |  | 54 759 509 |  |
+| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2025 | 1 170 051 164 |  |  |  |  | 1 170 051 164 | 1 170 051 164 |
+| + | Consommation 2025 | 1 203 464 470 |  |  |  |  | 1 203 464 470 |  |
+| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05 – Police judiciaire | Prévision LFI 2025 | 3 197 720 770 |  |  |  |  | 3 197 720 770 | 3 197 720 770 |
+| + | Consommation 2025 | 3 178 891 220 |  |  |  |  | 3 178 891 220 |  |
+| › 05.01 – Police judiciaire - | Prévision LFI 2025 | 146 455 610 |  |  |  |  | 146 455 610 | 146 455 610 |
+| + Administration centrale et cabinets | Consommation 2025 | 138 348 644 |  |  |  |  | 138 348 644 |  |
+| › 05.02 – Police judiciaire - Hors administration centrale et | Prévision LFI 2025 | 3 051 265 160 |  |  |  |  | 3 051 265 160 | 3 051 265 160 |
+| + | Consommation 2025 | 3 040 542 576 |  |  |  |  | 3 040 542 576 |  |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2025 | 957 222 459 | 1 239 927 269 | 460 031 232 | 34 778 601 |  | 2 691 959 561 | 2 761 078 546 |
+| + | Consommation 2025 | 1 021 147 797 | 1 381 013 785 | 355 677 269 | 40 408 576 | 8 800 754 | 2 807 048 181 |  |
+| › 06.01 – Fonctionnement courant des services | Prévision LFI 2025 |  | 344 034 135 |  |  |  | 344 034 135 | 358 714 135 |
+| + | Consommation 2025 |  | 267 293 901 | 347 570 | 3 358 | 664 | 267 645 415 |  |
+| › 06.02 – Action sociale | Prévision LFI 2025 |  | 34 971 427 |  |  |  | 34 971 427 | 35 471 427 |
+| + | Consommation 2025 |  | 59 072 904 |  | 1 250 | 90 | 59 074 244 |  |
+| › 06.03 – Immobilier | Prévision LFI 2025 |  | 246 978 156 | 280 121 921 |  |  | 527 100 077 | 557 340 731 |
+| + | Consommation 2025 |  | 280 443 218 | 185 420 844 | 4 652 360 |  | 470 516 422 |  |
+| › 06.05 – Système d'information et de communication | Prévision LFI 2025 |  | 268 269 812 | 102 384 311 |  |  | 370 654 123 | 370 654 123 |
+| + | Consommation 2025 |  | 254 101 667 | 43 174 895 |  |  | 297 276 562 |  |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI 2025 | 759 268 855 |  |  |  |  | 759 268 855 | 759 268 855 |
+| + | Consommation 2025 | 828 349 864 | 223 051 890 | 10 578 143 | 1 109 845 | 8 800 000 | 1 071 889 742 |  |
+| › 06.08 – Soutien (autres dépenses) | Prévision LFI 2025 | 197 953 604 |  |  |  |  | 197 953 604 | 197 953 604 |
+| + - Administration centrale et cabinets | Consommation 2025 | 192 797 934 | 318 |  |  |  | 192 798 252 |  |
+| › 06.09 – Moyens mobiles | Prévision LFI 2025 |  | 136 332 498 | 75 000 000 |  |  | 211 332 498 | 213 832 498 |
+| + | Consommation 2025 |  | 127 404 697 | 106 409 427 | 269 999 |  | 234 084 123 |  |
+| › 06.10 – Équipements | Prévision LFI 2025 |  | 174 220 177 | 2 525 000 |  |  | 176 745 177 | 197 943 508 |
+| + | Consommation 2025 |  | 138 665 245 | 7 446 389 |  |  | 146 111 713 |  |
+| › 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2025 |  | 35 121 064 |  | 34 778 601 |  | 69 899 665 | 69 899 665 |
+| + | Consommation 2025 |  | 30 979 945 | 2 300 000 | 34 371 763 |  | 67 651 708 |  |
+| Total des CP prévus en LFI 11 718 796 031 1 239 927 269 460 031 232 34 778 601 0 |  |  |  |  |  |  | 13 453 533 133 | 13 522 652 118 |
+| Ouvertures / annulations +24 932 635 +95 084 400 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+120 017 035 |  |
+| Ouvertures / annulations +1 742 863 -10 716 470 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -8 973 607 |  |
+| Total des CP ouverts 11 745 471 529 1 819 105 032 (hors titre 2) |  |  |  |  |  |  | 13 564 576 561 |  |
+| Total des CP consommés 11 703 853 758 1 381 013 785 355 677 269 40 408 576 8 800 754 |  |  |  |  |  |  | 13 489 754 141 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1463,70 +1463,70 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p041-t175 pages=41-42 -->
+<!-- tableau id=p041-t175 pages=41-42 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 587 797 645 |  |  |  |  | 1 587 797 645 | 1 587 797 645 |
-| + | 1 746 198 052 | 21 253 |  |  |  |  | 1 746 219 304 |
-| › 01.01 – Ordre public et protection de la souveraineté - | 82 089 138 |  |  |  |  | 82 089 138 | 82 089 138 |
-| + | 76 134 235 | 5 960 |  |  |  |  | 76 140 195 |
-| › Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | 1 505 708 507 |  |  |  |  | 1 505 708 507 | 1 505 708 507 |
-| + | 1 670 063 816 | 15 293 |  |  |  |  | 1 670 079 109 |
-| › administration centrale et cabinets |  |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 3 723 536 751 |  |  |  |  | 3 723 536 751 | 3 723 536 751 |
-| + | 3 981 759 448 |  |  |  |  |  | 3 981 759 448 |
-| › 02.01 – Sécurité et paix publiques | 192 134 496 |  |  |  |  | 192 134 496 | 192 134 496 |
-| + - Administration centrale et cabinets | 173 604 712 |  |  |  |  |  | 173 604 712 |
-| › 02.02 – Sécurité et paix publiques | 3 531 402 255 |  |  |  |  | 3 531 402 255 | 3 531 402 255 |
-| + - Hors administration centrale et cabinet | 3 808 154 736 |  |  |  |  |  | 3 808 154 736 |
-| 03 – Sécurité routière | 459 419 220 |  |  |  |  | 459 419 220 | 459 419 220 |
-| + | 425 032 691 |  |  |  |  |  | 425 032 691 |
-| › 03.01 – Sécurité routière - | 23 706 032 |  |  |  |  | 23 706 032 | 23 706 032 |
-| + Administration centrale et cabinet | 18 531 425 |  |  |  |  |  | 18 531 425 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | 435 713 188 |  |  |  |  | 435 713 188 | 435 713 188 |
-| + | 406 501 266 |  |  |  |  |  | 406 501 266 |
-| › cabinets |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports | 1 146 306 980 |  |  |  |  | 1 146 306 980 | 1 146 306 980 |
-| + | 1 296 306 025 | 1 053 |  |  |  |  | 1 296 307 078 |
-| internationaux |  |  |  |  |  |  |  |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | 59 149 441 |  |  |  |  | 59 149 441 | 59 149 441 |
-| + | 56 518 943 | 1 053 |  |  |  |  | 56 519 995 |
-| › sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | 1 087 157 539 |  |  |  |  | 1 087 157 539 | 1 087 157 539 |
-| + | 1 239 787 082 |  |  |  |  |  | 1 239 787 082 |
-| › sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05 – Police judiciaire | 3 446 764 685 |  |  |  |  | 3 446 764 685 | 3 446 764 685 |
-| + | 3 070 376 127 |  |  |  |  |  | 3 070 376 127 |
-| › 05.01 – Police judiciaire - | 178 197 735 |  |  |  |  | 178 197 735 | 178 197 735 |
-| + Administration centrale et cabinets | 133 868 399 |  |  |  |  |  | 133 868 399 |
-| › 05.02 – Police judiciaire - Hors administration centrale et | 3 268 566 950 |  |  |  |  | 3 268 566 950 | 3 268 566 950 |
-| + | 2 936 507 728 |  |  |  |  |  | 2 936 507 728 |
-| › cabinets |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 841 521 546 | 1 346 488 692 | 776 428 220 | 33 770 168 |  | 2 998 208 626 | 3 045 794 419 |
-| + | 1 009 124 800 | 1 542 311 664 | 158 853 216 | 45 641 604 | 1 131 470 |  | 2 757 062 753 |
-| › 06.01 – Fonctionnement courant des services |  | 29 663 737 |  |  |  | 29 663 737 | 29 663 737 |
-| + |  | 32 578 421 |  | 5 160 | -48 530 |  | 32 535 050 |
-| › 06.02 – Action sociale |  | 44 849 580 |  |  |  | 44 849 580 | 45 349 580 |
-| + |  | 62 452 686 |  | 433 |  |  | 62 453 120 |
-| › 06.03 – Immobilier |  |  | 532 639 782 |  |  | 532 639 782 | 532 639 782 |
-| + |  | 23 360 732 | 54 963 505 |  |  |  | 78 324 237 |
-| › 06.05 – Système d'information et de communication |  | 197 376 434 | 98 244 309 |  |  | 295 620 743 | 295 620 743 |
-| + |  | 177 245 070 | 37 698 734 |  |  |  | 214 943 804 |
-| › 06.07 – Soutien (autres dépenses) | 664 802 021 | 1 074 598 941 | 145 544 129 | 33 770 168 |  | 1 918 715 259 | 1 965 801 052 |
-| + | 817 996 563 | 1 246 647 128 | 66 190 977 | 45 636 011 | 1 180 000 |  | 2 177 650 678 |
-| › 06.08 – Soutien (autres dépenses) | 176 719 525 |  |  |  |  | 176 719 525 | 176 719 525 |
-| + - Administration centrale et cabinets | 191 128 237 | 27 627 |  |  |  |  | 191 155 864 |
-| › 06.09 – Moyens mobiles |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| › 06.10 – Équipements |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| › 06.11 – Subventions et contributions aux opérateurs |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 11 205 346 827 1 346 488 692 776 428 220 33 770 168 0 |  |  |  |  |  | 13 362 033 907 | 13 409 619 700 |
-| Total des AE consommées 11 528 797 143 1 542 333 970 158 853 216 45 641 604 1 131 470 |  |  |  |  |  |  | 13 276 757 402 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2024 | 1 587 797 645 |  |  |  |  | 1 587 797 645 | 1 587 797 645 |
+| + | Consommation 2024 | 1 746 198 052 | 21 253 |  |  |  |  | 1 746 219 304 |
+| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2024 | 82 089 138 |  |  |  |  | 82 089 138 | 82 089 138 |
+| + | Consommation 2024 | 76 134 235 | 5 960 |  |  |  |  | 76 140 195 |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2024 | 1 505 708 507 |  |  |  |  | 1 505 708 507 | 1 505 708 507 |
+| + | Consommation 2024 | 1 670 063 816 | 15 293 |  |  |  |  | 1 670 079 109 |
+| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | Prévision LFI 2024 | 3 723 536 751 |  |  |  |  | 3 723 536 751 | 3 723 536 751 |
+| + | Consommation 2024 | 3 981 759 448 |  |  |  |  |  | 3 981 759 448 |
+| › 02.01 – Sécurité et paix publiques | Prévision LFI 2024 | 192 134 496 |  |  |  |  | 192 134 496 | 192 134 496 |
+| + - Administration centrale et cabinets | Consommation 2024 | 173 604 712 |  |  |  |  |  | 173 604 712 |
+| › 02.02 – Sécurité et paix publiques | Prévision LFI 2024 | 3 531 402 255 |  |  |  |  | 3 531 402 255 | 3 531 402 255 |
+| + - Hors administration centrale et cabinet | Consommation 2024 | 3 808 154 736 |  |  |  |  |  | 3 808 154 736 |
+| 03 – Sécurité routière | Prévision LFI 2024 | 459 419 220 |  |  |  |  | 459 419 220 | 459 419 220 |
+| + | Consommation 2024 | 425 032 691 |  |  |  |  |  | 425 032 691 |
+| › 03.01 – Sécurité routière - | Prévision LFI 2024 | 23 706 032 |  |  |  |  | 23 706 032 | 23 706 032 |
+| + Administration centrale et cabinet | Consommation 2024 | 18 531 425 |  |  |  |  |  | 18 531 425 |
+| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2024 | 435 713 188 |  |  |  |  | 435 713 188 | 435 713 188 |
+| + | Consommation 2024 | 406 501 266 |  |  |  |  |  | 406 501 266 |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 04 – Police des étrangers et sûreté des transports | Prévision LFI 2024 | 1 146 306 980 |  |  |  |  | 1 146 306 980 | 1 146 306 980 |
+| + | Consommation 2024 | 1 296 306 025 | 1 053 |  |  |  |  | 1 296 307 078 |
+| internationaux |  |  |  |  |  |  |  |  |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2024 | 59 149 441 |  |  |  |  | 59 149 441 | 59 149 441 |
+| + | Consommation 2024 | 56 518 943 | 1 053 |  |  |  |  | 56 519 995 |
+| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2024 | 1 087 157 539 |  |  |  |  | 1 087 157 539 | 1 087 157 539 |
+| + | Consommation 2024 | 1 239 787 082 |  |  |  |  |  | 1 239 787 082 |
+| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05 – Police judiciaire | Prévision LFI 2024 | 3 446 764 685 |  |  |  |  | 3 446 764 685 | 3 446 764 685 |
+| + | Consommation 2024 | 3 070 376 127 |  |  |  |  |  | 3 070 376 127 |
+| › 05.01 – Police judiciaire - | Prévision LFI 2024 | 178 197 735 |  |  |  |  | 178 197 735 | 178 197 735 |
+| + Administration centrale et cabinets | Consommation 2024 | 133 868 399 |  |  |  |  |  | 133 868 399 |
+| › 05.02 – Police judiciaire - Hors administration centrale et | Prévision LFI 2024 | 3 268 566 950 |  |  |  |  | 3 268 566 950 | 3 268 566 950 |
+| + | Consommation 2024 | 2 936 507 728 |  |  |  |  |  | 2 936 507 728 |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 841 521 546 | 1 346 488 692 | 776 428 220 | 33 770 168 |  | 2 998 208 626 | 3 045 794 419 |
+| + | Consommation 2024 | 1 009 124 800 | 1 542 311 664 | 158 853 216 | 45 641 604 | 1 131 470 |  | 2 757 062 753 |
+| › 06.01 – Fonctionnement courant des services | Prévision LFI 2024 |  | 29 663 737 |  |  |  | 29 663 737 | 29 663 737 |
+| + | Consommation 2024 |  | 32 578 421 |  | 5 160 | -48 530 |  | 32 535 050 |
+| › 06.02 – Action sociale | Prévision LFI 2024 |  | 44 849 580 |  |  |  | 44 849 580 | 45 349 580 |
+| + | Consommation 2024 |  | 62 452 686 |  | 433 |  |  | 62 453 120 |
+| › 06.03 – Immobilier | Prévision LFI 2024 |  |  | 532 639 782 |  |  | 532 639 782 | 532 639 782 |
+| + | Consommation 2024 |  | 23 360 732 | 54 963 505 |  |  |  | 78 324 237 |
+| › 06.05 – Système d'information et de communication | Prévision LFI 2024 |  | 197 376 434 | 98 244 309 |  |  | 295 620 743 | 295 620 743 |
+| + | Consommation 2024 |  | 177 245 070 | 37 698 734 |  |  |  | 214 943 804 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI 2024 | 664 802 021 | 1 074 598 941 | 145 544 129 | 33 770 168 |  | 1 918 715 259 | 1 965 801 052 |
+| + | Consommation 2024 | 817 996 563 | 1 246 647 128 | 66 190 977 | 45 636 011 | 1 180 000 |  | 2 177 650 678 |
+| › 06.08 – Soutien (autres dépenses) | Prévision LFI 2024 | 176 719 525 |  |  |  |  | 176 719 525 | 176 719 525 |
+| + - Administration centrale et cabinets | Consommation 2024 | 191 128 237 | 27 627 |  |  |  |  | 191 155 864 |
+| › 06.09 – Moyens mobiles | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  |  |  | 0 |
+| › 06.10 – Équipements | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  |  |  | 0 |
+| › 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  |  |  | 0 |
+| Total des AE prévues en LFI 11 205 346 827 1 346 488 692 776 428 220 33 770 168 0 |  |  |  |  |  |  | 13 362 033 907 | 13 409 619 700 |
+| Total des AE consommées 11 528 797 143 1 542 333 970 158 853 216 45 641 604 1 131 470 |  |  |  |  |  |  |  | 13 276 757 402 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1534,70 +1534,70 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p042-t374 pages=42-43 -->
+<!-- tableau id=p042-t374 pages=42-43 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 587 797 645 |  |  |  |  | 1 587 797 645 | 1 587 797 645 |
-| + | 1 746 198 052 | 21 253 |  |  |  |  | 1 746 219 304 |
-| › 01.01 – Ordre public et protection de la souveraineté - | 82 089 138 |  |  |  |  | 82 089 138 | 82 089 138 |
-| + | 76 134 235 | 5 960 |  |  |  |  | 76 140 195 |
-| › Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | 1 505 708 507 |  |  |  |  | 1 505 708 507 | 1 505 708 507 |
-| + | 1 670 063 816 | 15 293 |  |  |  |  | 1 670 079 109 |
-| › administration centrale et cabinets |  |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 3 723 536 751 |  |  |  |  | 3 723 536 751 | 3 723 536 751 |
-| + | 3 981 759 448 |  |  |  |  |  | 3 981 759 448 |
-| › 02.01 – Sécurité et paix publiques | 192 134 496 |  |  |  |  | 192 134 496 | 192 134 496 |
-| + - Administration centrale et cabinets | 173 604 712 |  |  |  |  |  | 173 604 712 |
-| › 02.02 – Sécurité et paix publiques | 3 531 402 255 |  |  |  |  | 3 531 402 255 | 3 531 402 255 |
-| + - Hors administration centrale et cabinet | 3 808 154 736 |  |  |  |  |  | 3 808 154 736 |
-| 03 – Sécurité routière | 459 419 220 |  |  |  |  | 459 419 220 | 459 419 220 |
-| + | 425 032 691 |  |  |  |  |  | 425 032 691 |
-| › 03.01 – Sécurité routière - | 23 706 032 |  |  |  |  | 23 706 032 | 23 706 032 |
-| + Administration centrale et cabinet | 18 531 425 |  |  |  |  |  | 18 531 425 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | 435 713 188 |  |  |  |  | 435 713 188 | 435 713 188 |
-| + | 406 501 266 |  |  |  |  |  | 406 501 266 |
-| › cabinets |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports | 1 146 306 980 |  |  |  |  | 1 146 306 980 | 1 146 306 980 |
-| + | 1 296 306 025 | 1 053 |  |  |  |  | 1 296 307 078 |
-| internationaux |  |  |  |  |  |  |  |
-| 04.03 – Autres actions relatives à la police des étrangers et à la | 59 149 441 |  |  |  |  | 59 149 441 | 59 149 441 |
-| + | 56 518 943 | 1 053 |  |  |  |  | 56 519 995 |
-| sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| 04.04 – Autres actions relatives à la police des étrangers et à la | 1 087 157 539 |  |  |  |  | 1 087 157 539 | 1 087 157 539 |
-| + | 1 239 787 082 |  |  |  |  |  | 1 239 787 082 |
-| sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05 – Police judiciaire | 3 446 764 685 |  |  |  |  | 3 446 764 685 | 3 446 764 685 |
-| + | 3 070 376 127 |  |  |  |  |  | 3 070 376 127 |
-| 05.01 – Police judiciaire - | 178 197 735 |  |  |  |  | 178 197 735 | 178 197 735 |
-| + Administration centrale et cabinets | 133 868 399 |  |  |  |  |  | 133 868 399 |
-| 05.02 – Police judiciaire - Hors administration centrale et | 3 268 566 950 |  |  |  |  | 3 268 566 950 | 3 268 566 950 |
-| + | 2 936 507 728 |  |  |  |  |  | 2 936 507 728 |
-| cabinets |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 841 521 546 | 1 238 805 823 | 454 802 307 | 33 770 168 |  | 2 568 899 844 | 2 640 427 483 |
-| + | 1 009 124 800 | 1 544 286 759 | 324 535 319 | 44 418 602 | 1 180 000 |  | 2 923 545 479 |
-| 06.01 – Fonctionnement courant des services |  | 29 663 737 |  |  |  | 29 663 737 | 29 663 737 |
-| + |  | 29 866 981 |  | 5 160 |  |  | 29 872 141 |
-| 06.02 – Action sociale |  | 43 971 427 |  |  |  | 43 971 427 | 44 471 427 |
-| + |  | 65 801 591 |  | 433 |  |  | 65 802 025 |
-| 06.03 – Immobilier |  |  | 215 767 520 |  |  | 215 767 520 | 215 767 520 |
-| + |  | 42 213 950 | 183 808 818 |  |  |  | 226 022 768 |
-| 06.05 – Système d'information et de communication |  | 200 208 887 | 93 922 276 |  |  | 294 131 163 | 294 131 163 |
-| + |  | 182 201 164 | 42 576 327 |  |  |  | 224 777 491 |
-| 06.07 – Soutien (autres dépenses) | 664 802 021 | 964 961 772 | 145 112 511 | 33 770 168 |  | 1 808 646 472 | 1 879 674 111 |
-| + | 817 996 563 | 1 224 175 445 | 98 113 603 | 44 413 009 | 1 180 000 |  | 2 185 878 619 |
-| 06.08 – Soutien (autres dépenses) | 176 719 525 |  |  |  |  | 176 719 525 | 176 719 525 |
-| + - Administration centrale et cabinets | 191 128 237 | 27 627 | 36 571 |  |  |  | 191 192 435 |
-| 06.09 – Moyens mobiles |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| 06.10 – Équipements |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| 06.11 – Subventions et contributions aux opérateurs |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 11 205 346 827 1 238 805 823 454 802 307 33 770 168 0 |  |  |  |  |  | 12 932 725 125 | 13 004 252 764 |
-| Total des CP consommés 11 528 797 143 1 544 309 064 324 535 319 44 418 602 1 180 000 |  |  |  |  |  |  | 13 443 240 127 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2024 | 1 587 797 645 |  |  |  |  | 1 587 797 645 | 1 587 797 645 |
+| + | Consommation 2024 | 1 746 198 052 | 21 253 |  |  |  |  | 1 746 219 304 |
+| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2024 | 82 089 138 |  |  |  |  | 82 089 138 | 82 089 138 |
+| + | Consommation 2024 | 76 134 235 | 5 960 |  |  |  |  | 76 140 195 |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2024 | 1 505 708 507 |  |  |  |  | 1 505 708 507 | 1 505 708 507 |
+| + | Consommation 2024 | 1 670 063 816 | 15 293 |  |  |  |  | 1 670 079 109 |
+| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | Prévision LFI 2024 | 3 723 536 751 |  |  |  |  | 3 723 536 751 | 3 723 536 751 |
+| + | Consommation 2024 | 3 981 759 448 |  |  |  |  |  | 3 981 759 448 |
+| › 02.01 – Sécurité et paix publiques | Prévision LFI 2024 | 192 134 496 |  |  |  |  | 192 134 496 | 192 134 496 |
+| + - Administration centrale et cabinets | Consommation 2024 | 173 604 712 |  |  |  |  |  | 173 604 712 |
+| › 02.02 – Sécurité et paix publiques | Prévision LFI 2024 | 3 531 402 255 |  |  |  |  | 3 531 402 255 | 3 531 402 255 |
+| + - Hors administration centrale et cabinet | Consommation 2024 | 3 808 154 736 |  |  |  |  |  | 3 808 154 736 |
+| 03 – Sécurité routière | Prévision LFI 2024 | 459 419 220 |  |  |  |  | 459 419 220 | 459 419 220 |
+| + | Consommation 2024 | 425 032 691 |  |  |  |  |  | 425 032 691 |
+| › 03.01 – Sécurité routière - | Prévision LFI 2024 | 23 706 032 |  |  |  |  | 23 706 032 | 23 706 032 |
+| + Administration centrale et cabinet | Consommation 2024 | 18 531 425 |  |  |  |  |  | 18 531 425 |
+| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2024 | 435 713 188 |  |  |  |  | 435 713 188 | 435 713 188 |
+| + | Consommation 2024 | 406 501 266 |  |  |  |  |  | 406 501 266 |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 04 – Police des étrangers et sûreté des transports | Prévision LFI 2024 | 1 146 306 980 |  |  |  |  | 1 146 306 980 | 1 146 306 980 |
+| + | Consommation 2024 | 1 296 306 025 | 1 053 |  |  |  |  | 1 296 307 078 |
+| + internationaux |  |  |  |  |  |  |  |  |
+| 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2024 | 59 149 441 |  |  |  |  | 59 149 441 | 59 149 441 |
+| + | Consommation 2024 | 56 518 943 | 1 053 |  |  |  |  | 56 519 995 |
+| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2024 | 1 087 157 539 |  |  |  |  | 1 087 157 539 | 1 087 157 539 |
+| + | Consommation 2024 | 1 239 787 082 |  |  |  |  |  | 1 239 787 082 |
+| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05 – Police judiciaire | Prévision LFI 2024 | 3 446 764 685 |  |  |  |  | 3 446 764 685 | 3 446 764 685 |
+| + | Consommation 2024 | 3 070 376 127 |  |  |  |  |  | 3 070 376 127 |
+| 05.01 – Police judiciaire - | Prévision LFI 2024 | 178 197 735 |  |  |  |  | 178 197 735 | 178 197 735 |
+| + Administration centrale et cabinets | Consommation 2024 | 133 868 399 |  |  |  |  |  | 133 868 399 |
+| 05.02 – Police judiciaire - Hors administration centrale et | Prévision LFI 2024 | 3 268 566 950 |  |  |  |  | 3 268 566 950 | 3 268 566 950 |
+| + | Consommation 2024 | 2 936 507 728 |  |  |  |  |  | 2 936 507 728 |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 841 521 546 | 1 238 805 823 | 454 802 307 | 33 770 168 |  | 2 568 899 844 | 2 640 427 483 |
+| + | Consommation 2024 | 1 009 124 800 | 1 544 286 759 | 324 535 319 | 44 418 602 | 1 180 000 |  | 2 923 545 479 |
+| 06.01 – Fonctionnement courant des services | Prévision LFI 2024 |  | 29 663 737 |  |  |  | 29 663 737 | 29 663 737 |
+| + | Consommation 2024 |  | 29 866 981 |  | 5 160 |  |  | 29 872 141 |
+| 06.02 – Action sociale | Prévision LFI 2024 |  | 43 971 427 |  |  |  | 43 971 427 | 44 471 427 |
+| + | Consommation 2024 |  | 65 801 591 |  | 433 |  |  | 65 802 025 |
+| 06.03 – Immobilier | Prévision LFI 2024 |  |  | 215 767 520 |  |  | 215 767 520 | 215 767 520 |
+| + | Consommation 2024 |  | 42 213 950 | 183 808 818 |  |  |  | 226 022 768 |
+| 06.05 – Système d'information et de communication | Prévision LFI 2024 |  | 200 208 887 | 93 922 276 |  |  | 294 131 163 | 294 131 163 |
+| + | Consommation 2024 |  | 182 201 164 | 42 576 327 |  |  |  | 224 777 491 |
+| 06.07 – Soutien (autres dépenses) | Prévision LFI 2024 | 664 802 021 | 964 961 772 | 145 112 511 | 33 770 168 |  | 1 808 646 472 | 1 879 674 111 |
+| + | Consommation 2024 | 817 996 563 | 1 224 175 445 | 98 113 603 | 44 413 009 | 1 180 000 |  | 2 185 878 619 |
+| 06.08 – Soutien (autres dépenses) | Prévision LFI 2024 | 176 719 525 |  |  |  |  | 176 719 525 | 176 719 525 |
+| + - Administration centrale et cabinets | Consommation 2024 | 191 128 237 | 27 627 | 36 571 |  |  |  | 191 192 435 |
+| 06.09 – Moyens mobiles | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  |  |  | 0 |
+| 06.10 – Équipements | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  |  |  | 0 |
+| 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  |  |  | 0 |
+| Total des CP prévus en LFI 11 205 346 827 1 238 805 823 454 802 307 33 770 168 0 |  |  |  |  |  |  | 12 932 725 125 | 13 004 252 764 |
+| Total des CP consommés 11 528 797 143 1 544 309 064 324 535 319 44 418 602 1 180 000 |  |  |  |  |  |  |  | 13 443 240 127 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -2718,17 +2718,17 @@ Les engagements non couverts par des paiements au 31 décembre 2025 concernent p
 
 #### ACTION 01 – Ordre public et protection de la souveraineté
 
-<!-- tableau id=p072-t208 pages=72 -->
+<!-- tableau id=p072-t208 pages=72 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Ordre public et protection de la souveraineté
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la | 1 831 861 889 |  | 1 831 861 889 | 1 831 861 889 |  | 1 831 861 889 |
-| + souveraineté | 1 725 225 899 |  | 1 725 225 899 | 1 725 225 899 |  | 1 725 225 899 |
-| › 01.01 – Ordre public et protection de la | 83 899 275 |  | 83 899 275 | 83 899 275 |  | 83 899 275 |
-| + souveraineté - Administration centrale et cabinets | 75 083 887 |  | 75 083 887 | 75 083 887 |  | 75 083 887 |
-| › 01.02 – Ordre public et protection de la | 1 747 962 614 |  | 1 747 962 614 | 1 747 962 614 |  | 1 747 962 614 |
-| + souveraineté - Hors administration centrale et cabinets | 1 650 142 011 |  | 1 650 142 011 | 1 650 142 011 |  | 1 650 142 011 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la | Prévision LFI y.c. FdC et AdP | 1 831 861 889 |  | 1 831 861 889 | 1 831 861 889 |  | 1 831 861 889 |
+| + souveraineté | Réalisation | 1 725 225 899 |  | 1 725 225 899 | 1 725 225 899 |  | 1 725 225 899 |
+| › 01.01 – Ordre public et protection de la | Prévision LFI y.c. FdC et AdP | 83 899 275 |  | 83 899 275 | 83 899 275 |  | 83 899 275 |
+| + souveraineté - Administration centrale et cabinets | Réalisation | 75 083 887 |  | 75 083 887 | 75 083 887 |  | 75 083 887 |
+| › 01.02 – Ordre public et protection de la | Prévision LFI y.c. FdC et AdP | 1 747 962 614 |  | 1 747 962 614 | 1 747 962 614 |  | 1 747 962 614 |
+| + souveraineté - Hors administration centrale et cabinets | Réalisation | 1 650 142 011 |  | 1 650 142 011 | 1 650 142 011 |  | 1 650 142 011 |
 <!-- /tableau -->
 
 L’action 01 « Ordre public et protection de la souveraineté » rassemble les activités qui concourent à la maîtrise des troubles à l’ordre public et à la réduction des menaces. Elle retrace l’engagement des forces de police dans les domaines suivants :
@@ -2780,17 +2780,17 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 02 – Sécurité et paix publiques
 
-<!-- tableau id=p073-t695 pages=73 -->
+<!-- tableau id=p073-t695 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Sécurité et paix publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sécurité et paix publiques | 4 068 378 197 |  | 4 068 378 197 | 4 068 378 197 |  | 4 068 378 197 |
-| + | 4 130 342 018 |  | 4 130 342 018 | 4 130 342 018 |  | 4 130 342 018 |
-| 02.01 – Sécurité et paix publiques - | 186 331 721 |  | 186 331 721 | 186 331 721 |  | 186 331 721 |
-| Administration centrale et cabinets | 179 756 400 |  | 179 756 400 | 179 756 400 |  | 179 756 400 |
-| 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | 3 882 046 476 |  | 3 882 046 476 | 3 882 046 476 |  | 3 882 046 476 |
-| + | 3 950 585 618 |  | 3 950 585 618 | 3 950 585 618 |  | 3 950 585 618 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sécurité et paix publiques | Prévision LFI y.c. FdC et AdP | 4 068 378 197 |  | 4 068 378 197 | 4 068 378 197 |  | 4 068 378 197 |
+| + | Réalisation | 4 130 342 018 |  | 4 130 342 018 | 4 130 342 018 |  | 4 130 342 018 |
+| 02.01 – Sécurité et paix publiques - |  | 186 331 721 |  | 186 331 721 | 186 331 721 |  | 186 331 721 |
+| Administration centrale et cabinets |  | 179 756 400 |  | 179 756 400 | 179 756 400 |  | 179 756 400 |
+| 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 3 882 046 476 |  | 3 882 046 476 | 3 882 046 476 |  | 3 882 046 476 |
+| + | Réalisation | 3 950 585 618 |  | 3 950 585 618 | 3 950 585 618 |  | 3 950 585 618 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2843,17 +2843,17 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 03 – Sécurité routière
 
-<!-- tableau id=p075-t167 pages=75 -->
+<!-- tableau id=p075-t167 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Sécurité routière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Sécurité routière | 437 401 058 |  | 437 401 058 | 437 401 058 |  | 437 401 058 |
-| + | 390 022 845 |  | 390 022 845 | 390 022 845 |  | 390 022 845 |
-| 03.01 – Sécurité routière - | 20 032 968 |  | 20 032 968 | 20 032 968 |  | 20 032 968 |
-| Administration centrale et cabinet | 16 974 316 |  | 16 974 316 | 16 974 316 |  | 16 974 316 |
-| 03.02 – Sécurité routière - Hors administration centrale et cabinets | 417 368 090 |  | 417 368 090 | 417 368 090 |  | 417 368 090 |
-| + | 373 048 529 |  | 373 048 529 | 373 048 529 |  | 373 048 529 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 437 401 058 |  | 437 401 058 | 437 401 058 |  | 437 401 058 |
+| + | Réalisation | 390 022 845 |  | 390 022 845 | 390 022 845 |  | 390 022 845 |
+| 03.01 – Sécurité routière - |  | 20 032 968 |  | 20 032 968 | 20 032 968 |  | 20 032 968 |
+| Administration centrale et cabinet |  | 16 974 316 |  | 16 974 316 | 16 974 316 |  | 16 974 316 |
+| 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 417 368 090 |  | 417 368 090 | 417 368 090 |  | 417 368 090 |
+| + | Réalisation | 373 048 529 |  | 373 048 529 | 373 048 529 |  | 373 048 529 |
 <!-- /tableau -->
 
 L’action 03 « Sécurité routière », dont l’objectif est d’améliorer la sûreté des déplacements routiers par la prévention des conduites à risque et le respect des règles applicables aux déplacements routiers, porte sur :
@@ -2899,18 +2899,18 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 04 – Police des étrangers et sûreté des transports internationaux
 
-<!-- tableau id=p076-t359 pages=76 -->
+<!-- tableau id=p076-t359 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Police des étrangers et sûreté des transports internationaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Police des étrangers et sûreté | 1 226 211 658 |  | 1 226 211 658 | 1 226 211 658 |  | 1 226 211 658 |
-| + des transports internationaux | 1 258 223 979 |  | 1 258 223 979 | 1 258 223 979 |  | 1 258 223 979 |
-| › 04.03 – Autres actions relatives à la | 56 160 494 |  | 56 160 494 | 56 160 494 |  | 56 160 494 |
-| + police des étrangers et à la sureté des transports internationaux - | 54 759 509 |  | 54 759 509 | 54 759 509 |  | 54 759 509 |
-| › Administration centrale et cabinets |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la | 1 170 051 164 |  | 1 170 051 164 | 1 170 051 164 |  | 1 170 051 164 |
-| + police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | 1 203 464 470 |  | 1 203 464 470 | 1 203 464 470 |  | 1 203 464 470 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Police des étrangers et sûreté | Prévision LFI y.c. FdC et AdP | 1 226 211 658 |  | 1 226 211 658 | 1 226 211 658 |  | 1 226 211 658 |
+| + des transports internationaux | Réalisation | 1 258 223 979 |  | 1 258 223 979 | 1 258 223 979 |  | 1 258 223 979 |
+| › 04.03 – Autres actions relatives à la | Prévision LFI y.c. FdC et AdP | 56 160 494 |  | 56 160 494 | 56 160 494 |  | 56 160 494 |
+| + police des étrangers et à la sureté des transports internationaux - | Réalisation | 54 759 509 |  | 54 759 509 | 54 759 509 |  | 54 759 509 |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |
+| › 04.04 – Autres actions relatives à la | Prévision LFI y.c. FdC et AdP | 1 170 051 164 |  | 1 170 051 164 | 1 170 051 164 |  | 1 170 051 164 |
+| + police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Réalisation | 1 203 464 470 |  | 1 203 464 470 | 1 203 464 470 |  | 1 203 464 470 |
 <!-- /tableau -->
 
 L’action 04 « Police des étrangers et sûreté des transports internationaux » rassemble plusieurs aspects de la police des étrangers :
@@ -2961,17 +2961,17 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 05 – Police judiciaire
 
-<!-- tableau id=p078-t167 pages=78 -->
+<!-- tableau id=p078-t167 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Police judiciaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Police judiciaire | 3 197 720 770 |  | 3 197 720 770 | 3 197 720 770 |  | 3 197 720 770 |
-| + | 3 178 891 220 |  | 3 178 891 220 | 3 178 891 220 |  | 3 178 891 220 |
-| › 05.01 – Police judiciaire - Administration centrale et cabinets | 146 455 610 |  | 146 455 610 | 146 455 610 |  | 146 455 610 |
-| + | 138 348 644 |  | 138 348 644 | 138 348 644 |  | 138 348 644 |
-| › 05.02 – Police judiciaire - Hors administration centrale et cabinets | 3 051 265 160 |  | 3 051 265 160 | 3 051 265 160 |  | 3 051 265 160 |
-| + | 3 040 542 576 |  | 3 040 542 576 | 3 040 542 576 |  | 3 040 542 576 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Police judiciaire | Prévision LFI y.c. FdC et AdP | 3 197 720 770 |  | 3 197 720 770 | 3 197 720 770 |  | 3 197 720 770 |
+| + | Réalisation | 3 178 891 220 |  | 3 178 891 220 | 3 178 891 220 |  | 3 178 891 220 |
+| › 05.01 – Police judiciaire - Administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 146 455 610 |  | 146 455 610 | 146 455 610 |  | 146 455 610 |
+| + | Réalisation | 138 348 644 |  | 138 348 644 | 138 348 644 |  | 138 348 644 |
+| › 05.02 – Police judiciaire - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 3 051 265 160 |  | 3 051 265 160 | 3 051 265 160 |  | 3 051 265 160 |
+| + | Réalisation | 3 040 542 576 |  | 3 040 542 576 | 3 040 542 576 |  | 3 040 542 576 |
 <!-- /tableau -->
 
 L’action 05 « Police judiciaire » rassemble l’ensemble des activités de police judiciaire, c’est-à-dire :
@@ -3021,31 +3021,31 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 06 – Commandement, ressources humaines et logistique
 
-<!-- tableau id=p079-t320 pages=79 -->
+<!-- tableau id=p079-t320 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Commandement, ressources humaines et logistique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Commandement, ressources humaines et logistique | 957 222 459 | 2 162 032 740 | 3 119 255 199 | 957 222 459 | 1 803 856 087 | 2 761 078 546 |
-| + | 1 021 147 797 | 1 843 406 862 | 2 864 554 660 | 1 021 147 797 | 1 785 900 383 | 2 807 048 181 |
-| › 06.01 – Fonctionnement courant des services |  | 497 984 998 | 497 984 998 |  | 358 714 135 | 358 714 135 |
-| + |  | 350 034 686 | 350 034 686 |  | 267 645 415 | 267 645 415 |
-| › 06.02 – Action sociale |  | 36 349 580 | 36 349 580 |  | 35 471 427 | 35 471 427 |
-| + |  | 57 119 187 | 57 119 187 |  | 59 074 244 | 59 074 244 |
-| › 06.03 – Immobilier |  | 735 995 156 | 735 995 156 |  | 557 340 731 | 557 340 731 |
-| + |  | 444 394 883 | 444 394 883 |  | 470 516 422 | 470 516 422 |
-| › 06.05 – Système d'information et de communication |  | 432 928 097 | 432 928 097 |  | 370 654 123 | 370 654 123 |
-| + |  | 322 886 596 | 322 886 596 |  | 297 276 562 | 297 276 562 |
-| › 06.07 – Soutien (autres dépenses) | 759 268 855 |  | 759 268 855 | 759 268 855 |  | 759 268 855 |
-| + | 828 349 864 | 227 713 473 | 1 056 063 337 | 828 349 864 | 243 539 878 | 1 071 889 742 |
-| › 06.08 – Soutien (autres dépenses) - | 197 953 604 |  | 197 953 604 | 197 953 604 |  | 197 953 604 |
-| + Administration centrale et cabinets | 192 797 934 | 318 | 192 798 252 | 192 797 934 | 318 | 192 798 252 |
-| › 06.09 – Moyens mobiles |  | 208 097 327 | 208 097 327 |  | 213 832 498 | 213 832 498 |
-| + |  | 236 378 308 | 236 378 308 |  | 234 084 123 | 234 084 123 |
-| › 06.10 – Équipements |  | 180 777 917 | 180 777 917 |  | 197 943 508 | 197 943 508 |
-| + |  | 140 029 473 | 140 029 473 |  | 146 111 713 | 146 111 713 |
-| › 06.11 – Subventions et contributions aux opérateurs |  | 69 899 665 | 69 899 665 |  | 69 899 665 | 69 899 665 |
-| + |  | 64 849 939 | 64 849 939 |  | 67 651 708 | 67 651 708 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FdC et AdP | 957 222 459 | 2 162 032 740 | 3 119 255 199 | 957 222 459 | 1 803 856 087 | 2 761 078 546 |
+| + | Réalisation | 1 021 147 797 | 1 843 406 862 | 2 864 554 660 | 1 021 147 797 | 1 785 900 383 | 2 807 048 181 |
+| › 06.01 – Fonctionnement courant des services | Prévision LFI y.c. FdC et AdP |  | 497 984 998 | 497 984 998 |  | 358 714 135 | 358 714 135 |
+| + | Réalisation |  | 350 034 686 | 350 034 686 |  | 267 645 415 | 267 645 415 |
+| › 06.02 – Action sociale | Prévision LFI y.c. FdC et AdP |  | 36 349 580 | 36 349 580 |  | 35 471 427 | 35 471 427 |
+| + | Réalisation |  | 57 119 187 | 57 119 187 |  | 59 074 244 | 59 074 244 |
+| › 06.03 – Immobilier | Prévision LFI y.c. FdC et AdP |  | 735 995 156 | 735 995 156 |  | 557 340 731 | 557 340 731 |
+| + | Réalisation |  | 444 394 883 | 444 394 883 |  | 470 516 422 | 470 516 422 |
+| › 06.05 – Système d'information et de communication | Prévision LFI y.c. FdC et AdP |  | 432 928 097 | 432 928 097 |  | 370 654 123 | 370 654 123 |
+| + | Réalisation |  | 322 886 596 | 322 886 596 |  | 297 276 562 | 297 276 562 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI y.c. FdC et AdP | 759 268 855 |  | 759 268 855 | 759 268 855 |  | 759 268 855 |
+| + | Réalisation | 828 349 864 | 227 713 473 | 1 056 063 337 | 828 349 864 | 243 539 878 | 1 071 889 742 |
+| › 06.08 – Soutien (autres dépenses) - | Prévision LFI y.c. FdC et AdP | 197 953 604 |  | 197 953 604 | 197 953 604 |  | 197 953 604 |
+| + Administration centrale et cabinets | Réalisation | 192 797 934 | 318 | 192 798 252 | 192 797 934 | 318 | 192 798 252 |
+| › 06.09 – Moyens mobiles | Prévision LFI y.c. FdC et AdP |  | 208 097 327 | 208 097 327 |  | 213 832 498 | 213 832 498 |
+| + | Réalisation |  | 236 378 308 | 236 378 308 |  | 234 084 123 | 234 084 123 |
+| › 06.10 – Équipements | Prévision LFI y.c. FdC et AdP |  | 180 777 917 | 180 777 917 |  | 197 943 508 | 197 943 508 |
+| + | Réalisation |  | 140 029 473 | 140 029 473 |  | 146 111 713 | 146 111 713 |
+| › 06.11 – Subventions et contributions aux opérateurs | Prévision LFI y.c. FdC et AdP |  | 69 899 665 | 69 899 665 |  | 69 899 665 | 69 899 665 |
+| + | Réalisation |  | 64 849 939 | 64 849 939 |  | 67 651 708 | 67 651 708 |
 <!-- /tableau -->
 
 L’action 06 « Commandement, ressources humaines et logistique » (13 266 ETPT) comprend l’ensemble des fonctions de soutien qui ont pour finalité de contribuer à la réalisation des autres actions du programme.
@@ -4877,56 +4877,56 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p128-t244 pages=128-129 -->
+<!-- tableau id=p128-t244 pages=128-129 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 4 203 465 886 |  |  |  |  | 4 203 465 886 | 4 203 465 886 |
-| + | 4 134 328 776 | -180 | 1 486 998 |  |  | 4 135 815 594 |  |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et | 4 186 766 684 |  |  |  |  | 4 186 766 684 | 4 186 766 684 |
-| + | 4 117 613 272 | -180 | 1 486 998 |  |  | 4 119 100 090 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| › 01.02 – Ordre et sécurité publics - administration centrale et | 16 699 202 |  |  |  |  | 16 699 202 | 16 699 202 |
-| + | 16 715 504 |  |  |  |  | 16 715 504 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| 02 – Sécurité routière | 808 532 329 |  |  |  |  | 808 532 329 | 808 532 329 |
-| + | 849 347 664 | -92 |  |  |  | 849 347 572 |  |
-| › 02.01 – Sécurité routière - hors administration centrale et | 807 202 097 |  |  |  |  | 807 202 097 | 807 202 097 |
-| + | 848 085 115 | -92 |  |  |  | 848 085 023 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| › 02.02 – Sécurité routière - administration centrale et | 1 330 232 |  |  |  |  | 1 330 232 | 1 330 232 |
-| + | 1 262 548 |  |  |  |  | 1 262 548 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| 03 – Missions de police judiciaire et concours à la justice | 2 596 823 602 |  |  |  |  | 2 596 823 602 | 2 596 823 602 |
-| + | 2 731 497 236 | 12 861 |  |  |  | 2 731 510 096 |  |
-| › 03.01 – Missions de police judiciaire et concours à la | 2 586 438 067 |  |  |  |  | 2 586 438 067 | 2 586 438 067 |
-| + | 2 721 096 839 | 12 861 |  |  |  | 2 721 109 700 |  |
-| › justice - hors administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la | 10 385 535 |  |  |  |  | 10 385 535 | 10 385 535 |
-| + | 10 400 397 |  |  |  |  | 10 400 397 |  |
-| › justice - administration centrale et cabinet |  |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 203 392 295 | 1 936 747 446 | 392 365 547 | 12 600 000 |  | 3 545 105 288 | 3 843 290 498 |
-| + | 1 283 492 270 | 2 034 211 503 | 447 353 176 | 12 698 898 | 2 000 | 3 777 757 848 |  |
-| › 04.01 – Commandement, ressources humaines et | 1 072 249 218 | 1 936 747 446 | 392 365 547 | 12 600 000 |  | 3 413 962 211 | 3 712 147 421 |
-| + | 1 147 337 610 | 2 034 227 601 | 446 292 470 | 12 698 898 | 2 000 | 3 640 558 580 |  |
-| › logistique |  |  |  |  |  |  |  |
-| › 04.02 – Commandement, ressources humaines et | 131 143 077 |  |  |  |  | 131 143 077 | 131 143 077 |
-| + | 136 154 660 | -16 098 | 1 060 706 |  |  | 137 199 268 |  |
-| › logistique - administration centrale et cabinet |  |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 173 356 592 |  |  |  |  | 173 356 592 | 173 356 592 |
-| + | 164 497 699 |  |  |  |  | 164 497 699 |  |
-| › 05.01 – Exercice des missions militaires - hors administration | 173 266 537 |  |  |  |  | 173 266 537 | 173 266 537 |
-| + | 164 497 699 |  |  |  |  | 164 497 699 |  |
-| › centrale et cabinet |  |  |  |  |  |  |  |
-| › 05.02 – Exercice des missions militaires - administration | 90 055 |  |  |  |  | 90 055 | 90 055 |
-| + |  |  |  |  |  | 0 |  |
-| › centrale et cabinet |  |  |  |  |  |  |  |
-| Total des AE prévues en LFI 8 985 570 704 1 936 747 446 392 365 547 12 600 000 0 |  |  |  |  |  | 11 327 283 697 | 11 625 468 907 |
-| Ouvertures / annulations +196 426 018 +151 320 798 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+347 746 816 |  |
-| Ouvertures / annulations -14 796 235 +280 313 992 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+265 517 757 |  |
-| Total des AE ouvertes 9 167 200 487 2 773 347 782 (hors titre 2) |  |  |  |  |  | 11 940 548 269 |  |
-| Total des AE consommées | 9 163 163 645 | 2 034 224 092 | 448 840 174 | 12 698 898 | 2 000 | 11 658 928 809 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2025 | 4 203 465 886 |  |  |  |  | 4 203 465 886 | 4 203 465 886 |
+| + | Consommation 2025 | 4 134 328 776 | -180 | 1 486 998 |  |  | 4 135 815 594 |  |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et | Prévision LFI 2025 | 4 186 766 684 |  |  |  |  | 4 186 766 684 | 4 186 766 684 |
+| + | Consommation 2025 | 4 117 613 272 | -180 | 1 486 998 |  |  | 4 119 100 090 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre et sécurité publics - administration centrale et | Prévision LFI 2025 | 16 699 202 |  |  |  |  | 16 699 202 | 16 699 202 |
+| + | Consommation 2025 | 16 715 504 |  |  |  |  | 16 715 504 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| 02 – Sécurité routière | Prévision LFI 2025 | 808 532 329 |  |  |  |  | 808 532 329 | 808 532 329 |
+| + | Consommation 2025 | 849 347 664 | -92 |  |  |  | 849 347 572 |  |
+| › 02.01 – Sécurité routière - hors administration centrale et | Prévision LFI 2025 | 807 202 097 |  |  |  |  | 807 202 097 | 807 202 097 |
+| + | Consommation 2025 | 848 085 115 | -92 |  |  |  | 848 085 023 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| › 02.02 – Sécurité routière - administration centrale et | Prévision LFI 2025 | 1 330 232 |  |  |  |  | 1 330 232 | 1 330 232 |
+| + | Consommation 2025 | 1 262 548 |  |  |  |  | 1 262 548 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2025 | 2 596 823 602 |  |  |  |  | 2 596 823 602 | 2 596 823 602 |
+| + | Consommation 2025 | 2 731 497 236 | 12 861 |  |  |  | 2 731 510 096 |  |
+| › 03.01 – Missions de police judiciaire et concours à la | Prévision LFI 2025 | 2 586 438 067 |  |  |  |  | 2 586 438 067 | 2 586 438 067 |
+| + | Consommation 2025 | 2 721 096 839 | 12 861 |  |  |  | 2 721 109 700 |  |
+| + justice - hors administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la | Prévision LFI 2025 | 10 385 535 |  |  |  |  | 10 385 535 | 10 385 535 |
+| + | Consommation 2025 | 10 400 397 |  |  |  |  | 10 400 397 |  |
+| + justice - administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2025 | 1 203 392 295 | 1 936 747 446 | 392 365 547 | 12 600 000 |  | 3 545 105 288 | 3 843 290 498 |
+| + | Consommation 2025 | 1 283 492 270 | 2 034 211 503 | 447 353 176 | 12 698 898 | 2 000 | 3 777 757 848 |  |
+| › 04.01 – Commandement, ressources humaines et | Prévision LFI 2025 | 1 072 249 218 | 1 936 747 446 | 392 365 547 | 12 600 000 |  | 3 413 962 211 | 3 712 147 421 |
+| + | Consommation 2025 | 1 147 337 610 | 2 034 227 601 | 446 292 470 | 12 698 898 | 2 000 | 3 640 558 580 |  |
+| + logistique |  |  |  |  |  |  |  |  |
+| › 04.02 – Commandement, ressources humaines et | Prévision LFI 2025 | 131 143 077 |  |  |  |  | 131 143 077 | 131 143 077 |
+| + | Consommation 2025 | 136 154 660 | -16 098 | 1 060 706 |  |  | 137 199 268 |  |
+| + logistique - administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2025 | 173 356 592 |  |  |  |  | 173 356 592 | 173 356 592 |
+| + | Consommation 2025 | 164 497 699 |  |  |  |  | 164 497 699 |  |
+| › 05.01 – Exercice des missions militaires - hors administration | Prévision LFI 2025 | 173 266 537 |  |  |  |  | 173 266 537 | 173 266 537 |
+| + | Consommation 2025 | 164 497 699 |  |  |  |  | 164 497 699 |  |
+| + centrale et cabinet |  |  |  |  |  |  |  |  |
+| › 05.02 – Exercice des missions militaires - administration | Prévision LFI 2025 | 90 055 |  |  |  |  | 90 055 | 90 055 |
+| + | Consommation 2025 |  |  |  |  |  | 0 |  |
+| + centrale et cabinet |  |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 8 985 570 704 1 936 747 446 392 365 547 12 600 000 0 |  |  |  |  |  |  | 11 327 283 697 | 11 625 468 907 |
+| Ouvertures / annulations +196 426 018 +151 320 798 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+347 746 816 |  |
+| Ouvertures / annulations -14 796 235 +280 313 992 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+265 517 757 |  |
+| Total des AE ouvertes 9 167 200 487 2 773 347 782 (hors titre 2) |  |  |  |  |  |  | 11 940 548 269 |  |
+| Total des AE consommées |  | 9 163 163 645 | 2 034 224 092 | 448 840 174 | 12 698 898 | 2 000 | 11 658 928 809 |  |
 <!-- /tableau -->
 
 <!-- p. 129 -->
@@ -4934,56 +4934,56 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p129-t220 pages=129 -->
+<!-- tableau id=p129-t220 pages=129 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 4 203 465 886 |  |  |  |  | 4 203 465 886 | 4 203 465 886 |
-| + | 4 134 328 776 | -180 | 1 186 912 |  |  | 4 135 515 508 |  |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et | 4 186 766 684 |  |  |  |  | 4 186 766 684 | 4 186 766 684 |
-| + | 4 117 613 272 | -180 | 1 186 912 |  |  | 4 118 800 004 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| › 01.02 – Ordre et sécurité publics - administration centrale et | 16 699 202 |  |  |  |  | 16 699 202 | 16 699 202 |
-| + | 16 715 504 |  |  |  |  | 16 715 504 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| 02 – Sécurité routière | 808 532 329 |  |  |  |  | 808 532 329 | 808 532 329 |
-| + | 849 347 664 | -92 |  |  |  | 849 347 572 |  |
-| › 02.01 – Sécurité routière - hors administration centrale et | 807 202 097 |  |  |  |  | 807 202 097 | 807 202 097 |
-| + | 848 085 115 | -92 |  |  |  | 848 085 023 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| › 02.02 – Sécurité routière - administration centrale et | 1 330 232 |  |  |  |  | 1 330 232 | 1 330 232 |
-| + | 1 262 548 |  |  |  |  | 1 262 548 |  |
-| › cabinet |  |  |  |  |  |  |  |
-| 03 – Missions de police judiciaire et concours à la justice | 2 596 823 602 |  |  |  |  | 2 596 823 602 | 2 596 823 602 |
-| + | 2 731 497 236 | 12 861 |  |  |  | 2 731 510 096 |  |
-| › 03.01 – Missions de police judiciaire et concours à la | 2 586 438 067 |  |  |  |  | 2 586 438 067 | 2 586 438 067 |
-| + | 2 721 096 839 | 12 861 |  |  |  | 2 721 109 700 |  |
-| › justice - hors administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la | 10 385 535 |  |  |  |  | 10 385 535 | 10 385 535 |
-| + | 10 400 397 |  |  |  |  | 10 400 397 |  |
-| › justice - administration centrale et cabinet |  |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 203 392 295 | 1 592 983 843 | 301 246 924 | 12 000 000 |  | 3 109 623 062 | 3 407 808 272 |
-| + | 1 283 492 270 | 1 778 001 845 | 320 332 053 | 8 903 105 |  | 3 390 729 273 |  |
-| › 04.01 – Commandement, ressources humaines et | 1 072 249 218 | 1 592 983 843 | 301 246 924 | 12 000 000 |  | 2 978 479 985 | 3 276 665 195 |
-| + | 1 147 337 610 | 1 777 943 982 | 295 678 315 | 8 903 105 |  | 3 229 863 012 |  |
-| › logistique |  |  |  |  |  |  |  |
-| › 04.02 – Commandement, ressources humaines et | 131 143 077 |  |  |  |  | 131 143 077 | 131 143 077 |
-| + | 136 154 660 | 57 862 | 24 653 738 |  |  | 160 866 261 |  |
-| › logistique - administration centrale et cabinet |  |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 173 356 592 |  |  |  |  | 173 356 592 | 173 356 592 |
-| + | 164 497 699 |  |  |  |  | 164 497 699 |  |
-| › 05.01 – Exercice des missions militaires - hors administration | 173 266 537 |  |  |  |  | 173 266 537 | 173 266 537 |
-| + | 164 497 699 |  |  |  |  | 164 497 699 |  |
-| › centrale et cabinet |  |  |  |  |  |  |  |
-| › 05.02 – Exercice des missions militaires - administration | 90 055 |  |  |  |  | 90 055 | 90 055 |
-| + |  |  |  |  |  | 0 |  |
-| › centrale et cabinet |  |  |  |  |  |  |  |
-| Total des CP prévus en LFI 8 985 570 704 1 592 983 843 301 246 924 12 000 000 0 |  |  |  |  |  | 10 891 801 471 | 11 189 986 681 |
-| Ouvertures / annulations +196 426 018 +151 320 798 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+347 746 816 |  |
-| Ouvertures / annulations -14 796 235 +53 484 384 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+38 688 149 |  |
-| Total des CP ouverts 9 167 200 487 2 111 035 949 (hors titre 2) |  |  |  |  |  | 11 278 236 436 |  |
-| Total des CP consommés 9 163 163 645 1 778 014 434 321 518 965 8 903 105 0 |  |  |  |  |  | 11 271 600 149 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2025 | 4 203 465 886 |  |  |  |  | 4 203 465 886 | 4 203 465 886 |
+| + | Consommation 2025 | 4 134 328 776 | -180 | 1 186 912 |  |  | 4 135 515 508 |  |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et | Prévision LFI 2025 | 4 186 766 684 |  |  |  |  | 4 186 766 684 | 4 186 766 684 |
+| + | Consommation 2025 | 4 117 613 272 | -180 | 1 186 912 |  |  | 4 118 800 004 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre et sécurité publics - administration centrale et | Prévision LFI 2025 | 16 699 202 |  |  |  |  | 16 699 202 | 16 699 202 |
+| + | Consommation 2025 | 16 715 504 |  |  |  |  | 16 715 504 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| 02 – Sécurité routière | Prévision LFI 2025 | 808 532 329 |  |  |  |  | 808 532 329 | 808 532 329 |
+| + | Consommation 2025 | 849 347 664 | -92 |  |  |  | 849 347 572 |  |
+| › 02.01 – Sécurité routière - hors administration centrale et | Prévision LFI 2025 | 807 202 097 |  |  |  |  | 807 202 097 | 807 202 097 |
+| + | Consommation 2025 | 848 085 115 | -92 |  |  |  | 848 085 023 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| › 02.02 – Sécurité routière - administration centrale et | Prévision LFI 2025 | 1 330 232 |  |  |  |  | 1 330 232 | 1 330 232 |
+| + | Consommation 2025 | 1 262 548 |  |  |  |  | 1 262 548 |  |
+| + cabinet |  |  |  |  |  |  |  |  |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2025 | 2 596 823 602 |  |  |  |  | 2 596 823 602 | 2 596 823 602 |
+| + | Consommation 2025 | 2 731 497 236 | 12 861 |  |  |  | 2 731 510 096 |  |
+| › 03.01 – Missions de police judiciaire et concours à la | Prévision LFI 2025 | 2 586 438 067 |  |  |  |  | 2 586 438 067 | 2 586 438 067 |
+| + | Consommation 2025 | 2 721 096 839 | 12 861 |  |  |  | 2 721 109 700 |  |
+| + justice - hors administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la | Prévision LFI 2025 | 10 385 535 |  |  |  |  | 10 385 535 | 10 385 535 |
+| + | Consommation 2025 | 10 400 397 |  |  |  |  | 10 400 397 |  |
+| + justice - administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2025 | 1 203 392 295 | 1 592 983 843 | 301 246 924 | 12 000 000 |  | 3 109 623 062 | 3 407 808 272 |
+| + | Consommation 2025 | 1 283 492 270 | 1 778 001 845 | 320 332 053 | 8 903 105 |  | 3 390 729 273 |  |
+| › 04.01 – Commandement, ressources humaines et | Prévision LFI 2025 | 1 072 249 218 | 1 592 983 843 | 301 246 924 | 12 000 000 |  | 2 978 479 985 | 3 276 665 195 |
+| + | Consommation 2025 | 1 147 337 610 | 1 777 943 982 | 295 678 315 | 8 903 105 |  | 3 229 863 012 |  |
+| + logistique |  |  |  |  |  |  |  |  |
+| › 04.02 – Commandement, ressources humaines et | Prévision LFI 2025 | 131 143 077 |  |  |  |  | 131 143 077 | 131 143 077 |
+| + | Consommation 2025 | 136 154 660 | 57 862 | 24 653 738 |  |  | 160 866 261 |  |
+| + logistique - administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2025 | 173 356 592 |  |  |  |  | 173 356 592 | 173 356 592 |
+| + | Consommation 2025 | 164 497 699 |  |  |  |  | 164 497 699 |  |
+| › 05.01 – Exercice des missions militaires - hors administration | Prévision LFI 2025 | 173 266 537 |  |  |  |  | 173 266 537 | 173 266 537 |
+| + | Consommation 2025 | 164 497 699 |  |  |  |  | 164 497 699 |  |
+| + centrale et cabinet |  |  |  |  |  |  |  |  |
+| › 05.02 – Exercice des missions militaires - administration | Prévision LFI 2025 | 90 055 |  |  |  |  | 90 055 | 90 055 |
+| + | Consommation 2025 |  |  |  |  |  | 0 |  |
+| + centrale et cabinet |  |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 8 985 570 704 1 592 983 843 301 246 924 12 000 000 0 |  |  |  |  |  |  | 10 891 801 471 | 11 189 986 681 |
+| Ouvertures / annulations +196 426 018 +151 320 798 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+347 746 816 |  |
+| Ouvertures / annulations -14 796 235 +53 484 384 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+38 688 149 |  |
+| Total des CP ouverts 9 167 200 487 2 111 035 949 (hors titre 2) |  |  |  |  |  |  | 11 278 236 436 |  |
+| Total des CP consommés 9 163 163 645 1 778 014 434 321 518 965 8 903 105 0 |  |  |  |  |  |  | 11 271 600 149 |  |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4993,46 +4993,46 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p130-t245 pages=130 -->
+<!-- tableau id=p130-t245 pages=130 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 4 169 681 650 |  |  |  | 4 169 681 650 | 4 169 681 650 |
-| + | 4 305 146 311 | -949 |  |  |  | 4 305 145 362 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | 4 151 153 691 |  |  |  | 4 151 153 691 | 4 151 153 691 |
-| + | 4 288 312 363 | -949 |  |  |  | 4 288 311 414 |
-| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | 18 527 959 |  |  |  | 18 527 959 | 18 527 959 |
-| + | 16 833 947 |  |  |  |  | 16 833 947 |
-| 02 – Sécurité routière | 815 062 202 |  |  |  | 815 062 202 | 815 062 202 |
-| + | 819 147 270 | 375 |  |  |  | 819 147 644 |
-| › 02.01 – Sécurité routière - hors administration centrale et cabinet | 814 979 404 |  |  |  | 814 979 404 | 814 979 404 |
-| + | 817 789 520 | 375 |  |  |  | 817 789 895 |
-| › 02.02 – Sécurité routière - administration centrale et cabinet | 82 798 |  |  |  | 82 798 | 82 798 |
-| + | 1 357 750 |  |  |  |  | 1 357 750 |
-| 03 – Missions de police judiciaire et concours à la justice | 2 588 654 725 |  |  |  | 2 588 654 725 | 2 588 654 725 |
-| + | 2 605 688 359 | 11 596 |  |  |  | 2 605 699 955 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | 2 578 662 965 |  |  |  | 2 578 662 965 | 2 578 662 965 |
-| + | 2 595 186 575 | 11 596 |  |  |  | 2 595 198 171 |
-| › administration centrale et cabinet |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | 9 991 760 |  |  |  | 9 991 760 | 9 991 760 |
-| + | 10 501 784 |  |  |  |  | 10 501 784 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 159 738 845 | 1 928 432 491 | 192 728 500 | 3 600 000 | 3 284 499 836 | 3 526 183 754 |
-| + | 1 185 796 005 | 1 864 358 938 | 154 532 238 | 16 481 496 |  | 3 221 168 677 |
-| › 04.01 – Commandement, ressources humaines et logistique | 1 014 225 326 | 1 928 432 491 | 192 728 500 | 3 600 000 | 3 138 986 317 | 3 380 670 235 |
-| + | 1 055 271 159 | 1 863 953 421 | 154 532 238 | 16 481 496 |  | 3 090 238 314 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | 145 513 519 |  |  |  | 145 513 519 | 145 513 519 |
-| + | 130 524 847 | 405 517 |  |  |  | 130 930 364 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 173 646 218 |  |  |  | 173 646 218 | 173 646 218 |
-| + | 167 199 585 |  |  |  |  | 167 199 585 |
-| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | 173 557 077 |  |  |  | 173 557 077 | 173 557 077 |
-| + | 167 109 645 |  |  |  |  | 167 109 645 |
-| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | 89 141 |  |  |  | 89 141 | 89 141 |
-| + | 89 941 |  |  |  |  | 89 941 |
-| Total des AE prévues en LFI 8 906 783 640 1 928 432 491 192 728 500 3 600 000 |  |  |  |  | 11 031 544 631 | 11 273 228 549 |
-| Total des AE consommées 9 082 977 530 1 864 369 959 154 532 238 16 481 496 |  |  |  |  |  | 11 118 361 224 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2024 | 4 169 681 650 |  |  |  | 4 169 681 650 | 4 169 681 650 |
+| + | Consommation 2024 | 4 305 146 311 | -949 |  |  |  | 4 305 145 362 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | Prévision LFI 2024 | 4 151 153 691 |  |  |  | 4 151 153 691 | 4 151 153 691 |
+| + | Consommation 2024 | 4 288 312 363 | -949 |  |  |  | 4 288 311 414 |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | Prévision LFI 2024 | 18 527 959 |  |  |  | 18 527 959 | 18 527 959 |
+| + | Consommation 2024 | 16 833 947 |  |  |  |  | 16 833 947 |
+| 02 – Sécurité routière | Prévision LFI 2024 | 815 062 202 |  |  |  | 815 062 202 | 815 062 202 |
+| + | Consommation 2024 | 819 147 270 | 375 |  |  |  | 819 147 644 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI 2024 | 814 979 404 |  |  |  | 814 979 404 | 814 979 404 |
+| + | Consommation 2024 | 817 789 520 | 375 |  |  |  | 817 789 895 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI 2024 | 82 798 |  |  |  | 82 798 | 82 798 |
+| + | Consommation 2024 | 1 357 750 |  |  |  |  | 1 357 750 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2024 | 2 588 654 725 |  |  |  | 2 588 654 725 | 2 588 654 725 |
+| + | Consommation 2024 | 2 605 688 359 | 11 596 |  |  |  | 2 605 699 955 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors | Prévision LFI 2024 | 2 578 662 965 |  |  |  | 2 578 662 965 | 2 578 662 965 |
+| + | Consommation 2024 | 2 595 186 575 | 11 596 |  |  |  | 2 595 198 171 |
+| + administration centrale et cabinet |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI 2024 | 9 991 760 |  |  |  | 9 991 760 | 9 991 760 |
+| + | Consommation 2024 | 10 501 784 |  |  |  |  | 10 501 784 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 1 159 738 845 | 1 928 432 491 | 192 728 500 | 3 600 000 | 3 284 499 836 | 3 526 183 754 |
+| + | Consommation 2024 | 1 185 796 005 | 1 864 358 938 | 154 532 238 | 16 481 496 |  | 3 221 168 677 |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 1 014 225 326 | 1 928 432 491 | 192 728 500 | 3 600 000 | 3 138 986 317 | 3 380 670 235 |
+| + | Consommation 2024 | 1 055 271 159 | 1 863 953 421 | 154 532 238 | 16 481 496 |  | 3 090 238 314 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI 2024 | 145 513 519 |  |  |  | 145 513 519 | 145 513 519 |
+| + | Consommation 2024 | 130 524 847 | 405 517 |  |  |  | 130 930 364 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2024 | 173 646 218 |  |  |  | 173 646 218 | 173 646 218 |
+| + | Consommation 2024 | 167 199 585 |  |  |  |  | 167 199 585 |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2024 | 173 557 077 |  |  |  | 173 557 077 | 173 557 077 |
+| + | Consommation 2024 | 167 109 645 |  |  |  |  | 167 109 645 |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2024 | 89 141 |  |  |  | 89 141 | 89 141 |
+| + | Consommation 2024 | 89 941 |  |  |  |  | 89 941 |
+| Total des AE prévues en LFI 8 906 783 640 1 928 432 491 192 728 500 3 600 000 |  |  |  |  |  | 11 031 544 631 | 11 273 228 549 |
+| Total des AE consommées 9 082 977 530 1 864 369 959 154 532 238 16 481 496 |  |  |  |  |  |  | 11 118 361 224 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -5040,46 +5040,46 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p131-t136 pages=131 -->
+<!-- tableau id=p131-t136 pages=131 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 4 169 681 650 |  |  |  | 4 169 681 650 | 4 169 681 650 |
-| + | 4 305 146 311 | -949 |  |  |  | 4 305 145 362 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | 4 151 153 691 |  |  |  | 4 151 153 691 | 4 151 153 691 |
-| + | 4 288 312 363 | -949 |  |  |  | 4 288 311 414 |
-| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | 18 527 959 |  |  |  | 18 527 959 | 18 527 959 |
-| + | 16 833 947 |  |  |  |  | 16 833 947 |
-| 02 – Sécurité routière | 815 062 202 |  |  |  | 815 062 202 | 815 062 202 |
-| + | 819 147 270 | 375 |  |  |  | 819 147 644 |
-| › 02.01 – Sécurité routière - hors administration centrale et cabinet | 814 979 404 |  |  |  | 814 979 404 | 814 979 404 |
-| + | 817 789 520 | 375 |  |  |  | 817 789 895 |
-| › 02.02 – Sécurité routière - administration centrale et cabinet | 82 798 |  |  |  | 82 798 | 82 798 |
-| + | 1 357 750 |  |  |  |  | 1 357 750 |
-| 03 – Missions de police judiciaire et concours à la justice | 2 588 654 725 |  |  |  | 2 588 654 725 | 2 588 654 725 |
-| + | 2 605 688 359 | 11 596 |  |  |  | 2 605 699 955 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | 2 578 662 965 |  |  |  | 2 578 662 965 | 2 578 662 965 |
-| + | 2 595 186 575 | 11 596 |  |  |  | 2 595 198 171 |
-| › administration centrale et cabinet |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | 9 991 760 |  |  |  | 9 991 760 | 9 991 760 |
-| + | 10 501 784 |  |  |  |  | 10 501 784 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 159 738 845 | 1 297 342 171 | 180 570 784 | 8 281 350 | 2 645 933 150 | 2 887 617 068 |
-| + | 1 185 796 005 | 1 718 715 151 | 185 555 776 | 22 607 309 |  | 3 112 674 242 |
-| › 04.01 – Commandement, ressources humaines et logistique | 1 014 225 326 | 1 297 342 171 | 180 570 784 | 8 281 350 | 2 500 419 631 | 2 742 103 549 |
-| + | 1 055 271 159 | 1 718 309 634 | 167 522 001 | 22 607 309 |  | 2 963 710 103 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | 145 513 519 |  |  |  | 145 513 519 | 145 513 519 |
-| + | 130 524 847 | 405 517 | 18 033 775 |  |  | 148 964 139 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 173 646 218 |  |  |  | 173 646 218 | 173 646 218 |
-| + | 167 199 585 |  |  |  |  | 167 199 585 |
-| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | 173 557 077 |  |  |  | 173 557 077 | 173 557 077 |
-| + | 167 109 645 |  |  |  |  | 167 109 645 |
-| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | 89 141 |  |  |  | 89 141 | 89 141 |
-| + | 89 941 |  |  |  |  | 89 941 |
-| Total des CP prévus en LFI 8 906 783 640 1 297 342 171 180 570 784 8 281 350 |  |  |  |  | 10 392 977 945 | 10 634 661 863 |
-| Total des CP consommés 9 082 977 530 1 718 726 173 185 555 776 22 607 309 |  |  |  |  |  | 11 009 866 788 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2024 | 4 169 681 650 |  |  |  | 4 169 681 650 | 4 169 681 650 |
+| + | Consommation 2024 | 4 305 146 311 | -949 |  |  |  | 4 305 145 362 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | Prévision LFI 2024 | 4 151 153 691 |  |  |  | 4 151 153 691 | 4 151 153 691 |
+| + | Consommation 2024 | 4 288 312 363 | -949 |  |  |  | 4 288 311 414 |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | Prévision LFI 2024 | 18 527 959 |  |  |  | 18 527 959 | 18 527 959 |
+| + | Consommation 2024 | 16 833 947 |  |  |  |  | 16 833 947 |
+| 02 – Sécurité routière | Prévision LFI 2024 | 815 062 202 |  |  |  | 815 062 202 | 815 062 202 |
+| + | Consommation 2024 | 819 147 270 | 375 |  |  |  | 819 147 644 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI 2024 | 814 979 404 |  |  |  | 814 979 404 | 814 979 404 |
+| + | Consommation 2024 | 817 789 520 | 375 |  |  |  | 817 789 895 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI 2024 | 82 798 |  |  |  | 82 798 | 82 798 |
+| + | Consommation 2024 | 1 357 750 |  |  |  |  | 1 357 750 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2024 | 2 588 654 725 |  |  |  | 2 588 654 725 | 2 588 654 725 |
+| + | Consommation 2024 | 2 605 688 359 | 11 596 |  |  |  | 2 605 699 955 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors | Prévision LFI 2024 | 2 578 662 965 |  |  |  | 2 578 662 965 | 2 578 662 965 |
+| + | Consommation 2024 | 2 595 186 575 | 11 596 |  |  |  | 2 595 198 171 |
+| + administration centrale et cabinet |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI 2024 | 9 991 760 |  |  |  | 9 991 760 | 9 991 760 |
+| + | Consommation 2024 | 10 501 784 |  |  |  |  | 10 501 784 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 1 159 738 845 | 1 297 342 171 | 180 570 784 | 8 281 350 | 2 645 933 150 | 2 887 617 068 |
+| + | Consommation 2024 | 1 185 796 005 | 1 718 715 151 | 185 555 776 | 22 607 309 |  | 3 112 674 242 |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 1 014 225 326 | 1 297 342 171 | 180 570 784 | 8 281 350 | 2 500 419 631 | 2 742 103 549 |
+| + | Consommation 2024 | 1 055 271 159 | 1 718 309 634 | 167 522 001 | 22 607 309 |  | 2 963 710 103 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI 2024 | 145 513 519 |  |  |  | 145 513 519 | 145 513 519 |
+| + | Consommation 2024 | 130 524 847 | 405 517 | 18 033 775 |  |  | 148 964 139 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2024 | 173 646 218 |  |  |  | 173 646 218 | 173 646 218 |
+| + | Consommation 2024 | 167 199 585 |  |  |  |  | 167 199 585 |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2024 | 173 557 077 |  |  |  | 173 557 077 | 173 557 077 |
+| + | Consommation 2024 | 167 109 645 |  |  |  |  | 167 109 645 |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2024 | 89 141 |  |  |  | 89 141 | 89 141 |
+| + | Consommation 2024 | 89 941 |  |  |  |  | 89 941 |
+| Total des CP prévus en LFI 8 906 783 640 1 297 342 171 180 570 784 8 281 350 |  |  |  |  |  | 10 392 977 945 | 10 634 661 863 |
+| Total des CP consommés 9 082 977 530 1 718 726 173 185 555 776 22 607 309 |  |  |  |  |  |  | 11 009 866 788 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -5317,51 +5317,49 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p137-t254 pages=137 -->
+<!-- tableau id=p137-t254 pages=137 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |
-| 01 – Ordre et sécurité publics | 4 203 465 886 |  | 4 203 465 886 | 4 203 465 886 |  | 4 203 465 886 |
-| + | 4 134 328 776 | 1 486 818 | 4 135 815 594 | 4 134 328 776 | 1 186 732 | 4 135 515 508 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | 4 186 766 684 |  | 4 186 766 684 | 4 186 766 684 |  | 4 186 766 684 |
-| + | 4 117 613 272 | 1 486 818 | 4 119 100 090 | 4 117 613 272 | 1 186 732 | 4 118 800 004 |
-| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | 16 699 202 |  | 16 699 202 | 16 699 202 |  | 16 699 202 |
-| + | 16 715 504 |  | 16 715 504 | 16 715 504 |  | 16 715 504 |
-| 02 – Sécurité routière | 808 532 329 |  | 808 532 329 | 808 532 329 |  | 808 532 329 |
-| + | 849 347 664 | -92 | 849 347 572 | 849 347 664 | -92 | 849 347 572 |
-| › 02.01 – Sécurité routière - hors administration centrale et cabinet | 807 202 097 |  | 807 202 097 | 807 202 097 |  | 807 202 097 |
-| + | 848 085 115 | -92 | 848 085 023 | 848 085 115 | -92 | 848 085 023 |
-| › 02.02 – Sécurité routière - administration centrale et cabinet | 1 330 232 |  | 1 330 232 | 1 330 232 |  | 1 330 232 |
-| + | 1 262 548 |  | 1 262 548 | 1 262 548 |  | 1 262 548 |
-| 03 – Missions de police judiciaire et concours à la justice | 2 596 823 602 |  | 2 596 823 602 | 2 596 823 602 |  | 2 596 823 602 |
-| + | 2 731 497 236 | 12 861 | 2 731 510 096 | 2 731 497 236 | 12 861 | 2 731 510 096 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | 2 586 438 067 |  | 2 586 438 067 | 2 586 438 067 |  | 2 586 438 067 |
-| + | 2 721 096 839 | 12 861 | 2 721 109 700 | 2 721 096 839 | 12 861 | 2 721 109 700 |
-| › administration centrale et cabinet |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | 10 385 535 |  | 10 385 535 | 10 385 535 |  | 10 385 535 |
-| + | 10 400 397 |  | 10 400 397 | 10 400 397 |  | 10 400 397 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 203 392 295 | 2 341 712 993 | 3 843 290 498 | 1 203 392 295 | 1 906 230 767 | 3 407 808 272 |
-| + | 1 283 492 270 | 2 494 265 578 | 3 777 757 848 | 1 283 492 270 | 2 107 237 003 | 3 390 729 273 |
-| › 04.01 – Commandement, ressources humaines et logistique | 1 072 249 218 | 2 341 712 993 | 3 712 147 421 | 1 072 249 218 | 1 906 230 767 | 3 276 665 195 |
-| + | 1 147 337 610 | 2 493 220 970 | 3 640 558 580 | 1 147 337 610 | 2 082 525 402 | 3 229 863 012 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | 131 143 077 |  | 131 143 077 | 131 143 077 |  | 131 143 077 |
-| + | 136 154 660 | 1 044 608 | 137 199 268 | 136 154 660 | 24 711 600 | 160 866 261 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 173 356 592 |  | 173 356 592 | 173 356 592 |  | 173 356 592 |
-| + | 164 497 699 |  | 164 497 699 | 164 497 699 |  | 164 497 699 |
-| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | 173 266 537 |  | 173 266 537 | 173 266 537 |  | 173 266 537 |
-| + | 164 497 699 |  | 164 497 699 | 164 497 699 |  | 164 497 699 |
-| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | 90 055 |  | 90 055 | 90 055 |  | 90 055 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 8 985 570 704 | 2 341 712 993 | 11 327 283 697 | 8 985 570 704 | 1 906 230 767 | 10 891 801 471 |
-| Ouvertures / annulations y.c. FdC et AdP | \+181 629 783 | \+431 634 789 | \+613 264 572 | \+181 629 783 | \+204 805 182 | \+386 434 965 |
-| Total des crédits ouverts | 9 167 200 487 | 2 773 347 782 | 11 940 548 269 | 9 167 200 487 | 2 111 035 949 | 11 278 236 436 |
-| Total des crédits consommés | 9 163 163 645 | 2 495 765 165 | 11 658 928 809 | 9 163 163 645 | 2 108 436 504 | 11 271 600 149 |
-| Crédits ouverts - crédits consommés | \+4 036 842 | \+277 582 618 | \+281 619 460 | \+4 036 842 | \+2 599 445 | \+6 636 287 |
+| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI | 4 203 465 886 |  | 4 203 465 886 | 4 203 465 886 |  | 4 203 465 886 |
+| + | Consommation | 4 134 328 776 | 1 486 818 | 4 135 815 594 | 4 134 328 776 | 1 186 732 | 4 135 515 508 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | Prévision LFI | 4 186 766 684 |  | 4 186 766 684 | 4 186 766 684 |  | 4 186 766 684 |
+| + | Consommation | 4 117 613 272 | 1 486 818 | 4 119 100 090 | 4 117 613 272 | 1 186 732 | 4 118 800 004 |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | Prévision LFI | 16 699 202 |  | 16 699 202 | 16 699 202 |  | 16 699 202 |
+| + | Consommation | 16 715 504 |  | 16 715 504 | 16 715 504 |  | 16 715 504 |
+| 02 – Sécurité routière | Prévision LFI | 808 532 329 |  | 808 532 329 | 808 532 329 |  | 808 532 329 |
+| + | Consommation | 849 347 664 | -92 | 849 347 572 | 849 347 664 | -92 | 849 347 572 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI | 807 202 097 |  | 807 202 097 | 807 202 097 |  | 807 202 097 |
+| + | Consommation | 848 085 115 | -92 | 848 085 023 | 848 085 115 | -92 | 848 085 023 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI | 1 330 232 |  | 1 330 232 | 1 330 232 |  | 1 330 232 |
+| + | Consommation | 1 262 548 |  | 1 262 548 | 1 262 548 |  | 1 262 548 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI | 2 596 823 602 |  | 2 596 823 602 | 2 596 823 602 |  | 2 596 823 602 |
+| + | Consommation | 2 731 497 236 | 12 861 | 2 731 510 096 | 2 731 497 236 | 12 861 | 2 731 510 096 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors | Prévision LFI | 2 586 438 067 |  | 2 586 438 067 | 2 586 438 067 |  | 2 586 438 067 |
+| + | Consommation | 2 721 096 839 | 12 861 | 2 721 109 700 | 2 721 096 839 | 12 861 | 2 721 109 700 |
+| + administration centrale et cabinet |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI | 10 385 535 |  | 10 385 535 | 10 385 535 |  | 10 385 535 |
+| + | Consommation | 10 400 397 |  | 10 400 397 | 10 400 397 |  | 10 400 397 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI | 1 203 392 295 | 2 341 712 993 | 3 843 290 498 | 1 203 392 295 | 1 906 230 767 | 3 407 808 272 |
+| + | Consommation | 1 283 492 270 | 2 494 265 578 | 3 777 757 848 | 1 283 492 270 | 2 107 237 003 | 3 390 729 273 |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI | 1 072 249 218 | 2 341 712 993 | 3 712 147 421 | 1 072 249 218 | 1 906 230 767 | 3 276 665 195 |
+| + | Consommation | 1 147 337 610 | 2 493 220 970 | 3 640 558 580 | 1 147 337 610 | 2 082 525 402 | 3 229 863 012 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI | 131 143 077 |  | 131 143 077 | 131 143 077 |  | 131 143 077 |
+| + | Consommation | 136 154 660 | 1 044 608 | 137 199 268 | 136 154 660 | 24 711 600 | 160 866 261 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | Prévision LFI | 173 356 592 |  | 173 356 592 | 173 356 592 |  | 173 356 592 |
+| + | Consommation | 164 497 699 |  | 164 497 699 | 164 497 699 |  | 164 497 699 |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI | 173 266 537 |  | 173 266 537 | 173 266 537 |  | 173 266 537 |
+| + | Consommation | 164 497 699 |  | 164 497 699 | 164 497 699 |  | 164 497 699 |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI | 90 055 |  | 90 055 | 90 055 |  | 90 055 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 8 985 570 704 | 2 341 712 993 | 11 327 283 697 | 8 985 570 704 | 1 906 230 767 | 10 891 801 471 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+181 629 783 | \+431 634 789 | \+613 264 572 | \+181 629 783 | \+204 805 182 | \+386 434 965 |
+| Total des crédits ouverts |  | 9 167 200 487 | 2 773 347 782 | 11 940 548 269 | 9 167 200 487 | 2 111 035 949 | 11 278 236 436 |
+| Total des crédits consommés |  | 9 163 163 645 | 2 495 765 165 | 11 658 928 809 | 9 163 163 645 | 2 108 436 504 | 11 271 600 149 |
+| Crédits ouverts - crédits consommés |  | \+4 036 842 | \+277 582 618 | \+281 619 460 | \+4 036 842 | \+2 599 445 | \+6 636 287 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -6051,17 +6049,17 @@ Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 
 #### ACTION 01 – Ordre et sécurité publics
 
-<!-- tableau id=p154-t208 pages=154 -->
+<!-- tableau id=p154-t208 pages=154 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Ordre et sécurité publics
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 4 203 465 886 |  | 4 203 465 886 | 4 203 465 886 |  | 4 203 465 886 |
-| + | 4 134 328 776 | 1 486 818 | 4 135 815 594 | 4 134 328 776 | 1 186 732 | 4 135 515 508 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | 4 186 766 684 |  | 4 186 766 684 | 4 186 766 684 |  | 4 186 766 684 |
-| + | 4 117 613 272 | 1 486 818 | 4 119 100 090 | 4 117 613 272 | 1 186 732 | 4 118 800 004 |
-| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | 16 699 202 |  | 16 699 202 | 16 699 202 |  | 16 699 202 |
-| + | 16 715 504 |  | 16 715 504 | 16 715 504 |  | 16 715 504 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI y.c. FdC et AdP | 4 203 465 886 |  | 4 203 465 886 | 4 203 465 886 |  | 4 203 465 886 |
+| + | Réalisation | 4 134 328 776 | 1 486 818 | 4 135 815 594 | 4 134 328 776 | 1 186 732 | 4 135 515 508 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 4 186 766 684 |  | 4 186 766 684 | 4 186 766 684 |  | 4 186 766 684 |
+| + | Réalisation | 4 117 613 272 | 1 486 818 | 4 119 100 090 | 4 117 613 272 | 1 186 732 | 4 118 800 004 |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 16 699 202 |  | 16 699 202 | 16 699 202 |  | 16 699 202 |
+| + | Réalisation | 16 715 504 |  | 16 715 504 | 16 715 504 |  | 16 715 504 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -6107,17 +6105,17 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 02 – Sécurité routière
 
-<!-- tableau id=p155-t408 pages=155 -->
+<!-- tableau id=p155-t408 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Sécurité routière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sécurité routière | 808 532 329 |  | 808 532 329 | 808 532 329 |  | 808 532 329 |
-| + | 849 347 664 | -92 | 849 347 572 | 849 347 664 | -92 | 849 347 572 |
-| › 02.01 – Sécurité routière - hors administration centrale et cabinet | 807 202 097 |  | 807 202 097 | 807 202 097 |  | 807 202 097 |
-| + | 848 085 115 | -92 | 848 085 023 | 848 085 115 | -92 | 848 085 023 |
-| › 02.02 – Sécurité routière - administration centrale et cabinet | 1 330 232 |  | 1 330 232 | 1 330 232 |  | 1 330 232 |
-| + | 1 262 548 |  | 1 262 548 | 1 262 548 |  | 1 262 548 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 808 532 329 |  | 808 532 329 | 808 532 329 |  | 808 532 329 |
+| + | Réalisation | 849 347 664 | -92 | 849 347 572 | 849 347 664 | -92 | 849 347 572 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 807 202 097 |  | 807 202 097 | 807 202 097 |  | 807 202 097 |
+| + | Réalisation | 848 085 115 | -92 | 848 085 023 | 848 085 115 | -92 | 848 085 023 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 1 330 232 |  | 1 330 232 | 1 330 232 |  | 1 330 232 |
+| + | Réalisation | 1 262 548 |  | 1 262 548 | 1 262 548 |  | 1 262 548 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -6160,17 +6158,17 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 03 – Missions de police judiciaire et concours à la justice
 
-<!-- tableau id=p156-t523 pages=156 -->
+<!-- tableau id=p156-t523 pages=156 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Missions de police judiciaire et concours à la justice
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Missions de police judiciaire et | 2 596 823 602 |  | 2 596 823 602 | 2 596 823 602 |  | 2 596 823 602 |
-| + concours à la justice | 2 731 497 236 | 12 861 | 2 731 510 096 | 2 731 497 236 | 12 861 | 2 731 510 096 |
-| › 03.01 – Missions de police judiciaire et | 2 586 438 067 |  | 2 586 438 067 | 2 586 438 067 |  | 2 586 438 067 |
-| + concours à la justice - hors administration centrale et cabinet | 2 721 096 839 | 12 861 | 2 721 109 700 | 2 721 096 839 | 12 861 | 2 721 109 700 |
-| › 03.02 – Missions de police judiciaire et | 10 385 535 |  | 10 385 535 | 10 385 535 |  | 10 385 535 |
-| + concours à la justice - administration centrale et cabinet | 10 400 397 |  | 10 400 397 | 10 400 397 |  | 10 400 397 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 2 596 823 602 |  | 2 596 823 602 | 2 596 823 602 |  | 2 596 823 602 |
+| + concours à la justice | Réalisation | 2 731 497 236 | 12 861 | 2 731 510 096 | 2 731 497 236 | 12 861 | 2 731 510 096 |
+| › 03.01 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 2 586 438 067 |  | 2 586 438 067 | 2 586 438 067 |  | 2 586 438 067 |
+| + concours à la justice - hors administration centrale et cabinet | Réalisation | 2 721 096 839 | 12 861 | 2 721 109 700 | 2 721 096 839 | 12 861 | 2 721 109 700 |
+| › 03.02 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 10 385 535 |  | 10 385 535 | 10 385 535 |  | 10 385 535 |
+| + concours à la justice - administration centrale et cabinet | Réalisation | 10 400 397 |  | 10 400 397 | 10 400 397 |  | 10 400 397 |
 <!-- /tableau -->
 
 <!-- p. 157 -->
@@ -6216,17 +6214,17 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 04 – Commandement, ressources humaines et logistique
 
-<!-- tableau id=p158-t167 pages=158 -->
+<!-- tableau id=p158-t167 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Commandement, ressources humaines et logistique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Commandement, ressources | 1 372 627 505 | 2 470 662 993 | 3 843 290 498 | 1 372 627 505 | 2 035 180 767 | 3 407 808 272 |
-| + humaines et logistique | 1 283 492 270 | 2 494 265 578 | 3 777 757 848 | 1 283 492 270 | 2 107 237 003 | 3 390 729 273 |
-| › 04.01 – Commandement, ressources | 1 241 484 428 | 2 470 662 993 | 3 712 147 421 | 1 241 484 428 | 2 035 180 767 | 3 276 665 195 |
-| + humaines et logistique | 1 147 337 610 | 2 493 220 970 | 3 640 558 580 | 1 147 337 610 | 2 082 525 402 | 3 229 863 012 |
-| › 04.02 – Commandement, ressources | 131 143 077 |  | 131 143 077 | 131 143 077 |  | 131 143 077 |
-| + humaines et logistique - administration centrale et cabinet | 136 154 660 | 1 044 608 | 137 199 268 | 136 154 660 | 24 711 600 | 160 866 261 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Commandement, ressources | Prévision LFI y.c. FdC et AdP | 1 372 627 505 | 2 470 662 993 | 3 843 290 498 | 1 372 627 505 | 2 035 180 767 | 3 407 808 272 |
+| + humaines et logistique | Réalisation | 1 283 492 270 | 2 494 265 578 | 3 777 757 848 | 1 283 492 270 | 2 107 237 003 | 3 390 729 273 |
+| › 04.01 – Commandement, ressources | Prévision LFI y.c. FdC et AdP | 1 241 484 428 | 2 470 662 993 | 3 712 147 421 | 1 241 484 428 | 2 035 180 767 | 3 276 665 195 |
+| + humaines et logistique | Réalisation | 1 147 337 610 | 2 493 220 970 | 3 640 558 580 | 1 147 337 610 | 2 082 525 402 | 3 229 863 012 |
+| › 04.02 – Commandement, ressources | Prévision LFI y.c. FdC et AdP | 131 143 077 |  | 131 143 077 | 131 143 077 |  | 131 143 077 |
+| + humaines et logistique - administration centrale et cabinet | Réalisation | 136 154 660 | 1 044 608 | 137 199 268 | 136 154 660 | 24 711 600 | 160 866 261 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -6815,44 +6813,44 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p177-t244 pages=177 -->
+<!-- tableau id=p177-t244 pages=177 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au | 6 093 342 |  | 1 800 000 |  | 7 893 342 | 7 893 342 |
-| + | 4 970 059 |  | -197 490 |  | 4 772 569 |  |
-| programme |  |  |  |  |  |  |
-| 02 – Démarches interministérielles et communication | 39 127 825 | 4 124 669 | 6 017 743 |  | 49 270 237 | 49 270 237 |
-| + | 26 114 517 | 2 341 373 | 5 663 909 | 2 000 | 34 121 799 |  |
-| 03 – Éducation routière | 19 467 774 | 2 991 281 | 4 000 000 |  | 26 459 055 | 26 459 055 |
-| + | 17 946 355 | 4 084 927 | 4 065 677 |  | 26 096 959 |  |
-| Total des AE prévues en LFI 64 688 941 7 115 950 11 817 743 0 |  |  |  |  | 83 622 634 | 83 622 634 |
-| Ouvertures / annulations par FdC et AdP |  | \+586 581 (hors titre 2) |  |  | \+586 581 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -14 322 682 (hors titre 2) |  |  | -14 322 682 |  |
-| Total des AE ouvertes |  | 69 886 533 (hors titre 2) |  |  | 69 886 533 |  |
-| Total des AE consommées 49 030 930 6 426 300 9 532 097 2 000 |  |  |  |  | 64 991 327 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au | Prévision LFI 2025 | 6 093 342 |  | 1 800 000 |  | 7 893 342 | 7 893 342 |
+| + | Consommation 2025 | 4 970 059 |  | -197 490 |  | 4 772 569 |  |
+| programme |  |  |  |  |  |  |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2025 | 39 127 825 | 4 124 669 | 6 017 743 |  | 49 270 237 | 49 270 237 |
+| + | Consommation 2025 | 26 114 517 | 2 341 373 | 5 663 909 | 2 000 | 34 121 799 |  |
+| 03 – Éducation routière | Prévision LFI 2025 | 19 467 774 | 2 991 281 | 4 000 000 |  | 26 459 055 | 26 459 055 |
+| + | Consommation 2025 | 17 946 355 | 4 084 927 | 4 065 677 |  | 26 096 959 |  |
+| Total des AE prévues en LFI 64 688 941 7 115 950 11 817 743 0 |  |  |  |  |  | 83 622 634 | 83 622 634 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+586 581 (hors titre 2) |  |  | \+586 581 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -14 322 682 (hors titre 2) |  |  | -14 322 682 |  |
+| Total des AE ouvertes |  |  | 69 886 533 (hors titre 2) |  |  | 69 886 533 |  |
+| Total des AE consommées 49 030 930 6 426 300 9 532 097 2 000 |  |  |  |  |  | 64 991 327 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p177-t489 pages=177 -->
+<!-- tableau id=p177-t489 pages=177 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au | 6 093 342 |  | 1 800 000 |  | 7 893 342 | 7 893 342 |
-| + | 4 135 821 |  | 669 220 |  | 4 805 041 |  |
-| programme |  |  |  |  |  |  |
-| 02 – Démarches interministérielles et communication | 38 930 012 | 3 710 000 | 6 017 743 |  | 48 657 755 | 48 657 755 |
-| + | 26 142 186 | 3 304 592 | 5 455 707 |  | 34 902 485 |  |
-| 03 – Éducation routière | 18 572 774 | 2 991 281 | 4 000 000 |  | 25 564 055 | 25 564 055 |
-| + | 16 442 406 | 1 268 466 | 2 716 354 |  | 20 427 226 |  |
-| Total des CP prévus en LFI 63 596 128 6 701 281 11 817 743 0 |  |  |  |  | 82 115 152 | 82 115 152 |
-| Ouvertures / annulations par FdC et AdP |  | \+586 581 (hors titre 2) |  |  | \+586 581 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -22 566 979 (hors titre 2) |  |  | -22 566 979 |  |
-| Total des CP ouverts |  | 60 134 754 (hors titre 2) |  |  | 60 134 754 |  |
-| Total des CP consommés 46 720 412 4 573 058 8 841 282 0 |  |  |  |  | 60 134 752 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au | Prévision LFI 2025 | 6 093 342 |  | 1 800 000 |  | 7 893 342 | 7 893 342 |
+| + | Consommation 2025 | 4 135 821 |  | 669 220 |  | 4 805 041 |  |
+| programme |  |  |  |  |  |  |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2025 | 38 930 012 | 3 710 000 | 6 017 743 |  | 48 657 755 | 48 657 755 |
+| + | Consommation 2025 | 26 142 186 | 3 304 592 | 5 455 707 |  | 34 902 485 |  |
+| 03 – Éducation routière | Prévision LFI 2025 | 18 572 774 | 2 991 281 | 4 000 000 |  | 25 564 055 | 25 564 055 |
+| + | Consommation 2025 | 16 442 406 | 1 268 466 | 2 716 354 |  | 20 427 226 |  |
+| Total des CP prévus en LFI 63 596 128 6 701 281 11 817 743 0 |  |  |  |  |  | 82 115 152 | 82 115 152 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+586 581 (hors titre 2) |  |  | \+586 581 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -22 566 979 (hors titre 2) |  |  | -22 566 979 |  |
+| Total des CP ouverts |  |  | 60 134 754 (hors titre 2) |  |  | 60 134 754 |  |
+| Total des CP consommés 46 720 412 4 573 058 8 841 282 0 |  |  |  |  |  | 60 134 752 |  |
 <!-- /tableau -->
 
 <!-- p. 178 -->
@@ -6862,36 +6860,36 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p178-t175 pages=178 -->
+<!-- tableau id=p178-t175 pages=178 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au programme | 11 753 773 |  | 1 500 000 | 13 253 773 | 13 253 773 |
-| + | 3 733 971 |  | 3 404 289 |  | 7 138 260 |
-| 02 – Démarches interministérielles et communication | 48 567 237 | 14 016 877 | 4 617 743 | 67 201 857 | 67 321 857 |
-| + | 32 461 379 | 4 236 598 | 5 984 230 |  | 42 682 206 |
-| 03 – Éducation routière | 18 640 292 | 4 991 281 | 6 300 000 | 29 931 573 | 29 931 573 |
-| + | 18 172 102 | 394 227 | 4 650 895 |  | 23 217 224 |
-| Total des AE prévues en LFI 78 961 302 19 008 158 12 417 743 |  |  |  | 110 387 203 | 110 507 203 |
-| Total des AE consommées 54 367 452 4 630 825 14 039 414 |  |  |  |  | 73 037 691 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au programme | Prévision LFI 2024 | 11 753 773 |  | 1 500 000 | 13 253 773 | 13 253 773 |
+| + | Consommation 2024 | 3 733 971 |  | 3 404 289 |  | 7 138 260 |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2024 | 48 567 237 | 14 016 877 | 4 617 743 | 67 201 857 | 67 321 857 |
+| + | Consommation 2024 | 32 461 379 | 4 236 598 | 5 984 230 |  | 42 682 206 |
+| 03 – Éducation routière | Prévision LFI 2024 | 18 640 292 | 4 991 281 | 6 300 000 | 29 931 573 | 29 931 573 |
+| + | Consommation 2024 | 18 172 102 | 394 227 | 4 650 895 |  | 23 217 224 |
+| Total des AE prévues en LFI 78 961 302 19 008 158 12 417 743 |  |  |  |  | 110 387 203 | 110 507 203 |
+| Total des AE consommées 54 367 452 4 630 825 14 039 414 |  |  |  |  |  | 73 037 691 |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p178-t362 pages=178 -->
+<!-- tableau id=p178-t362 pages=178 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au programme | 11 753 773 |  | 1 500 000 | 13 253 773 | 13 253 773 |
-| + | 2 531 568 |  | 2 851 069 |  | 5 382 637 |
-| 02 – Démarches interministérielles et communication | 48 567 237 | 13 404 395 | 4 617 743 | 66 589 375 | 66 709 375 |
-| + | 32 558 321 | 2 721 911 | 5 556 713 |  | 40 836 944 |
-| 03 – Éducation routière | 17 745 292 | 4 991 281 | 6 300 000 | 29 036 573 | 29 036 573 |
-| + | 17 545 737 | 1 662 626 | 4 650 445 |  | 23 858 807 |
-| Total des CP prévus en LFI 78 066 302 18 395 676 12 417 743 |  |  |  | 108 879 721 | 108 999 721 |
-| Total des CP consommés 52 635 626 4 384 536 13 058 227 |  |  |  |  | 70 078 389 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au programme | Prévision LFI 2024 | 11 753 773 |  | 1 500 000 | 13 253 773 | 13 253 773 |
+| + | Consommation 2024 | 2 531 568 |  | 2 851 069 |  | 5 382 637 |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2024 | 48 567 237 | 13 404 395 | 4 617 743 | 66 589 375 | 66 709 375 |
+| + | Consommation 2024 | 32 558 321 | 2 721 911 | 5 556 713 |  | 40 836 944 |
+| 03 – Éducation routière | Prévision LFI 2024 | 17 745 292 | 4 991 281 | 6 300 000 | 29 036 573 | 29 036 573 |
+| + | Consommation 2024 | 17 545 737 | 1 662 626 | 4 650 445 |  | 23 858 807 |
+| Total des CP prévus en LFI 78 066 302 18 395 676 12 417 743 |  |  |  |  | 108 879 721 | 108 999 721 |
+| Total des CP consommés 52 635 626 4 384 536 13 058 227 |  |  |  |  |  | 70 078 389 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -7040,23 +7038,23 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p182-t254 pages=182 -->
+<!-- tableau id=p182-t254 pages=182 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au |  | 7 893 342 | 7 893 342 |  | 7 893 342 | 7 893 342 |
-| + |  | 4 772 569 | 4 772 569 |  | 4 805 041 | 4 805 041 |
-| programme |  |  |  |  |  |  |
-| 02 – Démarches interministérielles et communication |  | 49 270 237 | 49 270 237 |  | 48 657 755 | 48 657 755 |
-| + |  | 34 121 799 | 34 121 799 |  | 34 902 485 | 34 902 485 |
-| 03 – Éducation routière |  | 26 459 055 | 26 459 055 |  | 25 564 055 | 25 564 055 |
-| + |  | 26 096 959 | 26 096 959 |  | 20 427 226 | 20 427 226 |
-| Total des crédits prévus en LFI * | 0 | 83 622 634 | 83 622 634 | 0 | 82 115 152 | 82 115 152 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -13 736 101 | -13 736 101 |  | -21 980 398 | -21 980 398 |
-| Total des crédits ouverts | 0 | 69 886 533 | 69 886 533 | 0 | 60 134 754 | 60 134 754 |
-| Total des crédits consommés | 0 | 64 991 327 | 64 991 327 | 0 | 60 134 752 | 60 134 752 |
-| Crédits ouverts - crédits consommés |  | \+4 895 206 | \+4 895 206 |  | \+2 | \+2 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au | Prévision LFI |  | 7 893 342 | 7 893 342 |  | 7 893 342 | 7 893 342 |
+| + | Consommation |  | 4 772 569 | 4 772 569 |  | 4 805 041 | 4 805 041 |
+| programme |  |  |  |  |  |  |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI |  | 49 270 237 | 49 270 237 |  | 48 657 755 | 48 657 755 |
+| + | Consommation |  | 34 121 799 | 34 121 799 |  | 34 902 485 | 34 902 485 |
+| 03 – Éducation routière | Prévision LFI |  | 26 459 055 | 26 459 055 |  | 25 564 055 | 25 564 055 |
+| + | Consommation |  | 26 096 959 | 26 096 959 |  | 20 427 226 | 20 427 226 |
+| Total des crédits prévus en LFI * |  | 0 | 83 622 634 | 83 622 634 | 0 | 82 115 152 | 82 115 152 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -13 736 101 | -13 736 101 |  | -21 980 398 | -21 980 398 |
+| Total des crédits ouverts |  | 0 | 69 886 533 | 69 886 533 | 0 | 60 134 754 | 60 134 754 |
+| Total des crédits consommés |  | 0 | 64 991 327 | 64 991 327 | 0 | 60 134 752 | 60 134 752 |
+| Crédits ouverts - crédits consommés |  |  | \+4 895 206 | \+4 895 206 |  | \+2 | \+2 |
 
 * hors FdC et AdP pour les montants de la LFI Le programme 207 a fait l’objet de deux vagues d’annulation de crédits au cours de l’exercice 2025 qui se répartissent comme suit :
 <!-- /tableau -->
@@ -8064,46 +8062,46 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p211-t244 pages=211 -->
+<!-- tableau id=p211-t244 pages=211 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de | 13 777 854 | 27 662 437 | 16 100 000 | 14 640 000 |  | 72 180 291 | 72 180 291 |
-| + crises | 11 677 548 | 29 452 163 | 125 917 | 27 703 983 |  | 68 959 611 |  |
-| 12 – Préparation et interventions | 216 657 645 | 337 726 840 | 27 428 538 |  |  | 581 813 023 | 584 313 023 |
-| + spécialisées des moyens nationaux | 208 643 844 | 256 320 742 | 51 276 224 | 531 036 |  | 516 771 846 |  |
-| 13 – Soutien aux acteurs de la | 3 090 703 | 23 568 158 |  | 143 651 184 | 2 668 545 | 172 978 590 | 172 978 590 |
-| + sécurité civile | 1 722 095 | 23 565 042 | 2 668 545 | 148 829 089 |  | 176 784 771 |  |
-| 14 – Fonctionnement, soutien et | 7 139 444 | 19 313 840 | 6 471 256 | 200 000 |  | 33 124 540 | 47 424 540 |
-| + logistique | 8 702 052 | 35 657 552 | 4 103 913 | 261 149 |  | 48 724 664 |  |
-| Total des AE prévues en LFI 240 665 646 408 271 275 49 999 794 158 491 184 2 668 545 |  |  |  |  |  | 860 096 444 | 876 896 444 |
-| Ouvertures / annulations +1 789 121 +91 044 582 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+92 833 703 |  |
-| Ouvertures / annulations -284 810 +139 023 704 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+138 738 894 |  |
-| Total des AE ouvertes 242 169 957 849 499 084 (hors titre 2) |  |  |  |  |  | 1 091 669 041 |  |
-| Total des AE consommées 230 745 539 344 995 499 58 174 599 177 325 256 0 |  |  |  |  |  | 811 240 893 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de | Prévision LFI 2025 | 13 777 854 | 27 662 437 | 16 100 000 | 14 640 000 |  | 72 180 291 | 72 180 291 |
+| + crises | Consommation 2025 | 11 677 548 | 29 452 163 | 125 917 | 27 703 983 |  | 68 959 611 |  |
+| 12 – Préparation et interventions | Prévision LFI 2025 | 216 657 645 | 337 726 840 | 27 428 538 |  |  | 581 813 023 | 584 313 023 |
+| + spécialisées des moyens nationaux | Consommation 2025 | 208 643 844 | 256 320 742 | 51 276 224 | 531 036 |  | 516 771 846 |  |
+| 13 – Soutien aux acteurs de la | Prévision LFI 2025 | 3 090 703 | 23 568 158 |  | 143 651 184 | 2 668 545 | 172 978 590 | 172 978 590 |
+| + sécurité civile | Consommation 2025 | 1 722 095 | 23 565 042 | 2 668 545 | 148 829 089 |  | 176 784 771 |  |
+| 14 – Fonctionnement, soutien et | Prévision LFI 2025 | 7 139 444 | 19 313 840 | 6 471 256 | 200 000 |  | 33 124 540 | 47 424 540 |
+| + logistique | Consommation 2025 | 8 702 052 | 35 657 552 | 4 103 913 | 261 149 |  | 48 724 664 |  |
+| Total des AE prévues en LFI 240 665 646 408 271 275 49 999 794 158 491 184 2 668 545 |  |  |  |  |  |  | 860 096 444 | 876 896 444 |
+| Ouvertures / annulations +1 789 121 +91 044 582 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+92 833 703 |  |
+| Ouvertures / annulations -284 810 +139 023 704 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+138 738 894 |  |
+| Total des AE ouvertes 242 169 957 849 499 084 (hors titre 2) |  |  |  |  |  |  | 1 091 669 041 |  |
+| Total des AE consommées 230 745 539 344 995 499 58 174 599 177 325 256 0 |  |  |  |  |  |  | 811 240 893 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p211-t519 pages=211 -->
+<!-- tableau id=p211-t519 pages=211 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de | 13 777 854 | 27 662 437 | 5 900 000 | 14 640 000 |  | 61 980 291 | 61 980 291 |
-| + crises | 11 677 548 | 31 910 132 | 156 445 | 28 784 986 |  | 72 529 110 |  |
-| 12 – Préparation et interventions | 216 657 645 | 168 604 595 | 126 145 232 |  |  | 511 407 472 | 513 907 472 |
-| + spécialisées des moyens nationaux | 208 643 844 | 286 933 457 | 142 424 162 | 541 453 |  | 638 542 916 |  |
-| 13 – Soutien aux acteurs de la | 3 090 703 | 23 568 159 |  | 192 680 271 | 2 668 545 | 222 007 678 | 222 007 678 |
-| + sécurité civile | 1 722 095 | 24 339 621 | 2 668 545 | 182 886 647 |  | 211 616 908 |  |
-| 14 – Fonctionnement, soutien et | 7 139 444 | 21 109 939 | 6 651 256 | 200 000 |  | 35 100 639 | 49 400 639 |
-| + logistique | 8 702 052 | 30 664 579 | 5 270 866 | 199 069 |  | 44 836 566 |  |
-| Total des CP prévus en LFI 240 665 646 240 945 130 138 696 488 207 520 271 2 668 545 |  |  |  |  |  | 830 496 080 | 847 296 080 |
-| Ouvertures / annulations +1 789 121 +90 563 627 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+92 352 748 |  |
-| Ouvertures / annulations -284 810 +123 237 345 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+122 952 535 |  |
-| Total des CP ouverts 242 169 957 803 631 406 (hors titre 2) |  |  |  |  |  | 1 045 801 363 |  |
-| Total des CP consommés 230 745 539 373 847 789 150 520 018 212 412 154 0 |  |  |  |  |  | 967 525 500 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de | Prévision LFI 2025 | 13 777 854 | 27 662 437 | 5 900 000 | 14 640 000 |  | 61 980 291 | 61 980 291 |
+| + crises | Consommation 2025 | 11 677 548 | 31 910 132 | 156 445 | 28 784 986 |  | 72 529 110 |  |
+| 12 – Préparation et interventions | Prévision LFI 2025 | 216 657 645 | 168 604 595 | 126 145 232 |  |  | 511 407 472 | 513 907 472 |
+| + spécialisées des moyens nationaux | Consommation 2025 | 208 643 844 | 286 933 457 | 142 424 162 | 541 453 |  | 638 542 916 |  |
+| 13 – Soutien aux acteurs de la | Prévision LFI 2025 | 3 090 703 | 23 568 159 |  | 192 680 271 | 2 668 545 | 222 007 678 | 222 007 678 |
+| + sécurité civile | Consommation 2025 | 1 722 095 | 24 339 621 | 2 668 545 | 182 886 647 |  | 211 616 908 |  |
+| 14 – Fonctionnement, soutien et | Prévision LFI 2025 | 7 139 444 | 21 109 939 | 6 651 256 | 200 000 |  | 35 100 639 | 49 400 639 |
+| + logistique | Consommation 2025 | 8 702 052 | 30 664 579 | 5 270 866 | 199 069 |  | 44 836 566 |  |
+| Total des CP prévus en LFI 240 665 646 240 945 130 138 696 488 207 520 271 2 668 545 |  |  |  |  |  |  | 830 496 080 | 847 296 080 |
+| Ouvertures / annulations +1 789 121 +90 563 627 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+92 352 748 |  |
+| Ouvertures / annulations -284 810 +123 237 345 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+122 952 535 |  |
+| Total des CP ouverts 242 169 957 803 631 406 (hors titre 2) |  |  |  |  |  |  | 1 045 801 363 |  |
+| Total des CP consommés 230 745 539 373 847 789 150 520 018 212 412 154 0 |  |  |  |  |  |  | 967 525 500 |  |
 <!-- /tableau -->
 
 <!-- p. 212 -->
@@ -8113,40 +8111,40 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p212-t175 pages=212 -->
+<!-- tableau id=p212-t175 pages=212 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de | 13 227 554 | 26 526 435 | 2 233 487 | 15 340 000 |  | 57 327 476 | 57 327 476 |
-| + crises | 11 678 175 | 25 901 546 | 520 076 | 38 427 158 |  |  | 76 526 955 |
-| 12 – Préparation et interventions | 207 993 900 | 199 089 659 | 213 629 594 |  |  | 620 713 153 | 621 113 153 |
-| + spécialisées des moyens nationaux | 195 010 303 | 290 966 245 | 183 535 802 | 337 897 |  |  | 669 850 247 |
-| 13 – Soutien aux acteurs de la | 2 968 183 | 30 668 004 |  | 154 388 227 | 2 325 763 | 190 350 177 | 190 350 177 |
-| + sécurité civile | 1 841 308 | 32 327 581 | 3 525 763 | 151 436 315 |  |  | 189 130 968 |
-| 14 – Fonctionnement, soutien et | 6 871 073 | 18 892 249 | 7 319 000 | 200 000 |  | 33 282 322 | 47 611 212 |
-| + logistique | 7 532 506 | 32 562 613 | 4 784 012 | 64 557 |  |  | 44 943 688 |
-| Total des AE prévues en LFI 231 060 710 275 176 347 223 182 081 169 928 227 2 325 763 |  |  |  |  |  | 901 673 128 | 916 402 018 |
-| Total des AE consommées 216 062 292 381 757 986 192 365 652 190 265 928 0 |  |  |  |  |  |  | 980 451 858 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de | Prévision LFI 2024 | 13 227 554 | 26 526 435 | 2 233 487 | 15 340 000 |  | 57 327 476 | 57 327 476 |
+| + crises | Consommation 2024 | 11 678 175 | 25 901 546 | 520 076 | 38 427 158 |  |  | 76 526 955 |
+| 12 – Préparation et interventions | Prévision LFI 2024 | 207 993 900 | 199 089 659 | 213 629 594 |  |  | 620 713 153 | 621 113 153 |
+| + spécialisées des moyens nationaux | Consommation 2024 | 195 010 303 | 290 966 245 | 183 535 802 | 337 897 |  |  | 669 850 247 |
+| 13 – Soutien aux acteurs de la | Prévision LFI 2024 | 2 968 183 | 30 668 004 |  | 154 388 227 | 2 325 763 | 190 350 177 | 190 350 177 |
+| + sécurité civile | Consommation 2024 | 1 841 308 | 32 327 581 | 3 525 763 | 151 436 315 |  |  | 189 130 968 |
+| 14 – Fonctionnement, soutien et | Prévision LFI 2024 | 6 871 073 | 18 892 249 | 7 319 000 | 200 000 |  | 33 282 322 | 47 611 212 |
+| + logistique | Consommation 2024 | 7 532 506 | 32 562 613 | 4 784 012 | 64 557 |  |  | 44 943 688 |
+| Total des AE prévues en LFI 231 060 710 275 176 347 223 182 081 169 928 227 2 325 763 |  |  |  |  |  |  | 901 673 128 | 916 402 018 |
+| Total des AE consommées 216 062 292 381 757 986 192 365 652 190 265 928 0 |  |  |  |  |  |  |  | 980 451 858 |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p212-t392 pages=212 -->
+<!-- tableau id=p212-t392 pages=212 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de | 13 227 554 | 27 726 435 | 27 359 702 | 15 340 000 |  | 83 653 691 | 83 653 691 |
-| + crises | 11 678 175 | 32 565 817 | 3 526 366 | 34 933 672 |  |  | 82 704 031 |
-| 12 – Préparation et interventions | 207 993 900 | 167 882 756 | 165 372 625 |  |  | 541 249 281 | 541 649 281 |
-| + spécialisées des moyens nationaux | 195 010 303 | 232 480 913 | 180 936 354 | 420 516 |  |  | 608 848 085 |
-| 13 – Soutien aux acteurs de la | 2 968 183 | 30 668 004 |  | 187 172 120 | 2 325 763 | 223 134 070 | 223 134 070 |
-| + sécurité civile | 1 841 308 | 31 441 177 | 3 525 763 | 188 630 476 |  |  | 225 438 724 |
-| 14 – Fonctionnement, soutien et | 6 871 073 | 19 751 347 | 5 636 000 | 200 000 |  | 32 458 420 | 46 787 310 |
-| + logistique | 7 532 506 | 34 045 901 | 3 998 480 | 48 557 |  |  | 45 625 444 |
-| Total des CP prévus en LFI 231 060 710 246 028 542 198 368 327 202 712 120 2 325 763 |  |  |  |  |  | 880 495 462 | 895 224 352 |
-| Total des CP consommés 216 062 292 330 533 808 191 986 963 224 033 221 0 |  |  |  |  |  |  | 962 616 284 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de | Prévision LFI 2024 | 13 227 554 | 27 726 435 | 27 359 702 | 15 340 000 |  | 83 653 691 | 83 653 691 |
+| + crises | Consommation 2024 | 11 678 175 | 32 565 817 | 3 526 366 | 34 933 672 |  |  | 82 704 031 |
+| 12 – Préparation et interventions | Prévision LFI 2024 | 207 993 900 | 167 882 756 | 165 372 625 |  |  | 541 249 281 | 541 649 281 |
+| + spécialisées des moyens nationaux | Consommation 2024 | 195 010 303 | 232 480 913 | 180 936 354 | 420 516 |  |  | 608 848 085 |
+| 13 – Soutien aux acteurs de la | Prévision LFI 2024 | 2 968 183 | 30 668 004 |  | 187 172 120 | 2 325 763 | 223 134 070 | 223 134 070 |
+| + sécurité civile | Consommation 2024 | 1 841 308 | 31 441 177 | 3 525 763 | 188 630 476 |  |  | 225 438 724 |
+| 14 – Fonctionnement, soutien et | Prévision LFI 2024 | 6 871 073 | 19 751 347 | 5 636 000 | 200 000 |  | 32 458 420 | 46 787 310 |
+| + logistique | Consommation 2024 | 7 532 506 | 34 045 901 | 3 998 480 | 48 557 |  |  | 45 625 444 |
+| Total des CP prévus en LFI 231 060 710 246 028 542 198 368 327 202 712 120 2 325 763 |  |  |  |  |  |  | 880 495 462 | 895 224 352 |
+| Total des CP consommés 216 062 292 330 533 808 191 986 963 224 033 221 0 |  |  |  |  |  |  |  | 962 616 284 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -8395,24 +8393,24 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p219-t254 pages=219 -->
+<!-- tableau id=p219-t254 pages=219 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 13 777 854 | 58 402 437 | 72 180 291 | 13 777 854 | 48 202 437 | 61 980 291 |
-| + | 11 677 548 | 57 282 063 | 68 959 611 | 11 677 548 | 60 851 562 | 72 529 110 |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 216 657 645 | 365 155 378 | 584 313 023 | 216 657 645 | 294 749 827 | 513 907 472 |
-| + | 208 643 844 | 308 128 002 | 516 771 846 | 208 643 844 | 429 899 072 | 638 542 916 |
-| 13 – Soutien aux acteurs de la sécurité civile | 3 090 703 | 169 887 887 | 172 978 590 | 3 090 703 | 218 916 975 | 222 007 678 |
-| + | 1 722 095 | 175 062 676 | 176 784 771 | 1 722 095 | 209 894 813 | 211 616 908 |
-| 14 – Fonctionnement, soutien et logistique | 7 139 444 | 25 985 096 | 47 424 540 | 7 139 444 | 27 961 195 | 49 400 639 |
-| + | 8 702 052 | 40 022 613 | 48 724 664 | 8 702 052 | 36 134 514 | 44 836 566 |
-| Total des crédits prévus en LFI * | 240 665 646 | 619 430 798 | 860 096 444 | 240 665 646 | 589 830 434 | 830 496 080 |
-| Ouvertures / annulations y.c. FdC et AdP | \+1 504 311 | \+230 068 286 | \+231 572 597 | \+1 504 311 | \+213 800 972 | \+215 305 283 |
-| Total des crédits ouverts | 242 169 957 | 849 499 084 | 1 091 669 041 | 242 169 957 | 803 631 406 | 1 045 801 363 |
-| Total des crédits consommés | 230 745 539 | 580 495 354 | 811 240 893 | 230 745 539 | 736 779 961 | 967 525 500 |
-| Crédits ouverts - crédits consommés | \+11 424 419 | \+269 003 730 | \+280 428 148 | \+11 424 419 | \+66 851 445 | \+78 275 863 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI | 13 777 854 | 58 402 437 | 72 180 291 | 13 777 854 | 48 202 437 | 61 980 291 |
+| + | Consommation | 11 677 548 | 57 282 063 | 68 959 611 | 11 677 548 | 60 851 562 | 72 529 110 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI | 216 657 645 | 365 155 378 | 584 313 023 | 216 657 645 | 294 749 827 | 513 907 472 |
+| + | Consommation | 208 643 844 | 308 128 002 | 516 771 846 | 208 643 844 | 429 899 072 | 638 542 916 |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI | 3 090 703 | 169 887 887 | 172 978 590 | 3 090 703 | 218 916 975 | 222 007 678 |
+| + | Consommation | 1 722 095 | 175 062 676 | 176 784 771 | 1 722 095 | 209 894 813 | 211 616 908 |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI | 7 139 444 | 25 985 096 | 47 424 540 | 7 139 444 | 27 961 195 | 49 400 639 |
+| + | Consommation | 8 702 052 | 40 022 613 | 48 724 664 | 8 702 052 | 36 134 514 | 44 836 566 |
+| Total des crédits prévus en LFI * |  | 240 665 646 | 619 430 798 | 860 096 444 | 240 665 646 | 589 830 434 | 830 496 080 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+1 504 311 | \+230 068 286 | \+231 572 597 | \+1 504 311 | \+213 800 972 | \+215 305 283 |
+| Total des crédits ouverts |  | 242 169 957 | 849 499 084 | 1 091 669 041 | 242 169 957 | 803 631 406 | 1 045 801 363 |
+| Total des crédits consommés |  | 230 745 539 | 580 495 354 | 811 240 893 | 230 745 539 | 736 779 961 | 967 525 500 |
+| Crédits ouverts - crédits consommés |  | \+11 424 419 | \+269 003 730 | \+280 428 148 | \+11 424 419 | \+66 851 445 | \+78 275 863 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -248,37 +248,37 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t250 pages=11 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 356 – Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise | 0 | 0 | 0 | 0 |
-| + | 17 806 210 861 | 2 606 573 071 | 17 806 210 861 | 2 601 087 109 |
-| sanitaire |  |  |  |  |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | 0 | 0 | 0 | 0 |
-| + | 17 806 210 861 | 1 057 862 096 | 17 806 210 861 | 1 057 862 096 |
-| 02 – Indemnisation des congés payés | 0 | 0 | 0 | 0 |
-| + | 0 | 240 697 478 | 0 | 240 697 478 |
-| 03 – Prime exceptionnelle permittents | 0 | 0 | 0 | 0 |
-| + | 0 | 1 308 013 497 | 0 | 1 302 527 535 |
-| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
-| + | 11 809 872 342 | 26 785 287 361 | 11 809 292 717 | 26 771 843 522 |
-| 01 – Soutenir les entreprises éligibles au fonds de solidarité | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
-| + | 11 809 872 342 | 26 785 287 361 | 11 809 292 717 | 26 771 843 522 |
-| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
-| 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
-| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | 0 | 0 | 0 | 0 |
-| + | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
-| sanitaire |  |  |  |  |
-| 01 – Soutenir les entreprises dans leur reprise d'activité | 0 | 0 | 0 | 0 |
-| + | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
-| 366 – Matériels sanitaires pour faire face à la crise de la Covid-19 | 0 | 430 000 000 | 0 | 430 000 000 |
-| + | 0 | 262 391 943 | 0 | 307 613 747 |
-| 01 – Masques | 0 | 400 000 000 | 0 | 400 000 000 |
-| + | 0 | 262 391 943 | 0 | 307 613 747 |
-| 02 – Autres matériels | 0 | 30 000 000 | 0 | 30 000 000 |
-| + | 0 | 0 | 0 | 0 |
+<!-- tableau id=p011-t250 pages=11 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 356 – Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 17 806 210 861 | 2 606 573 071 | 17 806 210 861 | 2 601 087 109 |
+| + sanitaire |  |  |  |  |  |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 17 806 210 861 | 1 057 862 096 | 17 806 210 861 | 1 057 862 096 |
+| 02 – Indemnisation des congés payés | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 240 697 478 | 0 | 240 697 478 |
+| 03 – Prime exceptionnelle permittents | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 1 308 013 497 | 0 | 1 302 527 535 |
+| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
+| + | Consommation | 11 809 872 342 | 26 785 287 361 | 11 809 292 717 | 26 771 843 522 |
+| 01 – Soutenir les entreprises éligibles au fonds de solidarité | Prévision LFI y.c. FdC et AdP | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
+| + | Consommation | 11 809 872 342 | 26 785 287 361 | 11 809 292 717 | 26 771 843 522 |
+| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
+| 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
+| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
+| + sanitaire |  |  |  |  |  |
+| 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
+| 366 – Matériels sanitaires pour faire face à la crise de la Covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 430 000 000 | 0 | 430 000 000 |
+| + | Consommation | 0 | 262 391 943 | 0 | 307 613 747 |
+| 01 – Masques | Prévision LFI y.c. FdC et AdP | 0 | 400 000 000 | 0 | 400 000 000 |
+| + | Consommation | 0 | 262 391 943 | 0 | 307 613 747 |
+| 02 – Autres matériels | Prévision LFI y.c. FdC et AdP | 0 | 30 000 000 | 0 | 30 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -286,39 +286,39 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 356 – Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise | 0 | 0 | 0 | 0 |
-| + | 17 806 210 861 | 2 606 573 071 | 17 806 210 861 | 2 601 087 109 |
-| sanitaire |  |  |  |  |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 17 806 210 861 | 2 606 573 071 | 17 806 210 861 | 2 601 087 109 |
-| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
-| + | 11 809 872 342 | 26 785 287 361 | 11 809 292 717 | 26 771 843 522 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 0 | -48 | 0 | -50 |
-| › Titre 6. Dépenses d’intervention | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
-| + | 11 809 872 342 | 26 785 287 409 | 11 809 292 717 | 26 771 843 572 |
-| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
-| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | 0 | 0 | 0 | 0 |
-| + | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
-| sanitaire |  |  |  |  |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
-| 366 – Matériels sanitaires pour faire face à la crise de la Covid-19 | 0 | 430 000 000 | 0 | 430 000 000 |
-| + | 0 | 262 391 943 | 0 | 307 613 747 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 430 000 000 | 0 | 430 000 000 |
-| + | 0 | 262 391 943 | 0 | 307 613 747 |
-| Total | 0 | 6 030 000 000 | 0 | 6 030 000 000 |
-| + | 41 820 083 203 | 34 326 074 353 | 41 819 503 578 | 34 352 366 356 |
-| Titre 3. Dépenses de fonctionnement | 0 | 430 000 000 | 0 | 430 000 000 |
-| + | 8 304 000 000 | 934 213 874 | 8 304 000 000 | 979 435 675 |
-| Titre 6. Dépenses d’intervention | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
-| + | 33 516 083 203 | 33 391 860 479 | 33 515 503 578 | 33 372 930 681 |
+<!-- tableau id=p012-t250 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 356 – Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 17 806 210 861 | 2 606 573 071 | 17 806 210 861 | 2 601 087 109 |
+| sanitaire |  |  |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 17 806 210 861 | 2 606 573 071 | 17 806 210 861 | 2 601 087 109 |
+| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
+| + | Consommation | 11 809 872 342 | 26 785 287 361 | 11 809 292 717 | 26 771 843 522 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | -48 | 0 | -50 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
+| + | Consommation | 11 809 872 342 | 26 785 287 409 | 11 809 292 717 | 26 771 843 572 |
+| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 8 304 000 000 | 671 821 978 | 8 304 000 000 | 671 821 978 |
+| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
+| sanitaire |  |  |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 900 000 000 | 4 000 000 000 | 3 900 000 000 | 4 000 000 000 |
+| 366 – Matériels sanitaires pour faire face à la crise de la Covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 430 000 000 | 0 | 430 000 000 |
+| + | Consommation | 0 | 262 391 943 | 0 | 307 613 747 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 430 000 000 | 0 | 430 000 000 |
+| + | Consommation | 0 | 262 391 943 | 0 | 307 613 747 |
+| Total | Prévision LFI y.c. FdC et AdP | 0 | 6 030 000 000 | 0 | 6 030 000 000 |
+| + | Consommation | 41 820 083 203 | 34 326 074 353 | 41 819 503 578 | 34 352 366 356 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 430 000 000 | 0 | 430 000 000 |
+| + | Consommation | 8 304 000 000 | 934 213 874 | 8 304 000 000 | 979 435 675 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 5 600 000 000 | 0 | 5 600 000 000 |
+| + | Consommation | 33 516 083 203 | 33 391 860 479 | 33 515 503 578 | 33 372 930 681 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -486,42 +486,42 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p018-t263 pages=18 -->
+<!-- tableau id=p018-t263 pages=18 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements |  | 0 | 0 |
-| + | 1 057 862 096 | 1 057 862 096 |  |
-| 02 – Indemnisation des congés payés |  | 0 | 0 |
-| + | 240 697 478 | 240 697 478 |  |
-| 03 – Prime exceptionnelle permittents |  | 0 | 0 |
-| + | 1 308 013 497 | 1 308 013 497 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+3 808 343 193 | \+3 808 343 193 |  |
-| Total des AE ouvertes | 3 808 343 193 | 3 808 343 193 |  |
-| Total des AE consommées | 2 606 573 071 | 2 606 573 071 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 1 057 862 096 | 1 057 862 096 |  |
+| 02 – Indemnisation des congés payés | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 240 697 478 | 240 697 478 |  |
+| 03 – Prime exceptionnelle permittents | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 1 308 013 497 | 1 308 013 497 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+3 808 343 193 | \+3 808 343 193 |  |
+| Total des AE ouvertes |  | 3 808 343 193 | 3 808 343 193 |  |
+| Total des AE consommées |  | 2 606 573 071 | 2 606 573 071 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t494 pages=18 -->
+<!-- tableau id=p018-t494 pages=18 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements |  | 0 | 0 |
-| + | 1 057 862 096 | 1 057 862 096 |  |
-| 02 – Indemnisation des congés payés |  | 0 | 0 |
-| + | 240 697 478 | 240 697 478 |  |
-| 03 – Prime exceptionnelle permittents |  | 0 | 0 |
-| + | 1 302 527 535 | 1 302 527 535 |  |
-| Total des CP prévus en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+3 808 343 193 | \+3 808 343 193 |  |
-| Total des CP ouverts | 3 808 343 193 | 3 808 343 193 |  |
-| Total des CP consommés | 2 601 087 109 | 2 601 087 109 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 1 057 862 096 | 1 057 862 096 |  |
+| 02 – Indemnisation des congés payés | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 240 697 478 | 240 697 478 |  |
+| 03 – Prime exceptionnelle permittents | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 1 302 527 535 | 1 302 527 535 |  |
+| Total des CP prévus en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+3 808 343 193 | \+3 808 343 193 |  |
+| Total des CP ouverts |  | 3 808 343 193 | 3 808 343 193 |  |
+| Total des CP consommés |  | 2 601 087 109 | 2 601 087 109 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -531,34 +531,34 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t189 pages=19 -->
+<!-- tableau id=p019-t189 pages=19 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements 17 806 210 861 |  | 0 | 0 17 806 210 861 |
-| 02 – Indemnisation des congés payés |  | 0 | 0 |
-| + |  |  | 0 |
-| 03 – Prime exceptionnelle permittents |  | 0 | 0 |
-| + |  |  | 0 |
-| Total des AE prévues en LFI 0 |  | 0 | 0 |
-| Total des AE consommées 17 806 210 861 |  |  | 17 806 210 861 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements 17 806 210 861 |  |  | 0 | 0 17 806 210 861 |
+| 02 – Indemnisation des congés payés | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 0 |
+| 03 – Prime exceptionnelle permittents | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des AE prévues en LFI 0 |  |  | 0 | 0 |
+| Total des AE consommées 17 806 210 861 |  |  |  | 17 806 210 861 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t380 pages=19 -->
+<!-- tableau id=p019-t380 pages=19 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements 17 806 210 861 |  | 0 | 0 17 806 210 861 |
-| 02 – Indemnisation des congés payés |  | 0 | 0 |
-| + |  |  | 0 |
-| 03 – Prime exceptionnelle permittents |  | 0 | 0 |
-| + |  |  | 0 |
-| Total des CP prévus en LFI 0 |  | 0 | 0 |
-| Total des CP consommés 17 806 210 861 |  |  | 17 806 210 861 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements 17 806 210 861 |  |  | 0 | 0 17 806 210 861 |
+| 02 – Indemnisation des congés payés | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 0 |
+| 03 – Prime exceptionnelle permittents | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des CP prévus en LFI 0 |  |  | 0 | 0 |
+| Total des CP consommés 17 806 210 861 |  |  |  | 17 806 210 861 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -640,22 +640,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p022-t258 pages=22 -->
+<!-- tableau id=p022-t258 pages=22 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements |  |  | 0 |  |  | 0 |
-| + |  | 1 057 862 096 | 1 057 862 096 |  | 1 057 862 096 | 1 057 862 096 |
-| 02 – Indemnisation des congés payés |  |  | 0 |  |  | 0 |
-| + |  | 240 697 478 | 240 697 478 |  | 240 697 478 | 240 697 478 |
-| 03 – Prime exceptionnelle permittents |  |  | 0 |  |  | 0 |
-| + |  | 1 308 013 497 | 1 308 013 497 |  | 1 302 527 535 | 1 302 527 535 |
-| Total des crédits prévus en LFI * | 0 | 0 | 0 | 0 | 0 | 0 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+3 808 343 193 | \+3 808 343 193 |  | \+3 808 343 193 | \+3 808 343 193 |
-| Total des crédits ouverts | 0 | 3 808 343 193 | 3 808 343 193 | 0 | 3 808 343 193 | 3 808 343 193 |
-| Total des crédits consommés | 0 | 2 606 573 071 | 2 606 573 071 | 0 | 2 601 087 109 | 2 601 087 109 |
-| Crédits ouverts - crédits consommés |  | \+1 201 770 122 | \+1 201 770 122 |  | \+1 207 256 084 | \+1 207 256 084 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 1 057 862 096 | 1 057 862 096 |  | 1 057 862 096 | 1 057 862 096 |
+| 02 – Indemnisation des congés payés | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 240 697 478 | 240 697 478 |  | 240 697 478 | 240 697 478 |
+| 03 – Prime exceptionnelle permittents | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 1 308 013 497 | 1 308 013 497 |  | 1 302 527 535 | 1 302 527 535 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+3 808 343 193 | \+3 808 343 193 |  | \+3 808 343 193 | \+3 808 343 193 |
+| Total des crédits ouverts |  | 0 | 3 808 343 193 | 3 808 343 193 | 0 | 3 808 343 193 | 3 808 343 193 |
+| Total des crédits consommés |  | 0 | 2 606 573 071 | 2 606 573 071 | 0 | 2 601 087 109 | 2 601 087 109 |
+| Crédits ouverts - crédits consommés |  |  | \+1 201 770 122 | \+1 201 770 122 |  | \+1 207 256 084 | \+1 207 256 084 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2821,38 +2821,38 @@ En 2021, 223,5 millions de masques au total ont été commandés, dont 74 mill
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p087-t263 pages=87 -->
+<!-- tableau id=p087-t263 pages=87 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Masques | 400 000 000 | 400 000 000 | 400 000 000 |
-| + | 262 391 943 | 262 391 943 |  |
-| 02 – Autres matériels | 30 000 000 | 30 000 000 | 30 000 000 |
-| + |  | 0 |  |
-| Total des AE prévues en LFI | 430 000 000 | 430 000 000 | 430 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+14 673 264 | \+14 673 264 |  |
-| Total des AE ouvertes | 444 673 264 | 444 673 264 |  |
-| Total des AE consommées | 262 391 943 | 262 391 943 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Masques | Prévision LFI 2021 | 400 000 000 | 400 000 000 | 400 000 000 |
+| + | Consommation 2021 | 262 391 943 | 262 391 943 |  |
+| 02 – Autres matériels | Prévision LFI 2021 | 30 000 000 | 30 000 000 | 30 000 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des AE prévues en LFI |  | 430 000 000 | 430 000 000 | 430 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+14 673 264 | \+14 673 264 |  |
+| Total des AE ouvertes |  | 444 673 264 | 444 673 264 |  |
+| Total des AE consommées |  | 262 391 943 | 262 391 943 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p087-t472 pages=87 -->
+<!-- tableau id=p087-t472 pages=87 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Masques | 400 000 000 | 400 000 000 | 400 000 000 |
-| + | 307 613 747 | 307 613 747 |  |
-| 02 – Autres matériels | 30 000 000 | 30 000 000 | 30 000 000 |
-| + |  | 0 |  |
-| Total des CP prévus en LFI | 430 000 000 | 430 000 000 | 430 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+81 452 616 | \+81 452 616 |  |
-| Total des CP ouverts | 511 452 616 | 511 452 616 |  |
-| Total des CP consommés | 307 613 747 | 307 613 747 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Masques | Prévision LFI 2021 | 400 000 000 | 400 000 000 | 400 000 000 |
+| + | Consommation 2021 | 307 613 747 | 307 613 747 |  |
+| 02 – Autres matériels | Prévision LFI 2021 | 30 000 000 | 30 000 000 | 30 000 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des CP prévus en LFI |  | 430 000 000 | 430 000 000 | 430 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+81 452 616 | \+81 452 616 |  |
+| Total des CP ouverts |  | 511 452 616 | 511 452 616 |  |
+| Total des CP consommés |  | 307 613 747 | 307 613 747 |  |
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -2942,20 +2942,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p090-t258 pages=90 -->
+<!-- tableau id=p090-t258 pages=90 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Masques |  | 400 000 000 | 400 000 000 |  | 400 000 000 | 400 000 000 |
-| + |  | 262 391 943 | 262 391 943 |  | 307 613 747 | 307 613 747 |
-| 02 – Autres matériels |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 430 000 000 | 430 000 000 | 0 | 430 000 000 | 430 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+14 673 264 | \+14 673 264 |  | \+81 452 616 | \+81 452 616 |
-| Total des crédits ouverts | 0 | 444 673 264 | 444 673 264 | 0 | 511 452 616 | 511 452 616 |
-| Total des crédits consommés | 0 | 262 391 943 | 262 391 943 | 0 | 307 613 747 | 307 613 747 |
-| Crédits ouverts - crédits consommés |  | \+182 281 321 | \+182 281 321 |  | \+203 838 869 | \+203 838 869 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Masques | Prévision LFI |  | 400 000 000 | 400 000 000 |  | 400 000 000 | 400 000 000 |
+| + | Consommation |  | 262 391 943 | 262 391 943 |  | 307 613 747 | 307 613 747 |
+| 02 – Autres matériels | Prévision LFI |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 430 000 000 | 430 000 000 | 0 | 430 000 000 | 430 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+14 673 264 | \+14 673 264 |  | \+81 452 616 | \+81 452 616 |
+| Total des crédits ouverts |  | 0 | 444 673 264 | 444 673 264 | 0 | 511 452 616 | 511 452 616 |
+| Total des crédits consommés |  | 0 | 262 391 943 | 262 391 943 | 0 | 307 613 747 | 307 613 747 |
+| Crédits ouverts - crédits consommés |  |  | \+182 281 321 | \+182 281 321 |  | \+203 838 869 | \+203 838 869 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

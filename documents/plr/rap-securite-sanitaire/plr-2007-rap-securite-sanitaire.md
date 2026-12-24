@@ -137,34 +137,34 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 228 Veille et sécurité sanitaires | 286 672 920 | 110 067 572 | 286 249 828 | 110 067 572 |
-| + | 552 705 604 | 341 921 136 | 331 001 001 | 459 285 266 |
-| › 01 Veille, surveillance, expertise et alerte | 51 549 681 | 63 281 638 | 51 476 140 | 63 281 638 |
-| + | 55 449 194 | 62 937 237 | 52 637 328 | 62 244 282 |
-| › 02 Gestion des urgences, des situations exceptionnelles et des crises | 185 629 413 | 12 299 188 | 185 540 296 | 12 299 188 |
-| + | 430 296 701 | 249 917 966 | 225 111 329 | 360 339 824 |
-| › 03 Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | 37 654 210 | 23 718 210 | 37 450 642 | 23 718 210 |
-| + | 35 037 845 | 21 240 704 | 34 147 412 | 21 176 296 |
-| › 04 Information et formation | 11 839 616 | 10 768 536 | 11 782 750 | 10 768 536 |
-| + | 31 921 864 | 7 825 229 | 19 104 932 | 15 524 864 |
-| 206 Sécurité et qualité sanitaires de l’alimentation | 871 554 740 | 532 137 686 | 572 587 087 | 585 065 956 |
-| + | 766 572 838 | 518 800 626 | 601 401 267 | 569 982 890 |
-| › 01 Prévention et gestion des risques inhérents à la production végétale | 19 937 197 | 16 001 231 | 19 937 197 | 16 576 031 |
-| + | 18 579 260 | 21 246 323 | 17 585 073 | 18 522 105 |
-| › 02 Lutte contre les maladies animales et protection des animaux | 123 034 449 | 130 363 789 | 132 328 020 | 138 795 202 |
-| + | 170 684 266 | 134 279 766 | 174 504 327 | 146 369 969 |
-| › 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires | 19 684 476 | 27 093 333 | 19 684 476 | 27 128 828 |
-| + | 14 611 558 | 12 304 714 | 15 125 727 | 12 710 899 |
-| › 04 Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | 47 840 273 | 50 817 032 | 46 979 049 | 50 884 531 |
-| + | 49 965 741 | 52 671 632 | 51 565 164 | 50 189 186 |
-| › 05 Elimination des farines et des coproduits animaux | 405 873 300 | 48 614 909 | 98 473 300 | 94 848 794 |
-| + | 264 011 462 | 46 550 000 | 94 042 001 | 90 699 635 |
-| › 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 255 185 045 | 259 247 392 | 255 185 045 | 256 832 570 |
-| + | 248 650 551 | 251 748 191 | 248 508 975 | 251 491 096 |
-| › 07 Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable | 70 000 |  | 70 000 |  |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 228 Veille et sécurité sanitaires | Prévision LFI y.c. FDC et ADP | 286 672 920 | 110 067 572 | 286 249 828 | 110 067 572 |
+| + | Consommation | 552 705 604 | 341 921 136 | 331 001 001 | 459 285 266 |
+| › 01 Veille, surveillance, expertise et alerte | Prévision LFI y.c. FDC et ADP | 51 549 681 | 63 281 638 | 51 476 140 | 63 281 638 |
+| + | Consommation | 55 449 194 | 62 937 237 | 52 637 328 | 62 244 282 |
+| › 02 Gestion des urgences, des situations exceptionnelles et des crises | Prévision LFI y.c. FDC et ADP | 185 629 413 | 12 299 188 | 185 540 296 | 12 299 188 |
+| + | Consommation | 430 296 701 | 249 917 966 | 225 111 329 | 360 339 824 |
+| › 03 Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | Prévision LFI y.c. FDC et ADP | 37 654 210 | 23 718 210 | 37 450 642 | 23 718 210 |
+| + | Consommation | 35 037 845 | 21 240 704 | 34 147 412 | 21 176 296 |
+| › 04 Information et formation | Prévision LFI y.c. FDC et ADP | 11 839 616 | 10 768 536 | 11 782 750 | 10 768 536 |
+| + | Consommation | 31 921 864 | 7 825 229 | 19 104 932 | 15 524 864 |
+| 206 Sécurité et qualité sanitaires de l’alimentation | Prévision LFI y.c. FDC et ADP | 871 554 740 | 532 137 686 | 572 587 087 | 585 065 956 |
+| + | Consommation | 766 572 838 | 518 800 626 | 601 401 267 | 569 982 890 |
+| › 01 Prévention et gestion des risques inhérents à la production végétale | Prévision LFI y.c. FDC et ADP | 19 937 197 | 16 001 231 | 19 937 197 | 16 576 031 |
+| + | Consommation | 18 579 260 | 21 246 323 | 17 585 073 | 18 522 105 |
+| › 02 Lutte contre les maladies animales et protection des animaux | Prévision LFI y.c. FDC et ADP | 123 034 449 | 130 363 789 | 132 328 020 | 138 795 202 |
+| + | Consommation | 170 684 266 | 134 279 766 | 174 504 327 | 146 369 969 |
+| › 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI y.c. FDC et ADP | 19 684 476 | 27 093 333 | 19 684 476 | 27 128 828 |
+| + | Consommation | 14 611 558 | 12 304 714 | 15 125 727 | 12 710 899 |
+| › 04 Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI y.c. FDC et ADP | 47 840 273 | 50 817 032 | 46 979 049 | 50 884 531 |
+| + | Consommation | 49 965 741 | 52 671 632 | 51 565 164 | 50 189 186 |
+| › 05 Elimination des farines et des coproduits animaux | Prévision LFI y.c. FDC et ADP | 405 873 300 | 48 614 909 | 98 473 300 | 94 848 794 |
+| + | Consommation | 264 011 462 | 46 550 000 | 94 042 001 | 90 699 635 |
+| › 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI y.c. FDC et ADP | 255 185 045 | 259 247 392 | 255 185 045 | 256 832 570 |
+| + | Consommation | 248 650 551 | 251 748 191 | 248 508 975 | 251 491 096 |
+| › 07 Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  | 70 000 |  | 70 000 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -172,41 +172,41 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 228 / Veille et sécurité sanitaires | 286 672 920 | 110 067 572 | 286 249 828 | 110 067 572 |
-| + | 552 705 604 | 341 921 136 | 331 001 001 | 459 285 266 |
-| Titre 3. Dépenses de fonctionnement | 269 016 422 | 97 681 941 | 268 835 385 | 97 681 941 |
-| + | 522 744 296 | 153 942 262 | 305 534 931 | 330 233 813 |
-| Titre 5. Dépenses d’investissement | 2 139 038 | 285 039 | 3 232 282 | 424 097 |
-| Titre 6. Dépenses d’intervention | 17 656 498 | 12 385 631 | 17 414 443 | 12 385 631 |
-| + | 27 822 270 | 187 693 835 | 22 233 788 | 128 627 356 |
-| 206 / Sécurité et qualité sanitaires de l’alimentation | 871 554 740 | 532 137 686 | 572 587 087 | 585 065 956 |
-| + | 766 572 838 | 518 800 626 | 601 401 267 | 569 982 890 |
-| Titre 2. Dépenses de personnel | 238 684 612 | 239 849 784 | 238 684 612 | 239 849 784 |
-| + | 231 349 769 | 233 834 588 | 231 349 769 | 233 834 588 |
-| Autres dépenses : | 632 870 128 | 292 287 902 | 333 902 475 | 345 216 172 |
-| + | 535 223 069 | 284 966 038 | 370 051 498 | 336 148 302 |
-| Titre 3. Dépenses de fonctionnement | 187 906 357 | 210 118 074 | 195 381 608 | 216 550 257 |
-| + | 192 560 820 | 178 434 284 | 223 429 496 | 189 882 437 |
-| Titre 5. Dépenses d’investissement | 1 860 000 | 1 554 249 | 1 860 000 | 1 788 982 |
-| + | 2 060 741 | 4 321 884 | 3 515 398 | 3 195 929 |
-| Titre 6. Dépenses d’intervention | 443 103 771 | 80 615 579 | 136 660 867 | 126 876 933 |
-| + | 340 601 508 | 102 209 870 | 143 106 604 | 143 069 936 |
-| Totaux des crédits prévus | 1 158 227 660 | 642 205 258 | 858 836 915 | 695 133 528 |
-| Totaux des crédits consommés | 1 319 278 442 | 860 721 762 | 932 402 268 | 1 029 268 156 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 238 684 612 | 239 849 784 | 238 684 612 | 239 849 784 |
-| + | 231 349 769 | 233 834 588 | 231 349 769 | 233 834 588 |
-| Autres dépenses : | 919 543 048 | 402 355 474 | 620 152 303 | 455 283 744 |
-| + | 1 087 928 673 | 626 887 174 | 701 052 499 | 795 433 568 |
-| Titre 3. Dépenses de fonctionnement | 456 922 779 | 307 800 015 | 464 216 993 | 314 232 198 |
-| + | 715 305 116 | 332 376 546 | 528 964 427 | 520 116 250 |
-| Titre 5. Dépenses d’investissement | 1 860 000 | 1 554 249 | 1 860 000 | 1 788 982 |
-| + | 4 199 779 | 4 606 923 | 6 747 680 | 3 620 026 |
-| Titre 6. Dépenses d’intervention | 460 760 269 | 93 001 210 | 154 075 310 | 139 262 564 |
-| + | 368 423 778 | 289 903 705 | 165 340 392 | 271 697 292 |
+<!-- tableau id=p009-t226 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 228 / Veille et sécurité sanitaires | Prévision LFI y.c. FDC et ADP | 286 672 920 | 110 067 572 | 286 249 828 | 110 067 572 |
+| + | Consommation | 552 705 604 | 341 921 136 | 331 001 001 | 459 285 266 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 269 016 422 | 97 681 941 | 268 835 385 | 97 681 941 |
+| + | Consommation | 522 744 296 | 153 942 262 | 305 534 931 | 330 233 813 |
+| Titre 5. Dépenses d’investissement |  | 2 139 038 | 285 039 | 3 232 282 | 424 097 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 17 656 498 | 12 385 631 | 17 414 443 | 12 385 631 |
+| + | Consommation | 27 822 270 | 187 693 835 | 22 233 788 | 128 627 356 |
+| 206 / Sécurité et qualité sanitaires de l’alimentation | Prévision LFI y.c. FDC et ADP | 871 554 740 | 532 137 686 | 572 587 087 | 585 065 956 |
+| + | Consommation | 766 572 838 | 518 800 626 | 601 401 267 | 569 982 890 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 238 684 612 | 239 849 784 | 238 684 612 | 239 849 784 |
+| + | Consommation | 231 349 769 | 233 834 588 | 231 349 769 | 233 834 588 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 632 870 128 | 292 287 902 | 333 902 475 | 345 216 172 |
+| + | Consommation | 535 223 069 | 284 966 038 | 370 051 498 | 336 148 302 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 187 906 357 | 210 118 074 | 195 381 608 | 216 550 257 |
+| + | Consommation | 192 560 820 | 178 434 284 | 223 429 496 | 189 882 437 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 860 000 | 1 554 249 | 1 860 000 | 1 788 982 |
+| + | Consommation | 2 060 741 | 4 321 884 | 3 515 398 | 3 195 929 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 443 103 771 | 80 615 579 | 136 660 867 | 126 876 933 |
+| + | Consommation | 340 601 508 | 102 209 870 | 143 106 604 | 143 069 936 |
+| Totaux des crédits prévus |  | 1 158 227 660 | 642 205 258 | 858 836 915 | 695 133 528 |
+| Totaux des crédits consommés |  | 1 319 278 442 | 860 721 762 | 932 402 268 | 1 029 268 156 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 238 684 612 | 239 849 784 | 238 684 612 | 239 849 784 |
+| + | Consommation | 231 349 769 | 233 834 588 | 231 349 769 | 233 834 588 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 919 543 048 | 402 355 474 | 620 152 303 | 455 283 744 |
+| + | Consommation | 1 087 928 673 | 626 887 174 | 701 052 499 | 795 433 568 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 456 922 779 | 307 800 015 | 464 216 993 | 314 232 198 |
+| + | Consommation | 715 305 116 | 332 376 546 | 528 964 427 | 520 116 250 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 860 000 | 1 554 249 | 1 860 000 | 1 788 982 |
+| + | Consommation | 4 199 779 | 4 606 923 | 6 747 680 | 3 620 026 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 460 760 269 | 93 001 210 | 154 075 310 | 139 262 564 |
+| + | Consommation | 368 423 778 | 289 903 705 | 165 340 392 | 271 697 292 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -310,50 +310,50 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p015-t254 pages=15 -->
+<!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Veille, surveillance, expertise et alerte | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
-| + |  | 58 435 452 |  | 4 501 785 | 62 937 237 |  |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
-| + |  | 72 093 338 | 56 194 | 177 768 434 | 249 917 966 |  |
-|  | crises |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
-| + |  | 16 695 831 | 228 845 | 4 316 028 | 21 240 704 |  |
-|  | décisions et autres dispositifs |  |  |  |  |  |
-| 04 | Information et formation | 10 492 582 |  | 275 954 | 10 768 536 | 10 768 536 |
-| + |  | 6 717 641 |  | 1 107 588 | 7 825 229 |  |
-| Totaux des AE prévues en LFI |  | 92 181 941 |  | 12 385 631 | 104 567 572 | 110 067 572 |
-| Ouvertures par voie de FDC et ADP |  | \+2 829 895 |  |  | \+2 829 895 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+262 021 664 |  |  | \+262 021 664 |  |
-| Totaux des AE ouvertes |  | 369 419 131 |  |  | 369 419 131 |  |
-| Totaux des AE consommées |  | 153 942 262 | 285 039 | 187 693 835 | 341 921 136 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2007 | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
+| + |  | Consommation 2007 | 58 435 452 |  | 4 501 785 | 62 937 237 |  |
+| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2007 | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
+| + |  | Consommation 2007 | 72 093 338 | 56 194 | 177 768 434 | 249 917 966 |  |
+| + | crises |  |  |  |  |  |  |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2007 | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
+| + |  | Consommation 2007 | 16 695 831 | 228 845 | 4 316 028 | 21 240 704 |  |
+| + | décisions et autres dispositifs |  |  |  |  |  |  |
+| 04 | Information et formation | Prévision LFI 2007 | 10 492 582 |  | 275 954 | 10 768 536 | 10 768 536 |
+| + |  | Consommation 2007 | 6 717 641 |  | 1 107 588 | 7 825 229 |  |
+| Totaux des AE prévues en LFI |  |  | 92 181 941 |  | 12 385 631 | 104 567 572 | 110 067 572 |
+| Ouvertures par voie de FDC et ADP |  |  | \+2 829 895 |  |  | \+2 829 895 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+262 021 664 |  |  | \+262 021 664 |  |
+| Totaux des AE ouvertes |  |  | 369 419 131 |  |  | 369 419 131 |  |
+| Totaux des AE consommées |  |  | 153 942 262 | 285 039 | 187 693 835 | 341 921 136 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p015-t513 pages=15 -->
+<!-- tableau id=p015-t513 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Veille, surveillance, expertise et alerte | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
-| + |  | 57 297 839 | 1 158 | 4 945 285 | 62 244 282 |  |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
-| + |  | 243 565 553 | 117 395 | 116 656 876 | 360 339 824 |  |
-|  | crises |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
-| + |  | 16 447 009 | 305 544 | 4 423 743 | 21 176 296 |  |
-|  | décisions et autres dispositifs |  |  |  |  |  |
-| 04 | Information et formation | 10 492 582 |  | 275 954 | 10 768 536 | 10 768 536 |
-| + |  | 12 923 412 |  | 2 601 452 | 15 524 864 |  |
-| Totaux des CP prévus en LFI |  | 92 181 941 |  | 12 385 631 | 104 567 572 | 110 067 572 |
-| Ouvertures par voie de FDC et ADP |  | \+2 829 895 |  |  | \+2 829 895 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+369 228 176 |  |  | \+369 228 176 |  |
-| Totaux des CP ouverts |  | 476 625 643 |  |  | 476 625 643 |  |
-| Totaux des CP consommés |  | 330 233 813 | 424 097 | 128 627 356 | 459 285 266 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2007 | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
+| + |  | Consommation 2007 | 57 297 839 | 1 158 | 4 945 285 | 62 244 282 |  |
+| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2007 | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
+| + |  | Consommation 2007 | 243 565 553 | 117 395 | 116 656 876 | 360 339 824 |  |
+| + | crises |  |  |  |  |  |  |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2007 | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
+| + |  | Consommation 2007 | 16 447 009 | 305 544 | 4 423 743 | 21 176 296 |  |
+| + | décisions et autres dispositifs |  |  |  |  |  |  |
+| 04 | Information et formation | Prévision LFI 2007 | 10 492 582 |  | 275 954 | 10 768 536 | 10 768 536 |
+| + |  | Consommation 2007 | 12 923 412 |  | 2 601 452 | 15 524 864 |  |
+| Totaux des CP prévus en LFI |  |  | 92 181 941 |  | 12 385 631 | 104 567 572 | 110 067 572 |
+| Ouvertures par voie de FDC et ADP |  |  | \+2 829 895 |  |  | \+2 829 895 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+369 228 176 |  |  | \+369 228 176 |  |
+| Totaux des CP ouverts |  |  | 476 625 643 |  |  | 476 625 643 |  |
+| Totaux des CP consommés |  |  | 330 233 813 | 424 097 | 128 627 356 | 459 285 266 |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -363,48 +363,44 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p016-t255 pages=16 -->
+<!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Veille, surveillance, expertise et alerte | 48 427 299 |  | 3 122 382 | 51 549 681 | 51 549 681 |
-| + |  | 48 984 389 |  | 6 464 805 |  | 55 449 194 |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | 6 557 408 |  | 1 411 005 | 7 968 413 | 185 629 413 |
-| + |  | 422 840 948 | 1 851 968 | 5 603 785 |  | 430 296 701 |
-|  | crises |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | 21 080 281 |  | 11 073 929 | 32 154 210 | 37 654 210 |
-| + |  | 24 984 329 | 287 070 | 9 766 446 |  | 35 037 845 |
-|  | décisions et autres dispositifs |  |  |  |  |  |
-| 04 | Information et formation | 9 790 434 |  | 2 049 182 | 11 839 616 | 11 839 616 |
-| + |  | 25 934 630 |  | 5 987 234 |  | 31 921 864 |
-| Totaux des AE prévues en LFI |  | 85 855 422 |  | 17 656 498 | 103 511 920 | 286 672 920 |
-| Totaux des AE consommées |  | 522 744 296 | 2 139 038 | 27 822 270 |  | 552 705 604 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2006 | 48 427 299 |  | 3 122 382 | 51 549 681 | 51 549 681 |
+| + |  | Consommation 2006 | 48 984 389 |  | 6 464 805 |  | 55 449 194 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2006 | 6 557 408 |  | 1 411 005 | 7 968 413 | 185 629 413 |
+| + |  | Consommation 2006 | 422 840 948 | 1 851 968 | 5 603 785 |  | 430 296 701 |
+| + | crises |  |  |  |  |  |  |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2006 | 21 080 281 |  | 11 073 929 | 32 154 210 | 37 654 210 |
+| + |  | Consommation 2006 | 24 984 329 | 287 070 | 9 766 446 |  | 35 037 845 |
+| + | décisions et autres dispositifs |  |  |  |  |  |  |
+| 04 | Information et formation | Prévision LFI 2006 | 9 790 434 |  | 2 049 182 | 11 839 616 | 11 839 616 |
+| + |  | Consommation 2006 | 25 934 630 |  | 5 987 234 |  | 31 921 864 |
+| Totaux des AE prévues en LFI |  |  | 85 855 422 |  | 17 656 498 | 103 511 920 | 286 672 920 |
+| Totaux des AE consommées |  |  | 522 744 296 | 2 139 038 | 27 822 270 |  | 552 705 604 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p016-t476 pages=16 -->
+<!-- tableau id=p016-t476 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Veille, surveillance, expertise et alerte | 48 399 295 |  | 3 076 845 | 51 476 140 | 51 476 140 |
-| + |  | 48 866 713 | 1 544 | 3 769 071 |  | 52 637 328 |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | 6 495 957 |  | 1 383 339 | 7 879 296 | 185 540 296 |
-| + |  | 217 872 904 | 2 783 042 | 4 455 383 |  | 225 111 329 |
-|  | crises |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | 21 005 385 |  | 10 945 257 | 31 950 642 | 37 450 642 |
-| + |  | 24 068 271 | 447 696 | 9 631 445 |  | 34 147 412 |
-|  | décisions et autres dispositifs |  |  |  |  |  |
-| 04 | Information et formation | 9 773 748 |  | 2 009 002 | 11 782 750 | 11 782 750 |
-| + |  | 14 727 043 |  | 4 377 889 |  | 19 104 932 |
-| Totaux des CP prévus en LFI |  | 85 674 385 |  | 17 414 443 | 103 088 828 | 286 249 828 |
-| Totaux des CP consommés |  | 305 534 931 | 3 232 282 | 22 233 788 |  | 331 001 001 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2006 | 48 399 295 |  | 3 076 845 | 51 476 140 | 51 476 140 |
+| + |  | Consommation 2006 | 48 866 713 | 1 544 | 3 769 071 |  | 52 637 328 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2006 | 6 495 957 |  | 1 383 339 | 7 879 296 | 185 540 296 |
+| + |  | Consommation 2006 | 217 872 904 | 2 783 042 | 4 455 383 |  | 225 111 329 |
+| + | crises |  |  |  |  |  |  |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2006 | 21 005 385 |  | 10 945 257 | 31 950 642 | 37 450 642 |
+| + |  | Consommation 2006 | 24 068 271 | 447 696 | 9 631 445 |  | 34 147 412 |
+| + | décisions et autres dispositifs |  |  |  |  |  |  |
+| 04 | Information et formation | Prévision LFI 2006 | 9 773 748 |  | 2 009 002 | 11 782 750 | 11 782 750 |
+| + |  | Consommation 2006 | 14 727 043 |  | 4 377 889 |  | 19 104 932 |
+| Totaux des CP prévus en LFI |  |  | 85 674 385 |  | 17 414 443 | 103 088 828 | 286 249 828 |
+| Totaux des CP consommés |  |  | 305 534 931 | 3 232 282 | 22 233 788 |  | 331 001 001 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -818,26 +814,26 @@ L’objectif évolue favorablement mais l’amélioration constatée sur les deu
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p030-t221 pages=30 -->
+<!-- tableau id=p030-t221 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Veille, surveillance, expertise et alerte |  | 63 281 638 | 63 281 638 |  | 63 281 638 | 63 281 638 |
-| + |  |  | 62 937 237 | 62 937 237 |  | 62 244 282 | 62 244 282 |
-| 02 | Gestion des urgences, des situations exceptionnelles et |  | 12 299 188 | 12 299 188 |  | 12 299 188 | 12 299 188 |
-| + |  |  | 249 917 966 | 249 917 966 |  | 360 339 824 | 360 339 824 |
-|  | des crises |  |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de |  | 18 218 210 | 23 718 210 |  | 18 218 210 | 23 718 210 |
-| + |  |  | 21 240 704 | 21 240 704 |  | 21 176 296 | 21 176 296 |
-|  | décisions et autres dispositifs |  |  |  |  |  |  |
-| 04 | Information et formation |  | 10 768 536 | 10 768 536 |  | 10 768 536 | 10 768 536 |
-| + |  |  | 7 825 229 | 7 825 229 |  | 15 524 864 | 15 524 864 |
-| Totaux des crédits prévus en LFI |  |  | 104 567 572 | 110 067 572 |  | 104 567 572 | 110 067 572 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+264 851 559 | \+264 851 559 | 0 | \+372 058 071 | \+372 058 071 |
-| Totaux des crédits ouverts |  | 0 | 369 419 131 | 369 419 131 | 0 | 476 625 643 | 476 625 643 |
-| Totaux des crédits consommés |  |  | 341 921 136 | 341 921 136 |  | 459 285 266 | 459 285 266 |
-| Crédits consommés - crédits ouverts |  | 0 | -27 497 995 | -27 497 995 | 0 | -17 340 377 | -17 340 377 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Veille, surveillance, expertise et alerte | Prévision LFI |  | 63 281 638 | 63 281 638 |  | 63 281 638 | 63 281 638 |
+| + |  | Consommation |  | 62 937 237 | 62 937 237 |  | 62 244 282 | 62 244 282 |
+| 02 | Gestion des urgences, des situations exceptionnelles et | Prévision LFI |  | 12 299 188 | 12 299 188 |  | 12 299 188 | 12 299 188 |
+| + |  | Consommation |  | 249 917 966 | 249 917 966 |  | 360 339 824 | 360 339 824 |
+| + | des crises |  |  |  |  |  |  |  |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI |  | 18 218 210 | 23 718 210 |  | 18 218 210 | 23 718 210 |
+| + |  | Consommation |  | 21 240 704 | 21 240 704 |  | 21 176 296 | 21 176 296 |
+| + | décisions et autres dispositifs |  |  |  |  |  |  |  |
+| 04 | Information et formation | Prévision LFI |  | 10 768 536 | 10 768 536 |  | 10 768 536 | 10 768 536 |
+| + |  | Consommation |  | 7 825 229 | 7 825 229 |  | 15 524 864 | 15 524 864 |
+| Totaux des crédits prévus en LFI |  |  |  | 104 567 572 | 110 067 572 |  | 104 567 572 | 110 067 572 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+264 851 559 | \+264 851 559 | 0 | \+372 058 071 | \+372 058 071 |
+| Totaux des crédits ouverts |  |  | 0 | 369 419 131 | 369 419 131 | 0 | 476 625 643 | 476 625 643 |
+| Totaux des crédits consommés |  |  |  | 341 921 136 | 341 921 136 |  | 459 285 266 | 459 285 266 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -27 497 995 | -27 497 995 | 0 | -17 340 377 | -17 340 377 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES HORS PERSONNEL
@@ -1936,31 +1932,29 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p064-t254 pages=64 -->
+<!-- tableau id=p064-t254 pages=64 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Prévention et gestion des risques |  | 13 785 516 | 611 715 | 1 000 000 | 15 397 231 | 16 001 231 |
-| + | inhérents à la production végétale |  | 6 458 847 | 2 659 338 | 12 128 138 | 21 246 323 |  |
-| 02 | Lutte contre les maladies animales |  | 79 061 199 |  | 20 750 670 | 99 811 869 | 130 363 789 |
-| + | et protection des animaux |  | 98 285 739 | 276 322 | 35 717 705 | 134 279 766 |  |
-| 03 | Prévention et gestion des risques |  | 16 472 798 |  | 10 250 000 | 26 722 798 | 27 093 333 |
-| + | sanitaires liés aux denrées alimentaires |  | 9 642 746 |  | 2 661 968 | 12 304 714 |  |
-| 04 | Acquisition et mobilisation des |  | 50 817 032 |  |  | 50 817 032 | 50 817 032 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 47 808 495 |  | 4 863 137 | 52 671 632 |  |
-| 05 | Elimination des farines et des |  |  |  | 48 614 909 | 48 614 909 | 48 614 909 |
-| + | coproduits animaux |  |  |  | 46 550 000 | 46 550 000 |  |
-| 06 | Mise en oeuvre de la politique de | 239 849 784 | 18 413 074 | 942 534 |  | 259 205 392 | 259 247 392 |
-| + | sécurité et de qualité sanitaires de l’alimentation | 233 834 588 | 16 238 457 | 1 386 224 | 288 922 | 251 748 191 |  |
-| 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
-| Totaux des AE prévues en LFI |  | 239 849 784 | 178 549 619 | 1 554 249 | 80 615 579 | 500 569 231 | 532 137 686 |
-| Ouvertures par voie de FDC et ADP |  | 0 |  | \+31 393 842 |  | \+31 393 842 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -4 422 921 |  | \+33 939 147 |  | \+29 516 226 |  |
-| Totaux des AE ouvertes |  | 235 426 863 |  | 326 052 436 |  | 561 479 299 |  |
-| Totaux des AE consommées |  | 233 834 588 | 178 434 284 | 4 321 884 | 102 209 870 | 518 800 626 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention et gestion des risques | Prévision LFI 2007 |  | 13 785 516 | 611 715 | 1 000 000 | 15 397 231 | 16 001 231 |
+| + | inhérents à la production végétale | Consommation 2007 |  | 6 458 847 | 2 659 338 | 12 128 138 | 21 246 323 |  |
+| 02 | Lutte contre les maladies animales | Prévision LFI 2007 |  | 79 061 199 |  | 20 750 670 | 99 811 869 | 130 363 789 |
+| + | et protection des animaux | Consommation 2007 |  | 98 285 739 | 276 322 | 35 717 705 | 134 279 766 |  |
+| 03 | Prévention et gestion des risques | Prévision LFI 2007 |  | 16 472 798 |  | 10 250 000 | 26 722 798 | 27 093 333 |
+| + | sanitaires liés aux denrées alimentaires | Consommation 2007 |  | 9 642 746 |  | 2 661 968 | 12 304 714 |  |
+| 04 | Acquisition et mobilisation des | Prévision LFI 2007 |  | 50 817 032 |  |  | 50 817 032 | 50 817 032 |
+| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2007 |  | 47 808 495 |  | 4 863 137 | 52 671 632 |  |
+| 05 | Elimination des farines et des | Prévision LFI 2007 |  |  |  | 48 614 909 | 48 614 909 | 48 614 909 |
+| + | coproduits animaux | Consommation 2007 |  |  |  | 46 550 000 | 46 550 000 |  |
+| 06 | Mise en oeuvre de la politique de | Prévision LFI 2007 | 239 849 784 | 18 413 074 | 942 534 |  | 259 205 392 | 259 247 392 |
+| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2007 | 233 834 588 | 16 238 457 | 1 386 224 | 288 922 | 251 748 191 |  |
+| 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |  |
+| Totaux des AE prévues en LFI |  |  | 239 849 784 | 178 549 619 | 1 554 249 | 80 615 579 | 500 569 231 | 532 137 686 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+31 393 842 |  | \+31 393 842 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -4 422 921 |  | \+33 939 147 |  | \+29 516 226 |  |
+| Totaux des AE ouvertes |  |  | 235 426 863 |  | 326 052 436 |  | 561 479 299 |  |
+| Totaux des AE consommées |  |  | 233 834 588 | 178 434 284 | 4 321 884 | 102 209 870 | 518 800 626 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -1968,31 +1962,29 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p065-t254 pages=65 -->
+<!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Prévention et gestion des risques |  | 14 077 162 | 894 869 | 1 000 000 | 15 972 031 | 16 576 031 |
-| + | inhérents à la production végétale |  | 5 787 751 | 945 704 | 11 788 650 | 18 522 105 |  |
-| 02 | Lutte contre les maladies animales |  | 87 465 143 |  | 20 778 139 | 108 243 282 | 138 795 202 |
-| + | et protection des animaux |  | 114 303 944 | 363 326 | 31 702 699 | 146 369 969 |  |
-| 03 | Prévention et gestion des risques |  | 16 508 293 |  | 10 250 000 | 26 758 293 | 27 128 828 |
-| + | sanitaires liés aux denrées alimentaires |  | 8 523 655 |  | 4 187 244 | 12 710 899 |  |
-| 04 | Acquisition et mobilisation des |  | 50 884 531 |  |  | 50 884 531 | 50 884 531 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 45 504 078 |  | 4 685 108 | 50 189 186 |  |
-| 05 | Elimination des farines et des |  |  |  | 94 848 794 | 94 848 794 | 94 848 794 |
-| + | coproduits animaux |  |  |  | 90 699 635 | 90 699 635 |  |
-| 06 | Mise en oeuvre de la politique de | 239 849 784 | 16 046 673 | 894 113 |  | 256 790 570 | 256 832 570 |
-| + | sécurité et de qualité sanitaires de l’alimentation | 233 834 588 | 15 763 009 | 1 886 899 | 6 600 | 251 491 096 |  |
-| 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
-| Totaux des CP prévus en LFI |  | 239 849 784 | 184 981 802 | 1 788 982 | 126 876 933 | 553 497 501 | 585 065 956 |
-| Ouvertures par voie de FDC et ADP |  | 0 |  | \+31 393 842 |  | \+31 393 842 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -4 422 921 |  | \+36 865 088 |  | \+32 442 167 |  |
-| Totaux des CP ouverts |  | 235 426 863 |  | 381 906 647 |  | 617 333 510 |  |
-| Totaux des CP consommés |  | 233 834 588 | 189 882 437 | 3 195 929 | 143 069 936 | 569 982 890 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention et gestion des risques | Prévision LFI 2007 |  | 14 077 162 | 894 869 | 1 000 000 | 15 972 031 | 16 576 031 |
+| + | inhérents à la production végétale | Consommation 2007 |  | 5 787 751 | 945 704 | 11 788 650 | 18 522 105 |  |
+| 02 | Lutte contre les maladies animales | Prévision LFI 2007 |  | 87 465 143 |  | 20 778 139 | 108 243 282 | 138 795 202 |
+| + | et protection des animaux | Consommation 2007 |  | 114 303 944 | 363 326 | 31 702 699 | 146 369 969 |  |
+| 03 | Prévention et gestion des risques | Prévision LFI 2007 |  | 16 508 293 |  | 10 250 000 | 26 758 293 | 27 128 828 |
+| + | sanitaires liés aux denrées alimentaires | Consommation 2007 |  | 8 523 655 |  | 4 187 244 | 12 710 899 |  |
+| 04 | Acquisition et mobilisation des | Prévision LFI 2007 |  | 50 884 531 |  |  | 50 884 531 | 50 884 531 |
+| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2007 |  | 45 504 078 |  | 4 685 108 | 50 189 186 |  |
+| 05 | Elimination des farines et des | Prévision LFI 2007 |  |  |  | 94 848 794 | 94 848 794 | 94 848 794 |
+| + | coproduits animaux | Consommation 2007 |  |  |  | 90 699 635 | 90 699 635 |  |
+| 06 | Mise en oeuvre de la politique de | Prévision LFI 2007 | 239 849 784 | 16 046 673 | 894 113 |  | 256 790 570 | 256 832 570 |
+| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2007 | 233 834 588 | 15 763 009 | 1 886 899 | 6 600 | 251 491 096 |  |
+| 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |  |
+| Totaux des CP prévus en LFI |  |  | 239 849 784 | 184 981 802 | 1 788 982 | 126 876 933 | 553 497 501 | 585 065 956 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+31 393 842 |  | \+31 393 842 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -4 422 921 |  | \+36 865 088 |  | \+32 442 167 |  |
+| Totaux des CP ouverts |  |  | 235 426 863 |  | 381 906 647 |  | 617 333 510 |  |
+| Totaux des CP consommés |  |  | 233 834 588 | 189 882 437 | 3 195 929 | 143 069 936 | 569 982 890 |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2466,29 +2458,29 @@ L’accréditation globale des services est programmée en 2009. La démarche qu
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p081-t221 pages=81 -->
+<!-- tableau id=p081-t221 pages=81 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des |  | 15 397 231 | 16 001 231 |  | 15 972 031 | 16 576 031 |
-| + | risques inhérents à la production végétale |  | 21 246 323 | 21 246 323 |  | 18 522 105 | 18 522 105 |
-| 02 | Lutte contre les maladies |  | 99 811 869 | 130 363 789 |  | 108 243 282 | 138 795 202 |
-| + | animales et protection des animaux |  | 134 279 766 | 134 279 766 |  | 146 369 969 | 146 369 969 |
-| 03 | Prévention et gestion des |  | 26 722 798 | 27 093 333 |  | 26 758 293 | 27 128 828 |
-| + | risques sanitaires liés aux denrées alimentaires |  | 12 304 714 | 12 304 714 |  | 12 710 899 | 12 710 899 |
-| 04 | Acquisition et mobilisation des |  | 50 817 032 | 50 817 032 |  | 50 884 531 | 50 884 531 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 52 671 632 | 52 671 632 |  | 50 189 186 | 50 189 186 |
-| 05 | Elimination des farines et des |  | 48 614 909 | 48 614 909 |  | 94 848 794 | 94 848 794 |
-| + | coproduits animaux |  | 46 550 000 | 46 550 000 |  | 90 699 635 | 90 699 635 |
-| 06 | Mise en oeuvre de la politique | 239 849 784 | 19 355 608 | 259 247 392 | 239 849 784 | 16 940 786 | 256 832 570 |
-| + | de sécurité et de qualité sanitaires de l’alimentation | 233 834 588 | 17 913 603 | 251 748 191 | 233 834 588 | 17 656 508 | 251 491 096 |
-| 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
-| Totaux des crédits prévus en LFI |  | 239 849 784 | 260 719 447 | 532 137 686 | 239 849 784 | 313 647 717 | 585 065 956 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -4 422 921 | \+65 332 989 | \+60 910 068 | -4 422 921 | \+68 258 930 | \+63 836 009 |
-| Totaux des crédits ouverts |  | 235 426 863 | 326 052 436 | 561 479 299 | 235 426 863 | 381 906 647 | 617 333 510 |
-| Totaux des crédits consommés |  | 233 834 588 | 284 966 038 | 518 800 626 | 233 834 588 | 336 148 302 | 569 982 890 |
-| Crédits consommés - crédits ouverts |  | -1 592 275 | -41 086 398 | -42 678 673 | -1 592 275 | -45 758 345 | -47 350 620 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention et gestion des | Prévision LFI |  | 15 397 231 | 16 001 231 |  | 15 972 031 | 16 576 031 |
+| + | risques inhérents à la production végétale | Consommation |  | 21 246 323 | 21 246 323 |  | 18 522 105 | 18 522 105 |
+| 02 | Lutte contre les maladies | Prévision LFI |  | 99 811 869 | 130 363 789 |  | 108 243 282 | 138 795 202 |
+| + | animales et protection des animaux | Consommation |  | 134 279 766 | 134 279 766 |  | 146 369 969 | 146 369 969 |
+| 03 | Prévention et gestion des | Prévision LFI |  | 26 722 798 | 27 093 333 |  | 26 758 293 | 27 128 828 |
+| + | risques sanitaires liés aux denrées alimentaires | Consommation |  | 12 304 714 | 12 304 714 |  | 12 710 899 | 12 710 899 |
+| 04 | Acquisition et mobilisation des | Prévision LFI |  | 50 817 032 | 50 817 032 |  | 50 884 531 | 50 884 531 |
+| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation |  | 52 671 632 | 52 671 632 |  | 50 189 186 | 50 189 186 |
+| 05 | Elimination des farines et des | Prévision LFI |  | 48 614 909 | 48 614 909 |  | 94 848 794 | 94 848 794 |
+| + | coproduits animaux | Consommation |  | 46 550 000 | 46 550 000 |  | 90 699 635 | 90 699 635 |
+| 06 | Mise en oeuvre de la politique | Prévision LFI | 239 849 784 | 19 355 608 | 259 247 392 | 239 849 784 | 16 940 786 | 256 832 570 |
+| + | de sécurité et de qualité sanitaires de l’alimentation | Consommation | 233 834 588 | 17 913 603 | 251 748 191 | 233 834 588 | 17 656 508 | 251 491 096 |
+| 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |  |
+| Totaux des crédits prévus en LFI |  |  | 239 849 784 | 260 719 447 | 532 137 686 | 239 849 784 | 313 647 717 | 585 065 956 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -4 422 921 | \+65 332 989 | \+60 910 068 | -4 422 921 | \+68 258 930 | \+63 836 009 |
+| Totaux des crédits ouverts |  |  | 235 426 863 | 326 052 436 | 561 479 299 | 235 426 863 | 381 906 647 | 617 333 510 |
+| Totaux des crédits consommés |  |  | 233 834 588 | 284 966 038 | 518 800 626 | 233 834 588 | 336 148 302 | 569 982 890 |
+| Crédits consommés - crédits ouverts |  |  | -1 592 275 | -41 086 398 | -42 678 673 | -1 592 275 | -45 758 345 | -47 350 620 |
 <!-- /tableau -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 190 050

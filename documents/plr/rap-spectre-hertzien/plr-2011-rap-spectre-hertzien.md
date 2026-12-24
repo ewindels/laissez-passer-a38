@@ -597,38 +597,38 @@ Ces ressources servent à financer une partie des opérations programmées par l
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p029-t254 pages=29 -->
+<!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du spectre | 324 248 680 | 349 627 475 | 673 876 155 | 673 876 155 |
-| + | hertzien | 11 102 530 | 32 000 000 | 43 102 530 |  |
-| 02 | Interception et traitement des | 32 000 000 | 144 123 845 | 176 123 845 | 176 123 845 |
-| + | émissions électromagnétiques | 3 930 181 | 42 280 979 | 46 211 160 |  |
-| Total des AE prévues en LFI |  | 356 248 680 | 493 751 320 | 850 000 000 | 850 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+86 000 000 |  | \+86 000 000 |  |
-| Total des AE ouvertes |  | 936 000 000 |  | 936 000 000 |  |
-| Total des AE consommées |  | 15 032 711 | 74 280 979 | 89 313 690 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’usage du spectre | Prévision LFI 2011 | 324 248 680 | 349 627 475 | 673 876 155 | 673 876 155 |
+| + | hertzien | Consommation 2011 | 11 102 530 | 32 000 000 | 43 102 530 |  |
+| 02 | Interception et traitement des | Prévision LFI 2011 | 32 000 000 | 144 123 845 | 176 123 845 | 176 123 845 |
+| + | émissions électromagnétiques | Consommation 2011 | 3 930 181 | 42 280 979 | 46 211 160 |  |
+| Total des AE prévues en LFI |  |  | 356 248 680 | 493 751 320 | 850 000 000 | 850 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+86 000 000 |  | \+86 000 000 |  |
+| Total des AE ouvertes |  |  | 936 000 000 |  | 936 000 000 |  |
+| Total des AE consommées |  |  | 15 032 711 | 74 280 979 | 89 313 690 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t456 pages=29 -->
+<!-- tableau id=p029-t456 pages=29 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du spectre | 324 248 680 | 349 627 475 | 673 876 155 | 673 876 155 |
-| + | hertzien | 11 102 530 | 32 000 000 | 43 102 530 |  |
-| 02 | Interception et traitement des | 32 000 000 | 144 123 845 | 176 123 845 | 176 123 845 |
-| + | émissions électromagnétiques | 3 930 181 | 42 280 979 | 46 211 160 |  |
-| Total des CP prévus en LFI |  | 356 248 680 | 493 751 320 | 850 000 000 | 850 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+86 000 000 |  | \+86 000 000 |  |
-| Total des CP ouverts |  | 936 000 000 |  | 936 000 000 |  |
-| Total des CP consommés |  | 15 032 711 | 74 280 979 | 89 313 690 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’usage du spectre | Prévision LFI 2011 | 324 248 680 | 349 627 475 | 673 876 155 | 673 876 155 |
+| + | hertzien | Consommation 2011 | 11 102 530 | 32 000 000 | 43 102 530 |  |
+| 02 | Interception et traitement des | Prévision LFI 2011 | 32 000 000 | 144 123 845 | 176 123 845 | 176 123 845 |
+| + | émissions électromagnétiques | Consommation 2011 | 3 930 181 | 42 280 979 | 46 211 160 |  |
+| Total des CP prévus en LFI |  |  | 356 248 680 | 493 751 320 | 850 000 000 | 850 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+86 000 000 |  | \+86 000 000 |  |
+| Total des CP ouverts |  |  | 936 000 000 |  | 936 000 000 |  |
+| Total des CP consommés |  |  | 15 032 711 | 74 280 979 | 89 313 690 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -768,20 +768,20 @@ ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p035-t221 pages=35 -->
+<!-- tableau id=p035-t221 pages=35 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du |  | 673 876 155 | 673 876 155 |  | 673 876 155 | 673 876 155 |
-| + | spectre hertzien |  | 43 102 530 | 43 102 530 |  | 43 102 530 | 43 102 530 |
-| 02 | Interception et traitement des |  | 176 123 845 | 176 123 845 |  | 176 123 845 | 176 123 845 |
-| + | émissions électromagnétiques |  | 46 211 160 | 46 211 160 |  | 46 211 160 | 46 211 160 |
-| Total des crédits prévus en LFI |  |  | 850 000 000 | 850 000 000 |  | 850 000 000 | 850 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+86 000 000 | \+86 000 000 |  | \+86 000 000 | \+86 000 000 |
-| Total des crédits ouverts |  |  | 936 000 000 | 936 000 000 |  | 936 000 000 | 936 000 000 |
-| Total des crédits consommés |  |  | 89 313 690 | 89 313 690 |  | 89 313 690 | 89 313 690 |
-| Crédits consommés - crédits ouverts |  |  | -846 686 310 | -846 686 310 |  | -846 686 310 | -846 686 310 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’usage du | Prévision LFI |  | 673 876 155 | 673 876 155 |  | 673 876 155 | 673 876 155 |
+| + | spectre hertzien | Consommation |  | 43 102 530 | 43 102 530 |  | 43 102 530 | 43 102 530 |
+| 02 | Interception et traitement des | Prévision LFI |  | 176 123 845 | 176 123 845 |  | 176 123 845 | 176 123 845 |
+| + | émissions électromagnétiques | Consommation |  | 46 211 160 | 46 211 160 |  | 46 211 160 | 46 211 160 |
+| Total des crédits prévus en LFI |  |  |  | 850 000 000 | 850 000 000 |  | 850 000 000 | 850 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+86 000 000 | \+86 000 000 |  | \+86 000 000 | \+86 000 000 |
+| Total des crédits ouverts |  |  |  | 936 000 000 | 936 000 000 |  | 936 000 000 | 936 000 000 |
+| Total des crédits consommés |  |  |  | 89 313 690 | 89 313 690 |  | 89 313 690 | 89 313 690 |
+| Crédits consommés - crédits ouverts |  |  |  | -846 686 310 | -846 686 310 |  | -846 686 310 | -846 686 310 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

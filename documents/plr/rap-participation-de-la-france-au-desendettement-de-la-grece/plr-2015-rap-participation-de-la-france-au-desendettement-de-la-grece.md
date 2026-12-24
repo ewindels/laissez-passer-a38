@@ -294,19 +294,19 @@ Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième pro
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t471 pages=18 -->
+<!-- tableau id=p018-t471 pages=18 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce |  | 101 800 000 | 101 800 000 | 101 800 000 |
-| + au titre de la restitution à cet État des revenus perçus par la Banque de | 101 800 000 |  |  | 101 800 000 |
-| France sur les titres grecs détenus en compte propre |  |  |  |  |
-| 02 – Versement de la France à la Grèce |  | 399 000 000 | 399 000 000 | 399 000 000 |
-| + au titre de la restitution à cet État des revenus perçus par la Banque de | 399 000 000 |  |  | 399 000 000 |
-| France sur les titres grecs détenus au titre du portefeuille dit SMP |  |  |  |  |
-| Total des CP prévus en LFI |  | 500 800 000 | 500 800 000 | 500 800 000 |
-| Total des CP consommés | 500 800 000 |  |  | 500 800 000 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versement de la France à la Grèce | Prévision LFI 2014 |  | 101 800 000 | 101 800 000 | 101 800 000 |
+| + au titre de la restitution à cet État des revenus perçus par la Banque de | Consommation 2014 | 101 800 000 |  |  | 101 800 000 |
+| + France sur les titres grecs détenus en compte propre |  |  |  |  |  |
+| 02 – Versement de la France à la Grèce | Prévision LFI 2014 |  | 399 000 000 | 399 000 000 | 399 000 000 |
+| + au titre de la restitution à cet État des revenus perçus par la Banque de | Consommation 2014 | 399 000 000 |  |  | 399 000 000 |
+| + France sur les titres grecs détenus au titre du portefeuille dit SMP |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 500 800 000 | 500 800 000 | 500 800 000 |
+| Total des CP consommés |  | 500 800 000 |  |  | 500 800 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

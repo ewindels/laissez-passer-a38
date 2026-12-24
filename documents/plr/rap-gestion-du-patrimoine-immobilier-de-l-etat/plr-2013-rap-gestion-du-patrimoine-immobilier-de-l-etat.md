@@ -135,17 +135,15 @@ S’agissant des opérateurs de l’État, le suivi de la mise en œuvre de leur
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t242 pages=11 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Contribution au désendettement de l’État |  | 82 500 000 | 82 500 000 |  |
-| + |  | 76 106 405 | 76 106 405 |  |
-| › Contribution aux dépenses immobilières |  | 542 500 000 | 522 500 000 |  |
-| + |  | 474 934 964 | 494 348 017 |  |
-| Total | 530 000 000 406 382 569 | 625 000 000 | 605 000 000 570 454 422 | -75 000 000 -164 071 853 |
-| + |  | 551 041 369 |  |  |
+<!-- tableau id=p011-t242 pages=11 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au désendettement de l’État | Prévision LFI |  | 82 500 000 | 82 500 000 |  |
+| + | Exécution |  | 76 106 405 | 76 106 405 |  |
+| › Contribution aux dépenses immobilières | Prévision LFI |  | 542 500 000 | 522 500 000 |  |
+| + | Exécution |  | 474 934 964 | 494 348 017 |  |
+| Total | Prévision LFI | 530 000 000 406 382 569 | 625 000 000 | 605 000 000 570 454 422 | -75 000 000 -164 071 853 |
+| + | Exécution |  | 551 041 369 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

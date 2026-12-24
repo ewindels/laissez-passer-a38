@@ -169,30 +169,30 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t239 pages=10 -->
-| Section / Programme 2027 2028 2029 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Contrôle automatisé | 303 540 107 | 303 540 107 | 303 540 107 | 0 |
-| + | 303 540 107 | 344 340 107 | 344 340 107 | -40 800 000 |
-| + | 303 540 107 | 344 340 107 | 344 340 107 | -40 800 000 |
-| 751 - Structures et dispositifs de sécurité routière |  | 303 540 107 | 303 540 107 |  |
-| + |  | 344 340 107 | 344 340 107 |  |
-| + |  | 344 340 107 | 344 340 107 |  |
-| Section : Circulation et stationnement routiers | 1 641 303 258 | 1 641 303 258 | 1 641 303 258 | 0 |
-| + | 1 709 864 845 | 1 709 864 845 | 1 709 864 845 | 0 |
-| + | 1 769 427 581 | 1 769 427 581 | 1 769 427 581 | 0 |
-| 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  | 26 180 665 | 26 180 665 |  |
-| + |  | 26 180 665 | 26 180 665 |  |
-| + |  | 26 180 665 | 26 180 665 |  |
-| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la |  | 836 914 974 | 836 914 974 |  |
-| + |  | 873 252 615 | 873 252 615 |  |
-| + sécurité et de la circulation routières |  | 904 820 865 | 904 820 865 |  |
-| 755 - Désendettement de l'État |  | 778 207 619 | 778 207 619 |  |
-| + |  | 810 431 565 | 810 431 565 |  |
-| + |  | 838 426 051 | 838 426 051 |  |
-| Total | 1 944 843 365 | 1 944 843 365 | 1 944 843 365 | 0 |
-| + | 2 013 404 952 | 2 054 204 952 | 2 054 204 952 | -40 800 000 |
-| + | 2 072 967 688 | 2 113 767 688 | 2 113 767 688 | -40 800 000 |
+<!-- tableau id=p010-t239 pages=10 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Contrôle automatisé | 2027 | 303 540 107 | 303 540 107 | 303 540 107 | 0 |
+| + | 2028 | 303 540 107 | 344 340 107 | 344 340 107 | -40 800 000 |
+| + | 2029 | 303 540 107 | 344 340 107 | 344 340 107 | -40 800 000 |
+| 751 - Structures et dispositifs de sécurité routière | 2027 |  | 303 540 107 | 303 540 107 |  |
+| + | 2028 |  | 344 340 107 | 344 340 107 |  |
+| + | 2029 |  | 344 340 107 | 344 340 107 |  |
+| Section : Circulation et stationnement routiers | 2027 | 1 641 303 258 | 1 641 303 258 | 1 641 303 258 | 0 |
+| + | 2028 | 1 709 864 845 | 1 709 864 845 | 1 709 864 845 | 0 |
+| + | 2029 | 1 769 427 581 | 1 769 427 581 | 1 769 427 581 | 0 |
+| 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 2027 |  | 26 180 665 | 26 180 665 |  |
+| + | 2028 |  | 26 180 665 | 26 180 665 |  |
+| + | 2029 |  | 26 180 665 | 26 180 665 |  |
+| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la | 2027 |  | 836 914 974 | 836 914 974 |  |
+| + | 2028 |  | 873 252 615 | 873 252 615 |  |
+| + sécurité et de la circulation routières | 2029 |  | 904 820 865 | 904 820 865 |  |
+| 755 - Désendettement de l'État | 2027 |  | 778 207 619 | 778 207 619 |  |
+| + | 2028 |  | 810 431 565 | 810 431 565 |  |
+| + | 2029 |  | 838 426 051 | 838 426 051 |  |
+| Total | 2027 | 1 944 843 365 | 1 944 843 365 | 1 944 843 365 | 0 |
+| + | 2028 | 2 013 404 952 | 2 054 204 952 | 2 054 204 952 | -40 800 000 |
+| + | 2029 | 2 072 967 688 | 2 113 767 688 | 2 113 767 688 | -40 800 000 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -224,35 +224,35 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p012-t262 pages=12 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 344 340 107 |  |  | 344 340 107 |  |  |
-| + | 303 540 107 | -11,85 % |  | 303 540 107 | -11,85 % |  |
-| 01 – Dispositifs de contrôle | 204 538 214 |  |  | 204 538 214 |  |  |
-| + | 203 158 214 | -0,67 % |  | 203 158 214 | -0,67 % |  |
-| 02 – Centre national de traitement | 98 301 893 |  |  | 98 301 893 |  |  |
-| + | 57 501 893 | -41,50 % |  | 57 501 893 | -41,50 % |  |
-| 03 – Soutien au programme | 3 800 000 |  |  | 3 800 000 |  |  |
-| + | 3 800 000 |  |  | 3 800 000 |  |  |
-| 04 – Système d'information Éducation routière et permis de conduire | 37 700 000 |  |  | 37 700 000 |  |  |
-| + | 39 080 000 | \+3,66 % |  | 39 080 000 | \+3,66 % |  |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 180 665 |  |  | 26 180 665 |  |  |
-| + | 26 180 665 |  |  | 26 180 665 |  |  |
-| 01 – Déploiement du procès-verbal électronique | 26 180 665 |  |  | 26 180 665 |  |  |
-| + | 26 180 665 |  |  | 26 180 665 |  |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | 806 735 047 |  |  | 806 735 047 |  |  |
-| + | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | 806 735 047 |  |  | 806 735 047 |  |  |
-| + | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |
-| 755 – Désendettement de l'État | 751 444 288 |  |  | 751 444 288 |  |  |
-| + | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
-| 01 – Désendettement de l'État | 751 444 288 |  |  | 751 444 288 |  |  |
-| + | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
-| Totaux | 1 928 700 107 |  |  | 1 928 700 107 |  |  |
-| + | 1 944 843 365 | \+0,84 % |  | 1 944 843 365 | \+0,84 % |  |
+<!-- tableau id=p012-t262 pages=12 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | LFI 2026 | 344 340 107 |  |  | 344 340 107 |  |  |
+| + | PLF 2027 | 303 540 107 | -11,85 % |  | 303 540 107 | -11,85 % |  |
+| 01 – Dispositifs de contrôle | LFI 2026 | 204 538 214 |  |  | 204 538 214 |  |  |
+| + | PLF 2027 | 203 158 214 | -0,67 % |  | 203 158 214 | -0,67 % |  |
+| 02 – Centre national de traitement | LFI 2026 | 98 301 893 |  |  | 98 301 893 |  |  |
+| + | PLF 2027 | 57 501 893 | -41,50 % |  | 57 501 893 | -41,50 % |  |
+| 03 – Soutien au programme | LFI 2026 | 3 800 000 |  |  | 3 800 000 |  |  |
+| + | PLF 2027 | 3 800 000 |  |  | 3 800 000 |  |  |
+| 04 – Système d'information Éducation routière et permis de conduire | LFI 2026 | 37 700 000 |  |  | 37 700 000 |  |  |
+| + | PLF 2027 | 39 080 000 | \+3,66 % |  | 39 080 000 | \+3,66 % |  |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | LFI 2026 | 26 180 665 |  |  | 26 180 665 |  |  |
+| + | PLF 2027 | 26 180 665 |  |  | 26 180 665 |  |  |
+| 01 – Déploiement du procès-verbal électronique | LFI 2026 | 26 180 665 |  |  | 26 180 665 |  |  |
+| + | PLF 2027 | 26 180 665 |  |  | 26 180 665 |  |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
+| + commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |  |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
+| + commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |  |
+| 755 – Désendettement de l'État | LFI 2026 | 751 444 288 |  |  | 751 444 288 |  |  |
+| + | PLF 2027 | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
+| 01 – Désendettement de l'État | LFI 2026 | 751 444 288 |  |  | 751 444 288 |  |  |
+| + | PLF 2027 | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
+| Totaux | LFI 2026 | 1 928 700 107 |  |  | 1 928 700 107 |  |  |
+| + | PLF 2027 | 1 944 843 365 | \+0,84 % |  | 1 944 843 365 | \+0,84 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -260,57 +260,53 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p013-t169 pages=13 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 751 – Structures et dispositifs de sécurité routière | 344 340 107 |  |  | 344 340 107 |  |  |
-| + | 303 540 107 | -11,85 % |  | 303 540 107 | -11,85 % |  |
-| + | 344 340 107 | \+13,44 % |  | 344 340 107 | \+13,44 % |  |
-| + | 344 340 107 |  |  | 344 340 107 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 269 590 107 |  |  | 269 590 107 |  |  |
-| + | 226 290 107 | -16,06 % |  | 226 290 107 | -16,06 % |  |
-| + | 267 090 107 | \+18,03 % |  | 267 090 107 | \+18,03 % |  |
-| + | 267 090 107 |  |  | 267 090 107 |  |  |
-| › Titre 5 – Dépenses d’investissement | 74 750 000 |  |  | 74 750 000 |  |  |
-| + | 77 250 000 | \+3,34 % |  | 77 250 000 | \+3,34 % |  |
-| + | 77 250 000 |  |  | 77 250 000 |  |  |
-| + | 77 250 000 |  |  | 77 250 000 |  |  |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 180 665 |  |  | 26 180 665 |  |  |
-| + | 26 180 665 |  |  | 26 180 665 |  |  |
-| + | 26 180 665 |  |  | 26 180 665 |  |  |
-| + | 26 180 665 |  |  | 26 180 665 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 25 180 665 |  |  | 25 180 665 |  |  |
-| + | 25 180 665 |  |  | 25 180 665 |  |  |
-| + | 25 180 665 |  |  | 25 180 665 |  |  |
-| + | 25 180 665 |  |  | 25 180 665 |  |  |
-| › Titre 5 – Dépenses d’investissement | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 1 000 000 |  |  | 1 000 000 |  |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | 806 735 047 |  |  | 806 735 047 |  |  |
-| + | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| + commun, de la sécurité et de la circulation routières | 873 252 615 | \+4,34 % |  | 873 252 615 | \+4,34 % |  |
-| + | 904 820 865 | \+3,62 % |  | 904 820 865 | \+3,62 % |  |
-| › Titre 6 – Dépenses d’intervention | 806 735 047 |  |  | 806 735 047 |  |  |
-| + | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| + | 873 252 615 | \+4,34 % |  | 873 252 615 | \+4,34 % |  |
-| + | 904 820 865 | \+3,62 % |  | 904 820 865 | \+3,62 % |  |
-| 755 – Désendettement de l'État | 751 444 288 |  |  | 751 444 288 |  |  |
-| + | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
-| + | 810 431 565 | \+4,14 % |  | 810 431 565 | \+4,14 % |  |
-| + | 838 426 051 | \+3,45 % |  | 838 426 051 | \+3,45 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 751 444 288 |  |  | 751 444 288 |  |  |
-| + | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
-| + | 810 431 565 | \+4,14 % |  | 810 431 565 | \+4,14 % |  |
-| + | 838 426 051 | \+3,45 % |  | 838 426 051 | \+3,45 % |  |
-| Totaux | 1 928 700 107 |  |  | 1 928 700 107 |  |  |
-| + | 1 944 843 365 | \+0,84 % |  | 1 944 843 365 | \+0,84 % |  |
-| + | 2 054 204 952 | \+5,62 % |  | 2 054 204 952 | \+5,62 % |  |
-| + | 2 113 767 688 | \+2,90 % |  | 2 113 767 688 | \+2,90 % |  |
+<!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | LFI 2026 | 344 340 107 |  |  | 344 340 107 |  |  |
+| + | PLF 2027 | 303 540 107 | -11,85 % |  | 303 540 107 | -11,85 % |  |
+| + | Prévision indicative 2028 | 344 340 107 | \+13,44 % |  | 344 340 107 | \+13,44 % |  |
+| + | Prévision indicative 2029 | 344 340 107 |  |  | 344 340 107 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 269 590 107 |  |  | 269 590 107 |  |  |
+| + | PLF 2027 | 226 290 107 | -16,06 % |  | 226 290 107 | -16,06 % |  |
+| + | Prévision indicative 2028 | 267 090 107 | \+18,03 % |  | 267 090 107 | \+18,03 % |  |
+| + | Prévision indicative 2029 | 267 090 107 |  |  | 267 090 107 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2026 | 74 750 000 |  |  | 74 750 000 |  |  |
+| + | PLF 2027 | 77 250 000 | \+3,34 % |  | 77 250 000 | \+3,34 % |  |
+| + | Prévision indicative 2028 | 77 250 000 |  |  | 77 250 000 |  |  |
+| + | Prévision indicative 2029 | 77 250 000 |  |  | 77 250 000 |  |  |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | LFI 2026 | 26 180 665 |  |  | 26 180 665 |  |  |
+| + | PLF 2027 | 26 180 665 |  |  | 26 180 665 |  |  |
+| + | Prévision indicative 2028 | 26 180 665 |  |  | 26 180 665 |  |  |
+| + | Prévision indicative 2029 | 26 180 665 |  |  | 26 180 665 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 25 180 665 |  |  | 25 180 665 |  |  |
+| + | PLF 2027 | 25 180 665 |  |  | 25 180 665 |  |  |
+| + | Prévision indicative 2028 | 25 180 665 |  |  | 25 180 665 |  |  |
+| + | Prévision indicative 2029 | 25 180 665 |  |  | 25 180 665 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2027 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | Prévision indicative 2028 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | Prévision indicative 2029 | 1 000 000 |  |  | 1 000 000 |  |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
+| + commun, de la sécurité et de la circulation routières | Prévision indicative 2028 | 873 252 615 | \+4,34 % |  | 873 252 615 | \+4,34 % |  |
+| + | Prévision indicative 2029 | 904 820 865 | \+3,62 % |  | 904 820 865 | \+3,62 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
+| + | Prévision indicative 2028 | 873 252 615 | \+4,34 % |  | 873 252 615 | \+4,34 % |  |
+| + | Prévision indicative 2029 | 904 820 865 | \+3,62 % |  | 904 820 865 | \+3,62 % |  |
+| 755 – Désendettement de l'État | LFI 2026 | 751 444 288 |  |  | 751 444 288 |  |  |
+| + | PLF 2027 | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
+| + | Prévision indicative 2028 | 810 431 565 | \+4,14 % |  | 810 431 565 | \+4,14 % |  |
+| + | Prévision indicative 2029 | 838 426 051 | \+3,45 % |  | 838 426 051 | \+3,45 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 751 444 288 |  |  | 751 444 288 |  |  |
+| + | PLF 2027 | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
+| + | Prévision indicative 2028 | 810 431 565 | \+4,14 % |  | 810 431 565 | \+4,14 % |  |
+| + | Prévision indicative 2029 | 838 426 051 | \+3,45 % |  | 838 426 051 | \+3,45 % |  |
+| Totaux | LFI 2026 | 1 928 700 107 |  |  | 1 928 700 107 |  |  |
+| + | PLF 2027 | 1 944 843 365 | \+0,84 % |  | 1 944 843 365 | \+0,84 % |  |
+| + | Prévision indicative 2028 | 2 054 204 952 | \+5,62 % |  | 2 054 204 952 | \+5,62 % |  |
+| + | Prévision indicative 2029 | 2 113 767 688 | \+2,90 % |  | 2 113 767 688 | \+2,90 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -548,40 +544,40 @@ Pour 2026 et les années suivantes, la cible de disponibilité des radars demeur
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t267 pages=22 -->
+<!-- tableau id=p022-t267 pages=22 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 158 238 214 | 46 300 000 | 204 538 214 | 0 |
-| + | 154 358 214 | 48 800 000 | 203 158 214 | 0 |
-| 02 – Centre national de traitement | 83 301 893 | 15 000 000 | 98 301 893 | 0 |
-| + | 42 501 893 | 15 000 000 | 57 501 893 | 0 |
-| 03 – Soutien au programme | 3 800 000 | 0 | 3 800 000 | 0 |
-| + | 3 800 000 | 0 | 3 800 000 | 0 |
-| 04 – Système d'information Education routière et permis de conduire | 24 250 000 | 13 450 000 | 37 700 000 | 0 |
-| + | 25 630 000 | 13 450 000 | 39 080 000 | 0 |
-| Totaux | 269 590 107 | 74 750 000 | 344 340 107 | 0 |
-| + | 226 290 107 | 77 250 000 | 303 540 107 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | LFI 2026 | 158 238 214 | 46 300 000 | 204 538 214 | 0 |
+| + | PLF 2027 | 154 358 214 | 48 800 000 | 203 158 214 | 0 |
+| 02 – Centre national de traitement | LFI 2026 | 83 301 893 | 15 000 000 | 98 301 893 | 0 |
+| + | PLF 2027 | 42 501 893 | 15 000 000 | 57 501 893 | 0 |
+| 03 – Soutien au programme | LFI 2026 | 3 800 000 | 0 | 3 800 000 | 0 |
+| + | PLF 2027 | 3 800 000 | 0 | 3 800 000 | 0 |
+| 04 – Système d'information Education routière et permis de conduire | LFI 2026 | 24 250 000 | 13 450 000 | 37 700 000 | 0 |
+| + | PLF 2027 | 25 630 000 | 13 450 000 | 39 080 000 | 0 |
+| Totaux | LFI 2026 | 269 590 107 | 74 750 000 | 344 340 107 | 0 |
+| + | PLF 2027 | 226 290 107 | 77 250 000 | 303 540 107 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p022-t463 pages=22 -->
+<!-- tableau id=p022-t463 pages=22 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 158 238 214 | 46 300 000 | 204 538 214 | 0 |
-| + | 154 358 214 | 48 800 000 | 203 158 214 | 0 |
-| 02 – Centre national de traitement | 83 301 893 | 15 000 000 | 98 301 893 | 0 |
-| + | 42 501 893 | 15 000 000 | 57 501 893 | 0 |
-| 03 – Soutien au programme | 3 800 000 | 0 | 3 800 000 | 0 |
-| + | 3 800 000 | 0 | 3 800 000 | 0 |
-| 04 – Système d'information Education routière et permis de conduire | 24 250 000 | 13 450 000 | 37 700 000 | 0 |
-| + | 25 630 000 | 13 450 000 | 39 080 000 | 0 |
-| Totaux | 269 590 107 | 74 750 000 | 344 340 107 | 0 |
-| + | 226 290 107 | 77 250 000 | 303 540 107 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | LFI 2026 | 158 238 214 | 46 300 000 | 204 538 214 | 0 |
+| + | PLF 2027 | 154 358 214 | 48 800 000 | 203 158 214 | 0 |
+| 02 – Centre national de traitement | LFI 2026 | 83 301 893 | 15 000 000 | 98 301 893 | 0 |
+| + | PLF 2027 | 42 501 893 | 15 000 000 | 57 501 893 | 0 |
+| 03 – Soutien au programme | LFI 2026 | 3 800 000 | 0 | 3 800 000 | 0 |
+| + | PLF 2027 | 3 800 000 | 0 | 3 800 000 | 0 |
+| 04 – Système d'information Education routière et permis de conduire | LFI 2026 | 24 250 000 | 13 450 000 | 37 700 000 | 0 |
+| + | PLF 2027 | 25 630 000 | 13 450 000 | 39 080 000 | 0 |
+| Totaux | LFI 2026 | 269 590 107 | 74 750 000 | 344 340 107 | 0 |
+| + | PLF 2027 | 226 290 107 | 77 250 000 | 303 540 107 | 0 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -589,46 +585,46 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p023-t236 pages=23 -->
+<!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 269 590 107 |  | 269 590 107 |  |
-| + | 226 290 107 |  | 226 290 107 |  |
-| + | 267 090 107 |  | 267 090 107 |  |
-| + | 267 090 107 |  | 267 090 107 |  |
-| 5 - Dépenses d’investissement | 74 750 000 |  | 74 750 000 |  |
-| + | 77 250 000 |  | 77 250 000 |  |
-| + | 77 250 000 |  | 77 250 000 |  |
-| + | 77 250 000 |  | 77 250 000 |  |
-| Totaux | 344 340 107 |  | 344 340 107 |  |
-| + | 303 540 107 |  | 303 540 107 |  |
-| + | 344 340 107 |  | 344 340 107 |  |
-| + | 344 340 107 |  | 344 340 107 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 269 590 107 |  | 269 590 107 |  |
+| + | PLF 2027 | 226 290 107 |  | 226 290 107 |  |
+| + | Prévision indicative 2028 | 267 090 107 |  | 267 090 107 |  |
+| + | Prévision indicative 2029 | 267 090 107 |  | 267 090 107 |  |
+| 5 - Dépenses d’investissement | LFI 2026 | 74 750 000 |  | 74 750 000 |  |
+| + | PLF 2027 | 77 250 000 |  | 77 250 000 |  |
+| + | Prévision indicative 2028 | 77 250 000 |  | 77 250 000 |  |
+| + | Prévision indicative 2029 | 77 250 000 |  | 77 250 000 |  |
+| Totaux | LFI 2026 | 344 340 107 |  | 344 340 107 |  |
+| + | PLF 2027 | 303 540 107 |  | 303 540 107 |  |
+| + | Prévision indicative 2028 | 344 340 107 |  | 344 340 107 |  |
+| + | Prévision indicative 2029 | 344 340 107 |  | 344 340 107 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p023-t549 pages=23 -->
+<!-- tableau id=p023-t549 pages=23 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 269 590 107 | 0 | 269 590 107 | 0 |
-| + | 226 290 107 | 0 | 226 290 107 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 186 288 214 | 0 | 186 288 214 | 0 |
-| + | 183 788 214 | 0 | 183 788 214 | 0 |
-| 32 – Subventions pour charges de service public | 83 301 893 | 0 | 83 301 893 | 0 |
-| + | 42 501 893 | 0 | 42 501 893 | 0 |
-| › 5 – Dépenses d’investissement | 74 750 000 | 0 | 74 750 000 | 0 |
-| + | 77 250 000 | 0 | 77 250 000 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 59 750 000 | 0 | 59 750 000 | 0 |
-| + | 62 250 000 | 0 | 62 250 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 15 000 000 | 0 | 15 000 000 | 0 |
-| + | 15 000 000 | 0 | 15 000 000 | 0 |
-| Totaux | 344 340 107 | 0 | 344 340 107 | 0 |
-| + | 303 540 107 | 0 | 303 540 107 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 269 590 107 | 0 | 269 590 107 | 0 |
+| + | PLF 2027 | 226 290 107 | 0 | 226 290 107 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 186 288 214 | 0 | 186 288 214 | 0 |
+| + | PLF 2027 | 183 788 214 | 0 | 183 788 214 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2026 | 83 301 893 | 0 | 83 301 893 | 0 |
+| + | PLF 2027 | 42 501 893 | 0 | 42 501 893 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2026 | 74 750 000 | 0 | 74 750 000 | 0 |
+| + | PLF 2027 | 77 250 000 | 0 | 77 250 000 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2026 | 59 750 000 | 0 | 59 750 000 | 0 |
+| + | PLF 2027 | 62 250 000 | 0 | 62 250 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2026 | 15 000 000 | 0 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 | 15 000 000 | 0 |
+| Totaux | LFI 2026 | 344 340 107 | 0 | 344 340 107 | 0 |
+| + | PLF 2027 | 303 540 107 | 0 | 303 540 107 | 0 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -1143,42 +1139,42 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p041-t236 pages=41 -->
+<!-- tableau id=p041-t236 pages=41 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 25 180 665 |  | 25 180 665 |  |
-| + | 25 180 665 |  | 25 180 665 |  |
-| + | 25 180 665 |  | 25 180 665 |  |
-| + | 25 180 665 |  | 25 180 665 |  |
-| 5 - Dépenses d’investissement | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| Totaux | 26 180 665 |  | 26 180 665 |  |
-| + | 26 180 665 |  | 26 180 665 |  |
-| + | 26 180 665 |  | 26 180 665 |  |
-| + | 26 180 665 |  | 26 180 665 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 25 180 665 |  | 25 180 665 |  |
+| + | PLF 2027 | 25 180 665 |  | 25 180 665 |  |
+| + | Prévision indicative 2028 | 25 180 665 |  | 25 180 665 |  |
+| + | Prévision indicative 2029 | 25 180 665 |  | 25 180 665 |  |
+| 5 - Dépenses d’investissement | LFI 2026 | 1 000 000 |  | 1 000 000 |  |
+| + | PLF 2027 | 1 000 000 |  | 1 000 000 |  |
+| + | Prévision indicative 2028 | 1 000 000 |  | 1 000 000 |  |
+| + | Prévision indicative 2029 | 1 000 000 |  | 1 000 000 |  |
+| Totaux | LFI 2026 | 26 180 665 |  | 26 180 665 |  |
+| + | PLF 2027 | 26 180 665 |  | 26 180 665 |  |
+| + | Prévision indicative 2028 | 26 180 665 |  | 26 180 665 |  |
+| + | Prévision indicative 2029 | 26 180 665 |  | 26 180 665 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p041-t549 pages=41 -->
+<!-- tableau id=p041-t549 pages=41 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 25 180 665 | 0 | 25 180 665 | 0 |
-| + | 25 180 665 | 0 | 25 180 665 | 0 |
-| 32 – Subventions pour charges de service public | 25 180 665 | 0 | 25 180 665 | 0 |
-| + | 25 180 665 | 0 | 25 180 665 | 0 |
-| › 5 – Dépenses d’investissement | 1 000 000 | 0 | 1 000 000 | 0 |
-| + | 1 000 000 | 0 | 1 000 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 1 000 000 | 0 | 1 000 000 | 0 |
-| + | 1 000 000 | 0 | 1 000 000 | 0 |
-| Totaux | 26 180 665 | 0 | 26 180 665 | 0 |
-| + | 26 180 665 | 0 | 26 180 665 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 25 180 665 | 0 | 25 180 665 | 0 |
+| + | PLF 2027 | 25 180 665 | 0 | 25 180 665 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2026 | 25 180 665 | 0 | 25 180 665 | 0 |
+| + | PLF 2027 | 25 180 665 | 0 | 25 180 665 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2026 | 1 000 000 | 0 | 1 000 000 | 0 |
+| + | PLF 2027 | 1 000 000 | 0 | 1 000 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2026 | 1 000 000 | 0 | 1 000 000 | 0 |
+| + | PLF 2027 | 1 000 000 | 0 | 1 000 000 | 0 |
+| Totaux | LFI 2026 | 26 180 665 | 0 | 26 180 665 | 0 |
+| + | PLF 2027 | 26 180 665 | 0 | 26 180 665 | 0 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1522,38 +1518,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p054-t236 pages=54 -->
+<!-- tableau id=p054-t236 pages=54 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 6 - Dépenses d’intervention | 806 735 047 |  | 806 735 047 |  |
-| + | 836 914 974 |  | 836 914 974 |  |
-| + | 873 252 615 |  | 873 252 615 |  |
-| + | 904 820 865 |  | 904 820 865 |  |
-| Totaux | 806 735 047 |  | 806 735 047 |  |
-| + | 836 914 974 |  | 836 914 974 |  |
-| + | 873 252 615 |  | 873 252 615 |  |
-| + | 904 820 865 |  | 904 820 865 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2026 | 806 735 047 |  | 806 735 047 |  |
+| + | PLF 2027 | 836 914 974 |  | 836 914 974 |  |
+| + | Prévision indicative 2028 | 873 252 615 |  | 873 252 615 |  |
+| + | Prévision indicative 2029 | 904 820 865 |  | 904 820 865 |  |
+| Totaux | LFI 2026 | 806 735 047 |  | 806 735 047 |  |
+| + | PLF 2027 | 836 914 974 |  | 836 914 974 |  |
+| + | Prévision indicative 2028 | 873 252 615 |  | 873 252 615 |  |
+| + | Prévision indicative 2029 | 904 820 865 |  | 904 820 865 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p054-t511 pages=54 -->
+<!-- tableau id=p054-t511 pages=54 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 806 735 047 | 0 | 806 735 047 | 0 |
-| + | 836 914 974 | 0 | 836 914 974 | 0 |
-| 63 – Transferts aux collectivités territoriales | 806 735 047 | 0 | 806 735 047 | 0 |
-| + | 836 914 974 | 0 | 836 914 974 | 0 |
-| Totaux | 806 735 047 | 0 | 806 735 047 | 0 |
-| + | 836 914 974 | 0 | 836 914 974 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2026 | 806 735 047 | 0 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 | 836 914 974 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 806 735 047 | 0 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 | 836 914 974 | 0 |
+| Totaux | LFI 2026 | 806 735 047 | 0 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 | 836 914 974 | 0 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1705,38 +1697,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p062-t236 pages=62 -->
+<!-- tableau id=p062-t236 pages=62 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 751 444 288 |  | 751 444 288 |  |
-| + | 778 207 619 |  | 778 207 619 |  |
-| + | 810 431 565 |  | 810 431 565 |  |
-| + | 838 426 051 |  | 838 426 051 |  |
-| Totaux | 751 444 288 |  | 751 444 288 |  |
-| + | 778 207 619 |  | 778 207 619 |  |
-| + | 810 431 565 |  | 810 431 565 |  |
-| + | 838 426 051 |  | 838 426 051 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 751 444 288 |  | 751 444 288 |  |
+| + | PLF 2027 | 778 207 619 |  | 778 207 619 |  |
+| + | Prévision indicative 2028 | 810 431 565 |  | 810 431 565 |  |
+| + | Prévision indicative 2029 | 838 426 051 |  | 838 426 051 |  |
+| Totaux | LFI 2026 | 751 444 288 |  | 751 444 288 |  |
+| + | PLF 2027 | 778 207 619 |  | 778 207 619 |  |
+| + | Prévision indicative 2028 | 810 431 565 |  | 810 431 565 |  |
+| + | Prévision indicative 2029 | 838 426 051 |  | 838 426 051 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p062-t511 pages=62 -->
+<!-- tableau id=p062-t511 pages=62 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 751 444 288 | 0 | 751 444 288 | 0 |
-| + | 778 207 619 | 0 | 778 207 619 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 751 444 288 | 0 | 751 444 288 | 0 |
-| + | 778 207 619 | 0 | 778 207 619 | 0 |
-| Totaux | 751 444 288 | 0 | 751 444 288 | 0 |
-| + | 778 207 619 | 0 | 778 207 619 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 751 444 288 | 0 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 | 778 207 619 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 751 444 288 | 0 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 | 778 207 619 | 0 |
+| Totaux | LFI 2026 | 751 444 288 | 0 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 | 778 207 619 | 0 |
 <!-- /tableau -->
 
 <!-- p. 63 -->

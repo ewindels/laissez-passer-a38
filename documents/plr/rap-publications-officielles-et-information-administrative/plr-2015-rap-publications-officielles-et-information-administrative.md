@@ -356,24 +356,24 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p016-t243 pages=16 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| 623 – Édition et diffusion |  | 77 340 354 |  | 64 069 015 |
-| + | 65 554 592 | 63 200 693 | 50 759 137 | 55 029 518 |
-| › 01 – Diffusion légale |  | 8 795 000 |  | 8 795 000 |
-| + | 9 720 995 | 9 187 990 | 8 965 674 | 8 984 704 |
-| › 02 – Information administrative, édition publique et promotion (libellé modifié) |  | 68 545 354 |  | 55 274 015 |
-| + | 55 833 597 | 54 012 703 | 41 793 463 | 46 044 814 |
-| 624 – Pilotage et ressources humaines (libellé modifié) |  | 124 362 163 |  | 125 653 942 |
-| + | 124 641 421 | 118 353 293 | 126 340 149 | 117 795 154 |
-| › 01 – Pilotage, modernisation et activités numériques |  | 6 613 879 |  | 7 905 658 |
-| + | 7 409 598 | 6 569 485 | 9 117 045 | 6 409 108 |
-| › 02 – Promotion et distribution des publications |  |  |  |  |
-| › 03 – Dépenses de personnel |  | 75 014 284 |  | 75 014 284 |
-| + | 72 797 544 | 72 086 216 | 72 797 544 | 72 086 216 |
-| › 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels (nouveau) |  | 42 734 000 |  | 42 734 000 |
-| + | 44 434 279 | 39 697 592 | 44 425 560 | 39 299 830 |
+<!-- tableau id=p016-t243 pages=16 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 623 – Édition et diffusion | Prévision LFI y.c. FDC et ADP |  | 77 340 354 |  | 64 069 015 |
+| + | Consommation | 65 554 592 | 63 200 693 | 50 759 137 | 55 029 518 |
+| › 01 – Diffusion légale | Prévision LFI y.c. FDC et ADP |  | 8 795 000 |  | 8 795 000 |
+| + | Consommation | 9 720 995 | 9 187 990 | 8 965 674 | 8 984 704 |
+| › 02 – Information administrative, édition publique et promotion (libellé modifié) | Prévision LFI y.c. FDC et ADP |  | 68 545 354 |  | 55 274 015 |
+| + | Consommation | 55 833 597 | 54 012 703 | 41 793 463 | 46 044 814 |
+| 624 – Pilotage et ressources humaines (libellé modifié) | Prévision LFI y.c. FDC et ADP |  | 124 362 163 |  | 125 653 942 |
+| + | Consommation | 124 641 421 | 118 353 293 | 126 340 149 | 117 795 154 |
+| › 01 – Pilotage, modernisation et activités numériques | Prévision LFI y.c. FDC et ADP |  | 6 613 879 |  | 7 905 658 |
+| + | Consommation | 7 409 598 | 6 569 485 | 9 117 045 | 6 409 108 |
+| › 02 – Promotion et distribution des publications |  |  |  |  |  |
+| › 03 – Dépenses de personnel | Prévision LFI y.c. FDC et ADP |  | 75 014 284 |  | 75 014 284 |
+| + | Consommation | 72 797 544 | 72 086 216 | 72 797 544 | 72 086 216 |
+| › 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels (nouveau) | Prévision LFI y.c. FDC et ADP |  | 42 734 000 |  | 42 734 000 |
+| + | Consommation | 44 434 279 | 39 697 592 | 44 425 560 | 39 299 830 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

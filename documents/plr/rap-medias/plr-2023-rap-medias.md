@@ -297,27 +297,27 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 350 759 363 | 372 049 399 | 350 759 363 | 371 009 279 |
-| + | 274 970 484 | 398 849 427 | 290 475 732 | 390 378 530 |
-| 01 – Relations financières avec l'AFP | 134 976 239 | 134 976 239 | 134 976 239 | 134 976 239 |
-| + | 134 981 640 | 134 976 239 | 134 981 639 | 134 976 239 |
-| 02 – Aides à la presse | 179 186 325 | 197 542 361 | 179 186 325 | 196 502 241 |
-| + | 102 747 551 | 225 167 576 | 118 253 559 | 216 743 439 |
-| 05 – Soutien aux médias de proximité | 1 831 660 | 1 831 660 | 1 831 660 | 1 831 660 |
-| + | 1 805 643 | 1 893 600 | 1 805 643 | 1 893 600 |
-| 06 – Soutien à l'expression radiophonique locale | 33 098 639 | 36 032 639 | 33 098 639 | 36 032 639 |
-| + | 33 769 151 | 35 145 512 | 33 768 391 | 35 098 752 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
-| + | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
-| 334 – Livre et industries culturelles | 347 413 280 | 330 337 709 | 324 388 626 | 333 851 042 |
-| + | 352 500 983 | 332 805 663 | 335 427 129 | 335 268 701 |
-| 01 – Livre et lecture | 319 710 694 | 300 673 721 | 296 686 040 | 304 187 054 |
-| + | 321 712 848 | 305 314 693 | 304 538 468 | 307 508 101 |
-| 02 – Industries culturelles | 27 702 586 | 29 663 988 | 27 702 586 | 29 663 988 |
-| + | 30 788 136 | 27 490 970 | 30 888 661 | 27 760 601 |
+<!-- tableau id=p016-t239 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | Prévision LFI y.c. FdC et AdP | 350 759 363 | 372 049 399 | 350 759 363 | 371 009 279 |
+| + | Consommation | 274 970 484 | 398 849 427 | 290 475 732 | 390 378 530 |
+| 01 – Relations financières avec l'AFP | Prévision LFI y.c. FdC et AdP | 134 976 239 | 134 976 239 | 134 976 239 | 134 976 239 |
+| + | Consommation | 134 981 640 | 134 976 239 | 134 981 639 | 134 976 239 |
+| 02 – Aides à la presse | Prévision LFI y.c. FdC et AdP | 179 186 325 | 197 542 361 | 179 186 325 | 196 502 241 |
+| + | Consommation | 102 747 551 | 225 167 576 | 118 253 559 | 216 743 439 |
+| 05 – Soutien aux médias de proximité | Prévision LFI y.c. FdC et AdP | 1 831 660 | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation | 1 805 643 | 1 893 600 | 1 805 643 | 1 893 600 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI y.c. FdC et AdP | 33 098 639 | 36 032 639 | 33 098 639 | 36 032 639 |
+| + | Consommation | 33 769 151 | 35 145 512 | 33 768 391 | 35 098 752 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI y.c. FdC et AdP | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
+| 334 – Livre et industries culturelles | Prévision LFI y.c. FdC et AdP | 347 413 280 | 330 337 709 | 324 388 626 | 333 851 042 |
+| + | Consommation | 352 500 983 | 332 805 663 | 335 427 129 | 335 268 701 |
+| 01 – Livre et lecture | Prévision LFI y.c. FdC et AdP | 319 710 694 | 300 673 721 | 296 686 040 | 304 187 054 |
+| + | Consommation | 321 712 848 | 305 314 693 | 304 538 468 | 307 508 101 |
+| 02 – Industries culturelles | Prévision LFI y.c. FdC et AdP | 27 702 586 | 29 663 988 | 27 702 586 | 29 663 988 |
+| + | Consommation | 30 788 136 | 27 490 970 | 30 888 661 | 27 760 601 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -325,35 +325,35 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p017-t239 pages=17 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 350 759 363 | 372 049 399 | 350 759 363 | 371 009 279 |
-| + | 274 970 484 | 398 849 427 | 290 475 732 | 390 378 530 |
-| › Titre 3. Dépenses de fonctionnement | 21 782 374 | 21 782 374 | 21 782 374 | 21 782 374 |
-| + | 22 074 633 | 22 907 277 | 22 170 226 | 22 585 731 |
-| › Titre 6. Dépenses d’intervention | 328 976 989 | 350 267 025 | 328 976 989 | 349 226 905 |
-| + | 252 895 852 | 375 942 149 | 268 305 506 | 367 792 799 |
-| 334 – Livre et industries culturelles | 347 413 280 | 330 337 709 | 324 388 626 | 333 851 042 |
-| + | 352 500 983 | 332 805 663 | 335 427 129 | 335 268 701 |
-| › Titre 3. Dépenses de fonctionnement | 263 682 995 | 271 983 984 | 263 682 995 | 271 983 984 |
-| + | 299 360 018 | 280 018 457 | 270 025 925 | 281 808 445 |
-| › Titre 5. Dépenses d’investissement | 0 | 30 829 035 | 0 | 36 652 368 |
-| + | 3 170 000 | 1 690 000 | 9 265 000 | 400 000 |
-| › Titre 6. Dépenses d’intervention | 20 064 690 | 27 524 690 | 20 064 690 | 25 214 690 |
-| + | 21 524 180 | 18 729 622 | 21 626 685 | 19 002 673 |
-| › Titre 7. Dépenses d’opérations financières | 63 665 595 | 0 | 40 640 941 | 0 |
-| + | 28 446 785 | 32 367 584 | 34 509 518 | 34 057 584 |
-| Total | 698 172 643 | 702 387 108 | 675 147 989 | 704 860 321 |
-| + | 627 471 468 | 731 655 090 | 625 902 861 | 725 647 232 |
-| Titre 3. Dépenses de fonctionnement | 285 465 369 | 293 766 358 | 285 465 369 | 293 766 358 |
-| + | 321 434 651 | 302 925 735 | 292 196 152 | 304 394 175 |
-| Titre 5. Dépenses d’investissement | 0 | 30 829 035 | 0 | 36 652 368 |
-| + | 3 170 000 | 1 690 000 | 9 265 000 | 400 000 |
-| Titre 6. Dépenses d’intervention | 349 041 679 | 377 791 715 | 349 041 679 | 374 441 595 |
-| + | 274 420 032 | 394 671 771 | 289 932 191 | 386 795 472 |
-| Titre 7. Dépenses d’opérations financières | 63 665 595 | 0 | 40 640 941 | 0 |
-| + | 28 446 785 | 32 367 584 | 34 509 518 | 34 057 584 |
+<!-- tableau id=p017-t239 pages=17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | Prévision LFI y.c. FdC et AdP | 350 759 363 | 372 049 399 | 350 759 363 | 371 009 279 |
+| + | Consommation | 274 970 484 | 398 849 427 | 290 475 732 | 390 378 530 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 21 782 374 | 21 782 374 | 21 782 374 | 21 782 374 |
+| + | Consommation | 22 074 633 | 22 907 277 | 22 170 226 | 22 585 731 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 328 976 989 | 350 267 025 | 328 976 989 | 349 226 905 |
+| + | Consommation | 252 895 852 | 375 942 149 | 268 305 506 | 367 792 799 |
+| 334 – Livre et industries culturelles | Prévision LFI y.c. FdC et AdP | 347 413 280 | 330 337 709 | 324 388 626 | 333 851 042 |
+| + | Consommation | 352 500 983 | 332 805 663 | 335 427 129 | 335 268 701 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 263 682 995 | 271 983 984 | 263 682 995 | 271 983 984 |
+| + | Consommation | 299 360 018 | 280 018 457 | 270 025 925 | 281 808 445 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 30 829 035 | 0 | 36 652 368 |
+| + | Consommation | 3 170 000 | 1 690 000 | 9 265 000 | 400 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 20 064 690 | 27 524 690 | 20 064 690 | 25 214 690 |
+| + | Consommation | 21 524 180 | 18 729 622 | 21 626 685 | 19 002 673 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 63 665 595 | 0 | 40 640 941 | 0 |
+| + | Consommation | 28 446 785 | 32 367 584 | 34 509 518 | 34 057 584 |
+| Total | Prévision LFI y.c. FdC et AdP | 698 172 643 | 702 387 108 | 675 147 989 | 704 860 321 |
+| + | Consommation | 627 471 468 | 731 655 090 | 625 902 861 | 725 647 232 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 285 465 369 | 293 766 358 | 285 465 369 | 293 766 358 |
+| + | Consommation | 321 434 651 | 302 925 735 | 292 196 152 | 304 394 175 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 30 829 035 | 0 | 36 652 368 |
+| + | Consommation | 3 170 000 | 1 690 000 | 9 265 000 | 400 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 349 041 679 | 377 791 715 | 349 041 679 | 374 441 595 |
+| + | Consommation | 274 420 032 | 394 671 771 | 289 932 191 | 386 795 472 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 63 665 595 | 0 | 40 640 941 | 0 |
+| + | Consommation | 28 446 785 | 32 367 584 | 34 509 518 | 34 057 584 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -640,50 +640,50 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p029-t244 pages=29 -->
+<!-- tableau id=p029-t244 pages=29 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
-| + | 21 655 380 | 113 320 859 | 134 976 239 |  |
-| 02 – Aides à la presse |  | 197 542 361 | 197 542 361 | 197 542 361 |
-| + | 1 192 348 | 223 975 228 | 225 167 576 |  |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 | 1 831 660 |
-| + |  | 1 893 600 | 1 893 600 |  |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 35 905 645 | 36 032 639 | 36 032 639 |
-| + | 59 550 | 35 085 962 | 35 145 512 |  |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 | 1 666 500 |  |
-| Total des AE prévues en LFI 21 782 374 350 267 025 |  |  | 372 049 399 | 372 049 399 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+40 331 360 (hors titre 2) |  | \+40 331 360 |  |
-| Total des AE ouvertes | 412 380 759 (hors titre 2) |  | 412 380 759 |  |
-| Total des AE consommées 22 907 277 375 942 149 |  |  | 398 849 427 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2023 | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
+| + | Consommation 2023 | 21 655 380 | 113 320 859 | 134 976 239 |  |
+| 02 – Aides à la presse | Prévision LFI 2023 |  | 197 542 361 | 197 542 361 | 197 542 361 |
+| + | Consommation 2023 | 1 192 348 | 223 975 228 | 225 167 576 |  |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2023 |  | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation 2023 |  | 1 893 600 | 1 893 600 |  |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2023 | 126 994 | 35 905 645 | 36 032 639 | 36 032 639 |
+| + | Consommation 2023 | 59 550 | 35 085 962 | 35 145 512 |  |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2023 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2023 |  | 1 666 500 | 1 666 500 |  |
+| Total des AE prévues en LFI 21 782 374 350 267 025 |  |  |  | 372 049 399 | 372 049 399 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+40 331 360 (hors titre 2) |  | \+40 331 360 |  |
+| Total des AE ouvertes |  | 412 380 759 (hors titre 2) |  | 412 380 759 |  |
+| Total des AE consommées 22 907 277 375 942 149 |  |  |  | 398 849 427 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t516 pages=29 -->
+<!-- tableau id=p029-t516 pages=29 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
-| + | 21 655 380 | 113 320 859 | 134 976 239 |  |
-| 02 – Aides à la presse |  | 196 502 241 | 196 502 241 | 196 502 241 |
-| + | 917 561 | 215 825 878 | 216 743 439 |  |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 | 1 831 660 |
-| + |  | 1 893 600 | 1 893 600 |  |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 35 905 645 | 36 032 639 | 36 032 639 |
-| + | 12 790 | 35 085 962 | 35 098 752 |  |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 | 1 666 500 |  |
-| Total des CP prévus en LFI 21 782 374 349 226 905 |  |  | 371 009 279 | 371 009 279 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+32 122 780 (hors titre 2) |  | \+32 122 780 |  |
-| Total des CP ouverts | 403 132 059 (hors titre 2) |  | 403 132 059 |  |
-| Total des CP consommés 22 585 731 367 792 799 |  |  | 390 378 530 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2023 | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
+| + | Consommation 2023 | 21 655 380 | 113 320 859 | 134 976 239 |  |
+| 02 – Aides à la presse | Prévision LFI 2023 |  | 196 502 241 | 196 502 241 | 196 502 241 |
+| + | Consommation 2023 | 917 561 | 215 825 878 | 216 743 439 |  |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2023 |  | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation 2023 |  | 1 893 600 | 1 893 600 |  |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2023 | 126 994 | 35 905 645 | 36 032 639 | 36 032 639 |
+| + | Consommation 2023 | 12 790 | 35 085 962 | 35 098 752 |  |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2023 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2023 |  | 1 666 500 | 1 666 500 |  |
+| Total des CP prévus en LFI 21 782 374 349 226 905 |  |  |  | 371 009 279 | 371 009 279 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+32 122 780 (hors titre 2) |  | \+32 122 780 |  |
+| Total des CP ouverts |  | 403 132 059 (hors titre 2) |  | 403 132 059 |  |
+| Total des CP consommés 22 585 731 367 792 799 |  |  |  | 390 378 530 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -693,44 +693,44 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t245 pages=30 -->
+<!-- tableau id=p030-t245 pages=30 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
-| + | 21 660 781 | 113 320 859 |  | 134 981 640 |
-| 02 – Aides à la presse |  | 179 186 325 | 179 186 325 | 179 186 325 |
-| + | 412 434 | 102 335 117 |  | 102 747 551 |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 | 1 831 660 |
-| + |  | 1 805 643 |  | 1 805 643 |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 32 971 645 | 33 098 639 | 33 098 639 |
-| + | 1 418 | 33 767 733 |  | 33 769 151 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 |  | 1 666 500 |
-| Total des AE prévues en LFI 21 782 374 328 976 989 |  |  | 350 759 363 | 350 759 363 |
-| Total des AE consommées 22 074 633 252 895 852 |  |  |  | 274 970 484 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2022 | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
+| + | Consommation 2022 | 21 660 781 | 113 320 859 |  | 134 981 640 |
+| 02 – Aides à la presse | Prévision LFI 2022 |  | 179 186 325 | 179 186 325 | 179 186 325 |
+| + | Consommation 2022 | 412 434 | 102 335 117 |  | 102 747 551 |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2022 |  | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation 2022 |  | 1 805 643 |  | 1 805 643 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2022 | 126 994 | 32 971 645 | 33 098 639 | 33 098 639 |
+| + | Consommation 2022 | 1 418 | 33 767 733 |  | 33 769 151 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2022 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2022 |  | 1 666 500 |  | 1 666 500 |
+| Total des AE prévues en LFI 21 782 374 328 976 989 |  |  |  | 350 759 363 | 350 759 363 |
+| Total des AE consommées 22 074 633 252 895 852 |  |  |  |  | 274 970 484 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t476 pages=30 -->
+<!-- tableau id=p030-t476 pages=30 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
-| + | 21 660 780 | 113 320 859 |  | 134 981 639 |
-| 02 – Aides à la presse |  | 179 186 325 | 179 186 325 | 179 186 325 |
-| + | 508 788 | 117 744 771 |  | 118 253 559 |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 | 1 831 660 |
-| + |  | 1 805 643 |  | 1 805 643 |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 32 971 645 | 33 098 639 | 33 098 639 |
-| + | 658 | 33 767 733 |  | 33 768 391 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 |  | 1 666 500 |
-| Total des CP prévus en LFI 21 782 374 328 976 989 |  |  | 350 759 363 | 350 759 363 |
-| Total des CP consommés 22 170 226 268 305 506 |  |  |  | 290 475 732 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2022 | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
+| + | Consommation 2022 | 21 660 780 | 113 320 859 |  | 134 981 639 |
+| 02 – Aides à la presse | Prévision LFI 2022 |  | 179 186 325 | 179 186 325 | 179 186 325 |
+| + | Consommation 2022 | 508 788 | 117 744 771 |  | 118 253 559 |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2022 |  | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation 2022 |  | 1 805 643 |  | 1 805 643 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2022 | 126 994 | 32 971 645 | 33 098 639 | 33 098 639 |
+| + | Consommation 2022 | 658 | 33 767 733 |  | 33 768 391 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2022 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2022 |  | 1 666 500 |  | 1 666 500 |
+| Total des CP prévus en LFI 21 782 374 328 976 989 |  |  |  | 350 759 363 | 350 759 363 |
+| Total des CP consommés 22 170 226 268 305 506 |  |  |  |  | 290 475 732 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -885,28 +885,26 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p035-t254 pages=35 -->
+<!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |
-| 01 – Relations financières avec l'AFP |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
-| + |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
-| 02 – Aides à la presse |  | 197 542 361 | 197 542 361 |  | 196 502 241 | 196 502 241 |
-| + |  | 225 167 576 | 225 167 576 |  | 216 743 439 | 216 743 439 |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 |  | 1 831 660 | 1 831 660 |
-| + |  | 1 893 600 | 1 893 600 |  | 1 893 600 | 1 893 600 |
-| 06 – Soutien à l'expression radiophonique locale |  | 36 032 639 | 36 032 639 |  | 36 032 639 | 36 032 639 |
-| + |  | 35 145 512 | 35 145 512 |  | 35 098 752 | 35 098 752 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
-| Total des crédits prévus en LFI * | 0 | 372 049 399 | 372 049 399 | 0 | 371 009 279 | 371 009 279 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+40 331 360 | \+40 331 360 |  | \+32 122 780 | \+32 122 780 |
-| Total des crédits ouverts | 0 | 412 380 759 | 412 380 759 | 0 | 403 132 059 | 403 132 059 |
-| Total des crédits consommés | 0 | 398 849 427 | 398 849 427 | 0 | 390 378 530 | 390 378 530 |
-| Crédits ouverts - crédits consommés |  | \+13 531 332 | \+13 531 332 |  | \+12 753 529 | \+12 753 529 |
+| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
+| + | Consommation |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
+| 02 – Aides à la presse | Prévision LFI |  | 197 542 361 | 197 542 361 |  | 196 502 241 | 196 502 241 |
+| + | Consommation |  | 225 167 576 | 225 167 576 |  | 216 743 439 | 216 743 439 |
+| 05 – Soutien aux médias de proximité | Prévision LFI |  | 1 831 660 | 1 831 660 |  | 1 831 660 | 1 831 660 |
+| + | Consommation |  | 1 893 600 | 1 893 600 |  | 1 893 600 | 1 893 600 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI |  | 36 032 639 | 36 032 639 |  | 36 032 639 | 36 032 639 |
+| + | Consommation |  | 35 145 512 | 35 145 512 |  | 35 098 752 | 35 098 752 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
+| + | Consommation |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
+| Total des crédits prévus en LFI * |  | 0 | 372 049 399 | 372 049 399 | 0 | 371 009 279 | 371 009 279 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+40 331 360 | \+40 331 360 |  | \+32 122 780 | \+32 122 780 |
+| Total des crédits ouverts |  | 0 | 412 380 759 | 412 380 759 | 0 | 403 132 059 | 403 132 059 |
+| Total des crédits consommés |  | 0 | 398 849 427 | 398 849 427 | 0 | 390 378 530 | 390 378 530 |
+| Crédits ouverts - crédits consommés |  |  | \+13 531 332 | \+13 531 332 |  | \+12 753 529 | \+12 753 529 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1604,38 +1602,38 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p060-t244 pages=60 -->
+<!-- tableau id=p060-t244 pages=60 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 244 208 787 | 30 829 035 | 25 635 899 |  | 300 673 721 | 300 673 721 |
-| + | 252 920 487 | 1 690 000 | 18 336 622 | 32 367 584 | 305 314 693 |  |
-| 02 – Industries culturelles | 27 775 197 |  | 1 888 791 |  | 29 663 988 | 29 663 988 |
-| + | 27 097 970 |  | 393 000 |  | 27 490 970 |  |
-| Total des AE prévues en LFI 271 983 984 30 829 035 27 524 690 0 |  |  |  |  | 330 337 709 | 330 337 709 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  | \+3 499 898 (hors titre 2) |  |  | \+3 499 898 |  |
-| Total des AE ouvertes |  | 333 837 607 (hors titre 2) |  |  | 333 837 607 |  |
-| Total des AE consommées 280 018 457 1 690 000 18 729 622 32 367 584 |  |  |  |  | 332 805 663 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2023 | 244 208 787 | 30 829 035 | 25 635 899 |  | 300 673 721 | 300 673 721 |
+| + | Consommation 2023 | 252 920 487 | 1 690 000 | 18 336 622 | 32 367 584 | 305 314 693 |  |
+| 02 – Industries culturelles | Prévision LFI 2023 | 27 775 197 |  | 1 888 791 |  | 29 663 988 | 29 663 988 |
+| + | Consommation 2023 | 27 097 970 |  | 393 000 |  | 27 490 970 |  |
+| Total des AE prévues en LFI 271 983 984 30 829 035 27 524 690 0 |  |  |  |  |  | 330 337 709 | 330 337 709 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | \+3 499 898 (hors titre 2) |  |  | \+3 499 898 |  |
+| Total des AE ouvertes |  |  | 333 837 607 (hors titre 2) |  |  | 333 837 607 |  |
+| Total des AE consommées 280 018 457 1 690 000 18 729 622 32 367 584 |  |  |  |  |  | 332 805 663 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p060-t459 pages=60 -->
+<!-- tableau id=p060-t459 pages=60 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 244 208 787 | 36 652 368 | 23 325 899 |  | 304 187 054 | 304 187 054 |
-| + | 254 710 475 | 400 000 | 18 340 042 | 34 057 584 | 307 508 101 |  |
-| 02 – Industries culturelles | 27 775 197 |  | 1 888 791 |  | 29 663 988 | 29 663 988 |
-| + | 27 097 970 |  | 662 631 |  | 27 760 601 |  |
-| Total des CP prévus en LFI 271 983 984 36 652 368 25 214 690 0 |  |  |  |  | 333 851 042 | 333 851 042 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  | \+2 973 509 (hors titre 2) |  |  | \+2 973 509 |  |
-| Total des CP ouverts |  | 336 824 551 (hors titre 2) |  |  | 336 824 551 |  |
-| Total des CP consommés 281 808 445 400 000 19 002 673 34 057 584 |  |  |  |  | 335 268 701 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2023 | 244 208 787 | 36 652 368 | 23 325 899 |  | 304 187 054 | 304 187 054 |
+| + | Consommation 2023 | 254 710 475 | 400 000 | 18 340 042 | 34 057 584 | 307 508 101 |  |
+| 02 – Industries culturelles | Prévision LFI 2023 | 27 775 197 |  | 1 888 791 |  | 29 663 988 | 29 663 988 |
+| + | Consommation 2023 | 27 097 970 |  | 662 631 |  | 27 760 601 |  |
+| Total des CP prévus en LFI 271 983 984 36 652 368 25 214 690 0 |  |  |  |  |  | 333 851 042 | 333 851 042 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | \+2 973 509 (hors titre 2) |  |  | \+2 973 509 |  |
+| Total des CP ouverts |  |  | 336 824 551 (hors titre 2) |  |  | 336 824 551 |  |
+| Total des CP consommés 281 808 445 400 000 19 002 673 34 057 584 |  |  |  |  |  | 335 268 701 |  |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1645,32 +1643,32 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p061-t244 pages=61 -->
+<!-- tableau id=p061-t244 pages=61 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 236 873 115 |  | 19 171 984 | 63 665 595 | 319 710 694 | 319 710 694 |
-| + | 273 260 081 | 3 170 000 | 16 835 982 | 28 446 785 |  | 321 712 848 |
-| 02 – Industries culturelles | 26 809 880 |  | 892 706 |  | 27 702 586 | 27 702 586 |
-| + | 26 099 937 |  | 4 688 199 |  |  | 30 788 136 |
-| Total des AE prévues en LFI 263 682 995 0 20 064 690 63 665 595 |  |  |  |  | 347 413 280 | 347 413 280 |
-| Total des AE consommées 299 360 018 3 170 000 21 524 180 28 446 785 |  |  |  |  |  | 352 500 983 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2022 | 236 873 115 |  | 19 171 984 | 63 665 595 | 319 710 694 | 319 710 694 |
+| + | Consommation 2022 | 273 260 081 | 3 170 000 | 16 835 982 | 28 446 785 |  | 321 712 848 |
+| 02 – Industries culturelles | Prévision LFI 2022 | 26 809 880 |  | 892 706 |  | 27 702 586 | 27 702 586 |
+| + | Consommation 2022 | 26 099 937 |  | 4 688 199 |  |  | 30 788 136 |
+| Total des AE prévues en LFI 263 682 995 0 20 064 690 63 665 595 |  |  |  |  |  | 347 413 280 | 347 413 280 |
+| Total des AE consommées 299 360 018 3 170 000 21 524 180 28 446 785 |  |  |  |  |  |  | 352 500 983 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p061-t410 pages=61 -->
+<!-- tableau id=p061-t410 pages=61 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 236 873 115 |  | 19 171 984 | 40 640 941 | 296 686 040 | 296 686 040 |
-| + | 243 925 988 | 9 265 000 | 16 837 962 | 34 509 518 |  | 304 538 468 |
-| 02 – Industries culturelles | 26 809 880 |  | 892 706 |  | 27 702 586 | 27 702 586 |
-| + | 26 099 937 |  | 4 788 724 |  |  | 30 888 661 |
-| Total des CP prévus en LFI 263 682 995 0 20 064 690 40 640 941 |  |  |  |  | 324 388 626 | 324 388 626 |
-| Total des CP consommés 270 025 925 9 265 000 21 626 685 34 509 518 |  |  |  |  |  | 335 427 129 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2022 | 236 873 115 |  | 19 171 984 | 40 640 941 | 296 686 040 | 296 686 040 |
+| + | Consommation 2022 | 243 925 988 | 9 265 000 | 16 837 962 | 34 509 518 |  | 304 538 468 |
+| 02 – Industries culturelles | Prévision LFI 2022 | 26 809 880 |  | 892 706 |  | 27 702 586 | 27 702 586 |
+| + | Consommation 2022 | 26 099 937 |  | 4 788 724 |  |  | 30 888 661 |
+| Total des CP prévus en LFI 263 682 995 0 20 064 690 40 640 941 |  |  |  |  |  | 324 388 626 | 324 388 626 |
+| Total des CP consommés 270 025 925 9 265 000 21 626 685 34 509 518 |  |  |  |  |  |  | 335 427 129 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1794,20 +1792,20 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p065-t254 pages=65 -->
+<!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture |  | 300 673 721 | 300 673 721 |  | 304 187 054 | 304 187 054 |
-| + |  | 305 314 693 | 305 314 693 |  | 307 508 101 | 307 508 101 |
-| 02 – Industries culturelles |  | 29 663 988 | 29 663 988 |  | 29 663 988 | 29 663 988 |
-| + |  | 27 490 970 | 27 490 970 |  | 27 760 601 | 27 760 601 |
-| Total des crédits prévus en LFI * | 0 | 330 337 709 | 330 337 709 | 0 | 333 851 042 | 333 851 042 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+3 499 898 | \+3 499 898 |  | \+2 973 509 | \+2 973 509 |
-| Total des crédits ouverts | 0 | 333 837 607 | 333 837 607 | 0 | 336 824 551 | 336 824 551 |
-| Total des crédits consommés | 0 | 332 805 663 | 332 805 663 | 0 | 335 268 701 | 335 268 701 |
-| Crédits ouverts - crédits consommés |  | \+1 031 944 | \+1 031 944 |  | \+1 555 850 | \+1 555 850 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI |  | 300 673 721 | 300 673 721 |  | 304 187 054 | 304 187 054 |
+| + | Consommation |  | 305 314 693 | 305 314 693 |  | 307 508 101 | 307 508 101 |
+| 02 – Industries culturelles | Prévision LFI |  | 29 663 988 | 29 663 988 |  | 29 663 988 | 29 663 988 |
+| + | Consommation |  | 27 490 970 | 27 490 970 |  | 27 760 601 | 27 760 601 |
+| Total des crédits prévus en LFI * |  | 0 | 330 337 709 | 330 337 709 | 0 | 333 851 042 | 333 851 042 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+3 499 898 | \+3 499 898 |  | \+2 973 509 | \+2 973 509 |
+| Total des crédits ouverts |  | 0 | 333 837 607 | 333 837 607 | 0 | 336 824 551 | 336 824 551 |
+| Total des crédits consommés |  | 0 | 332 805 663 | 332 805 663 | 0 | 335 268 701 | 335 268 701 |
+| Crédits ouverts - crédits consommés |  |  | \+1 031 944 | \+1 031 944 |  | \+1 555 850 | \+1 555 850 |
 
 * hors FdC et AdP pour les montants de la LFI Au cours de l’année 2023, le solde des mouvements réglementaires et législatifs a augmenté les crédits ouverts à hauteur de 3 499 898 € en AE et de 2 973 509 € en CP.
 <!-- /tableau -->

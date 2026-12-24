@@ -67,39 +67,39 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p007-t262 pages=7 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 501 – Présidence de la République | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| 01 – Présidence de la République | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| 511 – Assemblée nationale | 607 647 569 |  |  | 607 647 569 |  |  |
-| + | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
-| 01 – Assemblée nationale | 607 647 569 |  |  | 607 647 569 |  |  |
-| + | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
-| 521 – Sénat | 353 470 900 |  |  | 353 470 900 |  |  |
-| + | 360 540 300 | \+2,00 % |  | 360 540 300 | \+2,00 % |  |
-| 01 – Sénat | 341 864 000 |  |  | 341 864 000 |  |  |
-| + | 349 100 300 | \+2,12 % |  | 349 100 300 | \+2,12 % |  |
-| 02 – Jardin du Luxembourg | 11 606 900 |  |  | 11 606 900 |  |  |
-| + | 11 440 000 | -1,44 % |  | 11 440 000 | -1,44 % |  |
-| 541 – La Chaîne parlementaire | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| 01 – La Chaîne parlementaire - Assemblée nationale | 17 798 900 |  |  | 17 798 900 |  |  |
-| + | 17 798 900 |  |  | 17 798 900 |  |  |
-| 02 – Public Sénat | 17 798 000 |  |  | 17 798 000 |  |  |
-| + | 17 798 000 |  |  | 17 798 000 |  |  |
-| 531 – Conseil constitutionnel | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| 01 – Conseil constitutionnel | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| 533 – Cour de justice de la République | 900 000 |  |  | 900 000 |  |  |
-| + | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
-| 01 – Cour de justice de la République | 900 000 |  |  | 900 000 |  |  |
-| + | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
-| Totaux | 1 140 179 221 |  |  | 1 140 179 221 |  |  |
-| + | 1 163 981 572 | \+2,09 % |  | 1 159 381 572 | \+1,68 % |  |
+<!-- tableau id=p007-t262 pages=7 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 501 – Présidence de la République | LFI 2026 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | PLF 2027 | 122 563 852 |  |  | 122 563 852 |  |  |
+| 01 – Présidence de la République | LFI 2026 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | PLF 2027 | 122 563 852 |  |  | 122 563 852 |  |  |
+| 511 – Assemblée nationale | LFI 2026 | 607 647 569 |  |  | 607 647 569 |  |  |
+| + | PLF 2027 | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
+| 01 – Assemblée nationale | LFI 2026 | 607 647 569 |  |  | 607 647 569 |  |  |
+| + | PLF 2027 | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
+| 521 – Sénat | LFI 2026 | 353 470 900 |  |  | 353 470 900 |  |  |
+| + | PLF 2027 | 360 540 300 | \+2,00 % |  | 360 540 300 | \+2,00 % |  |
+| 01 – Sénat | LFI 2026 | 341 864 000 |  |  | 341 864 000 |  |  |
+| + | PLF 2027 | 349 100 300 | \+2,12 % |  | 349 100 300 | \+2,12 % |  |
+| 02 – Jardin du Luxembourg | LFI 2026 | 11 606 900 |  |  | 11 606 900 |  |  |
+| + | PLF 2027 | 11 440 000 | -1,44 % |  | 11 440 000 | -1,44 % |  |
+| 541 – La Chaîne parlementaire | LFI 2026 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | PLF 2027 | 35 596 900 |  |  | 35 596 900 |  |  |
+| 01 – La Chaîne parlementaire - Assemblée nationale | LFI 2026 | 17 798 900 |  |  | 17 798 900 |  |  |
+| + | PLF 2027 | 17 798 900 |  |  | 17 798 900 |  |  |
+| 02 – Public Sénat | LFI 2026 | 17 798 000 |  |  | 17 798 000 |  |  |
+| + | PLF 2027 | 17 798 000 |  |  | 17 798 000 |  |  |
+| 531 – Conseil constitutionnel | LFI 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | PLF 2027 | 20 000 000 |  |  | 20 000 000 |  |  |
+| 01 – Conseil constitutionnel | LFI 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | PLF 2027 | 20 000 000 |  |  | 20 000 000 |  |  |
+| 533 – Cour de justice de la République | LFI 2026 | 900 000 |  |  | 900 000 |  |  |
+| + | PLF 2027 | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
+| 01 – Cour de justice de la République | LFI 2026 | 900 000 |  |  | 900 000 |  |  |
+| + | PLF 2027 | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
+| Totaux | LFI 2026 | 1 140 179 221 |  |  | 1 140 179 221 |  |  |
+| + | PLF 2027 | 1 163 981 572 | \+2,09 % |  | 1 159 381 572 | \+1,68 % |  |
 <!-- /tableau -->
 
 <!-- p. 8 -->
@@ -107,65 +107,61 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p008-t169 pages=8 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 501 – Présidence de la République | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| + | 122 563 852 |  |  | 122 563 852 |  |  |
-| 511 – Assemblée nationale | 607 647 569 |  |  | 607 647 569 |  |  |
-| + | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
-| + | 630 647 029 | \+1,75 % |  | 630 647 029 | \+1,75 % |  |
-| + | 641 683 353 | \+1,75 % |  | 641 683 353 | \+1,75 % |  |
-| › Titre 1 – Dotations des pouvoirs publics | 607 647 569 |  |  | 607 647 569 |  |  |
-| + | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
-| + | 630 647 029 | \+1,75 % |  | 630 647 029 | \+1,75 % |  |
-| + | 641 683 353 | \+1,75 % |  | 641 683 353 | \+1,75 % |  |
-| 521 – Sénat | 353 470 900 |  |  | 353 470 900 |  |  |
-| + | 360 540 300 | \+2,00 % |  | 360 540 300 | \+2,00 % |  |
-| + | 360 540 300 |  |  | 360 540 300 |  |  |
-| + | 360 540 300 |  |  | 360 540 300 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 353 470 900 |  |  | 353 470 900 |  |  |
-| + | 360 540 300 | \+2,00 % |  | 360 540 300 | \+2,00 % |  |
-| + | 360 540 300 |  |  | 360 540 300 |  |  |
-| + | 360 540 300 |  |  | 360 540 300 |  |  |
-| 541 – La Chaîne parlementaire | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| + | 35 596 900 |  |  | 35 596 900 |  |  |
-| 531 – Conseil constitutionnel | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| + | 20 000 000 |  |  | 20 000 000 |  |  |
-| 533 – Cour de justice de la République | 900 000 |  |  | 900 000 |  |  |
-| + | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
-| + | 670 000 | -87,77 % |  | 670 000 | -23,86 % |  |
-| + | 670 000 |  |  | 670 000 |  |  |
-| › Titre 1 – Dotations des pouvoirs publics | 900 000 |  |  | 900 000 |  |  |
-| + | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
-| + | 670 000 | -87,77 % |  | 670 000 | -23,86 % |  |
-| + | 670 000 |  |  | 670 000 |  |  |
-| Totaux | 1 140 179 221 |  |  | 1 140 179 221 |  |  |
-| + | 1 163 981 572 | \+2,09 % |  | 1 159 381 572 | \+1,68 % |  |
-| + | 1 170 018 081 | \+0,52 % |  | 1 170 018 081 | \+0,92 % |  |
-| + | 1 181 054 405 | \+0,94 % |  | 1 181 054 405 | \+0,94 % |  |
+<!-- tableau id=p008-t169 pages=8 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 501 – Présidence de la République | LFI 2026 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | PLF 2027 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | Prévision indicative 2028 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | Prévision indicative 2029 | 122 563 852 |  |  | 122 563 852 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2026 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | PLF 2027 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | Prévision indicative 2028 | 122 563 852 |  |  | 122 563 852 |  |  |
+| + | Prévision indicative 2029 | 122 563 852 |  |  | 122 563 852 |  |  |
+| 511 – Assemblée nationale | LFI 2026 | 607 647 569 |  |  | 607 647 569 |  |  |
+| + | PLF 2027 | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
+| + | Prévision indicative 2028 | 630 647 029 | \+1,75 % |  | 630 647 029 | \+1,75 % |  |
+| + | Prévision indicative 2029 | 641 683 353 | \+1,75 % |  | 641 683 353 | \+1,75 % |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2026 | 607 647 569 |  |  | 607 647 569 |  |  |
+| + | PLF 2027 | 619 800 520 | \+2,00 % |  | 619 800 520 | \+2,00 % |  |
+| + | Prévision indicative 2028 | 630 647 029 | \+1,75 % |  | 630 647 029 | \+1,75 % |  |
+| + | Prévision indicative 2029 | 641 683 353 | \+1,75 % |  | 641 683 353 | \+1,75 % |  |
+| 521 – Sénat | LFI 2026 | 353 470 900 |  |  | 353 470 900 |  |  |
+| + | PLF 2027 | 360 540 300 | \+2,00 % |  | 360 540 300 | \+2,00 % |  |
+| + | Prévision indicative 2028 | 360 540 300 |  |  | 360 540 300 |  |  |
+| + | Prévision indicative 2029 | 360 540 300 |  |  | 360 540 300 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2026 | 353 470 900 |  |  | 353 470 900 |  |  |
+| + | PLF 2027 | 360 540 300 | \+2,00 % |  | 360 540 300 | \+2,00 % |  |
+| + | Prévision indicative 2028 | 360 540 300 |  |  | 360 540 300 |  |  |
+| + | Prévision indicative 2029 | 360 540 300 |  |  | 360 540 300 |  |  |
+| 541 – La Chaîne parlementaire | LFI 2026 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | PLF 2027 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | Prévision indicative 2028 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | Prévision indicative 2029 | 35 596 900 |  |  | 35 596 900 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2026 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | PLF 2027 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | Prévision indicative 2028 | 35 596 900 |  |  | 35 596 900 |  |  |
+| + | Prévision indicative 2029 | 35 596 900 |  |  | 35 596 900 |  |  |
+| 531 – Conseil constitutionnel | LFI 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | PLF 2027 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | Prévision indicative 2028 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | Prévision indicative 2029 | 20 000 000 |  |  | 20 000 000 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | PLF 2027 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | Prévision indicative 2028 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | Prévision indicative 2029 | 20 000 000 |  |  | 20 000 000 |  |  |
+| 533 – Cour de justice de la République | LFI 2026 | 900 000 |  |  | 900 000 |  |  |
+| + | PLF 2027 | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
+| + | Prévision indicative 2028 | 670 000 | -87,77 % |  | 670 000 | -23,86 % |  |
+| + | Prévision indicative 2029 | 670 000 |  |  | 670 000 |  |  |
+| › Titre 1 – Dotations des pouvoirs publics | LFI 2026 | 900 000 |  |  | 900 000 |  |  |
+| + | PLF 2027 | 5 480 000 | \+508,89 % |  | 880 000 | -2,22 % |  |
+| + | Prévision indicative 2028 | 670 000 | -87,77 % |  | 670 000 | -23,86 % |  |
+| + | Prévision indicative 2029 | 670 000 |  |  | 670 000 |  |  |
+| Totaux | LFI 2026 | 1 140 179 221 |  |  | 1 140 179 221 |  |  |
+| + | PLF 2027 | 1 163 981 572 | \+2,09 % |  | 1 159 381 572 | \+1,68 % |  |
+| + | Prévision indicative 2028 | 1 170 018 081 | \+0,52 % |  | 1 170 018 081 | \+0,92 % |  |
+| + | Prévision indicative 2029 | 1 181 054 405 | \+0,94 % |  | 1 181 054 405 | \+0,94 % |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->

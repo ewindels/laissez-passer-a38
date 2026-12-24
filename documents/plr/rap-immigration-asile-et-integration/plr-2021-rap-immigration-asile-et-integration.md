@@ -300,31 +300,31 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 565 855 828 | 1 339 066 642 | 1 450 324 514 | 1 430 168 381 |
-| + | 1 530 310 302 | 1 260 580 400 | 1 423 070 925 | 1 364 191 108 |
-| 01 – Circulation des étrangers et politique des visas | 763 153 | 520 000 | 763 153 | 520 000 |
-| + | 0 | 464 113 | 0 | 417 673 |
-| 02 – Garantie de l'exercice du droit d'asile | 1 399 553 268 | 1 193 726 847 | 1 274 283 954 | 1 288 161 960 |
-| + | 1 407 390 163 | 1 117 137 017 | 1 304 449 644 | 1 233 409 185 |
-| 03 – Lutte contre l'immigration irrégulière | 150 019 319 | 137 015 420 | 159 757 319 | 133 682 046 |
-| + | 113 177 679 | 127 148 982 | 111 933 578 | 118 409 735 |
-| 04 – Soutien | 15 520 088 | 7 804 375 | 15 520 088 | 7 804 375 |
-| + | 9 742 461 | 15 830 288 | 6 687 704 | 11 954 516 |
-| 104 – Intégration et accès à la nationalité française | 525 009 859 | 473 959 282 | 525 071 190 | 474 020 613 |
-| + | 391 858 231 | 443 104 347 | 391 288 557 | 442 252 772 |
-| 11 – Accueil des étrangers primo arrivants | 266 668 133 | 257 665 695 | 266 668 133 | 257 665 695 |
-| + | 191 432 067 | 233 836 616 | 191 432 066 | 233 835 316 |
-| 12 – Actions d'intégration des primo-arrivants | 63 357 544 | 64 397 562 | 63 357 544 | 64 397 562 |
-| + | 52 986 854 | 60 263 978 | 52 623 440 | 59 691 890 |
-| 14 – Accès à la nationalité française | 985 274 | 992 022 | 1 046 605 | 1 053 353 |
-| + | 968 399 | 1 518 333 | 973 870 | 1 344 989 |
-| 15 – Accompagnement des réfugiés | 185 860 908 | 142 766 003 | 185 860 908 | 142 766 003 |
-| + | 138 481 714 | 140 054 321 | 138 259 981 | 139 949 476 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | 8 138 000 | 8 138 000 | 8 138 000 | 8 138 000 |
-| + | 7 989 198 | 7 431 098 | 7 999 200 | 7 431 100 |
+<!-- tableau id=p014-t250 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | Prévision LFI y.c. FdC et AdP | 1 565 855 828 | 1 339 066 642 | 1 450 324 514 | 1 430 168 381 |
+| + | Consommation | 1 530 310 302 | 1 260 580 400 | 1 423 070 925 | 1 364 191 108 |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI y.c. FdC et AdP | 763 153 | 520 000 | 763 153 | 520 000 |
+| + | Consommation | 0 | 464 113 | 0 | 417 673 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI y.c. FdC et AdP | 1 399 553 268 | 1 193 726 847 | 1 274 283 954 | 1 288 161 960 |
+| + | Consommation | 1 407 390 163 | 1 117 137 017 | 1 304 449 644 | 1 233 409 185 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI y.c. FdC et AdP | 150 019 319 | 137 015 420 | 159 757 319 | 133 682 046 |
+| + | Consommation | 113 177 679 | 127 148 982 | 111 933 578 | 118 409 735 |
+| 04 – Soutien | Prévision LFI y.c. FdC et AdP | 15 520 088 | 7 804 375 | 15 520 088 | 7 804 375 |
+| + | Consommation | 9 742 461 | 15 830 288 | 6 687 704 | 11 954 516 |
+| 104 – Intégration et accès à la nationalité française | Prévision LFI y.c. FdC et AdP | 525 009 859 | 473 959 282 | 525 071 190 | 474 020 613 |
+| + | Consommation | 391 858 231 | 443 104 347 | 391 288 557 | 442 252 772 |
+| 11 – Accueil des étrangers primo arrivants | Prévision LFI y.c. FdC et AdP | 266 668 133 | 257 665 695 | 266 668 133 | 257 665 695 |
+| + | Consommation | 191 432 067 | 233 836 616 | 191 432 066 | 233 835 316 |
+| 12 – Actions d'intégration des primo-arrivants | Prévision LFI y.c. FdC et AdP | 63 357 544 | 64 397 562 | 63 357 544 | 64 397 562 |
+| + | Consommation | 52 986 854 | 60 263 978 | 52 623 440 | 59 691 890 |
+| 14 – Accès à la nationalité française | Prévision LFI y.c. FdC et AdP | 985 274 | 992 022 | 1 046 605 | 1 053 353 |
+| + | Consommation | 968 399 | 1 518 333 | 973 870 | 1 344 989 |
+| 15 – Accompagnement des réfugiés | Prévision LFI y.c. FdC et AdP | 185 860 908 | 142 766 003 | 185 860 908 | 142 766 003 |
+| + | Consommation | 138 481 714 | 140 054 321 | 138 259 981 | 139 949 476 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI y.c. FdC et AdP | 8 138 000 | 8 138 000 | 8 138 000 | 8 138 000 |
+| + | Consommation | 7 989 198 | 7 431 098 | 7 999 200 | 7 431 100 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -332,33 +332,33 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 565 855 828 | 1 339 066 642 | 1 450 324 514 | 1 430 168 381 |
-| + | 1 530 310 302 | 1 260 580 400 | 1 423 070 925 | 1 364 191 108 |
-| › Titre 3. Dépenses de fonctionnement | 202 899 214 | 189 322 447 | 198 127 214 | 187 049 073 |
-| + | 164 475 091 | 184 839 279 | 188 150 337 | 205 703 779 |
-| › Titre 5. Dépenses d’investissement | 9 134 704 | 25 524 995 | 23 644 704 | 24 464 995 |
-| + | 8 424 295 | 27 592 412 | 13 205 496 | 25 540 166 |
-| › Titre 6. Dépenses d’intervention | 1 353 821 910 | 1 124 219 200 | 1 228 552 596 | 1 218 654 313 |
-| + | 1 357 410 916 | 1 048 148 709 | 1 221 715 092 | 1 132 947 163 |
-| 104 – Intégration et accès à la nationalité française | 525 009 859 | 473 959 282 | 525 071 190 | 474 020 613 |
-| + | 391 858 231 | 443 104 347 | 391 288 557 | 442 252 772 |
-| › Titre 3. Dépenses de fonctionnement | 245 924 842 | 242 063 752 | 245 986 173 | 242 125 083 |
-| + | 179 019 006 | 229 558 280 | 178 641 147 | 229 118 443 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 70 263 | 109 568 | 51 400 | 113 997 |
-| › Titre 6. Dépenses d’intervention | 279 085 017 | 231 895 530 | 279 085 017 | 231 895 530 |
-| + | 212 768 962 | 213 436 499 | 212 596 010 | 213 020 332 |
-| Total | 2 090 865 687 | 1 813 025 924 | 1 975 395 704 | 1 904 188 994 |
-| + | 1 922 168 534 | 1 703 684 747 | 1 814 359 482 | 1 806 443 880 |
-| Titre 3. Dépenses de fonctionnement | 448 824 056 | 431 386 199 | 444 113 387 | 429 174 156 |
-| + | 343 494 097 | 414 397 559 | 366 791 484 | 434 822 222 |
-| Titre 5. Dépenses d’investissement | 9 134 704 | 25 524 995 | 23 644 704 | 24 464 995 |
-| + | 8 494 558 | 27 701 979 | 13 256 895 | 25 654 163 |
-| Titre 6. Dépenses d’intervention | 1 632 906 927 | 1 356 114 730 | 1 507 637 613 | 1 450 549 843 |
-| + | 1 570 179 878 | 1 261 585 208 | 1 434 311 102 | 1 345 967 496 |
+<!-- tableau id=p015-t250 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | Prévision LFI y.c. FdC et AdP | 1 565 855 828 | 1 339 066 642 | 1 450 324 514 | 1 430 168 381 |
+| + | Consommation | 1 530 310 302 | 1 260 580 400 | 1 423 070 925 | 1 364 191 108 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 202 899 214 | 189 322 447 | 198 127 214 | 187 049 073 |
+| + | Consommation | 164 475 091 | 184 839 279 | 188 150 337 | 205 703 779 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 9 134 704 | 25 524 995 | 23 644 704 | 24 464 995 |
+| + | Consommation | 8 424 295 | 27 592 412 | 13 205 496 | 25 540 166 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 353 821 910 | 1 124 219 200 | 1 228 552 596 | 1 218 654 313 |
+| + | Consommation | 1 357 410 916 | 1 048 148 709 | 1 221 715 092 | 1 132 947 163 |
+| 104 – Intégration et accès à la nationalité française | Prévision LFI y.c. FdC et AdP | 525 009 859 | 473 959 282 | 525 071 190 | 474 020 613 |
+| + | Consommation | 391 858 231 | 443 104 347 | 391 288 557 | 442 252 772 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 245 924 842 | 242 063 752 | 245 986 173 | 242 125 083 |
+| + | Consommation | 179 019 006 | 229 558 280 | 178 641 147 | 229 118 443 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 70 263 | 109 568 | 51 400 | 113 997 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 279 085 017 | 231 895 530 | 279 085 017 | 231 895 530 |
+| + | Consommation | 212 768 962 | 213 436 499 | 212 596 010 | 213 020 332 |
+| Total | Prévision LFI y.c. FdC et AdP | 2 090 865 687 | 1 813 025 924 | 1 975 395 704 | 1 904 188 994 |
+| + | Consommation | 1 922 168 534 | 1 703 684 747 | 1 814 359 482 | 1 806 443 880 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 448 824 056 | 431 386 199 | 444 113 387 | 429 174 156 |
+| + | Consommation | 343 494 097 | 414 397 559 | 366 791 484 | 434 822 222 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 9 134 704 | 25 524 995 | 23 644 704 | 24 464 995 |
+| + | Consommation | 8 494 558 | 27 701 979 | 13 256 895 | 25 654 163 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 632 906 927 | 1 356 114 730 | 1 507 637 613 | 1 450 549 843 |
+| + | Consommation | 1 570 179 878 | 1 261 585 208 | 1 434 311 102 | 1 345 967 496 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -687,46 +687,46 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t263 pages=27 -->
+<!-- tableau id=p027-t263 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 520 000 |  |  | 520 000 | 520 000 |
-| + | 464 113 |  |  | 464 113 |  |
-| 02 – Garantie de l'exercice du droit d'asile | 100 217 607 |  | 1 082 192 812 | 1 182 410 419 | 1 193 726 847 |
-| + | 99 231 565 |  | 1 017 905 452 | 1 117 137 017 |  |
-| 03 – Lutte contre l'immigration irrégulière | 83 719 675 | 22 470 000 | 25 007 280 | 131 196 955 | 137 015 420 |
-| + | 77 534 219 | 19 374 804 | 30 239 959 | 127 148 982 |  |
-| 04 – Soutien | 2 619 710 | 3 054 995 | 30 000 | 5 704 705 | 7 804 375 |
-| + | 7 609 382 | 8 217 607 | 3 299 | 15 830 288 |  |
-| Total des AE prévues en LFI | 187 076 992 | 25 524 995 | 1 107 230 092 | 1 319 832 079 | 1 339 066 642 |
-| Ouvertures / annulations par FdC et AdP +27 198 925 (hors titre 2) |  |  |  | \+27 198 925 |  |
-| Ouvertures / annulations hors FdC et AdP -2 293 945 (hors titre 2) |  |  |  | -2 293 945 |  |
-| Total des AE ouvertes 1 344 737 059 (hors titre 2) |  |  |  | 1 344 737 059 |  |
-| Total des AE consommées | 184 839 279 | 27 592 412 | 1 048 148 709 | 1 260 580 400 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2021 | 520 000 |  |  | 520 000 | 520 000 |
+| + | Consommation 2021 | 464 113 |  |  | 464 113 |  |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2021 | 100 217 607 |  | 1 082 192 812 | 1 182 410 419 | 1 193 726 847 |
+| + | Consommation 2021 | 99 231 565 |  | 1 017 905 452 | 1 117 137 017 |  |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2021 | 83 719 675 | 22 470 000 | 25 007 280 | 131 196 955 | 137 015 420 |
+| + | Consommation 2021 | 77 534 219 | 19 374 804 | 30 239 959 | 127 148 982 |  |
+| 04 – Soutien | Prévision LFI 2021 | 2 619 710 | 3 054 995 | 30 000 | 5 704 705 | 7 804 375 |
+| + | Consommation 2021 | 7 609 382 | 8 217 607 | 3 299 | 15 830 288 |  |
+| Total des AE prévues en LFI |  | 187 076 992 | 25 524 995 | 1 107 230 092 | 1 319 832 079 | 1 339 066 642 |
+| Ouvertures / annulations par FdC et AdP +27 198 925 (hors titre 2) |  |  |  |  | \+27 198 925 |  |
+| Ouvertures / annulations hors FdC et AdP -2 293 945 (hors titre 2) |  |  |  |  | -2 293 945 |  |
+| Total des AE ouvertes 1 344 737 059 (hors titre 2) |  |  |  |  | 1 344 737 059 |  |
+| Total des AE consommées |  | 184 839 279 | 27 592 412 | 1 048 148 709 | 1 260 580 400 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t515 pages=27 -->
+<!-- tableau id=p027-t515 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 520 000 |  |  | 520 000 | 520 000 |
-| + | 417 673 |  |  | 417 673 |  |
-| 02 – Garantie de l'exercice du droit d'asile | 100 217 607 |  | 1 176 627 925 | 1 276 845 532 | 1 288 161 960 |
-| + | 130 689 050 |  | 1 102 720 134 | 1 233 409 185 |  |
-| 03 – Lutte contre l'immigration irrégulière | 81 446 901 | 21 410 000 | 25 007 280 | 127 864 181 | 133 682 046 |
-| + | 67 105 289 | 21 080 717 | 30 223 729 | 118 409 735 |  |
-| 04 – Soutien | 2 619 710 | 3 054 995 | 30 000 | 5 704 705 | 7 804 375 |
-| + | 7 491 767 | 4 459 449 | 3 300 | 11 954 516 |  |
-| Total des CP prévus en LFI | 184 804 218 | 24 464 995 | 1 201 665 205 | 1 410 934 418 | 1 430 168 381 |
-| Ouvertures / annulations par FdC et AdP +27 198 925 (hors titre 2) |  |  |  | \+27 198 925 |  |
-| Ouvertures / annulations hors FdC et AdP -10 196 175 (hors titre 2) |  |  |  | -10 196 175 |  |
-| Total des CP ouverts 1 427 937 168 (hors titre 2) |  |  |  | 1 427 937 168 |  |
-| Total des CP consommés | 205 703 779 | 25 540 166 | 1 132 947 163 | 1 364 191 108 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2021 | 520 000 |  |  | 520 000 | 520 000 |
+| + | Consommation 2021 | 417 673 |  |  | 417 673 |  |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2021 | 100 217 607 |  | 1 176 627 925 | 1 276 845 532 | 1 288 161 960 |
+| + | Consommation 2021 | 130 689 050 |  | 1 102 720 134 | 1 233 409 185 |  |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2021 | 81 446 901 | 21 410 000 | 25 007 280 | 127 864 181 | 133 682 046 |
+| + | Consommation 2021 | 67 105 289 | 21 080 717 | 30 223 729 | 118 409 735 |  |
+| 04 – Soutien | Prévision LFI 2021 | 2 619 710 | 3 054 995 | 30 000 | 5 704 705 | 7 804 375 |
+| + | Consommation 2021 | 7 491 767 | 4 459 449 | 3 300 | 11 954 516 |  |
+| Total des CP prévus en LFI |  | 184 804 218 | 24 464 995 | 1 201 665 205 | 1 410 934 418 | 1 430 168 381 |
+| Ouvertures / annulations par FdC et AdP +27 198 925 (hors titre 2) |  |  |  |  | \+27 198 925 |  |
+| Ouvertures / annulations hors FdC et AdP -10 196 175 (hors titre 2) |  |  |  |  | -10 196 175 |  |
+| Total des CP ouverts 1 427 937 168 (hors titre 2) |  |  |  |  | 1 427 937 168 |  |
+| Total des CP consommés |  | 205 703 779 | 25 540 166 | 1 132 947 163 | 1 364 191 108 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -736,40 +736,40 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t189 pages=28 -->
+<!-- tableau id=p028-t189 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 520 000 |  |  | 520 000 | 763 153 |
-| + |  |  |  |  | 0 |
-| 02 – Garantie de l'exercice du droit d'asile | 95 768 291 |  | 1 281 322 769 | 1 377 091 060 | 1 399 553 268 |
-| + | 84 946 409 |  | 1 322 443 754 |  | 1 407 390 163 |
-| 03 – Lutte contre l'immigration irrégulière | 81 896 201 | 6 200 000 | 25 048 700 | 113 144 901 | 150 019 319 |
-| + | 72 739 117 | 7 613 108 | 32 825 454 |  | 113 177 679 |
-| 04 – Soutien | 2 740 001 | 2 934 704 | 30 000 | 5 704 705 | 15 520 088 |
-| + | 6 789 565 | 811 187 | 2 141 709 |  | 9 742 461 |
-| Total des AE prévues en LFI 180 924 493 9 134 704 1 306 401 469 |  |  |  | 1 496 460 666 | 1 565 855 828 |
-| Total des AE consommées 164 475 091 8 424 295 1 357 410 916 |  |  |  |  | 1 530 310 302 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2020 | 520 000 |  |  | 520 000 | 763 153 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2020 | 95 768 291 |  | 1 281 322 769 | 1 377 091 060 | 1 399 553 268 |
+| + | Consommation 2020 | 84 946 409 |  | 1 322 443 754 |  | 1 407 390 163 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2020 | 81 896 201 | 6 200 000 | 25 048 700 | 113 144 901 | 150 019 319 |
+| + | Consommation 2020 | 72 739 117 | 7 613 108 | 32 825 454 |  | 113 177 679 |
+| 04 – Soutien | Prévision LFI 2020 | 2 740 001 | 2 934 704 | 30 000 | 5 704 705 | 15 520 088 |
+| + | Consommation 2020 | 6 789 565 | 811 187 | 2 141 709 |  | 9 742 461 |
+| Total des AE prévues en LFI 180 924 493 9 134 704 1 306 401 469 |  |  |  |  | 1 496 460 666 | 1 565 855 828 |
+| Total des AE consommées 164 475 091 8 424 295 1 357 410 916 |  |  |  |  |  | 1 530 310 302 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t401 pages=28 -->
+<!-- tableau id=p028-t401 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 520 000 |  |  | 520 000 | 763 153 |
-| + |  |  |  |  | 0 |
-| 02 – Garantie de l'exercice du droit d'asile | 95 768 291 |  | 1 156 053 455 | 1 251 821 746 | 1 274 283 954 |
-| + | 117 679 491 |  | 1 186 770 153 |  | 1 304 449 644 |
-| 03 – Lutte contre l'immigration irrégulière | 77 124 201 | 20 710 000 | 25 048 700 | 122 882 901 | 159 757 319 |
-| + | 66 168 102 | 12 962 243 | 32 803 232 |  | 111 933 578 |
-| 04 – Soutien | 2 740 001 | 2 934 704 | 30 000 | 5 704 705 | 15 520 088 |
-| + | 4 302 744 | 243 252 | 2 141 708 |  | 6 687 704 |
-| Total des CP prévus en LFI 176 152 493 23 644 704 1 181 132 155 |  |  |  | 1 380 929 352 | 1 450 324 514 |
-| Total des CP consommés 188 150 337 13 205 496 1 221 715 092 |  |  |  |  | 1 423 070 925 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2020 | 520 000 |  |  | 520 000 | 763 153 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2020 | 95 768 291 |  | 1 156 053 455 | 1 251 821 746 | 1 274 283 954 |
+| + | Consommation 2020 | 117 679 491 |  | 1 186 770 153 |  | 1 304 449 644 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2020 | 77 124 201 | 20 710 000 | 25 048 700 | 122 882 901 | 159 757 319 |
+| + | Consommation 2020 | 66 168 102 | 12 962 243 | 32 803 232 |  | 111 933 578 |
+| 04 – Soutien | Prévision LFI 2020 | 2 740 001 | 2 934 704 | 30 000 | 5 704 705 | 15 520 088 |
+| + | Consommation 2020 | 4 302 744 | 243 252 | 2 141 708 |  | 6 687 704 |
+| Total des CP prévus en LFI 176 152 493 23 644 704 1 181 132 155 |  |  |  |  | 1 380 929 352 | 1 450 324 514 |
+| Total des CP consommés 188 150 337 13 205 496 1 221 715 092 |  |  |  |  |  | 1 423 070 925 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -911,24 +911,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p032-t258 pages=32 -->
+<!-- tableau id=p032-t258 pages=32 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas |  | 520 000 | 520 000 |  | 520 000 | 520 000 |
-| + |  | 464 113 | 464 113 |  | 417 673 | 417 673 |
-| 02 – Garantie de l'exercice du droit d'asile |  | 1 182 410 419 | 1 193 726 847 |  | 1 276 845 532 | 1 288 161 960 |
-| + |  | 1 117 137 017 | 1 117 137 017 |  | 1 233 409 185 | 1 233 409 185 |
-| 03 – Lutte contre l'immigration irrégulière |  | 131 196 955 | 137 015 420 |  | 127 864 181 | 133 682 046 |
-| + |  | 127 148 982 | 127 148 982 |  | 118 409 735 | 118 409 735 |
-| 04 – Soutien |  | 5 704 705 | 7 804 375 |  | 5 704 705 | 7 804 375 |
-| + |  | 15 830 288 | 15 830 288 |  | 11 954 516 | 11 954 516 |
-| Total des crédits prévus en LFI * | 0 | 1 319 832 079 | 1 319 832 079 | 0 | 1 410 934 418 | 1 410 934 418 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+24 904 980 | \+24 904 980 |  | \+17 002 750 | \+17 002 750 |
-| Total des crédits ouverts | 0 | 1 344 737 059 | 1 344 737 059 | 0 | 1 427 937 168 | 1 427 937 168 |
-| Total des crédits consommés | 0 | 1 260 580 400 | 1 260 580 400 | 0 | 1 364 191 108 | 1 364 191 108 |
-| Crédits ouverts - crédits consommés |  | \+84 156 660 | \+84 156 660 |  | \+63 746 060 | \+63 746 060 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI |  | 520 000 | 520 000 |  | 520 000 | 520 000 |
+| + | Consommation |  | 464 113 | 464 113 |  | 417 673 | 417 673 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI |  | 1 182 410 419 | 1 193 726 847 |  | 1 276 845 532 | 1 288 161 960 |
+| + | Consommation |  | 1 117 137 017 | 1 117 137 017 |  | 1 233 409 185 | 1 233 409 185 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI |  | 131 196 955 | 137 015 420 |  | 127 864 181 | 133 682 046 |
+| + | Consommation |  | 127 148 982 | 127 148 982 |  | 118 409 735 | 118 409 735 |
+| 04 – Soutien | Prévision LFI |  | 5 704 705 | 7 804 375 |  | 5 704 705 | 7 804 375 |
+| + | Consommation |  | 15 830 288 | 15 830 288 |  | 11 954 516 | 11 954 516 |
+| Total des crédits prévus en LFI * |  | 0 | 1 319 832 079 | 1 319 832 079 | 0 | 1 410 934 418 | 1 410 934 418 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+24 904 980 | \+24 904 980 |  | \+17 002 750 | \+17 002 750 |
+| Total des crédits ouverts |  | 0 | 1 344 737 059 | 1 344 737 059 | 0 | 1 427 937 168 | 1 427 937 168 |
+| Total des crédits consommés |  | 0 | 1 260 580 400 | 1 260 580 400 | 0 | 1 364 191 108 | 1 364 191 108 |
+| Crédits ouverts - crédits consommés |  |  | \+84 156 660 | \+84 156 660 |  | \+63 746 060 | \+63 746 060 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1590,17 +1590,17 @@ En 2021, le programme 303 a principalement financé les opérateurs suivants :
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p049-t674 pages=49 -->
+<!-- tableau id=p049-t674 pages=49 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFPRA - Office français de protection des réfugiés et apatrides | 15 | 911 | 0 | 0 | 0 | 0 |
-| + | 15 | 1 003 | 0 | 0 | 0 | 0 |
-| + | 13 | 995 | 0 | 0 | 0 | 0 |
-| Total | 15 | 911 | 0 | 0 | 0 | 0 |
-| + | 15 | 1 003 | 0 | 0 | 0 | 0 |
-| + | 13 | 995 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFPRA - Office français de protection des réfugiés et apatrides | Réalisation 2020 | 15 | 911 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 15 | 1 003 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 13 | 995 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 15 | 911 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 15 | 1 003 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 13 | 995 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -1805,19 +1805,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p056-t141 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t141 pages=56 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activité | 0 | 17 386 | 17 386 | 0 | 0 | 0 | 0 | 17 386 | 17 386 |
-| + | 0 | 18 942 | 18 744 | 0 | 0 | 0 | 0 | 18 942 | 18 744 |
-| Fonctions support | 0 | 6 406 | 12 451 | 0 | 0 | 1 000 | 1 000 | 7 406 | 13 451 |
-| + | 0 | 10 674 | 11 025 | 0 | 0 | 1 535 | 1 347 | 12 209 | 12 372 |
-| Personnel de l'établissement | 61 915 | 394 | 394 | 0 | 0 | 0 | 0 | 62 309 | 62 309 |
-| + | 59 570 | 382 | 396 | 0 | 0 | 0 | 0 | 59 952 | 59 966 |
-| Total | 61 915 | 24 186 | 30 231 | 0 | 0 | 1 000 | 1 000 | 87 102 | 93 146 |
-| + | 59 570 | 29 998 | 30 164 | 0 | 0 | 1 535 | 1 347 | 91 103 | 91 081 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Activité | Budget initial | 0 | 17 386 | 17 386 | 0 | 0 | 0 | 0 | 17 386 | 17 386 |
+| + | Compte financier * | 0 | 18 942 | 18 744 | 0 | 0 | 0 | 0 | 18 942 | 18 744 |
+| Fonctions support | Budget initial | 0 | 6 406 | 12 451 | 0 | 0 | 1 000 | 1 000 | 7 406 | 13 451 |
+| + | Compte financier * | 0 | 10 674 | 11 025 | 0 | 0 | 1 535 | 1 347 | 12 209 | 12 372 |
+| Personnel de l'établissement | Budget initial | 61 915 | 394 | 394 | 0 | 0 | 0 | 0 | 62 309 | 62 309 |
+| + | Compte financier * | 59 570 | 382 | 396 | 0 | 0 | 0 | 0 | 59 952 | 59 966 |
+| Total | Budget initial | 61 915 | 24 186 | 30 231 | 0 | 0 | 1 000 | 1 000 | 87 102 | 93 146 |
+| + | Compte financier * | 59 570 | 29 998 | 30 164 | 0 | 0 | 1 535 | 1 347 | 91 103 | 91 081 |
 
 * Voté
 <!-- /tableau -->
@@ -2112,50 +2112,50 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p066-t263 pages=66 -->
+<!-- tableau id=p066-t263 pages=66 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants | 238 071 730 |  | 11 000 000 | 249 071 730 | 257 665 695 |
-| + | 222 792 651 |  | 11 043 965 | 233 836 616 |  |
-| 12 – Actions d'intégration des primo-arrivants | 3 000 000 |  | 55 003 001 | 58 003 001 | 64 397 562 |
-| + | 1 506 729 |  | 58 757 250 | 60 263 978 |  |
-| 14 – Accès à la nationalité française | 992 022 |  |  | 992 022 | 992 022 |
-| + | 1 408 766 | 109 568 |  | 1 518 333 |  |
-| 15 – Accompagnement des réfugiés |  |  | 114 694 825 | 114 694 825 | 142 766 003 |
-| + | 3 850 135 |  | 136 204 186 | 140 054 321 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
-| + |  |  | 7 431 098 | 7 431 098 |  |
-| Total des AE prévues en LFI | 242 063 752 | 0 | 188 835 826 | 430 899 578 | 473 959 282 |
-| Ouvertures / annulations par FdC et AdP +32 246 179 (hors titre 2) |  |  |  | \+32 246 179 |  |
-| Ouvertures / annulations hors FdC et AdP -11 488 851 (hors titre 2) |  |  |  | -11 488 851 |  |
-| Total des AE ouvertes 451 656 906 (hors titre 2) |  |  |  | 451 656 906 |  |
-| Total des AE consommées | 229 558 280 | 109 568 | 213 436 499 | 443 104 347 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | Prévision LFI 2021 | 238 071 730 |  | 11 000 000 | 249 071 730 | 257 665 695 |
+| + | Consommation 2021 | 222 792 651 |  | 11 043 965 | 233 836 616 |  |
+| 12 – Actions d'intégration des primo-arrivants | Prévision LFI 2021 | 3 000 000 |  | 55 003 001 | 58 003 001 | 64 397 562 |
+| + | Consommation 2021 | 1 506 729 |  | 58 757 250 | 60 263 978 |  |
+| 14 – Accès à la nationalité française | Prévision LFI 2021 | 992 022 |  |  | 992 022 | 992 022 |
+| + | Consommation 2021 | 1 408 766 | 109 568 |  | 1 518 333 |  |
+| 15 – Accompagnement des réfugiés | Prévision LFI 2021 |  |  | 114 694 825 | 114 694 825 | 142 766 003 |
+| + | Consommation 2021 | 3 850 135 |  | 136 204 186 | 140 054 321 |  |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2021 |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
+| + | Consommation 2021 |  |  | 7 431 098 | 7 431 098 |  |
+| Total des AE prévues en LFI |  | 242 063 752 | 0 | 188 835 826 | 430 899 578 | 473 959 282 |
+| Ouvertures / annulations par FdC et AdP +32 246 179 (hors titre 2) |  |  |  |  | \+32 246 179 |  |
+| Ouvertures / annulations hors FdC et AdP -11 488 851 (hors titre 2) |  |  |  |  | -11 488 851 |  |
+| Total des AE ouvertes 451 656 906 (hors titre 2) |  |  |  |  | 451 656 906 |  |
+| Total des AE consommées |  | 229 558 280 | 109 568 | 213 436 499 | 443 104 347 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p066-t537 pages=66 -->
+<!-- tableau id=p066-t537 pages=66 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants | 238 071 730 |  | 11 000 000 | 249 071 730 | 257 665 695 |
-| + | 222 791 351 |  | 11 043 965 | 233 835 316 |  |
-| 12 – Actions d'intégration des primo-arrivants | 3 000 000 |  | 55 003 001 | 58 003 001 | 64 397 562 |
-| + | 1 320 134 |  | 58 371 756 | 59 691 890 |  |
-| 14 – Accès à la nationalité française | 1 053 353 |  |  | 1 053 353 | 1 053 353 |
-| + | 1 230 992 | 113 997 |  | 1 344 989 |  |
-| 15 – Accompagnement des réfugiés |  |  | 114 694 825 | 114 694 825 | 142 766 003 |
-| + | 3 775 965 |  | 136 173 511 | 139 949 476 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
-| + |  |  | 7 431 100 | 7 431 100 |  |
-| Total des CP prévus en LFI | 242 125 083 | 0 | 188 835 826 | 430 960 909 | 474 020 613 |
-| Ouvertures / annulations par FdC et AdP +32 246 179 (hors titre 2) |  |  |  | \+32 246 179 |  |
-| Ouvertures / annulations hors FdC et AdP -10 588 886 (hors titre 2) |  |  |  | -10 588 886 |  |
-| Total des CP ouverts 452 618 202 (hors titre 2) |  |  |  | 452 618 202 |  |
-| Total des CP consommés | 229 118 443 | 113 997 | 213 020 332 | 442 252 772 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | Prévision LFI 2021 | 238 071 730 |  | 11 000 000 | 249 071 730 | 257 665 695 |
+| + | Consommation 2021 | 222 791 351 |  | 11 043 965 | 233 835 316 |  |
+| 12 – Actions d'intégration des primo-arrivants | Prévision LFI 2021 | 3 000 000 |  | 55 003 001 | 58 003 001 | 64 397 562 |
+| + | Consommation 2021 | 1 320 134 |  | 58 371 756 | 59 691 890 |  |
+| 14 – Accès à la nationalité française | Prévision LFI 2021 | 1 053 353 |  |  | 1 053 353 | 1 053 353 |
+| + | Consommation 2021 | 1 230 992 | 113 997 |  | 1 344 989 |  |
+| 15 – Accompagnement des réfugiés | Prévision LFI 2021 |  |  | 114 694 825 | 114 694 825 | 142 766 003 |
+| + | Consommation 2021 | 3 775 965 |  | 136 173 511 | 139 949 476 |  |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2021 |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
+| + | Consommation 2021 |  |  | 7 431 100 | 7 431 100 |  |
+| Total des CP prévus en LFI |  | 242 125 083 | 0 | 188 835 826 | 430 960 909 | 474 020 613 |
+| Ouvertures / annulations par FdC et AdP +32 246 179 (hors titre 2) |  |  |  |  | \+32 246 179 |  |
+| Ouvertures / annulations hors FdC et AdP -10 588 886 (hors titre 2) |  |  |  |  | -10 588 886 |  |
+| Total des CP ouverts 452 618 202 (hors titre 2) |  |  |  |  | 452 618 202 |  |
+| Total des CP consommés |  | 229 118 443 | 113 997 | 213 020 332 | 442 252 772 |  |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -2165,44 +2165,44 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p067-t189 pages=67 -->
+<!-- tableau id=p067-t189 pages=67 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants | 244 439 568 |  | 11 000 000 | 255 439 568 | 266 668 133 |
-| + | 174 886 596 |  | 16 545 471 |  | 191 432 067 |
-| 12 – Actions d'intégration des primo-arrivants | 500 000 |  | 52 715 001 | 53 215 001 | 63 357 544 |
-| + | 953 229 |  | 52 033 625 |  | 52 986 854 |
-| 14 – Accès à la nationalité française | 985 274 |  |  | 985 274 | 985 274 |
-| + | 908 135 | 60 263 |  |  | 968 399 |
-| 15 – Accompagnement des réfugiés |  |  | 113 575 821 | 113 575 821 | 185 860 908 |
-| + | 2 281 046 |  | 136 200 668 |  | 138 481 714 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
-| + | -10 000 | 10 000 | 7 989 198 |  | 7 989 198 |
-| Total des AE prévues en LFI 245 924 842 0 185 428 822 |  |  |  | 431 353 664 | 525 009 859 |
-| Total des AE consommées 179 019 006 70 263 212 768 962 |  |  |  |  | 391 858 231 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | Prévision LFI 2020 | 244 439 568 |  | 11 000 000 | 255 439 568 | 266 668 133 |
+| + | Consommation 2020 | 174 886 596 |  | 16 545 471 |  | 191 432 067 |
+| 12 – Actions d'intégration des primo-arrivants | Prévision LFI 2020 | 500 000 |  | 52 715 001 | 53 215 001 | 63 357 544 |
+| + | Consommation 2020 | 953 229 |  | 52 033 625 |  | 52 986 854 |
+| 14 – Accès à la nationalité française | Prévision LFI 2020 | 985 274 |  |  | 985 274 | 985 274 |
+| + | Consommation 2020 | 908 135 | 60 263 |  |  | 968 399 |
+| 15 – Accompagnement des réfugiés | Prévision LFI 2020 |  |  | 113 575 821 | 113 575 821 | 185 860 908 |
+| + | Consommation 2020 | 2 281 046 |  | 136 200 668 |  | 138 481 714 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2020 |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
+| + | Consommation 2020 | -10 000 | 10 000 | 7 989 198 |  | 7 989 198 |
+| Total des AE prévues en LFI 245 924 842 0 185 428 822 |  |  |  |  | 431 353 664 | 525 009 859 |
+| Total des AE consommées 179 019 006 70 263 212 768 962 |  |  |  |  |  | 391 858 231 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p067-t423 pages=67 -->
+<!-- tableau id=p067-t423 pages=67 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants | 244 439 568 |  | 11 000 000 | 255 439 568 | 266 668 133 |
-| + | 174 886 596 |  | 16 545 470 |  | 191 432 066 |
-| 12 – Actions d'intégration des primo-arrivants | 500 000 |  | 52 715 001 | 53 215 001 | 63 357 544 |
-| + | 645 392 |  | 51 978 048 |  | 52 623 440 |
-| 14 – Accès à la nationalité française | 1 046 605 |  |  | 1 046 605 | 1 046 605 |
-| + | 932 470 | 41 400 |  |  | 973 870 |
-| 15 – Accompagnement des réfugiés |  |  | 113 575 821 | 113 575 821 | 185 860 908 |
-| + | 2 176 689 |  | 136 083 292 |  | 138 259 981 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
-| + |  | 10 000 | 7 989 200 |  | 7 999 200 |
-| Total des CP prévus en LFI 245 986 173 0 185 428 822 |  |  |  | 431 414 995 | 525 071 190 |
-| Total des CP consommés 178 641 147 51 400 212 596 010 |  |  |  |  | 391 288 557 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | Prévision LFI 2020 | 244 439 568 |  | 11 000 000 | 255 439 568 | 266 668 133 |
+| + | Consommation 2020 | 174 886 596 |  | 16 545 470 |  | 191 432 066 |
+| 12 – Actions d'intégration des primo-arrivants | Prévision LFI 2020 | 500 000 |  | 52 715 001 | 53 215 001 | 63 357 544 |
+| + | Consommation 2020 | 645 392 |  | 51 978 048 |  | 52 623 440 |
+| 14 – Accès à la nationalité française | Prévision LFI 2020 | 1 046 605 |  |  | 1 046 605 | 1 046 605 |
+| + | Consommation 2020 | 932 470 | 41 400 |  |  | 973 870 |
+| 15 – Accompagnement des réfugiés | Prévision LFI 2020 |  |  | 113 575 821 | 113 575 821 | 185 860 908 |
+| + | Consommation 2020 | 2 176 689 |  | 136 083 292 |  | 138 259 981 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2020 |  |  | 8 138 000 | 8 138 000 | 8 138 000 |
+| + | Consommation 2020 |  | 10 000 | 7 989 200 |  | 7 999 200 |
+| Total des CP prévus en LFI 245 986 173 0 185 428 822 |  |  |  |  | 431 414 995 | 525 071 190 |
+| Total des CP consommés 178 641 147 51 400 212 596 010 |  |  |  |  |  | 391 288 557 |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2338,27 +2338,27 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p071-t258 pages=71 -->
+<!-- tableau id=p071-t258 pages=71 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants |  | 249 071 730 | 257 665 695 |  | 249 071 730 | 257 665 695 |
-| + |  | 233 836 616 | 233 836 616 |  | 233 835 316 | 233 835 316 |
-| 12 – Actions d'intégration des primo-arrivants |  | 58 003 001 | 64 397 562 |  | 58 003 001 | 64 397 562 |
-| + |  | 60 263 978 | 60 263 978 |  | 59 691 890 | 59 691 890 |
-| 14 – Accès à la nationalité française |  | 992 022 | 992 022 |  | 1 053 353 | 1 053 353 |
-| + |  | 1 518 333 | 1 518 333 |  | 1 344 989 | 1 344 989 |
-| 15 – Accompagnement des réfugiés |  | 114 694 825 | 142 766 003 |  | 114 694 825 | 142 766 003 |
-| + |  | 140 054 321 | 140 054 321 |  | 139 949 476 | 139 949 476 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs |  | 8 138 000 | 8 138 000 |  | 8 138 000 | 8 138 000 |
-| + |  | 7 431 098 | 7 431 098 |  | 7 431 100 | 7 431 100 |
-| migrants |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 | 430 899 578 | 430 899 578 | 0 | 430 960 909 | 430 960 909 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+20 757 328 | \+20 757 328 |  | \+21 657 293 | \+21 657 293 |
-| Total des crédits ouverts | 0 | 451 656 906 | 451 656 906 | 0 | 452 618 202 | 452 618 202 |
-| Total des crédits consommés | 0 | 443 104 347 | 443 104 347 | 0 | 442 252 772 | 442 252 772 |
-| Crédits ouverts - crédits consommés |  | \+8 552 559 | \+8 552 559 |  | \+10 365 430 | \+10 365 430 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | Prévision LFI |  | 249 071 730 | 257 665 695 |  | 249 071 730 | 257 665 695 |
+| + | Consommation |  | 233 836 616 | 233 836 616 |  | 233 835 316 | 233 835 316 |
+| 12 – Actions d'intégration des primo-arrivants | Prévision LFI |  | 58 003 001 | 64 397 562 |  | 58 003 001 | 64 397 562 |
+| + | Consommation |  | 60 263 978 | 60 263 978 |  | 59 691 890 | 59 691 890 |
+| 14 – Accès à la nationalité française | Prévision LFI |  | 992 022 | 992 022 |  | 1 053 353 | 1 053 353 |
+| + | Consommation |  | 1 518 333 | 1 518 333 |  | 1 344 989 | 1 344 989 |
+| 15 – Accompagnement des réfugiés | Prévision LFI |  | 114 694 825 | 142 766 003 |  | 114 694 825 | 142 766 003 |
+| + | Consommation |  | 140 054 321 | 140 054 321 |  | 139 949 476 | 139 949 476 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI |  | 8 138 000 | 8 138 000 |  | 8 138 000 | 8 138 000 |
+| + | Consommation |  | 7 431 098 | 7 431 098 |  | 7 431 100 | 7 431 100 |
+| + migrants |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  | 0 | 430 899 578 | 430 899 578 | 0 | 430 960 909 | 430 960 909 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+20 757 328 | \+20 757 328 |  | \+21 657 293 | \+21 657 293 |
+| Total des crédits ouverts |  | 0 | 451 656 906 | 451 656 906 | 0 | 452 618 202 | 452 618 202 |
+| Total des crédits consommés |  | 0 | 443 104 347 | 443 104 347 | 0 | 442 252 772 | 442 252 772 |
+| Crédits ouverts - crédits consommés |  |  | \+8 552 559 | \+8 552 559 |  | \+10 365 430 | \+10 365 430 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2863,17 +2863,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p084-t660 pages=84 -->
+<!-- tableau id=p084-t660 pages=84 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFII - Office français de l'immigration et de l'intégration | 0 | 1 144 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 168 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 157 | 49 | 0 | 0 | 2 |
-| Total | 0 | 1 144 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 168 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 157 | 49 | 0 | 0 | 2 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFII - Office français de l'immigration et de l'intégration | Réalisation 2020 | 0 | 1 144 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 1 168 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 1 157 | 49 | 0 | 0 | 2 |
+| Total | Réalisation 2020 | 0 | 1 144 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 1 168 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 1 157 | 49 | 0 | 0 | 2 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -3134,23 +3134,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p090-t696 pages=90-91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t696 pages=90-91 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 - Accueil et intégration | 0 | 100 410 | 95 460 | 0 | 0 | 0 | 0 | 100 410 | 95 460 |
-| + | 0 | 107 954 | 98 955 | 0 | 0 | 0 | 0 | 107 954 | 98 955 |
-| 2 - Premier accueil des demandeurs d'asile | 0 | 9 487 | 36 487 | 0 | 0 | 0 | 0 | 9 487 | 36 487 |
-| + | 0 | 7 946 | 33 064 | 0 | 0 | 0 | 0 | 7 946 | 33 064 |
-| 3 - Retour et réinsertion | 0 | 7 293 | 1 349 | 7 322 | 9 245 | 0 | 0 | 14 615 | 10 593 |
-| + | 0 | 142 | 102 | 6 264 | 6 892 | 0 | 0 | 6 406 | 6 994 |
-| 4 - Actions transverses | 5 953 | 17 268 | 17 268 | 0 | 0 | 0 | 0 | 23 221 | 23 221 |
-| + | 5 323 | 10 585 | 9 827 | 0 | 0 | 0 | 0 | 15 908 | 15 151 |
-| 5 - Soutien | 66 339 | 23 675 | 25 331 | 0 | 0 | 14 463 | 12 230 | 104 477 | 103 901 |
-| + | 61 936 | 21 543 | 23 518 | 0 | 0 | 10 745 | 9 740 | 94 224 | 95 194 |
-| Total | 72 292 | 158 133 | 175 895 | 7 322 | 9 245 | 14 463 | 12 230 | 252 210 | 269 661 |
-| + | 67 259 | 148 170 | 165 466 | 6 264 | 6 892 | 10 745 | 9 740 | 232 438 | 249 357 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 - Accueil et intégration | Budget initial | 0 | 100 410 | 95 460 | 0 | 0 | 0 | 0 | 100 410 | 95 460 |
+| + | Compte financier * | 0 | 107 954 | 98 955 | 0 | 0 | 0 | 0 | 107 954 | 98 955 |
+| 2 - Premier accueil des demandeurs d'asile | Budget initial | 0 | 9 487 | 36 487 | 0 | 0 | 0 | 0 | 9 487 | 36 487 |
+| + | Compte financier * | 0 | 7 946 | 33 064 | 0 | 0 | 0 | 0 | 7 946 | 33 064 |
+| 3 - Retour et réinsertion | Budget initial | 0 | 7 293 | 1 349 | 7 322 | 9 245 | 0 | 0 | 14 615 | 10 593 |
+| + | Compte financier * | 0 | 142 | 102 | 6 264 | 6 892 | 0 | 0 | 6 406 | 6 994 |
+| 4 - Actions transverses | Budget initial | 5 953 | 17 268 | 17 268 | 0 | 0 | 0 | 0 | 23 221 | 23 221 |
+| + | Compte financier * | 5 323 | 10 585 | 9 827 | 0 | 0 | 0 | 0 | 15 908 | 15 151 |
+| 5 - Soutien | Budget initial | 66 339 | 23 675 | 25 331 | 0 | 0 | 14 463 | 12 230 | 104 477 | 103 901 |
+| + | Compte financier * | 61 936 | 21 543 | 23 518 | 0 | 0 | 10 745 | 9 740 | 94 224 | 95 194 |
+| Total | Budget initial | 72 292 | 158 133 | 175 895 | 7 322 | 9 245 | 14 463 | 12 230 | 252 210 | 269 661 |
+| + | Compte financier * | 67 259 | 148 170 | 165 466 | 6 264 | 6 892 | 10 745 | 9 740 | 232 438 | 249 357 |
 
 * Voté
 <!-- /tableau -->

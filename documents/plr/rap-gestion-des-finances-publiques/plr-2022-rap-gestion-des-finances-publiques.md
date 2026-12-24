@@ -534,55 +534,55 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p017-t250 pages=17 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 156 – Gestion fiscale et financière de l'État et du secteur public local | 7 670 052 481 | 7 601 678 116 | 7 609 557 173 | 7 566 725 227 |
-| + | 7 611 850 452 | 7 727 634 024 | 7 552 721 350 | 7 648 108 630 |
-| 01 – Fiscalité des grandes entreprises | 115 864 864 | 200 575 764 | 120 564 864 | 123 175 764 |
-| + | 111 562 952 | 113 493 442 | 109 466 079 | 117 136 135 |
-| 02 – Fiscalité des PME | 1 549 959 136 | 1 399 852 497 | 1 554 801 741 | 1 400 677 404 |
-| + | 1 469 554 470 | 1 489 822 401 | 1 469 753 219 | 1 494 504 731 |
-| 03 – Fiscalité des particuliers et fiscalité directe locale | 2 104 143 896 | 2 082 618 758 | 2 101 777 991 | 2 076 640 257 |
-| + | 2 032 611 905 | 2 072 498 730 | 2 028 597 997 | 2 067 987 255 |
-| 05 – Gestion financière de l'État hors fiscalité | 718 838 175 | 737 160 977 | 719 119 375 | 736 362 974 |
-| + | 721 828 612 | 785 169 566 | 721 122 500 | 787 293 214 |
-| 06 – Gestion des pensions | 74 821 964 | 74 606 768 | 74 521 964 | 74 606 768 |
-| + | 76 931 639 | 85 427 040 | 77 422 695 | 85 386 729 |
-| 07 – Gestion financière du secteur public local hors fiscalité | 1 283 376 068 | 1 282 978 708 | 1 283 744 668 | 1 282 807 961 |
-| + | 1 262 070 623 | 1 260 021 072 | 1 256 621 859 | 1 262 582 784 |
-| 08 – Gestion des fonds déposés | 68 673 048 | 59 350 198 | 68 500 848 | 59 500 198 |
-| + | 48 170 572 | 56 229 603 | 48 225 192 | 55 966 729 |
-| 09 – Soutien | 1 735 950 290 | 1 745 613 186 | 1 668 100 682 | 1 794 032 641 |
-| + | 1 871 462 922 | 1 846 527 719 | 1 823 847 193 | 1 758 812 849 |
-| 10 – Élaboration de la législation fiscale | 18 425 040 | 18 921 260 | 18 425 040 | 18 921 260 |
-| + | 17 656 757 | 18 444 453 | 17 664 615 | 18 438 203 |
-| 218 – Conduite et pilotage des politiques économiques et financières | 948 080 387 | 861 887 759 | 944 335 906 | 888 958 487 |
-| + | 903 583 047 | 884 990 639 | 916 333 402 | 876 096 631 |
-| 02 – Expertise, audit, évaluation et contrôle | 187 289 174 | 178 403 322 | 188 279 983 | 179 162 361 |
-| + | 175 816 958 | 187 012 194 | 177 372 000 | 179 896 912 |
-| 05 – Prestations d'appui et support | 353 200 793 | 331 431 041 | 348 046 177 | 371 102 456 |
-| + | 348 709 435 | 368 310 368 | 350 385 207 | 370 742 519 |
-| 07 – Pilotage des finances publiques et projets interministériels | 182 686 594 | 145 404 885 | 183 105 920 | 135 622 535 |
-| + | 174 415 436 | 139 562 316 | 175 444 258 | 137 819 010 |
-| 08 – Accompagnement du changement de l'action publique | 44 053 538 | 24 674 059 | 44 053 538 | 21 096 683 |
-| + | 40 736 813 | 18 820 854 | 48 869 807 | 17 380 202 |
-| 09 – Action sociale ministérielle | 180 850 288 | 181 974 452 | 180 850 288 | 181 974 452 |
-| + | 163 904 405 | 171 284 907 | 164 262 131 | 170 257 988 |
-| 302 – Facilitation et sécurisation des échanges | 1 583 558 222 | 1 587 753 202 | 1 575 878 360 | 1 574 505 718 |
-| + | 1 631 174 627 | 1 597 011 633 | 1 636 317 131 | 1 581 728 869 |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 534 787 854 | 542 994 524 | 534 468 491 | 536 142 494 |
-| + | 536 216 682 | 547 236 084 | 536 215 733 | 544 576 412 |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | 192 016 281 | 164 244 629 | 183 293 093 | 155 387 544 |
-| + | 142 487 044 | 144 965 810 | 145 203 025 | 140 137 890 |
-| 04 – Promotion des échanges internationaux et qualité du dédouanement | 243 919 751 | 236 263 340 | 243 589 245 | 238 391 299 |
-| + | 231 097 652 | 244 521 044 | 232 140 634 | 242 510 796 |
-| 05 – Fiscalité douanière, énergétique et environnementale | 141 489 250 | 123 452 208 | 141 420 098 | 124 023 066 |
-| + | 130 202 139 | 126 209 921 | 130 495 494 | 125 813 411 |
-| 06 – Soutien des services opérationnels | 384 837 086 | 440 961 951 | 386 599 433 | 440 724 765 |
-| + | 499 324 792 | 460 922 330 | 500 431 558 | 455 543 230 |
-| 08 – Soutien au réseau des débitants de tabac | 86 508 000 | 79 836 550 | 86 508 000 | 79 836 550 |
-| + | 91 846 318 | 73 156 444 | 91 830 686 | 73 147 131 |
+<!-- tableau id=p017-t250 pages=17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 156 – Gestion fiscale et financière de l'État et du secteur public local | Prévision LFI y.c. FdC et AdP | 7 670 052 481 | 7 601 678 116 | 7 609 557 173 | 7 566 725 227 |
+| + | Consommation | 7 611 850 452 | 7 727 634 024 | 7 552 721 350 | 7 648 108 630 |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI y.c. FdC et AdP | 115 864 864 | 200 575 764 | 120 564 864 | 123 175 764 |
+| + | Consommation | 111 562 952 | 113 493 442 | 109 466 079 | 117 136 135 |
+| 02 – Fiscalité des PME | Prévision LFI y.c. FdC et AdP | 1 549 959 136 | 1 399 852 497 | 1 554 801 741 | 1 400 677 404 |
+| + | Consommation | 1 469 554 470 | 1 489 822 401 | 1 469 753 219 | 1 494 504 731 |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI y.c. FdC et AdP | 2 104 143 896 | 2 082 618 758 | 2 101 777 991 | 2 076 640 257 |
+| + | Consommation | 2 032 611 905 | 2 072 498 730 | 2 028 597 997 | 2 067 987 255 |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI y.c. FdC et AdP | 718 838 175 | 737 160 977 | 719 119 375 | 736 362 974 |
+| + | Consommation | 721 828 612 | 785 169 566 | 721 122 500 | 787 293 214 |
+| 06 – Gestion des pensions | Prévision LFI y.c. FdC et AdP | 74 821 964 | 74 606 768 | 74 521 964 | 74 606 768 |
+| + | Consommation | 76 931 639 | 85 427 040 | 77 422 695 | 85 386 729 |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI y.c. FdC et AdP | 1 283 376 068 | 1 282 978 708 | 1 283 744 668 | 1 282 807 961 |
+| + | Consommation | 1 262 070 623 | 1 260 021 072 | 1 256 621 859 | 1 262 582 784 |
+| 08 – Gestion des fonds déposés | Prévision LFI y.c. FdC et AdP | 68 673 048 | 59 350 198 | 68 500 848 | 59 500 198 |
+| + | Consommation | 48 170 572 | 56 229 603 | 48 225 192 | 55 966 729 |
+| 09 – Soutien | Prévision LFI y.c. FdC et AdP | 1 735 950 290 | 1 745 613 186 | 1 668 100 682 | 1 794 032 641 |
+| + | Consommation | 1 871 462 922 | 1 846 527 719 | 1 823 847 193 | 1 758 812 849 |
+| 10 – Élaboration de la législation fiscale | Prévision LFI y.c. FdC et AdP | 18 425 040 | 18 921 260 | 18 425 040 | 18 921 260 |
+| + | Consommation | 17 656 757 | 18 444 453 | 17 664 615 | 18 438 203 |
+| 218 – Conduite et pilotage des politiques économiques et financières | Prévision LFI y.c. FdC et AdP | 948 080 387 | 861 887 759 | 944 335 906 | 888 958 487 |
+| + | Consommation | 903 583 047 | 884 990 639 | 916 333 402 | 876 096 631 |
+| 02 – Expertise, audit, évaluation et contrôle | Prévision LFI y.c. FdC et AdP | 187 289 174 | 178 403 322 | 188 279 983 | 179 162 361 |
+| + | Consommation | 175 816 958 | 187 012 194 | 177 372 000 | 179 896 912 |
+| 05 – Prestations d'appui et support | Prévision LFI y.c. FdC et AdP | 353 200 793 | 331 431 041 | 348 046 177 | 371 102 456 |
+| + | Consommation | 348 709 435 | 368 310 368 | 350 385 207 | 370 742 519 |
+| 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI y.c. FdC et AdP | 182 686 594 | 145 404 885 | 183 105 920 | 135 622 535 |
+| + | Consommation | 174 415 436 | 139 562 316 | 175 444 258 | 137 819 010 |
+| 08 – Accompagnement du changement de l'action publique | Prévision LFI y.c. FdC et AdP | 44 053 538 | 24 674 059 | 44 053 538 | 21 096 683 |
+| + | Consommation | 40 736 813 | 18 820 854 | 48 869 807 | 17 380 202 |
+| 09 – Action sociale ministérielle | Prévision LFI y.c. FdC et AdP | 180 850 288 | 181 974 452 | 180 850 288 | 181 974 452 |
+| + | Consommation | 163 904 405 | 171 284 907 | 164 262 131 | 170 257 988 |
+| 302 – Facilitation et sécurisation des échanges | Prévision LFI y.c. FdC et AdP | 1 583 558 222 | 1 587 753 202 | 1 575 878 360 | 1 574 505 718 |
+| + | Consommation | 1 631 174 627 | 1 597 011 633 | 1 636 317 131 | 1 581 728 869 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI y.c. FdC et AdP | 534 787 854 | 542 994 524 | 534 468 491 | 536 142 494 |
+| + | Consommation | 536 216 682 | 547 236 084 | 536 215 733 | 544 576 412 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI y.c. FdC et AdP | 192 016 281 | 164 244 629 | 183 293 093 | 155 387 544 |
+| + | Consommation | 142 487 044 | 144 965 810 | 145 203 025 | 140 137 890 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI y.c. FdC et AdP | 243 919 751 | 236 263 340 | 243 589 245 | 238 391 299 |
+| + | Consommation | 231 097 652 | 244 521 044 | 232 140 634 | 242 510 796 |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI y.c. FdC et AdP | 141 489 250 | 123 452 208 | 141 420 098 | 124 023 066 |
+| + | Consommation | 130 202 139 | 126 209 921 | 130 495 494 | 125 813 411 |
+| 06 – Soutien des services opérationnels | Prévision LFI y.c. FdC et AdP | 384 837 086 | 440 961 951 | 386 599 433 | 440 724 765 |
+| + | Consommation | 499 324 792 | 460 922 330 | 500 431 558 | 455 543 230 |
+| 08 – Soutien au réseau des débitants de tabac | Prévision LFI y.c. FdC et AdP | 86 508 000 | 79 836 550 | 86 508 000 | 79 836 550 |
+| + | Consommation | 91 846 318 | 73 156 444 | 91 830 686 | 73 147 131 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -590,61 +590,61 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p018-t250 pages=18-19 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 156 – Gestion fiscale et financière de l'État et du secteur public local | 7 670 052 481 | 7 601 678 116 | 7 609 557 173 | 7 566 725 227 |
-| + | 7 611 850 452 | 7 727 634 024 | 7 552 721 350 | 7 648 108 630 |
-| Titre 2. Dépenses de personnel | 6 688 444 802 | 6 610 253 834 | 6 688 444 802 | 6 610 253 834 |
-| + | 6 619 103 127 | 6 616 920 957 | 6 619 103 127 | 6 616 920 957 |
-| Autres dépenses : | 981 607 679 | 991 424 282 | 921 112 371 | 956 471 393 |
-| + | 992 747 325 | 1 110 713 067 | 933 618 223 | 1 031 187 673 |
-| Titre 3. Dépenses de fonctionnement | 918 953 868 | 947 633 651 | 851 758 123 | 895 431 070 |
-| + | 909 383 819 | 993 148 877 | 857 270 121 | 931 734 480 |
-| Titre 5. Dépenses d’investissement | 62 333 811 | 43 330 631 | 69 034 248 | 60 580 323 |
-| + | 82 902 050 | 117 089 493 | 75 869 601 | 98 907 254 |
-| Titre 6. Dépenses d’intervention | 320 000 | 460 000 | 320 000 | 460 000 |
-| + | 461 457 | 474 697 | 478 502 | 545 939 |
-| 218 – Conduite et pilotage des politiques économiques et financières | 948 080 387 | 861 887 759 | 944 335 906 | 888 958 487 |
-| + | 903 583 047 | 884 990 639 | 916 333 402 | 876 096 631 |
-| Titre 2. Dépenses de personnel | 517 353 856 | 488 742 235 | 517 353 856 | 488 742 235 |
-| + | 507 340 385 | 481 175 500 | 507 340 385 | 481 175 500 |
-| Autres dépenses : | 430 726 531 | 373 145 524 | 426 982 050 | 400 216 252 |
-| + | 396 242 661 | 403 815 139 | 408 993 017 | 394 921 131 |
-| Titre 3. Dépenses de fonctionnement | 355 719 284 | 305 081 369 | 358 497 438 | 345 587 673 |
-| + | 372 932 553 | 374 931 724 | 381 865 881 | 374 107 227 |
-| Titre 5. Dépenses d’investissement | 74 269 910 | 67 438 155 | 67 747 275 | 54 002 579 |
-| + | 21 872 577 | 27 673 373 | 25 706 313 | 19 561 554 |
-| Titre 6. Dépenses d’intervention | 410 053 | 296 000 | 410 053 | 296 000 |
-| + | 1 097 131 | 786 997 | 1 080 422 | 829 306 |
-| Titre 7. Dépenses d’opérations financières | 327 284 | 330 000 | 327 284 | 330 000 |
-| + | 340 400 | 423 045 | 340 400 | 423 045 |
-| 302 – Facilitation et sécurisation des échanges | 1 583 558 222 | 1 587 753 202 | 1 575 878 360 | 1 574 505 718 |
-| + | 1 631 174 627 | 1 597 011 633 | 1 636 317 131 | 1 581 728 869 |
-| Titre 2. Dépenses de personnel | 1 262 038 691 | 1 232 720 851 | 1 262 038 691 | 1 232 720 851 |
-| + | 1 239 526 198 | 1 256 718 774 | 1 239 526 198 | 1 256 718 774 |
-| Autres dépenses : | 321 519 531 | 355 032 351 | 313 839 669 | 341 784 867 |
-| + | 391 648 429 | 340 292 859 | 396 790 933 | 325 010 095 |
-| Titre 3. Dépenses de fonctionnement | 167 537 579 | 189 079 434 | 164 600 295 | 184 326 819 |
-| + | 276 035 455 | 235 070 744 | 264 585 024 | 218 389 979 |
-| Titre 5. Dépenses d’investissement | 59 373 952 | 78 772 617 | 54 631 374 | 70 277 748 |
-| + | 17 300 630 | 25 813 715 | 33 940 806 | 27 237 094 |
-| Titre 6. Dépenses d’intervention | 94 608 000 | 87 180 300 | 94 608 000 | 87 180 300 |
-| + | 98 312 344 | 79 408 401 | 98 265 103 | 79 383 023 |
-| Total | 10 201 691 090 | 10 051 319 077 | 10 129 771 439 | 10 030 189 432 |
-| + | 10 146 608 125 | 10 209 636 297 | 10 105 371 882 | 10 105 934 131 |
-| Titre 2. Dépenses de personnel | 8 467 837 349 | 8 331 716 920 | 8 467 837 349 | 8 331 716 920 |
-| + | 8 365 969 710 | 8 354 815 231 | 8 365 969 710 | 8 354 815 231 |
-| Autres dépenses : | 1 733 853 741 | 1 719 602 157 | 1 661 934 090 | 1 698 472 512 |
-| + | 1 780 638 415 | 1 854 821 065 | 1 739 402 173 | 1 751 118 899 |
-| › Titre 3. Dépenses de fonctionnement | 1 442 210 731 | 1 441 794 454 | 1 374 855 856 | 1 425 345 562 |
-| + | 1 558 351 826 | 1 603 151 345 | 1 503 721 025 | 1 524 231 685 |
-| › Titre 5. Dépenses d’investissement | 195 977 673 | 189 541 403 | 191 412 897 | 184 860 650 |
-| + | 122 075 257 | 170 576 581 | 135 516 720 | 145 705 902 |
-| › Titre 6. Dépenses d’intervention | 95 338 053 | 87 936 300 | 95 338 053 | 87 936 300 |
-| + | 99 870 932 | 80 670 094 | 99 824 027 | 80 758 268 |
-| › Titre 7. Dépenses d’opérations financières | 327 284 | 330 000 | 327 284 | 330 000 |
-| + | 340 400 | 423 045 | 340 400 | 423 045 |
+<!-- tableau id=p018-t250 pages=18-19 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 156 – Gestion fiscale et financière de l'État et du secteur public local | Prévision LFI y.c. FdC et AdP | 7 670 052 481 | 7 601 678 116 | 7 609 557 173 | 7 566 725 227 |
+| + | Consommation | 7 611 850 452 | 7 727 634 024 | 7 552 721 350 | 7 648 108 630 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 6 688 444 802 | 6 610 253 834 | 6 688 444 802 | 6 610 253 834 |
+| + | Consommation | 6 619 103 127 | 6 616 920 957 | 6 619 103 127 | 6 616 920 957 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 981 607 679 | 991 424 282 | 921 112 371 | 956 471 393 |
+| + | Consommation | 992 747 325 | 1 110 713 067 | 933 618 223 | 1 031 187 673 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 918 953 868 | 947 633 651 | 851 758 123 | 895 431 070 |
+| + | Consommation | 909 383 819 | 993 148 877 | 857 270 121 | 931 734 480 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 62 333 811 | 43 330 631 | 69 034 248 | 60 580 323 |
+| + | Consommation | 82 902 050 | 117 089 493 | 75 869 601 | 98 907 254 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 320 000 | 460 000 | 320 000 | 460 000 |
+| + | Consommation | 461 457 | 474 697 | 478 502 | 545 939 |
+| 218 – Conduite et pilotage des politiques économiques et financières | Prévision LFI y.c. FdC et AdP | 948 080 387 | 861 887 759 | 944 335 906 | 888 958 487 |
+| + | Consommation | 903 583 047 | 884 990 639 | 916 333 402 | 876 096 631 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 517 353 856 | 488 742 235 | 517 353 856 | 488 742 235 |
+| + | Consommation | 507 340 385 | 481 175 500 | 507 340 385 | 481 175 500 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 430 726 531 | 373 145 524 | 426 982 050 | 400 216 252 |
+| + | Consommation | 396 242 661 | 403 815 139 | 408 993 017 | 394 921 131 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 355 719 284 | 305 081 369 | 358 497 438 | 345 587 673 |
+| + | Consommation | 372 932 553 | 374 931 724 | 381 865 881 | 374 107 227 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 74 269 910 | 67 438 155 | 67 747 275 | 54 002 579 |
+| + | Consommation | 21 872 577 | 27 673 373 | 25 706 313 | 19 561 554 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 410 053 | 296 000 | 410 053 | 296 000 |
+| + | Consommation | 1 097 131 | 786 997 | 1 080 422 | 829 306 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 327 284 | 330 000 | 327 284 | 330 000 |
+| + | Consommation | 340 400 | 423 045 | 340 400 | 423 045 |
+| 302 – Facilitation et sécurisation des échanges | Prévision LFI y.c. FdC et AdP | 1 583 558 222 | 1 587 753 202 | 1 575 878 360 | 1 574 505 718 |
+| + | Consommation | 1 631 174 627 | 1 597 011 633 | 1 636 317 131 | 1 581 728 869 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 262 038 691 | 1 232 720 851 | 1 262 038 691 | 1 232 720 851 |
+| + | Consommation | 1 239 526 198 | 1 256 718 774 | 1 239 526 198 | 1 256 718 774 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 321 519 531 | 355 032 351 | 313 839 669 | 341 784 867 |
+| + | Consommation | 391 648 429 | 340 292 859 | 396 790 933 | 325 010 095 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 167 537 579 | 189 079 434 | 164 600 295 | 184 326 819 |
+| + | Consommation | 276 035 455 | 235 070 744 | 264 585 024 | 218 389 979 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 59 373 952 | 78 772 617 | 54 631 374 | 70 277 748 |
+| + | Consommation | 17 300 630 | 25 813 715 | 33 940 806 | 27 237 094 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 94 608 000 | 87 180 300 | 94 608 000 | 87 180 300 |
+| + | Consommation | 98 312 344 | 79 408 401 | 98 265 103 | 79 383 023 |
+| Total | Prévision LFI y.c. FdC et AdP | 10 201 691 090 | 10 051 319 077 | 10 129 771 439 | 10 030 189 432 |
+| + | Consommation | 10 146 608 125 | 10 209 636 297 | 10 105 371 882 | 10 105 934 131 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 8 467 837 349 | 8 331 716 920 | 8 467 837 349 | 8 331 716 920 |
+| + | Consommation | 8 365 969 710 | 8 354 815 231 | 8 365 969 710 | 8 354 815 231 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 733 853 741 | 1 719 602 157 | 1 661 934 090 | 1 698 472 512 |
+| + | Consommation | 1 780 638 415 | 1 854 821 065 | 1 739 402 173 | 1 751 118 899 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 442 210 731 | 1 441 794 454 | 1 374 855 856 | 1 425 345 562 |
+| + | Consommation | 1 558 351 826 | 1 603 151 345 | 1 503 721 025 | 1 524 231 685 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 195 977 673 | 189 541 403 | 191 412 897 | 184 860 650 |
+| + | Consommation | 122 075 257 | 170 576 581 | 135 516 720 | 145 705 902 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 95 338 053 | 87 936 300 | 95 338 053 | 87 936 300 |
+| + | Consommation | 99 870 932 | 80 670 094 | 99 824 027 | 80 758 268 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 327 284 | 330 000 | 327 284 | 330 000 |
+| + | Consommation | 340 400 | 423 045 | 340 400 | 423 045 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -1322,66 +1322,66 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p036-t263 pages=36 -->
+<!-- tableau id=p036-t263 pages=36 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 113 915 764 | 86 660 000 |  |  | 200 575 764 | 200 575 764 |
-| + | 109 230 963 | 3 850 135 | 412 344 |  | 113 493 442 |  |
-| 02 – Fiscalité des PME | 1 332 048 857 | 61 490 000 | 5 613 640 |  | 1 399 152 497 | 1 399 852 497 |
-| + | 1 427 750 503 | 50 223 179 | 11 848 719 |  | 1 489 822 401 |  |
-| 03 – Fiscalité des particuliers et fiscalité directe locale | 1 981 458 102 | 95 255 000 | 5 905 656 |  | 2 082 618 758 | 2 082 618 758 |
-| + | 1 951 240 122 | 111 416 751 | 9 841 857 |  | 2 072 498 730 |  |
-| 05 – Gestion financière de l'État hors fiscalité | 706 274 736 | 17 420 000 | 2 610 052 |  | 726 304 788 | 737 160 977 |
-| + | 767 640 396 | 16 434 055 | 1 095 116 |  | 785 169 566 |  |
-| 06 – Gestion des pensions | 66 806 768 | 7 300 000 |  |  | 74 106 768 | 74 606 768 |
-| + | 77 760 650 | 7 557 989 |  | 108 401 | 85 427 040 |  |
-| 07 – Gestion financière du secteur public local hors fiscalité | 1 251 338 345 | 29 510 000 | 1 600 363 |  | 1 282 448 708 | 1 282 978 708 |
-| + | 1 234 012 850 | 24 344 373 | 1 663 849 |  | 1 260 021 072 |  |
-| 08 – Gestion des fonds déposés | 50 385 198 | 685 000 |  |  | 51 070 198 | 59 350 198 |
-| + | 54 901 625 | 1 327 978 |  |  | 56 229 603 |  |
-| 09 – Soutien | 1 086 948 615 | 630 363 651 | 27 600 920 |  | 1 744 913 186 | 1 745 613 186 |
-| + | 976 282 940 | 777 952 291 | 92 227 608 | 64 880 | 1 846 527 719 |  |
-| 10 – Élaboration de la législation fiscale | 18 311 260 | 150 000 |  | 460 000 | 18 921 260 | 18 921 260 |
-| + | 18 100 909 | 42 127 |  | 301 416 | 18 444 453 |  |
-| Total des AE prévues en LFI | 6 607 487 645 | 928 833 651 | 43 330 631 | 460 000 | 7 580 111 927 | 7 601 678 116 |
-| Ouvertures / annulations par FdC et AdP +11 599 832 +20 817 588 (hors titre 2) |  |  |  |  | \+32 417 420 |  |
-| Ouvertures / annulations +66 672 915 +148 492 233 (hors titre 2) hors FdC et AdP |  |  |  |  | \+215 165 148 |  |
-| Total des AE ouvertes 6 685 760 392 1 141 934 104 (hors titre 2) |  |  |  |  | 7 827 694 495 |  |
-| Total des AE consommées | 6 616 920 957 | 993 148 877 | 117 089 493 | 474 697 | 7 727 634 024 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI 2022 | 113 915 764 | 86 660 000 |  |  | 200 575 764 | 200 575 764 |
+| + | Consommation 2022 | 109 230 963 | 3 850 135 | 412 344 |  | 113 493 442 |  |
+| 02 – Fiscalité des PME | Prévision LFI 2022 | 1 332 048 857 | 61 490 000 | 5 613 640 |  | 1 399 152 497 | 1 399 852 497 |
+| + | Consommation 2022 | 1 427 750 503 | 50 223 179 | 11 848 719 |  | 1 489 822 401 |  |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2022 | 1 981 458 102 | 95 255 000 | 5 905 656 |  | 2 082 618 758 | 2 082 618 758 |
+| + | Consommation 2022 | 1 951 240 122 | 111 416 751 | 9 841 857 |  | 2 072 498 730 |  |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI 2022 | 706 274 736 | 17 420 000 | 2 610 052 |  | 726 304 788 | 737 160 977 |
+| + | Consommation 2022 | 767 640 396 | 16 434 055 | 1 095 116 |  | 785 169 566 |  |
+| 06 – Gestion des pensions | Prévision LFI 2022 | 66 806 768 | 7 300 000 |  |  | 74 106 768 | 74 606 768 |
+| + | Consommation 2022 | 77 760 650 | 7 557 989 |  | 108 401 | 85 427 040 |  |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI 2022 | 1 251 338 345 | 29 510 000 | 1 600 363 |  | 1 282 448 708 | 1 282 978 708 |
+| + | Consommation 2022 | 1 234 012 850 | 24 344 373 | 1 663 849 |  | 1 260 021 072 |  |
+| 08 – Gestion des fonds déposés | Prévision LFI 2022 | 50 385 198 | 685 000 |  |  | 51 070 198 | 59 350 198 |
+| + | Consommation 2022 | 54 901 625 | 1 327 978 |  |  | 56 229 603 |  |
+| 09 – Soutien | Prévision LFI 2022 | 1 086 948 615 | 630 363 651 | 27 600 920 |  | 1 744 913 186 | 1 745 613 186 |
+| + | Consommation 2022 | 976 282 940 | 777 952 291 | 92 227 608 | 64 880 | 1 846 527 719 |  |
+| 10 – Élaboration de la législation fiscale | Prévision LFI 2022 | 18 311 260 | 150 000 |  | 460 000 | 18 921 260 | 18 921 260 |
+| + | Consommation 2022 | 18 100 909 | 42 127 |  | 301 416 | 18 444 453 |  |
+| Total des AE prévues en LFI |  | 6 607 487 645 | 928 833 651 | 43 330 631 | 460 000 | 7 580 111 927 | 7 601 678 116 |
+| Ouvertures / annulations par FdC et AdP +11 599 832 +20 817 588 (hors titre 2) |  |  |  |  |  | \+32 417 420 |  |
+| Ouvertures / annulations +66 672 915 +148 492 233 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+215 165 148 |  |
+| Total des AE ouvertes 6 685 760 392 1 141 934 104 (hors titre 2) |  |  |  |  |  | 7 827 694 495 |  |
+| Total des AE consommées |  | 6 616 920 957 | 993 148 877 | 117 089 493 | 474 697 | 7 727 634 024 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t631 pages=36-37 -->
+<!-- tableau id=p036-t631 pages=36-37 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 113 915 764 | 9 260 000 |  |  | 123 175 764 | 123 175 764 |
-| + | 109 230 963 | 7 831 247 | 73 926 |  | 117 136 135 |  |
-| 02 – Fiscalité des PME | 1 332 048 857 | 62 440 000 | 5 488 547 |  | 1 399 977 404 | 1 400 677 404 |
-| + | 1 427 750 503 | 55 799 581 | 10 954 648 |  | 1 494 504 731 |  |
-| 03 – Fiscalité des particuliers et fiscalité directe locale | 1 981 458 102 | 89 505 000 | 5 677 155 |  | 2 076 640 257 | 2 076 640 257 |
-| + | 1 951 240 122 | 106 816 540 | 9 930 594 |  | 2 067 987 255 |  |
-| 05 – Gestion financière de l'État hors fiscalité | 706 274 736 | 16 520 000 | 2 712 049 |  | 725 506 785 | 736 362 974 |
-| + | 767 640 396 | 17 157 748 | 2 495 070 |  | 787 293 214 |  |
-| 06 – Gestion des pensions | 66 806 768 | 7 300 000 |  |  | 74 106 768 | 74 606 768 |
-| + | 77 760 650 | 7 517 678 |  | 108 401 | 85 386 729 |  |
-| 07 – Gestion financière du secteur public local hors fiscalité | 1 251 338 345 | 30 340 000 | 599 616 |  | 1 282 277 961 | 1 282 807 961 |
-| + | 1 234 012 850 | 27 019 255 | 1 550 679 |  | 1 262 582 784 |  |
-| 08 – Gestion des fonds déposés | 50 385 198 | 835 000 |  |  | 51 220 198 | 59 500 198 |
-| + | 54 901 625 | 1 065 104 |  |  | 55 966 729 |  |
-| 09 – Soutien | 1 086 948 615 | 660 281 070 | 46 102 956 |  | 1 793 332 641 | 1 794 032 641 |
-| + | 976 282 940 | 708 491 450 | 73 902 337 | 136 122 | 1 758 812 849 |  |
-| 10 – Élaboration de la législation fiscale | 18 311 260 | 150 000 |  | 460 000 | 18 921 260 | 18 921 260 |
-| + | 18 100 909 | 35 878 |  | 301 416 | 18 438 203 |  |
-| Total des CP prévus en LFI 6 607 487 645 876 631 070 60 580 323 460 000 |  |  |  |  | 7 545 159 038 | 7 566 725 227 |
-| Ouvertures / annulations par FdC et AdP +11 599 832 +20 817 588 (hors titre 2) |  |  |  |  | \+32 417 420 |  |
-| Ouvertures / annulations +66 672 915 +53 844 165 (hors titre 2) hors FdC et AdP |  |  |  |  | \+120 517 080 |  |
-| Total des CP ouverts 6 685 760 392 1 012 333 146 (hors titre 2) |  |  |  |  | 7 698 093 538 |  |
-| Total des CP consommés 6 616 920 957 931 734 480 98 907 254 545 939 |  |  |  |  | 7 648 108 630 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI 2022 | 113 915 764 | 9 260 000 |  |  | 123 175 764 | 123 175 764 |
+| + | Consommation 2022 | 109 230 963 | 7 831 247 | 73 926 |  | 117 136 135 |  |
+| 02 – Fiscalité des PME | Prévision LFI 2022 | 1 332 048 857 | 62 440 000 | 5 488 547 |  | 1 399 977 404 | 1 400 677 404 |
+| + | Consommation 2022 | 1 427 750 503 | 55 799 581 | 10 954 648 |  | 1 494 504 731 |  |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2022 | 1 981 458 102 | 89 505 000 | 5 677 155 |  | 2 076 640 257 | 2 076 640 257 |
+| + | Consommation 2022 | 1 951 240 122 | 106 816 540 | 9 930 594 |  | 2 067 987 255 |  |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI 2022 | 706 274 736 | 16 520 000 | 2 712 049 |  | 725 506 785 | 736 362 974 |
+| + | Consommation 2022 | 767 640 396 | 17 157 748 | 2 495 070 |  | 787 293 214 |  |
+| 06 – Gestion des pensions | Prévision LFI 2022 | 66 806 768 | 7 300 000 |  |  | 74 106 768 | 74 606 768 |
+| + | Consommation 2022 | 77 760 650 | 7 517 678 |  | 108 401 | 85 386 729 |  |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI 2022 | 1 251 338 345 | 30 340 000 | 599 616 |  | 1 282 277 961 | 1 282 807 961 |
+| + | Consommation 2022 | 1 234 012 850 | 27 019 255 | 1 550 679 |  | 1 262 582 784 |  |
+| 08 – Gestion des fonds déposés | Prévision LFI 2022 | 50 385 198 | 835 000 |  |  | 51 220 198 | 59 500 198 |
+| + | Consommation 2022 | 54 901 625 | 1 065 104 |  |  | 55 966 729 |  |
+| 09 – Soutien | Prévision LFI 2022 | 1 086 948 615 | 660 281 070 | 46 102 956 |  | 1 793 332 641 | 1 794 032 641 |
+| + | Consommation 2022 | 976 282 940 | 708 491 450 | 73 902 337 | 136 122 | 1 758 812 849 |  |
+| 10 – Élaboration de la législation fiscale | Prévision LFI 2022 | 18 311 260 | 150 000 |  | 460 000 | 18 921 260 | 18 921 260 |
+| + | Consommation 2022 | 18 100 909 | 35 878 |  | 301 416 | 18 438 203 |  |
+| Total des CP prévus en LFI 6 607 487 645 876 631 070 60 580 323 460 000 |  |  |  |  |  | 7 545 159 038 | 7 566 725 227 |
+| Ouvertures / annulations par FdC et AdP +11 599 832 +20 817 588 (hors titre 2) |  |  |  |  |  | \+32 417 420 |  |
+| Ouvertures / annulations +66 672 915 +53 844 165 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+120 517 080 |  |
+| Total des CP ouverts 6 685 760 392 1 012 333 146 (hors titre 2) |  |  |  |  |  | 7 698 093 538 |  |
+| Total des CP consommés 6 616 920 957 931 734 480 98 907 254 545 939 |  |  |  |  |  | 7 648 108 630 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1391,31 +1391,31 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p037-t461 pages=37 -->
+<!-- tableau id=p037-t461 pages=37 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 110 664 864 | 5 200 000 |  |  | 115 864 864 | 115 864 864 |
-| + | 102 171 423 | 9 391 543 | -14 |  |  | 111 562 952 |
-| 02 – Fiscalité des PME | 1 480 971 736 | 58 239 100 | 10 358 300 |  | 1 549 569 136 | 1 549 959 136 |
-| + | 1 404 669 616 | 56 126 002 | 8 758 853 |  |  | 1 469 554 470 |
-| 03 – Fiscalité des particuliers et fiscalité directe locale | 2 005 719 496 | 92 848 235 | 5 306 165 |  | 2 103 873 896 | 2 104 143 896 |
-| + | 1 930 451 409 | 93 651 564 | 8 508 932 |  |  | 2 032 611 905 |
-| 05 – Gestion financière de l'État hors fiscalité | 694 925 375 | 14 242 600 | 2 300 200 |  | 711 468 175 | 718 838 175 |
-| + | 701 376 283 | 17 079 280 | 3 373 049 |  |  | 721 828 612 |
-| 06 – Gestion des pensions | 64 811 964 | 9 300 000 | 200 000 |  | 74 311 964 | 74 821 964 |
-| + | 69 317 137 | 7 614 502 |  |  |  | 76 931 639 |
-| 07 – Gestion financière du secteur public local hors fiscalité | 1 254 574 068 | 27 324 000 | 878 000 |  | 1 282 776 068 | 1 283 376 068 |
-| + | 1 222 901 364 | 37 047 415 | 2 121 844 |  |  | 1 262 070 623 |
-| 08 – Gestion des fonds déposés | 57 357 148 | 1 599 400 | 1 436 500 |  | 60 393 048 | 68 673 048 |
-| + | 47 319 601 | 922 899 | -71 929 |  |  | 48 170 572 |
-| 09 – Soutien | 1 001 515 111 | 691 800 533 | 41 854 646 |  | 1 735 170 290 | 1 735 950 290 |
-| + | 1 123 360 432 | 687 429 719 | 60 211 314 | 461 457 |  | 1 871 462 922 |
-| 10 – Élaboration de la législation fiscale | 17 905 040 | 200 000 |  | 320 000 | 18 425 040 | 18 425 040 |
-| + | 17 535 862 | 120 895 |  |  |  | 17 656 757 |
-| Total des AE prévues en LFI 6 688 444 802 900 753 868 62 333 811 320 000 |  |  |  |  | 7 651 852 481 | 7 670 052 481 |
-| Total des AE consommées 6 619 103 127 909 383 819 82 902 050 461 457 |  |  |  |  |  | 7 611 850 452 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI 2021 | 110 664 864 | 5 200 000 |  |  | 115 864 864 | 115 864 864 |
+| + | Consommation 2021 | 102 171 423 | 9 391 543 | -14 |  |  | 111 562 952 |
+| 02 – Fiscalité des PME | Prévision LFI 2021 | 1 480 971 736 | 58 239 100 | 10 358 300 |  | 1 549 569 136 | 1 549 959 136 |
+| + | Consommation 2021 | 1 404 669 616 | 56 126 002 | 8 758 853 |  |  | 1 469 554 470 |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2021 | 2 005 719 496 | 92 848 235 | 5 306 165 |  | 2 103 873 896 | 2 104 143 896 |
+| + | Consommation 2021 | 1 930 451 409 | 93 651 564 | 8 508 932 |  |  | 2 032 611 905 |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI 2021 | 694 925 375 | 14 242 600 | 2 300 200 |  | 711 468 175 | 718 838 175 |
+| + | Consommation 2021 | 701 376 283 | 17 079 280 | 3 373 049 |  |  | 721 828 612 |
+| 06 – Gestion des pensions | Prévision LFI 2021 | 64 811 964 | 9 300 000 | 200 000 |  | 74 311 964 | 74 821 964 |
+| + | Consommation 2021 | 69 317 137 | 7 614 502 |  |  |  | 76 931 639 |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI 2021 | 1 254 574 068 | 27 324 000 | 878 000 |  | 1 282 776 068 | 1 283 376 068 |
+| + | Consommation 2021 | 1 222 901 364 | 37 047 415 | 2 121 844 |  |  | 1 262 070 623 |
+| 08 – Gestion des fonds déposés | Prévision LFI 2021 | 57 357 148 | 1 599 400 | 1 436 500 |  | 60 393 048 | 68 673 048 |
+| + | Consommation 2021 | 47 319 601 | 922 899 | -71 929 |  |  | 48 170 572 |
+| 09 – Soutien | Prévision LFI 2021 | 1 001 515 111 | 691 800 533 | 41 854 646 |  | 1 735 170 290 | 1 735 950 290 |
+| + | Consommation 2021 | 1 123 360 432 | 687 429 719 | 60 211 314 | 461 457 |  | 1 871 462 922 |
+| 10 – Élaboration de la législation fiscale | Prévision LFI 2021 | 17 905 040 | 200 000 |  | 320 000 | 18 425 040 | 18 425 040 |
+| + | Consommation 2021 | 17 535 862 | 120 895 |  |  |  | 17 656 757 |
+| Total des AE prévues en LFI 6 688 444 802 900 753 868 62 333 811 320 000 |  |  |  |  |  | 7 651 852 481 | 7 670 052 481 |
+| Total des AE consommées 6 619 103 127 909 383 819 82 902 050 461 457 |  |  |  |  |  |  | 7 611 850 452 |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1423,31 +1423,31 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p038-t136 pages=38 -->
+<!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 110 664 864 | 9 900 000 |  |  | 120 564 864 | 120 564 864 |
-| + | 102 171 423 | 7 294 656 |  |  |  | 109 466 079 |
-| 02 – Fiscalité des PME | 1 480 971 736 | 62 460 775 | 10 979 230 |  | 1 554 411 741 | 1 554 801 741 |
-| + | 1 404 669 616 | 55 808 439 | 9 275 164 |  |  | 1 469 753 219 |
-| 03 – Fiscalité des particuliers et fiscalité directe locale | 2 005 719 496 | 90 004 315 | 5 784 180 |  | 2 101 507 991 | 2 101 777 991 |
-| + | 1 930 451 409 | 90 143 287 | 8 003 301 |  |  | 2 028 597 997 |
-| 05 – Gestion financière de l'État hors fiscalité | 694 925 375 | 14 815 300 | 2 008 700 |  | 711 749 375 | 719 119 375 |
-| + | 701 376 283 | 16 597 362 | 3 148 856 |  |  | 721 122 500 |
-| 06 – Gestion des pensions | 64 811 964 | 9 000 000 | 200 000 |  | 74 011 964 | 74 521 964 |
-| + | 69 317 137 | 8 105 559 |  |  |  | 77 422 695 |
-| 07 – Gestion financière du secteur public local hors fiscalité | 1 254 574 068 | 27 517 400 | 1 053 200 |  | 1 283 144 668 | 1 283 744 668 |
-| + | 1 222 901 364 | 31 421 378 | 2 299 118 |  |  | 1 256 621 859 |
-| 08 – Gestion des fonds déposés | 57 357 148 | 1 093 100 | 1 770 600 |  | 60 220 848 | 68 500 848 |
-| + | 47 319 601 | 804 192 | 101 399 |  |  | 48 225 192 |
-| 09 – Soutien | 1 001 515 111 | 618 567 233 | 47 238 338 |  | 1 667 320 682 | 1 668 100 682 |
-| + | 1 123 360 432 | 646 966 497 | 53 041 762 | 478 502 |  | 1 823 847 193 |
-| 10 – Élaboration de la législation fiscale | 17 905 040 | 200 000 |  | 320 000 | 18 425 040 | 18 425 040 |
-| + | 17 535 862 | 128 753 |  |  |  | 17 664 615 |
-| Total des CP prévus en LFI 6 688 444 802 833 558 123 69 034 248 320 000 |  |  |  |  | 7 591 357 173 | 7 609 557 173 |
-| Total des CP consommés 6 619 103 127 857 270 121 75 869 601 478 502 |  |  |  |  |  | 7 552 721 350 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI 2021 | 110 664 864 | 9 900 000 |  |  | 120 564 864 | 120 564 864 |
+| + | Consommation 2021 | 102 171 423 | 7 294 656 |  |  |  | 109 466 079 |
+| 02 – Fiscalité des PME | Prévision LFI 2021 | 1 480 971 736 | 62 460 775 | 10 979 230 |  | 1 554 411 741 | 1 554 801 741 |
+| + | Consommation 2021 | 1 404 669 616 | 55 808 439 | 9 275 164 |  |  | 1 469 753 219 |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2021 | 2 005 719 496 | 90 004 315 | 5 784 180 |  | 2 101 507 991 | 2 101 777 991 |
+| + | Consommation 2021 | 1 930 451 409 | 90 143 287 | 8 003 301 |  |  | 2 028 597 997 |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI 2021 | 694 925 375 | 14 815 300 | 2 008 700 |  | 711 749 375 | 719 119 375 |
+| + | Consommation 2021 | 701 376 283 | 16 597 362 | 3 148 856 |  |  | 721 122 500 |
+| 06 – Gestion des pensions | Prévision LFI 2021 | 64 811 964 | 9 000 000 | 200 000 |  | 74 011 964 | 74 521 964 |
+| + | Consommation 2021 | 69 317 137 | 8 105 559 |  |  |  | 77 422 695 |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI 2021 | 1 254 574 068 | 27 517 400 | 1 053 200 |  | 1 283 144 668 | 1 283 744 668 |
+| + | Consommation 2021 | 1 222 901 364 | 31 421 378 | 2 299 118 |  |  | 1 256 621 859 |
+| 08 – Gestion des fonds déposés | Prévision LFI 2021 | 57 357 148 | 1 093 100 | 1 770 600 |  | 60 220 848 | 68 500 848 |
+| + | Consommation 2021 | 47 319 601 | 804 192 | 101 399 |  |  | 48 225 192 |
+| 09 – Soutien | Prévision LFI 2021 | 1 001 515 111 | 618 567 233 | 47 238 338 |  | 1 667 320 682 | 1 668 100 682 |
+| + | Consommation 2021 | 1 123 360 432 | 646 966 497 | 53 041 762 | 478 502 |  | 1 823 847 193 |
+| 10 – Élaboration de la législation fiscale | Prévision LFI 2021 | 17 905 040 | 200 000 |  | 320 000 | 18 425 040 | 18 425 040 |
+| + | Consommation 2021 | 17 535 862 | 128 753 |  |  |  | 17 664 615 |
+| Total des CP prévus en LFI 6 688 444 802 833 558 123 69 034 248 320 000 |  |  |  |  |  | 7 591 357 173 | 7 609 557 173 |
+| Total des CP consommés 6 619 103 127 857 270 121 75 869 601 478 502 |  |  |  |  |  |  | 7 552 721 350 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1679,34 +1679,34 @@ Cette augmentation prévisionnelle provient de données partielles recueillies a
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p043-t258 pages=43 -->
+<!-- tableau id=p043-t258 pages=43 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 113 915 764 | 86 660 000 | 200 575 764 | 113 915 764 | 9 260 000 | 123 175 764 |
-| + | 109 230 963 | 4 262 479 | 113 493 442 | 109 230 963 | 7 905 172 | 117 136 135 |
-| 02 – Fiscalité des PME | 1 332 048 857 | 67 103 640 | 1 399 852 497 | 1 332 048 857 | 67 928 547 | 1 400 677 404 |
-| + | 1 427 750 503 | 62 071 898 | 1 489 822 401 | 1 427 750 503 | 66 754 228 | 1 494 504 731 |
-| 03 – Fiscalité des particuliers et fiscalité directe locale | 1 981 458 102 | 101 160 656 | 2 082 618 758 | 1 981 458 102 | 95 182 155 | 2 076 640 257 |
-| + | 1 951 240 122 | 121 258 608 | 2 072 498 730 | 1 951 240 122 | 116 747 133 | 2 067 987 255 |
-| 05 – Gestion financière de l'État hors fiscalité | 706 274 736 | 20 030 052 | 737 160 977 | 706 274 736 | 19 232 049 | 736 362 974 |
-| + | 767 640 396 | 17 529 170 | 785 169 566 | 767 640 396 | 19 652 818 | 787 293 214 |
-| 06 – Gestion des pensions | 66 806 768 | 7 300 000 | 74 606 768 | 66 806 768 | 7 300 000 | 74 606 768 |
-| + | 77 760 650 | 7 666 390 | 85 427 040 | 77 760 650 | 7 626 079 | 85 386 729 |
-| 07 – Gestion financière du secteur public local hors fiscalité | 1 251 338 345 | 31 110 363 | 1 282 978 708 | 1 251 338 345 | 30 939 616 | 1 282 807 961 |
-| + | 1 234 012 850 | 26 008 222 | 1 260 021 072 | 1 234 012 850 | 28 569 934 | 1 262 582 784 |
-| 08 – Gestion des fonds déposés | 50 385 198 | 685 000 | 59 350 198 | 50 385 198 | 835 000 | 59 500 198 |
-| + | 54 901 625 | 1 327 978 | 56 229 603 | 54 901 625 | 1 065 104 | 55 966 729 |
-| 09 – Soutien | 1 086 948 615 | 657 964 571 | 1 745 613 186 | 1 086 948 615 | 706 384 026 | 1 794 032 641 |
-| + | 976 282 940 | 870 244 779 | 1 846 527 719 | 976 282 940 | 782 529 909 | 1 758 812 849 |
-| 10 – Élaboration de la législation fiscale | 18 311 260 | 610 000 | 18 921 260 | 18 311 260 | 610 000 | 18 921 260 |
-| + | 18 100 909 | 343 543 | 18 444 453 | 18 100 909 | 337 294 | 18 438 203 |
-| Total des crédits prévus en LFI * | 6 607 487 645 | 972 624 282 | 7 580 111 927 | 6 607 487 645 | 937 671 393 | 7 545 159 038 |
-| Ouvertures / annulations y.c. FdC et AdP | \+78 272 747 | \+169 309 822 | \+247 582 568 | \+78 272 747 | \+74 661 753 | \+152 934 500 |
-| Total des crédits ouverts | 6 685 760 392 | 1 141 934 104 | 7 827 694 495 | 6 685 760 392 | 1 012 333 146 | 7 698 093 538 |
-| Total des crédits consommés | 6 616 920 957 | 1 110 713 067 | 7 727 634 024 | 6 616 920 957 | 1 031 187 673 | 7 648 108 630 |
-| Crédits ouverts - crédits consommés | \+68 839 434 | \+31 221 037 | \+100 060 471 | \+68 839 434 | -18 854 526 | \+49 984 908 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI | 113 915 764 | 86 660 000 | 200 575 764 | 113 915 764 | 9 260 000 | 123 175 764 |
+| + | Consommation | 109 230 963 | 4 262 479 | 113 493 442 | 109 230 963 | 7 905 172 | 117 136 135 |
+| 02 – Fiscalité des PME | Prévision LFI | 1 332 048 857 | 67 103 640 | 1 399 852 497 | 1 332 048 857 | 67 928 547 | 1 400 677 404 |
+| + | Consommation | 1 427 750 503 | 62 071 898 | 1 489 822 401 | 1 427 750 503 | 66 754 228 | 1 494 504 731 |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI | 1 981 458 102 | 101 160 656 | 2 082 618 758 | 1 981 458 102 | 95 182 155 | 2 076 640 257 |
+| + | Consommation | 1 951 240 122 | 121 258 608 | 2 072 498 730 | 1 951 240 122 | 116 747 133 | 2 067 987 255 |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI | 706 274 736 | 20 030 052 | 737 160 977 | 706 274 736 | 19 232 049 | 736 362 974 |
+| + | Consommation | 767 640 396 | 17 529 170 | 785 169 566 | 767 640 396 | 19 652 818 | 787 293 214 |
+| 06 – Gestion des pensions | Prévision LFI | 66 806 768 | 7 300 000 | 74 606 768 | 66 806 768 | 7 300 000 | 74 606 768 |
+| + | Consommation | 77 760 650 | 7 666 390 | 85 427 040 | 77 760 650 | 7 626 079 | 85 386 729 |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI | 1 251 338 345 | 31 110 363 | 1 282 978 708 | 1 251 338 345 | 30 939 616 | 1 282 807 961 |
+| + | Consommation | 1 234 012 850 | 26 008 222 | 1 260 021 072 | 1 234 012 850 | 28 569 934 | 1 262 582 784 |
+| 08 – Gestion des fonds déposés | Prévision LFI | 50 385 198 | 685 000 | 59 350 198 | 50 385 198 | 835 000 | 59 500 198 |
+| + | Consommation | 54 901 625 | 1 327 978 | 56 229 603 | 54 901 625 | 1 065 104 | 55 966 729 |
+| 09 – Soutien | Prévision LFI | 1 086 948 615 | 657 964 571 | 1 745 613 186 | 1 086 948 615 | 706 384 026 | 1 794 032 641 |
+| + | Consommation | 976 282 940 | 870 244 779 | 1 846 527 719 | 976 282 940 | 782 529 909 | 1 758 812 849 |
+| 10 – Élaboration de la législation fiscale | Prévision LFI | 18 311 260 | 610 000 | 18 921 260 | 18 311 260 | 610 000 | 18 921 260 |
+| + | Consommation | 18 100 909 | 343 543 | 18 444 453 | 18 100 909 | 337 294 | 18 438 203 |
+| Total des crédits prévus en LFI * |  | 6 607 487 645 | 972 624 282 | 7 580 111 927 | 6 607 487 645 | 937 671 393 | 7 545 159 038 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+78 272 747 | \+169 309 822 | \+247 582 568 | \+78 272 747 | \+74 661 753 | \+152 934 500 |
+| Total des crédits ouverts |  | 6 685 760 392 | 1 141 934 104 | 7 827 694 495 | 6 685 760 392 | 1 012 333 146 | 7 698 093 538 |
+| Total des crédits consommés |  | 6 616 920 957 | 1 110 713 067 | 7 727 634 024 | 6 616 920 957 | 1 031 187 673 | 7 648 108 630 |
+| Crédits ouverts - crédits consommés |  | \+68 839 434 | \+31 221 037 | \+100 060 471 | \+68 839 434 | -18 854 526 | \+49 984 908 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4560,52 +4560,52 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p108-t250 pages=108 -->
+<!-- tableau id=p108-t250 pages=108 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Expertise, audit, évaluation et contrôle | 156 192 349 | 17 520 973 | 4 410 000 |  |  | 178 123 322 | 178 403 322 |
-| + | 157 870 299 | 26 916 782 | 2 225 113 |  |  | 187 012 194 |  |
-| 05 – Prestations d'appui et support | 209 928 964 | 112 086 077 | 5 900 000 | 296 000 |  | 328 211 041 | 331 431 041 |
-| + | 203 470 649 | 162 909 208 | 1 250 014 | 680 497 |  | 368 310 368 |  |
-| 07 – Pilotage des finances publiques et projets | 56 648 971 | 52 291 914 | 36 464 000 |  |  | 145 404 885 | 145 404 885 |
-| + | 59 231 545 | 58 957 842 | 21 372 929 |  |  | 139 562 316 |  |
-| interministériels |  |  |  |  |  |  |  |
-| 08 – Accompagnement du changement de l'action publique | 4 759 904 | 250 000 | 19 664 155 |  |  | 24 674 059 | 24 674 059 |
-| + | 3 646 038 | 14 282 097 | 826 218 | 66 500 |  | 18 820 854 |  |
-| 09 – Action sociale ministérielle | 61 212 047 | 118 932 405 | 1 000 000 |  | 330 000 | 181 474 452 | 181 974 452 |
-| + | 56 956 968 | 111 865 795 | 1 999 100 | 40 000 | 423 045 | 171 284 907 |  |
-| Total des AE prévues en LFI | 488 742 235 | 301 081 369 | 67 438 155 | 296 000 | 330 000 | 857 887 759 | 861 887 759 |
-| Ouvertures / annulations +1 037 322 +4 388 593 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+5 425 916 |  |
-| Ouvertures / annulations -480 407 +81 068 750 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+80 588 343 |  |
-| Total des AE ouvertes 489 299 150 454 602 867 (hors titre 2) |  |  |  |  |  | 943 902 018 |  |
-| Total des AE consommées | 481 175 500 | 374 931 724 | 27 673 373 | 786 997 | 423 045 | 884 990 639 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Expertise, audit, évaluation et contrôle | Prévision LFI 2022 | 156 192 349 | 17 520 973 | 4 410 000 |  |  | 178 123 322 | 178 403 322 |
+| + | Consommation 2022 | 157 870 299 | 26 916 782 | 2 225 113 |  |  | 187 012 194 |  |
+| 05 – Prestations d'appui et support | Prévision LFI 2022 | 209 928 964 | 112 086 077 | 5 900 000 | 296 000 |  | 328 211 041 | 331 431 041 |
+| + | Consommation 2022 | 203 470 649 | 162 909 208 | 1 250 014 | 680 497 |  | 368 310 368 |  |
+| 07 – Pilotage des finances publiques et projets | Prévision LFI 2022 | 56 648 971 | 52 291 914 | 36 464 000 |  |  | 145 404 885 | 145 404 885 |
+| + | Consommation 2022 | 59 231 545 | 58 957 842 | 21 372 929 |  |  | 139 562 316 |  |
+| + interministériels |  |  |  |  |  |  |  |  |
+| 08 – Accompagnement du changement de l'action publique | Prévision LFI 2022 | 4 759 904 | 250 000 | 19 664 155 |  |  | 24 674 059 | 24 674 059 |
+| + | Consommation 2022 | 3 646 038 | 14 282 097 | 826 218 | 66 500 |  | 18 820 854 |  |
+| 09 – Action sociale ministérielle | Prévision LFI 2022 | 61 212 047 | 118 932 405 | 1 000 000 |  | 330 000 | 181 474 452 | 181 974 452 |
+| + | Consommation 2022 | 56 956 968 | 111 865 795 | 1 999 100 | 40 000 | 423 045 | 171 284 907 |  |
+| Total des AE prévues en LFI |  | 488 742 235 | 301 081 369 | 67 438 155 | 296 000 | 330 000 | 857 887 759 | 861 887 759 |
+| Ouvertures / annulations +1 037 322 +4 388 593 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+5 425 916 |  |
+| Ouvertures / annulations -480 407 +81 068 750 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+80 588 343 |  |
+| Total des AE ouvertes 489 299 150 454 602 867 (hors titre 2) |  |  |  |  |  |  | 943 902 018 |  |
+| Total des AE consommées |  | 481 175 500 | 374 931 724 | 27 673 373 | 786 997 | 423 045 | 884 990 639 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p108-t549 pages=108 -->
+<!-- tableau id=p108-t549 pages=108 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Expertise, audit, évaluation et contrôle | 156 192 349 | 18 496 212 | 4 193 800 |  |  | 178 882 361 | 179 162 361 |
-| + | 157 870 299 | 19 696 271 | 2 330 341 |  |  | 179 896 912 |  |
-| 05 – Prestations d'appui et support | 209 928 964 | 151 757 492 | 5 900 000 | 296 000 |  | 367 882 456 | 371 102 456 |
-| + | 203 470 649 | 165 639 134 | 874 030 | 758 706 |  | 370 742 519 |  |
-| 07 – Pilotage des finances publiques et projets | 56 648 971 | 52 151 564 | 26 822 000 |  |  | 135 622 535 | 135 622 535 |
-| + | 59 231 545 | 64 927 094 | 13 660 371 |  |  | 137 819 010 |  |
-| interministériels |  |  |  |  |  |  |  |
-| 08 – Accompagnement du changement de l'action publique | 4 759 904 | 250 000 | 16 086 779 |  |  | 21 096 683 | 21 096 683 |
-| + | 3 646 038 | 12 806 498 | 897 066 | 30 600 |  | 17 380 202 |  |
-| 09 – Action sociale ministérielle | 61 212 047 | 118 932 405 | 1 000 000 |  | 330 000 | 181 474 452 | 181 974 452 |
-| + | 56 956 968 | 111 038 229 | 1 799 746 | 40 000 | 423 045 | 170 257 988 |  |
-| Total des CP prévus en LFI | 488 742 235 | 341 587 673 | 54 002 579 | 296 000 | 330 000 | 884 958 487 | 888 958 487 |
-| Ouvertures / annulations +1 037 322 +4 388 593 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+5 425 916 |  |
-| Ouvertures / annulations -480 407 +46 725 638 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+46 245 231 |  |
-| Total des CP ouverts 489 299 150 447 330 483 (hors titre 2) |  |  |  |  |  | 936 629 634 |  |
-| Total des CP consommés | 481 175 500 | 374 107 227 | 19 561 554 | 829 306 | 423 045 | 876 096 631 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Expertise, audit, évaluation et contrôle | Prévision LFI 2022 | 156 192 349 | 18 496 212 | 4 193 800 |  |  | 178 882 361 | 179 162 361 |
+| + | Consommation 2022 | 157 870 299 | 19 696 271 | 2 330 341 |  |  | 179 896 912 |  |
+| 05 – Prestations d'appui et support | Prévision LFI 2022 | 209 928 964 | 151 757 492 | 5 900 000 | 296 000 |  | 367 882 456 | 371 102 456 |
+| + | Consommation 2022 | 203 470 649 | 165 639 134 | 874 030 | 758 706 |  | 370 742 519 |  |
+| 07 – Pilotage des finances publiques et projets | Prévision LFI 2022 | 56 648 971 | 52 151 564 | 26 822 000 |  |  | 135 622 535 | 135 622 535 |
+| + | Consommation 2022 | 59 231 545 | 64 927 094 | 13 660 371 |  |  | 137 819 010 |  |
+| + interministériels |  |  |  |  |  |  |  |  |
+| 08 – Accompagnement du changement de l'action publique | Prévision LFI 2022 | 4 759 904 | 250 000 | 16 086 779 |  |  | 21 096 683 | 21 096 683 |
+| + | Consommation 2022 | 3 646 038 | 12 806 498 | 897 066 | 30 600 |  | 17 380 202 |  |
+| 09 – Action sociale ministérielle | Prévision LFI 2022 | 61 212 047 | 118 932 405 | 1 000 000 |  | 330 000 | 181 474 452 | 181 974 452 |
+| + | Consommation 2022 | 56 956 968 | 111 038 229 | 1 799 746 | 40 000 | 423 045 | 170 257 988 |  |
+| Total des CP prévus en LFI |  | 488 742 235 | 341 587 673 | 54 002 579 | 296 000 | 330 000 | 884 958 487 | 888 958 487 |
+| Ouvertures / annulations +1 037 322 +4 388 593 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+5 425 916 |  |
+| Ouvertures / annulations -480 407 +46 725 638 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+46 245 231 |  |
+| Total des CP ouverts 489 299 150 447 330 483 (hors titre 2) |  |  |  |  |  |  | 936 629 634 |  |
+| Total des CP consommés |  | 481 175 500 | 374 107 227 | 19 561 554 | 829 306 | 423 045 | 876 096 631 |  |
 <!-- /tableau -->
 
 <!-- p. 109 -->
@@ -4615,46 +4615,46 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p109-t262 pages=109 -->
+<!-- tableau id=p109-t262 pages=109 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Expertise, audit, évaluation et contrôle | 164 417 078 | 17 558 126 | 3 033 970 |  |  | 185 009 174 | 187 289 174 |
-| + | 155 285 399 | 19 382 176 | 1 149 383 |  |  |  | 175 816 958 |
-| 05 – Prestations d'appui et support | 198 253 904 | 145 506 843 | 6 444 046 | 296 000 |  | 350 500 793 | 353 200 793 |
-| + | 202 429 298 | 144 437 373 | 1 107 446 | 735 318 |  |  | 348 709 435 |
-| 07 – Pilotage des finances publiques et projets | 83 973 758 | 55 541 456 | 43 171 380 |  |  | 182 686 594 | 182 686 594 |
-| + | 82 256 405 | 78 008 623 | 14 150 408 |  |  |  | 174 415 436 |
-| interministériels |  |  |  |  |  |  |  |
-| 08 – Accompagnement du changement de l'action publique | 11 402 038 | 12 702 113 | 19 835 334 | 114 053 |  | 44 053 538 | 44 053 538 |
-| + | 12 932 336 | 23 717 801 | 3 725 056 | 361 620 |  |  | 40 736 813 |
-| 09 – Action sociale ministérielle | 59 307 078 | 119 030 746 | 1 785 180 |  | 327 284 | 180 450 288 | 180 850 288 |
-| + | 54 436 947 | 107 386 581 | 1 740 284 | 194 | 340 400 |  | 163 904 405 |
-| Total des AE prévues en LFI 517 353 856 350 339 284 74 269 910 410 053 327 284 |  |  |  |  |  | 942 700 387 | 948 080 387 |
-| Total des AE consommées 507 340 385 372 932 553 21 872 577 1 097 131 340 400 |  |  |  |  |  |  | 903 583 047 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Expertise, audit, évaluation et contrôle | Prévision LFI 2021 | 164 417 078 | 17 558 126 | 3 033 970 |  |  | 185 009 174 | 187 289 174 |
+| + | Consommation 2021 | 155 285 399 | 19 382 176 | 1 149 383 |  |  |  | 175 816 958 |
+| 05 – Prestations d'appui et support | Prévision LFI 2021 | 198 253 904 | 145 506 843 | 6 444 046 | 296 000 |  | 350 500 793 | 353 200 793 |
+| + | Consommation 2021 | 202 429 298 | 144 437 373 | 1 107 446 | 735 318 |  |  | 348 709 435 |
+| 07 – Pilotage des finances publiques et projets | Prévision LFI 2021 | 83 973 758 | 55 541 456 | 43 171 380 |  |  | 182 686 594 | 182 686 594 |
+| + | Consommation 2021 | 82 256 405 | 78 008 623 | 14 150 408 |  |  |  | 174 415 436 |
+| + interministériels |  |  |  |  |  |  |  |  |
+| 08 – Accompagnement du changement de l'action publique | Prévision LFI 2021 | 11 402 038 | 12 702 113 | 19 835 334 | 114 053 |  | 44 053 538 | 44 053 538 |
+| + | Consommation 2021 | 12 932 336 | 23 717 801 | 3 725 056 | 361 620 |  |  | 40 736 813 |
+| 09 – Action sociale ministérielle | Prévision LFI 2021 | 59 307 078 | 119 030 746 | 1 785 180 |  | 327 284 | 180 450 288 | 180 850 288 |
+| + | Consommation 2021 | 54 436 947 | 107 386 581 | 1 740 284 | 194 | 340 400 |  | 163 904 405 |
+| Total des AE prévues en LFI 517 353 856 350 339 284 74 269 910 410 053 327 284 |  |  |  |  |  |  | 942 700 387 | 948 080 387 |
+| Total des AE consommées 507 340 385 372 932 553 21 872 577 1 097 131 340 400 |  |  |  |  |  |  |  | 903 583 047 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p109-t504 pages=109 -->
+<!-- tableau id=p109-t504 pages=109 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Expertise, audit, évaluation et contrôle | 164 417 078 | 18 574 752 | 3 008 153 |  |  | 185 999 983 | 188 279 983 |
-| + | 155 285 399 | 20 310 673 | 1 775 927 |  |  |  | 177 372 000 |
-| 05 – Prestations d'appui et support | 198 253 904 | 140 352 227 | 6 444 046 | 296 000 |  | 345 346 177 | 348 046 177 |
-| + | 202 429 298 | 143 737 497 | 3 499 803 | 718 609 |  |  | 350 385 207 |
-| 07 – Pilotage des finances publiques et projets | 83 973 758 | 62 457 600 | 36 674 562 |  |  | 183 105 920 | 183 105 920 |
-| + | 82 256 405 | 79 401 513 | 13 786 340 |  |  |  | 175 444 258 |
-| interministériels |  |  |  |  |  |  |  |
-| 08 – Accompagnement du changement de l'action publique | 11 402 038 | 12 702 113 | 19 835 334 | 114 053 |  | 44 053 538 | 44 053 538 |
-| + | 12 932 336 | 30 493 925 | 5 081 925 | 361 620 |  |  | 48 869 807 |
-| 09 – Action sociale ministérielle | 59 307 078 | 119 030 746 | 1 785 180 |  | 327 284 | 180 450 288 | 180 850 288 |
-| + | 54 436 947 | 107 922 273 | 1 562 317 | 194 | 340 400 |  | 164 262 131 |
-| Total des CP prévus en LFI 517 353 856 353 117 438 67 747 275 410 053 327 284 |  |  |  |  |  | 938 955 906 | 944 335 906 |
-| Total des CP consommés 507 340 385 381 865 881 25 706 313 1 080 422 340 400 |  |  |  |  |  |  | 916 333 402 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Expertise, audit, évaluation et contrôle | Prévision LFI 2021 | 164 417 078 | 18 574 752 | 3 008 153 |  |  | 185 999 983 | 188 279 983 |
+| + | Consommation 2021 | 155 285 399 | 20 310 673 | 1 775 927 |  |  |  | 177 372 000 |
+| 05 – Prestations d'appui et support | Prévision LFI 2021 | 198 253 904 | 140 352 227 | 6 444 046 | 296 000 |  | 345 346 177 | 348 046 177 |
+| + | Consommation 2021 | 202 429 298 | 143 737 497 | 3 499 803 | 718 609 |  |  | 350 385 207 |
+| 07 – Pilotage des finances publiques et projets | Prévision LFI 2021 | 83 973 758 | 62 457 600 | 36 674 562 |  |  | 183 105 920 | 183 105 920 |
+| + | Consommation 2021 | 82 256 405 | 79 401 513 | 13 786 340 |  |  |  | 175 444 258 |
+| + interministériels |  |  |  |  |  |  |  |  |
+| 08 – Accompagnement du changement de l'action publique | Prévision LFI 2021 | 11 402 038 | 12 702 113 | 19 835 334 | 114 053 |  | 44 053 538 | 44 053 538 |
+| + | Consommation 2021 | 12 932 336 | 30 493 925 | 5 081 925 | 361 620 |  |  | 48 869 807 |
+| 09 – Action sociale ministérielle | Prévision LFI 2021 | 59 307 078 | 119 030 746 | 1 785 180 |  | 327 284 | 180 450 288 | 180 850 288 |
+| + | Consommation 2021 | 54 436 947 | 107 922 273 | 1 562 317 | 194 | 340 400 |  | 164 262 131 |
+| Total des CP prévus en LFI 517 353 856 353 117 438 67 747 275 410 053 327 284 |  |  |  |  |  |  | 938 955 906 | 944 335 906 |
+| Total des CP consommés 507 340 385 381 865 881 25 706 313 1 080 422 340 400 |  |  |  |  |  |  |  | 916 333 402 |
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -4862,26 +4862,26 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p114-t258 pages=114 -->
+<!-- tableau id=p114-t258 pages=114 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Expertise, audit, évaluation et contrôle | 156 192 349 | 21 930 973 | 178 403 322 | 156 192 349 | 22 690 012 | 179 162 361 |
-| + | 157 870 299 | 29 141 895 | 187 012 194 | 157 870 299 | 22 026 612 | 179 896 912 |
-| 05 – Prestations d'appui et support | 209 928 964 | 118 282 077 | 331 431 041 | 209 928 964 | 157 953 492 | 371 102 456 |
-| + | 203 470 649 | 164 839 718 | 368 310 368 | 203 470 649 | 167 271 870 | 370 742 519 |
-| 07 – Pilotage des finances publiques et projets interministériels | 56 648 971 | 88 755 914 | 145 404 885 | 56 648 971 | 78 973 564 | 135 622 535 |
-| + | 59 231 545 | 80 330 771 | 139 562 316 | 59 231 545 | 78 587 465 | 137 819 010 |
-| 08 – Accompagnement du changement de l'action publique | 4 759 904 | 19 914 155 | 24 674 059 | 4 759 904 | 16 336 779 | 21 096 683 |
-| + | 3 646 038 | 15 174 815 | 18 820 854 | 3 646 038 | 13 734 164 | 17 380 202 |
-| 09 – Action sociale ministérielle | 61 212 047 | 120 262 405 | 181 974 452 | 61 212 047 | 120 262 405 | 181 974 452 |
-| + | 56 956 968 | 114 327 940 | 171 284 907 | 56 956 968 | 113 301 020 | 170 257 988 |
-| Total des crédits prévus en LFI * | 488 742 235 | 369 145 524 | 857 887 759 | 488 742 235 | 396 216 252 | 884 958 487 |
-| Ouvertures / annulations y.c. FdC et AdP | \+556 915 | \+85 457 343 | \+86 014 259 | \+556 915 | \+51 114 231 | \+51 671 147 |
-| Total des crédits ouverts | 489 299 150 | 454 602 867 | 943 902 018 | 489 299 150 | 447 330 483 | 936 629 634 |
-| Total des crédits consommés | 481 175 500 | 403 815 139 | 884 990 639 | 481 175 500 | 394 921 131 | 876 096 631 |
-| Crédits ouverts - crédits consommés | \+8 123 650 | \+50 787 728 | \+58 911 378 | \+8 123 650 | \+52 409 352 | \+60 533 002 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Expertise, audit, évaluation et contrôle | Prévision LFI | 156 192 349 | 21 930 973 | 178 403 322 | 156 192 349 | 22 690 012 | 179 162 361 |
+| + | Consommation | 157 870 299 | 29 141 895 | 187 012 194 | 157 870 299 | 22 026 612 | 179 896 912 |
+| 05 – Prestations d'appui et support | Prévision LFI | 209 928 964 | 118 282 077 | 331 431 041 | 209 928 964 | 157 953 492 | 371 102 456 |
+| + | Consommation | 203 470 649 | 164 839 718 | 368 310 368 | 203 470 649 | 167 271 870 | 370 742 519 |
+| 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI | 56 648 971 | 88 755 914 | 145 404 885 | 56 648 971 | 78 973 564 | 135 622 535 |
+| + | Consommation | 59 231 545 | 80 330 771 | 139 562 316 | 59 231 545 | 78 587 465 | 137 819 010 |
+| 08 – Accompagnement du changement de l'action publique | Prévision LFI | 4 759 904 | 19 914 155 | 24 674 059 | 4 759 904 | 16 336 779 | 21 096 683 |
+| + | Consommation | 3 646 038 | 15 174 815 | 18 820 854 | 3 646 038 | 13 734 164 | 17 380 202 |
+| 09 – Action sociale ministérielle | Prévision LFI | 61 212 047 | 120 262 405 | 181 974 452 | 61 212 047 | 120 262 405 | 181 974 452 |
+| + | Consommation | 56 956 968 | 114 327 940 | 171 284 907 | 56 956 968 | 113 301 020 | 170 257 988 |
+| Total des crédits prévus en LFI * |  | 488 742 235 | 369 145 524 | 857 887 759 | 488 742 235 | 396 216 252 | 884 958 487 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+556 915 | \+85 457 343 | \+86 014 259 | \+556 915 | \+51 114 231 | \+51 671 147 |
+| Total des crédits ouverts |  | 489 299 150 | 454 602 867 | 943 902 018 | 489 299 150 | 447 330 483 | 936 629 634 |
+| Total des crédits consommés |  | 481 175 500 | 403 815 139 | 884 990 639 | 481 175 500 | 394 921 131 | 876 096 631 |
+| Crédits ouverts - crédits consommés |  | \+8 123 650 | \+50 787 728 | \+58 911 378 | \+8 123 650 | \+52 409 352 | \+60 533 002 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -7186,60 +7186,60 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p168-t263 pages=168 -->
+<!-- tableau id=p168-t263 pages=168 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | 515 330 772 | 15 619 312 | 12 044 440 |  | 542 994 524 | 542 994 524 |
-| + | 525 362 944 | 18 929 255 | 2 943 885 |  | 547 236 084 |  |
-| contre la grande fraude douanière. |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | 113 473 611 | 34 451 303 | 8 305 877 |  | 156 230 791 | 164 244 629 |
-| + | 115 682 652 | 28 631 317 | 651 841 |  | 144 965 810 |  |
-| européen |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | 222 554 098 | 2 686 027 | 11 023 215 |  | 236 263 340 | 236 263 340 |
-| + | 226 886 657 | 9 830 095 | 7 804 291 |  | 244 521 044 |  |
-| dédouanement |  |  |  |  |  |  |
-| 05 – Fiscalité douanière, énergétique et environnementale | 115 922 479 | 467 825 | 863 987 | 6 197 917 | 123 452 208 | 123 452 208 |
-| + | 118 179 193 | 1 512 192 | 1 805 676 | 4 712 859 | 126 209 921 |  |
-| 06 – Soutien des services opérationnels | 265 439 891 | 134 289 709 | 38 521 260 | 1 145 833 | 439 396 693 | 440 961 951 |
-| + | 270 607 327 | 176 167 622 | 12 608 021 | 1 539 361 | 460 922 330 |  |
-| 08 – Soutien au réseau des débitants de tabac |  |  |  | 79 836 550 | 79 836 550 | 79 836 550 |
-| + |  | 263 |  | 73 156 181 | 73 156 444 |  |
-| Total des AE prévues en LFI | 1 232 720 851 | 187 514 176 | 70 758 779 | 87 180 300 | 1 578 174 106 | 1 587 753 202 |
-| Ouvertures / annulations par FdC et AdP +14 865 571 (hors titre 2) |  |  |  |  | \+14 865 571 |  |
-| Ouvertures / annulations +24 436 475 +11 818 121 (hors titre 2) hors FdC et AdP |  |  |  |  | \+36 254 596 |  |
-| Total des AE ouvertes 1 257 157 326 372 136 948 (hors titre 2) |  |  |  |  | 1 629 294 274 |  |
-| Total des AE consommées | 1 256 718 774 | 235 070 744 | 25 813 715 | 79 408 401 | 1 597 011 633 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2022 | 515 330 772 | 15 619 312 | 12 044 440 |  | 542 994 524 | 542 994 524 |
+| + | Consommation 2022 | 525 362 944 | 18 929 255 | 2 943 885 |  | 547 236 084 |  |
+| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI 2022 | 113 473 611 | 34 451 303 | 8 305 877 |  | 156 230 791 | 164 244 629 |
+| + | Consommation 2022 | 115 682 652 | 28 631 317 | 651 841 |  | 144 965 810 |  |
+| + européen |  |  |  |  |  |  |  |
+| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2022 | 222 554 098 | 2 686 027 | 11 023 215 |  | 236 263 340 | 236 263 340 |
+| + | Consommation 2022 | 226 886 657 | 9 830 095 | 7 804 291 |  | 244 521 044 |  |
+| + dédouanement |  |  |  |  |  |  |  |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2022 | 115 922 479 | 467 825 | 863 987 | 6 197 917 | 123 452 208 | 123 452 208 |
+| + | Consommation 2022 | 118 179 193 | 1 512 192 | 1 805 676 | 4 712 859 | 126 209 921 |  |
+| 06 – Soutien des services opérationnels | Prévision LFI 2022 | 265 439 891 | 134 289 709 | 38 521 260 | 1 145 833 | 439 396 693 | 440 961 951 |
+| + | Consommation 2022 | 270 607 327 | 176 167 622 | 12 608 021 | 1 539 361 | 460 922 330 |  |
+| 08 – Soutien au réseau des débitants de tabac | Prévision LFI 2022 |  |  |  | 79 836 550 | 79 836 550 | 79 836 550 |
+| + | Consommation 2022 |  | 263 |  | 73 156 181 | 73 156 444 |  |
+| Total des AE prévues en LFI |  | 1 232 720 851 | 187 514 176 | 70 758 779 | 87 180 300 | 1 578 174 106 | 1 587 753 202 |
+| Ouvertures / annulations par FdC et AdP +14 865 571 (hors titre 2) |  |  |  |  |  | \+14 865 571 |  |
+| Ouvertures / annulations +24 436 475 +11 818 121 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+36 254 596 |  |
+| Total des AE ouvertes 1 257 157 326 372 136 948 (hors titre 2) |  |  |  |  |  | 1 629 294 274 |  |
+| Total des AE consommées |  | 1 256 718 774 | 235 070 744 | 25 813 715 | 79 408 401 | 1 597 011 633 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p168-t591 pages=168-169 -->
+<!-- tableau id=p168-t591 pages=168-169 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | 515 330 772 | 17 537 647 | 3 274 075 |  | 536 142 494 | 536 142 494 |
-| + | 525 362 944 | 16 878 842 | 2 334 626 |  | 544 576 412 |  |
-| contre la grande fraude douanière. |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | 113 473 611 | 27 592 491 | 6 307 604 |  | 147 373 706 | 155 387 544 |
-| + | 115 682 652 | 21 940 372 | 2 514 865 |  | 140 137 890 |  |
-| européen |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | 222 554 098 | 2 788 677 | 13 048 524 |  | 238 391 299 | 238 391 299 |
-| + | 226 886 657 | 9 355 949 | 6 268 190 |  | 242 510 796 |  |
-| dédouanement |  |  |  |  |  |  |
-| 05 – Fiscalité douanière, énergétique et environnementale | 115 922 479 | 668 334 | 1 234 336 | 6 197 917 | 124 023 066 | 124 023 066 |
-| + | 118 179 193 | 1 556 903 | 1 364 456 | 4 712 859 | 125 813 411 |  |
-| 06 – Soutien des services opérationnels | 265 439 891 | 134 174 412 | 38 399 371 | 1 145 833 | 439 159 507 | 440 724 765 |
-| + | 270 607 327 | 168 657 649 | 14 754 957 | 1 523 296 | 455 543 230 |  |
-| 08 – Soutien au réseau des débitants de tabac |  |  |  | 79 836 550 | 79 836 550 | 79 836 550 |
-| + |  | 263 |  | 73 146 868 | 73 147 131 |  |
-| Total des CP prévus en LFI | 1 232 720 851 | 182 761 561 | 62 263 910 | 87 180 300 | 1 564 926 622 | 1 574 505 718 |
-| Ouvertures / annulations par FdC et AdP |  | \+14 865 571 (hors titre 2) |  |  | \+14 865 571 |  |
-| Ouvertures / annulations +24 436 475 +5 954 884 (hors titre 2) hors FdC et AdP |  |  |  |  | \+30 391 359 |  |
-| Total des CP ouverts 1 257 157 326 353 026 226 (hors titre 2) |  |  |  |  | 1 610 183 552 |  |
-| Total des CP consommés 1 256 718 774 218 389 979 27 237 094 79 383 023 |  |  |  |  | 1 581 728 869 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2022 | 515 330 772 | 17 537 647 | 3 274 075 |  | 536 142 494 | 536 142 494 |
+| + | Consommation 2022 | 525 362 944 | 16 878 842 | 2 334 626 |  | 544 576 412 |  |
+| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI 2022 | 113 473 611 | 27 592 491 | 6 307 604 |  | 147 373 706 | 155 387 544 |
+| + | Consommation 2022 | 115 682 652 | 21 940 372 | 2 514 865 |  | 140 137 890 |  |
+| + européen |  |  |  |  |  |  |  |
+| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2022 | 222 554 098 | 2 788 677 | 13 048 524 |  | 238 391 299 | 238 391 299 |
+| + | Consommation 2022 | 226 886 657 | 9 355 949 | 6 268 190 |  | 242 510 796 |  |
+| + dédouanement |  |  |  |  |  |  |  |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2022 | 115 922 479 | 668 334 | 1 234 336 | 6 197 917 | 124 023 066 | 124 023 066 |
+| + | Consommation 2022 | 118 179 193 | 1 556 903 | 1 364 456 | 4 712 859 | 125 813 411 |  |
+| 06 – Soutien des services opérationnels | Prévision LFI 2022 | 265 439 891 | 134 174 412 | 38 399 371 | 1 145 833 | 439 159 507 | 440 724 765 |
+| + | Consommation 2022 | 270 607 327 | 168 657 649 | 14 754 957 | 1 523 296 | 455 543 230 |  |
+| 08 – Soutien au réseau des débitants de tabac | Prévision LFI 2022 |  |  |  | 79 836 550 | 79 836 550 | 79 836 550 |
+| + | Consommation 2022 |  | 263 |  | 73 146 868 | 73 147 131 |  |
+| Total des CP prévus en LFI |  | 1 232 720 851 | 182 761 561 | 62 263 910 | 87 180 300 | 1 564 926 622 | 1 574 505 718 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+14 865 571 (hors titre 2) |  |  | \+14 865 571 |  |
+| Ouvertures / annulations +24 436 475 +5 954 884 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+30 391 359 |  |
+| Total des CP ouverts 1 257 157 326 353 026 226 (hors titre 2) |  |  |  |  |  | 1 610 183 552 |  |
+| Total des CP consommés 1 256 718 774 218 389 979 27 237 094 79 383 023 |  |  |  |  |  | 1 581 728 869 |  |
 <!-- /tableau -->
 
 <!-- p. 169 -->
@@ -7249,52 +7249,52 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p169-t381 pages=169 -->
+<!-- tableau id=p169-t381 pages=169 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | 516 620 046 | 14 578 076 | 3 589 732 |  | 534 787 854 | 534 787 854 |
-| + | 520 630 224 | 14 686 888 | 899 570 |  |  | 536 216 682 |
-| contre la grande fraude douanière. |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | 139 039 924 | 31 864 892 | 12 177 234 |  | 183 082 050 | 192 016 281 |
-| + | 111 308 067 | 31 889 224 | -710 247 |  |  | 142 487 044 |
-| européen |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | 233 325 307 | 1 828 377 | 8 766 067 |  | 243 919 751 | 243 919 751 |
-| + | 220 724 706 | 7 180 738 | 3 192 207 |  |  | 231 097 652 |
-| dédouanement |  |  |  |  |  |  |
-| 05 – Fiscalité douanière, énergétique et environnementale | 132 272 520 | 801 560 | 1 415 170 | 7 000 000 | 141 489 250 | 141 489 250 |
-| + | 122 633 747 | 1 731 984 | 415 987 | 5 420 421 |  | 130 202 139 |
-| 06 – Soutien des services opérationnels | 240 780 894 | 116 464 674 | 24 491 518 | 1 100 000 | 382 837 086 | 384 837 086 |
-| + | 264 229 454 | 220 546 621 | 13 503 113 | 1 045 605 |  | 499 324 792 |
-| 08 – Soutien au réseau des débitants de tabac |  |  |  | 86 508 000 | 86 508 000 | 86 508 000 |
-| + |  |  |  | 91 846 318 |  | 91 846 318 |
-| Total des AE prévues en LFI 1 262 038 691 165 537 579 50 439 721 94 608 000 |  |  |  |  | 1 572 623 991 | 1 583 558 222 |
-| Total des AE consommées 1 239 526 198 276 035 455 17 300 630 98 312 344 |  |  |  |  |  | 1 631 174 627 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2021 | 516 620 046 | 14 578 076 | 3 589 732 |  | 534 787 854 | 534 787 854 |
+| + | Consommation 2021 | 520 630 224 | 14 686 888 | 899 570 |  |  | 536 216 682 |
+| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI 2021 | 139 039 924 | 31 864 892 | 12 177 234 |  | 183 082 050 | 192 016 281 |
+| + | Consommation 2021 | 111 308 067 | 31 889 224 | -710 247 |  |  | 142 487 044 |
+| + européen |  |  |  |  |  |  |  |
+| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2021 | 233 325 307 | 1 828 377 | 8 766 067 |  | 243 919 751 | 243 919 751 |
+| + | Consommation 2021 | 220 724 706 | 7 180 738 | 3 192 207 |  |  | 231 097 652 |
+| + dédouanement |  |  |  |  |  |  |  |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2021 | 132 272 520 | 801 560 | 1 415 170 | 7 000 000 | 141 489 250 | 141 489 250 |
+| + | Consommation 2021 | 122 633 747 | 1 731 984 | 415 987 | 5 420 421 |  | 130 202 139 |
+| 06 – Soutien des services opérationnels | Prévision LFI 2021 | 240 780 894 | 116 464 674 | 24 491 518 | 1 100 000 | 382 837 086 | 384 837 086 |
+| + | Consommation 2021 | 264 229 454 | 220 546 621 | 13 503 113 | 1 045 605 |  | 499 324 792 |
+| 08 – Soutien au réseau des débitants de tabac | Prévision LFI 2021 |  |  |  | 86 508 000 | 86 508 000 | 86 508 000 |
+| + | Consommation 2021 |  |  |  | 91 846 318 |  | 91 846 318 |
+| Total des AE prévues en LFI 1 262 038 691 165 537 579 50 439 721 94 608 000 |  |  |  |  |  | 1 572 623 991 | 1 583 558 222 |
+| Total des AE consommées 1 239 526 198 276 035 455 17 300 630 98 312 344 |  |  |  |  |  |  | 1 631 174 627 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p169-t675 pages=169-170 -->
+<!-- tableau id=p169-t675 pages=169-170 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de | 516 620 046 | 14 364 148 | 3 484 297 |  | 534 468 491 | 534 468 491 |
-| + personnes et de marchandises et lutte contre la grande fraude douanière. | 520 630 224 | 13 227 490 | 2 358 019 |  |  | 536 215 733 |
-| 03 – Préservation de la sécurité et de la | 139 039 924 | 28 071 208 | 7 247 730 |  | 174 358 862 | 183 293 093 |
-| + sûreté de l'espace national et européen | 111 308 067 | 22 947 550 | 10 947 409 |  |  | 145 203 025 |
-| 04 – Promotion des échanges internationaux et qualité du | 233 325 307 | 1 771 338 | 8 492 600 |  | 243 589 245 | 243 589 245 |
-| + | 220 724 706 | 8 270 743 | 3 145 185 |  |  | 232 140 634 |
-| dédouanement |  |  |  |  |  |  |
-| 05 – Fiscalité douanière, énergétique et environnementale | 132 272 520 | 776 555 | 1 371 023 | 7 000 000 | 141 420 098 | 141 420 098 |
-| + | 122 633 747 | 2 190 682 | 250 645 | 5 420 421 |  | 130 495 494 |
-| 06 – Soutien des services opérationnels | 240 780 894 | 117 617 046 | 25 101 493 | 1 100 000 | 384 599 433 | 386 599 433 |
-| + | 264 229 454 | 217 948 560 | 17 239 549 | 1 013 996 |  | 500 431 558 |
-| 08 – Soutien au réseau des débitants de tabac |  |  |  | 86 508 000 | 86 508 000 | 86 508 000 |
-| + |  |  |  | 91 830 686 |  | 91 830 686 |
-| Total des CP prévus en LFI 1 262 038 691 162 600 295 45 697 143 94 608 000 |  |  |  |  | 1 564 944 129 | 1 575 878 360 |
-| Total des CP consommés 1 239 526 198 264 585 024 33 940 806 98 265 103 |  |  |  |  |  | 1 636 317 131 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Surveillance douanière des flux de | Prévision LFI 2021 | 516 620 046 | 14 364 148 | 3 484 297 |  | 534 468 491 | 534 468 491 |
+| + personnes et de marchandises et lutte contre la grande fraude douanière. | Consommation 2021 | 520 630 224 | 13 227 490 | 2 358 019 |  |  | 536 215 733 |
+| 03 – Préservation de la sécurité et de la | Prévision LFI 2021 | 139 039 924 | 28 071 208 | 7 247 730 |  | 174 358 862 | 183 293 093 |
+| + sûreté de l'espace national et européen | Consommation 2021 | 111 308 067 | 22 947 550 | 10 947 409 |  |  | 145 203 025 |
+| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2021 | 233 325 307 | 1 771 338 | 8 492 600 |  | 243 589 245 | 243 589 245 |
+| + | Consommation 2021 | 220 724 706 | 8 270 743 | 3 145 185 |  |  | 232 140 634 |
+| + dédouanement |  |  |  |  |  |  |  |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2021 | 132 272 520 | 776 555 | 1 371 023 | 7 000 000 | 141 420 098 | 141 420 098 |
+| + | Consommation 2021 | 122 633 747 | 2 190 682 | 250 645 | 5 420 421 |  | 130 495 494 |
+| 06 – Soutien des services opérationnels | Prévision LFI 2021 | 240 780 894 | 117 617 046 | 25 101 493 | 1 100 000 | 384 599 433 | 386 599 433 |
+| + | Consommation 2021 | 264 229 454 | 217 948 560 | 17 239 549 | 1 013 996 |  | 500 431 558 |
+| 08 – Soutien au réseau des débitants de tabac | Prévision LFI 2021 |  |  |  | 86 508 000 | 86 508 000 | 86 508 000 |
+| + | Consommation 2021 |  |  |  | 91 830 686 |  | 91 830 686 |
+| Total des CP prévus en LFI 1 262 038 691 162 600 295 45 697 143 94 608 000 |  |  |  |  |  | 1 564 944 129 | 1 575 878 360 |
+| Total des CP consommés 1 239 526 198 264 585 024 33 940 806 98 265 103 |  |  |  |  |  |  | 1 636 317 131 |
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -7534,30 +7534,30 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p175-t258 pages=175 -->
+<!-- tableau id=p175-t258 pages=175 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | 515 330 772 | 27 663 752 | 542 994 524 | 515 330 772 | 20 811 722 | 536 142 494 |
-| + | 525 362 944 | 21 873 140 | 547 236 084 | 525 362 944 | 19 213 468 | 544 576 412 |
-| contre la grande fraude douanière. |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | 113 473 611 | 42 757 180 | 164 244 629 | 113 473 611 | 33 900 095 | 155 387 544 |
-| + | 115 682 652 | 29 283 158 | 144 965 810 | 115 682 652 | 24 455 237 | 140 137 890 |
-| 04 – Promotion des échanges internationaux et qualité du | 222 554 098 | 13 709 242 | 236 263 340 | 222 554 098 | 15 837 201 | 238 391 299 |
-| + | 226 886 657 | 17 634 387 | 244 521 044 | 226 886 657 | 15 624 139 | 242 510 796 |
-| dédouanement |  |  |  |  |  |  |
-| 05 – Fiscalité douanière, énergétique et environnementale | 115 922 479 | 7 529 729 | 123 452 208 | 115 922 479 | 8 100 587 | 124 023 066 |
-| + | 118 179 193 | 8 030 727 | 126 209 921 | 118 179 193 | 7 634 217 | 125 813 411 |
-| 06 – Soutien des services opérationnels | 265 439 891 | 173 956 802 | 440 961 951 | 265 439 891 | 173 719 616 | 440 724 765 |
-| + | 270 607 327 | 190 315 003 | 460 922 330 | 270 607 327 | 184 935 903 | 455 543 230 |
-| 08 – Soutien au réseau des débitants de tabac |  | 79 836 550 | 79 836 550 |  | 79 836 550 | 79 836 550 |
-| + |  | 73 156 444 | 73 156 444 |  | 73 147 131 | 73 147 131 |
-| Total des crédits prévus en LFI * | 1 232 720 851 | 345 453 255 | 1 578 174 106 | 1 232 720 851 | 332 205 771 | 1 564 926 622 |
-| Ouvertures / annulations y.c. FdC et AdP | \+24 436 475 | \+26 683 693 | \+51 120 168 | \+24 436 475 | \+20 820 455 | \+45 256 930 |
-| Total des crédits ouverts | 1 257 157 326 | 372 136 948 | 1 629 294 274 | 1 257 157 326 | 353 026 226 | 1 610 183 552 |
-| Total des crédits consommés | 1 256 718 774 | 340 292 859 | 1 597 011 633 | 1 256 718 774 | 325 010 095 | 1 581 728 869 |
-| Crédits ouverts - crédits consommés | \+438 552 | \+31 844 088 | \+32 282 640 | \+438 552 | \+28 016 131 | \+28 454 683 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI | 515 330 772 | 27 663 752 | 542 994 524 | 515 330 772 | 20 811 722 | 536 142 494 |
+| + | Consommation | 525 362 944 | 21 873 140 | 547 236 084 | 525 362 944 | 19 213 468 | 544 576 412 |
+| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI | 113 473 611 | 42 757 180 | 164 244 629 | 113 473 611 | 33 900 095 | 155 387 544 |
+| + | Consommation | 115 682 652 | 29 283 158 | 144 965 810 | 115 682 652 | 24 455 237 | 140 137 890 |
+| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI | 222 554 098 | 13 709 242 | 236 263 340 | 222 554 098 | 15 837 201 | 238 391 299 |
+| + | Consommation | 226 886 657 | 17 634 387 | 244 521 044 | 226 886 657 | 15 624 139 | 242 510 796 |
+| + dédouanement |  |  |  |  |  |  |  |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI | 115 922 479 | 7 529 729 | 123 452 208 | 115 922 479 | 8 100 587 | 124 023 066 |
+| + | Consommation | 118 179 193 | 8 030 727 | 126 209 921 | 118 179 193 | 7 634 217 | 125 813 411 |
+| 06 – Soutien des services opérationnels | Prévision LFI | 265 439 891 | 173 956 802 | 440 961 951 | 265 439 891 | 173 719 616 | 440 724 765 |
+| + | Consommation | 270 607 327 | 190 315 003 | 460 922 330 | 270 607 327 | 184 935 903 | 455 543 230 |
+| 08 – Soutien au réseau des débitants de tabac | Prévision LFI |  | 79 836 550 | 79 836 550 |  | 79 836 550 | 79 836 550 |
+| + | Consommation |  | 73 156 444 | 73 156 444 |  | 73 147 131 | 73 147 131 |
+| Total des crédits prévus en LFI * |  | 1 232 720 851 | 345 453 255 | 1 578 174 106 | 1 232 720 851 | 332 205 771 | 1 564 926 622 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+24 436 475 | \+26 683 693 | \+51 120 168 | \+24 436 475 | \+20 820 455 | \+45 256 930 |
+| Total des crédits ouverts |  | 1 257 157 326 | 372 136 948 | 1 629 294 274 | 1 257 157 326 | 353 026 226 | 1 610 183 552 |
+| Total des crédits consommés |  | 1 256 718 774 | 340 292 859 | 1 597 011 633 | 1 256 718 774 | 325 010 095 | 1 581 728 869 |
+| Crédits ouverts - crédits consommés |  | \+438 552 | \+31 844 088 | \+32 282 640 | \+438 552 | \+28 016 131 | \+28 454 683 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

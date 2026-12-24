@@ -102,15 +102,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p008-t243 pages=8 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres |  | 214 150 000 | 214 150 000 |  |
-| + |  | 204 451 946 | 204 451 946 |  |
-| Contribution au financement de l'attribution d'aides au retrait de véhicules polluants |  | 28 000 000 | 28 000 000 |  |
-| + |  | 21 389 032 | 21 389 032 |  |
-| Total | 242 150 000 | 242 150 000 | 242 150 000 | 0 |
-| + | 301 522 690 | 225 840 978 | 225 840 978 | \+75 681 712 |
+<!-- tableau id=p008-t243 pages=8 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres | Prévision LFI |  | 214 150 000 | 214 150 000 |  |
+| + | Exécution |  | 204 451 946 | 204 451 946 |  |
+| Contribution au financement de l'attribution d'aides au retrait de véhicules polluants | Prévision LFI |  | 28 000 000 | 28 000 000 |  |
+| + | Exécution |  | 21 389 032 | 21 389 032 |  |
+| Total | Prévision LFI | 242 150 000 | 242 150 000 | 242 150 000 | 0 |
+| + | Exécution | 301 522 690 | 225 840 978 | 225 840 978 | \+75 681 712 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

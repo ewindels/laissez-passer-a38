@@ -135,21 +135,21 @@ Une troisième section « Prêts à la société concessionnaire de la liaison e
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 300 000 | 450 000 | 450 000 | -150 000 |
-| + | 59 717 | 12 240 | 12 240 | \+47 477 |
-| Prêts et avances pour le logement des agents de l'État |  | 450 000 | 450 000 |  |
-| + |  | 12 240 | 12 240 |  |
-| Section : Prêts pour le développement économique et social | 38 785 000 | 105 000 000 | 105 000 000 | -66 215 000 |
-| + | 150 500 396 | 132 000 | 132 000 | \+150 368 396 |
-| Prêts pour le développement économique et social |  | 100 000 000 | 100 000 000 |  |
-| + |  | 132 000 | 132 000 |  |
-| Prêts à la filière automobile |  | 5 000 000 | 5 000 000 |  |
-| Total | 39 085 000 | 105 450 000 | 105 450 000 | -66 365 000 |
-| + | 150 560 113 | 144 240 | 144 240 | \+150 415 873 |
-| Solde cumulé du compte depuis sa création |  |  |  | -2 515 145 889 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 300 000 | 450 000 | 450 000 | -150 000 |
+| + | Exécution | 59 717 | 12 240 | 12 240 | \+47 477 |
+| Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 450 000 | 450 000 |  |
+| + | Exécution |  | 12 240 | 12 240 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 38 785 000 | 105 000 000 | 105 000 000 | -66 215 000 |
+| + | Exécution | 150 500 396 | 132 000 | 132 000 | \+150 368 396 |
+| Prêts pour le développement économique et social | Prévision LFI |  | 100 000 000 | 100 000 000 |  |
+| + | Exécution |  | 132 000 | 132 000 |  |
+| Prêts à la filière automobile |  |  | 5 000 000 | 5 000 000 |  |
+| Total | Prévision LFI | 39 085 000 | 105 450 000 | 105 450 000 | -66 365 000 |
+| + | Exécution | 150 560 113 | 144 240 | 144 240 | \+150 415 873 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -2 515 145 889 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

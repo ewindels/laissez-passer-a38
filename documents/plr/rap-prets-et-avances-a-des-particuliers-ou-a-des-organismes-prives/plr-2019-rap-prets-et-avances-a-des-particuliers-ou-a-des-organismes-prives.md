@@ -148,26 +148,26 @@ La troisième section comporte une unique action : « Prêts à la société con
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t249 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 10 000 | 50 000 | 50 000 | -40 000 |
-| + | 47 828 | 47 691 | 47 691 | \+137 |
-| 861 – Prêts et avances pour le logement des agents de l'État |  | 50 000 | 50 000 |  |
-| + |  | 47 691 | 47 691 |  |
-| Section : Prêts pour le développement économique et social | 7 043 000 | 50 000 000 | 50 000 000 | -42 957 000 |
-| + | 3 695 479 | 41 000 000 | 61 000 000 | -57 304 521 |
-| 868 – Prêts et avances pour le développement du commerce avec l'Iran |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 862 – Prêts pour le développement économique et social |  | 50 000 000 | 50 000 000 |  |
-| + |  | 41 000 000 | 61 000 000 |  |
-| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 0 | 275 000 000 | -275 000 000 |
-| + |  | 0 | 251 225 160 | -251 225 160 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 0 | 275 000 000 |  |
-| + |  | 0 | 251 225 160 |  |
-| Total | 7 053 000 | 50 050 000 | 325 050 000 | -317 997 000 |
-| + | 3 743 307 | 41 047 691 | 312 272 851 | -308 529 543 |
-| Solde cumulé du compte depuis sa création |  |  |  | -2 854 941 672 |
+<!-- tableau id=p009-t249 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | Prévision LFI | 10 000 | 50 000 | 50 000 | -40 000 |
+| + | Exécution | 47 828 | 47 691 | 47 691 | \+137 |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI |  | 50 000 | 50 000 |  |
+| + | Exécution |  | 47 691 | 47 691 |  |
+| Section : Prêts pour le développement économique et social | Prévision LFI | 7 043 000 | 50 000 000 | 50 000 000 | -42 957 000 |
+| + | Exécution | 3 695 479 | 41 000 000 | 61 000 000 | -57 304 521 |
+| 868 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| 862 – Prêts pour le développement économique et social | Prévision LFI |  | 50 000 000 | 50 000 000 |  |
+| + | Exécution |  | 41 000 000 | 61 000 000 |  |
+| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 0 | 275 000 000 | -275 000 000 |
+| + | Exécution |  | 0 | 251 225 160 | -251 225 160 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 0 | 275 000 000 |  |
+| + | Exécution |  | 0 | 251 225 160 |  |
+| Total | Prévision LFI | 7 053 000 | 50 050 000 | 325 050 000 | -317 997 000 |
+| + | Exécution | 3 743 307 | 41 047 691 | 312 272 851 | -308 529 543 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -2 854 941 672 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -254,25 +254,25 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 250 000 | 50 000 | 250 000 | 50 000 |
-| + | 87 359 | 47 691 | 87 359 | 47 691 |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 250 000 | 50 000 | 250 000 | 50 000 |
-| + | 87 359 | 47 691 | 87 359 | 47 691 |
-| 862 – Prêts pour le développement économique et social | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
-| + | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
-| 01 – Prêts pour le développement économique et social | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
-| + | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
-| 868 – Prêts et avances pour le développement du commerce avec l'Iran | 100 000 000 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 01 – Prêts et avances pour le développement du commerce avec l'Iran | 100 000 000 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre | 1 700 000 000 | 0 | 0 | 275 000 000 |
-| + Paris et l'aéroport Paris-Charles de Gaulle | 1 700 000 000 | 0 | 0 | 251 225 160 |
-| 01 – Prêts à la société concessionnaire de la liaison express entre | 1 700 000 000 | 0 | 0 | 275 000 000 |
-| + Paris et l'aéroport Paris-Charles de Gaulle | 1 700 000 000 | 0 | 0 | 251 225 160 |
+<!-- tableau id=p012-t249 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI y.c. FdC et AdP | 250 000 | 50 000 | 250 000 | 50 000 |
+| + | Consommation | 87 359 | 47 691 | 87 359 | 47 691 |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI y.c. FdC et AdP | 250 000 | 50 000 | 250 000 | 50 000 |
+| + | Consommation | 87 359 | 47 691 | 87 359 | 47 691 |
+| 862 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
+| + | Consommation | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
+| + | Consommation | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
+| 868 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI y.c. FdC et AdP | 100 000 000 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI y.c. FdC et AdP | 100 000 000 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre | Prévision LFI y.c. FdC et AdP | 1 700 000 000 | 0 | 0 | 275 000 000 |
+| + Paris et l'aéroport Paris-Charles de Gaulle | Consommation | 1 700 000 000 | 0 | 0 | 251 225 160 |
+| 01 – Prêts à la société concessionnaire de la liaison express entre | Prévision LFI y.c. FdC et AdP | 1 700 000 000 | 0 | 0 | 275 000 000 |
+| + Paris et l'aéroport Paris-Charles de Gaulle | Consommation | 1 700 000 000 | 0 | 0 | 251 225 160 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -280,29 +280,29 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 250 000 | 50 000 | 250 000 | 50 000 |
-| + | 87 359 | 47 691 | 87 359 | 47 691 |
-| › Titre 7. Dépenses d’opérations financières | 250 000 | 50 000 | 250 000 | 50 000 |
-| + | 87 359 | 47 691 | 87 359 | 47 691 |
-| 862 – Prêts pour le développement économique et social | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
-| + | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
-| › Titre 7. Dépenses d’opérations financières | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
-| + | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
-| 868 – Prêts et avances pour le développement du commerce avec l'Iran | 100 000 000 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| › Titre 7. Dépenses d’opérations financières | 100 000 000 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre | 1 700 000 000 | 0 | 0 | 275 000 000 |
-| › Paris et l'aéroport Paris-Charles de Gaulle | 1 700 000 000 | 0 | 0 | 251 225 160 |
-| › Titre 7. Dépenses d’opérations financières | 1 700 000 000 | 0 | 0 | 275 000 000 |
-| + | 1 700 000 000 | 0 | 0 | 251 225 160 |
-| Total | 1 900 250 000 | 50 050 000 | 200 250 000 | 325 050 000 |
-| + | 1 792 623 359 | 41 047 691 | 67 623 359 | 312 272 851 |
-| Titre 7. Dépenses d’opérations financières | 1 900 250 000 | 50 050 000 | 200 250 000 | 325 050 000 |
-| + | 1 792 623 359 | 41 047 691 | 67 623 359 | 312 272 851 |
+<!-- tableau id=p013-t249 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | Prévision LFI y.c. FdC et AdP | 250 000 | 50 000 | 250 000 | 50 000 |
+| + | Consommation | 87 359 | 47 691 | 87 359 | 47 691 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 250 000 | 50 000 | 250 000 | 50 000 |
+| + | Consommation | 87 359 | 47 691 | 87 359 | 47 691 |
+| 862 – Prêts pour le développement économique et social | Prévision LFI y.c. FdC et AdP | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
+| + | Consommation | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 100 000 000 | 50 000 000 | 100 000 000 | 50 000 000 |
+| + | Consommation | 92 536 000 | 41 000 000 | 67 536 000 | 61 000 000 |
+| 868 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI y.c. FdC et AdP | 100 000 000 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 100 000 000 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre |  | 1 700 000 000 | 0 | 0 | 275 000 000 |
+| › Paris et l'aéroport Paris-Charles de Gaulle |  | 1 700 000 000 | 0 | 0 | 251 225 160 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 700 000 000 | 0 | 0 | 275 000 000 |
+| + | Consommation | 1 700 000 000 | 0 | 0 | 251 225 160 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 900 250 000 | 50 050 000 | 200 250 000 | 325 050 000 |
+| + | Consommation | 1 792 623 359 | 41 047 691 | 67 623 359 | 312 272 851 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 900 250 000 | 50 050 000 | 200 250 000 | 325 050 000 |
+| + | Consommation | 1 792 623 359 | 41 047 691 | 67 623 359 | 312 272 851 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

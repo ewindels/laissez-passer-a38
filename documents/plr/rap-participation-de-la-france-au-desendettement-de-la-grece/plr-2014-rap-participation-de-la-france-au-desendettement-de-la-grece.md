@@ -274,22 +274,22 @@ Les versements annuels du programme permettent à la fois d’assurer le finance
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t508 pages=17 -->
+<!-- tableau id=p017-t508 pages=17 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Titre 7 Dépenses Dépenses d’intervention d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce | 101 800 000 | 101 800 000 | 101 800 000 |
-| + au titre de la restitution à cet État des revenus perçus par la Banque de | 101 800 000 | 101 800 000 |  |
-| France sur les titres grecs détenus en compte propre |  |  |  |
-| 02 – Versement de la France à la Grèce | 399 000 000 | 399 000 000 | 399 000 000 |
-| + au titre de la restitution à cet État des revenus perçus par la Banque de | 399 000 000 | 399 000 000 |  |
-| France sur les titres grecs détenus au titre du portefeuille dit SMP |  |  |  |
-| Total des CP prévus en LFI | 500 800 000 | 500 800 000 | 500 800 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts | 500 800 000 | 500 800 000 |  |
-| Total des CP consommés | 500 800 000 | 500 800 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Titre 7 Dépenses Dépenses d’intervention d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Versement de la France à la Grèce | Prévision LFI 2014 | 101 800 000 | 101 800 000 | 101 800 000 |
+| + au titre de la restitution à cet État des revenus perçus par la Banque de | Consommation 2014 | 101 800 000 | 101 800 000 |  |
+| + France sur les titres grecs détenus en compte propre |  |  |  |  |
+| 02 – Versement de la France à la Grèce | Prévision LFI 2014 | 399 000 000 | 399 000 000 | 399 000 000 |
+| + au titre de la restitution à cet État des revenus perçus par la Banque de | Consommation 2014 | 399 000 000 | 399 000 000 |  |
+| + France sur les titres grecs détenus au titre du portefeuille dit SMP |  |  |  |  |
+| Total des CP prévus en LFI |  | 500 800 000 | 500 800 000 | 500 800 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  | 500 800 000 | 500 800 000 |  |
+| Total des CP consommés |  | 500 800 000 | 500 800 000 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -356,21 +356,21 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p020-t224 pages=20 -->
+<!-- tableau id=p020-t224 pages=20 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce |  |  |  |  | 101 800 000 | 101 800 000 |
-| + au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre |  | 0 | 0 |  | 101 800 000 | 101 800 000 |
-| 02 – Versement de la France à la Grèce |  | 399 000 000 | 399 000 000 |  | 399 000 000 | 399 000 000 |
-| + au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit |  | 399 000 000 | 399 000 000 |  | 399 000 000 | 399 000 000 |
-| SMP |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 399 000 000 | 399 000 000 |  | 500 800 000 | 500 800 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 399 000 000 | 399 000 000 |  | 500 800 000 | 500 800 000 |
-| Total des crédits consommés |  | 399 000 000 | 399 000 000 |  | 500 800 000 | 500 800 000 |
-| Crédits ouverts - crédits consommés |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Versement de la France à la Grèce | Prévision LFI |  |  |  |  | 101 800 000 | 101 800 000 |
+| + au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation |  | 0 | 0 |  | 101 800 000 | 101 800 000 |
+| 02 – Versement de la France à la Grèce | Prévision LFI |  | 399 000 000 | 399 000 000 |  | 399 000 000 | 399 000 000 |
+| + au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit | Consommation |  | 399 000 000 | 399 000 000 |  | 399 000 000 | 399 000 000 |
+| + SMP |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 399 000 000 | 399 000 000 |  | 500 800 000 | 500 800 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  | 399 000 000 | 399 000 000 |  | 500 800 000 | 500 800 000 |
+| Total des crédits consommés |  |  | 399 000 000 | 399 000 000 |  | 500 800 000 | 500 800 000 |
+| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

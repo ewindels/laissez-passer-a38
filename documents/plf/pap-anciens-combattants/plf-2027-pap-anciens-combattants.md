@@ -167,66 +167,66 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p012-t193 pages=12-13 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
-| + | 1 528 492 345 | -7,15 % | 23 775 000 | 1 528 492 345 | -7,56 % | 23 775 000 |
-| Nation |  |  |  |  |  |  |
-| 02 – PMI, droits et soutien aux invalides | 707 521 654 |  | 50 000 | 714 902 154 |  | 50 000 |
-| + | 676 995 455 | -4,31 % | 50 000 | 676 995 455 | -5,30 % | 50 000 |
-| › 02-21 – Droits dérivés liés à l'invalidité | 43 215 238 |  | 50 000 | 43 215 238 |  | 50 000 |
-| + | 44 599 309 | \+3,20 % | 50 000 | 44 599 309 | \+3,20 % | 50 000 |
-| › 02-22 – Remboursement des réductions de transport accordées aux invalides | 2 834 217 |  |  | 2 834 217 |  |  |
-| + | 1 600 000 | -43,55 % |  | 1 600 000 | -43,55 % |  |
-| › 02-23 – Remboursement des prestations de sécurité sociale aux invalides | 29 900 000 |  |  | 29 900 000 |  |  |
-| + | 27 813 515 | -6,98 % |  | 27 813 515 | -6,98 % |  |
-| › 02-24 – PMI et allocations rattachées | 617 275 506 |  |  | 617 275 506 |  |  |
-| + | 588 544 824 | -4,65 % |  | 588 544 824 | -4,65 % |  |
-| › 02-25 – Institution nationale des invalides : | 14 296 693 |  |  | 21 677 193 |  |  |
-| + subventions | 14 437 807 | \+0,99 % |  | 14 437 807 | -33,40 % |  |
-| 03 – Reconnaissance envers le monde combattant | 757 902 869 |  |  | 757 902 869 |  |  |
-| + | 703 833 627 | -7,13 % |  | 703 833 627 | -7,13 % |  |
-| › 03-31 – Majoration des rentes mutualistes des combattants et victimes de guerre | 204 073 226 |  |  | 204 073 226 |  |  |
-| + | 193 600 107 | -5,13 % |  | 193 600 107 | -5,13 % |  |
-| › 03-32 – Subventions aux associations et œuvres diverses | 368 000 |  |  | 368 000 |  |  |
-| + | 368 000 |  |  | 368 000 |  |  |
-| › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants | 24 000 000 |  |  | 24 000 000 |  |  |
-| + | 22 650 000 | -5,62 % |  | 22 650 000 | -5,62 % |  |
-| › (ONaC-VG) |  |  |  |  |  |  |
-| › 03-35 – Office national des combattants (ONaC- | 61 086 169 |  |  | 61 086 169 |  |  |
-| + VG) : subventions | 58 951 209 | -3,49 % |  | 58 951 209 | -3,49 % |  |
-| › 03-38 – Allocation de reconnaissance du combattant | 462 245 474 |  |  | 462 245 474 |  |  |
-| + | 422 134 311 | -8,68 % |  | 422 134 311 | -8,68 % |  |
-| › 03-39 – Maisons ATHOS | 6 080 000 |  |  | 6 080 000 |  |  |
-| + | 6 080 000 |  |  | 6 080 000 |  |  |
-| 07 – Actions en faveur des rapatriés | 114 899 010 |  |  | 114 899 010 |  |  |
-| + | 86 600 000 | -24,63 % |  | 86 600 000 | -24,63 % |  |
-| 08 – Liens armées-jeunesse | 40 067 551 |  | 12 300 000 | 40 067 551 |  | 12 300 000 |
-| + | 41 067 551 | \+2,50 % | 23 620 000 | 41 067 551 | \+2,50 % | 23 620 000 |
-| 09 – Politique de mémoire | 25 792 342 |  | 85 000 | 25 792 342 |  | 85 000 |
-| + | 19 995 712 | -22,47 % | 105 000 | 19 995 712 | -22,47 % | 105 000 |
-| › 09-01 – Mémoire & patrimoine mémoriel | 24 065 320 |  | 85 000 | 24 065 320 |  | 85 000 |
-| + | 18 256 346 | -24,14 % | 105 000 | 18 256 346 | -24,14 % | 105 000 |
-| › 09-02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - | 1 727 022 |  |  | 1 727 022 |  |  |
-| + | 1 739 366 | \+0,71 % |  | 1 739 366 | \+0,71 % |  |
-| › Subventions |  |  |  |  |  |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | 76 423 848 |  |  | 76 423 848 |  |  |
-| + | 74 044 710 | -3,11 % |  | 74 044 710 | -3,11 % |  |
-| barbarie pendant la seconde guerre mondiale |  |  |  |  |  |  |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des | 32 573 652 |  |  | 32 573 652 |  |  |
-| + | 31 734 920 | -2,57 % |  | 31 734 920 | -2,57 % |  |
-| législations antisémites en vigueur pendant l'Occupation |  |  |  |  |  |  |
-| 01-01 – Indemnisation des victimes de spoliations | 7 862 802 |  |  | 7 862 802 |  |  |
-| + | 7 948 288 | \+1,09 % |  | 7 948 288 | \+1,09 % |  |
-| 01-02 – Indemnisation des victimes d'actes antisémites | 24 710 850 |  |  | 24 710 850 |  |  |
-| + | 23 786 632 | -3,74 % |  | 23 786 632 | -3,74 % |  |
-| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | 43 850 196 |  |  | 43 850 196 |  |  |
-| + | 42 309 790 | -3,51 % |  | 42 309 790 | -3,51 % |  |
-| Totaux | 1 722 607 274 |  | 12 435 000 | 1 729 987 774 |  | 12 435 000 |
-| + | 1 602 537 055 | -6,97 % | 23 775 000 | 1 602 537 055 | -7,37 % | 23 775 000 |
+<!-- tableau id=p012-t193 pages=12-13 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2026 | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
+| + | PLF 2027 | 1 528 492 345 | -7,15 % | 23 775 000 | 1 528 492 345 | -7,56 % | 23 775 000 |
+| + Nation |  |  |  |  |  |  |  |
+| 02 – PMI, droits et soutien aux invalides | LFI 2026 | 707 521 654 |  | 50 000 | 714 902 154 |  | 50 000 |
+| + | PLF 2027 | 676 995 455 | -4,31 % | 50 000 | 676 995 455 | -5,30 % | 50 000 |
+| › 02-21 – Droits dérivés liés à l'invalidité | LFI 2026 | 43 215 238 |  | 50 000 | 43 215 238 |  | 50 000 |
+| + | PLF 2027 | 44 599 309 | \+3,20 % | 50 000 | 44 599 309 | \+3,20 % | 50 000 |
+| › 02-22 – Remboursement des réductions de transport accordées aux invalides | LFI 2026 | 2 834 217 |  |  | 2 834 217 |  |  |
+| + | PLF 2027 | 1 600 000 | -43,55 % |  | 1 600 000 | -43,55 % |  |
+| › 02-23 – Remboursement des prestations de sécurité sociale aux invalides | LFI 2026 | 29 900 000 |  |  | 29 900 000 |  |  |
+| + | PLF 2027 | 27 813 515 | -6,98 % |  | 27 813 515 | -6,98 % |  |
+| › 02-24 – PMI et allocations rattachées | LFI 2026 | 617 275 506 |  |  | 617 275 506 |  |  |
+| + | PLF 2027 | 588 544 824 | -4,65 % |  | 588 544 824 | -4,65 % |  |
+| › 02-25 – Institution nationale des invalides : | LFI 2026 | 14 296 693 |  |  | 21 677 193 |  |  |
+| + subventions | PLF 2027 | 14 437 807 | \+0,99 % |  | 14 437 807 | -33,40 % |  |
+| 03 – Reconnaissance envers le monde combattant | LFI 2026 | 757 902 869 |  |  | 757 902 869 |  |  |
+| + | PLF 2027 | 703 833 627 | -7,13 % |  | 703 833 627 | -7,13 % |  |
+| › 03-31 – Majoration des rentes mutualistes des combattants et victimes de guerre | LFI 2026 | 204 073 226 |  |  | 204 073 226 |  |  |
+| + | PLF 2027 | 193 600 107 | -5,13 % |  | 193 600 107 | -5,13 % |  |
+| › 03-32 – Subventions aux associations et œuvres diverses | LFI 2026 | 368 000 |  |  | 368 000 |  |  |
+| + | PLF 2027 | 368 000 |  |  | 368 000 |  |  |
+| › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2026 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2027 | 50 000 |  |  | 50 000 |  |  |
+| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants | LFI 2026 | 24 000 000 |  |  | 24 000 000 |  |  |
+| + | PLF 2027 | 22 650 000 | -5,62 % |  | 22 650 000 | -5,62 % |  |
+| + (ONaC-VG) |  |  |  |  |  |  |  |
+| › 03-35 – Office national des combattants (ONaC- | LFI 2026 | 61 086 169 |  |  | 61 086 169 |  |  |
+| + VG) : subventions | PLF 2027 | 58 951 209 | -3,49 % |  | 58 951 209 | -3,49 % |  |
+| › 03-38 – Allocation de reconnaissance du combattant | LFI 2026 | 462 245 474 |  |  | 462 245 474 |  |  |
+| + | PLF 2027 | 422 134 311 | -8,68 % |  | 422 134 311 | -8,68 % |  |
+| › 03-39 – Maisons ATHOS | LFI 2026 | 6 080 000 |  |  | 6 080 000 |  |  |
+| + | PLF 2027 | 6 080 000 |  |  | 6 080 000 |  |  |
+| 07 – Actions en faveur des rapatriés | LFI 2026 | 114 899 010 |  |  | 114 899 010 |  |  |
+| + | PLF 2027 | 86 600 000 | -24,63 % |  | 86 600 000 | -24,63 % |  |
+| 08 – Liens armées-jeunesse | LFI 2026 | 40 067 551 |  | 12 300 000 | 40 067 551 |  | 12 300 000 |
+| + | PLF 2027 | 41 067 551 | \+2,50 % | 23 620 000 | 41 067 551 | \+2,50 % | 23 620 000 |
+| 09 – Politique de mémoire | LFI 2026 | 25 792 342 |  | 85 000 | 25 792 342 |  | 85 000 |
+| + | PLF 2027 | 19 995 712 | -22,47 % | 105 000 | 19 995 712 | -22,47 % | 105 000 |
+| › 09-01 – Mémoire & patrimoine mémoriel | LFI 2026 | 24 065 320 |  | 85 000 | 24 065 320 |  | 85 000 |
+| + | PLF 2027 | 18 256 346 | -24,14 % | 105 000 | 18 256 346 | -24,14 % | 105 000 |
+| › 09-02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - | LFI 2026 | 1 727 022 |  |  | 1 727 022 |  |  |
+| + | PLF 2027 | 1 739 366 | \+0,71 % |  | 1 739 366 | \+0,71 % |  |
+| + Subventions |  |  |  |  |  |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | LFI 2026 | 76 423 848 |  |  | 76 423 848 |  |  |
+| + | PLF 2027 | 74 044 710 | -3,11 % |  | 74 044 710 | -3,11 % |  |
+| + barbarie pendant la seconde guerre mondiale |  |  |  |  |  |  |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des | LFI 2026 | 32 573 652 |  |  | 32 573 652 |  |  |
+| + | PLF 2027 | 31 734 920 | -2,57 % |  | 31 734 920 | -2,57 % |  |
+| + législations antisémites en vigueur pendant l'Occupation |  |  |  |  |  |  |  |
+| 01-01 – Indemnisation des victimes de spoliations | LFI 2026 | 7 862 802 |  |  | 7 862 802 |  |  |
+| + | PLF 2027 | 7 948 288 | \+1,09 % |  | 7 948 288 | \+1,09 % |  |
+| 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2026 | 24 710 850 |  |  | 24 710 850 |  |  |
+| + | PLF 2027 | 23 786 632 | -3,74 % |  | 23 786 632 | -3,74 % |  |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2026 | 43 850 196 |  |  | 43 850 196 |  |  |
+| + | PLF 2027 | 42 309 790 | -3,51 % |  | 42 309 790 | -3,51 % |  |
+| Totaux | LFI 2026 | 1 722 607 274 |  | 12 435 000 | 1 729 987 774 |  | 12 435 000 |
+| + | PLF 2027 | 1 602 537 055 | -6,97 % | 23 775 000 | 1 602 537 055 | -7,37 % | 23 775 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -807,51 +807,51 @@ En parallèle, le centre des pensionnaires rentrera dans une phase de travaux d�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t267 pages=30 -->
+<!-- tableau id=p030-t267 pages=30 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 02 – PMI, droits et soutien aux invalides | 18 707 954 | 688 713 700 | 100 000 | 707 521 654 | 50 000 |
-| + | 18 999 068 | 657 996 387 | 0 | 676 995 455 | 50 000 |
-| › 02.21 – Droits dérivés liés à l'invalidité | 4 511 261 | 38 703 977 | 0 | 43 215 238 | 50 000 |
-| + | 4 561 261 | 40 038 048 | 0 | 44 599 309 | 50 000 |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides | 0 | 2 834 217 | 0 | 2 834 217 | 0 |
-| + | 0 | 1 600 000 | 0 | 1 600 000 | 0 |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | 0 | 29 900 000 | 0 | 29 900 000 | 0 |
-| + | 0 | 27 813 515 | 0 | 27 813 515 | 0 |
-| › 02.24 – PMI et allocations rattachées | 0 | 617 275 506 | 0 | 617 275 506 | 0 |
-| + | 0 | 588 544 824 | 0 | 588 544 824 | 0 |
-| › 02.25 – Institution nationale des invalides : subventions | 14 196 693 | 0 | 100 000 | 14 296 693 | 0 |
-| + | 14 437 807 | 0 | 0 | 14 437 807 | 0 |
-| 03 – Reconnaissance envers le monde combattant | 65 716 169 | 690 736 700 | 1 450 000 | 757 902 869 | 0 |
-| + | 65 031 209 | 638 802 418 | 0 | 703 833 627 | 0 |
-| › 03.31 – Majoration des rentes mutualistes des combattants et victimes de guerre | 0 | 204 073 226 | 0 | 204 073 226 | 0 |
-| + | 0 | 193 600 107 | 0 | 193 600 107 | 0 |
-| › 03.32 – Subventions aux associations et œuvres diverses | 0 | 368 000 | 0 | 368 000 | 0 |
-| + | 0 | 368 000 | 0 | 368 000 | 0 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | 0 | 50 000 | 0 | 50 000 | 0 |
-| + | 0 | 50 000 | 0 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
-| + Office national des combattants (ONaC-VG) | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
-| › 03.35 – Office national des combattants (ONaC-VG) : | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
-| + subventions | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
-| › 03.38 – Allocation de reconnaissance du combattant | 0 | 462 245 474 | 0 | 462 245 474 | 0 |
-| + | 0 | 422 134 311 | 0 | 422 134 311 | 0 |
-| › 03.39 – Maisons ATHOS | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
-| + | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
-| 07 – Actions en faveur des rapatriés | 0 | 114 899 010 | 0 | 114 899 010 | 0 |
-| + | 0 | 86 600 000 | 0 | 86 600 000 | 0 |
-| 08 – Liens armées-jeunesse | 39 452 551 | 435 000 | 180 000 | 40 067 551 | 12 300 000 |
-| + | 40 487 551 | 400 000 | 180 000 | 41 067 551 | 23 620 000 |
-| 09 – Politique de mémoire | 9 227 022 | 16 565 320 | 0 | 25 792 342 | 85 000 |
-| + | 9 309 366 | 3 736 346 | 6 950 000 | 19 995 712 | 105 000 |
-| › 09.01 – Mémoire & patrimoine mémoriel | 7 500 000 | 16 565 320 | 0 | 24 065 320 | 85 000 |
-| + | 7 570 000 | 3 736 346 | 6 950 000 | 18 256 346 | 105 000 |
-| › 09.02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - Subventions | 1 727 022 | 0 | 0 | 1 727 022 | 0 |
-| + | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
-| Totaux | 133 103 696 | 1 511 349 730 | 1 730 000 | 1 646 183 426 | 12 435 000 |
-| + | 133 827 194 | 1 387 535 151 | 7 130 000 | 1 528 492 345 | 23 775 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – PMI, droits et soutien aux invalides | LFI 2026 | 18 707 954 | 688 713 700 | 100 000 | 707 521 654 | 50 000 |
+| + | PLF 2027 | 18 999 068 | 657 996 387 | 0 | 676 995 455 | 50 000 |
+| › 02.21 – Droits dérivés liés à l'invalidité | LFI 2026 | 4 511 261 | 38 703 977 | 0 | 43 215 238 | 50 000 |
+| + | PLF 2027 | 4 561 261 | 40 038 048 | 0 | 44 599 309 | 50 000 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | LFI 2026 | 0 | 2 834 217 | 0 | 2 834 217 | 0 |
+| + | PLF 2027 | 0 | 1 600 000 | 0 | 1 600 000 | 0 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | LFI 2026 | 0 | 29 900 000 | 0 | 29 900 000 | 0 |
+| + | PLF 2027 | 0 | 27 813 515 | 0 | 27 813 515 | 0 |
+| › 02.24 – PMI et allocations rattachées | LFI 2026 | 0 | 617 275 506 | 0 | 617 275 506 | 0 |
+| + | PLF 2027 | 0 | 588 544 824 | 0 | 588 544 824 | 0 |
+| › 02.25 – Institution nationale des invalides : subventions | LFI 2026 | 14 196 693 | 0 | 100 000 | 14 296 693 | 0 |
+| + | PLF 2027 | 14 437 807 | 0 | 0 | 14 437 807 | 0 |
+| 03 – Reconnaissance envers le monde combattant | LFI 2026 | 65 716 169 | 690 736 700 | 1 450 000 | 757 902 869 | 0 |
+| + | PLF 2027 | 65 031 209 | 638 802 418 | 0 | 703 833 627 | 0 |
+| › 03.31 – Majoration des rentes mutualistes des combattants et victimes de guerre | LFI 2026 | 0 | 204 073 226 | 0 | 204 073 226 | 0 |
+| + | PLF 2027 | 0 | 193 600 107 | 0 | 193 600 107 | 0 |
+| › 03.32 – Subventions aux associations et œuvres diverses | LFI 2026 | 0 | 368 000 | 0 | 368 000 | 0 |
+| + | PLF 2027 | 0 | 368 000 | 0 | 368 000 | 0 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2026 | 0 | 50 000 | 0 | 50 000 | 0 |
+| + | PLF 2027 | 0 | 50 000 | 0 | 50 000 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2026 | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
+| + Office national des combattants (ONaC-VG) | PLF 2027 | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
+| › 03.35 – Office national des combattants (ONaC-VG) : | LFI 2026 | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
+| + subventions | PLF 2027 | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
+| › 03.38 – Allocation de reconnaissance du combattant | LFI 2026 | 0 | 462 245 474 | 0 | 462 245 474 | 0 |
+| + | PLF 2027 | 0 | 422 134 311 | 0 | 422 134 311 | 0 |
+| › 03.39 – Maisons ATHOS | LFI 2026 | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
+| + | PLF 2027 | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
+| 07 – Actions en faveur des rapatriés | LFI 2026 | 0 | 114 899 010 | 0 | 114 899 010 | 0 |
+| + | PLF 2027 | 0 | 86 600 000 | 0 | 86 600 000 | 0 |
+| 08 – Liens armées-jeunesse | LFI 2026 | 39 452 551 | 435 000 | 180 000 | 40 067 551 | 12 300 000 |
+| + | PLF 2027 | 40 487 551 | 400 000 | 180 000 | 41 067 551 | 23 620 000 |
+| 09 – Politique de mémoire | LFI 2026 | 9 227 022 | 16 565 320 | 0 | 25 792 342 | 85 000 |
+| + | PLF 2027 | 9 309 366 | 3 736 346 | 6 950 000 | 19 995 712 | 105 000 |
+| › 09.01 – Mémoire & patrimoine mémoriel | LFI 2026 | 7 500 000 | 16 565 320 | 0 | 24 065 320 | 85 000 |
+| + | PLF 2027 | 7 570 000 | 3 736 346 | 6 950 000 | 18 256 346 | 105 000 |
+| › 09.02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - Subventions | LFI 2026 | 1 727 022 | 0 | 0 | 1 727 022 | 0 |
+| + | PLF 2027 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
+| Totaux | LFI 2026 | 133 103 696 | 1 511 349 730 | 1 730 000 | 1 646 183 426 | 12 435 000 |
+| + | PLF 2027 | 133 827 194 | 1 387 535 151 | 7 130 000 | 1 528 492 345 | 23 775 000 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -859,51 +859,51 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t136 pages=31 -->
+<!-- tableau id=p031-t136 pages=31 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 02 – PMI, droits et soutien aux invalides | 18 707 954 | 688 713 700 | 7 480 500 | 714 902 154 | 50 000 |
-| + | 18 999 068 | 657 996 387 | 0 | 676 995 455 | 50 000 |
-| › 02.21 – Droits dérivés liés à l'invalidité | 4 511 261 | 38 703 977 | 0 | 43 215 238 | 50 000 |
-| + | 4 561 261 | 40 038 048 | 0 | 44 599 309 | 50 000 |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides | 0 | 2 834 217 | 0 | 2 834 217 | 0 |
-| + | 0 | 1 600 000 | 0 | 1 600 000 | 0 |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | 0 | 29 900 000 | 0 | 29 900 000 | 0 |
-| + | 0 | 27 813 515 | 0 | 27 813 515 | 0 |
-| › 02.24 – PMI et allocations rattachées | 0 | 617 275 506 | 0 | 617 275 506 | 0 |
-| + | 0 | 588 544 824 | 0 | 588 544 824 | 0 |
-| › 02.25 – Institution nationale des invalides : subventions | 14 196 693 | 0 | 7 480 500 | 21 677 193 | 0 |
-| + | 14 437 807 | 0 | 0 | 14 437 807 | 0 |
-| 03 – Reconnaissance envers le monde combattant | 65 716 169 | 690 736 700 | 1 450 000 | 757 902 869 | 0 |
-| + | 65 031 209 | 638 802 418 | 0 | 703 833 627 | 0 |
-| › 03.31 – Majoration des rentes mutualistes des combattants et victimes de guerre | 0 | 204 073 226 | 0 | 204 073 226 | 0 |
-| + | 0 | 193 600 107 | 0 | 193 600 107 | 0 |
-| › 03.32 – Subventions aux associations et œuvres diverses | 0 | 368 000 | 0 | 368 000 | 0 |
-| + | 0 | 368 000 | 0 | 368 000 | 0 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | 0 | 50 000 | 0 | 50 000 | 0 |
-| + | 0 | 50 000 | 0 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
-| + Office national des combattants (ONaC-VG) | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
-| › 03.35 – Office national des combattants (ONaC-VG) : | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
-| + subventions | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
-| › 03.38 – Allocation de reconnaissance du combattant | 0 | 462 245 474 | 0 | 462 245 474 | 0 |
-| + | 0 | 422 134 311 | 0 | 422 134 311 | 0 |
-| › 03.39 – Maisons ATHOS | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
-| + | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
-| 07 – Actions en faveur des rapatriés | 0 | 114 899 010 | 0 | 114 899 010 | 0 |
-| + | 0 | 86 600 000 | 0 | 86 600 000 | 0 |
-| 08 – Liens armées-jeunesse | 39 452 551 | 435 000 | 180 000 | 40 067 551 | 12 300 000 |
-| + | 40 487 551 | 400 000 | 180 000 | 41 067 551 | 23 620 000 |
-| 09 – Politique de mémoire | 9 227 022 | 16 565 320 | 0 | 25 792 342 | 85 000 |
-| + | 9 309 366 | 3 736 346 | 6 950 000 | 19 995 712 | 105 000 |
-| › 09.01 – Mémoire & patrimoine mémoriel | 7 500 000 | 16 565 320 | 0 | 24 065 320 | 85 000 |
-| + | 7 570 000 | 3 736 346 | 6 950 000 | 18 256 346 | 105 000 |
-| › 09.02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - Subventions | 1 727 022 | 0 | 0 | 1 727 022 | 0 |
-| + | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
-| Totaux | 133 103 696 | 1 511 349 730 | 9 110 500 | 1 653 563 926 | 12 435 000 |
-| + | 133 827 194 | 1 387 535 151 | 7 130 000 | 1 528 492 345 | 23 775 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – PMI, droits et soutien aux invalides | LFI 2026 | 18 707 954 | 688 713 700 | 7 480 500 | 714 902 154 | 50 000 |
+| + | PLF 2027 | 18 999 068 | 657 996 387 | 0 | 676 995 455 | 50 000 |
+| › 02.21 – Droits dérivés liés à l'invalidité | LFI 2026 | 4 511 261 | 38 703 977 | 0 | 43 215 238 | 50 000 |
+| + | PLF 2027 | 4 561 261 | 40 038 048 | 0 | 44 599 309 | 50 000 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | LFI 2026 | 0 | 2 834 217 | 0 | 2 834 217 | 0 |
+| + | PLF 2027 | 0 | 1 600 000 | 0 | 1 600 000 | 0 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | LFI 2026 | 0 | 29 900 000 | 0 | 29 900 000 | 0 |
+| + | PLF 2027 | 0 | 27 813 515 | 0 | 27 813 515 | 0 |
+| › 02.24 – PMI et allocations rattachées | LFI 2026 | 0 | 617 275 506 | 0 | 617 275 506 | 0 |
+| + | PLF 2027 | 0 | 588 544 824 | 0 | 588 544 824 | 0 |
+| › 02.25 – Institution nationale des invalides : subventions | LFI 2026 | 14 196 693 | 0 | 7 480 500 | 21 677 193 | 0 |
+| + | PLF 2027 | 14 437 807 | 0 | 0 | 14 437 807 | 0 |
+| 03 – Reconnaissance envers le monde combattant | LFI 2026 | 65 716 169 | 690 736 700 | 1 450 000 | 757 902 869 | 0 |
+| + | PLF 2027 | 65 031 209 | 638 802 418 | 0 | 703 833 627 | 0 |
+| › 03.31 – Majoration des rentes mutualistes des combattants et victimes de guerre | LFI 2026 | 0 | 204 073 226 | 0 | 204 073 226 | 0 |
+| + | PLF 2027 | 0 | 193 600 107 | 0 | 193 600 107 | 0 |
+| › 03.32 – Subventions aux associations et œuvres diverses | LFI 2026 | 0 | 368 000 | 0 | 368 000 | 0 |
+| + | PLF 2027 | 0 | 368 000 | 0 | 368 000 | 0 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2026 | 0 | 50 000 | 0 | 50 000 | 0 |
+| + | PLF 2027 | 0 | 50 000 | 0 | 50 000 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2026 | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
+| + Office national des combattants (ONaC-VG) | PLF 2027 | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
+| › 03.35 – Office national des combattants (ONaC-VG) : | LFI 2026 | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
+| + subventions | PLF 2027 | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
+| › 03.38 – Allocation de reconnaissance du combattant | LFI 2026 | 0 | 462 245 474 | 0 | 462 245 474 | 0 |
+| + | PLF 2027 | 0 | 422 134 311 | 0 | 422 134 311 | 0 |
+| › 03.39 – Maisons ATHOS | LFI 2026 | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
+| + | PLF 2027 | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
+| 07 – Actions en faveur des rapatriés | LFI 2026 | 0 | 114 899 010 | 0 | 114 899 010 | 0 |
+| + | PLF 2027 | 0 | 86 600 000 | 0 | 86 600 000 | 0 |
+| 08 – Liens armées-jeunesse | LFI 2026 | 39 452 551 | 435 000 | 180 000 | 40 067 551 | 12 300 000 |
+| + | PLF 2027 | 40 487 551 | 400 000 | 180 000 | 41 067 551 | 23 620 000 |
+| 09 – Politique de mémoire | LFI 2026 | 9 227 022 | 16 565 320 | 0 | 25 792 342 | 85 000 |
+| + | PLF 2027 | 9 309 366 | 3 736 346 | 6 950 000 | 19 995 712 | 105 000 |
+| › 09.01 – Mémoire & patrimoine mémoriel | LFI 2026 | 7 500 000 | 16 565 320 | 0 | 24 065 320 | 85 000 |
+| + | PLF 2027 | 7 570 000 | 3 736 346 | 6 950 000 | 18 256 346 | 105 000 |
+| › 09.02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - Subventions | LFI 2026 | 1 727 022 | 0 | 0 | 1 727 022 | 0 |
+| + | PLF 2027 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
+| Totaux | LFI 2026 | 133 103 696 | 1 511 349 730 | 9 110 500 | 1 653 563 926 | 12 435 000 |
+| + | PLF 2027 | 133 827 194 | 1 387 535 151 | 7 130 000 | 1 528 492 345 | 23 775 000 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -911,62 +911,58 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p032-t236 pages=32 -->
+<!-- tableau id=p032-t236 pages=32 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 133 103 696 | 12 300 000 | 133 103 696 | 12 300 000 |
-| + | 133 827 194 | 23 645 000 | 133 827 194 | 23 645 000 |
-| + | 132 510 527 |  | 132 510 527 |  |
-| + | 131 254 602 |  | 131 254 602 |  |
-| 5 - Dépenses d’investissement | 1 730 000 |  | 9 110 500 |  |
-| + | 7 130 000 |  | 7 130 000 |  |
-| + | 7 130 000 |  | 7 130 000 |  |
-| + | 7 130 000 |  | 7 130 000 |  |
-| 6 - Dépenses d’intervention | 1 511 349 730 | 135 000 | 1 511 349 730 | 135 000 |
-| + | 1 387 535 151 | 130 000 | 1 387 535 151 | 130 000 |
-| + | 1 280 481 440 | 23 783 000 | 1 280 481 440 | 23 783 000 |
-| + | 1 208 591 927 | 23 790 000 | 1 208 591 927 | 23 790 000 |
-| Totaux | 1 646 183 426 | 12 435 000 | 1 653 563 926 | 12 435 000 |
-| + | 1 528 492 345 | 23 775 000 | 1 528 492 345 | 23 775 000 |
-| + | 1 420 121 967 | 23 783 000 | 1 420 121 967 | 23 783 000 |
-| + | 1 346 976 529 | 23 790 000 | 1 346 976 529 | 23 790 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 133 103 696 | 12 300 000 | 133 103 696 | 12 300 000 |
+| + | PLF 2027 | 133 827 194 | 23 645 000 | 133 827 194 | 23 645 000 |
+| + | Prévision indicative 2028 | 132 510 527 |  | 132 510 527 |  |
+| + | Prévision indicative 2029 | 131 254 602 |  | 131 254 602 |  |
+| 5 - Dépenses d’investissement | LFI 2026 | 1 730 000 |  | 9 110 500 |  |
+| + | PLF 2027 | 7 130 000 |  | 7 130 000 |  |
+| + | Prévision indicative 2028 | 7 130 000 |  | 7 130 000 |  |
+| + | Prévision indicative 2029 | 7 130 000 |  | 7 130 000 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 1 511 349 730 | 135 000 | 1 511 349 730 | 135 000 |
+| + | PLF 2027 | 1 387 535 151 | 130 000 | 1 387 535 151 | 130 000 |
+| + | Prévision indicative 2028 | 1 280 481 440 | 23 783 000 | 1 280 481 440 | 23 783 000 |
+| + | Prévision indicative 2029 | 1 208 591 927 | 23 790 000 | 1 208 591 927 | 23 790 000 |
+| Totaux | LFI 2026 | 1 646 183 426 | 12 435 000 | 1 653 563 926 | 12 435 000 |
+| + | PLF 2027 | 1 528 492 345 | 23 775 000 | 1 528 492 345 | 23 775 000 |
+| + | Prévision indicative 2028 | 1 420 121 967 | 23 783 000 | 1 420 121 967 | 23 783 000 |
+| + | Prévision indicative 2029 | 1 346 976 529 | 23 790 000 | 1 346 976 529 | 23 790 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p032-t587 pages=32-33 -->
+<!-- tableau id=p032-t587 pages=32-33 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 133 103 696 | 12 300 000 | 133 103 696 | 12 300 000 |
-| + | 133 827 194 | 23 645 000 | 133 827 194 | 23 645 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 57 543 812 | 12 300 000 | 57 543 812 | 12 300 000 |
-| + | 58 698 812 | 23 645 000 | 58 698 812 | 23 645 000 |
-| 32 – Subventions pour charges de service public | 75 559 884 | 0 | 75 559 884 | 0 |
-| + | 75 128 382 | 0 | 75 128 382 | 0 |
-| › 5 – Dépenses d’investissement | 1 730 000 | 0 | 9 110 500 | 0 |
-| + | 7 130 000 | 0 | 7 130 000 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 180 000 | 0 | 180 000 | 0 |
-| + | 180 000 | 0 | 180 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 1 550 000 | 0 | 8 930 500 | 0 |
-| + | 6 950 000 | 0 | 6 950 000 | 0 |
-| 6 – Dépenses d’intervention | 1 511 349 730 | 135 000 | 1 511 349 730 | 135 000 |
-| + | 1 387 535 151 | 130 000 | 1 387 535 151 | 130 000 |
-| 61 – Transferts aux ménages | 1 493 981 410 | 135 000 | 1 493 981 410 | 135 000 |
-| + | 1 383 030 805 | 50 000 | 1 383 030 805 | 50 000 |
-| 63 – Transferts aux collectivités territoriales | 950 000 | 0 | 950 000 | 0 |
-| + | 846 026 | 80 000 | 846 026 | 80 000 |
-| 64 – Transferts aux autres collectivités | 16 418 320 | 0 | 16 418 320 | 0 |
-| + | 3 658 320 | 0 | 3 658 320 | 0 |
-| Totaux | 1 646 183 426 | 12 435 000 | 1 653 563 926 | 12 435 000 |
-| + | 1 528 492 345 | 23 775 000 | 1 528 492 345 | 23 775 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 133 103 696 | 12 300 000 | 133 103 696 | 12 300 000 |
+| + | PLF 2027 | 133 827 194 | 23 645 000 | 133 827 194 | 23 645 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 57 543 812 | 12 300 000 | 57 543 812 | 12 300 000 |
+| + | PLF 2027 | 58 698 812 | 23 645 000 | 58 698 812 | 23 645 000 |
+| 32 – Subventions pour charges de service public | LFI 2026 | 75 559 884 | 0 | 75 559 884 | 0 |
+| + | PLF 2027 | 75 128 382 | 0 | 75 128 382 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2026 | 1 730 000 | 0 | 9 110 500 | 0 |
+| + | PLF 2027 | 7 130 000 | 0 | 7 130 000 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2026 | 180 000 | 0 | 180 000 | 0 |
+| + | PLF 2027 | 180 000 | 0 | 180 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2026 | 1 550 000 | 0 | 8 930 500 | 0 |
+| + | PLF 2027 | 6 950 000 | 0 | 6 950 000 | 0 |
+| 6 – Dépenses d’intervention | LFI 2026 | 1 511 349 730 | 135 000 | 1 511 349 730 | 135 000 |
+| + | PLF 2027 | 1 387 535 151 | 130 000 | 1 387 535 151 | 130 000 |
+| 61 – Transferts aux ménages | LFI 2026 | 1 493 981 410 | 135 000 | 1 493 981 410 | 135 000 |
+| + | PLF 2027 | 1 383 030 805 | 50 000 | 1 383 030 805 | 50 000 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 950 000 | 0 | 950 000 | 0 |
+| + | PLF 2027 | 846 026 | 80 000 | 846 026 | 80 000 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 16 418 320 | 0 | 16 418 320 | 0 |
+| + | PLF 2027 | 3 658 320 | 0 | 3 658 320 | 0 |
+| Totaux | LFI 2026 | 1 646 183 426 | 12 435 000 | 1 653 563 926 | 12 435 000 |
+| + | PLF 2027 | 1 528 492 345 | 23 775 000 | 1 528 492 345 | 23 775 000 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -2583,42 +2579,42 @@ Dans ce contexte, il est proposé de maintenir les cibles à 4,5 mois pour les r
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p079-t267 pages=79 -->
+<!-- tableau id=p079-t267 pages=79 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | 1 508 987 | 395 303 | 30 669 362 | 32 573 652 | 0 |
-| + | 1 594 473 | 393 270 | 29 747 177 | 31 734 920 | 0 |
-| en vigueur pendant l'Occupation |  |  |  |  |  |
-| › 01.01 – Indemnisation des victimes de spoliations | 1 508 987 | 353 815 | 6 000 000 | 7 862 802 | 0 |
-| + | 1 594 473 | 353 815 | 6 000 000 | 7 948 288 | 0 |
-| › 01.02 – Indemnisation des victimes d'actes antisémites | 0 | 41 488 | 24 669 362 | 24 710 850 | 0 |
-| + | 0 | 39 455 | 23 747 177 | 23 786 632 | 0 |
-| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | 0 | 75 291 | 43 774 905 | 43 850 196 | 0 |
-| + | 0 | 70 871 | 42 238 919 | 42 309 790 | 0 |
-| Totaux | 1 508 987 | 470 594 | 74 444 267 | 76 423 848 | 0 |
-| + | 1 594 473 | 464 141 | 71 986 096 | 74 044 710 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | LFI 2026 | 1 508 987 | 395 303 | 30 669 362 | 32 573 652 | 0 |
+| + | PLF 2027 | 1 594 473 | 393 270 | 29 747 177 | 31 734 920 | 0 |
+| en vigueur pendant l'Occupation |  |  |  |  |  |  |
+| › 01.01 – Indemnisation des victimes de spoliations | LFI 2026 | 1 508 987 | 353 815 | 6 000 000 | 7 862 802 | 0 |
+| + | PLF 2027 | 1 594 473 | 353 815 | 6 000 000 | 7 948 288 | 0 |
+| › 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2026 | 0 | 41 488 | 24 669 362 | 24 710 850 | 0 |
+| + | PLF 2027 | 0 | 39 455 | 23 747 177 | 23 786 632 | 0 |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2026 | 0 | 75 291 | 43 774 905 | 43 850 196 | 0 |
+| + | PLF 2027 | 0 | 70 871 | 42 238 919 | 42 309 790 | 0 |
+| Totaux | LFI 2026 | 1 508 987 | 470 594 | 74 444 267 | 76 423 848 | 0 |
+| + | PLF 2027 | 1 594 473 | 464 141 | 71 986 096 | 74 044 710 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p079-t471 pages=79 -->
+<!-- tableau id=p079-t471 pages=79 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | 1 508 987 | 395 303 | 30 669 362 | 32 573 652 | 0 |
-| + | 1 594 473 | 393 270 | 29 747 177 | 31 734 920 | 0 |
-| en vigueur pendant l'Occupation |  |  |  |  |  |
-| › 01.01 – Indemnisation des victimes de spoliations | 1 508 987 | 353 815 | 6 000 000 | 7 862 802 | 0 |
-| + | 1 594 473 | 353 815 | 6 000 000 | 7 948 288 | 0 |
-| › 01.02 – Indemnisation des victimes d'actes antisémites | 0 | 41 488 | 24 669 362 | 24 710 850 | 0 |
-| + | 0 | 39 455 | 23 747 177 | 23 786 632 | 0 |
-| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | 0 | 75 291 | 43 774 905 | 43 850 196 | 0 |
-| + | 0 | 70 871 | 42 238 919 | 42 309 790 | 0 |
-| Totaux | 1 508 987 | 470 594 | 74 444 267 | 76 423 848 | 0 |
-| + | 1 594 473 | 464 141 | 71 986 096 | 74 044 710 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | LFI 2026 | 1 508 987 | 395 303 | 30 669 362 | 32 573 652 | 0 |
+| + | PLF 2027 | 1 594 473 | 393 270 | 29 747 177 | 31 734 920 | 0 |
+| en vigueur pendant l'Occupation |  |  |  |  |  |  |
+| › 01.01 – Indemnisation des victimes de spoliations | LFI 2026 | 1 508 987 | 353 815 | 6 000 000 | 7 862 802 | 0 |
+| + | PLF 2027 | 1 594 473 | 353 815 | 6 000 000 | 7 948 288 | 0 |
+| › 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2026 | 0 | 41 488 | 24 669 362 | 24 710 850 | 0 |
+| + | PLF 2027 | 0 | 39 455 | 23 747 177 | 23 786 632 | 0 |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2026 | 0 | 75 291 | 43 774 905 | 43 850 196 | 0 |
+| + | PLF 2027 | 0 | 70 871 | 42 238 919 | 42 309 790 | 0 |
+| Totaux | LFI 2026 | 1 508 987 | 470 594 | 74 444 267 | 76 423 848 | 0 |
+| + | PLF 2027 | 1 594 473 | 464 141 | 71 986 096 | 74 044 710 | 0 |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -2626,31 +2622,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p080-t236 pages=80 -->
+<!-- tableau id=p080-t236 pages=80 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 1 508 987 |  | 1 508 987 |  |
-| + | 1 594 473 |  | 1 594 473 |  |
-| + | 1 628 595 |  | 1 628 595 |  |
-| + | 1 662 893 |  | 1 662 893 |  |
-| 3 - Dépenses de fonctionnement | 470 594 |  | 470 594 |  |
-| + | 464 141 |  | 464 141 |  |
-| + | 459 567 |  | 459 567 |  |
-| + | 455 208 |  | 455 208 |  |
-| 6 - Dépenses d’intervention | 74 444 267 |  | 74 444 267 |  |
-| + | 71 986 096 |  | 71 986 096 |  |
-| + | 70 837 750 |  | 70 837 750 |  |
-| + | 69 711 069 |  | 69 711 069 |  |
-| Totaux | 76 423 848 |  | 76 423 848 |  |
-| + | 74 044 710 |  | 74 044 710 |  |
-| + | 72 925 912 |  | 72 925 912 |  |
-| + | 71 829 170 |  | 71 829 170 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 1 508 987 |  | 1 508 987 |  |
+| + | PLF 2027 | 1 594 473 |  | 1 594 473 |  |
+| + | Prévision indicative 2028 | 1 628 595 |  | 1 628 595 |  |
+| + | Prévision indicative 2029 | 1 662 893 |  | 1 662 893 |  |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 470 594 |  | 470 594 |  |
+| + | PLF 2027 | 464 141 |  | 464 141 |  |
+| + | Prévision indicative 2028 | 459 567 |  | 459 567 |  |
+| + | Prévision indicative 2029 | 455 208 |  | 455 208 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 74 444 267 |  | 74 444 267 |  |
+| + | PLF 2027 | 71 986 096 |  | 71 986 096 |  |
+| + | Prévision indicative 2028 | 70 837 750 |  | 70 837 750 |  |
+| + | Prévision indicative 2029 | 69 711 069 |  | 69 711 069 |  |
+| Totaux | LFI 2026 | 76 423 848 |  | 76 423 848 |  |
+| + | PLF 2027 | 74 044 710 |  | 74 044 710 |  |
+| + | Prévision indicative 2028 | 72 925 912 |  | 72 925 912 |  |
+| + | Prévision indicative 2029 | 71 829 170 |  | 71 829 170 |  |
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2658,29 +2650,29 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p081-t152 pages=81 -->
+<!-- tableau id=p081-t152 pages=81 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 1 508 987 | 0 | 1 508 987 | 0 |
-| + | 1 594 473 | 0 | 1 594 473 | 0 |
-| 21 – Rémunérations d’activité | 1 039 266 | 0 | 1 039 266 | 0 |
-| + | 1 091 866 | 0 | 1 091 866 | 0 |
-| 22 – Cotisations et contributions sociales | 452 121 | 0 | 452 121 | 0 |
-| + | 483 007 | 0 | 483 007 | 0 |
-| 23 – Prestations sociales et allocations diverses | 17 600 | 0 | 17 600 | 0 |
-| + | 19 600 | 0 | 19 600 | 0 |
-| › 3 – Dépenses de fonctionnement | 470 594 | 0 | 470 594 | 0 |
-| + | 464 141 | 0 | 464 141 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 470 594 | 0 | 470 594 | 0 |
-| + | 464 141 | 0 | 464 141 | 0 |
-| › 6 – Dépenses d’intervention | 74 444 267 | 0 | 74 444 267 | 0 |
-| + | 71 986 096 | 0 | 71 986 096 | 0 |
-| 61 – Transferts aux ménages | 74 444 267 | 0 | 74 444 267 | 0 |
-| + | 71 986 096 | 0 | 71 986 096 | 0 |
-| Totaux | 76 423 848 | 0 | 76 423 848 | 0 |
-| + | 74 044 710 | 0 | 74 044 710 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 1 508 987 | 0 | 1 508 987 | 0 |
+| + | PLF 2027 | 1 594 473 | 0 | 1 594 473 | 0 |
+| 21 – Rémunérations d’activité | LFI 2026 | 1 039 266 | 0 | 1 039 266 | 0 |
+| + | PLF 2027 | 1 091 866 | 0 | 1 091 866 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 452 121 | 0 | 452 121 | 0 |
+| + | PLF 2027 | 483 007 | 0 | 483 007 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 17 600 | 0 | 17 600 | 0 |
+| + | PLF 2027 | 19 600 | 0 | 19 600 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2026 | 470 594 | 0 | 470 594 | 0 |
+| + | PLF 2027 | 464 141 | 0 | 464 141 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 470 594 | 0 | 470 594 | 0 |
+| + | PLF 2027 | 464 141 | 0 | 464 141 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 74 444 267 | 0 | 74 444 267 | 0 |
+| + | PLF 2027 | 71 986 096 | 0 | 71 986 096 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 74 444 267 | 0 | 74 444 267 | 0 |
+| + | PLF 2027 | 71 986 096 | 0 | 71 986 096 | 0 |
+| Totaux | LFI 2026 | 76 423 848 | 0 | 76 423 848 | 0 |
+| + | PLF 2027 | 74 044 710 | 0 | 74 044 710 | 0 |
 <!-- /tableau -->
 
 <!-- p. 82 -->

@@ -359,32 +359,31 @@ Indicateur P163.1.1 : Part des jeunes peu ou pas diplômés engagés dans le ser
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p017-t243 pages=17 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 219 – Sport | 263 247 246 | 346 139 481 | 266 902 944 | 347 221 476 |
-| + | 241 379 325 | 343 003 058 | 243 456 451 | 327 747 893 |
-| › 01 – Promotion du sport pour le plus grand nombre | 55 175 296 | 89 677 556 | 55 175 296 | 89 677 556 |
-| + | 39 121 925 | 95 868 276 | 38 865 120 | 94 310 401 |
-| › 02 – Développement du sport de haut niveau | 160 949 360 | 208 821 413 | 164 605 058 | 209 903 408 |
-| + | 156 753 152 | 198 129 865 | 159 031 258 | 184 731 256 |
-| › 03 – Prévention par le sport et protection des sportifs | 19 144 890 | 20 280 125 | 19 144 890 | 20 280 125 |
-| + | 16 605 376 | 19 561 514 | 16 620 280 | 19 463 642 |
-| › 04 – Promotion des métiers du sport | 27 977 700 | 27 360 387 | 27 977 700 | 27 360 387 |
-| + | 28 898 872 | 29 443 403 | 28 939 793 | 29 242 594 |
-| 163 – Jeunesse et vie associative | 481 405 719 | 563 869 925 | 481 405 719 | 563 869 925 |
-| + | 540 581 090 | 560 801 382 | 540 177 011 | 560 245 459 |
-| › 01 – Développement de la vie associative | 24 973 051 | 46 518 360 | 24 973 051 | 46 518 360 |
-| + | 22 655 346 | 44 106 626 | 22 731 578 | 42 923 354 |
-| › 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 71 412 668 | 69 711 938 | 71 412 668 | 69 711 938 |
-| + | 70 117 460 | 67 400 984 | 69 882 357 | 67 762 491 |
-| › 04 – Développement du service civique | 385 020 000 | 447 639 627 | 385 020 000 | 447 639 627 |
-| + | 447 808 284 | 449 293 772 | 447 563 076 | 449 559 614 |
-| 350 – Jeux olympiques et paralympiques 2024 (nouveau) |  | 58 000 000 |  | 48 000 000 |
-| + |  | 58 000 000 |  | 48 000 000 |
-| › 01 – Société de livraison des ouvrages olympiques et paralympiques(nouveau) |  | 58 000 000 |  | 48 000 000 |
-| + |  | 58 000 000 |  | 48 000 000 |
+<!-- tableau id=p017-t243 pages=17 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- | --- |
+| 219 – Sport | Prévision LFI y.c. FDC et ADP | 263 247 246 | 346 139 481 | 266 902 944 | 347 221 476 |
+| + | Consommation | 241 379 325 | 343 003 058 | 243 456 451 | 327 747 893 |
+| › 01 – Promotion du sport pour le plus grand nombre | Prévision LFI y.c. FDC et ADP | 55 175 296 | 89 677 556 | 55 175 296 | 89 677 556 |
+| + | Consommation | 39 121 925 | 95 868 276 | 38 865 120 | 94 310 401 |
+| › 02 – Développement du sport de haut niveau | Prévision LFI y.c. FDC et ADP | 160 949 360 | 208 821 413 | 164 605 058 | 209 903 408 |
+| + | Consommation | 156 753 152 | 198 129 865 | 159 031 258 | 184 731 256 |
+| › 03 – Prévention par le sport et protection des sportifs | Prévision LFI y.c. FDC et ADP | 19 144 890 | 20 280 125 | 19 144 890 | 20 280 125 |
+| + | Consommation | 16 605 376 | 19 561 514 | 16 620 280 | 19 463 642 |
+| › 04 – Promotion des métiers du sport | Prévision LFI y.c. FDC et ADP | 27 977 700 | 27 360 387 | 27 977 700 | 27 360 387 |
+| + | Consommation | 28 898 872 | 29 443 403 | 28 939 793 | 29 242 594 |
+| 163 – Jeunesse et vie associative | Prévision LFI y.c. FDC et ADP | 481 405 719 | 563 869 925 | 481 405 719 | 563 869 925 |
+| + | Consommation | 540 581 090 | 560 801 382 | 540 177 011 | 560 245 459 |
+| › 01 – Développement de la vie associative | Prévision LFI y.c. FDC et ADP | 24 973 051 | 46 518 360 | 24 973 051 | 46 518 360 |
+| + | Consommation | 22 655 346 | 44 106 626 | 22 731 578 | 42 923 354 |
+| › 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI y.c. FDC et ADP | 71 412 668 | 69 711 938 | 71 412 668 | 69 711 938 |
+| + | Consommation | 70 117 460 | 67 400 984 | 69 882 357 | 67 762 491 |
+| › 04 – Développement du service civique | Prévision LFI y.c. FDC et ADP | 385 020 000 | 447 639 627 | 385 020 000 | 447 639 627 |
+| + | Consommation | 447 808 284 | 449 293 772 | 447 563 076 | 449 559 614 |
+| 350 – Jeux olympiques et paralympiques 2024 (nouveau) | Prévision LFI y.c. FDC et ADP |  | 58 000 000 |  | 48 000 000 |
+| + | Consommation |  | 58 000 000 |  | 48 000 000 |
+| › 01 – Société de livraison des ouvrages olympiques et paralympiques(nouveau) | Prévision LFI y.c. FDC et ADP |  | 58 000 000 |  | 48 000 000 |
+| + | Consommation |  | 58 000 000 |  | 48 000 000 |
 
 02 – Comité d'organisation des jeux olympiques et paralympiques(nouveau)
 
@@ -398,39 +397,39 @@ Indicateur P163.1.1 : Part des jeunes peu ou pas diplômés engagés dans le ser
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p018-t243 pages=18 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
-| --- | --- | --- | --- | --- |
-| 219 – Sport | 263 247 246 | 346 139 481 | 266 902 944 | 347 221 476 |
-| + | 241 379 325 | 343 003 058 | 243 456 451 | 327 747 893 |
-| › Titre 3. Dépenses de fonctionnement | 62 084 752 | 62 535 229 | 62 234 752 | 62 685 229 |
-| + | 57 398 511 | 61 519 501 | 57 383 413 | 60 360 295 |
-| › Titre 5. Dépenses d’investissement | 4 292 326 | 4 519 060 | 7 798 024 | 5 751 055 |
-| + | 2 271 403 | -324 427 | 4 303 887 | 2 560 801 |
-| › Titre 6. Dépenses d’intervention | 196 420 168 | 278 335 192 | 196 420 168 | 278 335 192 |
-| + | 179 561 411 | 212 469 428 | 179 421 151 | 194 888 241 |
-| › Titre 7. Dépenses d’opérations financières | 450 000 | 750 000 | 450 000 | 450 000 |
-| + | 2 148 000 | 69 338 556 | 2 348 000 | 69 938 556 |
-| 163 – Jeunesse et vie associative | 481 405 719 | 563 869 925 | 481 405 719 | 563 869 925 |
-| + | 540 581 090 | 560 801 382 | 540 177 011 | 560 245 459 |
-| › Titre 3. Dépenses de fonctionnement | 386 600 420 | 449 720 047 | 386 600 420 | 449 720 047 |
-| + | 448 980 814 | 451 054 151 | 448 541 897 | 451 025 911 |
-| › Titre 6. Dépenses d’intervention | 94 805 299 | 114 149 878 | 94 805 299 | 114 149 878 |
-| + | 91 600 276 | 109 747 231 | 91 635 114 | 109 219 548 |
-| 350 – Jeux olympiques et paralympiques 2024 (nouveau) |  | 58 000 000 |  | 48 000 000 |
-| + |  | 58 000 000 |  | 48 000 000 |
-| › Titre 6. Dépenses d’intervention |  | 58 000 000 |  | 48 000 000 |
-| + |  | 58 000 000 |  | 48 000 000 |
-| Total des crédits prévus | 744 652 965 | 968 009 406 | 748 308 663 | 959 091 401 |
-| Total des crédits consommés dont : | 781 960 415 | 961 804 440 | 783 633 462 | 935 993 352 |
-| Titre 3. Dépenses de fonctionnement | 448 685 172 | 512 255 276 | 448 835 172 | 512 405 276 |
-| + | 506 379 325 | 512 573 652 | 505 925 310 | 511 386 206 |
-| Titre 5. Dépenses d’investissement | 4 292 326 | 4 519 060 | 7 798 024 | 5 751 055 |
-| + | 2 271 403 | -324 427 | 4 303 887 | 2 560 801 |
-| Titre 6. Dépenses d’intervention | 291 225 467 | 450 485 070 | 291 225 467 | 440 485 070 |
-| + | 271 161 687 | 380 216 659 | 271 056 265 | 352 107 789 |
-| Titre 7. Dépenses d’opérations financières | 450 000 | 750 000 | 450 000 | 450 000 |
-| + | 2 148 000 | 69 338 556 | 2 348 000 | 69 938 556 |
+<!-- tableau id=p018-t243 pages=18 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- | --- |
+| 219 – Sport | Prévision LFI y.c. FDC et ADP | 263 247 246 | 346 139 481 | 266 902 944 | 347 221 476 |
+| + | Consommation | 241 379 325 | 343 003 058 | 243 456 451 | 327 747 893 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 62 084 752 | 62 535 229 | 62 234 752 | 62 685 229 |
+| + | Consommation | 57 398 511 | 61 519 501 | 57 383 413 | 60 360 295 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 4 292 326 | 4 519 060 | 7 798 024 | 5 751 055 |
+| + | Consommation | 2 271 403 | -324 427 | 4 303 887 | 2 560 801 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 196 420 168 | 278 335 192 | 196 420 168 | 278 335 192 |
+| + | Consommation | 179 561 411 | 212 469 428 | 179 421 151 | 194 888 241 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 450 000 | 750 000 | 450 000 | 450 000 |
+| + | Consommation | 2 148 000 | 69 338 556 | 2 348 000 | 69 938 556 |
+| 163 – Jeunesse et vie associative | Prévision LFI y.c. FDC et ADP | 481 405 719 | 563 869 925 | 481 405 719 | 563 869 925 |
+| + | Consommation | 540 581 090 | 560 801 382 | 540 177 011 | 560 245 459 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 386 600 420 | 449 720 047 | 386 600 420 | 449 720 047 |
+| + | Consommation | 448 980 814 | 451 054 151 | 448 541 897 | 451 025 911 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 94 805 299 | 114 149 878 | 94 805 299 | 114 149 878 |
+| + | Consommation | 91 600 276 | 109 747 231 | 91 635 114 | 109 219 548 |
+| 350 – Jeux olympiques et paralympiques 2024 (nouveau) | Prévision LFI y.c. FDC et ADP |  | 58 000 000 |  | 48 000 000 |
+| + | Consommation |  | 58 000 000 |  | 48 000 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 58 000 000 |  | 48 000 000 |
+| + | Consommation |  | 58 000 000 |  | 48 000 000 |
+| Total des crédits prévus |  | 744 652 965 | 968 009 406 | 748 308 663 | 959 091 401 |
+| Total des crédits consommés dont : |  | 781 960 415 | 961 804 440 | 783 633 462 | 935 993 352 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 448 685 172 | 512 255 276 | 448 835 172 | 512 405 276 |
+| + | Consommation | 506 379 325 | 512 573 652 | 505 925 310 | 511 386 206 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 4 292 326 | 4 519 060 | 7 798 024 | 5 751 055 |
+| + | Consommation | 2 271 403 | -324 427 | 4 303 887 | 2 560 801 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 291 225 467 | 450 485 070 | 291 225 467 | 440 485 070 |
+| + | Consommation | 271 161 687 | 380 216 659 | 271 056 265 | 352 107 789 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 450 000 | 750 000 | 450 000 | 450 000 |
+| + | Consommation | 2 148 000 | 69 338 556 | 2 348 000 | 69 938 556 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -1104,46 +1103,46 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 
 ### 2018 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p039-t255 pages=39 -->
+<!-- tableau id=p039-t255 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 4 027 754 |  | 85 649 802 |  | 89 677 556 | 89 677 556 |
-| + | 4 750 284 |  | 25 757 992 | 65 360 000 | 95 868 276 |  |
-| 02 – Développement du sport de haut niveau | 35 858 977 | 4 519 060 | 167 693 376 | 750 000 | 208 821 413 | 208 821 413 |
-| + | 35 929 369 | -324 427 | 158 546 367 | 3 978 556 | 198 129 865 |  |
-| 03 – Prévention par le sport et protection des sportifs | 512 480 |  | 19 767 645 |  | 20 280 125 | 20 280 125 |
-| + | 587 565 |  | 18 973 949 |  | 19 561 514 |  |
-| 04 – Promotion des métiers du sport | 22 136 018 |  | 5 224 369 |  | 27 360 387 | 27 360 387 |
-| + | 20 252 283 |  | 9 191 120 |  | 29 443 403 |  |
-| Total des AE prévues en LFI | 62 535 229 | 4 519 060 | 278 335 192 | 750 000 | 346 139 481 | 346 139 481 |
-| Ouvertures par voie de FDC et ADP | -506 320 |  |  |  | -506 320 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -1 491 376 |  |  |  | -1 491 376 |  |
-| Total des AE ouvertes | 344 141 785 |  |  |  | 344 141 785 |  |
-| Total des AE consommées | 61 519 501 | -324 427 | 212 469 428 | 69 338 556 | 343 003 058 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2018 | 4 027 754 |  | 85 649 802 |  | 89 677 556 | 89 677 556 |
+| + | Consommation 2018 | 4 750 284 |  | 25 757 992 | 65 360 000 | 95 868 276 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2018 | 35 858 977 | 4 519 060 | 167 693 376 | 750 000 | 208 821 413 | 208 821 413 |
+| + | Consommation 2018 | 35 929 369 | -324 427 | 158 546 367 | 3 978 556 | 198 129 865 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2018 | 512 480 |  | 19 767 645 |  | 20 280 125 | 20 280 125 |
+| + | Consommation 2018 | 587 565 |  | 18 973 949 |  | 19 561 514 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2018 | 22 136 018 |  | 5 224 369 |  | 27 360 387 | 27 360 387 |
+| + | Consommation 2018 | 20 252 283 |  | 9 191 120 |  | 29 443 403 |  |
+| Total des AE prévues en LFI |  | 62 535 229 | 4 519 060 | 278 335 192 | 750 000 | 346 139 481 | 346 139 481 |
+| Ouvertures par voie de FDC et ADP |  | -506 320 |  |  |  | -506 320 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -1 491 376 |  |  |  | -1 491 376 |  |
+| Total des AE ouvertes |  | 344 141 785 |  |  |  | 344 141 785 |  |
+| Total des AE consommées |  | 61 519 501 | -324 427 | 212 469 428 | 69 338 556 | 343 003 058 |  |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p039-t520 pages=39 -->
+<!-- tableau id=p039-t520 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 4 027 754 |  | 85 649 802 |  | 89 677 556 | 89 677 556 |
-| + | 4 044 755 |  | 24 905 646 | 65 360 000 | 94 310 401 |  |
-| 02 – Développement du sport de haut niveau | 36 008 977 | 5 751 055 | 167 693 376 | 450 000 | 209 903 408 | 209 903 408 |
-| + | 35 671 946 | 2 560 801 | 141 919 953 | 4 578 556 | 184 731 256 |  |
-| 03 – Prévention par le sport et protection des sportifs | 512 480 |  | 19 767 645 |  | 20 280 125 | 20 280 125 |
-| + | 534 693 |  | 18 928 949 |  | 19 463 642 |  |
-| 04 – Promotion des métiers du sport | 22 136 018 |  | 5 224 369 |  | 27 360 387 | 27 360 387 |
-| + | 20 108 901 |  | 9 133 693 |  | 29 242 594 |  |
-| Total des CP prévus en LFI | 62 685 229 | 5 751 055 | 278 335 192 | 450 000 | 347 221 476 | 347 221 476 |
-| Ouvertures par voie de FDC et ADP | \+18 649 |  |  |  | \+18 649 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -10 531 896 |  |  |  | -10 531 896 |  |
-| Total des CP ouverts | 336 708 229 |  |  |  | 336 708 229 |  |
-| Total des CP consommés | 60 360 295 | 2 560 801 | 194 888 241 | 69 938 556 | 327 747 893 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2018 | 4 027 754 |  | 85 649 802 |  | 89 677 556 | 89 677 556 |
+| + | Consommation 2018 | 4 044 755 |  | 24 905 646 | 65 360 000 | 94 310 401 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2018 | 36 008 977 | 5 751 055 | 167 693 376 | 450 000 | 209 903 408 | 209 903 408 |
+| + | Consommation 2018 | 35 671 946 | 2 560 801 | 141 919 953 | 4 578 556 | 184 731 256 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2018 | 512 480 |  | 19 767 645 |  | 20 280 125 | 20 280 125 |
+| + | Consommation 2018 | 534 693 |  | 18 928 949 |  | 19 463 642 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2018 | 22 136 018 |  | 5 224 369 |  | 27 360 387 | 27 360 387 |
+| + | Consommation 2018 | 20 108 901 |  | 9 133 693 |  | 29 242 594 |  |
+| Total des CP prévus en LFI |  | 62 685 229 | 5 751 055 | 278 335 192 | 450 000 | 347 221 476 | 347 221 476 |
+| Ouvertures par voie de FDC et ADP |  | \+18 649 |  |  |  | \+18 649 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -10 531 896 |  |  |  | -10 531 896 |  |
+| Total des CP ouverts |  | 336 708 229 |  |  |  | 336 708 229 |  |
+| Total des CP consommés |  | 60 360 295 | 2 560 801 | 194 888 241 | 69 938 556 | 327 747 893 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1153,40 +1152,40 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p040-t255 pages=40 -->
+<!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 3 557 068 |  | 32 118 228 |  | 35 675 296 | 55 175 296 |
-| + | 3 576 542 |  | 35 545 383 |  |  | 39 121 925 |
-| 02 – Développement du sport de haut niveau | 35 278 373 | 4 292 326 | 120 918 661 | 450 000 | 160 939 360 | 160 949 360 |
-| + | 33 354 895 | 2 271 403 | 118 978 854 | 2 148 000 |  | 156 753 152 |
-| 03 – Prévention par le sport et protection des sportifs | 512 480 |  | 18 632 410 |  | 19 144 890 | 19 144 890 |
-| + | 426 325 |  | 16 179 051 |  |  | 16 605 376 |
-| 04 – Promotion des métiers du sport | 22 726 831 |  | 5 250 869 |  | 27 977 700 | 27 977 700 |
-| + | 20 040 749 |  | 8 858 123 |  |  | 28 898 872 |
-| Total des AE prévues en LFI | 62 074 752 | 4 292 326 | 176 920 168 | 450 000 | 243 737 246 | 263 247 246 |
-| Total des AE consommées | 57 398 511 | 2 271 403 | 179 561 411 | 2 148 000 |  | 241 379 325 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2017 | 3 557 068 |  | 32 118 228 |  | 35 675 296 | 55 175 296 |
+| + | Consommation 2017 | 3 576 542 |  | 35 545 383 |  |  | 39 121 925 |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2017 | 35 278 373 | 4 292 326 | 120 918 661 | 450 000 | 160 939 360 | 160 949 360 |
+| + | Consommation 2017 | 33 354 895 | 2 271 403 | 118 978 854 | 2 148 000 |  | 156 753 152 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2017 | 512 480 |  | 18 632 410 |  | 19 144 890 | 19 144 890 |
+| + | Consommation 2017 | 426 325 |  | 16 179 051 |  |  | 16 605 376 |
+| 04 – Promotion des métiers du sport | Prévision LFI 2017 | 22 726 831 |  | 5 250 869 |  | 27 977 700 | 27 977 700 |
+| + | Consommation 2017 | 20 040 749 |  | 8 858 123 |  |  | 28 898 872 |
+| Total des AE prévues en LFI |  | 62 074 752 | 4 292 326 | 176 920 168 | 450 000 | 243 737 246 | 263 247 246 |
+| Total des AE consommées |  | 57 398 511 | 2 271 403 | 179 561 411 | 2 148 000 |  | 241 379 325 |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p040-t474 pages=40 -->
+<!-- tableau id=p040-t474 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 3 557 068 |  | 32 118 228 |  | 35 675 296 | 55 175 296 |
-| + | 3 389 510 |  | 35 475 610 |  |  | 38 865 120 |
-| 02 – Développement du sport de haut niveau | 35 428 373 | 7 798 024 | 120 918 661 | 450 000 | 164 595 058 | 164 605 058 |
-| + | 33 527 004 | 4 303 887 | 118 852 367 | 2 348 000 |  | 159 031 258 |
-| 03 – Prévention par le sport et protection des sportifs | 512 480 |  | 18 632 410 |  | 19 144 890 | 19 144 890 |
-| + | 389 229 |  | 16 231 051 |  |  | 16 620 280 |
-| 04 – Promotion des métiers du sport | 22 726 831 |  | 5 250 869 |  | 27 977 700 | 27 977 700 |
-| + | 20 077 670 |  | 8 862 123 |  |  | 28 939 793 |
-| Total des CP prévus en LFI | 62 224 752 | 7 798 024 | 176 920 168 | 450 000 | 247 392 944 | 266 902 944 |
-| Total des CP consommés | 57 383 413 | 4 303 887 | 179 421 151 | 2 348 000 |  | 243 456 451 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2017 | 3 557 068 |  | 32 118 228 |  | 35 675 296 | 55 175 296 |
+| + | Consommation 2017 | 3 389 510 |  | 35 475 610 |  |  | 38 865 120 |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2017 | 35 428 373 | 7 798 024 | 120 918 661 | 450 000 | 164 595 058 | 164 605 058 |
+| + | Consommation 2017 | 33 527 004 | 4 303 887 | 118 852 367 | 2 348 000 |  | 159 031 258 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2017 | 512 480 |  | 18 632 410 |  | 19 144 890 | 19 144 890 |
+| + | Consommation 2017 | 389 229 |  | 16 231 051 |  |  | 16 620 280 |
+| 04 – Promotion des métiers du sport | Prévision LFI 2017 | 22 726 831 |  | 5 250 869 |  | 27 977 700 | 27 977 700 |
+| + | Consommation 2017 | 20 077 670 |  | 8 862 123 |  |  | 28 939 793 |
+| Total des CP prévus en LFI |  | 62 224 752 | 7 798 024 | 176 920 168 | 450 000 | 247 392 944 | 266 902 944 |
+| Total des CP consommés |  | 57 383 413 | 4 303 887 | 179 421 151 | 2 348 000 |  | 243 456 451 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1359,24 +1358,24 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p046-t224 pages=46 -->
+<!-- tableau id=p046-t224 pages=46 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre |  | 89 677 556 | 89 677 556 |  | 89 677 556 | 89 677 556 |
-| + |  | 95 868 276 | 95 868 276 |  | 94 310 401 | 94 310 401 |
-| 02 – Développement du sport de haut niveau |  | 208 821 413 | 208 821 413 |  | 209 903 408 | 209 903 408 |
-| + |  | 198 129 865 | 198 129 865 |  | 184 731 256 | 184 731 256 |
-| 03 – Prévention par le sport et protection des sportifs |  | 20 280 125 | 20 280 125 |  | 20 280 125 | 20 280 125 |
-| + |  | 19 561 514 | 19 561 514 |  | 19 463 642 | 19 463 642 |
-| 04 – Promotion des métiers du sport |  | 27 360 387 | 27 360 387 |  | 27 360 387 | 27 360 387 |
-| + |  | 29 443 403 | 29 443 403 |  | 29 242 594 | 29 242 594 |
-| Total des crédits prévus en LFI |  | 346 139 481 | 346 139 481 |  | 347 221 476 | 347 221 476 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -1 997 696 | -1 997 696 | 0 | -10 513 247 | -10 513 247 |
-| Total des crédits ouverts | 0 | 344 141 785 | 344 141 785 | 0 | 336 708 229 | 336 708 229 |
-| Total des crédits consommés |  | 343 003 058 | 343 003 058 |  | 327 747 893 | 327 747 893 |
-| Crédits ouverts - crédits consommés | 0 | \+1 138 727 | \+1 138 727 | 0 | \+8 960 336 | \+8 960 336 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI |  | 89 677 556 | 89 677 556 |  | 89 677 556 | 89 677 556 |
+| + | Consommation |  | 95 868 276 | 95 868 276 |  | 94 310 401 | 94 310 401 |
+| 02 – Développement du sport de haut niveau | Prévision LFI |  | 208 821 413 | 208 821 413 |  | 209 903 408 | 209 903 408 |
+| + | Consommation |  | 198 129 865 | 198 129 865 |  | 184 731 256 | 184 731 256 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI |  | 20 280 125 | 20 280 125 |  | 20 280 125 | 20 280 125 |
+| + | Consommation |  | 19 561 514 | 19 561 514 |  | 19 463 642 | 19 463 642 |
+| 04 – Promotion des métiers du sport | Prévision LFI |  | 27 360 387 | 27 360 387 |  | 27 360 387 | 27 360 387 |
+| + | Consommation |  | 29 443 403 | 29 443 403 |  | 29 242 594 | 29 242 594 |
+| Total des crédits prévus en LFI |  |  | 346 139 481 | 346 139 481 |  | 347 221 476 | 347 221 476 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -1 997 696 | -1 997 696 | 0 | -10 513 247 | -10 513 247 |
+| Total des crédits ouverts |  | 0 | 344 141 785 | 344 141 785 | 0 | 336 708 229 | 336 708 229 |
+| Total des crédits consommés |  |  | 343 003 058 | 343 003 058 |  | 327 747 893 | 327 747 893 |
+| Crédits ouverts - crédits consommés |  | 0 | \+1 138 727 | \+1 138 727 | 0 | \+8 960 336 | \+8 960 336 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2410,21 +2409,21 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p072-t380 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t380 pages=72 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Subventions d'équipements |  |  |  | 32 000 | 56 956 |  |  | 32 000 | 56 956 |
-| + |  |  |  | 32 000 | 41 026 |  |  | 32 000 | 41 026 |
-| B - Subventions de fonctionnement "Part territoriale" |  |  |  | 99 632 | 105 200 |  |  | 99 632 | 105 200 |
-| + |  |  |  | 103 312 | 112 229 |  |  | 103 312 | 112 229 |
-| C - Subvention de fonctionnement "Part nationale" |  |  |  | 17 500 | 20 595 |  |  | 17 500 | 20 595 |
-| + |  |  |  | 11 155 | 14 330 |  |  | 11 155 | 14 330 |
-| D - Logistique et autre | 1 980 | 1 940 | 1 295 |  |  | 30 | 30 | 3 950 | 3 305 |
-| + | 1 763 | 1 610 | 953 |  |  | 20 | 20 | 3 393 | 2 736 |
-| Budget initial 2018 | 1 980 | 1 940 | 1 295 | 149 132 | 182 751 | 30 | 30 | 153 082 | 186 056 |
-| Compte financier 2018 (1) | 1 763 | 1 610 | 953 | 146 467 | 167 585 | 20 | 20 | 149 860 | 170 321 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A - Subventions d'équipements | Budget initial 2018 |  |  |  | 32 000 | 56 956 |  |  | 32 000 | 56 956 |
+| + | Compte de résultat 2018 (1) |  |  |  | 32 000 | 41 026 |  |  | 32 000 | 41 026 |
+| B - Subventions de fonctionnement "Part territoriale" | Budget initial 2018 |  |  |  | 99 632 | 105 200 |  |  | 99 632 | 105 200 |
+| + | Compte de résultat 2018 (1) |  |  |  | 103 312 | 112 229 |  |  | 103 312 | 112 229 |
+| C - Subvention de fonctionnement "Part nationale" | Budget initial 2018 |  |  |  | 17 500 | 20 595 |  |  | 17 500 | 20 595 |
+| + | Compte de résultat 2018 (1) |  |  |  | 11 155 | 14 330 |  |  | 11 155 | 14 330 |
+| D - Logistique et autre | Budget initial 2018 | 1 980 | 1 940 | 1 295 |  |  | 30 | 30 | 3 950 | 3 305 |
+| + | Compte de résultat 2018 (1) | 1 763 | 1 610 | 953 |  |  | 20 | 20 | 3 393 | 2 736 |
+| Budget initial 2018 |  | 1 980 | 1 940 | 1 295 | 149 132 | 182 751 | 30 | 30 | 153 082 | 186 056 |
+| Compte financier 2018 (1) |  | 1 763 | 1 610 | 953 | 146 467 | 167 585 | 20 | 20 | 149 860 | 170 321 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -2646,25 +2645,25 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p077-t597 pages=77 unite="(en milliers d’euros)" -->
+<!-- tableau id=p077-t597 pages=77 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Formation | 3 969 | 2 864 | 2 864 |  |  | 155 | 200 | 6 988 | 7 033 |
-| + | 3 613 | 2 180 | 2 111 |  |  | 1 482 | 1 350 | 7 275 | 7 074 |
-| B - Sport de haut niveau | 1 726 | 375 | 375 |  |  | 3 326 | 3 383 | 5 427 | 5 484 |
-| + | 1 617 | 856 | 820 |  |  | 569 | 545 | 3 042 | 2 982 |
-| C - Soutien à la vie associative | 521 | 104 | 104 |  |  | 73 | 109 | 698 | 734 |
-| + | 515 | 101 | 91 |  |  | 25 | 47 | 641 | 653 |
-| D - Recherche | 621 | 135 | 135 |  |  | 43 | 46 | 799 | 802 |
-| + | 556 | 275 | 265 |  |  | 216 | 203 | 1 047 | 1 024 |
-| E - Relations internationales | 220 | 79 | 79 |  |  | 0 | 1 | 299 | 300 |
-| + | 191 | 122 | 118 |  |  | 88 | 80 | 401 | 389 |
-| F - Fonctions support | 6 079 | 3 106 | 2 993 |  |  | 2 175 | 903 | 11 360 | 9 975 |
-| + | 5 548 | 3 511 | 3 320 |  |  | 2 246 | 2 095 | 11 305 | 10 963 |
-| Budget initial 2018 | 13 136 | 6 663 | 6 550 |  |  | 5 772 | 4 642 | 25 571 | 24 328 |
-| Compte financier 2018 (1) | 12 040 | 7 045 | 6 725 |  |  | 4 626 | 4 320 | 23 711 | 23 085 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A - Formation | Budget initial 2018 | 3 969 | 2 864 | 2 864 |  |  | 155 | 200 | 6 988 | 7 033 |
+| + | Compte de résultat 2018 (1) | 3 613 | 2 180 | 2 111 |  |  | 1 482 | 1 350 | 7 275 | 7 074 |
+| B - Sport de haut niveau | Budget initial 2018 | 1 726 | 375 | 375 |  |  | 3 326 | 3 383 | 5 427 | 5 484 |
+| + | Compte de résultat 2018 (1) | 1 617 | 856 | 820 |  |  | 569 | 545 | 3 042 | 2 982 |
+| C - Soutien à la vie associative | Budget initial 2018 | 521 | 104 | 104 |  |  | 73 | 109 | 698 | 734 |
+| + | Compte de résultat 2018 (1) | 515 | 101 | 91 |  |  | 25 | 47 | 641 | 653 |
+| D - Recherche | Budget initial 2018 | 621 | 135 | 135 |  |  | 43 | 46 | 799 | 802 |
+| + | Compte de résultat 2018 (1) | 556 | 275 | 265 |  |  | 216 | 203 | 1 047 | 1 024 |
+| E - Relations internationales | Budget initial 2018 | 220 | 79 | 79 |  |  | 0 | 1 | 299 | 300 |
+| + | Compte de résultat 2018 (1) | 191 | 122 | 118 |  |  | 88 | 80 | 401 | 389 |
+| F - Fonctions support | Budget initial 2018 | 6 079 | 3 106 | 2 993 |  |  | 2 175 | 903 | 11 360 | 9 975 |
+| + | Compte de résultat 2018 (1) | 5 548 | 3 511 | 3 320 |  |  | 2 246 | 2 095 | 11 305 | 10 963 |
+| Budget initial 2018 |  | 13 136 | 6 663 | 6 550 |  |  | 5 772 | 4 642 | 25 571 | 24 328 |
+| Compte financier 2018 (1) |  | 12 040 | 7 045 | 6 725 |  |  | 4 626 | 4 320 | 23 711 | 23 085 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -2842,48 +2841,48 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p081-t360 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t360 pages=81 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Activités annexes - développements de partenariats | 129 | 30 | 30 |  |  |  |  | 159 | 159 |
-| + | 45 | 26 | 26 |  |  |  |  | 71 | 71 |
-| B - Activités annexes - gestion de la boutique | 65 | 80 | 80 |  |  |  |  | 145 | 145 |
-| + | 51 | 84 | 75 |  |  |  |  | 135 | 126 |
-| C - Activités annexes - gestion de l'événementiel | 259 | 392 | 392 |  |  | 85 | 85 | 736 | 736 |
-| + | 315 | 1 157 | 943 |  |  |  |  | 1 472 | 1 258 |
-| D' - Activités annexes - gestion des appels à projet européens | 130 | 197 | 197 |  |  |  |  | 327 | 327 |
-| + | 0 | 0 | 0 |  |  |  |  | 0 | 0 |
-| D - Activités annexes - gestion des appels à projet recherche | 129 | 392 | 393 |  |  | 85 | 85 | 606 | 607 |
-| + | 65 | 0 | 0 |  |  |  |  | 65 | 65 |
-| E - Activités annexes - organisation commerciale des espaces pour | 194 | 728 | 730 |  |  |  |  | 922 | 924 |
-| + | 293 | 700 | 658 |  |  | 216 | 21 | 1 209 | 972 |
-| l'extérieur |  |  |  |  |  |  |  |  |  |
-| F - Activités annexes - soins pour le patient extérieur | 1 359 | 353 | 354 |  |  | 344 | 344 | 2 056 | 2 057 |
-| + | 1 081 | 175 | 180 |  |  | 183 | 106 | 1 439 | 1 367 |
-| G - Assurer la formation et la préparation du sportif de haut niveau | 5 758 | 578 | 1 580 |  |  | 227 | 227 | 6 563 | 7 565 |
-| + | 3 799 | 7 173 | 6 249 |  |  | 2 402 | 1 898 | 13 374 | 11 946 |
-| H - Concours à des programmes de recherche | 2 641 | 397 | 398 |  |  | 201 | 201 | 3 239 | 3 240 |
-| + | 2 734 | 889 | 903 |  |  | 98 | 155 | 3 721 | 3 792 |
-| I - Favoriser la mise en commun de ressources et d'activités au sein d'un | 324 | 267 | 267 |  |  |  |  | 591 | 591 |
-| + | 192 | 153 | 136 |  |  |  |  | 345 | 328 |
-| réseau national |  |  |  |  |  |  |  |  |  |
-| J - Mener des actions en matière de relations internationales et de | 259 | 231 | 232 |  |  |  |  | 490 | 491 |
-| + | 206 | 220 | 217 |  |  |  |  | 426 | 423 |
-| coopération |  |  |  |  |  |  |  |  |  |
-| K - Participer aux formations initiales et continues des acteurs du développement | 2 498 | 672 | 674 |  |  |  |  | 3 170 | 3 172 |
-| + | 2 490 | 655 | 533 |  |  | 12 | 29 | 3 157 | 3 052 |
-| du sport |  |  |  |  |  |  |  |  |  |
-| L - Produire et diffuser des connaissances et valoriser ses | 1 528 | 392 | 393 |  |  | 85 | 85 | 2 005 | 2 006 |
-| + | 714 | 104 | 74 |  |  | 363 | 127 | 1 181 | 915 |
-| ressources documentaires |  |  |  |  |  |  |  |  |  |
-| M - Fonctions support | 3 663 | 6 777 | 7 763 |  |  | 3 229 | 3 832 | 13 669 | 15 258 |
-| + | 4 914 | 3 157 | 2 721 |  |  | 990 | 832 | 9 061 | 8 467 |
-| N - Fonctions support management | 628 | 1 038 | 1 040 |  |  |  |  | 1 666 | 1 668 |
-| + | 1 808 | 724 | 641 |  |  | 100 | 100 | 2 632 | 2 549 |
-| Budget initial 2018 | 19 564 | 12 524 | 14 523 |  |  | 4 256 | 4 859 | 36 344 | 38 946 |
-| Compte financier 2018 (1) | 18 707 | 15 217 | 13 356 |  |  | 4 364 | 3 268 | 38 288 | 35 331 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A - Activités annexes - développements de partenariats | Budget initial 2018 | 129 | 30 | 30 |  |  |  |  | 159 | 159 |
+| + | Compte de résultat 2018 (1) | 45 | 26 | 26 |  |  |  |  | 71 | 71 |
+| B - Activités annexes - gestion de la boutique | Budget initial 2018 | 65 | 80 | 80 |  |  |  |  | 145 | 145 |
+| + | Compte de résultat 2018 (1) | 51 | 84 | 75 |  |  |  |  | 135 | 126 |
+| C - Activités annexes - gestion de l'événementiel | Budget initial 2018 | 259 | 392 | 392 |  |  | 85 | 85 | 736 | 736 |
+| + | Compte de résultat 2018 (1) | 315 | 1 157 | 943 |  |  |  |  | 1 472 | 1 258 |
+| D' - Activités annexes - gestion des appels à projet européens | Budget initial 2018 | 130 | 197 | 197 |  |  |  |  | 327 | 327 |
+| + | Compte de résultat 2018 (1) | 0 | 0 | 0 |  |  |  |  | 0 | 0 |
+| D - Activités annexes - gestion des appels à projet recherche | Budget initial 2018 | 129 | 392 | 393 |  |  | 85 | 85 | 606 | 607 |
+| + | Compte de résultat 2018 (1) | 65 | 0 | 0 |  |  |  |  | 65 | 65 |
+| E - Activités annexes - organisation commerciale des espaces pour | Budget initial 2018 | 194 | 728 | 730 |  |  |  |  | 922 | 924 |
+| + | Compte de résultat 2018 (1) | 293 | 700 | 658 |  |  | 216 | 21 | 1 209 | 972 |
+| + l'extérieur |  |  |  |  |  |  |  |  |  |  |
+| F - Activités annexes - soins pour le patient extérieur | Budget initial 2018 | 1 359 | 353 | 354 |  |  | 344 | 344 | 2 056 | 2 057 |
+| + | Compte de résultat 2018 (1) | 1 081 | 175 | 180 |  |  | 183 | 106 | 1 439 | 1 367 |
+| G - Assurer la formation et la préparation du sportif de haut niveau | Budget initial 2018 | 5 758 | 578 | 1 580 |  |  | 227 | 227 | 6 563 | 7 565 |
+| + | Compte de résultat 2018 (1) | 3 799 | 7 173 | 6 249 |  |  | 2 402 | 1 898 | 13 374 | 11 946 |
+| H - Concours à des programmes de recherche | Budget initial 2018 | 2 641 | 397 | 398 |  |  | 201 | 201 | 3 239 | 3 240 |
+| + | Compte de résultat 2018 (1) | 2 734 | 889 | 903 |  |  | 98 | 155 | 3 721 | 3 792 |
+| I - Favoriser la mise en commun de ressources et d'activités au sein d'un | Budget initial 2018 | 324 | 267 | 267 |  |  |  |  | 591 | 591 |
+| + | Compte de résultat 2018 (1) | 192 | 153 | 136 |  |  |  |  | 345 | 328 |
+| + réseau national |  |  |  |  |  |  |  |  |  |  |
+| J - Mener des actions en matière de relations internationales et de | Budget initial 2018 | 259 | 231 | 232 |  |  |  |  | 490 | 491 |
+| + | Compte de résultat 2018 (1) | 206 | 220 | 217 |  |  |  |  | 426 | 423 |
+| + coopération |  |  |  |  |  |  |  |  |  |  |
+| K - Participer aux formations initiales et continues des acteurs du développement | Budget initial 2018 | 2 498 | 672 | 674 |  |  |  |  | 3 170 | 3 172 |
+| + | Compte de résultat 2018 (1) | 2 490 | 655 | 533 |  |  | 12 | 29 | 3 157 | 3 052 |
+| + du sport |  |  |  |  |  |  |  |  |  |  |
+| L - Produire et diffuser des connaissances et valoriser ses | Budget initial 2018 | 1 528 | 392 | 393 |  |  | 85 | 85 | 2 005 | 2 006 |
+| + | Compte de résultat 2018 (1) | 714 | 104 | 74 |  |  | 363 | 127 | 1 181 | 915 |
+| + ressources documentaires |  |  |  |  |  |  |  |  |  |  |
+| M - Fonctions support | Budget initial 2018 | 3 663 | 6 777 | 7 763 |  |  | 3 229 | 3 832 | 13 669 | 15 258 |
+| + | Compte de résultat 2018 (1) | 4 914 | 3 157 | 2 721 |  |  | 990 | 832 | 9 061 | 8 467 |
+| N - Fonctions support management | Budget initial 2018 | 628 | 1 038 | 1 040 |  |  |  |  | 1 666 | 1 668 |
+| + | Compte de résultat 2018 (1) | 1 808 | 724 | 641 |  |  | 100 | 100 | 2 632 | 2 549 |
+| Budget initial 2018 |  | 19 564 | 12 524 | 14 523 |  |  | 4 256 | 4 859 | 36 344 | 38 946 |
+| Compte financier 2018 (1) |  | 18 707 | 15 217 | 13 356 |  |  | 4 364 | 3 268 | 38 288 | 35 331 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3059,21 +3058,21 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p085-t372 pages=85 unite="(en milliers d’euros)" -->
+<!-- tableau id=p085-t372 pages=85 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Conservation, activités scientifiques et mise en valeur du patrimoine | 223 | 35 | 35 |  |  | 47 | 47 | 305 | 305 |
-| + | 209 | 53 | 41 |  |  | 69 | 67 | 331 | 317 |
-| B - Accueil du public | 445 | 544 | 544 |  |  | 5 | 5 | 994 | 994 |
-| + | 422 | 463 | 428 |  |  | 7 | 7 | 892 | 857 |
-| C - Activités commerciales | 25 | 32 | 32 |  |  |  |  | 57 | 57 |
-| + | 24 | 52 | 48 |  |  |  |  | 76 | 72 |
-| D - Support | 386 | 404 | 1 166 |  |  | 94 | 94 | 884 | 1 646 |
-| + | 355 | 451 | 1 112 |  |  | 70 | 68 | 876 | 1 535 |
-| Budget initial 2018 | 1 079 | 1 015 | 1 777 |  |  | 146 | 146 | 2 240 | 3 002 |
-| Compte financier 2018 (1) | 1 010 | 1 019 | 1 629 |  |  | 146 | 142 | 2 175 | 2 781 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A - Conservation, activités scientifiques et mise en valeur du patrimoine | Budget initial 2018 | 223 | 35 | 35 |  |  | 47 | 47 | 305 | 305 |
+| + | Compte de résultat 2018 (1) | 209 | 53 | 41 |  |  | 69 | 67 | 331 | 317 |
+| B - Accueil du public | Budget initial 2018 | 445 | 544 | 544 |  |  | 5 | 5 | 994 | 994 |
+| + | Compte de résultat 2018 (1) | 422 | 463 | 428 |  |  | 7 | 7 | 892 | 857 |
+| C - Activités commerciales | Budget initial 2018 | 25 | 32 | 32 |  |  |  |  | 57 | 57 |
+| + | Compte de résultat 2018 (1) | 24 | 52 | 48 |  |  |  |  | 76 | 72 |
+| D - Support | Budget initial 2018 | 386 | 404 | 1 166 |  |  | 94 | 94 | 884 | 1 646 |
+| + | Compte de résultat 2018 (1) | 355 | 451 | 1 112 |  |  | 70 | 68 | 876 | 1 535 |
+| Budget initial 2018 |  | 1 079 | 1 015 | 1 777 |  |  | 146 | 146 | 2 240 | 3 002 |
+| Compte financier 2018 (1) |  | 1 010 | 1 019 | 1 629 |  |  | 146 | 142 | 2 175 | 2 781 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3453,42 +3452,42 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 
 ### 2018 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p099-t255 pages=99 -->
+<!-- tableau id=p099-t255 pages=99 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 260 198 | 46 258 162 | 46 518 360 | 46 518 360 |
-| + | 1 544 485 | 42 562 141 | 44 106 626 |  |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 1 820 222 | 67 891 716 | 69 711 938 | 69 711 938 |
-| + | 1 442 791 | 65 958 193 | 67 400 984 |  |
-| 04 – Développement du service civique | 447 639 627 |  | 447 639 627 | 447 639 627 |
-| + | 448 066 875 | 1 226 897 | 449 293 772 |  |
-| Total des AE prévues en LFI | 449 720 047 | 114 149 878 | 563 869 925 | 563 869 925 |
-| Ouvertures par voie de FDC et ADP | \+1 923 |  | \+1 923 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -1 457 981 |  | -1 457 981 |  |
-| Total des AE ouvertes | 562 413 867 |  | 562 413 867 |  |
-| Total des AE consommées | 451 054 151 | 109 747 231 | 560 801 382 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2018 | 260 198 | 46 258 162 | 46 518 360 | 46 518 360 |
+| + | Consommation 2018 | 1 544 485 | 42 562 141 | 44 106 626 |  |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2018 | 1 820 222 | 67 891 716 | 69 711 938 | 69 711 938 |
+| + | Consommation 2018 | 1 442 791 | 65 958 193 | 67 400 984 |  |
+| 04 – Développement du service civique | Prévision LFI 2018 | 447 639 627 |  | 447 639 627 | 447 639 627 |
+| + | Consommation 2018 | 448 066 875 | 1 226 897 | 449 293 772 |  |
+| Total des AE prévues en LFI |  | 449 720 047 | 114 149 878 | 563 869 925 | 563 869 925 |
+| Ouvertures par voie de FDC et ADP |  | \+1 923 |  | \+1 923 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -1 457 981 |  | -1 457 981 |  |
+| Total des AE ouvertes |  | 562 413 867 |  | 562 413 867 |  |
+| Total des AE consommées |  | 451 054 151 | 109 747 231 | 560 801 382 |  |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p099-t482 pages=99 -->
+<!-- tableau id=p099-t482 pages=99 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 260 198 | 46 258 162 | 46 518 360 | 46 518 360 |
-| + | 894 765 | 42 028 589 | 42 923 354 |  |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 1 820 222 | 67 891 716 | 69 711 938 | 69 711 938 |
-| + | 1 798 429 | 65 964 062 | 67 762 491 |  |
-| 04 – Développement du service civique | 447 639 627 |  | 447 639 627 | 447 639 627 |
-| + | 448 332 717 | 1 226 897 | 449 559 614 |  |
-| Total des CP prévus en LFI | 449 720 047 | 114 149 878 | 563 869 925 | 563 869 925 |
-| Ouvertures par voie de FDC et ADP | \+1 923 |  | \+1 923 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -559 248 |  | -559 248 |  |
-| Total des CP ouverts | 563 312 600 |  | 563 312 600 |  |
-| Total des CP consommés | 451 025 911 | 109 219 548 | 560 245 459 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2018 | 260 198 | 46 258 162 | 46 518 360 | 46 518 360 |
+| + | Consommation 2018 | 894 765 | 42 028 589 | 42 923 354 |  |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2018 | 1 820 222 | 67 891 716 | 69 711 938 | 69 711 938 |
+| + | Consommation 2018 | 1 798 429 | 65 964 062 | 67 762 491 |  |
+| 04 – Développement du service civique | Prévision LFI 2018 | 447 639 627 |  | 447 639 627 | 447 639 627 |
+| + | Consommation 2018 | 448 332 717 | 1 226 897 | 449 559 614 |  |
+| Total des CP prévus en LFI |  | 449 720 047 | 114 149 878 | 563 869 925 | 563 869 925 |
+| Ouvertures par voie de FDC et ADP |  | \+1 923 |  | \+1 923 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -559 248 |  | -559 248 |  |
+| Total des CP ouverts |  | 563 312 600 |  | 563 312 600 |  |
+| Total des CP consommés |  | 451 025 911 | 109 219 548 | 560 245 459 |  |
 <!-- /tableau -->
 
 <!-- p. 100 -->
@@ -3498,36 +3497,36 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p100-t255 pages=100 -->
+<!-- tableau id=p100-t255 pages=100 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 260 198 | 24 712 853 | 24 973 051 | 24 973 051 |
-| + | 105 900 | 22 549 446 |  | 22 655 346 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 1 320 222 | 70 092 446 | 71 412 668 | 71 412 668 |
-| + | 2 240 525 | 67 876 935 |  | 70 117 460 |
-| 04 – Développement du service civique | 385 020 000 |  | 385 020 000 | 385 020 000 |
-| + | 446 634 389 | 1 173 895 |  | 447 808 284 |
-| Total des AE prévues en LFI | 386 600 420 | 94 805 299 | 481 405 719 | 481 405 719 |
-| Total des AE consommées | 448 980 814 | 91 600 276 |  | 540 581 090 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2017 | 260 198 | 24 712 853 | 24 973 051 | 24 973 051 |
+| + | Consommation 2017 | 105 900 | 22 549 446 |  | 22 655 346 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2017 | 1 320 222 | 70 092 446 | 71 412 668 | 71 412 668 |
+| + | Consommation 2017 | 2 240 525 | 67 876 935 |  | 70 117 460 |
+| 04 – Développement du service civique | Prévision LFI 2017 | 385 020 000 |  | 385 020 000 | 385 020 000 |
+| + | Consommation 2017 | 446 634 389 | 1 173 895 |  | 447 808 284 |
+| Total des AE prévues en LFI |  | 386 600 420 | 94 805 299 | 481 405 719 | 481 405 719 |
+| Total des AE consommées |  | 448 980 814 | 91 600 276 |  | 540 581 090 |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p100-t444 pages=100 -->
+<!-- tableau id=p100-t444 pages=100 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 260 198 | 24 712 853 | 24 973 051 | 24 973 051 |
-| + | 116 632 | 22 614 946 |  | 22 731 578 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 1 320 222 | 70 092 446 | 71 412 668 | 71 412 668 |
-| + | 2 036 084 | 67 846 273 |  | 69 882 357 |
-| 04 – Développement du service civique | 385 020 000 |  | 385 020 000 | 385 020 000 |
-| + | 446 389 181 | 1 173 895 |  | 447 563 076 |
-| Total des CP prévus en LFI | 386 600 420 | 94 805 299 | 481 405 719 | 481 405 719 |
-| Total des CP consommés | 448 541 897 | 91 635 114 |  | 540 177 011 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2017 | 260 198 | 24 712 853 | 24 973 051 | 24 973 051 |
+| + | Consommation 2017 | 116 632 | 22 614 946 |  | 22 731 578 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2017 | 1 320 222 | 70 092 446 | 71 412 668 | 71 412 668 |
+| + | Consommation 2017 | 2 036 084 | 67 846 273 |  | 69 882 357 |
+| 04 – Développement du service civique | Prévision LFI 2017 | 385 020 000 |  | 385 020 000 | 385 020 000 |
+| + | Consommation 2017 | 446 389 181 | 1 173 895 |  | 447 563 076 |
+| Total des CP prévus en LFI |  | 386 600 420 | 94 805 299 | 481 405 719 | 481 405 719 |
+| Total des CP consommés |  | 448 541 897 | 91 635 114 |  | 540 177 011 |
 <!-- /tableau -->
 
 <!-- p. 101 -->
@@ -3720,22 +3719,22 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p107-t224 pages=107 -->
+<!-- tableau id=p107-t224 pages=107 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative |  | 46 518 360 | 46 518 360 |  | 46 518 360 | 46 518 360 |
-| + |  | 44 106 626 | 44 106 626 |  | 42 923 354 | 42 923 354 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire |  | 69 711 938 | 69 711 938 |  | 69 711 938 | 69 711 938 |
-| + |  | 67 400 984 | 67 400 984 |  | 67 762 491 | 67 762 491 |
-| 04 – Développement du service civique |  | 447 639 627 | 447 639 627 |  | 447 639 627 | 447 639 627 |
-| + |  | 449 293 772 | 449 293 772 |  | 449 559 614 | 449 559 614 |
-| Total des crédits prévus en LFI |  | 563 869 925 | 563 869 925 |  | 563 869 925 | 563 869 925 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -1 456 058 | -1 456 058 | 0 | -557 325 | -557 325 |
-| Total des crédits ouverts | 0 | 562 413 867 | 562 413 867 | 0 | 563 312 600 | 563 312 600 |
-| Total des crédits consommés |  | 560 801 382 | 560 801 382 |  | 560 245 459 | 560 245 459 |
-| Crédits ouverts - crédits consommés | 0 | \+1 612 485 | \+1 612 485 | 0 | \+3 067 141 | \+3 067 141 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI |  | 46 518 360 | 46 518 360 |  | 46 518 360 | 46 518 360 |
+| + | Consommation |  | 44 106 626 | 44 106 626 |  | 42 923 354 | 42 923 354 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI |  | 69 711 938 | 69 711 938 |  | 69 711 938 | 69 711 938 |
+| + | Consommation |  | 67 400 984 | 67 400 984 |  | 67 762 491 | 67 762 491 |
+| 04 – Développement du service civique | Prévision LFI |  | 447 639 627 | 447 639 627 |  | 447 639 627 | 447 639 627 |
+| + | Consommation |  | 449 293 772 | 449 293 772 |  | 449 559 614 | 449 559 614 |
+| Total des crédits prévus en LFI |  |  | 563 869 925 | 563 869 925 |  | 563 869 925 | 563 869 925 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -1 456 058 | -1 456 058 | 0 | -557 325 | -557 325 |
+| Total des crédits ouverts |  | 0 | 562 413 867 | 562 413 867 | 0 | 563 312 600 | 563 312 600 |
+| Total des crédits consommés |  |  | 560 801 382 | 560 801 382 |  | 560 245 459 | 560 245 459 |
+| Crédits ouverts - crédits consommés |  | 0 | \+1 612 485 | \+1 612 485 | 0 | \+3 067 141 | \+3 067 141 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -4463,35 +4462,35 @@ Concernant les autres dépenses de fonctionnement de service civique, l’écart
 
 Avertissement
 
-<!-- tableau id=p128-t235 pages=128 unite="(en milliers d’euros)" -->
+<!-- tableau id=p128-t235 pages=128 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communication pour la promotion du service civique |  | 2 300 | 2 900 |  |  |  |  | 2 300 | 2 900 |
-| + |  | 2 178 | 2 164 |  |  |  |  | 2 178 | 2 164 |
-| Contrôle et évaluation du service civique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 67 | 0 |  |  |  |  | 67 | 0 |
-| Développement quantitatif et qualitatif de l'offre des missions de SC | 0 | 2 130 | 2 190 | 0 | 250 | 0 | 0 | 2 130 | 2 440 |
-| + |  | 1 284 | 1 051 |  | 125 |  |  | 1 284 | 1 176 |
-| Fonctions support | 5 468 | 4 040 | 3 641 | 9 | 9 | 55 | 55 | 9 572 | 9 173 |
-| + | 4 866 | 2 843 | 2 106 |  |  | 292 | 131 | 8 001 | 7 103 |
-| Indemnisation des volontaires et des structures d'accueil | 0 | 500 | 500 | 453 178 | 452 536 | 0 | 0 | 453 678 | 453 036 |
-| + |  | 290 | 277 | 488 544 | 487 109 |  |  | 488 834 | 487 386 |
-| Subvention UE - Centre de ressources | 0 | 235 | 429 | 0 | 0 | 0 | 0 | 235 | 429 |
-| Euromed - Programme Salto |  | 211 | 164 |  |  |  |  | 211 | 164 |
-| Subvention UE - Erasmus + | 0 | 824 | 1 809 | 18 295 | 21 658 | 0 | 0 | 19 119 | 23 467 |
-| + |  | 792 | 846 | 18 925 | 14 828 |  |  | 19 717 | 15 674 |
-| Subvention UE - Eurodesk | 0 | 0 | 0 | 141 | 280 | 0 | 0 | 141 | 280 |
-| + |  | 3 | 3 | 139 | 139 |  |  | 142 | 142 |
-| Subvention UE - Euromed Jeunesse IV - | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
-| Programme Catsam |  | 0 | 0 |  |  |  |  | 0 | 0 |
-| Subvention UE - Salto Partenariat | 0 | 105 | 208 | 0 | 0 | 0 | 0 | 105 | 208 |
-| + |  | 1 | 2 |  |  |  |  | 1 | 2 |
-| Subvention UE - Salto SVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 36 | 41 |  |  |  |  | 36 | 41 |
-| Budget initial 2018 | 5 468 | 10 134 | 11 680 | 471 623 | 474 733 | 55 | 55 | 487 280 | 491 936 |
-| Compte financier 2018 (1) | 4 866 | 7 705 | 6 654 | 507 608 | 502 201 | 292 | 131 | 520 471 | 513 852 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Communication pour la promotion du service civique | Budget initial 2018 |  | 2 300 | 2 900 |  |  |  |  | 2 300 | 2 900 |
+| + | Compte de résultat 2018 (1) |  | 2 178 | 2 164 |  |  |  |  | 2 178 | 2 164 |
+| Contrôle et évaluation du service civique | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2018 (1) |  | 67 | 0 |  |  |  |  | 67 | 0 |
+| Développement quantitatif et qualitatif de l'offre des missions de SC | Budget initial 2018 | 0 | 2 130 | 2 190 | 0 | 250 | 0 | 0 | 2 130 | 2 440 |
+| + | Compte de résultat 2018 (1) |  | 1 284 | 1 051 |  | 125 |  |  | 1 284 | 1 176 |
+| Fonctions support | Budget initial 2018 | 5 468 | 4 040 | 3 641 | 9 | 9 | 55 | 55 | 9 572 | 9 173 |
+| + | Compte de résultat 2018 (1) | 4 866 | 2 843 | 2 106 |  |  | 292 | 131 | 8 001 | 7 103 |
+| Indemnisation des volontaires et des structures d'accueil | Budget initial 2018 | 0 | 500 | 500 | 453 178 | 452 536 | 0 | 0 | 453 678 | 453 036 |
+| + | Compte de résultat 2018 (1) |  | 290 | 277 | 488 544 | 487 109 |  |  | 488 834 | 487 386 |
+| Subvention UE - Centre de ressources |  | 0 | 235 | 429 | 0 | 0 | 0 | 0 | 235 | 429 |
+| Euromed - Programme Salto |  |  | 211 | 164 |  |  |  |  | 211 | 164 |
+| Subvention UE - Erasmus + | Budget initial 2018 | 0 | 824 | 1 809 | 18 295 | 21 658 | 0 | 0 | 19 119 | 23 467 |
+| + | Compte de résultat 2018 (1) |  | 792 | 846 | 18 925 | 14 828 |  |  | 19 717 | 15 674 |
+| Subvention UE - Eurodesk | Budget initial 2018 | 0 | 0 | 0 | 141 | 280 | 0 | 0 | 141 | 280 |
+| + | Compte de résultat 2018 (1) |  | 3 | 3 | 139 | 139 |  |  | 142 | 142 |
+| Subvention UE - Euromed Jeunesse IV - |  | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
+| Programme Catsam |  |  | 0 | 0 |  |  |  |  | 0 | 0 |
+| Subvention UE - Salto Partenariat | Budget initial 2018 | 0 | 105 | 208 | 0 | 0 | 0 | 0 | 105 | 208 |
+| + | Compte de résultat 2018 (1) |  | 1 | 2 |  |  |  |  | 1 | 2 |
+| Subvention UE - Salto SVE | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2018 (1) |  | 36 | 41 |  |  |  |  | 36 | 41 |
+| Budget initial 2018 |  | 5 468 | 10 134 | 11 680 | 471 623 | 474 733 | 55 | 55 | 487 280 | 491 936 |
+| Compte financier 2018 (1) |  | 4 866 | 7 705 | 6 654 | 507 608 | 502 201 | 292 | 131 | 520 471 | 513 852 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

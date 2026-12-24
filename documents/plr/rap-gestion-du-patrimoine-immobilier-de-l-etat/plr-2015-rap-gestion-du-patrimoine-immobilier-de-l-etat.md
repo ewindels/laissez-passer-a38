@@ -203,15 +203,15 @@ Cette mobilisation a ainsi permis, en 2015, que 19 dossiers fassent l’objet de
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p013-t243 pages=13 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution au désendettement de l'État |  | 108 000 000 | 108 000 000 |  |
-| + |  | 86 243 222 | 86 243 222 |  |
-| Contribution aux dépenses immobilières |  | 418 817 226 | 413 000 000 |  |
-| + |  | 409 312 098 | 411 468 178 |  |
-| Total | 521 000 000 | 526 817 226 | 521 000 000 | 0 |
-| + | 622 020 015 | 495 555 320 | 497 711 400 | \+124 308 615 |
+<!-- tableau id=p013-t243 pages=13 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au désendettement de l'État | Prévision LFI |  | 108 000 000 | 108 000 000 |  |
+| + | Exécution |  | 86 243 222 | 86 243 222 |  |
+| Contribution aux dépenses immobilières | Prévision LFI |  | 418 817 226 | 413 000 000 |  |
+| + | Exécution |  | 409 312 098 | 411 468 178 |  |
+| Total | Prévision LFI | 521 000 000 | 526 817 226 | 521 000 000 | 0 |
+| + | Exécution | 622 020 015 | 495 555 320 | 497 711 400 | \+124 308 615 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

@@ -263,46 +263,46 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 362 – Écologie |  |  |  | 3 556 379 516 |  |  |
-| + |  |  |  | 1 169 075 442 | -67,13 % |  |
-| 01 – Rénovation énergétique |  |  |  | 982 577 080 |  |  |
-| + |  |  |  | 682 607 086 | -30,53 % |  |
-| 02 – Biodiversité, lutte contre l'artificialisation |  |  |  | 523 387 656 |  |  |
-| + |  |  |  | 29 332 347 | -94,40 % |  |
-| 03 – Décarbonation de l'industrie |  |  |  | 288 000 000 | -100,00 % |  |
-| 04 – Économie circulaire et circuits courts |  |  |  | 100 000 000 | -100,00 % |  |
-| 05 – Transition agricole |  |  |  | 206 000 000 |  |  |
-| + |  |  |  | 42 448 788 | -79,39 % |  |
-| 06 – Mer |  |  |  | 76 780 000 |  |  |
-| + |  |  |  | 35 320 000 | -54,00 % |  |
-| 07 – Infrastructures et mobilité vertes |  |  |  | 394 740 000 |  |  |
-| + |  |  |  | 246 717 221 | -37,50 % |  |
-| 08 – Énergies et technologies vertes |  |  |  | 801 594 780 |  |  |
-| + |  |  |  | 67 200 000 | -91,62 % |  |
-| 09 – Dotation régionale d'investissement |  |  |  | 183 300 000 |  |  |
-| + |  |  |  | 65 450 000 | -64,29 % |  |
-| 363 – Compétitivité |  |  |  | 380 409 638 |  |  |
-| + |  |  |  | 65 985 600 | -82,65 % |  |
-| 02 – Souveraineté technologique et résilience |  |  |  | 263 909 638 |  |  |
-| + |  |  |  | 27 400 000 | -89,62 % |  |
-| 03 – Plan de soutien à l'export |  |  |  | 8 000 000 |  |  |
-| + |  |  |  | 8 000 000 |  |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation |  |  |  | 30 000 000 |  |  |
-| + |  |  |  | 20 585 600 | -31,38 % |  |
-| des administrations régaliennes |  |  |  |  |  |  |
-| 05 – Culture |  |  |  | 42 000 000 | -100,00 % |  |
-| 06 – Commandes militaires |  |  |  | 36 500 000 |  |  |
-| + |  |  |  | 10 000 000 | -72,60 % |  |
-| 364 – Cohésion |  |  |  | 460 689 628 |  |  |
-| + |  |  |  | 178 900 000 | -61,17 % |  |
-| 02 – Jeunes |  |  |  | 155 169 628 | -100,00 % |  |
-| 07 – Cohésion territoriale |  |  |  | 305 520 000 |  |  |
-| + |  |  |  | 178 900 000 | -41,44 % |  |
-| Totaux |  |  |  | 4 397 478 782 |  |  |
-| + |  |  |  | 1 413 961 042 | -67,85 % |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 362 – Écologie | LFI 2023 |  |  |  | 3 556 379 516 |  |  |
+| + | PLF 2024 |  |  |  | 1 169 075 442 | -67,13 % |  |
+| 01 – Rénovation énergétique | LFI 2023 |  |  |  | 982 577 080 |  |  |
+| + | PLF 2024 |  |  |  | 682 607 086 | -30,53 % |  |
+| 02 – Biodiversité, lutte contre l'artificialisation | LFI 2023 |  |  |  | 523 387 656 |  |  |
+| + | PLF 2024 |  |  |  | 29 332 347 | -94,40 % |  |
+| 03 – Décarbonation de l'industrie | LFI 2023 |  |  |  | 288 000 000 | -100,00 % |  |
+| 04 – Économie circulaire et circuits courts | LFI 2023 |  |  |  | 100 000 000 | -100,00 % |  |
+| 05 – Transition agricole | LFI 2023 |  |  |  | 206 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 42 448 788 | -79,39 % |  |
+| 06 – Mer | LFI 2023 |  |  |  | 76 780 000 |  |  |
+| + | PLF 2024 |  |  |  | 35 320 000 | -54,00 % |  |
+| 07 – Infrastructures et mobilité vertes | LFI 2023 |  |  |  | 394 740 000 |  |  |
+| + | PLF 2024 |  |  |  | 246 717 221 | -37,50 % |  |
+| 08 – Énergies et technologies vertes | LFI 2023 |  |  |  | 801 594 780 |  |  |
+| + | PLF 2024 |  |  |  | 67 200 000 | -91,62 % |  |
+| 09 – Dotation régionale d'investissement | LFI 2023 |  |  |  | 183 300 000 |  |  |
+| + | PLF 2024 |  |  |  | 65 450 000 | -64,29 % |  |
+| 363 – Compétitivité | LFI 2023 |  |  |  | 380 409 638 |  |  |
+| + | PLF 2024 |  |  |  | 65 985 600 | -82,65 % |  |
+| 02 – Souveraineté technologique et résilience | LFI 2023 |  |  |  | 263 909 638 |  |  |
+| + | PLF 2024 |  |  |  | 27 400 000 | -89,62 % |  |
+| 03 – Plan de soutien à l'export | LFI 2023 |  |  |  | 8 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 8 000 000 |  |  |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation | LFI 2023 |  |  |  | 30 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 20 585 600 | -31,38 % |  |
+| + des administrations régaliennes |  |  |  |  |  |  |  |
+| 05 – Culture | LFI 2023 |  |  |  | 42 000 000 | -100,00 % |  |
+| 06 – Commandes militaires | LFI 2023 |  |  |  | 36 500 000 |  |  |
+| + | PLF 2024 |  |  |  | 10 000 000 | -72,60 % |  |
+| 364 – Cohésion | LFI 2023 |  |  |  | 460 689 628 |  |  |
+| + | PLF 2024 |  |  |  | 178 900 000 | -61,17 % |  |
+| 02 – Jeunes | LFI 2023 |  |  |  | 155 169 628 | -100,00 % |  |
+| 07 – Cohésion territoriale | LFI 2023 |  |  |  | 305 520 000 |  |  |
+| + | PLF 2024 |  |  |  | 178 900 000 | -41,44 % |  |
+| Totaux | LFI 2023 |  |  |  | 4 397 478 782 |  |  |
+| + | PLF 2024 |  |  |  | 1 413 961 042 | -67,85 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -685,60 +685,60 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t265 pages=27 -->
+<!-- tableau id=p027-t265 pages=27 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Rénovation énergétique | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 02 – Biodiversité, lutte contre l'artificialisation | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 03 – Décarbonation de l'industrie | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 04 – Économie circulaire et circuits courts | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 05 – Transition agricole | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 06 – Mer | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 07 – Infrastructures et mobilité vertes | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 08 – Énergies et technologies vertes | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 09 – Dotation régionale d'investissement | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Rénovation énergétique | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 02 – Biodiversité, lutte contre l'artificialisation | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 – Décarbonation de l'industrie | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Économie circulaire et circuits courts | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 05 – Transition agricole | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 06 – Mer | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 07 – Infrastructures et mobilité vertes | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 08 – Énergies et technologies vertes | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 09 – Dotation régionale d'investissement | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p027-t573 pages=27-28 -->
+<!-- tableau id=p027-t573 pages=27-28 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Rénovation énergétique | 33 966 658 | 122 279 972 | 622 965 545 | 203 364 905 | 982 577 080 | 0 |
-| + | 0 | 271 040 395 | 308 750 000 | 102 816 691 | 682 607 086 | 0 |
-| 02 – Biodiversité, lutte contre l'artificialisation | 3 619 786 | 8 736 640 | 511 031 230 | 0 | 523 387 656 | 0 |
-| + | 0 | 0 | 29 332 347 | 0 | 29 332 347 | 0 |
-| 03 – Décarbonation de l'industrie | 0 | 0 | 288 000 000 | 0 | 288 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 04 – Économie circulaire et circuits courts | 0 | 0 | 100 000 000 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| 05 – Transition agricole | 3 000 000 | 0 | 203 000 000 | 0 | 206 000 000 | 0 |
-| + | 0 | 0 | 42 448 788 | 0 | 42 448 788 | 0 |
-| 06 – Mer | 0 | 9 834 000 | 66 946 000 | 0 | 76 780 000 | 0 |
-| + | 0 | 0 | 35 320 000 | 0 | 35 320 000 | 0 |
-| 07 – Infrastructures et mobilité vertes | 0 | 7 000 000 | 387 740 000 | 0 | 394 740 000 | 0 |
-| + | 0 | 0 | 246 717 221 | 0 | 246 717 221 | 0 |
-| 08 – Énergies et technologies vertes | 0 | 0 | 801 594 780 | 0 | 801 594 780 | 0 |
-| + | 0 | 0 | 67 200 000 | 0 | 67 200 000 | 0 |
-| 09 – Dotation régionale d'investissement | 0 | 0 | 183 300 000 | 0 | 183 300 000 | 0 |
-| + | 0 | 0 | 65 450 000 | 0 | 65 450 000 | 0 |
-| Totaux | 40 586 444 | 147 850 612 | 3 164 577 555 | 203 364 905 | 3 556 379 516 | 0 |
-| + | 0 | 271 040 395 | 795 218 356 | 102 816 691 | 1 169 075 442 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Rénovation énergétique | LFI 2023 | 33 966 658 | 122 279 972 | 622 965 545 | 203 364 905 | 982 577 080 | 0 |
+| + | PLF 2024 | 0 | 271 040 395 | 308 750 000 | 102 816 691 | 682 607 086 | 0 |
+| 02 – Biodiversité, lutte contre l'artificialisation | LFI 2023 | 3 619 786 | 8 736 640 | 511 031 230 | 0 | 523 387 656 | 0 |
+| + | PLF 2024 | 0 | 0 | 29 332 347 | 0 | 29 332 347 | 0 |
+| 03 – Décarbonation de l'industrie | LFI 2023 | 0 | 0 | 288 000 000 | 0 | 288 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Économie circulaire et circuits courts | LFI 2023 | 0 | 0 | 100 000 000 | 0 | 100 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 05 – Transition agricole | LFI 2023 | 3 000 000 | 0 | 203 000 000 | 0 | 206 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 42 448 788 | 0 | 42 448 788 | 0 |
+| 06 – Mer | LFI 2023 | 0 | 9 834 000 | 66 946 000 | 0 | 76 780 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 35 320 000 | 0 | 35 320 000 | 0 |
+| 07 – Infrastructures et mobilité vertes | LFI 2023 | 0 | 7 000 000 | 387 740 000 | 0 | 394 740 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 246 717 221 | 0 | 246 717 221 | 0 |
+| 08 – Énergies et technologies vertes | LFI 2023 | 0 | 0 | 801 594 780 | 0 | 801 594 780 | 0 |
+| + | PLF 2024 | 0 | 0 | 67 200 000 | 0 | 67 200 000 | 0 |
+| 09 – Dotation régionale d'investissement | LFI 2023 | 0 | 0 | 183 300 000 | 0 | 183 300 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 65 450 000 | 0 | 65 450 000 | 0 |
+| Totaux | LFI 2023 | 40 586 444 | 147 850 612 | 3 164 577 555 | 203 364 905 | 3 556 379 516 | 0 |
+| + | PLF 2024 | 0 | 271 040 395 | 795 218 356 | 102 816 691 | 1 169 075 442 | 0 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -771,32 +771,32 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p029-t596 pages=29-30 -->
+<!-- tableau id=p029-t596 pages=29-30 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement |  |  | 40 586 444 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel |  |  | 40 586 444 |  |
-| 5 – Dépenses d’investissement |  |  | 147 850 612 |  |
-| + |  |  | 271 040 395 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État |  |  | 147 850 612 |  |
-| + |  |  | 271 040 395 |  |
-| 6 – Dépenses d’intervention |  |  | 3 164 577 555 |  |
-| + |  |  | 795 218 356 |  |
-| 61 – Transferts aux ménages |  |  | 208 000 000 |  |
-| 62 – Transferts aux entreprises |  |  | 1 739 667 190 |  |
-| + |  |  | 139 386 186 |  |
-| 63 – Transferts aux collectivités territoriales |  |  | 590 355 061 |  |
-| + |  |  | 363 951 031 |  |
-| 64 – Transferts aux autres collectivités |  |  | 626 555 304 |  |
-| + |  |  | 291 881 139 |  |
-| 7 – Dépenses d’opérations financières |  |  | 203 364 905 |  |
-| + |  |  | 102 816 691 |  |
-| 72 – Dotations en fonds propres |  |  | 203 364 905 |  |
-| + |  |  | 102 816 691 |  |
-| Totaux |  |  | 3 556 379 516 |  |
-| + |  |  | 1 169 075 442 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | PLF 2024 |  |  | 40 586 444 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | PLF 2024 |  |  | 40 586 444 |  |
+| 5 – Dépenses d’investissement | LFI 2023 |  |  | 147 850 612 |  |
+| + | PLF 2024 |  |  | 271 040 395 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2023 |  |  | 147 850 612 |  |
+| + | PLF 2024 |  |  | 271 040 395 |  |
+| 6 – Dépenses d’intervention | LFI 2023 |  |  | 3 164 577 555 |  |
+| + | PLF 2024 |  |  | 795 218 356 |  |
+| 61 – Transferts aux ménages | PLF 2024 |  |  | 208 000 000 |  |
+| 62 – Transferts aux entreprises | LFI 2023 |  |  | 1 739 667 190 |  |
+| + | PLF 2024 |  |  | 139 386 186 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 |  |  | 590 355 061 |  |
+| + | PLF 2024 |  |  | 363 951 031 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 |  |  | 626 555 304 |  |
+| + | PLF 2024 |  |  | 291 881 139 |  |
+| 7 – Dépenses d’opérations financières | LFI 2023 |  |  | 203 364 905 |  |
+| + | PLF 2024 |  |  | 102 816 691 |  |
+| 72 – Dotations en fonds propres | LFI 2023 |  |  | 203 364 905 |  |
+| + | PLF 2024 |  |  | 102 816 691 |  |
+| Totaux | LFI 2023 |  |  | 3 556 379 516 |  |
+| + | PLF 2024 |  |  | 1 169 075 442 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -2070,46 +2070,46 @@ Limites et biais :  cet indicateur concerne majoritairement les PME, et exclut l
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p066-t265 pages=66 -->
+<!-- tableau id=p066-t265 pages=66 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Souveraineté technologique et résilience | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 03 – Plan de soutien à l'export | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| régaliennes |  |  |  |  |  |
-| 05 – Culture | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 06 – Commandes militaires | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Souveraineté technologique et résilience | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| 03 – Plan de soutien à l'export | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| + régaliennes |  |  |  |  |  |  |
+| 05 – Culture | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| 06 – Commandes militaires | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p066-t495 pages=66 -->
+<!-- tableau id=p066-t495 pages=66 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Souveraineté technologique et résilience | 0 | 0 | 263 909 638 | 263 909 638 | 0 |
-| + | 0 | 0 | 27 400 000 | 27 400 000 | 0 |
-| 03 – Plan de soutien à l'export | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
-| + | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | 30 000 000 | 0 | 0 | 30 000 000 | 0 |
-| + | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 0 |
-| régaliennes |  |  |  |  |  |
-| 05 – Culture | 17 000 000 | 10 000 000 | 15 000 000 | 42 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| 06 – Commandes militaires | 0 | 36 500 000 | 0 | 36 500 000 | 0 |
-| + | 0 | 10 000 000 | 0 | 10 000 000 | 0 |
-| Totaux | 47 000 000 | 46 500 000 | 286 909 638 | 380 409 638 | 0 |
-| + | 231 982 | 28 691 485 | 37 062 133 | 65 985 600 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Souveraineté technologique et résilience | LFI 2023 | 0 | 0 | 263 909 638 | 263 909 638 | 0 |
+| + | PLF 2024 | 0 | 0 | 27 400 000 | 27 400 000 | 0 |
+| 03 – Plan de soutien à l'export | LFI 2023 | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | LFI 2023 | 30 000 000 | 0 | 0 | 30 000 000 | 0 |
+| + | PLF 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 0 |
+| + régaliennes |  |  |  |  |  |  |
+| 05 – Culture | LFI 2023 | 17 000 000 | 10 000 000 | 15 000 000 | 42 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
+| 06 – Commandes militaires | LFI 2023 | 0 | 36 500 000 | 0 | 36 500 000 | 0 |
+| + | PLF 2024 | 0 | 10 000 000 | 0 | 10 000 000 | 0 |
+| Totaux | LFI 2023 | 47 000 000 | 46 500 000 | 286 909 638 | 380 409 638 | 0 |
+| + | PLF 2024 | 231 982 | 28 691 485 | 37 062 133 | 65 985 600 | 0 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -2140,30 +2140,30 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p067-t558 pages=67-68 -->
+<!-- tableau id=p067-t558 pages=67-68 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement |  |  | 47 000 000 |  |
-| + |  |  | 231 982 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel |  |  | 30 000 000 |  |
-| + |  |  | 231 982 |  |
-| 32 – Subventions pour charges de service public |  |  | 17 000 000 |  |
-| 5 – Dépenses d’investissement |  |  | 46 500 000 |  |
-| + |  |  | 28 691 485 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État |  |  | 10 000 000 |  |
-| + |  |  | 10 105 885 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État |  |  | 36 500 000 |  |
-| + |  |  | 18 585 600 |  |
-| 6 – Dépenses d’intervention |  |  | 286 909 638 |  |
-| + |  |  | 37 062 133 |  |
-| 62 – Transferts aux entreprises |  |  | 274 909 638 |  |
-| + |  |  | 27 400 000 |  |
-| 63 – Transferts aux collectivités territoriales |  |  | 12 000 000 1 345 829 |  |
-| 64 – Transferts aux autres collectivités |  |  | 8 316 304 |  |
-| Totaux |  |  | 380 409 638 |  |
-| + |  |  | 65 985 600 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2023 |  |  | 47 000 000 |  |
+| + | PLF 2024 |  |  | 231 982 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2023 |  |  | 30 000 000 |  |
+| + | PLF 2024 |  |  | 231 982 |  |
+| 32 – Subventions pour charges de service public | PLF 2024 |  |  | 17 000 000 |  |
+| 5 – Dépenses d’investissement | LFI 2023 |  |  | 46 500 000 |  |
+| + | PLF 2024 |  |  | 28 691 485 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2023 |  |  | 10 000 000 |  |
+| + | PLF 2024 |  |  | 10 105 885 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2023 |  |  | 36 500 000 |  |
+| + | PLF 2024 |  |  | 18 585 600 |  |
+| 6 – Dépenses d’intervention | LFI 2023 |  |  | 286 909 638 |  |
+| + | PLF 2024 |  |  | 37 062 133 |  |
+| 62 – Transferts aux entreprises | LFI 2023 |  |  | 274 909 638 |  |
+| + | PLF 2024 |  |  | 27 400 000 |  |
+| 63 – Transferts aux collectivités territoriales | PLF 2024 |  |  | 12 000 000 1 345 829 |  |
+| 64 – Transferts aux autres collectivités | PLF 2024 |  |  | 8 316 304 |  |
+| Totaux | LFI 2023 |  |  | 380 409 638 |  |
+| + | PLF 2024 |  |  | 65 985 600 |  |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2620,32 +2620,32 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p084-t265 pages=84 -->
+<!-- tableau id=p084-t265 pages=84 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Jeunes | 0 | 0 |
-| + | 0 | 0 |
-| 07 – Cohésion territoriale | 0 | 0 |
-| + | 0 | 0 |
-| Totaux | 0 | 0 |
-| + | 0 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Jeunes | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| 07 – Cohésion territoriale | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| Totaux | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p084-t422 pages=84 -->
+<!-- tableau id=p084-t422 pages=84 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Jeunes | 155 169 628 | 0 |
-| + | 0 | 0 |
-| 07 – Cohésion territoriale | 305 520 000 | 0 |
-| + | 178 900 000 | 0 |
-| Totaux | 460 689 628 | 0 |
-| + | 178 900 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Jeunes | LFI 2023 | 155 169 628 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| 07 – Cohésion territoriale | LFI 2023 | 305 520 000 | 0 |
+| + | PLF 2024 | 178 900 000 | 0 |
+| Totaux | LFI 2023 | 460 689 628 | 0 |
+| + | PLF 2024 | 178 900 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 85 -->
@@ -2653,38 +2653,38 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p085-t227 pages=85 -->
+<!-- tableau id=p085-t227 pages=85 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 - Dépenses d’intervention |  |  | 460 689 628 |  |
-| + |  |  | 178 900 000 |  |
-| + |  |  | 105 182 353 |  |
-| + |  |  | 24 000 000 |  |
-| Totaux |  |  | 460 689 628 |  |
-| + |  |  | 178 900 000 |  |
-| + |  |  | 105 182 353 |  |
-| + |  |  | 24 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2023 |  |  | 460 689 628 |  |
+| + | PLF 2024 |  |  | 178 900 000 |  |
+| + | Prévision indicative 2025 |  |  | 105 182 353 |  |
+| + | Prévision indicative 2026 |  |  | 24 000 000 |  |
+| Totaux | LFI 2023 |  |  | 460 689 628 |  |
+| + | PLF 2024 |  |  | 178 900 000 |  |
+| + | Prévision indicative 2025 |  |  | 105 182 353 |  |
+| + | Prévision indicative 2026 |  |  | 24 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p085-t483 pages=85 -->
+<!-- tableau id=p085-t483 pages=85 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention |  |  | 460 689 628 |  |
-| + |  |  | 178 900 000 |  |
-| 62 – Transferts aux entreprises |  |  | 170 169 628 |  |
-| + |  |  | 5 000 000 |  |
-| 63 – Transferts aux collectivités territoriales |  |  | 70 000 000 |  |
-| + |  |  | 128 900 000 |  |
-| 64 – Transferts aux autres collectivités |  |  | 220 520 000 |  |
-| + |  |  | 45 000 000 |  |
-| Totaux |  |  | 460 689 628 |  |
-| + |  |  | 178 900 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2023 |  |  | 460 689 628 |  |
+| + | PLF 2024 |  |  | 178 900 000 |  |
+| 62 – Transferts aux entreprises | LFI 2023 |  |  | 170 169 628 |  |
+| + | PLF 2024 |  |  | 5 000 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 |  |  | 70 000 000 |  |
+| + | PLF 2024 |  |  | 128 900 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2023 |  |  | 220 520 000 |  |
+| + | PLF 2024 |  |  | 45 000 000 |  |
+| Totaux | LFI 2023 |  |  | 460 689 628 |  |
+| + | PLF 2024 |  |  | 178 900 000 |  |
 <!-- /tableau -->
 
 <!-- p. 86 -->

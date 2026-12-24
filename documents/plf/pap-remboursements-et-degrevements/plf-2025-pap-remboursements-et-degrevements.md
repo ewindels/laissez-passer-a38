@@ -124,85 +124,85 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p009-t239 pages=9-10 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 136 189 146 022 |  |  | 136 189 146 022 |  |  |
-| + | 142 741 970 844 | \+4,81 % |  | 142 741 970 844 | \+4,81 % |  |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | 103 358 158 375 |  |  | 103 358 158 375 |  |  |
-| + | 110 182 426 821 | \+6,60 % |  | 110 182 426 821 | \+6,60 % |  |
-| › 11-01 – Impôts sur les sociétés | 11 382 168 515 |  |  | 11 382 168 515 |  |  |
-| + | 15 521 112 282 | \+36,36 % |  | 15 521 112 282 | \+36,36 % |  |
-| › 11-02 – Taxe sur la valeur ajoutée | 79 326 599 860 |  |  | 79 326 599 860 |  |  |
-| + | 80 315 198 081 | \+1,25 % |  | 80 315 198 081 | \+1,25 % |  |
-| › 11-03 – Plafonnement des impositions directes | 390 000 |  |  | 390 000 |  |  |
-| + | 116 458 | -70,14 % |  | 116 458 | -70,14 % |  |
-| › 11-04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | 200 000 000 |  |  | 200 000 000 |  |  |
-| + | 523 000 000 | \+161,50 % |  | 523 000 000 | \+161,50 % |  |
-| › 11-05 – Impôt sur le revenu | 11 949 000 000 |  |  | 11 949 000 000 |  |  |
-| + | 13 323 000 000 | \+11,50 % |  | 13 323 000 000 | \+11,50 % |  |
-| › 11-06 – Restitutions de prélèvement de solidarité | 500 000 000 |  |  | 500 000 000 |  |  |
-| + | 500 000 000 |  |  | 500 000 000 |  |  |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques | 17 803 815 042 |  |  | 17 803 815 042 |  |  |
-| + | 18 821 030 379 | \+5,71 % |  | 18 821 030 379 | \+5,71 % |  |
-| › 12-02 – Impôt sur le revenu | 2 103 000 000 |  |  | 2 103 000 000 |  |  |
-| + | 2 252 000 000 | \+7,09 % |  | 2 252 000 000 | \+7,09 % |  |
-| › 12-03 – Impôt sur les sociétés | 6 337 938 267 |  |  | 6 337 938 267 |  |  |
-| + | 6 702 448 681 | \+5,75 % |  | 6 702 448 681 | \+5,75 % |  |
-| › 12-04 – Taxe intérieure de consommation sur les produits énergétiques | 1 989 754 450 |  |  | 1 989 754 450 |  |  |
-| + | 1 562 047 118 | -21,50 % |  | 1 562 047 118 | -21,50 % |  |
-| › 12-05 – Taxe intérieure de consommation sur le gaz naturel | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 35 302 015 | \+135,35 % |  | 35 302 015 | \+135,35 % |  |
-| › 12-08 – Acomptes de crédits et de réductions d'impôts sur le revenu | 5 370 000 000 |  |  | 5 370 000 000 |  |  |
-| + | 5 729 000 000 | \+6,69 % |  | 5 729 000 000 | \+6,69 % |  |
-| › 12-09 – Taxe intérieure sur la consommation finale d'électricité | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 150 000 000 | \+50,00 % |  | 150 000 000 | \+50,00 % |  |
-| › 12-10 – Crédit d'impôt contemporain - Services aux particuliers | 1 888 122 325 |  |  | 1 888 122 325 |  |  |
-| + | 2 390 232 565 | \+26,59 % |  | 2 390 232 565 | \+26,59 % |  |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | 15 027 172 605 |  |  | 15 027 172 605 |  |  |
-| + | 13 738 513 644 | -8,58 % |  | 13 738 513 644 | -8,58 % |  |
-| › 13-01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | 2 300 000 000 |  |  | 2 300 000 000 |  |  |
-| + | 2 600 000 000 | \+13,04 % |  | 2 600 000 000 | \+13,04 % |  |
-| › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | 1 524 423 588 |  |  | 1 524 423 588 |  |  |
-| + | 1 300 000 000 | -14,72 % |  | 1 300 000 000 | -14,72 % |  |
-| › 13-03 – Autres impôts directs et taxes assimilées - | 2 982 719 649 |  |  | 2 982 719 649 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | 2 017 600 000 | -32,36 % |  | 2 017 600 000 | -32,36 % |  |
-| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 4 126 229 999 |  |  | 4 126 229 999 |  |  |
-| + | 3 362 913 920 | -18,50 % |  | 3 362 913 920 | -18,50 % |  |
-| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements | 680 000 000 |  |  | 680 000 000 |  |  |
-| + | 700 000 000 | \+2,94 % |  | 700 000 000 | \+2,94 % |  |
-| › et restitution de sommes indûment perçues |  |  |  |  |  |  |
-| › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | 715 757 000 |  |  | 715 757 000 |  |  |
-| + | 900 000 000 | \+25,74 % |  | 900 000 000 | \+25,74 % |  |
-| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - | 1 968 042 369 |  |  | 1 968 042 369 |  |  |
-| + | 2 270 599 724 | \+15,37 % |  | 2 270 599 724 | \+15,37 % |  |
-| › Admissions en non valeur - Créances liées aux impôts |  |  |  |  |  |  |
-| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations | 630 000 000 |  |  | 630 000 000 |  |  |
-| + | 487 400 000 | -22,63 % |  | 487 400 000 | -22,63 % |  |
-| › en paiement, intérêts moratoires, remises de débets |  |  |  |  |  |  |
-| › 13-09 – Prélèvement à la source (PAS) : | 100 000 000 |  |  | 100 000 000 |  |  |
-| + dégrèvements et restitutions | 100 000 000 |  |  | 100 000 000 |  |  |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
-| + | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
-| 01 – Contribution économique territoriale et autres impôts économiques | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
-| + | 1 421 999 991 | -11,79 % |  | 1 421 999 991 | -11,79 % |  |
-| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
-| + | 1 421 999 991 | -11,79 % |  | 1 421 999 991 | -11,79 % |  |
-| › économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |
-| 02 – Taxes foncières | 1 925 000 000 |  |  | 1 925 000 000 |  |  |
-| + | 2 069 000 000 | \+7,48 % |  | 2 069 000 000 | \+7,48 % |  |
-| › 02-01 – Taxes foncières | 1 925 000 000 |  |  | 1 925 000 000 |  |  |
-| + | 2 069 000 000 | \+7,48 % |  | 2 069 000 000 | \+7,48 % |  |
-| 03 – Taxe d'habitation | 311 000 000 |  |  | 311 000 000 |  |  |
-| + | 441 000 000 | \+41,80 % |  | 441 000 000 | \+41,80 % |  |
-| › 03-01 – Taxe d'habitation | 311 000 000 |  |  | 311 000 000 |  |  |
-| + | 441 000 000 | \+41,80 % |  | 441 000 000 | \+41,80 % |  |
-| 04 – Admission en non valeur d'impôts locaux | 443 000 000 |  |  | 443 000 000 |  |  |
-| + | 466 825 000 | \+5,38 % |  | 466 825 000 | \+5,38 % |  |
-| › 04-01 – Admission en non valeur d'impôts locaux | 443 000 000 |  |  | 443 000 000 |  |  |
-| + | 466 825 000 | \+5,38 % |  | 466 825 000 | \+5,38 % |  |
-| Totaux | 140 480 146 022 |  |  | 140 480 146 022 |  |  |
-| + | 147 140 795 835 | \+4,74 % |  | 147 140 795 835 | \+4,74 % |  |
+<!-- tableau id=p009-t239 pages=9-10 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | LFI 2024 | 136 189 146 022 |  |  | 136 189 146 022 |  |  |
+| + | PLF 2025 | 142 741 970 844 | \+4,81 % |  | 142 741 970 844 | \+4,81 % |  |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2024 | 103 358 158 375 |  |  | 103 358 158 375 |  |  |
+| + | PLF 2025 | 110 182 426 821 | \+6,60 % |  | 110 182 426 821 | \+6,60 % |  |
+| › 11-01 – Impôts sur les sociétés | LFI 2024 | 11 382 168 515 |  |  | 11 382 168 515 |  |  |
+| + | PLF 2025 | 15 521 112 282 | \+36,36 % |  | 15 521 112 282 | \+36,36 % |  |
+| › 11-02 – Taxe sur la valeur ajoutée | LFI 2024 | 79 326 599 860 |  |  | 79 326 599 860 |  |  |
+| + | PLF 2025 | 80 315 198 081 | \+1,25 % |  | 80 315 198 081 | \+1,25 % |  |
+| › 11-03 – Plafonnement des impositions directes | LFI 2024 | 390 000 |  |  | 390 000 |  |  |
+| + | PLF 2025 | 116 458 | -70,14 % |  | 116 458 | -70,14 % |  |
+| › 11-04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2024 | 200 000 000 |  |  | 200 000 000 |  |  |
+| + | PLF 2025 | 523 000 000 | \+161,50 % |  | 523 000 000 | \+161,50 % |  |
+| › 11-05 – Impôt sur le revenu | LFI 2024 | 11 949 000 000 |  |  | 11 949 000 000 |  |  |
+| + | PLF 2025 | 13 323 000 000 | \+11,50 % |  | 13 323 000 000 | \+11,50 % |  |
+| › 11-06 – Restitutions de prélèvement de solidarité | LFI 2024 | 500 000 000 |  |  | 500 000 000 |  |  |
+| + | PLF 2025 | 500 000 000 |  |  | 500 000 000 |  |  |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2024 | 17 803 815 042 |  |  | 17 803 815 042 |  |  |
+| + | PLF 2025 | 18 821 030 379 | \+5,71 % |  | 18 821 030 379 | \+5,71 % |  |
+| › 12-02 – Impôt sur le revenu | LFI 2024 | 2 103 000 000 |  |  | 2 103 000 000 |  |  |
+| + | PLF 2025 | 2 252 000 000 | \+7,09 % |  | 2 252 000 000 | \+7,09 % |  |
+| › 12-03 – Impôt sur les sociétés | LFI 2024 | 6 337 938 267 |  |  | 6 337 938 267 |  |  |
+| + | PLF 2025 | 6 702 448 681 | \+5,75 % |  | 6 702 448 681 | \+5,75 % |  |
+| › 12-04 – Taxe intérieure de consommation sur les produits énergétiques | LFI 2024 | 1 989 754 450 |  |  | 1 989 754 450 |  |  |
+| + | PLF 2025 | 1 562 047 118 | -21,50 % |  | 1 562 047 118 | -21,50 % |  |
+| › 12-05 – Taxe intérieure de consommation sur le gaz naturel | LFI 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2025 | 35 302 015 | \+135,35 % |  | 35 302 015 | \+135,35 % |  |
+| › 12-08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2024 | 5 370 000 000 |  |  | 5 370 000 000 |  |  |
+| + | PLF 2025 | 5 729 000 000 | \+6,69 % |  | 5 729 000 000 | \+6,69 % |  |
+| › 12-09 – Taxe intérieure sur la consommation finale d'électricité | LFI 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2025 | 150 000 000 | \+50,00 % |  | 150 000 000 | \+50,00 % |  |
+| › 12-10 – Crédit d'impôt contemporain - Services aux particuliers | LFI 2024 | 1 888 122 325 |  |  | 1 888 122 325 |  |  |
+| + | PLF 2025 | 2 390 232 565 | \+26,59 % |  | 2 390 232 565 | \+26,59 % |  |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 15 027 172 605 |  |  | 15 027 172 605 |  |  |
+| + | PLF 2025 | 13 738 513 644 | -8,58 % |  | 13 738 513 644 | -8,58 % |  |
+| › 13-01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 2 300 000 000 |  |  | 2 300 000 000 |  |  |
+| + | PLF 2025 | 2 600 000 000 | \+13,04 % |  | 2 600 000 000 | \+13,04 % |  |
+| › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 1 524 423 588 |  |  | 1 524 423 588 |  |  |
+| + | PLF 2025 | 1 300 000 000 | -14,72 % |  | 1 300 000 000 | -14,72 % |  |
+| › 13-03 – Autres impôts directs et taxes assimilées - | LFI 2024 | 2 982 719 649 |  |  | 2 982 719 649 |  |  |
+| + Dégrèvements et restitution de sommes indûment perçues | PLF 2025 | 2 017 600 000 | -32,36 % |  | 2 017 600 000 | -32,36 % |  |
+| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 4 126 229 999 |  |  | 4 126 229 999 |  |  |
+| + | PLF 2025 | 3 362 913 920 | -18,50 % |  | 3 362 913 920 | -18,50 % |  |
+| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements | LFI 2024 | 680 000 000 |  |  | 680 000 000 |  |  |
+| + | PLF 2025 | 700 000 000 | \+2,94 % |  | 700 000 000 | \+2,94 % |  |
+| + et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
+| › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 715 757 000 |  |  | 715 757 000 |  |  |
+| + | PLF 2025 | 900 000 000 | \+25,74 % |  | 900 000 000 | \+25,74 % |  |
+| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - | LFI 2024 | 1 968 042 369 |  |  | 1 968 042 369 |  |  |
+| + | PLF 2025 | 2 270 599 724 | \+15,37 % |  | 2 270 599 724 | \+15,37 % |  |
+| + Admissions en non valeur - Créances liées aux impôts |  |  |  |  |  |  |  |
+| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations | LFI 2024 | 630 000 000 |  |  | 630 000 000 |  |  |
+| + | PLF 2025 | 487 400 000 | -22,63 % |  | 487 400 000 | -22,63 % |  |
+| + en paiement, intérêts moratoires, remises de débets |  |  |  |  |  |  |  |
+| › 13-09 – Prélèvement à la source (PAS) : | LFI 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + dégrèvements et restitutions | PLF 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2024 | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
+| + | PLF 2025 | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
+| 01 – Contribution économique territoriale et autres impôts économiques | LFI 2024 | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
+| + | PLF 2025 | 1 421 999 991 | -11,79 % |  | 1 421 999 991 | -11,79 % |  |
+| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | LFI 2024 | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
+| + | PLF 2025 | 1 421 999 991 | -11,79 % |  | 1 421 999 991 | -11,79 % |  |
+| + économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
+| 02 – Taxes foncières | LFI 2024 | 1 925 000 000 |  |  | 1 925 000 000 |  |  |
+| + | PLF 2025 | 2 069 000 000 | \+7,48 % |  | 2 069 000 000 | \+7,48 % |  |
+| › 02-01 – Taxes foncières | LFI 2024 | 1 925 000 000 |  |  | 1 925 000 000 |  |  |
+| + | PLF 2025 | 2 069 000 000 | \+7,48 % |  | 2 069 000 000 | \+7,48 % |  |
+| 03 – Taxe d'habitation | LFI 2024 | 311 000 000 |  |  | 311 000 000 |  |  |
+| + | PLF 2025 | 441 000 000 | \+41,80 % |  | 441 000 000 | \+41,80 % |  |
+| › 03-01 – Taxe d'habitation | LFI 2024 | 311 000 000 |  |  | 311 000 000 |  |  |
+| + | PLF 2025 | 441 000 000 | \+41,80 % |  | 441 000 000 | \+41,80 % |  |
+| 04 – Admission en non valeur d'impôts locaux | LFI 2024 | 443 000 000 |  |  | 443 000 000 |  |  |
+| + | PLF 2025 | 466 825 000 | \+5,38 % |  | 466 825 000 | \+5,38 % |  |
+| › 04-01 – Admission en non valeur d'impôts locaux | LFI 2024 | 443 000 000 |  |  | 443 000 000 |  |  |
+| + | PLF 2025 | 466 825 000 | \+5,38 % |  | 466 825 000 | \+5,38 % |  |
+| Totaux | LFI 2024 | 140 480 146 022 |  |  | 140 480 146 022 |  |  |
+| + | PLF 2025 | 147 140 795 835 | \+4,74 % |  | 147 140 795 835 | \+4,74 % |  |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -213,37 +213,33 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p011-t169 pages=11 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 136 189 146 022 |  |  | 136 189 146 022 |  |  |
-| + | 142 741 970 844 | \+4,81 % |  | 142 741 970 844 | \+4,81 % |  |
-| + | 142 741 970 844 |  |  | 142 741 970 844 |  |  |
-| + | 142 741 970 844 |  |  | 142 741 970 844 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 3 313 799 369 |  |  | 3 313 799 369 |  |  |
-| + | 3 657 999 724 | \+10,39 % |  | 3 657 999 724 | \+10,39 % |  |
-| + | 3 657 999 724 |  |  | 3 657 999 724 |  |  |
-| + | 3 657 999 724 |  |  | 3 657 999 724 |  |  |
-| › Titre 6 – Dépenses d’intervention | 132 875 346 653 |  |  | 132 875 346 653 |  |  |
-| + | 139 083 971 120 | \+4,67 % |  | 139 083 971 120 | \+4,67 % |  |
-| + | 139 083 971 120 |  |  | 139 083 971 120 |  |  |
-| + | 139 083 971 120 |  |  | 139 083 971 120 |  |  |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
-| + | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
-| + | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
-| + | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
-| › Titre 6 – Dépenses d’intervention | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
-| + | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
-| + | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
-| + | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
-| Totaux | 140 480 146 022 |  |  | 140 480 146 022 |  |  |
-| + | 147 140 795 835 | \+4,74 % |  | 147 140 795 835 | \+4,74 % |  |
-| + | 147 140 795 835 |  |  | 147 140 795 835 |  |  |
-| + | 147 140 795 835 |  |  | 147 140 795 835 |  |  |
+<!-- tableau id=p011-t169 pages=11 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | LFI 2024 | 136 189 146 022 |  |  | 136 189 146 022 |  |  |
+| + | PLF 2025 | 142 741 970 844 | \+4,81 % |  | 142 741 970 844 | \+4,81 % |  |
+| + | Prévision indicative 2026 | 142 741 970 844 |  |  | 142 741 970 844 |  |  |
+| + | Prévision indicative 2027 | 142 741 970 844 |  |  | 142 741 970 844 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 3 313 799 369 |  |  | 3 313 799 369 |  |  |
+| + | PLF 2025 | 3 657 999 724 | \+10,39 % |  | 3 657 999 724 | \+10,39 % |  |
+| + | Prévision indicative 2026 | 3 657 999 724 |  |  | 3 657 999 724 |  |  |
+| + | Prévision indicative 2027 | 3 657 999 724 |  |  | 3 657 999 724 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 132 875 346 653 |  |  | 132 875 346 653 |  |  |
+| + | PLF 2025 | 139 083 971 120 | \+4,67 % |  | 139 083 971 120 | \+4,67 % |  |
+| + | Prévision indicative 2026 | 139 083 971 120 |  |  | 139 083 971 120 |  |  |
+| + | Prévision indicative 2027 | 139 083 971 120 |  |  | 139 083 971 120 |  |  |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2024 | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
+| + | PLF 2025 | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
+| + | Prévision indicative 2026 | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
+| + | Prévision indicative 2027 | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
+| + | PLF 2025 | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
+| + | Prévision indicative 2026 | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
+| + | Prévision indicative 2027 | 4 398 824 991 |  |  | 4 398 824 991 |  |  |
+| Totaux | LFI 2024 | 140 480 146 022 |  |  | 140 480 146 022 |  |  |
+| + | PLF 2025 | 147 140 795 835 | \+4,74 % |  | 147 140 795 835 | \+4,74 % |  |
+| + | Prévision indicative 2026 | 147 140 795 835 |  |  | 147 140 795 835 |  |  |
+| + | Prévision indicative 2027 | 147 140 795 835 |  |  | 147 140 795 835 |  |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -428,64 +424,64 @@ Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t224 pages=20-21 -->
+<!-- tableau id=p020-t224 pages=20-21 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | 0 | 103 358 158 375 | 103 358 158 375 | 0 |
-| + | 0 | 110 182 426 821 | 110 182 426 821 | 0 |
-| › 11.01 – Impôts sur les sociétés | 0 | 11 382 168 515 | 11 382 168 515 | 0 |
-| + | 0 | 15 521 112 282 | 15 521 112 282 | 0 |
-| › 11.02 – Taxe sur la valeur ajoutée | 0 | 79 326 599 860 | 79 326 599 860 | 0 |
-| + | 0 | 80 315 198 081 | 80 315 198 081 | 0 |
-| › 11.03 – Plafonnement des impositions directes | 0 | 390 000 | 390 000 | 0 |
-| + | 0 | 116 458 | 116 458 | 0 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | 0 | 200 000 000 | 200 000 000 | 0 |
-| + | 0 | 523 000 000 | 523 000 000 | 0 |
-| › 11.05 – Impôt sur le revenu | 0 | 11 949 000 000 | 11 949 000 000 | 0 |
-| + | 0 | 13 323 000 000 | 13 323 000 000 | 0 |
-| › 11.06 – Restitutions de prélèvement de solidarité | 0 | 500 000 000 | 500 000 000 | 0 |
-| + | 0 | 500 000 000 | 500 000 000 | 0 |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques | 0 | 17 803 815 042 | 17 803 815 042 | 0 |
-| + | 0 | 18 821 030 379 | 18 821 030 379 | 0 |
-| › 12.02 – Impôt sur le revenu | 0 | 2 103 000 000 | 2 103 000 000 | 0 |
-| + | 0 | 2 252 000 000 | 2 252 000 000 | 0 |
-| › 12.03 – Impôt sur les sociétés | 0 | 6 337 938 267 | 6 337 938 267 | 0 |
-| + | 0 | 6 702 448 681 | 6 702 448 681 | 0 |
-| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | 0 | 1 989 754 450 | 1 989 754 450 | 0 |
-| + | 0 | 1 562 047 118 | 1 562 047 118 | 0 |
-| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | 0 | 15 000 000 | 15 000 000 | 0 |
-| + | 0 | 35 302 015 | 35 302 015 | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | 0 | 5 370 000 000 | 5 370 000 000 | 0 |
-| + | 0 | 5 729 000 000 | 5 729 000 000 | 0 |
-| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | 0 | 100 000 000 | 100 000 000 | 0 |
-| + | 0 | 150 000 000 | 150 000 000 | 0 |
-| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | 0 | 1 888 122 325 | 1 888 122 325 | 0 |
-| + | 0 | 2 390 232 565 | 2 390 232 565 | 0 |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | 3 313 799 369 | 11 713 373 236 | 15 027 172 605 | 0 |
-| + | 3 657 999 724 | 10 080 513 920 | 13 738 513 644 | 0 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 300 000 000 | 2 300 000 000 | 0 |
-| + | 0 | 2 600 000 000 | 2 600 000 000 | 0 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | 0 | 1 524 423 588 | 1 524 423 588 | 0 |
-| + | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
-| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 982 719 649 | 2 982 719 649 | 0 |
-| + | 0 | 2 017 600 000 | 2 017 600 000 | 0 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
-| + | 0 | 3 362 913 920 | 3 362 913 920 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | 0 | 680 000 000 | 680 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | 0 | 700 000 000 | 700 000 000 | 0 |
-| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | 715 757 000 | 0 | 715 757 000 | 0 |
-| + | 900 000 000 | 0 | 900 000 000 | 0 |
-| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
-| + | 2 270 599 724 | 0 | 2 270 599 724 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | 630 000 000 | 0 | 630 000 000 | 0 |
-| + | 487 400 000 | 0 | 487 400 000 | 0 |
-| › débets |  |  |  |  |
-| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | 0 | 100 000 000 | 100 000 000 | 0 |
-| + | 0 | 100 000 000 | 100 000 000 | 0 |
-| Totaux | 3 313 799 369 | 132 875 346 653 | 136 189 146 022 | 0 |
-| + | 3 657 999 724 | 139 083 971 120 | 142 741 970 844 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2024 | 0 | 103 358 158 375 | 103 358 158 375 | 0 |
+| + | PLF 2025 | 0 | 110 182 426 821 | 110 182 426 821 | 0 |
+| › 11.01 – Impôts sur les sociétés | LFI 2024 | 0 | 11 382 168 515 | 11 382 168 515 | 0 |
+| + | PLF 2025 | 0 | 15 521 112 282 | 15 521 112 282 | 0 |
+| › 11.02 – Taxe sur la valeur ajoutée | LFI 2024 | 0 | 79 326 599 860 | 79 326 599 860 | 0 |
+| + | PLF 2025 | 0 | 80 315 198 081 | 80 315 198 081 | 0 |
+| › 11.03 – Plafonnement des impositions directes | LFI 2024 | 0 | 390 000 | 390 000 | 0 |
+| + | PLF 2025 | 0 | 116 458 | 116 458 | 0 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2024 | 0 | 200 000 000 | 200 000 000 | 0 |
+| + | PLF 2025 | 0 | 523 000 000 | 523 000 000 | 0 |
+| › 11.05 – Impôt sur le revenu | LFI 2024 | 0 | 11 949 000 000 | 11 949 000 000 | 0 |
+| + | PLF 2025 | 0 | 13 323 000 000 | 13 323 000 000 | 0 |
+| › 11.06 – Restitutions de prélèvement de solidarité | LFI 2024 | 0 | 500 000 000 | 500 000 000 | 0 |
+| + | PLF 2025 | 0 | 500 000 000 | 500 000 000 | 0 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2024 | 0 | 17 803 815 042 | 17 803 815 042 | 0 |
+| + | PLF 2025 | 0 | 18 821 030 379 | 18 821 030 379 | 0 |
+| › 12.02 – Impôt sur le revenu | LFI 2024 | 0 | 2 103 000 000 | 2 103 000 000 | 0 |
+| + | PLF 2025 | 0 | 2 252 000 000 | 2 252 000 000 | 0 |
+| › 12.03 – Impôt sur les sociétés | LFI 2024 | 0 | 6 337 938 267 | 6 337 938 267 | 0 |
+| + | PLF 2025 | 0 | 6 702 448 681 | 6 702 448 681 | 0 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | LFI 2024 | 0 | 1 989 754 450 | 1 989 754 450 | 0 |
+| + | PLF 2025 | 0 | 1 562 047 118 | 1 562 047 118 | 0 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | LFI 2024 | 0 | 15 000 000 | 15 000 000 | 0 |
+| + | PLF 2025 | 0 | 35 302 015 | 35 302 015 | 0 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2024 | 0 | 5 370 000 000 | 5 370 000 000 | 0 |
+| + | PLF 2025 | 0 | 5 729 000 000 | 5 729 000 000 | 0 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | LFI 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2025 | 0 | 150 000 000 | 150 000 000 | 0 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | LFI 2024 | 0 | 1 888 122 325 | 1 888 122 325 | 0 |
+| + | PLF 2025 | 0 | 2 390 232 565 | 2 390 232 565 | 0 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 3 313 799 369 | 11 713 373 236 | 15 027 172 605 | 0 |
+| + | PLF 2025 | 3 657 999 724 | 10 080 513 920 | 13 738 513 644 | 0 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 2 300 000 000 | 2 300 000 000 | 0 |
+| + | PLF 2025 | 0 | 2 600 000 000 | 2 600 000 000 | 0 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 1 524 423 588 | 1 524 423 588 | 0 |
+| + | PLF 2025 | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 2 982 719 649 | 2 982 719 649 | 0 |
+| + | PLF 2025 | 0 | 2 017 600 000 | 2 017 600 000 | 0 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
+| + | PLF 2025 | 0 | 3 362 913 920 | 3 362 913 920 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
+| + Dégrèvements et restitution de sommes indûment perçues | PLF 2025 | 0 | 700 000 000 | 700 000 000 | 0 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 715 757 000 | 0 | 715 757 000 | 0 |
+| + | PLF 2025 | 900 000 000 | 0 | 900 000 000 | 0 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2024 | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
+| + | PLF 2025 | 2 270 599 724 | 0 | 2 270 599 724 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
+| + | PLF 2025 | 487 400 000 | 0 | 487 400 000 | 0 |
+| + débets |  |  |  |  |  |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2025 | 0 | 100 000 000 | 100 000 000 | 0 |
+| Totaux | LFI 2024 | 3 313 799 369 | 132 875 346 653 | 136 189 146 022 | 0 |
+| + | PLF 2025 | 3 657 999 724 | 139 083 971 120 | 142 741 970 844 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -493,64 +489,64 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p021-t245 pages=21-22 -->
+<!-- tableau id=p021-t245 pages=21-22 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | 0 | 103 358 158 375 | 103 358 158 375 | 0 |
-| + | 0 | 110 182 426 821 | 110 182 426 821 | 0 |
-| › 11.01 – Impôts sur les sociétés | 0 | 11 382 168 515 | 11 382 168 515 | 0 |
-| + | 0 | 15 521 112 282 | 15 521 112 282 | 0 |
-| › 11.02 – Taxe sur la valeur ajoutée | 0 | 79 326 599 860 | 79 326 599 860 | 0 |
-| + | 0 | 80 315 198 081 | 80 315 198 081 | 0 |
-| › 11.03 – Plafonnement des impositions directes | 0 | 390 000 | 390 000 | 0 |
-| + | 0 | 116 458 | 116 458 | 0 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | 0 | 200 000 000 | 200 000 000 | 0 |
-| + | 0 | 523 000 000 | 523 000 000 | 0 |
-| › 11.05 – Impôt sur le revenu | 0 | 11 949 000 000 | 11 949 000 000 | 0 |
-| + | 0 | 13 323 000 000 | 13 323 000 000 | 0 |
-| › 11.06 – Restitutions de prélèvement de solidarité | 0 | 500 000 000 | 500 000 000 | 0 |
-| + | 0 | 500 000 000 | 500 000 000 | 0 |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques | 0 | 17 803 815 042 | 17 803 815 042 | 0 |
-| + | 0 | 18 821 030 379 | 18 821 030 379 | 0 |
-| › 12.02 – Impôt sur le revenu | 0 | 2 103 000 000 | 2 103 000 000 | 0 |
-| + | 0 | 2 252 000 000 | 2 252 000 000 | 0 |
-| › 12.03 – Impôt sur les sociétés | 0 | 6 337 938 267 | 6 337 938 267 | 0 |
-| + | 0 | 6 702 448 681 | 6 702 448 681 | 0 |
-| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | 0 | 1 989 754 450 | 1 989 754 450 | 0 |
-| + | 0 | 1 562 047 118 | 1 562 047 118 | 0 |
-| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | 0 | 15 000 000 | 15 000 000 | 0 |
-| + | 0 | 35 302 015 | 35 302 015 | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | 0 | 5 370 000 000 | 5 370 000 000 | 0 |
-| + | 0 | 5 729 000 000 | 5 729 000 000 | 0 |
-| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | 0 | 100 000 000 | 100 000 000 | 0 |
-| + | 0 | 150 000 000 | 150 000 000 | 0 |
-| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | 0 | 1 888 122 325 | 1 888 122 325 | 0 |
-| + | 0 | 2 390 232 565 | 2 390 232 565 | 0 |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | 3 313 799 369 | 11 713 373 236 | 15 027 172 605 | 0 |
-| + | 3 657 999 724 | 10 080 513 920 | 13 738 513 644 | 0 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 300 000 000 | 2 300 000 000 | 0 |
-| + | 0 | 2 600 000 000 | 2 600 000 000 | 0 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | 0 | 1 524 423 588 | 1 524 423 588 | 0 |
-| + | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
-| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 982 719 649 | 2 982 719 649 | 0 |
-| + | 0 | 2 017 600 000 | 2 017 600 000 | 0 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
-| + | 0 | 3 362 913 920 | 3 362 913 920 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | 0 | 680 000 000 | 680 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | 0 | 700 000 000 | 700 000 000 | 0 |
-| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | 715 757 000 | 0 | 715 757 000 | 0 |
-| + | 900 000 000 | 0 | 900 000 000 | 0 |
-| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
-| + | 2 270 599 724 | 0 | 2 270 599 724 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | 630 000 000 | 0 | 630 000 000 | 0 |
-| + | 487 400 000 | 0 | 487 400 000 | 0 |
-| › débets |  |  |  |  |
-| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | 0 | 100 000 000 | 100 000 000 | 0 |
-| + | 0 | 100 000 000 | 100 000 000 | 0 |
-| Totaux | 3 313 799 369 | 132 875 346 653 | 136 189 146 022 | 0 |
-| + | 3 657 999 724 | 139 083 971 120 | 142 741 970 844 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2024 | 0 | 103 358 158 375 | 103 358 158 375 | 0 |
+| + | PLF 2025 | 0 | 110 182 426 821 | 110 182 426 821 | 0 |
+| › 11.01 – Impôts sur les sociétés | LFI 2024 | 0 | 11 382 168 515 | 11 382 168 515 | 0 |
+| + | PLF 2025 | 0 | 15 521 112 282 | 15 521 112 282 | 0 |
+| › 11.02 – Taxe sur la valeur ajoutée | LFI 2024 | 0 | 79 326 599 860 | 79 326 599 860 | 0 |
+| + | PLF 2025 | 0 | 80 315 198 081 | 80 315 198 081 | 0 |
+| › 11.03 – Plafonnement des impositions directes | LFI 2024 | 0 | 390 000 | 390 000 | 0 |
+| + | PLF 2025 | 0 | 116 458 | 116 458 | 0 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2024 | 0 | 200 000 000 | 200 000 000 | 0 |
+| + | PLF 2025 | 0 | 523 000 000 | 523 000 000 | 0 |
+| › 11.05 – Impôt sur le revenu | LFI 2024 | 0 | 11 949 000 000 | 11 949 000 000 | 0 |
+| + | PLF 2025 | 0 | 13 323 000 000 | 13 323 000 000 | 0 |
+| › 11.06 – Restitutions de prélèvement de solidarité | LFI 2024 | 0 | 500 000 000 | 500 000 000 | 0 |
+| + | PLF 2025 | 0 | 500 000 000 | 500 000 000 | 0 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2024 | 0 | 17 803 815 042 | 17 803 815 042 | 0 |
+| + | PLF 2025 | 0 | 18 821 030 379 | 18 821 030 379 | 0 |
+| › 12.02 – Impôt sur le revenu | LFI 2024 | 0 | 2 103 000 000 | 2 103 000 000 | 0 |
+| + | PLF 2025 | 0 | 2 252 000 000 | 2 252 000 000 | 0 |
+| › 12.03 – Impôt sur les sociétés | LFI 2024 | 0 | 6 337 938 267 | 6 337 938 267 | 0 |
+| + | PLF 2025 | 0 | 6 702 448 681 | 6 702 448 681 | 0 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | LFI 2024 | 0 | 1 989 754 450 | 1 989 754 450 | 0 |
+| + | PLF 2025 | 0 | 1 562 047 118 | 1 562 047 118 | 0 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | LFI 2024 | 0 | 15 000 000 | 15 000 000 | 0 |
+| + | PLF 2025 | 0 | 35 302 015 | 35 302 015 | 0 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2024 | 0 | 5 370 000 000 | 5 370 000 000 | 0 |
+| + | PLF 2025 | 0 | 5 729 000 000 | 5 729 000 000 | 0 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | LFI 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2025 | 0 | 150 000 000 | 150 000 000 | 0 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | LFI 2024 | 0 | 1 888 122 325 | 1 888 122 325 | 0 |
+| + | PLF 2025 | 0 | 2 390 232 565 | 2 390 232 565 | 0 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 3 313 799 369 | 11 713 373 236 | 15 027 172 605 | 0 |
+| + | PLF 2025 | 3 657 999 724 | 10 080 513 920 | 13 738 513 644 | 0 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 2 300 000 000 | 2 300 000 000 | 0 |
+| + | PLF 2025 | 0 | 2 600 000 000 | 2 600 000 000 | 0 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 1 524 423 588 | 1 524 423 588 | 0 |
+| + | PLF 2025 | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 2 982 719 649 | 2 982 719 649 | 0 |
+| + | PLF 2025 | 0 | 2 017 600 000 | 2 017 600 000 | 0 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
+| + | PLF 2025 | 0 | 3 362 913 920 | 3 362 913 920 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
+| + Dégrèvements et restitution de sommes indûment perçues | PLF 2025 | 0 | 700 000 000 | 700 000 000 | 0 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 715 757 000 | 0 | 715 757 000 | 0 |
+| + | PLF 2025 | 900 000 000 | 0 | 900 000 000 | 0 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2024 | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
+| + | PLF 2025 | 2 270 599 724 | 0 | 2 270 599 724 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
+| + | PLF 2025 | 487 400 000 | 0 | 487 400 000 | 0 |
+| + débets |  |  |  |  |  |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2025 | 0 | 100 000 000 | 100 000 000 | 0 |
+| Totaux | LFI 2024 | 3 313 799 369 | 132 875 346 653 | 136 189 146 022 | 0 |
+| + | PLF 2025 | 3 657 999 724 | 139 083 971 120 | 142 741 970 844 | 0 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -558,50 +554,46 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p022-t344 pages=22 -->
+<!-- tableau id=p022-t344 pages=22 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 3 313 799 369 |  | 3 313 799 369 |  |
-| + | 3 657 999 724 |  | 3 657 999 724 |  |
-| + | 3 657 999 724 |  | 3 657 999 724 |  |
-| + | 3 657 999 724 |  | 3 657 999 724 |  |
-| 6 - Dépenses d’intervention | 132 875 346 653 |  | 132 875 346 653 |  |
-| + | 139 083 971 120 |  | 139 083 971 120 |  |
-| + | 139 083 971 120 |  | 139 083 971 120 |  |
-| + | 139 083 971 120 |  | 139 083 971 120 |  |
-| Totaux | 136 189 146 022 |  | 136 189 146 022 |  |
-| + | 142 741 970 844 |  | 142 741 970 844 |  |
-| + | 142 741 970 844 |  | 142 741 970 844 |  |
-| + | 142 741 970 844 |  | 142 741 970 844 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 3 313 799 369 |  | 3 313 799 369 |  |
+| + | PLF 2025 | 3 657 999 724 |  | 3 657 999 724 |  |
+| + | Prévision indicative 2026 | 3 657 999 724 |  | 3 657 999 724 |  |
+| + | Prévision indicative 2027 | 3 657 999 724 |  | 3 657 999 724 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 132 875 346 653 |  | 132 875 346 653 |  |
+| + | PLF 2025 | 139 083 971 120 |  | 139 083 971 120 |  |
+| + | Prévision indicative 2026 | 139 083 971 120 |  | 139 083 971 120 |  |
+| + | Prévision indicative 2027 | 139 083 971 120 |  | 139 083 971 120 |  |
+| Totaux | LFI 2024 | 136 189 146 022 |  | 136 189 146 022 |  |
+| + | PLF 2025 | 142 741 970 844 |  | 142 741 970 844 |  |
+| + | Prévision indicative 2026 | 142 741 970 844 |  | 142 741 970 844 |  |
+| + | Prévision indicative 2027 | 142 741 970 844 |  | 142 741 970 844 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p022-t658 pages=22-23 -->
+<!-- tableau id=p022-t658 pages=22-23 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 3 313 799 369 |  | 3 313 799 369 |  |
-| + | 3 657 999 724 |  | 3 657 999 724 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 3 313 799 369 |  | 3 313 799 369 |  |
-| + | 3 657 999 724 |  | 3 657 999 724 |  |
-| 6 – Dépenses d’intervention | 132 875 346 653 |  | 132 875 346 653 |  |
-| + | 139 083 971 120 |  | 139 083 971 120 |  |
-| 61 – Transferts aux ménages | 23 002 390 000 |  | 23 002 390 000 |  |
-| + | 25 204 116 458 |  | 25 204 116 458 |  |
-| 62 – Transferts aux entreprises | 107 984 834 328 |  | 107 984 834 328 |  |
-| + | 111 489 622 097 |  | 111 489 622 097 |  |
-| 64 – Transferts aux autres collectivités | 1 888 122 325 |  | 1 888 122 325 |  |
-| + | 2 390 232 565 |  | 2 390 232 565 |  |
-| Totaux | 136 189 146 022 |  | 136 189 146 022 |  |
-| + | 142 741 970 844 |  | 142 741 970 844 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 3 313 799 369 |  | 3 313 799 369 |  |
+| + | PLF 2025 | 3 657 999 724 |  | 3 657 999 724 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 3 313 799 369 |  | 3 313 799 369 |  |
+| + | PLF 2025 | 3 657 999 724 |  | 3 657 999 724 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 132 875 346 653 |  | 132 875 346 653 |  |
+| + | PLF 2025 | 139 083 971 120 |  | 139 083 971 120 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 23 002 390 000 |  | 23 002 390 000 |  |
+| + | PLF 2025 | 25 204 116 458 |  | 25 204 116 458 |  |
+| 62 – Transferts aux entreprises | LFI 2024 | 107 984 834 328 |  | 107 984 834 328 |  |
+| + | PLF 2025 | 111 489 622 097 |  | 111 489 622 097 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 1 888 122 325 |  | 1 888 122 325 |  |
+| + | PLF 2025 | 2 390 232 565 |  | 2 390 232 565 |  |
+| Totaux | LFI 2024 | 136 189 146 022 |  | 136 189 146 022 |  |
+| + | PLF 2025 | 142 741 970 844 |  | 142 741 970 844 |  |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -1091,56 +1083,56 @@ Traditionnellement, deux tiers des flux de réclamation d’une année ont toute
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p041-t266 pages=41 -->
+<!-- tableau id=p041-t266 pages=41 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution économique territoriale et autres impôts économiques | 1 612 000 000 | 0 |
-| + | 1 421 999 991 | 0 |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 1 612 000 000 | 0 |
-| + | 1 421 999 991 | 0 |
-| 02 – Taxes foncières | 1 925 000 000 | 0 |
-| + | 2 069 000 000 | 0 |
-| › 02.01 – Taxes foncières | 1 925 000 000 | 0 |
-| + | 2 069 000 000 | 0 |
-| 03 – Taxe d'habitation | 311 000 000 | 0 |
-| + | 441 000 000 | 0 |
-| › 03.01 – Taxe d'habitation | 311 000 000 | 0 |
-| + | 441 000 000 | 0 |
-| 04 – Admission en non valeur d'impôts locaux | 443 000 000 | 0 |
-| + | 466 825 000 | 0 |
-| › 04.01 – Admission en non valeur d'impôts locaux | 443 000 000 | 0 |
-| + | 466 825 000 | 0 |
-| Totaux | 4 291 000 000 | 0 |
-| + | 4 398 824 991 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution économique territoriale et autres impôts économiques | LFI 2024 | 1 612 000 000 | 0 |
+| + | PLF 2025 | 1 421 999 991 | 0 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2024 | 1 612 000 000 | 0 |
+| + | PLF 2025 | 1 421 999 991 | 0 |
+| 02 – Taxes foncières | LFI 2024 | 1 925 000 000 | 0 |
+| + | PLF 2025 | 2 069 000 000 | 0 |
+| › 02.01 – Taxes foncières | LFI 2024 | 1 925 000 000 | 0 |
+| + | PLF 2025 | 2 069 000 000 | 0 |
+| 03 – Taxe d'habitation | LFI 2024 | 311 000 000 | 0 |
+| + | PLF 2025 | 441 000 000 | 0 |
+| › 03.01 – Taxe d'habitation | LFI 2024 | 311 000 000 | 0 |
+| + | PLF 2025 | 441 000 000 | 0 |
+| 04 – Admission en non valeur d'impôts locaux | LFI 2024 | 443 000 000 | 0 |
+| + | PLF 2025 | 466 825 000 | 0 |
+| › 04.01 – Admission en non valeur d'impôts locaux | LFI 2024 | 443 000 000 | 0 |
+| + | PLF 2025 | 466 825 000 | 0 |
+| Totaux | LFI 2024 | 4 291 000 000 | 0 |
+| + | PLF 2025 | 4 398 824 991 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p041-t550 pages=41 -->
+<!-- tableau id=p041-t550 pages=41 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution économique territoriale et autres impôts économiques | 1 612 000 000 | 0 |
-| + | 1 421 999 991 | 0 |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 1 612 000 000 | 0 |
-| + | 1 421 999 991 | 0 |
-| 02 – Taxes foncières | 1 925 000 000 | 0 |
-| + | 2 069 000 000 | 0 |
-| › 02.01 – Taxes foncières | 1 925 000 000 | 0 |
-| + | 2 069 000 000 | 0 |
-| 03 – Taxe d'habitation | 311 000 000 | 0 |
-| + | 441 000 000 | 0 |
-| › 03.01 – Taxe d'habitation | 311 000 000 | 0 |
-| + | 441 000 000 | 0 |
-| 04 – Admission en non valeur d'impôts locaux | 443 000 000 | 0 |
-| + | 466 825 000 | 0 |
-| › 04.01 – Admission en non valeur d'impôts locaux | 443 000 000 | 0 |
-| + | 466 825 000 | 0 |
-| Totaux | 4 291 000 000 | 0 |
-| + | 4 398 824 991 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution économique territoriale et autres impôts économiques | LFI 2024 | 1 612 000 000 | 0 |
+| + | PLF 2025 | 1 421 999 991 | 0 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2024 | 1 612 000 000 | 0 |
+| + | PLF 2025 | 1 421 999 991 | 0 |
+| 02 – Taxes foncières | LFI 2024 | 1 925 000 000 | 0 |
+| + | PLF 2025 | 2 069 000 000 | 0 |
+| › 02.01 – Taxes foncières | LFI 2024 | 1 925 000 000 | 0 |
+| + | PLF 2025 | 2 069 000 000 | 0 |
+| 03 – Taxe d'habitation | LFI 2024 | 311 000 000 | 0 |
+| + | PLF 2025 | 441 000 000 | 0 |
+| › 03.01 – Taxe d'habitation | LFI 2024 | 311 000 000 | 0 |
+| + | PLF 2025 | 441 000 000 | 0 |
+| 04 – Admission en non valeur d'impôts locaux | LFI 2024 | 443 000 000 | 0 |
+| + | PLF 2025 | 466 825 000 | 0 |
+| › 04.01 – Admission en non valeur d'impôts locaux | LFI 2024 | 443 000 000 | 0 |
+| + | PLF 2025 | 466 825 000 | 0 |
+| Totaux | LFI 2024 | 4 291 000 000 | 0 |
+| + | PLF 2025 | 4 398 824 991 | 0 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1148,36 +1140,36 @@ CREDITS DE PAIEMENTS
 
 #### Présentation des crédits par titre pour 2024, 2025, 2026 et 2027
 
-<!-- tableau id=p042-t134 pages=42 -->
+<!-- tableau id=p042-t134 pages=42 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 Présentation des crédits par titre pour 2024, 2025, 2026 et 2027
 
-| Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 - Dépenses d’intervention | 4 291 000 000 |  | 4 291 000 000 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
-| Totaux | 4 291 000 000 |  | 4 291 000 000 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2024 | 4 291 000 000 |  | 4 291 000 000 |  |
+| + | PLF 2025 | 4 398 824 991 |  | 4 398 824 991 |  |
+| + | Prévision indicative 2026 | 4 398 824 991 |  | 4 398 824 991 |  |
+| + | Prévision indicative 2027 | 4 398 824 991 |  | 4 398 824 991 |  |
+| Totaux | LFI 2024 | 4 291 000 000 |  | 4 291 000 000 |  |
+| + | PLF 2025 | 4 398 824 991 |  | 4 398 824 991 |  |
+| + | Prévision indicative 2026 | 4 398 824 991 |  | 4 398 824 991 |  |
+| + | Prévision indicative 2027 | 4 398 824 991 |  | 4 398 824 991 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p042-t409 pages=42 -->
+<!-- tableau id=p042-t409 pages=42 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 4 291 000 000 |  | 4 291 000 000 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
-| 62 – Transferts aux entreprises | 1 612 000 000 |  | 1 612 000 000 |  |
-| + | 1 421 999 991 |  | 1 421 999 991 |  |
-| 63 – Transferts aux collectivités territoriales | 2 679 000 000 |  | 2 679 000 000 |  |
-| + | 2 976 825 000 |  | 2 976 825 000 |  |
-| Totaux | 4 291 000 000 |  | 4 291 000 000 |  |
-| + | 4 398 824 991 |  | 4 398 824 991 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2024 | 4 291 000 000 |  | 4 291 000 000 |  |
+| + | PLF 2025 | 4 398 824 991 |  | 4 398 824 991 |  |
+| 62 – Transferts aux entreprises | LFI 2024 | 1 612 000 000 |  | 1 612 000 000 |  |
+| + | PLF 2025 | 1 421 999 991 |  | 1 421 999 991 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2024 | 2 679 000 000 |  | 2 679 000 000 |  |
+| + | PLF 2025 | 2 976 825 000 |  | 2 976 825 000 |  |
+| Totaux | LFI 2024 | 4 291 000 000 |  | 4 291 000 000 |  |
+| + | PLF 2025 | 4 398 824 991 |  | 4 398 824 991 |  |
 <!-- /tableau -->
 
 <!-- p. 43 -->

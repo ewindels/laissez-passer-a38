@@ -282,39 +282,39 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants | 80 000 000 | 0 | 168 000 000 | 266 430 438 |
-| + | 165 707 231 | 415 328 892 | 34 954 010 | 90 330 978 |
-| 11 – Etudes | 19 000 000 | 0 | 57 000 000 | 48 641 466 |
-| + | 10 209 800 | 34 219 937 | 7 139 463 | 14 697 519 |
-| 12 – Travaux et gros entretien à la charge du propriétaire | 37 000 000 | 0 | 72 000 000 | 105 779 272 |
-| + | 57 861 615 | 152 475 806 | 14 429 148 | 40 906 061 |
-| 13 – Acquisitions, construction | 24 000 000 | 0 | 39 000 000 | 112 009 700 |
-| + | 97 635 817 | 228 633 148 | 13 385 399 | 34 727 398 |
-| 349 – Fonds pour la transformation de l'action publique | 200 000 000 | 40 000 000 | 205 612 575 | 148 743 689 |
-| + | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
-| 01 – Fonds pour la transformation de l'action publique | 200 000 000 | 40 000 000 | 205 612 575 | 148 743 689 |
-| + | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
-| 351 – Fonds d'accompagnement interministériel Ressources humaines | 50 000 000 | 39 336 471 | 50 000 000 | 41 336 471 |
-| + | 0 | 0 | 0 | 0 |
-| 01 – Accompagnement interministériel Ressources humaines | 50 000 000 | 39 336 471 | 50 000 000 | 41 336 471 |
-| + | 0 | 0 | 0 | 0 |
-| 352 – Innovation et transformation numériques | 13 200 000 | 14 600 000 | 15 200 000 | 14 600 000 |
-| + | 9 650 196 | 13 030 223 | 6 218 754 | 14 718 515 |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 13 200 000 | 11 300 000 | 15 200 000 | 11 300 000 |
-| + | 9 650 196 | 12 766 517 | 6 218 754 | 14 454 808 |
-| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | 0 | 3 300 000 | 0 | 3 300 000 |
-| + | 0 | 263 706 | 0 | 263 706 |
-| 148 – Fonction publique | 212 977 794 | 236 522 100 | 212 977 794 | 227 401 100 |
-| + | 200 261 568 | 226 066 044 | 198 377 014 | 216 381 901 |
-| 01 – Formation des fonctionnaires | 79 272 164 | 89 822 164 | 79 272 164 | 87 041 164 |
-| + | 77 781 364 | 90 103 244 | 77 391 715 | 86 058 558 |
-| 02 – Action sociale interministérielle | 128 037 150 | 139 681 456 | 128 037 150 | 133 341 456 |
-| + | 117 210 441 | 129 146 433 | 117 425 459 | 123 762 077 |
-| 03 – Appui et innovation des ressources humaines | 5 668 480 | 7 018 480 | 5 668 480 | 7 018 480 |
-| + | 5 269 763 | 6 816 367 | 3 559 841 | 6 561 266 |
+<!-- tableau id=p012-t250 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants | Prévision LFI y.c. FdC et AdP | 80 000 000 | 0 | 168 000 000 | 266 430 438 |
+| + | Consommation | 165 707 231 | 415 328 892 | 34 954 010 | 90 330 978 |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP | 19 000 000 | 0 | 57 000 000 | 48 641 466 |
+| + | Consommation | 10 209 800 | 34 219 937 | 7 139 463 | 14 697 519 |
+| 12 – Travaux et gros entretien à la charge du propriétaire | Prévision LFI y.c. FdC et AdP | 37 000 000 | 0 | 72 000 000 | 105 779 272 |
+| + | Consommation | 57 861 615 | 152 475 806 | 14 429 148 | 40 906 061 |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP | 24 000 000 | 0 | 39 000 000 | 112 009 700 |
+| + | Consommation | 97 635 817 | 228 633 148 | 13 385 399 | 34 727 398 |
+| 349 – Fonds pour la transformation de l'action publique | Prévision LFI y.c. FdC et AdP | 200 000 000 | 40 000 000 | 205 612 575 | 148 743 689 |
+| + | Consommation | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
+| 01 – Fonds pour la transformation de l'action publique | Prévision LFI y.c. FdC et AdP | 200 000 000 | 40 000 000 | 205 612 575 | 148 743 689 |
+| + | Consommation | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
+| 351 – Fonds d'accompagnement interministériel Ressources humaines | Prévision LFI y.c. FdC et AdP | 50 000 000 | 39 336 471 | 50 000 000 | 41 336 471 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI y.c. FdC et AdP | 50 000 000 | 39 336 471 | 50 000 000 | 41 336 471 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 352 – Innovation et transformation numériques | Prévision LFI y.c. FdC et AdP | 13 200 000 | 14 600 000 | 15 200 000 | 14 600 000 |
+| + | Consommation | 9 650 196 | 13 030 223 | 6 218 754 | 14 718 515 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI y.c. FdC et AdP | 13 200 000 | 11 300 000 | 15 200 000 | 11 300 000 |
+| + | Consommation | 9 650 196 | 12 766 517 | 6 218 754 | 14 454 808 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI y.c. FdC et AdP | 0 | 3 300 000 | 0 | 3 300 000 |
+| + | Consommation | 0 | 263 706 | 0 | 263 706 |
+| 148 – Fonction publique | Prévision LFI y.c. FdC et AdP | 212 977 794 | 236 522 100 | 212 977 794 | 227 401 100 |
+| + | Consommation | 200 261 568 | 226 066 044 | 198 377 014 | 216 381 901 |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 79 272 164 | 89 822 164 | 79 272 164 | 87 041 164 |
+| + | Consommation | 77 781 364 | 90 103 244 | 77 391 715 | 86 058 558 |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP | 128 037 150 | 139 681 456 | 128 037 150 | 133 341 456 |
+| + | Consommation | 117 210 441 | 129 146 433 | 117 425 459 | 123 762 077 |
+| 03 – Appui et innovation des ressources humaines | Prévision LFI y.c. FdC et AdP | 5 668 480 | 7 018 480 | 5 668 480 | 7 018 480 |
+| + | Consommation | 5 269 763 | 6 816 367 | 3 559 841 | 6 561 266 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -322,73 +322,73 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t278 pages=13-14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants | 80 000 000 | 0 | 168 000 000 | 266 430 438 |
-| + | 165 707 231 | 415 328 892 | 34 954 010 | 90 330 978 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 11 383 472 | 8 750 027 | 5 031 107 | 10 494 025 |
-| › Titre 5. Dépenses d’investissement | 80 000 000 | 0 | 168 000 000 | 266 430 438 |
-| + | 154 323 759 | 406 578 864 | 29 922 904 | 79 836 953 |
-| 349 – Fonds pour la transformation de l'action publique | 200 000 000 | 40 000 000 | 205 612 575 | 148 743 689 |
-| + | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
-| Titre 2. Dépenses de personnel | 10 000 000 | 5 000 000 | 10 000 000 | 5 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| Autres dépenses : | 190 000 000 | 35 000 000 | 195 612 575 | 143 743 689 |
-| + | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
-| Titre 3. Dépenses de fonctionnement | 69 350 000 | 26 100 000 | 71 398 590 | 83 021 592 |
-| + | 63 602 021 | 94 600 114 | 41 269 438 | 75 025 602 |
-| Titre 5. Dépenses d’investissement | 69 350 000 | 5 300 000 | 71 398 590 | 49 960 039 |
-| + | 50 236 506 | 21 089 733 | 9 050 401 | 20 096 215 |
-| Titre 6. Dépenses d’intervention | 51 300 000 | 3 600 000 | 52 815 395 | 10 762 058 |
-| + | -1 941 182 | 48 198 224 | 7 924 387 | 34 652 085 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 40 000 000 | 3 100 159 | 13 664 667 | 4 145 759 |
-| 351 – Fonds d'accompagnement interministériel Ressources humaines | 50 000 000 | 39 336 471 | 50 000 000 | 41 336 471 |
-| + | 0 | 0 | 0 | 0 |
-| Titre 2. Dépenses de personnel | 40 000 000 | 33 000 000 | 40 000 000 | 33 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| Autres dépenses : | 10 000 000 | 6 336 471 | 10 000 000 | 8 336 471 |
-| + | 0 | 0 | 0 | 0 |
-| Titre 3. Dépenses de fonctionnement | 10 000 000 | 6 336 471 | 10 000 000 | 8 336 471 |
-| + | 0 | 0 | 0 | 0 |
-| 352 – Innovation et transformation numériques | 13 200 000 | 14 600 000 | 15 200 000 | 14 600 000 |
-| + | 9 650 196 | 13 030 223 | 6 218 754 | 14 718 515 |
-| Titre 2. Dépenses de personnel | 1 500 000 | 3 000 000 | 1 500 000 | 3 000 000 |
-| + | 55 248 | 0 | 55 248 | 0 |
-| Autres dépenses : | 11 700 000 | 11 600 000 | 13 700 000 | 11 600 000 |
-| + | 9 594 947 | 13 030 223 | 6 163 506 | 14 718 515 |
-| Titre 3. Dépenses de fonctionnement | 11 700 000 | 11 600 000 | 13 700 000 | 11 600 000 |
-| + | 9 594 947 | 12 245 223 | 6 163 506 | 14 018 515 |
-| Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 0 | 785 000 | 0 | 700 000 |
-| 148 – Fonction publique | 212 977 794 | 236 522 100 | 212 977 794 | 227 401 100 |
-| + | 200 261 568 | 226 066 044 | 198 377 014 | 216 381 901 |
-| Titre 2. Dépenses de personnel | 290 000 | 290 000 | 290 000 | 290 000 |
-| + | 91 929 | 87 974 | 91 929 | 87 974 |
-| Autres dépenses : | 212 687 794 | 236 232 100 | 212 687 794 | 227 111 100 |
-| + | 200 169 639 | 225 978 069 | 198 285 085 | 216 293 926 |
-| Titre 3. Dépenses de fonctionnement | 199 005 288 | 211 757 555 | 198 785 224 | 209 567 491 |
-| + | 191 144 833 | 202 375 095 | 186 992 739 | 198 820 763 |
-| Titre 5. Dépenses d’investissement | 4 698 159 | 12 710 198 | 4 918 223 | 6 560 262 |
-| + | 615 238 | 3 209 383 | 2 632 705 | 1 387 187 |
-| Titre 6. Dépenses d’intervention | 8 984 347 | 11 764 347 | 8 984 347 | 10 983 347 |
-| + | 8 409 568 | 20 393 592 | 8 659 641 | 16 085 976 |
-| Total | 556 177 794 | 330 458 571 | 651 790 369 | 698 511 698 |
-| + | 527 516 340 | 821 413 388 | 311 458 672 | 455 351 054 |
-| Titre 2. Dépenses de personnel | 51 790 000 | 41 290 000 | 51 790 000 | 41 290 000 |
-| + | 147 178 | 87 974 | 147 178 | 87 974 |
-| Autres dépenses : | 504 387 794 | 289 168 571 | 600 000 369 | 657 221 698 |
-| + | 527 369 163 | 821 325 414 | 311 311 494 | 455 263 080 |
-| › Titre 3. Dépenses de fonctionnement | 290 055 288 | 255 794 026 | 293 883 814 | 312 525 554 |
-| + | 275 725 273 | 317 970 459 | 239 456 789 | 298 358 905 |
-| › Titre 5. Dépenses d’investissement | 154 048 159 | 18 010 198 | 244 316 813 | 322 950 739 |
-| + | 205 175 503 | 430 877 980 | 41 606 009 | 101 320 355 |
-| › Titre 6. Dépenses d’intervention | 60 284 347 | 15 364 347 | 61 799 742 | 21 745 405 |
-| + | 6 468 386 | 69 376 816 | 16 584 028 | 51 438 061 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 40 000 000 | 3 100 159 | 13 664 667 | 4 145 759 |
+<!-- tableau id=p013-t278 pages=13-14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants | Prévision LFI y.c. FdC et AdP | 80 000 000 | 0 | 168 000 000 | 266 430 438 |
+| + | Consommation | 165 707 231 | 415 328 892 | 34 954 010 | 90 330 978 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 11 383 472 | 8 750 027 | 5 031 107 | 10 494 025 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 80 000 000 | 0 | 168 000 000 | 266 430 438 |
+| + | Consommation | 154 323 759 | 406 578 864 | 29 922 904 | 79 836 953 |
+| 349 – Fonds pour la transformation de l'action publique | Prévision LFI y.c. FdC et AdP | 200 000 000 | 40 000 000 | 205 612 575 | 148 743 689 |
+| + | Consommation | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 10 000 000 | 5 000 000 | 10 000 000 | 5 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 190 000 000 | 35 000 000 | 195 612 575 | 143 743 689 |
+| + | Consommation | 151 897 345 | 166 988 229 | 71 908 893 | 133 919 661 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 69 350 000 | 26 100 000 | 71 398 590 | 83 021 592 |
+| + | Consommation | 63 602 021 | 94 600 114 | 41 269 438 | 75 025 602 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 69 350 000 | 5 300 000 | 71 398 590 | 49 960 039 |
+| + | Consommation | 50 236 506 | 21 089 733 | 9 050 401 | 20 096 215 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 51 300 000 | 3 600 000 | 52 815 395 | 10 762 058 |
+| + | Consommation | -1 941 182 | 48 198 224 | 7 924 387 | 34 652 085 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 40 000 000 | 3 100 159 | 13 664 667 | 4 145 759 |
+| 351 – Fonds d'accompagnement interministériel Ressources humaines | Prévision LFI y.c. FdC et AdP | 50 000 000 | 39 336 471 | 50 000 000 | 41 336 471 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 40 000 000 | 33 000 000 | 40 000 000 | 33 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 10 000 000 | 6 336 471 | 10 000 000 | 8 336 471 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 10 000 000 | 6 336 471 | 10 000 000 | 8 336 471 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 352 – Innovation et transformation numériques | Prévision LFI y.c. FdC et AdP | 13 200 000 | 14 600 000 | 15 200 000 | 14 600 000 |
+| + | Consommation | 9 650 196 | 13 030 223 | 6 218 754 | 14 718 515 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 500 000 | 3 000 000 | 1 500 000 | 3 000 000 |
+| + | Consommation | 55 248 | 0 | 55 248 | 0 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 11 700 000 | 11 600 000 | 13 700 000 | 11 600 000 |
+| + | Consommation | 9 594 947 | 13 030 223 | 6 163 506 | 14 718 515 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 11 700 000 | 11 600 000 | 13 700 000 | 11 600 000 |
+| + | Consommation | 9 594 947 | 12 245 223 | 6 163 506 | 14 018 515 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 785 000 | 0 | 700 000 |
+| 148 – Fonction publique | Prévision LFI y.c. FdC et AdP | 212 977 794 | 236 522 100 | 212 977 794 | 227 401 100 |
+| + | Consommation | 200 261 568 | 226 066 044 | 198 377 014 | 216 381 901 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 290 000 | 290 000 | 290 000 | 290 000 |
+| + | Consommation | 91 929 | 87 974 | 91 929 | 87 974 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 212 687 794 | 236 232 100 | 212 687 794 | 227 111 100 |
+| + | Consommation | 200 169 639 | 225 978 069 | 198 285 085 | 216 293 926 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 199 005 288 | 211 757 555 | 198 785 224 | 209 567 491 |
+| + | Consommation | 191 144 833 | 202 375 095 | 186 992 739 | 198 820 763 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 4 698 159 | 12 710 198 | 4 918 223 | 6 560 262 |
+| + | Consommation | 615 238 | 3 209 383 | 2 632 705 | 1 387 187 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 8 984 347 | 11 764 347 | 8 984 347 | 10 983 347 |
+| + | Consommation | 8 409 568 | 20 393 592 | 8 659 641 | 16 085 976 |
+| Total | Prévision LFI y.c. FdC et AdP | 556 177 794 | 330 458 571 | 651 790 369 | 698 511 698 |
+| + | Consommation | 527 516 340 | 821 413 388 | 311 458 672 | 455 351 054 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 51 790 000 | 41 290 000 | 51 790 000 | 41 290 000 |
+| + | Consommation | 147 178 | 87 974 | 147 178 | 87 974 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 504 387 794 | 289 168 571 | 600 000 369 | 657 221 698 |
+| + | Consommation | 527 369 163 | 821 325 414 | 311 311 494 | 455 263 080 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 290 055 288 | 255 794 026 | 293 883 814 | 312 525 554 |
+| + | Consommation | 275 725 273 | 317 970 459 | 239 456 789 | 298 358 905 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 154 048 159 | 18 010 198 | 244 316 813 | 322 950 739 |
+| + | Consommation | 205 175 503 | 430 877 980 | 41 606 009 | 101 320 355 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 60 284 347 | 15 364 347 | 61 799 742 | 21 745 405 |
+| + | Consommation | 6 468 386 | 69 376 816 | 16 584 028 | 51 438 061 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 40 000 000 | 3 100 159 | 13 664 667 | 4 145 759 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -580,42 +580,42 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p021-t263 pages=21 -->
+<!-- tableau id=p021-t263 pages=21 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes |  |  | 0 | 0 |
-| + | 5 252 069 | 28 967 868 | 34 219 937 |  |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  |  | 0 | 0 |
-| + | 1 464 378 | 151 011 428 | 152 475 806 |  |
-| 13 – Acquisitions, construction |  |  | 0 | 0 |
-| + | 2 033 580 | 226 599 568 | 228 633 148 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +744 230 304 (hors titre 2) |  |  | \+744 230 304 |  |
-| Total des AE ouvertes 744 230 304 (hors titre 2) |  |  | 744 230 304 |  |
-| Total des AE consommées | 8 750 027 | 406 578 864 | 415 328 892 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 | 5 252 069 | 28 967 868 | 34 219 937 |  |
+| 12 – Travaux et gros entretien à la charge du propriétaire | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 | 1 464 378 | 151 011 428 | 152 475 806 |  |
+| 13 – Acquisitions, construction | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 | 2 033 580 | 226 599 568 | 228 633 148 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +744 230 304 (hors titre 2) |  |  |  | \+744 230 304 |  |
+| Total des AE ouvertes 744 230 304 (hors titre 2) |  |  |  | 744 230 304 |  |
+| Total des AE consommées |  | 8 750 027 | 406 578 864 | 415 328 892 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t494 pages=21 -->
+<!-- tableau id=p021-t494 pages=21 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 48 641 466 | 48 641 466 | 48 641 466 |
-| + | 4 719 918 | 9 977 601 | 14 697 519 |  |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  | 105 779 272 | 105 779 272 | 105 779 272 |
-| + | 3 792 297 | 37 113 763 | 40 906 061 |  |
-| 13 – Acquisitions, construction |  | 112 009 700 | 112 009 700 | 112 009 700 |
-| + | 1 981 811 | 32 745 588 | 34 727 398 |  |
-| Total des CP prévus en LFI | 0 | 266 430 438 | 266 430 438 | 266 430 438 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -153 629 480 (hors titre 2) |  |  | -153 629 480 |  |
-| Total des CP ouverts 112 800 958 (hors titre 2) |  |  | 112 800 958 |  |
-| Total des CP consommés | 10 494 025 | 79 836 953 | 90 330 978 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI 2021 |  | 48 641 466 | 48 641 466 | 48 641 466 |
+| + | Consommation 2021 | 4 719 918 | 9 977 601 | 14 697 519 |  |
+| 12 – Travaux et gros entretien à la charge du propriétaire | Prévision LFI 2021 |  | 105 779 272 | 105 779 272 | 105 779 272 |
+| + | Consommation 2021 | 3 792 297 | 37 113 763 | 40 906 061 |  |
+| 13 – Acquisitions, construction | Prévision LFI 2021 |  | 112 009 700 | 112 009 700 | 112 009 700 |
+| + | Consommation 2021 | 1 981 811 | 32 745 588 | 34 727 398 |  |
+| Total des CP prévus en LFI |  | 0 | 266 430 438 | 266 430 438 | 266 430 438 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -153 629 480 (hors titre 2) |  |  |  | -153 629 480 |  |
+| Total des CP ouverts 112 800 958 (hors titre 2) |  |  |  | 112 800 958 |  |
+| Total des CP consommés |  | 10 494 025 | 79 836 953 | 90 330 978 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -625,36 +625,36 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t189 pages=22 -->
+<!-- tableau id=p022-t189 pages=22 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 19 000 000 | 19 000 000 | 19 000 000 |
-| + | 2 824 856 | 7 384 944 |  | 10 209 800 |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  | 37 000 000 | 37 000 000 | 37 000 000 |
-| + | 8 536 611 | 49 325 004 |  | 57 861 615 |
-| 13 – Acquisitions, construction |  | 24 000 000 | 24 000 000 | 24 000 000 |
-| + | 22 005 | 97 613 811 |  | 97 635 817 |
-| Total des AE prévues en LFI 0 80 000 000 |  |  | 80 000 000 | 80 000 000 |
-| Total des AE consommées 11 383 472 154 323 759 |  |  |  | 165 707 231 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI 2020 |  | 19 000 000 | 19 000 000 | 19 000 000 |
+| + | Consommation 2020 | 2 824 856 | 7 384 944 |  | 10 209 800 |
+| 12 – Travaux et gros entretien à la charge du propriétaire | Prévision LFI 2020 |  | 37 000 000 | 37 000 000 | 37 000 000 |
+| + | Consommation 2020 | 8 536 611 | 49 325 004 |  | 57 861 615 |
+| 13 – Acquisitions, construction | Prévision LFI 2020 |  | 24 000 000 | 24 000 000 | 24 000 000 |
+| + | Consommation 2020 | 22 005 | 97 613 811 |  | 97 635 817 |
+| Total des AE prévues en LFI 0 80 000 000 |  |  |  | 80 000 000 | 80 000 000 |
+| Total des AE consommées 11 383 472 154 323 759 |  |  |  |  | 165 707 231 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p022-t380 pages=22 -->
+<!-- tableau id=p022-t380 pages=22 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 57 000 000 | 57 000 000 | 57 000 000 |
-| + | 3 967 515 | 3 171 949 |  | 7 139 463 |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  | 72 000 000 | 72 000 000 | 72 000 000 |
-| + | 1 045 269 | 13 383 879 |  | 14 429 148 |
-| 13 – Acquisitions, construction |  | 39 000 000 | 39 000 000 | 39 000 000 |
-| + | 18 323 | 13 367 076 |  | 13 385 399 |
-| Total des CP prévus en LFI 0 168 000 000 |  |  | 168 000 000 | 168 000 000 |
-| Total des CP consommés 5 031 107 29 922 904 |  |  |  | 34 954 010 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI 2020 |  | 57 000 000 | 57 000 000 | 57 000 000 |
+| + | Consommation 2020 | 3 967 515 | 3 171 949 |  | 7 139 463 |
+| 12 – Travaux et gros entretien à la charge du propriétaire | Prévision LFI 2020 |  | 72 000 000 | 72 000 000 | 72 000 000 |
+| + | Consommation 2020 | 1 045 269 | 13 383 879 |  | 14 429 148 |
+| 13 – Acquisitions, construction | Prévision LFI 2020 |  | 39 000 000 | 39 000 000 | 39 000 000 |
+| + | Consommation 2020 | 18 323 | 13 367 076 |  | 13 385 399 |
+| Total des CP prévus en LFI 0 168 000 000 |  |  |  | 168 000 000 | 168 000 000 |
+| Total des CP consommés 5 031 107 29 922 904 |  |  |  |  | 34 954 010 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -748,22 +748,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p025-t258 pages=25 -->
+<!-- tableau id=p025-t258 pages=25 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  |  | 0 |  | 48 641 466 | 48 641 466 |
-| + |  | 34 219 937 | 34 219 937 |  | 14 697 519 | 14 697 519 |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  |  | 0 |  | 105 779 272 | 105 779 272 |
-| + |  | 152 475 806 | 152 475 806 |  | 40 906 061 | 40 906 061 |
-| 13 – Acquisitions, construction |  |  | 0 |  | 112 009 700 | 112 009 700 |
-| + |  | 228 633 148 | 228 633 148 |  | 34 727 398 | 34 727 398 |
-| Total des crédits prévus en LFI * | 0 | 0 | 0 | 0 | 266 430 438 | 266 430 438 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+744 230 304 | \+744 230 304 |  | -153 629 480 | -153 629 480 |
-| Total des crédits ouverts | 0 | 744 230 304 | 744 230 304 | 0 | 112 800 958 | 112 800 958 |
-| Total des crédits consommés | 0 | 415 328 892 | 415 328 892 | 0 | 90 330 978 | 90 330 978 |
-| Crédits ouverts - crédits consommés |  | \+328 901 412 | \+328 901 412 |  | \+22 469 980 | \+22 469 980 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI |  |  | 0 |  | 48 641 466 | 48 641 466 |
+| + | Consommation |  | 34 219 937 | 34 219 937 |  | 14 697 519 | 14 697 519 |
+| 12 – Travaux et gros entretien à la charge du propriétaire | Prévision LFI |  |  | 0 |  | 105 779 272 | 105 779 272 |
+| + | Consommation |  | 152 475 806 | 152 475 806 |  | 40 906 061 | 40 906 061 |
+| 13 – Acquisitions, construction | Prévision LFI |  |  | 0 |  | 112 009 700 | 112 009 700 |
+| + | Consommation |  | 228 633 148 | 228 633 148 |  | 34 727 398 | 34 727 398 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 266 430 438 | 266 430 438 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+744 230 304 | \+744 230 304 |  | -153 629 480 | -153 629 480 |
+| Total des crédits ouverts |  | 0 | 744 230 304 | 744 230 304 | 0 | 112 800 958 | 112 800 958 |
+| Total des crédits consommés |  | 0 | 415 328 892 | 415 328 892 | 0 | 90 330 978 | 90 330 978 |
+| Crédits ouverts - crédits consommés |  |  | \+328 901 412 | \+328 901 412 |  | \+22 469 980 | \+22 469 980 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2530,38 +2530,38 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p078-t263 pages=78 -->
+<!-- tableau id=p078-t263 pages=78 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
-| + d'État |  | 11 981 517 | 785 000 | 12 766 517 |  |
-| 02 – Soutien au recrutement de profils rares dédiés à | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
-| + l'innovation numérique |  | 263 706 |  | 263 706 |  |
-| Total des AE prévues en LFI | 3 000 000 | 7 600 000 | 0 | 10 600 000 | 14 600 000 |
-| Ouvertures / annulations par FdC et AdP +5 681 580 (hors titre 2) |  |  |  | \+5 681 580 |  |
-| Ouvertures / annulations hors FdC et AdP -2 959 659 +2 228 578 (hors titre 2) |  |  |  | -731 081 |  |
-| Total des AE ouvertes 40 341 15 510 158 (hors titre 2) |  |  |  | 15 550 499 |  |
-| Total des AE consommées | 0 | 12 245 223 | 785 000 | 13 030 223 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up | Prévision LFI 2021 |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
+| + d'État | Consommation 2021 |  | 11 981 517 | 785 000 | 12 766 517 |  |
+| 02 – Soutien au recrutement de profils rares dédiés à | Prévision LFI 2021 | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
+| + l'innovation numérique | Consommation 2021 |  | 263 706 |  | 263 706 |  |
+| Total des AE prévues en LFI |  | 3 000 000 | 7 600 000 | 0 | 10 600 000 | 14 600 000 |
+| Ouvertures / annulations par FdC et AdP +5 681 580 (hors titre 2) |  |  |  |  | \+5 681 580 |  |
+| Ouvertures / annulations hors FdC et AdP -2 959 659 +2 228 578 (hors titre 2) |  |  |  |  | -731 081 |  |
+| Total des AE ouvertes 40 341 15 510 158 (hors titre 2) |  |  |  |  | 15 550 499 |  |
+| Total des AE consommées |  | 0 | 12 245 223 | 785 000 | 13 030 223 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p078-t472 pages=78 -->
+<!-- tableau id=p078-t472 pages=78 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
-| + d'État |  | 13 754 808 | 700 000 | 14 454 808 |  |
-| 02 – Soutien au recrutement de profils rares dédiés à | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
-| + l'innovation numérique |  | 263 706 |  | 263 706 |  |
-| Total des CP prévus en LFI | 3 000 000 | 7 600 000 | 0 | 10 600 000 | 14 600 000 |
-| Ouvertures / annulations par FdC et AdP +5 681 580 (hors titre 2) |  |  |  | \+5 681 580 |  |
-| Ouvertures / annulations hors FdC et AdP -2 959 659 +4 923 454 (hors titre 2) |  |  |  | \+1 963 795 |  |
-| Total des CP ouverts 40 341 18 205 034 (hors titre 2) |  |  |  | 18 245 375 |  |
-| Total des CP consommés | 0 | 14 018 515 | 700 000 | 14 718 515 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up | Prévision LFI 2021 |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
+| + d'État | Consommation 2021 |  | 13 754 808 | 700 000 | 14 454 808 |  |
+| 02 – Soutien au recrutement de profils rares dédiés à | Prévision LFI 2021 | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
+| + l'innovation numérique | Consommation 2021 |  | 263 706 |  | 263 706 |  |
+| Total des CP prévus en LFI |  | 3 000 000 | 7 600 000 | 0 | 10 600 000 | 14 600 000 |
+| Ouvertures / annulations par FdC et AdP +5 681 580 (hors titre 2) |  |  |  |  | \+5 681 580 |  |
+| Ouvertures / annulations hors FdC et AdP -2 959 659 +4 923 454 (hors titre 2) |  |  |  |  | \+1 963 795 |  |
+| Total des CP ouverts 40 341 18 205 034 (hors titre 2) |  |  |  |  | 18 245 375 |  |
+| Total des CP consommés |  | 0 | 14 018 515 | 700 000 | 14 718 515 |  |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -2722,20 +2722,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p082-t258 pages=82 -->
+<!-- tableau id=p082-t258 pages=82 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du |  | 7 300 000 | 11 300 000 |  | 7 300 000 | 11 300 000 |
-| + financement des start-up d'État |  | 12 766 517 | 12 766 517 |  | 14 454 808 | 14 454 808 |
-| 02 – Soutien au recrutement de profils | 3 000 000 | 300 000 | 3 300 000 | 3 000 000 | 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique |  | 263 706 | 263 706 |  | 263 706 | 263 706 |
-| Total des crédits prévus en LFI * | 3 000 000 | 7 600 000 | 10 600 000 | 3 000 000 | 7 600 000 | 10 600 000 |
-| Ouvertures / annulations y.c. FdC et AdP | -2 959 659 | \+7 910 158 | \+4 950 499 | -2 959 659 | \+10 605 034 | \+7 645 375 |
-| Total des crédits ouverts | 40 341 | 15 510 158 | 15 550 499 | 40 341 | 18 205 034 | 18 245 375 |
-| Total des crédits consommés | 0 | 13 030 223 | 13 030 223 | 0 | 14 718 515 | 14 718 515 |
-| Crédits ouverts - crédits consommés | \+40 341 | \+2 479 935 | \+2 520 276 | \+40 341 | \+3 486 519 | \+3 526 860 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du | Prévision LFI |  | 7 300 000 | 11 300 000 |  | 7 300 000 | 11 300 000 |
+| + financement des start-up d'État | Consommation |  | 12 766 517 | 12 766 517 |  | 14 454 808 | 14 454 808 |
+| 02 – Soutien au recrutement de profils | Prévision LFI | 3 000 000 | 300 000 | 3 300 000 | 3 000 000 | 300 000 | 3 300 000 |
+| + rares dédiés à l'innovation numérique | Consommation |  | 263 706 | 263 706 |  | 263 706 | 263 706 |
+| Total des crédits prévus en LFI * |  | 3 000 000 | 7 600 000 | 10 600 000 | 3 000 000 | 7 600 000 | 10 600 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -2 959 659 | \+7 910 158 | \+4 950 499 | -2 959 659 | \+10 605 034 | \+7 645 375 |
+| Total des crédits ouverts |  | 40 341 | 15 510 158 | 15 550 499 | 40 341 | 18 205 034 | 18 245 375 |
+| Total des crédits consommés |  | 0 | 13 030 223 | 13 030 223 | 0 | 14 718 515 | 14 718 515 |
+| Crédits ouverts - crédits consommés |  | \+40 341 | \+2 479 935 | \+2 520 276 | \+40 341 | \+3 486 519 | \+3 526 860 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3428,42 +3428,42 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p102-t263 pages=102 -->
+<!-- tableau id=p102-t263 pages=102 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 82 417 817 |  | 7 114 347 | 89 822 164 | 89 822 164 |
-| + | 87 974 | 74 410 562 |  | 15 604 707 | 90 103 244 |  |
-| 02 – Action sociale interministérielle |  | 119 321 258 | 12 675 198 | 4 650 000 | 136 646 456 | 139 681 456 |
-| + |  | 121 320 055 | 3 209 383 | 4 616 996 | 129 146 433 |  |
-| 03 – Appui et innovation des ressources humaines |  | 7 018 480 |  |  | 7 018 480 | 7 018 480 |
-| + |  | 6 644 478 |  | 171 889 | 6 816 367 |  |
-| Total des AE prévues en LFI | 290 000 | 208 757 555 | 12 675 198 | 11 764 347 | 233 487 100 | 236 522 100 |
-| Ouvertures / annulations par FdC et AdP +5 785 546 (hors titre 2) |  |  |  |  | \+5 785 546 |  |
-| Ouvertures / annulations -1 450 -6 918 355 (hors titre 2) hors FdC et AdP |  |  |  |  | -6 919 805 |  |
-| Total des AE ouvertes 288 550 232 064 291 (hors titre 2) |  |  |  |  | 232 352 841 |  |
-| Total des AE consommées | 87 974 | 202 375 095 | 3 209 383 | 20 393 592 | 226 066 044 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI 2021 | 290 000 | 82 417 817 |  | 7 114 347 | 89 822 164 | 89 822 164 |
+| + | Consommation 2021 | 87 974 | 74 410 562 |  | 15 604 707 | 90 103 244 |  |
+| 02 – Action sociale interministérielle | Prévision LFI 2021 |  | 119 321 258 | 12 675 198 | 4 650 000 | 136 646 456 | 139 681 456 |
+| + | Consommation 2021 |  | 121 320 055 | 3 209 383 | 4 616 996 | 129 146 433 |  |
+| 03 – Appui et innovation des ressources humaines | Prévision LFI 2021 |  | 7 018 480 |  |  | 7 018 480 | 7 018 480 |
+| + | Consommation 2021 |  | 6 644 478 |  | 171 889 | 6 816 367 |  |
+| Total des AE prévues en LFI |  | 290 000 | 208 757 555 | 12 675 198 | 11 764 347 | 233 487 100 | 236 522 100 |
+| Ouvertures / annulations par FdC et AdP +5 785 546 (hors titre 2) |  |  |  |  |  | \+5 785 546 |  |
+| Ouvertures / annulations -1 450 -6 918 355 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -6 919 805 |  |
+| Total des AE ouvertes 288 550 232 064 291 (hors titre 2) |  |  |  |  |  | 232 352 841 |  |
+| Total des AE consommées |  | 87 974 | 202 375 095 | 3 209 383 | 20 393 592 | 226 066 044 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p102-t502 pages=102 -->
+<!-- tableau id=p102-t502 pages=102 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 80 417 817 |  | 6 333 347 | 87 041 164 | 87 041 164 |
-| + | 87 974 | 74 717 927 |  | 11 252 657 | 86 058 558 |  |
-| 02 – Action sociale interministérielle |  | 119 131 194 | 6 525 262 | 4 650 000 | 130 306 456 | 133 341 456 |
-| + |  | 117 669 639 | 1 387 187 | 4 705 250 | 123 762 077 |  |
-| 03 – Appui et innovation des ressources humaines |  | 7 018 480 |  |  | 7 018 480 | 7 018 480 |
-| + |  | 6 433 197 |  | 128 069 | 6 561 266 |  |
-| Total des CP prévus en LFI | 290 000 | 206 567 491 | 6 525 262 | 10 983 347 | 224 366 100 | 227 401 100 |
-| Ouvertures / annulations par FdC et AdP +5 785 546 (hors titre 2) |  |  |  |  | \+5 785 546 |  |
-| Ouvertures / annulations -1 450 -2 480 620 (hors titre 2) hors FdC et AdP |  |  |  |  | -2 482 070 |  |
-| Total des CP ouverts 288 550 227 381 026 (hors titre 2) |  |  |  |  | 227 669 576 |  |
-| Total des CP consommés | 87 974 | 198 820 763 | 1 387 187 | 16 085 976 | 216 381 901 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI 2021 | 290 000 | 80 417 817 |  | 6 333 347 | 87 041 164 | 87 041 164 |
+| + | Consommation 2021 | 87 974 | 74 717 927 |  | 11 252 657 | 86 058 558 |  |
+| 02 – Action sociale interministérielle | Prévision LFI 2021 |  | 119 131 194 | 6 525 262 | 4 650 000 | 130 306 456 | 133 341 456 |
+| + | Consommation 2021 |  | 117 669 639 | 1 387 187 | 4 705 250 | 123 762 077 |  |
+| 03 – Appui et innovation des ressources humaines | Prévision LFI 2021 |  | 7 018 480 |  |  | 7 018 480 | 7 018 480 |
+| + | Consommation 2021 |  | 6 433 197 |  | 128 069 | 6 561 266 |  |
+| Total des CP prévus en LFI |  | 290 000 | 206 567 491 | 6 525 262 | 10 983 347 | 224 366 100 | 227 401 100 |
+| Ouvertures / annulations par FdC et AdP +5 785 546 (hors titre 2) |  |  |  |  |  | \+5 785 546 |  |
+| Ouvertures / annulations -1 450 -2 480 620 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -2 482 070 |  |
+| Total des CP ouverts 288 550 227 381 026 (hors titre 2) |  |  |  |  |  | 227 669 576 |  |
+| Total des CP consommés |  | 87 974 | 198 820 763 | 1 387 187 | 16 085 976 | 216 381 901 |  |
 <!-- /tableau -->
 
 <!-- p. 103 -->
@@ -3473,36 +3473,36 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p103-t189 pages=103 -->
+<!-- tableau id=p103-t189 pages=103 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 73 397 817 |  | 5 584 347 | 79 272 164 | 79 272 164 |
-| + | 91 929 | 72 496 196 |  | 5 193 239 |  | 77 781 364 |
-| 02 – Action sociale interministérielle |  | 116 938 991 | 4 663 159 | 3 400 000 | 125 002 150 | 128 037 150 |
-| + |  | 113 398 454 | 613 658 | 3 198 329 |  | 117 210 441 |
-| 03 – Appui et innovation des ressources humaines |  | 5 668 480 |  |  | 5 668 480 | 5 668 480 |
-| + |  | 5 250 183 | 1 580 | 18 000 |  | 5 269 763 |
-| Total des AE prévues en LFI 290 000 196 005 288 4 663 159 8 984 347 |  |  |  |  | 209 942 794 | 212 977 794 |
-| Total des AE consommées 91 929 191 144 833 615 238 8 409 568 |  |  |  |  |  | 200 261 568 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI 2020 | 290 000 | 73 397 817 |  | 5 584 347 | 79 272 164 | 79 272 164 |
+| + | Consommation 2020 | 91 929 | 72 496 196 |  | 5 193 239 |  | 77 781 364 |
+| 02 – Action sociale interministérielle | Prévision LFI 2020 |  | 116 938 991 | 4 663 159 | 3 400 000 | 125 002 150 | 128 037 150 |
+| + | Consommation 2020 |  | 113 398 454 | 613 658 | 3 198 329 |  | 117 210 441 |
+| 03 – Appui et innovation des ressources humaines | Prévision LFI 2020 |  | 5 668 480 |  |  | 5 668 480 | 5 668 480 |
+| + | Consommation 2020 |  | 5 250 183 | 1 580 | 18 000 |  | 5 269 763 |
+| Total des AE prévues en LFI 290 000 196 005 288 4 663 159 8 984 347 |  |  |  |  |  | 209 942 794 | 212 977 794 |
+| Total des AE consommées 91 929 191 144 833 615 238 8 409 568 |  |  |  |  |  |  | 200 261 568 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p103-t380 pages=103 -->
+<!-- tableau id=p103-t380 pages=103 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 73 397 817 |  | 5 584 347 | 79 272 164 | 79 272 164 |
-| + | 91 929 | 71 963 547 |  | 5 336 239 |  | 77 391 715 |
-| 02 – Action sociale interministérielle |  | 116 718 927 | 4 883 223 | 3 400 000 | 125 002 150 | 128 037 150 |
-| + |  | 111 493 131 | 2 626 925 | 3 305 402 |  | 117 425 459 |
-| 03 – Appui et innovation des ressources humaines |  | 5 668 480 |  |  | 5 668 480 | 5 668 480 |
-| + |  | 3 536 061 | 5 780 | 18 000 |  | 3 559 841 |
-| Total des CP prévus en LFI 290 000 195 785 224 4 883 223 8 984 347 |  |  |  |  | 209 942 794 | 212 977 794 |
-| Total des CP consommés 91 929 186 992 739 2 632 705 8 659 641 |  |  |  |  |  | 198 377 014 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI 2020 | 290 000 | 73 397 817 |  | 5 584 347 | 79 272 164 | 79 272 164 |
+| + | Consommation 2020 | 91 929 | 71 963 547 |  | 5 336 239 |  | 77 391 715 |
+| 02 – Action sociale interministérielle | Prévision LFI 2020 |  | 116 718 927 | 4 883 223 | 3 400 000 | 125 002 150 | 128 037 150 |
+| + | Consommation 2020 |  | 111 493 131 | 2 626 925 | 3 305 402 |  | 117 425 459 |
+| 03 – Appui et innovation des ressources humaines | Prévision LFI 2020 |  | 5 668 480 |  |  | 5 668 480 | 5 668 480 |
+| + | Consommation 2020 |  | 3 536 061 | 5 780 | 18 000 |  | 3 559 841 |
+| Total des CP prévus en LFI 290 000 195 785 224 4 883 223 8 984 347 |  |  |  |  |  | 209 942 794 | 212 977 794 |
+| Total des CP consommés 91 929 186 992 739 2 632 705 8 659 641 |  |  |  |  |  |  | 198 377 014 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3652,22 +3652,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p107-t258 pages=107 -->
+<!-- tableau id=p107-t258 pages=107 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 89 532 164 | 89 822 164 | 290 000 | 86 751 164 | 87 041 164 |
-| + | 87 974 | 90 015 269 | 90 103 244 | 87 974 | 85 970 584 | 86 058 558 |
-| 02 – Action sociale interministérielle |  | 136 646 456 | 139 681 456 |  | 130 306 456 | 133 341 456 |
-| + |  | 129 146 433 | 129 146 433 |  | 123 762 077 | 123 762 077 |
-| 03 – Appui et innovation des ressources humaines |  | 7 018 480 | 7 018 480 |  | 7 018 480 | 7 018 480 |
-| + |  | 6 816 367 | 6 816 367 |  | 6 561 266 | 6 561 266 |
-| Total des crédits prévus en LFI * | 290 000 | 233 197 100 | 233 487 100 | 290 000 | 224 076 100 | 224 366 100 |
-| Ouvertures / annulations y.c. FdC et AdP | -1 450 | -1 132 809 | -1 134 259 | -1 450 | \+3 304 926 | \+3 303 476 |
-| Total des crédits ouverts | 288 550 | 232 064 291 | 232 352 841 | 288 550 | 227 381 026 | 227 669 576 |
-| Total des crédits consommés | 87 974 | 225 978 069 | 226 066 044 | 87 974 | 216 293 926 | 216 381 901 |
-| Crédits ouverts - crédits consommés | \+200 576 | \+6 086 221 | \+6 286 797 | \+200 576 | \+11 087 100 | \+11 287 675 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI | 290 000 | 89 532 164 | 89 822 164 | 290 000 | 86 751 164 | 87 041 164 |
+| + | Consommation | 87 974 | 90 015 269 | 90 103 244 | 87 974 | 85 970 584 | 86 058 558 |
+| 02 – Action sociale interministérielle | Prévision LFI |  | 136 646 456 | 139 681 456 |  | 130 306 456 | 133 341 456 |
+| + | Consommation |  | 129 146 433 | 129 146 433 |  | 123 762 077 | 123 762 077 |
+| 03 – Appui et innovation des ressources humaines | Prévision LFI |  | 7 018 480 | 7 018 480 |  | 7 018 480 | 7 018 480 |
+| + | Consommation |  | 6 816 367 | 6 816 367 |  | 6 561 266 | 6 561 266 |
+| Total des crédits prévus en LFI * |  | 290 000 | 233 197 100 | 233 487 100 | 290 000 | 224 076 100 | 224 366 100 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -1 450 | -1 132 809 | -1 134 259 | -1 450 | \+3 304 926 | \+3 303 476 |
+| Total des crédits ouverts |  | 288 550 | 232 064 291 | 232 352 841 | 288 550 | 227 381 026 | 227 669 576 |
+| Total des crédits consommés |  | 87 974 | 225 978 069 | 226 066 044 | 87 974 | 216 293 926 | 216 381 901 |
+| Crédits ouverts - crédits consommés |  | \+200 576 | \+6 086 221 | \+6 286 797 | \+200 576 | \+11 087 100 | \+11 287 675 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4331,20 +4331,20 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p124-t174 pages=124 -->
+<!-- tableau id=p124-t174 pages=124 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENA - Ecole nationale d'administration | 0 | 403 | 14 | 3 | 3 | 0 |
-| + | 0 | 432 | 15 | 4 | 3 | 0 |
-| + | 0 | 405 | 15 | 5 | 5 | 0 |
-| IRA - Instituts régionaux d'administration | 0 | 639 | 2 | 0 | 1 | 0 |
-| + | 0 | 648 | 5 | 0 | 5 | 0 |
-| + | 0 | 627 | 0 | 0 | 0 | 0 |
-| Total | 0 | 1 042 | 16 | 3 | 4 | 0 |
-| + | 0 | 1 080 | 20 | 4 | 8 | 0 |
-| + | 0 | 1 032 | 15 | 5 | 5 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENA - Ecole nationale d'administration | Réalisation 2020 | 0 | 403 | 14 | 3 | 3 | 0 |
+| + | Prévision 2021 | 0 | 432 | 15 | 4 | 3 | 0 |
+| + | Réalisation 2021 | 0 | 405 | 15 | 5 | 5 | 0 |
+| IRA - Instituts régionaux d'administration | Réalisation 2020 | 0 | 639 | 2 | 0 | 1 | 0 |
+| + | Prévision 2021 | 0 | 648 | 5 | 0 | 5 | 0 |
+| + | Réalisation 2021 | 0 | 627 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 0 | 1 042 | 16 | 3 | 4 | 0 |
+| + | Prévision 2021 | 0 | 1 080 | 20 | 4 | 8 | 0 |
+| + | Réalisation 2021 | 0 | 1 032 | 15 | 5 | 5 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -4539,30 +4539,30 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p127-t682 pages=127-128 unite="(en milliers d'euros)" -->
+<!-- tableau id=p127-t682 pages=127-128 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Actions internationales et européennes | 1 150 | 511 | 525 | 0 | 0 | 0 | 0 | 1 660 | 1 674 |
-| + | 1 180 | 626 | 678 | 0 | 0 | 0 | 0 | 1 806 | 1 858 |
-| Formations continues | 2 801 | 1 249 | 1 309 | 0 | 0 | 0 | 0 | 4 050 | 4 110 |
-| + | 2 712 | 1 190 | 1 135 | 0 | 0 | 0 | 0 | 3 902 | 3 847 |
-| Formations des élèves de l'ENA en formation | 10 969 | 1 509 | 1 381 | 0 | 0 | 5 | 5 | 12 483 | 12 355 |
-| + | 10 995 | 1 211 | 1 208 | 0 | 0 | 3 | 3 | 12 208 | 12 205 |
-| initiale |  |  |  |  |  |  |  |  |  |
-| Préparation aux concours de | 7 254 | 732 | 848 | 0 | 0 | 10 | 10 | 7 995 | 8 111 |
-| + | 6 991 | 1 051 | 867 | 0 | 0 | 19 | 19 | 8 062 | 7 877 |
-| l'encadrement supérieur |  |  |  |  |  |  |  |  |  |
-| Recherche et publications | 713 | 149 | 154 | 0 | 0 | 0 | 0 | 862 | 867 |
-| + | 630 | 73 | 78 | 0 | 0 | 0 | 0 | 703 | 708 |
-| Recrutement des élèves de l'ENA (3 | 776 | 357 | 292 | 0 | 0 | 0 | 0 | 1 133 | 1 068 |
-| + | 818 | 365 | 358 | 0 | 0 | 0 | 0 | 1 184 | 1 177 |
-| concours) |  |  |  |  |  |  |  |  |  |
-| Support | 6 100 | 3 572 | 3 309 | 0 | 0 | 980 | 885 | 10 652 | 10 293 |
-| + | 5 138 | 3 374 | 3 161 | 0 | 0 | 926 | 642 | 9 437 | 8 940 |
-| Total | 29 763 | 8 078 | 7 816 | 0 | 0 | 995 | 900 | 38 836 | 38 479 |
-| + | 28 463 | 7 892 | 7 485 | 0 | 0 | 947 | 663 | 37 302 | 36 611 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions internationales et européennes | Budget initial | 1 150 | 511 | 525 | 0 | 0 | 0 | 0 | 1 660 | 1 674 |
+| + | Compte financier * | 1 180 | 626 | 678 | 0 | 0 | 0 | 0 | 1 806 | 1 858 |
+| Formations continues | Budget initial | 2 801 | 1 249 | 1 309 | 0 | 0 | 0 | 0 | 4 050 | 4 110 |
+| + | Compte financier * | 2 712 | 1 190 | 1 135 | 0 | 0 | 0 | 0 | 3 902 | 3 847 |
+| Formations des élèves de l'ENA en formation | Budget initial | 10 969 | 1 509 | 1 381 | 0 | 0 | 5 | 5 | 12 483 | 12 355 |
+| + | Compte financier * | 10 995 | 1 211 | 1 208 | 0 | 0 | 3 | 3 | 12 208 | 12 205 |
+| + initiale |  |  |  |  |  |  |  |  |  |  |
+| Préparation aux concours de | Budget initial | 7 254 | 732 | 848 | 0 | 0 | 10 | 10 | 7 995 | 8 111 |
+| + | Compte financier * | 6 991 | 1 051 | 867 | 0 | 0 | 19 | 19 | 8 062 | 7 877 |
+| + l'encadrement supérieur |  |  |  |  |  |  |  |  |  |  |
+| Recherche et publications | Budget initial | 713 | 149 | 154 | 0 | 0 | 0 | 0 | 862 | 867 |
+| + | Compte financier * | 630 | 73 | 78 | 0 | 0 | 0 | 0 | 703 | 708 |
+| Recrutement des élèves de l'ENA (3 | Budget initial | 776 | 357 | 292 | 0 | 0 | 0 | 0 | 1 133 | 1 068 |
+| + | Compte financier * | 818 | 365 | 358 | 0 | 0 | 0 | 0 | 1 184 | 1 177 |
+| + concours) |  |  |  |  |  |  |  |  |  |  |
+| Support | Budget initial | 6 100 | 3 572 | 3 309 | 0 | 0 | 980 | 885 | 10 652 | 10 293 |
+| + | Compte financier * | 5 138 | 3 374 | 3 161 | 0 | 0 | 926 | 642 | 9 437 | 8 940 |
+| Total | Budget initial | 29 763 | 8 078 | 7 816 | 0 | 0 | 995 | 900 | 38 836 | 38 479 |
+| + | Compte financier * | 28 463 | 7 892 | 7 485 | 0 | 0 | 947 | 663 | 37 302 | 36 611 |
 
 * Voté
 <!-- /tableau -->
@@ -4820,19 +4820,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p133-t568 pages=133 unite="(en milliers d'euros)" -->
+<!-- tableau id=p133-t568 pages=133 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FORMATION | 455 | 1 358 | 1 358 | 0 | 0 | 0 | 0 | 1 813 | 1 813 |
-| CONTINUE | 349 | 1 514 | 1 456 | 0 | 0 | 0 | 395 | 1 863 | 2 200 |
-| FORMATION INITIALE | 27 118 | 2 529 | 2 529 | 0 | 0 | 0 | 0 | 29 647 | 29 647 |
-| + | 25 217 | 2 016 | 1 742 | 0 | 0 | 0 | 0 | 27 233 | 26 959 |
-| SOUTIEN | 8 897 | 2 249 | 2 130 | 0 | 0 | 2 301 | 2 115 | 13 448 | 13 143 |
-| + | 8 608 | 2 278 | 2 098 | 0 | 0 | 1 919 | 1 500 | 12 806 | 12 207 |
-| Total | 36 470 | 6 136 | 6 018 | 0 | 0 | 2 301 | 2 115 | 44 908 | 44 603 |
-| + | 34 174 | 5 807 | 5 297 | 0 | 0 | 1 919 | 1 895 | 41 901 | 41 367 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FORMATION |  | 455 | 1 358 | 1 358 | 0 | 0 | 0 | 0 | 1 813 | 1 813 |
+| CONTINUE |  | 349 | 1 514 | 1 456 | 0 | 0 | 0 | 395 | 1 863 | 2 200 |
+| FORMATION INITIALE | Budget initial | 27 118 | 2 529 | 2 529 | 0 | 0 | 0 | 0 | 29 647 | 29 647 |
+| + | Compte financier * | 25 217 | 2 016 | 1 742 | 0 | 0 | 0 | 0 | 27 233 | 26 959 |
+| SOUTIEN | Budget initial | 8 897 | 2 249 | 2 130 | 0 | 0 | 2 301 | 2 115 | 13 448 | 13 143 |
+| + | Compte financier * | 8 608 | 2 278 | 2 098 | 0 | 0 | 1 919 | 1 500 | 12 806 | 12 207 |
+| Total | Budget initial | 36 470 | 6 136 | 6 018 | 0 | 0 | 2 301 | 2 115 | 44 908 | 44 603 |
+| + | Compte financier * | 34 174 | 5 807 | 5 297 | 0 | 0 | 1 919 | 1 895 | 41 901 | 41 367 |
 
 * Voté
 <!-- /tableau -->

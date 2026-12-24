@@ -275,40 +275,40 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t242 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 219 Sport | 225 150 244 | 239 482 088 | 236 151 773 | 252 839 402 |
-| + | 245 873 680 | 239 490 416 | 246 668 316 | 243 548 561 |
-| › 01 Promotion du sport pour le plus grand nombre | 29 992 773 | 32 184 500 | 29 992 773 | 32 184 500 |
-| + | 32 294 995 | 34 363 604 | 31 890 475 | 33 904 780 |
-| › 02 Développement du sport de haut niveau | 160 889 471 | 172 862 588 | 171 891 000 | 186 219 902 |
-| + | 174 571 640 | 165 445 219 | 175 767 945 | 170 008 032 |
-| › 03 Prévention par le sport et protection des sportifs | 15 022 000 | 16 029 000 | 15 022 000 | 16 029 000 |
-| + | 17 400 386 | 17 506 417 | 17 449 070 | 17 447 536 |
-| › 04 Promotion des métiers du sport | 19 246 000 | 18 406 000 | 19 246 000 | 18 406 000 |
-| + | 21 606 659 | 22 175 176 | 21 560 826 | 22 188 213 |
-| 163 Jeunesse et vie associative | 119 520 380 | 192 582 806 | 120 165 380 | 193 085 121 |
-| + | 143 867 122 | 175 633 338 | 144 919 460 | 176 267 621 |
-| › 01 Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 15 946 100 | 52 250 400 | 15 946 100 | 52 250 400 |
-| + | 14 888 062 | 47 191 511 | 15 403 155 | 47 488 706 |
-| › 02 Promotion des actions et expérimentations en faveur de la jeunesse | 49 741 500 | 91 465 266 | 50 280 500 | 91 967 581 |
-| + (libellé modifié) | 79 516 110 | 82 369 873 | 80 185 242 | 82 612 929 |
-| › 03 Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation (libellé modifié) | 53 832 780 | 48 867 140 | 53 938 780 | 48 867 140 |
-| + | 49 462 950 | 46 071 954 | 49 331 063 | 46 165 986 |
-| › 05 Promotion de l’animation et de l’encadrement associatif (ancien) | 0 |  | 0 |  |
-| 210 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative | 484 311 915 | 420 827 442 | 445 843 475 | 428 811 832 |
-| + | 464 140 573 | 378 716 852 | 433 925 877 | 380 438 830 |
-| › 01 Personnels du programme "Sport" | 236 248 691 | 220 119 488 | 236 248 691 | 220 119 488 |
-| + | 229 943 990 | 213 682 603 | 229 943 990 | 213 682 603 |
-| › 02 Personnels du programme "Jeunesse et vie associative" | 36 463 778 | 36 990 816 | 36 463 778 | 36 990 816 |
-| + | 35 872 516 | 36 980 825 | 35 872 516 | 36 980 825 |
-| › 03 Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 120 343 468 | 121 683 850 | 120 343 468 | 121 683 850 |
-| + | 117 384 648 | 121 077 307 | 117 384 648 | 121 077 307 |
-| › 04 Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels | 4 485 677 | 3 691 470 | 4 485 677 | 3 697 221 |
-| + | 3 362 543 | 243 889 | 3 096 883 | 243 841 |
-| › 05 Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés | 86 770 301 | 38 341 818 | 48 301 861 | 46 320 457 |
-| + | 77 576 876 | 6 732 228 | 47 627 840 | 8 454 254 |
+<!-- tableau id=p013-t242 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 219 Sport | Prévision LFI y.c. FDC et ADP | 225 150 244 | 239 482 088 | 236 151 773 | 252 839 402 |
+| + | Consommation | 245 873 680 | 239 490 416 | 246 668 316 | 243 548 561 |
+| › 01 Promotion du sport pour le plus grand nombre | Prévision LFI y.c. FDC et ADP | 29 992 773 | 32 184 500 | 29 992 773 | 32 184 500 |
+| + | Consommation | 32 294 995 | 34 363 604 | 31 890 475 | 33 904 780 |
+| › 02 Développement du sport de haut niveau | Prévision LFI y.c. FDC et ADP | 160 889 471 | 172 862 588 | 171 891 000 | 186 219 902 |
+| + | Consommation | 174 571 640 | 165 445 219 | 175 767 945 | 170 008 032 |
+| › 03 Prévention par le sport et protection des sportifs | Prévision LFI y.c. FDC et ADP | 15 022 000 | 16 029 000 | 15 022 000 | 16 029 000 |
+| + | Consommation | 17 400 386 | 17 506 417 | 17 449 070 | 17 447 536 |
+| › 04 Promotion des métiers du sport | Prévision LFI y.c. FDC et ADP | 19 246 000 | 18 406 000 | 19 246 000 | 18 406 000 |
+| + | Consommation | 21 606 659 | 22 175 176 | 21 560 826 | 22 188 213 |
+| 163 Jeunesse et vie associative | Prévision LFI y.c. FDC et ADP | 119 520 380 | 192 582 806 | 120 165 380 | 193 085 121 |
+| + | Consommation | 143 867 122 | 175 633 338 | 144 919 460 | 176 267 621 |
+| › 01 Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | Prévision LFI y.c. FDC et ADP | 15 946 100 | 52 250 400 | 15 946 100 | 52 250 400 |
+| + | Consommation | 14 888 062 | 47 191 511 | 15 403 155 | 47 488 706 |
+| › 02 Promotion des actions et expérimentations en faveur de la jeunesse | Prévision LFI y.c. FDC et ADP | 49 741 500 | 91 465 266 | 50 280 500 | 91 967 581 |
+| + (libellé modifié) | Consommation | 79 516 110 | 82 369 873 | 80 185 242 | 82 612 929 |
+| › 03 Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation (libellé modifié) | Prévision LFI y.c. FDC et ADP | 53 832 780 | 48 867 140 | 53 938 780 | 48 867 140 |
+| + | Consommation | 49 462 950 | 46 071 954 | 49 331 063 | 46 165 986 |
+| › 05 Promotion de l’animation et de l’encadrement associatif (ancien) |  | 0 |  | 0 |  |
+| 210 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 484 311 915 | 420 827 442 | 445 843 475 | 428 811 832 |
+| + | Consommation | 464 140 573 | 378 716 852 | 433 925 877 | 380 438 830 |
+| › 01 Personnels du programme "Sport" | Prévision LFI y.c. FDC et ADP | 236 248 691 | 220 119 488 | 236 248 691 | 220 119 488 |
+| + | Consommation | 229 943 990 | 213 682 603 | 229 943 990 | 213 682 603 |
+| › 02 Personnels du programme "Jeunesse et vie associative" | Prévision LFI y.c. FDC et ADP | 36 463 778 | 36 990 816 | 36 463 778 | 36 990 816 |
+| + | Consommation | 35 872 516 | 36 980 825 | 35 872 516 | 36 980 825 |
+| › 03 Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI y.c. FDC et ADP | 120 343 468 | 121 683 850 | 120 343 468 | 121 683 850 |
+| + | Consommation | 117 384 648 | 121 077 307 | 117 384 648 | 121 077 307 |
+| › 04 Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels | Prévision LFI y.c. FDC et ADP | 4 485 677 | 3 691 470 | 4 485 677 | 3 697 221 |
+| + | Consommation | 3 362 543 | 243 889 | 3 096 883 | 243 841 |
+| › 05 Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés | Prévision LFI y.c. FDC et ADP | 86 770 301 | 38 341 818 | 48 301 861 | 46 320 457 |
+| + | Consommation | 77 576 876 | 6 732 228 | 47 627 840 | 8 454 254 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -316,49 +316,49 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t242 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 219 / Sport | 225 150 244 | 239 482 088 | 236 151 773 | 252 839 402 |
-| + | 245 873 680 | 239 490 416 | 246 668 316 | 243 548 561 |
-| › Titre 3. Dépenses de fonctionnement | 27 364 471 | 48 285 537 | 27 468 471 | 48 989 537 |
-| + | 55 841 535 | 57 753 763 | 49 282 820 | 59 906 076 |
-| › Titre 5. Dépenses d’investissement | 34 270 000 | 26 004 645 | 45 167 529 | 38 657 959 |
-| + | 14 729 344 | 22 928 986 | 22 066 138 | 24 902 758 |
-| › Titre 6. Dépenses d’intervention | 163 515 773 | 165 191 906 | 163 515 773 | 165 191 906 |
-| + | 175 302 801 | 158 807 667 | 175 319 358 | 158 739 727 |
-| 163 / Jeunesse et vie associative | 119 520 380 | 192 582 806 | 120 165 380 | 193 085 121 |
-| + | 143 867 122 | 175 633 338 | 144 919 460 | 176 267 621 |
-| › Titre 3. Dépenses de fonctionnement | 8 447 180 | 6 515 433 | 8 446 180 | 6 515 433 |
-| + | 7 704 893 | 30 373 833 | 7 470 977 | 30 688 311 |
-| › Titre 5. Dépenses d’investissement |  |  | 106 000 |  |
-| + | 0 | 0 | 106 638 | 14 096 |
-| › Titre 6. Dépenses d’intervention | 111 073 200 | 186 067 373 | 111 613 200 | 186 569 688 |
-| + | 136 162 229 | 145 259 505 | 137 341 845 | 145 565 214 |
-| 210 / Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative | 484 311 915 | 420 827 442 | 445 843 475 | 428 811 832 |
-| + | 464 140 573 | 378 716 852 | 433 925 877 | 380 438 830 |
-| Titre 2. Dépenses de personnel | 393 941 614 | 378 912 672 | 393 941 614 | 378 912 672 |
-| + | 383 357 547 | 371 834 471 | 383 357 547 | 371 834 471 |
-| Autres dépenses : | 90 370 301 | 41 914 770 | 51 901 861 | 49 899 160 |
-| + | 80 783 026 | 6 882 381 | 50 568 330 | 8 604 359 |
-| Titre 3. Dépenses de fonctionnement | 88 016 472 | 40 321 770 | 49 653 972 | 47 697 160 |
-| + | 78 313 306 | 6 304 957 | 47 332 377 | 7 268 213 |
-| Titre 5. Dépenses d’investissement | 2 353 829 | 1 593 000 | 2 247 889 | 2 202 000 |
-| + | 2 462 358 | 577 424 | 3 235 953 | 1 336 146 |
-| Titre 6. Dépenses d’intervention | 7 362 |  | 0 |  |
-| Total des crédits prévus | 828 982 539 | 852 892 336 | 802 160 628 | 874 736 355 |
-| Total des crédits consommés | 853 881 375 | 793 840 606 | 825 513 653 | 800 255 012 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 393 941 614 | 378 912 672 | 393 941 614 | 378 912 672 |
-| + | 383 357 547 | 371 834 471 | 383 357 547 | 371 834 471 |
-| Autres dépenses : | 435 040 925 | 473 979 664 | 408 219 014 | 495 823 683 |
-| + | 470 523 828 | 422 006 135 | 442 156 106 | 428 420 541 |
-| Titre 3. Dépenses de fonctionnement | 123 828 123 | 95 122 740 | 85 568 623 | 103 202 130 |
-| + | 141 859 734 | 94 432 553 | 104 086 174 | 97 862 600 |
-| Titre 5. Dépenses d’investissement | 36 623 829 | 27 597 645 | 47 521 418 | 40 859 959 |
-| + | 17 191 702 | 23 506 410 | 25 408 729 | 26 253 000 |
-| Titre 6. Dépenses d’intervention | 274 588 973 | 351 259 279 | 275 128 973 | 351 761 594 |
-| + | 311 472 392 | 304 067 172 | 312 661 203 | 304 304 941 |
+<!-- tableau id=p014-t242 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 219 / Sport | Prévision LFI y.c. FDC et ADP | 225 150 244 | 239 482 088 | 236 151 773 | 252 839 402 |
+| + | Consommation | 245 873 680 | 239 490 416 | 246 668 316 | 243 548 561 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 27 364 471 | 48 285 537 | 27 468 471 | 48 989 537 |
+| + | Consommation | 55 841 535 | 57 753 763 | 49 282 820 | 59 906 076 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 34 270 000 | 26 004 645 | 45 167 529 | 38 657 959 |
+| + | Consommation | 14 729 344 | 22 928 986 | 22 066 138 | 24 902 758 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 163 515 773 | 165 191 906 | 163 515 773 | 165 191 906 |
+| + | Consommation | 175 302 801 | 158 807 667 | 175 319 358 | 158 739 727 |
+| 163 / Jeunesse et vie associative | Prévision LFI y.c. FDC et ADP | 119 520 380 | 192 582 806 | 120 165 380 | 193 085 121 |
+| + | Consommation | 143 867 122 | 175 633 338 | 144 919 460 | 176 267 621 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 8 447 180 | 6 515 433 | 8 446 180 | 6 515 433 |
+| + | Consommation | 7 704 893 | 30 373 833 | 7 470 977 | 30 688 311 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP |  |  | 106 000 |  |
+| + | Consommation | 0 | 0 | 106 638 | 14 096 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 111 073 200 | 186 067 373 | 111 613 200 | 186 569 688 |
+| + | Consommation | 136 162 229 | 145 259 505 | 137 341 845 | 145 565 214 |
+| 210 / Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 484 311 915 | 420 827 442 | 445 843 475 | 428 811 832 |
+| + | Consommation | 464 140 573 | 378 716 852 | 433 925 877 | 380 438 830 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 393 941 614 | 378 912 672 | 393 941 614 | 378 912 672 |
+| + | Consommation | 383 357 547 | 371 834 471 | 383 357 547 | 371 834 471 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 90 370 301 | 41 914 770 | 51 901 861 | 49 899 160 |
+| + | Consommation | 80 783 026 | 6 882 381 | 50 568 330 | 8 604 359 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 88 016 472 | 40 321 770 | 49 653 972 | 47 697 160 |
+| + | Consommation | 78 313 306 | 6 304 957 | 47 332 377 | 7 268 213 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 2 353 829 | 1 593 000 | 2 247 889 | 2 202 000 |
+| + | Consommation | 2 462 358 | 577 424 | 3 235 953 | 1 336 146 |
+| Titre 6. Dépenses d’intervention |  | 7 362 |  | 0 |  |
+| Total des crédits prévus |  | 828 982 539 | 852 892 336 | 802 160 628 | 874 736 355 |
+| Total des crédits consommés |  | 853 881 375 | 793 840 606 | 825 513 653 | 800 255 012 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 393 941 614 | 378 912 672 | 393 941 614 | 378 912 672 |
+| + | Consommation | 383 357 547 | 371 834 471 | 383 357 547 | 371 834 471 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 435 040 925 | 473 979 664 | 408 219 014 | 495 823 683 |
+| + | Consommation | 470 523 828 | 422 006 135 | 442 156 106 | 428 420 541 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 123 828 123 | 95 122 740 | 85 568 623 | 103 202 130 |
+| + | Consommation | 141 859 734 | 94 432 553 | 104 086 174 | 97 862 600 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 36 623 829 | 27 597 645 | 47 521 418 | 40 859 959 |
+| + | Consommation | 17 191 702 | 23 506 410 | 25 408 729 | 26 253 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 274 588 973 | 351 259 279 | 275 128 973 | 351 761 594 |
+| + | Consommation | 311 472 392 | 304 067 172 | 312 661 203 | 304 304 941 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -466,46 +466,46 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t254 pages=21 -->
+<!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Promotion du sport pour le plus grand nombre | 2 841 000 |  | 13 343 500 | 16 184 500 | 32 184 500 |
-| + |  | 4 658 850 | 432 041 | 29 272 713 | 34 363 604 |  |
-| 02 | Développement du sport de haut niveau | 34 428 242 | 23 254 645 | 112 329 701 | 170 012 588 | 172 862 588 |
-| + |  | 41 068 936 | 22 496 945 | 101 879 338 | 165 445 219 |  |
-| 03 | Prévention par le sport et protection des sportifs | 550 000 |  | 15 429 000 | 15 979 000 | 16 029 000 |
-| + |  | 846 897 |  | 16 659 520 | 17 506 417 |  |
-| 04 | Promotion des métiers du sport | 10 316 295 |  | 8 089 705 | 18 406 000 | 18 406 000 |
-| + |  | 11 179 080 |  | 10 996 096 | 22 175 176 |  |
-| Total des AE prévues en LFI |  | 48 135 537 | 23 254 645 | 149 191 906 | 220 582 088 | 239 482 088 |
-| Ouvertures par voie de FDC et ADP |  | \+19 613 554 |  |  | \+19 613 554 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+16 998 743 |  |  | \+16 998 743 |  |
-| Total des AE ouvertes |  | 257 194 385 |  |  | 257 194 385 |  |
-| Total des AE consommées |  | 57 753 763 | 22 928 986 | 158 807 667 | 239 490 416 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2010 | 2 841 000 |  | 13 343 500 | 16 184 500 | 32 184 500 |
+| + |  | Consommation 2010 | 4 658 850 | 432 041 | 29 272 713 | 34 363 604 |  |
+| 02 | Développement du sport de haut niveau | Prévision LFI 2010 | 34 428 242 | 23 254 645 | 112 329 701 | 170 012 588 | 172 862 588 |
+| + |  | Consommation 2010 | 41 068 936 | 22 496 945 | 101 879 338 | 165 445 219 |  |
+| 03 | Prévention par le sport et protection des sportifs | Prévision LFI 2010 | 550 000 |  | 15 429 000 | 15 979 000 | 16 029 000 |
+| + |  | Consommation 2010 | 846 897 |  | 16 659 520 | 17 506 417 |  |
+| 04 | Promotion des métiers du sport | Prévision LFI 2010 | 10 316 295 |  | 8 089 705 | 18 406 000 | 18 406 000 |
+| + |  | Consommation 2010 | 11 179 080 |  | 10 996 096 | 22 175 176 |  |
+| Total des AE prévues en LFI |  |  | 48 135 537 | 23 254 645 | 149 191 906 | 220 582 088 | 239 482 088 |
+| Ouvertures par voie de FDC et ADP |  |  | \+19 613 554 |  |  | \+19 613 554 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+16 998 743 |  |  | \+16 998 743 |  |
+| Total des AE ouvertes |  |  | 257 194 385 |  |  | 257 194 385 |  |
+| Total des AE consommées |  |  | 57 753 763 | 22 928 986 | 158 807 667 | 239 490 416 |  |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t502 pages=21 -->
+<!-- tableau id=p021-t502 pages=21 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Promotion du sport pour le plus grand nombre | 2 841 000 |  | 13 343 500 | 16 184 500 | 32 184 500 |
-| + |  | 4 788 650 | 0 | 29 116 130 | 33 904 780 |  |
-| 02 | Développement du sport de haut niveau | 35 132 242 | 35 017 959 | 112 329 701 | 182 479 902 | 186 219 902 |
-| + |  | 43 204 809 | 24 902 758 | 101 900 465 | 170 008 032 |  |
-| 03 | Prévention par le sport et protection des sportifs | 550 000 |  | 15 429 000 | 15 979 000 | 16 029 000 |
-| + |  | 775 601 |  | 16 671 935 | 17 447 536 |  |
-| 04 | Promotion des métiers du sport | 10 316 295 |  | 8 089 705 | 18 406 000 | 18 406 000 |
-| + |  | 11 137 016 |  | 11 051 197 | 22 188 213 |  |
-| Total des CP prévus en LFI |  | 48 839 537 | 35 017 959 | 149 191 906 | 233 049 402 | 252 839 402 |
-| Ouvertures par voie de FDC et ADP |  | \+21 685 470 |  |  | \+21 685 470 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 697 043 |  |  | -2 697 043 |  |
-| Total des CP ouverts |  | 252 037 829 |  |  | 252 037 829 |  |
-| Total des CP consommés |  | 59 906 076 | 24 902 758 | 158 739 727 | 243 548 561 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2010 | 2 841 000 |  | 13 343 500 | 16 184 500 | 32 184 500 |
+| + |  | Consommation 2010 | 4 788 650 | 0 | 29 116 130 | 33 904 780 |  |
+| 02 | Développement du sport de haut niveau | Prévision LFI 2010 | 35 132 242 | 35 017 959 | 112 329 701 | 182 479 902 | 186 219 902 |
+| + |  | Consommation 2010 | 43 204 809 | 24 902 758 | 101 900 465 | 170 008 032 |  |
+| 03 | Prévention par le sport et protection des sportifs | Prévision LFI 2010 | 550 000 |  | 15 429 000 | 15 979 000 | 16 029 000 |
+| + |  | Consommation 2010 | 775 601 |  | 16 671 935 | 17 447 536 |  |
+| 04 | Promotion des métiers du sport | Prévision LFI 2010 | 10 316 295 |  | 8 089 705 | 18 406 000 | 18 406 000 |
+| + |  | Consommation 2010 | 11 137 016 |  | 11 051 197 | 22 188 213 |  |
+| Total des CP prévus en LFI |  |  | 48 839 537 | 35 017 959 | 149 191 906 | 233 049 402 | 252 839 402 |
+| Ouvertures par voie de FDC et ADP |  |  | \+21 685 470 |  |  | \+21 685 470 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 697 043 |  |  | -2 697 043 |  |
+| Total des CP ouverts |  |  | 252 037 829 |  |  | 252 037 829 |  |
+| Total des CP consommés |  |  | 59 906 076 | 24 902 758 | 158 739 727 | 243 548 561 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -515,44 +515,40 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p022-t255 pages=22 -->
+<!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Promotion du sport pour le plus grand nombre | 2 341 000 |  | 23 841 773 | 26 182 773 | 29 992 773 |
-| + |  | 2 595 699 | 437 768 | 29 261 528 |  | 32 294 995 |
-| 02 | Développement du sport de haut niveau | 13 216 471 | 27 300 000 | 112 503 000 | 153 019 471 | 160 889 471 |
-| + |  | 41 873 152 | 14 291 576 | 118 406 912 |  | 174 571 640 |
-| 03 | Prévention par le sport et protection des sportifs | 550 000 |  | 14 422 000 | 14 972 000 | 15 022 000 |
-| + |  | 898 657 |  | 16 501 729 |  | 17 400 386 |
-| 04 | Promotion des métiers du sport | 10 307 000 |  | 8 939 000 | 19 246 000 | 19 246 000 |
-| + |  | 10 474 027 |  | 11 132 632 |  | 21 606 659 |
-| Total des AE prévues en LFI |  | 26 414 471 | 27 300 000 | 159 705 773 | 213 420 244 | 225 150 244 |
-| Total des AE consommées |  | 55 841 535 | 14 729 344 | 175 302 801 |  | 245 873 680 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2009 | 2 341 000 |  | 23 841 773 | 26 182 773 | 29 992 773 |
+| + |  | Consommation 2009 | 2 595 699 | 437 768 | 29 261 528 |  | 32 294 995 |
+| 02 | Développement du sport de haut niveau | Prévision LFI 2009 | 13 216 471 | 27 300 000 | 112 503 000 | 153 019 471 | 160 889 471 |
+| + |  | Consommation 2009 | 41 873 152 | 14 291 576 | 118 406 912 |  | 174 571 640 |
+| 03 | Prévention par le sport et protection des sportifs | Prévision LFI 2009 | 550 000 |  | 14 422 000 | 14 972 000 | 15 022 000 |
+| + |  | Consommation 2009 | 898 657 |  | 16 501 729 |  | 17 400 386 |
+| 04 | Promotion des métiers du sport | Prévision LFI 2009 | 10 307 000 |  | 8 939 000 | 19 246 000 | 19 246 000 |
+| + |  | Consommation 2009 | 10 474 027 |  | 11 132 632 |  | 21 606 659 |
+| Total des AE prévues en LFI |  |  | 26 414 471 | 27 300 000 | 159 705 773 | 213 420 244 | 225 150 244 |
+| Total des AE consommées |  |  | 55 841 535 | 14 729 344 | 175 302 801 |  | 245 873 680 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p022-t464 pages=22 -->
+<!-- tableau id=p022-t464 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Promotion du sport pour le plus grand nombre | 2 341 000 |  | 23 841 773 | 26 182 773 | 29 992 773 |
-| + |  | 2 698 899 | 0 | 29 191 576 |  | 31 890 475 |
-| 02 | Développement du sport de haut niveau | 13 320 471 | 38 467 529 | 112 503 000 | 164 291 000 | 171 891 000 |
-| + |  | 35 223 168 | 22 066 138 | 118 478 639 |  | 175 767 945 |
-| 03 | Prévention par le sport et protection des sportifs | 550 000 |  | 14 422 000 | 14 972 000 | 15 022 000 |
-| + |  | 934 076 |  | 16 514 994 |  | 17 449 070 |
-| 04 | Promotion des métiers du sport | 10 307 000 |  | 8 939 000 | 19 246 000 | 19 246 000 |
-| + |  | 10 426 677 |  | 11 134 149 |  | 21 560 826 |
-| Total des CP prévus en LFI |  | 26 518 471 | 38 467 529 | 159 705 773 | 224 691 773 | 236 151 773 |
-| Total des CP consommés |  | 49 282 820 | 22 066 138 | 175 319 358 |  | 246 668 316 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2009 | 2 341 000 |  | 23 841 773 | 26 182 773 | 29 992 773 |
+| + |  | Consommation 2009 | 2 698 899 | 0 | 29 191 576 |  | 31 890 475 |
+| 02 | Développement du sport de haut niveau | Prévision LFI 2009 | 13 320 471 | 38 467 529 | 112 503 000 | 164 291 000 | 171 891 000 |
+| + |  | Consommation 2009 | 35 223 168 | 22 066 138 | 118 478 639 |  | 175 767 945 |
+| 03 | Prévention par le sport et protection des sportifs | Prévision LFI 2009 | 550 000 |  | 14 422 000 | 14 972 000 | 15 022 000 |
+| + |  | Consommation 2009 | 934 076 |  | 16 514 994 |  | 17 449 070 |
+| 04 | Promotion des métiers du sport | Prévision LFI 2009 | 10 307 000 |  | 8 939 000 | 19 246 000 | 19 246 000 |
+| + |  | Consommation 2009 | 10 426 677 |  | 11 134 149 |  | 21 560 826 |
+| Total des CP prévus en LFI |  |  | 26 518 471 | 38 467 529 | 159 705 773 | 224 691 773 | 236 151 773 |
+| Total des CP consommés |  |  | 49 282 820 | 22 066 138 | 175 319 358 |  | 246 668 316 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -1300,24 +1296,24 @@ Parmi les titulaires d’un BEES 1er degré ou d’un BPJEPS « sport » en empl
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p047-t221 pages=47 -->
+<!-- tableau id=p047-t221 pages=47 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Promotion du sport pour le plus grand nombre |  | 16 184 500 | 32 184 500 |  | 16 184 500 | 32 184 500 |
-| + |  |  | 34 363 604 | 34 363 604 |  | 33 904 780 | 33 904 780 |
-| 02 | Développement du sport de haut niveau |  | 170 012 588 | 172 862 588 |  | 182 479 902 | 186 219 902 |
-| + |  |  | 165 445 219 | 165 445 219 |  | 170 008 032 | 170 008 032 |
-| 03 | Prévention par le sport et protection des sportifs |  | 15 979 000 | 16 029 000 |  | 15 979 000 | 16 029 000 |
-| + |  |  | 17 506 417 | 17 506 417 |  | 17 447 536 | 17 447 536 |
-| 04 | Promotion des métiers du sport |  | 18 406 000 | 18 406 000 |  | 18 406 000 | 18 406 000 |
-| + |  |  | 22 175 176 | 22 175 176 |  | 22 188 213 | 22 188 213 |
-| Total des crédits prévus en LFI |  |  | 220 582 088 | 239 482 088 |  | 233 049 402 | 252 839 402 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+36 612 297 | \+36 612 297 | 0 | \+18 988 427 | \+18 988 427 |
-| Total des crédits ouverts |  | 0 | 257 194 385 | 257 194 385 | 0 | 252 037 829 | 252 037 829 |
-| Total des crédits consommés |  |  | 239 490 416 | 239 490 416 |  | 243 548 561 | 243 548 561 |
-| Crédits consommés - crédits ouverts |  | 0 | -17 703 969 | -17 703 969 | 0 | -8 489 268 | -8 489 268 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Promotion du sport pour le plus grand nombre | Prévision LFI |  | 16 184 500 | 32 184 500 |  | 16 184 500 | 32 184 500 |
+| + |  | Consommation |  | 34 363 604 | 34 363 604 |  | 33 904 780 | 33 904 780 |
+| 02 | Développement du sport de haut niveau | Prévision LFI |  | 170 012 588 | 172 862 588 |  | 182 479 902 | 186 219 902 |
+| + |  | Consommation |  | 165 445 219 | 165 445 219 |  | 170 008 032 | 170 008 032 |
+| 03 | Prévention par le sport et protection des sportifs | Prévision LFI |  | 15 979 000 | 16 029 000 |  | 15 979 000 | 16 029 000 |
+| + |  | Consommation |  | 17 506 417 | 17 506 417 |  | 17 447 536 | 17 447 536 |
+| 04 | Promotion des métiers du sport | Prévision LFI |  | 18 406 000 | 18 406 000 |  | 18 406 000 | 18 406 000 |
+| + |  | Consommation |  | 22 175 176 | 22 175 176 |  | 22 188 213 | 22 188 213 |
+| Total des crédits prévus en LFI |  |  |  | 220 582 088 | 239 482 088 |  | 233 049 402 | 252 839 402 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+36 612 297 | \+36 612 297 | 0 | \+18 988 427 | \+18 988 427 |
+| Total des crédits ouverts |  |  | 0 | 257 194 385 | 257 194 385 | 0 | 252 037 829 | 252 037 829 |
+| Total des crédits consommés |  |  |  | 239 490 416 | 239 490 416 |  | 243 548 561 | 243 548 561 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -17 703 969 | -17 703 969 | 0 | -8 489 268 | -8 489 268 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
@@ -2073,27 +2069,27 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p066-t365 pages=66 unite="(en milliers d’euros)" -->
+<!-- tableau id=p066-t365 pages=66 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Autres formations | 802 | 1 477 |  | 20 | 2 299 |
-| + | 652 | 1 349 |  | 23 | 2 024 |
-| Fonctions support | 2 179 | 9 302 |  | 1 624 | 13 105 |
-| + | 1 771 | 8 497 |  | 1 851 | 12 119 |
-| Formations coeur de métier | 6 036 | 10 099 |  | 858 | 16 993 |
-| + | 4 905 | 9 225 |  | 978 | 15 108 |
-| Pôles ressources nationaux | 242 | 747 |  | 58 | 1 047 |
-| + | 197 | 682 |  | 66 | 945 |
-| Recherche et expertise | 188 | 336 |  | 12 | 536 |
-| + | 153 | 307 |  | 14 | 474 |
-| Soutien et vie associative | 2 163 | 5 244 |  | 362 | 7 769 |
-| + | 1 758 | 4 790 |  | 413 | 6 961 |
-| Sport de haut niveau | 5 000 | 8 204 |  | 1 465 | 14 669 |
-| + | 4 063 | 7 494 |  | 1 670 | 13 227 |
-| Total des crédits prévus | 16 610 | 35 409 |  | 4 399 | 56 418 |
-| Total des crédits consommés | 13 499 | 32 344 |  | 5 015 | 50 858 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autres formations | Prévision | 802 | 1 477 |  | 20 | 2 299 |
+| + | Consommation | 652 | 1 349 |  | 23 | 2 024 |
+| Fonctions support | Prévision | 2 179 | 9 302 |  | 1 624 | 13 105 |
+| + | Consommation | 1 771 | 8 497 |  | 1 851 | 12 119 |
+| Formations coeur de métier | Prévision | 6 036 | 10 099 |  | 858 | 16 993 |
+| + | Consommation | 4 905 | 9 225 |  | 978 | 15 108 |
+| Pôles ressources nationaux | Prévision | 242 | 747 |  | 58 | 1 047 |
+| + | Consommation | 197 | 682 |  | 66 | 945 |
+| Recherche et expertise | Prévision | 188 | 336 |  | 12 | 536 |
+| + | Consommation | 153 | 307 |  | 14 | 474 |
+| Soutien et vie associative | Prévision | 2 163 | 5 244 |  | 362 | 7 769 |
+| + | Consommation | 1 758 | 4 790 |  | 413 | 6 961 |
+| Sport de haut niveau | Prévision | 5 000 | 8 204 |  | 1 465 | 14 669 |
+| + | Consommation | 4 063 | 7 494 |  | 1 670 | 13 227 |
+| Total des crédits prévus |  | 16 610 | 35 409 |  | 4 399 | 56 418 |
+| Total des crédits consommés |  | 13 499 | 32 344 |  | 5 015 | 50 858 |
 <!-- /tableau -->
 
 La prévision 2010 est celle mentionnée dans le PAP 2011. La consommation retenue est celle des projets de comptes financiers 2010 qui seront soumis à la validation des conseils d’administration des CREPS au printemps 2011
@@ -2170,22 +2166,22 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p068-t681 pages=68-69 unite="(en milliers d’euros)" -->
+<!-- tableau id=p068-t681 pages=68-69 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Logistique et autre | 1 499 | 973 |  | 100 | 2 572 |
-| + | 1 499 | 1 243 |  | 100 | 2 842 |
-| Subvention de fonctionnement "Part nationale" |  |  | 36 000 |  | 36 000 |
-| + |  |  | 40 500 |  | 40 500 |
-| Subventions d’équipements |  |  | 92 073 |  | 92 073 |
-| + |  |  | 71 600 |  | 71 600 |
-| Subventions de fonctionnement "Part territoriale" |  |  | 138 000 |  | 138 000 |
-| + |  |  | 138 000 |  | 138 000 |
-| Total des crédits prévus 1 499 973 266 073 100 268 645 Total des crédits consommés 1 499 1 243 250 100 100 252 942 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2009 Prévision 2010 Réalisation 2010 (1) (2) |  |  |  |  |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  | 22 |  | 22 | 22 |
-| ›› - sous plafond |  | 22 |  | 22 | 22 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Logistique et autre | Prévision | 1 499 | 973 |  | 100 | 2 572 |
+| + | Consommation | 1 499 | 1 243 |  | 100 | 2 842 |
+| Subvention de fonctionnement "Part nationale" | Prévision |  |  | 36 000 |  | 36 000 |
+| + | Consommation |  |  | 40 500 |  | 40 500 |
+| Subventions d’équipements | Prévision |  |  | 92 073 |  | 92 073 |
+| + | Consommation |  |  | 71 600 |  | 71 600 |
+| Subventions de fonctionnement "Part territoriale" | Prévision |  |  | 138 000 |  | 138 000 |
+| + | Consommation |  |  | 138 000 |  | 138 000 |
+| Total des crédits prévus 1 499 973 266 073 100 268 645 Total des crédits consommés 1 499 1 243 250 100 100 252 942 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2009 Prévision 2010 Réalisation 2010 (1) (2) |  |  |  |  |  |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  | 22 |  | 22 | 22 |
+| ›› - sous plafond |  |  | 22 |  | 22 | 22 |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -2312,19 +2308,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p071-t378 pages=71 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t378 pages=71 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Formation | 620 | 3 686 |  | 664 | 4 970 |
-| + | 465 | 2 994 |  | 178 | 3 637 |
-| Non ventilé | 193 | 1 152 |  | 207 | 1 552 |
-| + | 151 | 974 |  | 58 | 1 183 |
-| Sport de haut niveau | 155 | 922 |  | 166 | 1 243 |
-| + | 122 | 784 |  | 46 | 952 |
-| Total des crédits prévus | 968 | 5 760 |  | 1 037 | 7 765 |
-| Total des crédits consommés | 738 | 4 752 |  | 282 | 5 772 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Formation | Prévision | 620 | 3 686 |  | 664 | 4 970 |
+| + | Consommation | 465 | 2 994 |  | 178 | 3 637 |
+| Non ventilé | Prévision | 193 | 1 152 |  | 207 | 1 552 |
+| + | Consommation | 151 | 974 |  | 58 | 1 183 |
+| Sport de haut niveau | Prévision | 155 | 922 |  | 166 | 1 243 |
+| + | Consommation | 122 | 784 |  | 46 | 952 |
+| Total des crédits prévus |  | 968 | 5 760 |  | 1 037 | 7 765 |
+| Total des crédits consommés |  | 738 | 4 752 |  | 282 | 5 772 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2410,19 +2406,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p073-t560 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t560 pages=73 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Formation | 4 524 | 2 503 |  | 277 | 7 304 |
-| + | 7 970 | 2 373 |  | 947 | 11 290 |
-| Logistique | 2 514 | 1 390 |  | 599 | 4 503 |
-| + | 2 543 | 1 318 |  | 618 | 4 479 |
-| Sport de haut niveau | 9 718 | 5 376 |  | 2 043 | 17 137 |
-| + | 6 444 | 5 098 |  | 2 554 | 14 096 |
-| Total des crédits prévus | 16 756 | 9 269 |  | 2 919 | 28 944 |
-| Total des crédits consommés | 16 957 | 8 789 |  | 4 119 | 29 865 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Formation | Prévision | 4 524 | 2 503 |  | 277 | 7 304 |
+| + | Consommation | 7 970 | 2 373 |  | 947 | 11 290 |
+| Logistique | Prévision | 2 514 | 1 390 |  | 599 | 4 503 |
+| + | Consommation | 2 543 | 1 318 |  | 618 | 4 479 |
+| Sport de haut niveau | Prévision | 9 718 | 5 376 |  | 2 043 | 17 137 |
+| + | Consommation | 6 444 | 5 098 |  | 2 554 | 14 096 |
+| Total des crédits prévus |  | 16 756 | 9 269 |  | 2 919 | 28 944 |
+| Total des crédits consommés |  | 16 957 | 8 789 |  | 4 119 | 29 865 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2780,46 +2776,42 @@ En matière de vie associative, le programme a été principalement consacré à
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p086-t254 pages=86 -->
+<!-- tableau id=p086-t254 pages=86 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 01 | Développement de la vie | 655 000 |  | 51 595 400 | 52 250 400 | 52 250 400 |
-| + | associative et promotion de l’engagement citoyen (libellé modifié) | 24 967 066 |  | 22 224 445 | 47 191 511 |  |
-| 02 | Promotion des actions et | 3 410 393 |  | 88 054 873 | 91 465 266 | 91 465 266 |
-| + | expérimentations en faveur de la jeunesse (libellé modifié) | 3 192 760 |  | 79 177 113 | 82 369 873 |  |
-| 03 | Promotion des actions en faveur de | 2 450 040 |  | 46 417 100 | 48 867 140 | 48 867 140 |
-| + | l’éducation populaire et des métiers de l’animation (libellé modifié) | 2 214 007 | 0 | 43 857 947 | 46 071 954 |  |
-| Total des AE prévues en LFI |  | 6 515 433 |  | 186 067 373 | 192 582 806 | 192 582 806 |
-| Ouvertures par voie de FDC et ADP |  |  | \+50 000 |  | \+50 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  | -16 530 312 |  | -16 530 312 |  |
-| Total des AE ouvertes |  |  | 176 102 494 |  | 176 102 494 |  |
-| Total des AE consommées |  | 30 373 833 | 0 | 145 259 505 | 175 633 338 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement de la vie | Prévision LFI 2010 | 655 000 |  | 51 595 400 | 52 250 400 | 52 250 400 |
+| + | associative et promotion de l’engagement citoyen (libellé modifié) | Consommation 2010 | 24 967 066 |  | 22 224 445 | 47 191 511 |  |
+| 02 | Promotion des actions et | Prévision LFI 2010 | 3 410 393 |  | 88 054 873 | 91 465 266 | 91 465 266 |
+| + | expérimentations en faveur de la jeunesse (libellé modifié) | Consommation 2010 | 3 192 760 |  | 79 177 113 | 82 369 873 |  |
+| 03 | Promotion des actions en faveur de | Prévision LFI 2010 | 2 450 040 |  | 46 417 100 | 48 867 140 | 48 867 140 |
+| + | l’éducation populaire et des métiers de l’animation (libellé modifié) | Consommation 2010 | 2 214 007 | 0 | 43 857 947 | 46 071 954 |  |
+| Total des AE prévues en LFI |  |  | 6 515 433 |  | 186 067 373 | 192 582 806 | 192 582 806 |
+| Ouvertures par voie de FDC et ADP |  |  |  | \+50 000 |  | \+50 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  |  | -16 530 312 |  | -16 530 312 |  |
+| Total des AE ouvertes |  |  |  | 176 102 494 |  | 176 102 494 |  |
+| Total des AE consommées |  |  | 30 373 833 | 0 | 145 259 505 | 175 633 338 |  |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p086-t511 pages=86 -->
+<!-- tableau id=p086-t511 pages=86 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 01 | Développement de la vie | 655 000 |  | 51 595 400 | 52 250 400 | 52 250 400 |
-| + | associative et promotion de l’engagement citoyen (libellé modifié) | 25 021 134 |  | 22 467 572 | 47 488 706 |  |
-| 02 | Promotion des actions et | 3 410 393 |  | 88 557 188 | 91 967 581 | 91 967 581 |
-| + | expérimentations en faveur de la jeunesse (libellé modifié) | 3 279 171 |  | 79 333 758 | 82 612 929 |  |
-| 03 | Promotion des actions en faveur de | 2 450 040 |  | 46 417 100 | 48 867 140 | 48 867 140 |
-| + | l’éducation populaire et des métiers de l’animation (libellé modifié) | 2 388 006 | 14 096 | 43 763 884 | 46 165 986 |  |
-| Total des CP prévus en LFI |  | 6 515 433 |  | 186 569 688 | 193 085 121 | 193 085 121 |
-| Ouvertures par voie de FDC et ADP |  |  | \+50 000 |  | \+50 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  | -16 394 643 |  | -16 394 643 |  |
-| Total des CP ouverts |  |  | 176 740 478 |  | 176 740 478 |  |
-| Total des CP consommés |  | 30 688 311 | 14 096 | 145 565 214 | 176 267 621 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement de la vie | Prévision LFI 2010 | 655 000 |  | 51 595 400 | 52 250 400 | 52 250 400 |
+| + | associative et promotion de l’engagement citoyen (libellé modifié) | Consommation 2010 | 25 021 134 |  | 22 467 572 | 47 488 706 |  |
+| 02 | Promotion des actions et | Prévision LFI 2010 | 3 410 393 |  | 88 557 188 | 91 967 581 | 91 967 581 |
+| + | expérimentations en faveur de la jeunesse (libellé modifié) | Consommation 2010 | 3 279 171 |  | 79 333 758 | 82 612 929 |  |
+| 03 | Promotion des actions en faveur de | Prévision LFI 2010 | 2 450 040 |  | 46 417 100 | 48 867 140 | 48 867 140 |
+| + | l’éducation populaire et des métiers de l’animation (libellé modifié) | Consommation 2010 | 2 388 006 | 14 096 | 43 763 884 | 46 165 986 |  |
+| Total des CP prévus en LFI |  |  | 6 515 433 |  | 186 569 688 | 193 085 121 | 193 085 121 |
+| Ouvertures par voie de FDC et ADP |  |  |  | \+50 000 |  | \+50 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  |  | -16 394 643 |  | -16 394 643 |  |
+| Total des CP ouverts |  |  |  | 176 740 478 |  | 176 740 478 |  |
+| Total des CP consommés |  |  | 30 688 311 | 14 096 | 145 565 214 | 176 267 621 |  |
 <!-- /tableau -->
 
 <!-- p. 87 -->
@@ -3420,22 +3412,22 @@ Le taux réalisé de 25% d’expérimentations contrôlées sur l’ensemble des
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p104-t221 pages=104 -->
+<!-- tableau id=p104-t221 pages=104 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie |  | 52 250 400 | 52 250 400 |  | 52 250 400 | 52 250 400 |
-| + | associative et promotion de l’engagement citoyen (libellé modifié) |  | 47 191 511 | 47 191 511 |  | 47 488 706 | 47 488 706 |
-| 02 | Promotion des actions et |  | 91 465 266 | 91 465 266 |  | 91 967 581 | 91 967 581 |
-| + | expérimentations en faveur de la jeunesse (libellé modifié) |  | 82 369 873 | 82 369 873 |  | 82 612 929 | 82 612 929 |
-| 03 | Promotion des actions en faveur |  | 48 867 140 | 48 867 140 |  | 48 867 140 | 48 867 140 |
-| + | de l’éducation populaire et des métiers de l’animation (libellé modifié) |  | 46 071 954 | 46 071 954 |  | 46 165 986 | 46 165 986 |
-| Total des crédits prévus en LFI |  |  | 192 582 806 | 192 582 806 |  | 193 085 121 | 193 085 121 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -16 480 312 | -16 480 312 | 0 | -16 344 643 | -16 344 643 |
-| Total des crédits ouverts |  | 0 | 176 102 494 | 176 102 494 | 0 | 176 740 478 | 176 740 478 |
-| Total des crédits consommés |  |  | 175 633 338 | 175 633 338 |  | 176 267 621 | 176 267 621 |
-| Crédits consommés - crédits ouverts |  | 0 | -469 156 | -469 156 | 0 | -472 857 | -472 857 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement de la vie | Prévision LFI |  | 52 250 400 | 52 250 400 |  | 52 250 400 | 52 250 400 |
+| + | associative et promotion de l’engagement citoyen (libellé modifié) | Consommation |  | 47 191 511 | 47 191 511 |  | 47 488 706 | 47 488 706 |
+| 02 | Promotion des actions et | Prévision LFI |  | 91 465 266 | 91 465 266 |  | 91 967 581 | 91 967 581 |
+| + | expérimentations en faveur de la jeunesse (libellé modifié) | Consommation |  | 82 369 873 | 82 369 873 |  | 82 612 929 | 82 612 929 |
+| 03 | Promotion des actions en faveur | Prévision LFI |  | 48 867 140 | 48 867 140 |  | 48 867 140 | 48 867 140 |
+| + | de l’éducation populaire et des métiers de l’animation (libellé modifié) | Consommation |  | 46 071 954 | 46 071 954 |  | 46 165 986 | 46 165 986 |
+| Total des crédits prévus en LFI |  |  |  | 192 582 806 | 192 582 806 |  | 193 085 121 | 193 085 121 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -16 480 312 | -16 480 312 | 0 | -16 344 643 | -16 344 643 |
+| Total des crédits ouverts |  |  | 0 | 176 102 494 | 176 102 494 | 0 | 176 740 478 | 176 740 478 |
+| Total des crédits consommés |  |  |  | 175 633 338 | 175 633 338 |  | 176 267 621 | 176 267 621 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -469 156 | -469 156 | 0 | -472 857 | -472 857 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
@@ -4628,30 +4620,28 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p140-t254 pages=140 -->
+<!-- tableau id=p140-t254 pages=140 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 01 | Personnels du programme "Sport" | 220 119 488 |  |  | 220 119 488 | 220 119 488 |
-| + |  | 213 682 603 |  |  | 213 682 603 |  |
-| 02 | Personnels du programme | 36 990 816 |  |  | 36 990 816 | 36 990 816 |
-| + | "Jeunesse et vie associative" | 36 980 825 |  |  | 36 980 825 |  |
-| 03 | Personnels du programme | 121 683 850 |  |  | 121 683 850 | 121 683 850 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 121 077 307 |  |  | 121 077 307 |  |
-| 04 | Recrutement dans les corps propres de l’administration de la | 118 518 | 3 572 952 |  | 3 691 470 | 3 691 470 |
-| + |  | 93 736 | 150 153 |  | 243 889 |  |
-|  | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de |  | 36 748 818 | 1 593 000 | 38 341 818 | 38 341 818 |
-| + |  |  | 6 154 804 | 577 424 | 6 732 228 |  |
-|  | l’administration centrale, des services déconcentrés |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 378 912 672 | 40 321 770 | 1 593 000 | 420 827 442 | 420 827 442 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+1 500 |  | \+1 500 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -4 170 758 | -35 521 766 |  | -39 692 524 |  |
-| Total des AE ouvertes |  | 374 741 914 | 6 394 504 |  | 381 136 418 |  |
-| Total des AE consommées |  | 371 834 471 | 6 304 957 | 577 424 | 378 716 852 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Personnels du programme "Sport" | Prévision LFI 2010 | 220 119 488 |  |  | 220 119 488 | 220 119 488 |
+| + |  | Consommation 2010 | 213 682 603 |  |  | 213 682 603 |  |
+| 02 | Personnels du programme | Prévision LFI 2010 | 36 990 816 |  |  | 36 990 816 | 36 990 816 |
+| + | "Jeunesse et vie associative" | Consommation 2010 | 36 980 825 |  |  | 36 980 825 |  |
+| 03 | Personnels du programme | Prévision LFI 2010 | 121 683 850 |  |  | 121 683 850 | 121 683 850 |
+| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2010 | 121 077 307 |  |  | 121 077 307 |  |
+| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2010 | 118 518 | 3 572 952 |  | 3 691 470 | 3 691 470 |
+| + |  | Consommation 2010 | 93 736 | 150 153 |  | 243 889 |  |
+| + | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |  |
+| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2010 |  | 36 748 818 | 1 593 000 | 38 341 818 | 38 341 818 |
+| + |  | Consommation 2010 |  | 6 154 804 | 577 424 | 6 732 228 |  |
+| + | l’administration centrale, des services déconcentrés |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 378 912 672 | 40 321 770 | 1 593 000 | 420 827 442 | 420 827 442 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 500 |  | \+1 500 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -4 170 758 | -35 521 766 |  | -39 692 524 |  |
+| Total des AE ouvertes |  |  | 374 741 914 | 6 394 504 |  | 381 136 418 |  |
+| Total des AE consommées |  |  | 371 834 471 | 6 304 957 | 577 424 | 378 716 852 |  |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -4659,30 +4649,28 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p141-t254 pages=141 -->
+<!-- tableau id=p141-t254 pages=141 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 01 | Personnels du programme "Sport" | 220 119 488 |  |  | 220 119 488 | 220 119 488 |
-| + |  | 213 682 603 |  |  | 213 682 603 |  |
-| 02 | Personnels du programme | 36 990 816 |  |  | 36 990 816 | 36 990 816 |
-| + | "Jeunesse et vie associative" | 36 980 825 |  |  | 36 980 825 |  |
-| 03 | Personnels du programme | 121 683 850 |  |  | 121 683 850 | 121 683 850 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 121 077 307 |  |  | 121 077 307 |  |
-| 04 | Recrutement dans les corps propres de l’administration de la | 118 518 | 3 578 703 |  | 3 697 221 | 3 697 221 |
-| + |  | 93 736 | 150 105 |  | 243 841 |  |
-|  | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de |  | 44 118 457 | 2 202 000 | 46 320 457 | 46 320 457 |
-| + |  |  | 7 118 108 | 1 336 146 | 8 454 254 |  |
-|  | l’administration centrale, des services déconcentrés |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 378 912 672 | 47 697 160 | 2 202 000 | 428 811 832 | 428 811 832 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+1 500 |  | \+1 500 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -4 170 758 | -41 484 030 |  | -45 654 788 |  |
-| Total des CP ouverts |  | 374 741 914 | 8 416 630 |  | 383 158 544 |  |
-| Total des CP consommés |  | 371 834 471 | 7 268 213 | 1 336 146 | 380 438 830 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Personnels du programme "Sport" | Prévision LFI 2010 | 220 119 488 |  |  | 220 119 488 | 220 119 488 |
+| + |  | Consommation 2010 | 213 682 603 |  |  | 213 682 603 |  |
+| 02 | Personnels du programme | Prévision LFI 2010 | 36 990 816 |  |  | 36 990 816 | 36 990 816 |
+| + | "Jeunesse et vie associative" | Consommation 2010 | 36 980 825 |  |  | 36 980 825 |  |
+| 03 | Personnels du programme | Prévision LFI 2010 | 121 683 850 |  |  | 121 683 850 | 121 683 850 |
+| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2010 | 121 077 307 |  |  | 121 077 307 |  |
+| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2010 | 118 518 | 3 578 703 |  | 3 697 221 | 3 697 221 |
+| + |  | Consommation 2010 | 93 736 | 150 105 |  | 243 841 |  |
+| + | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |  |
+| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2010 |  | 44 118 457 | 2 202 000 | 46 320 457 | 46 320 457 |
+| + |  | Consommation 2010 |  | 7 118 108 | 1 336 146 | 8 454 254 |  |
+| + | l’administration centrale, des services déconcentrés |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 378 912 672 | 47 697 160 | 2 202 000 | 428 811 832 | 428 811 832 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 500 |  | \+1 500 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -4 170 758 | -41 484 030 |  | -45 654 788 |  |
+| Total des CP ouverts |  |  | 374 741 914 | 8 416 630 |  | 383 158 544 |  |
+| Total des CP consommés |  |  | 371 834 471 | 7 268 213 | 1 336 146 | 380 438 830 |  |
 <!-- /tableau -->
 
 <!-- p. 142 -->
@@ -4692,52 +4680,48 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p142-t255 pages=142 -->
+<!-- tableau id=p142-t255 pages=142 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |  |
-| 01 | Personnels du programme "Sport" | 236 248 691 |  |  |  | 236 248 691 | 236 248 691 |
-| + |  | 229 943 990 |  |  |  |  | 229 943 990 |
-| 02 | Personnels du programme | 36 463 778 |  |  |  | 36 463 778 | 36 463 778 |
-| + | "Jeunesse et vie associative" | 35 872 516 |  |  |  |  | 35 872 516 |
-| 03 | Personnels du programme | 120 343 468 |  |  |  | 120 343 468 | 120 343 468 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 117 384 648 |  |  |  |  | 117 384 648 |
-| 04 | Recrutement dans les corps propres de l’administration de la | 885 677 | 3 600 000 |  |  | 4 485 677 | 4 485 677 |
-| + |  | 156 393 | 3 206 150 |  |  |  | 3 362 543 |
-|  | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de |  | 84 366 472 | 2 353 829 |  | 86 720 301 | 86 770 301 |
-| + |  |  | 75 107 156 | 2 462 358 | 7 362 |  | 77 576 876 |
-|  | l’administration centrale, des services déconcentrés |  |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 393 941 614 | 87 966 472 | 2 353 829 |  | 484 261 915 | 484 311 915 |
-| Total des AE consommées |  | 383 357 547 | 78 313 306 | 2 462 358 | 7 362 |  | 464 140 573 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Personnels du programme "Sport" | Prévision LFI 2009 | 236 248 691 |  |  |  | 236 248 691 | 236 248 691 |
+| + |  | Consommation 2009 | 229 943 990 |  |  |  |  | 229 943 990 |
+| 02 | Personnels du programme | Prévision LFI 2009 | 36 463 778 |  |  |  | 36 463 778 | 36 463 778 |
+| + | "Jeunesse et vie associative" | Consommation 2009 | 35 872 516 |  |  |  |  | 35 872 516 |
+| 03 | Personnels du programme | Prévision LFI 2009 | 120 343 468 |  |  |  | 120 343 468 | 120 343 468 |
+| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2009 | 117 384 648 |  |  |  |  | 117 384 648 |
+| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2009 | 885 677 | 3 600 000 |  |  | 4 485 677 | 4 485 677 |
+| + |  | Consommation 2009 | 156 393 | 3 206 150 |  |  |  | 3 362 543 |
+| + | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |  |  |
+| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2009 |  | 84 366 472 | 2 353 829 |  | 86 720 301 | 86 770 301 |
+| + |  | Consommation 2009 |  | 75 107 156 | 2 462 358 | 7 362 |  | 77 576 876 |
+| + | l’administration centrale, des services déconcentrés |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 393 941 614 | 87 966 472 | 2 353 829 |  | 484 261 915 | 484 311 915 |
+| Total des AE consommées |  |  | 383 357 547 | 78 313 306 | 2 462 358 | 7 362 |  | 464 140 573 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p142-t536 pages=142 -->
+<!-- tableau id=p142-t536 pages=142 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |  |
-| 01 | Personnels du programme "Sport" | 236 248 691 |  |  |  | 236 248 691 | 236 248 691 |
-| + |  | 229 943 990 |  |  |  |  | 229 943 990 |
-| 02 | Personnels du programme | 36 463 778 |  |  |  | 36 463 778 | 36 463 778 |
-| + | "Jeunesse et vie associative" | 35 872 516 |  |  |  |  | 35 872 516 |
-| 03 | Personnels du programme | 120 343 468 |  |  |  | 120 343 468 | 120 343 468 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 117 384 648 |  |  |  |  | 117 384 648 |
-| 04 | Recrutement dans les corps propres de l’administration de la | 885 677 | 3 600 000 |  |  | 4 485 677 | 4 485 677 |
-| + |  | 156 393 | 2 940 490 |  |  |  | 3 096 883 |
-|  | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de |  | 46 003 972 | 2 247 889 |  | 48 251 861 | 48 301 861 |
-| + |  |  | 44 391 887 | 3 235 953 | 0 |  | 47 627 840 |
-|  | l’administration centrale, des services déconcentrés |  |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 393 941 614 | 49 603 972 | 2 247 889 |  | 445 793 475 | 445 843 475 |
-| Total des CP consommés |  | 383 357 547 | 47 332 377 | 3 235 953 | 0 |  | 433 925 877 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Personnels du programme "Sport" | Prévision LFI 2009 | 236 248 691 |  |  |  | 236 248 691 | 236 248 691 |
+| + |  | Consommation 2009 | 229 943 990 |  |  |  |  | 229 943 990 |
+| 02 | Personnels du programme | Prévision LFI 2009 | 36 463 778 |  |  |  | 36 463 778 | 36 463 778 |
+| + | "Jeunesse et vie associative" | Consommation 2009 | 35 872 516 |  |  |  |  | 35 872 516 |
+| 03 | Personnels du programme | Prévision LFI 2009 | 120 343 468 |  |  |  | 120 343 468 | 120 343 468 |
+| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2009 | 117 384 648 |  |  |  |  | 117 384 648 |
+| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2009 | 885 677 | 3 600 000 |  |  | 4 485 677 | 4 485 677 |
+| + |  | Consommation 2009 | 156 393 | 2 940 490 |  |  |  | 3 096 883 |
+| + | jeunesse et des sports, formation et action sociale pour les personnels |  |  |  |  |  |  |  |
+| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2009 |  | 46 003 972 | 2 247 889 |  | 48 251 861 | 48 301 861 |
+| + |  | Consommation 2009 |  | 44 391 887 | 3 235 953 | 0 |  | 47 627 840 |
+| + | l’administration centrale, des services déconcentrés |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 393 941 614 | 49 603 972 | 2 247 889 |  | 445 793 475 | 445 843 475 |
+| Total des CP consommés |  |  | 383 357 547 | 47 332 377 | 3 235 953 | 0 |  | 433 925 877 |
 <!-- /tableau -->
 
 <!-- p. 143 -->
@@ -5132,26 +5116,26 @@ Dans le cadre de la certification des comptes de l'État, le déploiement et le 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p155-t221 pages=155 -->
+<!-- tableau id=p155-t221 pages=155 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Personnels du programme | 220 119 488 | 0 | 220 119 488 | 220 119 488 | 0 | 220 119 488 |
-| + | "Sport" | 213 682 603 | 0 | 213 682 603 | 213 682 603 | 0 | 213 682 603 |
-| 02 | Personnels du programme | 36 990 816 | 0 | 36 990 816 | 36 990 816 | 0 | 36 990 816 |
-| + | "Jeunesse et vie associative" | 36 980 825 | 0 | 36 980 825 | 36 980 825 | 0 | 36 980 825 |
-| 03 | Personnels du programme | 121 683 850 | 0 | 121 683 850 | 121 683 850 | 0 | 121 683 850 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 121 077 307 | 0 | 121 077 307 | 121 077 307 | 0 | 121 077 307 |
-| 04 | Recrutement dans les corps | 118 518 | 3 572 952 | 3 691 470 | 118 518 | 3 578 703 | 3 697 221 |
-| + | propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels | 93 736 | 150 153 | 243 889 | 93 736 | 150 105 | 243 841 |
-| 05 | Logistique, investissements et |  | 38 341 818 | 38 341 818 |  | 46 320 457 | 46 320 457 |
-| + | moyens généraux de l’administration centrale, des services déconcentrés |  | 6 732 228 | 6 732 228 |  | 8 454 254 | 8 454 254 |
-| Total des crédits prévus en LFI |  | 378 912 672 | 41 914 770 | 420 827 442 | 378 912 672 | 49 899 160 | 428 811 832 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -4 170 758 | -35 520 266 | -39 691 024 | -4 170 758 | -41 482 530 | -45 653 288 |
-| Total des crédits ouverts |  | 374 741 914 | 6 394 504 | 381 136 418 | 374 741 914 | 8 416 630 | 383 158 544 |
-| Total des crédits consommés |  | 371 834 471 | 6 882 381 | 378 716 852 | 371 834 471 | 8 604 359 | 380 438 830 |
-| Crédits consommés - crédits ouverts |  | -2 907 443 | \+487 877 | -2 419 566 | -2 907 443 | \+187 729 | -2 719 714 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Personnels du programme | Prévision LFI | 220 119 488 | 0 | 220 119 488 | 220 119 488 | 0 | 220 119 488 |
+| + | "Sport" | Consommation | 213 682 603 | 0 | 213 682 603 | 213 682 603 | 0 | 213 682 603 |
+| 02 | Personnels du programme | Prévision LFI | 36 990 816 | 0 | 36 990 816 | 36 990 816 | 0 | 36 990 816 |
+| + | "Jeunesse et vie associative" | Consommation | 36 980 825 | 0 | 36 980 825 | 36 980 825 | 0 | 36 980 825 |
+| 03 | Personnels du programme | Prévision LFI | 121 683 850 | 0 | 121 683 850 | 121 683 850 | 0 | 121 683 850 |
+| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation | 121 077 307 | 0 | 121 077 307 | 121 077 307 | 0 | 121 077 307 |
+| 04 | Recrutement dans les corps | Prévision LFI | 118 518 | 3 572 952 | 3 691 470 | 118 518 | 3 578 703 | 3 697 221 |
+| + | propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels | Consommation | 93 736 | 150 153 | 243 889 | 93 736 | 150 105 | 243 841 |
+| 05 | Logistique, investissements et | Prévision LFI |  | 38 341 818 | 38 341 818 |  | 46 320 457 | 46 320 457 |
+| + | moyens généraux de l’administration centrale, des services déconcentrés | Consommation |  | 6 732 228 | 6 732 228 |  | 8 454 254 | 8 454 254 |
+| Total des crédits prévus en LFI |  |  | 378 912 672 | 41 914 770 | 420 827 442 | 378 912 672 | 49 899 160 | 428 811 832 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -4 170 758 | -35 520 266 | -39 691 024 | -4 170 758 | -41 482 530 | -45 653 288 |
+| Total des crédits ouverts |  |  | 374 741 914 | 6 394 504 | 381 136 418 | 374 741 914 | 8 416 630 | 383 158 544 |
+| Total des crédits consommés |  |  | 371 834 471 | 6 882 381 | 378 716 852 | 371 834 471 | 8 604 359 | 380 438 830 |
+| Crédits consommés - crédits ouverts |  |  | -2 907 443 | \+487 877 | -2 419 566 | -2 907 443 | \+187 729 | -2 719 714 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

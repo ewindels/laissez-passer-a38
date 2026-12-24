@@ -102,15 +102,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p008-t243 pages=8 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Développement et transfert en agriculture |  | 70 553 250 | 70 553 250 |  |
-| + |  | 65 048 369 | 62 718 192 |  |
-| Recherche appliquée et innovation en agriculture |  | 76 946 750 | 76 946 750 |  |
-| + |  | 72 298 117 | 68 602 308 |  |
-| Total | 147 500 000 | 147 500 000 | 147 500 000 | 0 |
-| + | 137 100 584 | 137 346 486 | 131 320 500 | \+5 780 084 |
+<!-- tableau id=p008-t243 pages=8 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Développement et transfert en agriculture | Prévision LFI |  | 70 553 250 | 70 553 250 |  |
+| + | Exécution |  | 65 048 369 | 62 718 192 |  |
+| Recherche appliquée et innovation en agriculture | Prévision LFI |  | 76 946 750 | 76 946 750 |  |
+| + | Exécution |  | 72 298 117 | 68 602 308 |  |
+| Total | Prévision LFI | 147 500 000 | 147 500 000 | 147 500 000 | 0 |
+| + | Exécution | 137 100 584 | 137 346 486 | 131 320 500 | \+5 780 084 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -287,38 +287,38 @@ Les résultats définitifs ne seront connus par la DGPE qu’en juillet 2016 dè
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t255 pages=17 -->
+<!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 | 70 453 250 |
-| + |  | 65 003 571 | 65 003 571 |  |
-| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
-| + | 10 148 | 34 650 | 44 798 |  |
-| Total des AE prévues en LFI | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+692 638 |  | \+692 638 |  |
-| Total des AE ouvertes | 71 245 888 |  | 71 245 888 |  |
-| Total des AE consommées | 10 148 | 65 038 221 | 65 048 369 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2015 |  | 70 453 250 | 70 453 250 | 70 453 250 |
+| + | Consommation 2015 |  | 65 003 571 | 65 003 571 |  |
+| 02 – Fonction support | Prévision LFI 2015 | 100 000 |  | 100 000 | 100 000 |
+| + | Consommation 2015 | 10 148 | 34 650 | 44 798 |  |
+| Total des AE prévues en LFI |  | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+692 638 |  | \+692 638 |  |
+| Total des AE ouvertes |  | 71 245 888 |  | 71 245 888 |  |
+| Total des AE consommées |  | 10 148 | 65 038 221 | 65 048 369 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t459 pages=17 -->
+<!-- tableau id=p017-t459 pages=17 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 | 70 453 250 |
-| + |  | 62 678 591 | 62 678 591 |  |
-| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
-| + | 10 148 | 29 453 | 39 601 |  |
-| Total des CP prévus en LFI | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+8 758 911 |  | \+8 758 911 |  |
-| Total des CP ouverts | 79 312 161 |  | 79 312 161 |  |
-| Total des CP consommés | 10 148 | 62 708 044 | 62 718 192 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2015 |  | 70 453 250 | 70 453 250 | 70 453 250 |
+| + | Consommation 2015 |  | 62 678 591 | 62 678 591 |  |
+| 02 – Fonction support | Prévision LFI 2015 | 100 000 |  | 100 000 | 100 000 |
+| + | Consommation 2015 | 10 148 | 29 453 | 39 601 |  |
+| Total des CP prévus en LFI |  | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+8 758 911 |  | \+8 758 911 |  |
+| Total des CP ouverts |  | 79 312 161 |  | 79 312 161 |  |
+| Total des CP consommés |  | 10 148 | 62 708 044 | 62 718 192 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -328,32 +328,32 @@ Les résultats définitifs ne seront connus par la DGPE qu’en juillet 2016 dè
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 57 353 250 | 57 353 250 | 57 353 250 |
-| + | 13 750 | 62 784 340 |  | 62 798 090 |
-| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
-| + | 8 456 | 72 550 |  | 81 006 |
-| Total des AE prévues en LFI | 100 000 | 57 353 250 | 57 453 250 | 57 453 250 |
-| Total des AE consommées | 22 206 | 62 856 890 |  | 62 879 096 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2014 |  | 57 353 250 | 57 353 250 | 57 353 250 |
+| + | Consommation 2014 | 13 750 | 62 784 340 |  | 62 798 090 |
+| 02 – Fonction support | Prévision LFI 2014 | 100 000 |  | 100 000 | 100 000 |
+| + | Consommation 2014 | 8 456 | 72 550 |  | 81 006 |
+| Total des AE prévues en LFI |  | 100 000 | 57 353 250 | 57 453 250 | 57 453 250 |
+| Total des AE consommées |  | 22 206 | 62 856 890 |  | 62 879 096 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t421 pages=18 -->
+<!-- tableau id=p018-t421 pages=18 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 57 353 250 | 57 353 250 | 57 353 250 |
-| + | 13 750 | 62 180 433 |  | 62 194 183 |
-| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
-| + | 49 496 | 63 365 |  | 112 861 |
-| Total des CP prévus en LFI | 100 000 | 57 353 250 | 57 453 250 | 57 453 250 |
-| Total des CP consommés | 63 246 | 62 243 798 |  | 62 307 044 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2014 |  | 57 353 250 | 57 353 250 | 57 353 250 |
+| + | Consommation 2014 | 13 750 | 62 180 433 |  | 62 194 183 |
+| 02 – Fonction support | Prévision LFI 2014 | 100 000 |  | 100 000 | 100 000 |
+| + | Consommation 2014 | 49 496 | 63 365 |  | 112 861 |
+| Total des CP prévus en LFI |  | 100 000 | 57 353 250 | 57 453 250 | 57 453 250 |
+| Total des CP consommés |  | 63 246 | 62 243 798 |  | 62 307 044 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -410,20 +410,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p021-t224 pages=21 -->
+<!-- tableau id=p021-t224 pages=21 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 |  | 70 453 250 | 70 453 250 |
-| + |  | 65 003 571 | 65 003 571 |  | 62 678 591 | 62 678 591 |
-| 02 – Fonction support |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
-| + |  | 44 798 | 44 798 |  | 39 601 | 39 601 |
-| Total des crédits prévus en LFI |  | 70 553 250 | 70 553 250 |  | 70 553 250 | 70 553 250 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+692 638 | \+692 638 | 0 | \+8 758 911 | \+8 758 911 |
-| Total des crédits ouverts | 0 | 71 245 888 | 71 245 888 | 0 | 79 312 161 | 79 312 161 |
-| Total des crédits consommés |  | 65 048 369 | 65 048 369 |  | 62 718 192 | 62 718 192 |
-| Crédits ouverts - crédits consommés | 0 | \+6 197 519 | \+6 197 519 | 0 | \+16 593 969 | \+16 593 969 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI |  | 70 453 250 | 70 453 250 |  | 70 453 250 | 70 453 250 |
+| + | Consommation |  | 65 003 571 | 65 003 571 |  | 62 678 591 | 62 678 591 |
+| 02 – Fonction support | Prévision LFI |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
+| + | Consommation |  | 44 798 | 44 798 |  | 39 601 | 39 601 |
+| Total des crédits prévus en LFI |  |  | 70 553 250 | 70 553 250 |  | 70 553 250 | 70 553 250 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+692 638 | \+692 638 | 0 | \+8 758 911 | \+8 758 911 |
+| Total des crédits ouverts |  | 0 | 71 245 888 | 71 245 888 | 0 | 79 312 161 | 79 312 161 |
+| Total des crédits consommés |  |  | 65 048 369 | 65 048 369 |  | 62 718 192 | 62 718 192 |
+| Crédits ouverts - crédits consommés |  | 0 | \+6 197 519 | \+6 197 519 | 0 | \+16 593 969 | \+16 593 969 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -766,38 +766,38 @@ La part des appels à projets impliquant une unité mixte technologique (UMT) ou
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p033-t255 pages=33 -->
+<!-- tableau id=p033-t255 pages=33 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 | 76 546 750 |
-| + | 787 677 | 71 216 478 | 72 004 155 |  |
-| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
-| + | 217 890 | 76 072 | 293 962 |  |
-| Total des AE prévues en LFI | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+1 253 546 |  | \+1 253 546 |  |
-| Total des AE ouvertes | 78 200 296 |  | 78 200 296 |  |
-| Total des AE consommées | 1 005 567 | 71 292 550 | 72 298 117 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2015 |  | 76 546 750 | 76 546 750 | 76 546 750 |
+| + | Consommation 2015 | 787 677 | 71 216 478 | 72 004 155 |  |
+| 02 – Fonction support | Prévision LFI 2015 | 400 000 |  | 400 000 | 400 000 |
+| + | Consommation 2015 | 217 890 | 76 072 | 293 962 |  |
+| Total des AE prévues en LFI |  | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+1 253 546 |  | \+1 253 546 |  |
+| Total des AE ouvertes |  | 78 200 296 |  | 78 200 296 |  |
+| Total des AE consommées |  | 1 005 567 | 71 292 550 | 72 298 117 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t459 pages=33 -->
+<!-- tableau id=p033-t459 pages=33 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 | 76 546 750 |
-| + | 474 541 | 67 939 328 | 68 413 869 |  |
-| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
-| + | 125 382 | 63 057 | 188 439 |  |
-| Total des CP prévus en LFI | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+34 435 776 |  | \+34 435 776 |  |
-| Total des CP ouverts | 111 382 526 |  | 111 382 526 |  |
-| Total des CP consommés | 599 923 | 68 002 385 | 68 602 308 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2015 |  | 76 546 750 | 76 546 750 | 76 546 750 |
+| + | Consommation 2015 | 474 541 | 67 939 328 | 68 413 869 |  |
+| 02 – Fonction support | Prévision LFI 2015 | 400 000 |  | 400 000 | 400 000 |
+| + | Consommation 2015 | 125 382 | 63 057 | 188 439 |  |
+| Total des CP prévus en LFI |  | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+34 435 776 |  | \+34 435 776 |  |
+| Total des CP ouverts |  | 111 382 526 |  | 111 382 526 |  |
+| Total des CP consommés |  | 599 923 | 68 002 385 | 68 602 308 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -807,32 +807,32 @@ La part des appels à projets impliquant une unité mixte technologique (UMT) ou
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 67 646 750 | 67 646 750 | 67 646 750 |
-| + |  | 68 993 784 |  | 68 993 784 |
-| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
-| + | 98 404 | 45 395 |  | 143 799 |
-| Total des AE prévues en LFI | 400 000 | 67 646 750 | 68 046 750 | 68 046 750 |
-| Total des AE consommées | 98 404 | 69 039 179 |  | 69 137 583 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2014 |  | 67 646 750 | 67 646 750 | 67 646 750 |
+| + | Consommation 2014 |  | 68 993 784 |  | 68 993 784 |
+| 02 – Fonction support | Prévision LFI 2014 | 400 000 |  | 400 000 | 400 000 |
+| + | Consommation 2014 | 98 404 | 45 395 |  | 143 799 |
+| Total des AE prévues en LFI |  | 400 000 | 67 646 750 | 68 046 750 | 68 046 750 |
+| Total des AE consommées |  | 98 404 | 69 039 179 |  | 69 137 583 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t421 pages=34 -->
+<!-- tableau id=p034-t421 pages=34 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 67 646 750 | 67 646 750 | 67 646 750 |
-| + |  | 69 817 259 |  | 69 817 259 |
-| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
-| + | 220 557 | 53 606 |  | 274 163 |
-| Total des CP prévus en LFI | 400 000 | 67 646 750 | 68 046 750 | 68 046 750 |
-| Total des CP consommés | 220 557 | 69 870 865 |  | 70 091 422 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2014 |  | 67 646 750 | 67 646 750 | 67 646 750 |
+| + | Consommation 2014 |  | 69 817 259 |  | 69 817 259 |
+| 02 – Fonction support | Prévision LFI 2014 | 400 000 |  | 400 000 | 400 000 |
+| + | Consommation 2014 | 220 557 | 53 606 |  | 274 163 |
+| Total des CP prévus en LFI |  | 400 000 | 67 646 750 | 68 046 750 | 68 046 750 |
+| Total des CP consommés |  | 220 557 | 69 870 865 |  | 70 091 422 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -891,20 +891,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p037-t224 pages=37 -->
+<!-- tableau id=p037-t224 pages=37 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 |  | 76 546 750 | 76 546 750 |
-| + |  | 72 004 155 | 72 004 155 |  | 68 413 869 | 68 413 869 |
-| 02 – Fonction support |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
-| + |  | 293 962 | 293 962 |  | 188 439 | 188 439 |
-| Total des crédits prévus en LFI |  | 76 946 750 | 76 946 750 |  | 76 946 750 | 76 946 750 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+1 253 546 | \+1 253 546 | 0 | \+34 435 776 | \+34 435 776 |
-| Total des crédits ouverts | 0 | 78 200 296 | 78 200 296 | 0 | 111 382 526 | 111 382 526 |
-| Total des crédits consommés |  | 72 298 117 | 72 298 117 |  | 68 602 308 | 68 602 308 |
-| Crédits ouverts - crédits consommés | 0 | \+5 902 179 | \+5 902 179 | 0 | \+42 780 218 | \+42 780 218 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI |  | 76 546 750 | 76 546 750 |  | 76 546 750 | 76 546 750 |
+| + | Consommation |  | 72 004 155 | 72 004 155 |  | 68 413 869 | 68 413 869 |
+| 02 – Fonction support | Prévision LFI |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
+| + | Consommation |  | 293 962 | 293 962 |  | 188 439 | 188 439 |
+| Total des crédits prévus en LFI |  |  | 76 946 750 | 76 946 750 |  | 76 946 750 | 76 946 750 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 253 546 | \+1 253 546 | 0 | \+34 435 776 | \+34 435 776 |
+| Total des crédits ouverts |  | 0 | 78 200 296 | 78 200 296 | 0 | 111 382 526 | 111 382 526 |
+| Total des crédits consommés |  |  | 72 298 117 | 72 298 117 |  | 68 602 308 | 68 602 308 |
+| Crédits ouverts - crédits consommés |  | 0 | \+5 902 179 | \+5 902 179 | 0 | \+42 780 218 | \+42 780 218 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

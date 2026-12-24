@@ -231,35 +231,35 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t239 pages=11 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 278 605 877 | 4 365 695 818 | 4 278 605 877 | 4 365 695 818 |
-| + | 4 071 857 762 | 4 206 133 514 | 4 071 857 762 | 4 206 133 514 |
-| 03 – Régime de retraite du personnel de la SNCF | 3 450 066 342 | 3 464 399 821 | 3 450 066 342 | 3 464 399 821 |
-| + | 3 245 828 237 | 3 316 564 362 | 3 245 828 237 | 3 316 564 362 |
-| 04 – Régime de retraite du personnel de la RATP | 810 663 500 | 886 500 000 | 810 663 500 | 886 500 000 |
-| + | 809 755 292 | 874 750 000 | 809 755 292 | 874 750 000 |
-| 05 – Autres régimes | 17 876 035 | 14 795 997 | 17 876 035 | 14 795 997 |
-| + | 16 274 233 | 14 819 152 | 16 274 233 | 14 819 152 |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 802 009 370 | 787 337 160 | 802 009 370 | 787 337 160 |
-| + | 802 009 370 | 774 486 123 | 802 009 370 | 774 486 123 |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 802 009 370 | 787 337 160 | 802 009 370 | 787 337 160 |
-| + | 802 009 370 | 774 486 123 | 802 009 370 | 774 486 123 |
-| 195 – Régimes de retraite des mines, de la SEITA et divers | 1 056 304 524 | 1 075 655 467 | 1 056 304 524 | 1 075 655 467 |
-| + | 1 058 436 265 | 1 082 998 006 | 1 058 436 265 | 1 082 998 006 |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 925 032 362 | 920 407 980 | 925 032 362 | 920 407 980 |
-| + | 924 625 931 | 920 711 579 | 924 625 931 | 920 711 579 |
-| 02 – Régime de retraite de la SEITA | 130 421 498 | 129 449 070 | 130 421 498 | 129 449 070 |
-| + | 132 921 498 | 134 965 949 | 132 921 498 | 134 965 949 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 769 784 | 723 261 | 769 784 | 723 261 |
-| + | 818 000 | 683 000 | 818 000 | 683 000 |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 0 | 4 911 774 | 0 | 4 911 774 |
-| + | 0 | 4 560 582 | 0 | 4 560 582 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | 0 | 20 103 382 | 0 | 20 103 382 |
-| + | 0 | 22 014 990 | 0 | 22 014 990 |
-| 07 – Versements liés à la liquidation de l'ORTF | 80 880 | 60 000 | 80 880 | 60 000 |
-| + | 70 836 | 61 906 | 70 836 | 61 906 |
+<!-- tableau id=p011-t239 pages=11 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FdC et AdP | 4 278 605 877 | 4 365 695 818 | 4 278 605 877 | 4 365 695 818 |
+| + | Consommation | 4 071 857 762 | 4 206 133 514 | 4 071 857 762 | 4 206 133 514 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI y.c. FdC et AdP | 3 450 066 342 | 3 464 399 821 | 3 450 066 342 | 3 464 399 821 |
+| + | Consommation | 3 245 828 237 | 3 316 564 362 | 3 245 828 237 | 3 316 564 362 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI y.c. FdC et AdP | 810 663 500 | 886 500 000 | 810 663 500 | 886 500 000 |
+| + | Consommation | 809 755 292 | 874 750 000 | 809 755 292 | 874 750 000 |
+| 05 – Autres régimes | Prévision LFI y.c. FdC et AdP | 17 876 035 | 14 795 997 | 17 876 035 | 14 795 997 |
+| + | Consommation | 16 274 233 | 14 819 152 | 16 274 233 | 14 819 152 |
+| 197 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FdC et AdP | 802 009 370 | 787 337 160 | 802 009 370 | 787 337 160 |
+| + | Consommation | 802 009 370 | 774 486 123 | 802 009 370 | 774 486 123 |
+| 01 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FdC et AdP | 802 009 370 | 787 337 160 | 802 009 370 | 787 337 160 |
+| + | Consommation | 802 009 370 | 774 486 123 | 802 009 370 | 774 486 123 |
+| 195 – Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FdC et AdP | 1 056 304 524 | 1 075 655 467 | 1 056 304 524 | 1 075 655 467 |
+| + | Consommation | 1 058 436 265 | 1 082 998 006 | 1 058 436 265 | 1 082 998 006 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FdC et AdP | 925 032 362 | 920 407 980 | 925 032 362 | 920 407 980 |
+| + | Consommation | 924 625 931 | 920 711 579 | 924 625 931 | 920 711 579 |
+| 02 – Régime de retraite de la SEITA | Prévision LFI y.c. FdC et AdP | 130 421 498 | 129 449 070 | 130 421 498 | 129 449 070 |
+| + | Consommation | 132 921 498 | 134 965 949 | 132 921 498 | 134 965 949 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI y.c. FdC et AdP | 769 784 | 723 261 | 769 784 | 723 261 |
+| + | Consommation | 818 000 | 683 000 | 818 000 | 683 000 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | Prévision LFI y.c. FdC et AdP | 0 | 4 911 774 | 0 | 4 911 774 |
+| + | Consommation | 0 | 4 560 582 | 0 | 4 560 582 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | Prévision LFI y.c. FdC et AdP | 0 | 20 103 382 | 0 | 20 103 382 |
+| + | Consommation | 0 | 22 014 990 | 0 | 22 014 990 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FdC et AdP | 80 880 | 60 000 | 80 880 | 60 000 |
+| + | Consommation | 70 836 | 61 906 | 70 836 | 61 906 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -267,31 +267,31 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 278 605 877 | 4 365 695 818 | 4 278 605 877 | 4 365 695 818 |
-| + | 4 071 857 762 | 4 206 133 514 | 4 071 857 762 | 4 206 133 514 |
-| › Titre 6. Dépenses d’intervention | 4 278 605 877 | 4 365 695 818 | 4 278 605 877 | 4 365 695 818 |
-| + | 4 071 857 762 | 4 206 133 514 | 4 071 857 762 | 4 206 133 514 |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 802 009 370 | 787 337 160 | 802 009 370 | 787 337 160 |
-| + | 802 009 370 | 774 486 123 | 802 009 370 | 774 486 123 |
-| › Titre 3. Dépenses de fonctionnement | 10 195 065 | 12 995 065 | 10 195 065 | 12 995 065 |
-| + | 10 195 065 | 12 995 065 | 10 195 065 | 12 995 065 |
-| › Titre 6. Dépenses d’intervention | 791 814 305 | 774 342 095 | 791 814 305 | 774 342 095 |
-| + | 791 814 305 | 761 491 058 | 791 814 305 | 761 491 058 |
-| 195 – Régimes de retraite des mines, de la SEITA et divers | 1 056 304 524 | 1 075 655 467 | 1 056 304 524 | 1 075 655 467 |
-| + | 1 058 436 265 | 1 082 998 006 | 1 058 436 265 | 1 082 998 006 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 4 911 774 | 0 | 4 911 774 |
-| + | 0 | 0 | 0 | 0 |
-| › Titre 6. Dépenses d’intervention | 1 056 304 524 | 1 070 743 693 | 1 056 304 524 | 1 070 743 693 |
-| + | 1 058 436 265 | 1 082 998 006 | 1 058 436 265 | 1 082 998 006 |
-| Total | 6 136 919 771 | 6 228 688 445 | 6 136 919 771 | 6 228 688 445 |
-| + | 5 932 303 397 | 6 063 617 643 | 5 932 303 397 | 6 063 617 643 |
-| Titre 3. Dépenses de fonctionnement | 10 195 065 | 17 906 839 | 10 195 065 | 17 906 839 |
-| + | 10 195 065 | 12 995 065 | 10 195 065 | 12 995 065 |
-| Titre 6. Dépenses d’intervention | 6 126 724 706 | 6 210 781 606 | 6 126 724 706 | 6 210 781 606 |
-| + | 5 922 108 332 | 6 050 622 578 | 5 922 108 332 | 6 050 622 578 |
+<!-- tableau id=p012-t239 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FdC et AdP | 4 278 605 877 | 4 365 695 818 | 4 278 605 877 | 4 365 695 818 |
+| + | Consommation | 4 071 857 762 | 4 206 133 514 | 4 071 857 762 | 4 206 133 514 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 278 605 877 | 4 365 695 818 | 4 278 605 877 | 4 365 695 818 |
+| + | Consommation | 4 071 857 762 | 4 206 133 514 | 4 071 857 762 | 4 206 133 514 |
+| 197 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FdC et AdP | 802 009 370 | 787 337 160 | 802 009 370 | 787 337 160 |
+| + | Consommation | 802 009 370 | 774 486 123 | 802 009 370 | 774 486 123 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 10 195 065 | 12 995 065 | 10 195 065 | 12 995 065 |
+| + | Consommation | 10 195 065 | 12 995 065 | 10 195 065 | 12 995 065 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 791 814 305 | 774 342 095 | 791 814 305 | 774 342 095 |
+| + | Consommation | 791 814 305 | 761 491 058 | 791 814 305 | 761 491 058 |
+| 195 – Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FdC et AdP | 1 056 304 524 | 1 075 655 467 | 1 056 304 524 | 1 075 655 467 |
+| + | Consommation | 1 058 436 265 | 1 082 998 006 | 1 058 436 265 | 1 082 998 006 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 4 911 774 | 0 | 4 911 774 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 056 304 524 | 1 070 743 693 | 1 056 304 524 | 1 070 743 693 |
+| + | Consommation | 1 058 436 265 | 1 082 998 006 | 1 058 436 265 | 1 082 998 006 |
+| Total | Prévision LFI y.c. FdC et AdP | 6 136 919 771 | 6 228 688 445 | 6 136 919 771 | 6 228 688 445 |
+| + | Consommation | 5 932 303 397 | 6 063 617 643 | 5 932 303 397 | 6 063 617 643 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 10 195 065 | 17 906 839 | 10 195 065 | 17 906 839 |
+| + | Consommation | 10 195 065 | 12 995 065 | 10 195 065 | 12 995 065 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 6 126 724 706 | 6 210 781 606 | 6 126 724 706 | 6 210 781 606 |
+| + | Consommation | 5 922 108 332 | 6 050 622 578 | 5 922 108 332 | 6 050 622 578 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -533,42 +533,42 @@ Le taux de recouvrement des indus à 24 mois a fortement progressé en 2024 pour
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t244 pages=20 -->
+<!-- tableau id=p020-t244 pages=20 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 464 399 821 | 3 464 399 821 | 3 464 399 821 |
-| + | 3 316 564 362 | 3 316 564 362 |  |
-| 04 – Régime de retraite du personnel de la RATP | 886 500 000 | 886 500 000 | 886 500 000 |
-| + | 874 750 000 | 874 750 000 |  |
-| 05 – Autres régimes | 14 795 997 | 14 795 997 | 14 795 997 |
-| + | 14 819 152 | 14 819 152 |  |
-| Total des AE prévues en LFI 4 365 695 818 |  | 4 365 695 818 | 4 365 695 818 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -157 488 345 |  | -157 488 345 |  |
-| Total des AE ouvertes 4 208 207 473 |  | 4 208 207 473 |  |
-| Total des AE consommées 4 206 133 514 |  | 4 206 133 514 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2024 | 3 464 399 821 | 3 464 399 821 | 3 464 399 821 |
+| + | Consommation 2024 | 3 316 564 362 | 3 316 564 362 |  |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2024 | 886 500 000 | 886 500 000 | 886 500 000 |
+| + | Consommation 2024 | 874 750 000 | 874 750 000 |  |
+| 05 – Autres régimes | Prévision LFI 2024 | 14 795 997 | 14 795 997 | 14 795 997 |
+| + | Consommation 2024 | 14 819 152 | 14 819 152 |  |
+| Total des AE prévues en LFI 4 365 695 818 |  |  | 4 365 695 818 | 4 365 695 818 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -157 488 345 |  |  | -157 488 345 |  |
+| Total des AE ouvertes 4 208 207 473 |  |  | 4 208 207 473 |  |
+| Total des AE consommées 4 206 133 514 |  |  | 4 206 133 514 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p020-t473 pages=20 -->
+<!-- tableau id=p020-t473 pages=20 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 464 399 821 | 3 464 399 821 | 3 464 399 821 |
-| + | 3 316 564 362 | 3 316 564 362 |  |
-| 04 – Régime de retraite du personnel de la RATP | 886 500 000 | 886 500 000 | 886 500 000 |
-| + | 874 750 000 | 874 750 000 |  |
-| 05 – Autres régimes | 14 795 997 | 14 795 997 | 14 795 997 |
-| + | 14 819 152 | 14 819 152 |  |
-| Total des CP prévus en LFI 4 365 695 818 |  | 4 365 695 818 | 4 365 695 818 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -157 488 345 |  | -157 488 345 |  |
-| Total des CP ouverts 4 208 207 473 |  | 4 208 207 473 |  |
-| Total des CP consommés 4 206 133 514 |  | 4 206 133 514 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2024 | 3 464 399 821 | 3 464 399 821 | 3 464 399 821 |
+| + | Consommation 2024 | 3 316 564 362 | 3 316 564 362 |  |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2024 | 886 500 000 | 886 500 000 | 886 500 000 |
+| + | Consommation 2024 | 874 750 000 | 874 750 000 |  |
+| 05 – Autres régimes | Prévision LFI 2024 | 14 795 997 | 14 795 997 | 14 795 997 |
+| + | Consommation 2024 | 14 819 152 | 14 819 152 |  |
+| Total des CP prévus en LFI 4 365 695 818 |  |  | 4 365 695 818 | 4 365 695 818 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -157 488 345 |  |  | -157 488 345 |  |
+| Total des CP ouverts 4 208 207 473 |  |  | 4 208 207 473 |  |
+| Total des CP consommés 4 206 133 514 |  |  | 4 206 133 514 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -578,36 +578,36 @@ Le taux de recouvrement des indus à 24 mois a fortement progressé en 2024 pour
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p021-t175 pages=21 -->
+<!-- tableau id=p021-t175 pages=21 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 450 066 342 | 3 450 066 342 | 3 450 066 342 |
-| + | 3 245 828 237 |  | 3 245 828 237 |
-| 04 – Régime de retraite du personnel de la RATP | 810 663 500 | 810 663 500 | 810 663 500 |
-| + | 809 755 292 |  | 809 755 292 |
-| 05 – Autres régimes | 17 876 035 | 17 876 035 | 17 876 035 |
-| + | 16 274 233 |  | 16 274 233 |
-| Total des AE prévues en LFI 4 278 605 877 |  | 4 278 605 877 | 4 278 605 877 |
-| Total des AE consommées 4 071 857 762 |  |  | 4 071 857 762 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2023 | 3 450 066 342 | 3 450 066 342 | 3 450 066 342 |
+| + | Consommation 2023 | 3 245 828 237 |  | 3 245 828 237 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2023 | 810 663 500 | 810 663 500 | 810 663 500 |
+| + | Consommation 2023 | 809 755 292 |  | 809 755 292 |
+| 05 – Autres régimes | Prévision LFI 2023 | 17 876 035 | 17 876 035 | 17 876 035 |
+| + | Consommation 2023 | 16 274 233 |  | 16 274 233 |
+| Total des AE prévues en LFI 4 278 605 877 |  |  | 4 278 605 877 | 4 278 605 877 |
+| Total des AE consommées 4 071 857 762 |  |  |  | 4 071 857 762 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p021-t362 pages=21 -->
+<!-- tableau id=p021-t362 pages=21 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 450 066 342 | 3 450 066 342 | 3 450 066 342 |
-| + | 3 245 828 237 |  | 3 245 828 237 |
-| 04 – Régime de retraite du personnel de la RATP | 810 663 500 | 810 663 500 | 810 663 500 |
-| + | 809 755 292 |  | 809 755 292 |
-| 05 – Autres régimes | 17 876 035 | 17 876 035 | 17 876 035 |
-| + | 16 274 233 |  | 16 274 233 |
-| Total des CP prévus en LFI 4 278 605 877 |  | 4 278 605 877 | 4 278 605 877 |
-| Total des CP consommés 4 071 857 762 |  |  | 4 071 857 762 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2023 | 3 450 066 342 | 3 450 066 342 | 3 450 066 342 |
+| + | Consommation 2023 | 3 245 828 237 |  | 3 245 828 237 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2023 | 810 663 500 | 810 663 500 | 810 663 500 |
+| + | Consommation 2023 | 809 755 292 |  | 809 755 292 |
+| 05 – Autres régimes | Prévision LFI 2023 | 17 876 035 | 17 876 035 | 17 876 035 |
+| + | Consommation 2023 | 16 274 233 |  | 16 274 233 |
+| Total des CP prévus en LFI 4 278 605 877 |  |  | 4 278 605 877 | 4 278 605 877 |
+| Total des CP consommés 4 071 857 762 |  |  |  | 4 071 857 762 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1845,54 +1845,54 @@ N.B. : Comptes 2024 non encore arrêtés.
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p057-t244 pages=57 -->
+<!-- tableau id=p057-t244 pages=57 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 920 407 980 | 920 407 980 | 920 407 980 |
-| + |  | 920 711 579 | 920 711 579 |  |
-| 02 – Régime de retraite de la SEITA |  | 129 449 070 | 129 449 070 | 129 449 070 |
-| + |  | 134 965 949 | 134 965 949 |  |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer |  | 723 261 | 723 261 | 723 261 |
-| + |  | 683 000 | 683 000 |  |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 4 911 774 |  | 4 911 774 | 4 911 774 |
-| + |  | 4 560 582 | 4 560 582 |  |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris |  | 20 103 382 | 20 103 382 | 20 103 382 |
-| + |  | 22 014 990 | 22 014 990 |  |
-| 07 – Versements liés à la liquidation de l'ORTF |  | 60 000 | 60 000 | 60 000 |
-| + |  | 61 906 | 61 906 |  |
-| Total des AE prévues en LFI 4 911 774 1 070 743 693 |  |  | 1 075 655 467 | 1 075 655 467 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+7 342 540 (hors titre 2) |  | \+7 342 540 |  |
-| Total des AE ouvertes | 1 082 998 007 (hors titre 2) |  | 1 082 998 007 |  |
-| Total des AE consommées 0 1 082 998 006 |  |  | 1 082 998 006 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2024 |  | 920 407 980 | 920 407 980 | 920 407 980 |
+| + | Consommation 2024 |  | 920 711 579 | 920 711 579 |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2024 |  | 129 449 070 | 129 449 070 | 129 449 070 |
+| + | Consommation 2024 |  | 134 965 949 | 134 965 949 |  |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2024 |  | 723 261 | 723 261 | 723 261 |
+| + | Consommation 2024 |  | 683 000 | 683 000 |  |
+| 05 – Caisse de retraites du personnel de la Comédie Française | Prévision LFI 2024 | 4 911 774 |  | 4 911 774 | 4 911 774 |
+| + | Consommation 2024 |  | 4 560 582 | 4 560 582 |  |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | Prévision LFI 2024 |  | 20 103 382 | 20 103 382 | 20 103 382 |
+| + | Consommation 2024 |  | 22 014 990 | 22 014 990 |  |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2024 |  | 60 000 | 60 000 | 60 000 |
+| + | Consommation 2024 |  | 61 906 | 61 906 |  |
+| Total des AE prévues en LFI 4 911 774 1 070 743 693 |  |  |  | 1 075 655 467 | 1 075 655 467 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+7 342 540 (hors titre 2) |  | \+7 342 540 |  |
+| Total des AE ouvertes |  | 1 082 998 007 (hors titre 2) |  | 1 082 998 007 |  |
+| Total des AE consommées 0 1 082 998 006 |  |  |  | 1 082 998 006 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p057-t538 pages=57 -->
+<!-- tableau id=p057-t538 pages=57 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines |  | 920 407 980 | 920 407 980 | 920 407 980 |
-| + |  | 920 711 579 | 920 711 579 |  |
-| 02 – Régime de retraite de la SEITA |  | 129 449 070 | 129 449 070 | 129 449 070 |
-| + |  | 134 965 949 | 134 965 949 |  |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer |  | 723 261 | 723 261 | 723 261 |
-| + |  | 683 000 | 683 000 |  |
-| 05 – Caisse de retraites du personnel de la Comédie Française | 4 911 774 |  | 4 911 774 | 4 911 774 |
-| + |  | 4 560 582 | 4 560 582 |  |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris |  | 20 103 382 | 20 103 382 | 20 103 382 |
-| + |  | 22 014 990 | 22 014 990 |  |
-| 07 – Versements liés à la liquidation de l'ORTF |  | 60 000 | 60 000 | 60 000 |
-| + |  | 61 906 | 61 906 |  |
-| Total des CP prévus en LFI 4 911 774 1 070 743 693 |  |  | 1 075 655 467 | 1 075 655 467 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+7 342 540 (hors titre 2) |  | \+7 342 540 |  |
-| Total des CP ouverts | 1 082 998 007 (hors titre 2) |  | 1 082 998 007 |  |
-| Total des CP consommés 0 1 082 998 006 |  |  | 1 082 998 006 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2024 |  | 920 407 980 | 920 407 980 | 920 407 980 |
+| + | Consommation 2024 |  | 920 711 579 | 920 711 579 |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2024 |  | 129 449 070 | 129 449 070 | 129 449 070 |
+| + | Consommation 2024 |  | 134 965 949 | 134 965 949 |  |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2024 |  | 723 261 | 723 261 | 723 261 |
+| + | Consommation 2024 |  | 683 000 | 683 000 |  |
+| 05 – Caisse de retraites du personnel de la Comédie Française | Prévision LFI 2024 | 4 911 774 |  | 4 911 774 | 4 911 774 |
+| + | Consommation 2024 |  | 4 560 582 | 4 560 582 |  |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | Prévision LFI 2024 |  | 20 103 382 | 20 103 382 | 20 103 382 |
+| + | Consommation 2024 |  | 22 014 990 | 22 014 990 |  |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2024 |  | 60 000 | 60 000 | 60 000 |
+| + | Consommation 2024 |  | 61 906 | 61 906 |  |
+| Total des CP prévus en LFI 4 911 774 1 070 743 693 |  |  |  | 1 075 655 467 | 1 075 655 467 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+7 342 540 (hors titre 2) |  | \+7 342 540 |  |
+| Total des CP ouverts |  | 1 082 998 007 (hors titre 2) |  | 1 082 998 007 |  |
+| Total des CP consommés 0 1 082 998 006 |  |  |  | 1 082 998 006 |  |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1902,48 +1902,48 @@ N.B. : Comptes 2024 non encore arrêtés.
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t258 pages=58 -->
+<!-- tableau id=p058-t258 pages=58 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 925 032 362 | 925 032 362 | 925 032 362 |
-| + | 924 625 931 |  | 924 625 931 |
-| 02 – Régime de retraite de la SEITA | 130 421 498 | 130 421 498 | 130 421 498 |
-| + | 132 921 498 |  | 132 921 498 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 769 784 | 769 784 | 769 784 |
-| + | 818 000 |  | 818 000 |
-| 05 – Caisse de retraites du personnel de la Comédie Française |  | 0 | 0 |
-| + |  |  | 0 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris |  | 0 | 0 |
-| + |  |  | 0 |
-| 07 – Versements liés à la liquidation de l'ORTF | 80 880 | 80 880 | 80 880 |
-| + | 70 836 |  | 70 836 |
-| Total des AE prévues en LFI 1 056 304 524 |  | 1 056 304 524 | 1 056 304 524 |
-| Total des AE consommées 1 058 436 265 |  |  | 1 058 436 265 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2023 | 925 032 362 | 925 032 362 | 925 032 362 |
+| + | Consommation 2023 | 924 625 931 |  | 924 625 931 |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2023 | 130 421 498 | 130 421 498 | 130 421 498 |
+| + | Consommation 2023 | 132 921 498 |  | 132 921 498 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2023 | 769 784 | 769 784 | 769 784 |
+| + | Consommation 2023 | 818 000 |  | 818 000 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2023 | 80 880 | 80 880 | 80 880 |
+| + | Consommation 2023 | 70 836 |  | 70 836 |
+| Total des AE prévues en LFI 1 056 304 524 |  |  | 1 056 304 524 | 1 056 304 524 |
+| Total des AE consommées 1 058 436 265 |  |  |  | 1 058 436 265 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p058-t510 pages=58 -->
+<!-- tableau id=p058-t510 pages=58 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 925 032 362 | 925 032 362 | 925 032 362 |
-| + | 924 625 931 |  | 924 625 931 |
-| 02 – Régime de retraite de la SEITA | 130 421 498 | 130 421 498 | 130 421 498 |
-| + | 132 921 498 |  | 132 921 498 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 769 784 | 769 784 | 769 784 |
-| + | 818 000 |  | 818 000 |
-| 05 – Caisse de retraites du personnel de la Comédie Française |  | 0 | 0 |
-| + |  |  | 0 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris |  | 0 | 0 |
-| + |  |  | 0 |
-| 07 – Versements liés à la liquidation de l'ORTF | 80 880 | 80 880 | 80 880 |
-| + | 70 836 |  | 70 836 |
-| Total des CP prévus en LFI 1 056 304 524 |  | 1 056 304 524 | 1 056 304 524 |
-| Total des CP consommés 1 058 436 265 |  |  | 1 058 436 265 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2023 | 925 032 362 | 925 032 362 | 925 032 362 |
+| + | Consommation 2023 | 924 625 931 |  | 924 625 931 |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2023 | 130 421 498 | 130 421 498 | 130 421 498 |
+| + | Consommation 2023 | 132 921 498 |  | 132 921 498 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2023 | 769 784 | 769 784 | 769 784 |
+| + | Consommation 2023 | 818 000 |  | 818 000 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2023 | 80 880 | 80 880 | 80 880 |
+| + | Consommation 2023 | 70 836 |  | 70 836 |
+| Total des CP prévus en LFI 1 056 304 524 |  |  | 1 056 304 524 | 1 056 304 524 |
+| Total des CP consommés 1 058 436 265 |  |  |  | 1 058 436 265 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -2000,31 +2000,29 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p060-t254 pages=60 -->
+<!-- tableau id=p060-t254 pages=60 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale |  | 920 407 980 | 920 407 980 |  | 920 407 980 | 920 407 980 |
-| + |  | 920 711 579 | 920 711 579 |  | 920 711 579 | 920 711 579 |
-| de sécurité sociale dans les mines |  |  |  |  |  |  |
-| 02 – Régime de retraite de la SEITA |  | 129 449 070 | 129 449 070 |  | 129 449 070 | 129 449 070 |
-| + |  | 134 965 949 | 134 965 949 |  | 134 965 949 | 134 965 949 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer |  | 723 261 | 723 261 |  | 723 261 | 723 261 |
-| + |  | 683 000 | 683 000 |  | 683 000 | 683 000 |
-| 05 – Caisse de retraites du personnel de la Comédie Française |  | 4 911 774 | 4 911 774 |  | 4 911 774 | 4 911 774 |
-| + |  | 4 560 582 | 4 560 582 |  | 4 560 582 | 4 560 582 |
-| 06 – Caisse de retraites des personnels de l'Opéra national de Paris |  | 20 103 382 | 20 103 382 |  | 20 103 382 | 20 103 382 |
-| + |  | 22 014 990 | 22 014 990 |  | 22 014 990 | 22 014 990 |
-| 07 – Versements liés à la liquidation de l'ORTF |  | 60 000 | 60 000 |  | 60 000 | 60 000 |
-| + |  | 61 906 | 61 906 |  | 61 906 | 61 906 |
-| Total des crédits prévus en LFI * | 0 | 1 075 655 467 | 1 075 655 467 | 0 | 1 075 655 467 | 1 075 655 467 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+7 342 540 | \+7 342 540 |  | \+7 342 540 | \+7 342 540 |
-| Total des crédits ouverts | 0 | 1 082 998 007 | 1 082 998 007 | 0 | 1 082 998 007 | 1 082 998 007 |
-| Total des crédits consommés | 0 | 1 082 998 006 | 1 082 998 006 | 0 | 1 082 998 006 | 1 082 998 006 |
-| Crédits ouverts - crédits consommés |  | \+1 | \+1 |  | \+1 | \+1 |
+| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale | Prévision LFI |  | 920 407 980 | 920 407 980 |  | 920 407 980 | 920 407 980 |
+| + | Consommation |  | 920 711 579 | 920 711 579 |  | 920 711 579 | 920 711 579 |
+| + de sécurité sociale dans les mines |  |  |  |  |  |  |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI |  | 129 449 070 | 129 449 070 |  | 129 449 070 | 129 449 070 |
+| + | Consommation |  | 134 965 949 | 134 965 949 |  | 134 965 949 | 134 965 949 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 723 261 | 723 261 |  | 723 261 | 723 261 |
+| + | Consommation |  | 683 000 | 683 000 |  | 683 000 | 683 000 |
+| 05 – Caisse de retraites du personnel de la Comédie Française | Prévision LFI |  | 4 911 774 | 4 911 774 |  | 4 911 774 | 4 911 774 |
+| + | Consommation |  | 4 560 582 | 4 560 582 |  | 4 560 582 | 4 560 582 |
+| 06 – Caisse de retraites des personnels de l'Opéra national de Paris | Prévision LFI |  | 20 103 382 | 20 103 382 |  | 20 103 382 | 20 103 382 |
+| + | Consommation |  | 22 014 990 | 22 014 990 |  | 22 014 990 | 22 014 990 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI |  | 60 000 | 60 000 |  | 60 000 | 60 000 |
+| + | Consommation |  | 61 906 | 61 906 |  | 61 906 | 61 906 |
+| Total des crédits prévus en LFI * |  | 0 | 1 075 655 467 | 1 075 655 467 | 0 | 1 075 655 467 | 1 075 655 467 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+7 342 540 | \+7 342 540 |  | \+7 342 540 | \+7 342 540 |
+| Total des crédits ouverts |  | 0 | 1 082 998 007 | 1 082 998 007 | 0 | 1 082 998 007 | 1 082 998 007 |
+| Total des crédits consommés |  | 0 | 1 082 998 006 | 1 082 998 006 | 0 | 1 082 998 006 | 1 082 998 006 |
+| Crédits ouverts - crédits consommés |  |  | \+1 | \+1 |  | \+1 | \+1 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

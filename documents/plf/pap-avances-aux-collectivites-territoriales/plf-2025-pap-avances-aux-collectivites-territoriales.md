@@ -245,32 +245,32 @@ La mission « Avances aux collectivités territoriales » retrace :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| collectivités régies par l’article 74 de la |  |  |  |  |  |  |
-| Constitution |  |  |  |  |  |  |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | 6 000 000 |  |  | 6 000 000 |  |  |
-| + | 6 000 000 |  |  | 6 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
-| + | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
-| communes, établissements et divers organismes |  |  |  |  |  |  |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, | 125 627 068 784 |  |  | 125 627 068 784 |  |  |
-| + | 126 692 420 243 | \+0,85 % |  | 126 692 420 243 | \+0,85 % |  |
-| communes, établissements et divers organismes |  |  |  |  |  |  |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les | 5 083 438 104 |  |  | 5 083 438 104 |  |  |
-| + | 5 083 000 000 | -0,01 % |  | 5 083 000 000 | -0,01 % |  |
-| produits énergétiques |  |  |  |  |  |  |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés | 1 080 513 451 |  |  | 1 080 513 451 |  |  |
-| + | 1 198 499 690 | \+10,92 % |  | 1 198 499 690 | \+10,92 % |  |
-| bâties |  |  |  |  |  |  |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises | 1 103 332 227 |  |  | 1 103 332 227 |  |  |
-| + | 1 113 666 148 | \+0,94 % |  | 1 113 666 148 | \+0,94 % |  |
-| (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |  |  |  |
-| Totaux | 132 900 352 566 |  |  | 132 900 352 566 |  |  |
-| + | 134 093 586 081 | \+0,90 % |  | 134 093 586 081 | \+0,90 % |  |
+<!-- tableau id=p013-t239 pages=13 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + collectivités régies par l’article 74 de la |  |  |  |  |  |  |  |
+| + Constitution |  |  |  |  |  |  |  |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
+| + | PLF 2025 | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
+| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2024 | 125 627 068 784 |  |  | 125 627 068 784 |  |  |
+| + | PLF 2025 | 126 692 420 243 | \+0,85 % |  | 126 692 420 243 | \+0,85 % |  |
+| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les | LFI 2024 | 5 083 438 104 |  |  | 5 083 438 104 |  |  |
+| + | PLF 2025 | 5 083 000 000 | -0,01 % |  | 5 083 000 000 | -0,01 % |  |
+| + produits énergétiques |  |  |  |  |  |  |  |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés | LFI 2024 | 1 080 513 451 |  |  | 1 080 513 451 |  |  |
+| + | PLF 2025 | 1 198 499 690 | \+10,92 % |  | 1 198 499 690 | \+10,92 % |  |
+| + bâties |  |  |  |  |  |  |  |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises | LFI 2024 | 1 103 332 227 |  |  | 1 103 332 227 |  |  |
+| + | PLF 2025 | 1 113 666 148 | \+0,94 % |  | 1 113 666 148 | \+0,94 % |  |
+| + (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |  |  |  |  |
+| Totaux | LFI 2024 | 132 900 352 566 |  |  | 132 900 352 566 |  |  |
+| + | PLF 2025 | 134 093 586 081 | \+0,90 % |  | 134 093 586 081 | \+0,90 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -374,23 +374,19 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p017-t599 pages=17 -->
+<!-- tableau id=p017-t599 pages=17 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| Totaux | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2024 | 6 000 000 |  | 6 000 000 |  |
+| + | PLF 2025 | 6 000 000 |  | 6 000 000 |  |
+| + | Prévision indicative 2026 | 6 000 000 |  | 6 000 000 |  |
+| + | Prévision indicative 2027 | 6 000 000 |  | 6 000 000 |  |
+| Totaux | LFI 2024 | 6 000 000 |  | 6 000 000 |  |
+| + | PLF 2025 | 6 000 000 |  | 6 000 000 |  |
+| + | Prévision indicative 2026 | 6 000 000 |  | 6 000 000 |  |
+| + | Prévision indicative 2027 | 6 000 000 |  | 6 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -398,17 +394,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p018-t152 pages=18 -->
+<!-- tableau id=p018-t152 pages=18 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| 71 – Prêts et avances | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
-| Totaux | 6 000 000 |  | 6 000 000 |  |
-| + | 6 000 000 |  | 6 000 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2024 | 6 000 000 |  | 6 000 000 |  |
+| + | PLF 2025 | 6 000 000 |  | 6 000 000 |  |
+| 71 – Prêts et avances | LFI 2024 | 6 000 000 |  | 6 000 000 |  |
+| + | PLF 2025 | 6 000 000 |  | 6 000 000 |  |
+| Totaux | LFI 2024 | 6 000 000 |  | 6 000 000 |  |
+| + | PLF 2025 | 6 000 000 |  | 6 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -666,42 +662,42 @@ L’objectif pour 2025 et les années suivantes est donc fixé à 100 %.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t266 pages=28 -->
+<!-- tableau id=p028-t266 pages=28 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 125 627 068 784 | 0 |
-| + | 126 692 420 243 | 0 |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | 5 083 438 104 | 0 |
-| + | 5 083 000 000 | 0 |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | 1 080 513 451 | 0 |
-| + | 1 198 499 690 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | 1 103 332 227 | 0 |
-| + | 1 113 666 148 | 0 |
-| consommation sur les produits énergétiques (TICPE) |  |  |
-| Totaux | 132 894 352 566 | 0 |
-| + | 134 087 586 081 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2024 | 125 627 068 784 | 0 |
+| + | PLF 2025 | 126 692 420 243 | 0 |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | LFI 2024 | 5 083 438 104 | 0 |
+| + | PLF 2025 | 5 083 000 000 | 0 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2024 | 1 080 513 451 | 0 |
+| + | PLF 2025 | 1 198 499 690 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2024 | 1 103 332 227 | 0 |
+| + | PLF 2025 | 1 113 666 148 | 0 |
+| + consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Totaux | LFI 2024 | 132 894 352 566 | 0 |
+| + | PLF 2025 | 134 087 586 081 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p028-t471 pages=28 -->
+<!-- tableau id=p028-t471 pages=28 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 125 627 068 784 | 0 |
-| + | 126 692 420 243 | 0 |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | 5 083 438 104 | 0 |
-| + | 5 083 000 000 | 0 |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | 1 080 513 451 | 0 |
-| + | 1 198 499 690 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | 1 103 332 227 | 0 |
-| + | 1 113 666 148 | 0 |
-| consommation sur les produits énergétiques (TICPE) |  |  |
-| Totaux | 132 894 352 566 | 0 |
-| + | 134 087 586 081 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2024 | 125 627 068 784 | 0 |
+| + | PLF 2025 | 126 692 420 243 | 0 |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | LFI 2024 | 5 083 438 104 | 0 |
+| + | PLF 2025 | 5 083 000 000 | 0 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2024 | 1 080 513 451 | 0 |
+| + | PLF 2025 | 1 198 499 690 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2024 | 1 103 332 227 | 0 |
+| + | PLF 2025 | 1 113 666 148 | 0 |
+| + consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Totaux | LFI 2024 | 132 894 352 566 | 0 |
+| + | PLF 2025 | 134 087 586 081 | 0 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -709,38 +705,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p029-t152 pages=29 -->
+<!-- tableau id=p029-t152 pages=29 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 132 894 352 566 |  | 132 894 352 566 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| Totaux | 132 894 352 566 |  | 132 894 352 566 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2024 | 132 894 352 566 |  | 132 894 352 566 |  |
+| + | PLF 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
+| + | Prévision indicative 2026 | 134 087 586 081 |  | 134 087 586 081 |  |
+| + | Prévision indicative 2027 | 134 087 586 081 |  | 134 087 586 081 |  |
+| Totaux | LFI 2024 | 132 894 352 566 |  | 132 894 352 566 |  |
+| + | PLF 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
+| + | Prévision indicative 2026 | 134 087 586 081 |  | 134 087 586 081 |  |
+| + | Prévision indicative 2027 | 134 087 586 081 |  | 134 087 586 081 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p029-t428 pages=29 -->
+<!-- tableau id=p029-t428 pages=29 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 132 894 352 566 |  | 132 894 352 566 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| 71 – Prêts et avances | 132 894 352 566 |  | 132 894 352 566 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
-| Totaux | 132 894 352 566 |  | 132 894 352 566 |  |
-| + | 134 087 586 081 |  | 134 087 586 081 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2024 | 132 894 352 566 |  | 132 894 352 566 |  |
+| + | PLF 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
+| 71 – Prêts et avances | LFI 2024 | 132 894 352 566 |  | 132 894 352 566 |  |
+| + | PLF 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
+| Totaux | LFI 2024 | 132 894 352 566 |  | 132 894 352 566 |  |
+| + | PLF 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->

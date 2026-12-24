@@ -200,25 +200,25 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t250 pages=11 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Contrôle automatisé | 339 950 000 | 339 950 000 | 339 950 000 |  |
-| + | 332 950 000 | 326 633 654 | 332 794 139 | \+155 861 |
-| 751 - Structures et dispositifs de sécurité routière |  | 339 950 000 | 339 950 000 |  |
-| + |  | 326 633 654 | 332 794 139 |  |
-| Section : Circulation et stationnement routiers | 1 195 185 836 | 1 195 185 836 | 1 195 185 836 |  |
-| + | 1 292 212 026 | 1 193 440 238 | 1 193 577 929 | \+98 634 097 |
-| 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  | 26 200 000 | 26 200 000 |  |
-| + |  | 26 200 000 | 26 200 000 |  |
-| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la |  | 600 462 493 | 600 462 493 |  |
-| + |  | 555 577 429 | 555 715 120 |  |
-| sécurité et de la circulation routières |  |  |  |  |
-| 755 - Désendettement de l'État |  | 568 523 343 | 568 523 343 |  |
-| + |  | 611 662 809 | 611 662 809 |  |
-| Total et solde | 1 535 135 836 | 1 535 135 836 | 1 535 135 836 |  |
-| + | 1 625 162 026 | 1 520 073 892 | 1 526 372 068 | \+98 789 958 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+1 065 272 884 |
+<!-- tableau id=p011-t250 pages=11 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Contrôle automatisé | Prévision LFI | 339 950 000 | 339 950 000 | 339 950 000 |  |
+| + | Exécution | 332 950 000 | 326 633 654 | 332 794 139 | \+155 861 |
+| 751 - Structures et dispositifs de sécurité routière | Prévision LFI |  | 339 950 000 | 339 950 000 |  |
+| + | Exécution |  | 326 633 654 | 332 794 139 |  |
+| Section : Circulation et stationnement routiers | Prévision LFI | 1 195 185 836 | 1 195 185 836 | 1 195 185 836 |  |
+| + | Exécution | 1 292 212 026 | 1 193 440 238 | 1 193 577 929 | \+98 634 097 |
+| 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 26 200 000 | 26 200 000 |  |
+| + | Exécution |  | 26 200 000 | 26 200 000 |  |
+| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la | Prévision LFI |  | 600 462 493 | 600 462 493 |  |
+| + | Exécution |  | 555 577 429 | 555 715 120 |  |
+| + sécurité et de la circulation routières |  |  |  |  |  |
+| 755 - Désendettement de l'État | Prévision LFI |  | 568 523 343 | 568 523 343 |  |
+| + | Exécution |  | 611 662 809 | 611 662 809 |  |
+| Total et solde | Prévision LFI | 1 535 135 836 | 1 535 135 836 | 1 535 135 836 |  |
+| + | Exécution | 1 625 162 026 | 1 520 073 892 | 1 526 372 068 | \+98 789 958 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+1 065 272 884 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -286,33 +286,33 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 335 398 208 | 339 950 000 | 335 398 208 | 339 950 000 |
-| + | 347 361 249 | 326 633 654 | 334 012 736 | 332 794 139 |
-| 01 – Dispositifs de contrôle | 186 948 208 | 191 725 680 | 186 948 208 | 191 725 680 |
-| + | 201 644 571 | 183 790 571 | 194 497 188 | 186 610 322 |
-| 02 – Centre national de traitement | 92 000 000 | 89 811 893 | 92 000 000 | 89 811 893 |
-| + | 73 600 000 | 82 811 893 | 73 638 641 | 82 811 893 |
-| 03 – Soutien au programme | 17 950 000 | 16 912 427 | 17 950 000 | 16 912 427 |
-| + | 17 432 043 | 10 381 304 | 16 683 836 | 14 635 222 |
-| 04 – Système d'information Education routière et permis de conduire | 38 500 000 | 41 500 000 | 38 500 000 | 41 500 000 |
-| + | 54 684 635 | 49 649 886 | 49 193 071 | 48 736 702 |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| + | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| 01 – Déploiement du procès-verbal électronique | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| + | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
-| + | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
-| circulation routières |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
-| + | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
-| circulation routières |  |  |  |  |
-| 755 – Désendettement de l'État | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
-| + | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
-| 01 – Désendettement de l'État | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
-| + | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
+<!-- tableau id=p013-t250 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | Prévision LFI y.c. FdC et AdP | 335 398 208 | 339 950 000 | 335 398 208 | 339 950 000 |
+| + | Consommation | 347 361 249 | 326 633 654 | 334 012 736 | 332 794 139 |
+| 01 – Dispositifs de contrôle | Prévision LFI y.c. FdC et AdP | 186 948 208 | 191 725 680 | 186 948 208 | 191 725 680 |
+| + | Consommation | 201 644 571 | 183 790 571 | 194 497 188 | 186 610 322 |
+| 02 – Centre national de traitement | Prévision LFI y.c. FdC et AdP | 92 000 000 | 89 811 893 | 92 000 000 | 89 811 893 |
+| + | Consommation | 73 600 000 | 82 811 893 | 73 638 641 | 82 811 893 |
+| 03 – Soutien au programme | Prévision LFI y.c. FdC et AdP | 17 950 000 | 16 912 427 | 17 950 000 | 16 912 427 |
+| + | Consommation | 17 432 043 | 10 381 304 | 16 683 836 | 14 635 222 |
+| 04 – Système d'information Education routière et permis de conduire | Prévision LFI y.c. FdC et AdP | 38 500 000 | 41 500 000 | 38 500 000 | 41 500 000 |
+| + | Consommation | 54 684 635 | 49 649 886 | 49 193 071 | 48 736 702 |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| 01 – Déploiement du procès-verbal électronique | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
+| + | Consommation | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
+| + circulation routières |  |  |  |  |  |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
+| + | Consommation | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
+| + circulation routières |  |  |  |  |  |
+| 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
+| + | Consommation | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
+| 01 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
+| + | Consommation | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -320,44 +320,44 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 335 398 208 | 339 950 000 | 335 398 208 | 339 950 000 |
-| + | 347 361 249 | 326 633 654 | 334 012 736 | 332 794 139 |
-| › Titre 3. Dépenses de fonctionnement | 253 352 680 | 254 650 000 | 253 352 680 | 254 650 000 |
-| + | 258 087 508 | 287 702 152 | 280 093 939 | 274 250 532 |
-| › Titre 5. Dépenses d’investissement | 66 795 528 | 70 050 000 | 66 795 528 | 70 050 000 |
-| + | 70 700 235 | 21 033 876 | 34 879 312 | 40 194 493 |
-| › Titre 6. Dépenses d’intervention | 250 000 | 250 000 | 250 000 | 250 000 |
-| + | 3 573 506 | 2 897 627 | 4 039 485 | 3 349 114 |
-| › Titre 7. Dépenses d’opérations financières | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| + | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| › Titre 3. Dépenses de fonctionnement | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
-| + | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
-| › Titre 7. Dépenses d’opérations financières | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
-| + | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
-| circulation routières |  |  |  |  |
-| › Titre 6. Dépenses d’intervention | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
-| + | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
-| 755 – Désendettement de l'État | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
-| + | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
-| › Titre 3. Dépenses de fonctionnement | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
-| + | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
-| Total | 1 611 437 170 | 1 535 135 836 | 1 611 437 170 | 1 535 135 836 |
-| + | 1 244 560 798 | 1 520 073 892 | 1 232 940 434 | 1 526 372 068 |
-| Titre 3. Dépenses de fonctionnement | 885 076 992 | 848 373 343 | 885 076 992 | 848 373 343 |
-| + | 742 233 600 | 924 564 961 | 764 240 031 | 911 113 341 |
-| Titre 5. Dépenses d’investissement | 66 795 528 | 70 050 000 | 66 795 528 | 70 050 000 |
-| + | 70 700 235 | 21 033 876 | 34 879 312 | 40 194 493 |
-| Titre 6. Dépenses d’intervention | 643 564 650 | 600 712 493 | 643 564 650 | 600 712 493 |
-| + | 415 626 963 | 558 475 055 | 417 821 091 | 559 064 234 |
-| Titre 7. Dépenses d’opérations financières | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
-| + | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
+<!-- tableau id=p014-t250 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | Prévision LFI y.c. FdC et AdP | 335 398 208 | 339 950 000 | 335 398 208 | 339 950 000 |
+| + | Consommation | 347 361 249 | 326 633 654 | 334 012 736 | 332 794 139 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 253 352 680 | 254 650 000 | 253 352 680 | 254 650 000 |
+| + | Consommation | 258 087 508 | 287 702 152 | 280 093 939 | 274 250 532 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 66 795 528 | 70 050 000 | 66 795 528 | 70 050 000 |
+| + | Consommation | 70 700 235 | 21 033 876 | 34 879 312 | 40 194 493 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 250 000 | 250 000 | 250 000 | 250 000 |
+| + | Consommation | 3 573 506 | 2 897 627 | 4 039 485 | 3 349 114 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
+| + | Consommation | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
+| + | Consommation | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
+| circulation routières |  |  |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
+| + | Consommation | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
+| 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
+| + | Consommation | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
+| + | Consommation | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 611 437 170 | 1 535 135 836 | 1 611 437 170 | 1 535 135 836 |
+| + | Consommation | 1 244 560 798 | 1 520 073 892 | 1 232 940 434 | 1 526 372 068 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 885 076 992 | 848 373 343 | 885 076 992 | 848 373 343 |
+| + | Consommation | 742 233 600 | 924 564 961 | 764 240 031 | 911 113 341 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 66 795 528 | 70 050 000 | 66 795 528 | 70 050 000 |
+| + | Consommation | 70 700 235 | 21 033 876 | 34 879 312 | 40 194 493 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 643 564 650 | 600 712 493 | 643 564 650 | 600 712 493 |
+| + | Consommation | 415 626 963 | 558 475 055 | 417 821 091 | 559 064 234 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
+| + | Consommation | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -636,46 +636,46 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p023-t263 pages=23 -->
+<!-- tableau id=p023-t263 pages=23 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 133 925 680 | 57 800 000 |  |  | 191 725 680 | 191 725 680 |
-| + | 179 339 591 | 4 440 739 | 10 241 |  | 183 790 571 |  |
-| 02 – Centre national de traitement | 74 811 893 |  |  | 15 000 000 | 89 811 893 | 89 811 893 |
-| + | 67 811 893 |  |  | 15 000 000 | 82 811 893 |  |
-| 03 – Soutien au programme | 16 662 427 |  | 250 000 |  | 16 912 427 | 16 912 427 |
-| + | 7 493 918 |  | 2 887 386 |  | 10 381 304 |  |
-| 04 – Système d'information Education routière et permis de conduire | 29 250 000 | 12 250 000 |  |  | 41 500 000 | 41 500 000 |
-| + | 33 056 750 | 16 593 137 |  |  | 49 649 886 |  |
-| Total des AE prévues en LFI | 254 650 000 | 70 050 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations -6 983 931 (hors titre 2) hors FdC et AdP |  |  |  |  | -6 983 931 |  |
-| Total des AE ouvertes 332 966 069 (hors titre 2) |  |  |  |  | 332 966 069 |  |
-| Total des AE consommées | 287 702 152 | 21 033 876 | 2 897 627 | 15 000 000 | 326 633 654 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2022 | 133 925 680 | 57 800 000 |  |  | 191 725 680 | 191 725 680 |
+| + | Consommation 2022 | 179 339 591 | 4 440 739 | 10 241 |  | 183 790 571 |  |
+| 02 – Centre national de traitement | Prévision LFI 2022 | 74 811 893 |  |  | 15 000 000 | 89 811 893 | 89 811 893 |
+| + | Consommation 2022 | 67 811 893 |  |  | 15 000 000 | 82 811 893 |  |
+| 03 – Soutien au programme | Prévision LFI 2022 | 16 662 427 |  | 250 000 |  | 16 912 427 | 16 912 427 |
+| + | Consommation 2022 | 7 493 918 |  | 2 887 386 |  | 10 381 304 |  |
+| 04 – Système d'information Education routière et permis de conduire | Prévision LFI 2022 | 29 250 000 | 12 250 000 |  |  | 41 500 000 | 41 500 000 |
+| + | Consommation 2022 | 33 056 750 | 16 593 137 |  |  | 49 649 886 |  |
+| Total des AE prévues en LFI |  | 254 650 000 | 70 050 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations -6 983 931 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -6 983 931 |  |
+| Total des AE ouvertes 332 966 069 (hors titre 2) |  |  |  |  |  | 332 966 069 |  |
+| Total des AE consommées |  | 287 702 152 | 21 033 876 | 2 897 627 | 15 000 000 | 326 633 654 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p023-t523 pages=23 -->
+<!-- tableau id=p023-t523 pages=23 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 133 925 680 | 57 800 000 |  |  | 191 725 680 | 191 725 680 |
-| + | 162 098 225 | 24 501 856 | 10 241 |  | 186 610 322 |  |
-| 02 – Centre national de traitement | 74 811 893 |  |  | 15 000 000 | 89 811 893 | 89 811 893 |
-| + | 67 811 893 |  |  | 15 000 000 | 82 811 893 |  |
-| 03 – Soutien au programme | 16 662 427 |  | 250 000 |  | 16 912 427 | 16 912 427 |
-| + | 11 296 349 |  | 3 338 873 |  | 14 635 222 |  |
-| 04 – Système d'information Education routière et permis de conduire | 29 250 000 | 12 250 000 |  |  | 41 500 000 | 41 500 000 |
-| + | 33 044 065 | 15 692 638 |  |  | 48 736 702 |  |
-| Total des CP prévus en LFI | 254 650 000 | 70 050 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations +22 013 235 (hors titre 2) hors FdC et AdP |  |  |  |  | \+22 013 235 |  |
-| Total des CP ouverts 361 963 235 (hors titre 2) |  |  |  |  | 361 963 235 |  |
-| Total des CP consommés | 274 250 532 | 40 194 493 | 3 349 114 | 15 000 000 | 332 794 139 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2022 | 133 925 680 | 57 800 000 |  |  | 191 725 680 | 191 725 680 |
+| + | Consommation 2022 | 162 098 225 | 24 501 856 | 10 241 |  | 186 610 322 |  |
+| 02 – Centre national de traitement | Prévision LFI 2022 | 74 811 893 |  |  | 15 000 000 | 89 811 893 | 89 811 893 |
+| + | Consommation 2022 | 67 811 893 |  |  | 15 000 000 | 82 811 893 |  |
+| 03 – Soutien au programme | Prévision LFI 2022 | 16 662 427 |  | 250 000 |  | 16 912 427 | 16 912 427 |
+| + | Consommation 2022 | 11 296 349 |  | 3 338 873 |  | 14 635 222 |  |
+| 04 – Système d'information Education routière et permis de conduire | Prévision LFI 2022 | 29 250 000 | 12 250 000 |  |  | 41 500 000 | 41 500 000 |
+| + | Consommation 2022 | 33 044 065 | 15 692 638 |  |  | 48 736 702 |  |
+| Total des CP prévus en LFI |  | 254 650 000 | 70 050 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations +22 013 235 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+22 013 235 |  |
+| Total des CP ouverts 361 963 235 (hors titre 2) |  |  |  |  |  | 361 963 235 |  |
+| Total des CP consommés |  | 274 250 532 | 40 194 493 | 3 349 114 | 15 000 000 | 332 794 139 |  |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -685,40 +685,40 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p024-t259 pages=24 -->
+<!-- tableau id=p024-t259 pages=24 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 129 402 680 | 57 545 528 |  |  | 186 948 208 | 186 948 208 |
-| + | 154 326 218 | 47 312 141 | 6 212 |  |  | 201 644 571 |
-| 02 – Centre national de traitement | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
-| + | 58 600 000 |  |  | 15 000 000 |  | 73 600 000 |
-| 03 – Soutien au programme | 17 700 000 |  | 250 000 |  | 17 950 000 | 17 950 000 |
-| + | 13 864 749 |  | 3 567 294 |  |  | 17 432 043 |
-| 04 – Système d'information Education routière et permis de conduire | 29 250 000 | 9 250 000 |  |  | 38 500 000 | 38 500 000 |
-| + | 31 296 541 | 23 388 094 |  |  |  | 54 684 635 |
-| Total des AE prévues en LFI 253 352 680 66 795 528 250 000 15 000 000 |  |  |  |  | 335 398 208 | 335 398 208 |
-| Total des AE consommées 258 087 508 70 700 235 3 573 506 15 000 000 |  |  |  |  |  | 347 361 249 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2021 | 129 402 680 | 57 545 528 |  |  | 186 948 208 | 186 948 208 |
+| + | Consommation 2021 | 154 326 218 | 47 312 141 | 6 212 |  |  | 201 644 571 |
+| 02 – Centre national de traitement | Prévision LFI 2021 | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
+| + | Consommation 2021 | 58 600 000 |  |  | 15 000 000 |  | 73 600 000 |
+| 03 – Soutien au programme | Prévision LFI 2021 | 17 700 000 |  | 250 000 |  | 17 950 000 | 17 950 000 |
+| + | Consommation 2021 | 13 864 749 |  | 3 567 294 |  |  | 17 432 043 |
+| 04 – Système d'information Education routière et permis de conduire | Prévision LFI 2021 | 29 250 000 | 9 250 000 |  |  | 38 500 000 | 38 500 000 |
+| + | Consommation 2021 | 31 296 541 | 23 388 094 |  |  |  | 54 684 635 |
+| Total des AE prévues en LFI 253 352 680 66 795 528 250 000 15 000 000 |  |  |  |  |  | 335 398 208 | 335 398 208 |
+| Total des AE consommées 258 087 508 70 700 235 3 573 506 15 000 000 |  |  |  |  |  |  | 347 361 249 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p024-t471 pages=24 -->
+<!-- tableau id=p024-t471 pages=24 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 129 402 680 | 57 545 528 |  |  | 186 948 208 | 186 948 208 |
-| + | 177 800 014 | 16 690 963 | 6 212 |  |  | 194 497 188 |
-| 02 – Centre national de traitement | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
-| + | 58 638 641 |  |  | 15 000 000 |  | 73 638 641 |
-| 03 – Soutien au programme | 17 700 000 |  | 250 000 |  | 17 950 000 | 17 950 000 |
-| + | 12 650 563 |  | 4 033 273 |  |  | 16 683 836 |
-| 04 – Système d'information Education routière et permis de conduire | 29 250 000 | 9 250 000 |  |  | 38 500 000 | 38 500 000 |
-| + | 31 004 722 | 18 188 349 |  |  |  | 49 193 071 |
-| Total des CP prévus en LFI 253 352 680 66 795 528 250 000 15 000 000 |  |  |  |  | 335 398 208 | 335 398 208 |
-| Total des CP consommés 280 093 939 34 879 312 4 039 485 15 000 000 |  |  |  |  |  | 334 012 736 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2021 | 129 402 680 | 57 545 528 |  |  | 186 948 208 | 186 948 208 |
+| + | Consommation 2021 | 177 800 014 | 16 690 963 | 6 212 |  |  | 194 497 188 |
+| 02 – Centre national de traitement | Prévision LFI 2021 | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
+| + | Consommation 2021 | 58 638 641 |  |  | 15 000 000 |  | 73 638 641 |
+| 03 – Soutien au programme | Prévision LFI 2021 | 17 700 000 |  | 250 000 |  | 17 950 000 | 17 950 000 |
+| + | Consommation 2021 | 12 650 563 |  | 4 033 273 |  |  | 16 683 836 |
+| 04 – Système d'information Education routière et permis de conduire | Prévision LFI 2021 | 29 250 000 | 9 250 000 |  |  | 38 500 000 | 38 500 000 |
+| + | Consommation 2021 | 31 004 722 | 18 188 349 |  |  |  | 49 193 071 |
+| Total des CP prévus en LFI 253 352 680 66 795 528 250 000 15 000 000 |  |  |  |  |  | 335 398 208 | 335 398 208 |
+| Total des CP consommés 280 093 939 34 879 312 4 039 485 15 000 000 |  |  |  |  |  |  | 334 012 736 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -806,24 +806,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p027-t258 pages=27 -->
+<!-- tableau id=p027-t258 pages=27 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle |  | 191 725 680 | 191 725 680 |  | 191 725 680 | 191 725 680 |
-| + |  | 183 790 571 | 183 790 571 |  | 186 610 322 | 186 610 322 |
-| 02 – Centre national de traitement |  | 89 811 893 | 89 811 893 |  | 89 811 893 | 89 811 893 |
-| + |  | 82 811 893 | 82 811 893 |  | 82 811 893 | 82 811 893 |
-| 03 – Soutien au programme |  | 16 912 427 | 16 912 427 |  | 16 912 427 | 16 912 427 |
-| + |  | 10 381 304 | 10 381 304 |  | 14 635 222 | 14 635 222 |
-| 04 – Système d'information Education routière et permis de conduire |  | 41 500 000 | 41 500 000 |  | 41 500 000 | 41 500 000 |
-| + |  | 49 649 886 | 49 649 886 |  | 48 736 702 | 48 736 702 |
-| Total des crédits prévus en LFI * | 0 | 339 950 000 | 339 950 000 | 0 | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -6 983 931 | -6 983 931 |  | \+22 013 235 | \+22 013 235 |
-| Total des crédits ouverts | 0 | 332 966 069 | 332 966 069 | 0 | 361 963 235 | 361 963 235 |
-| Total des crédits consommés | 0 | 326 633 654 | 326 633 654 | 0 | 332 794 139 | 332 794 139 |
-| Crédits ouverts - crédits consommés |  | \+6 332 414 | \+6 332 414 |  | \+29 169 096 | \+29 169 096 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI |  | 191 725 680 | 191 725 680 |  | 191 725 680 | 191 725 680 |
+| + | Consommation |  | 183 790 571 | 183 790 571 |  | 186 610 322 | 186 610 322 |
+| 02 – Centre national de traitement | Prévision LFI |  | 89 811 893 | 89 811 893 |  | 89 811 893 | 89 811 893 |
+| + | Consommation |  | 82 811 893 | 82 811 893 |  | 82 811 893 | 82 811 893 |
+| 03 – Soutien au programme | Prévision LFI |  | 16 912 427 | 16 912 427 |  | 16 912 427 | 16 912 427 |
+| + | Consommation |  | 10 381 304 | 10 381 304 |  | 14 635 222 | 14 635 222 |
+| 04 – Système d'information Education routière et permis de conduire | Prévision LFI |  | 41 500 000 | 41 500 000 |  | 41 500 000 | 41 500 000 |
+| + | Consommation |  | 49 649 886 | 49 649 886 |  | 48 736 702 | 48 736 702 |
+| Total des crédits prévus en LFI * |  | 0 | 339 950 000 | 339 950 000 | 0 | 339 950 000 | 339 950 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -6 983 931 | -6 983 931 |  | \+22 013 235 | \+22 013 235 |
+| Total des crédits ouverts |  | 0 | 332 966 069 | 332 966 069 | 0 | 361 963 235 | 361 963 235 |
+| Total des crédits consommés |  | 0 | 326 633 654 | 326 633 654 | 0 | 332 794 139 | 332 794 139 |
+| Crédits ouverts - crédits consommés |  |  | \+6 332 414 | \+6 332 414 |  | \+29 169 096 | \+29 169 096 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1706,17 +1706,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p054-t451 pages=54 -->
+<!-- tableau id=p054-t451 pages=54 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANTAI - Agence nationale de traitement automatisé des infractions | 0 | 42 | 7 | 0 | 1 | 0 |
-| + | 0 | 50 | 11 | 0 | 2 | 0 |
-| + | 0 | 45 | 9 | 0 | 2 | 0 |
-| Total | 0 | 42 | 7 | 0 | 1 | 0 |
-| + | 0 | 50 | 11 | 0 | 2 | 0 |
-| + | 0 | 45 | 9 | 0 | 2 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANTAI - Agence nationale de traitement automatisé des infractions | Réalisation 2021 | 0 | 42 | 7 | 0 | 1 | 0 |
+| + | Prévision 2022 | 0 | 50 | 11 | 0 | 2 | 0 |
+| + | Réalisation 2022 | 0 | 45 | 9 | 0 | 2 | 0 |
+| Total | Réalisation 2021 | 0 | 42 | 7 | 0 | 1 | 0 |
+| + | Prévision 2022 | 0 | 50 | 11 | 0 | 2 | 0 |
+| + | Réalisation 2022 | 0 | 45 | 9 | 0 | 2 | 0 |
 
 * Les emplois sous plafond 2022 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->
@@ -1934,25 +1934,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p060-t164 pages=60 unite="(en milliers d'euros)" -->
+<!-- tableau id=p060-t164 pages=60 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Centre d'appels | 0 | 4 725 | 4 725 | 0 | 0 | 0 | 0 | 4 725 | 4 725 |
-| + | 0 | 4 997 | 4 681 | 0 | 0 | 46 | 46 | 5 043 | 4 727 |
-| Editique | 0 | 59 463 | 59 463 | 0 | 0 | 1 599 | 1 599 | 61 062 | 61 062 |
-| + | 0 | 64 846 | 62 486 | 0 | 0 | 754 | 759 | 65 600 | 63 245 |
-| Equipement PVe | 0 | 55 | 2 471 | 0 | 0 | 0 | 0 | 55 | 2 471 |
-| + | 0 | 51 | 2 434 | 0 | 0 | 0 | 0 | 51 | 2 434 |
-| Exploitation informatique | 0 | 22 885 | 22 795 | 0 | 0 | 26 995 | 26 995 | 49 880 | 49 790 |
-| + | 0 | 26 652 | 22 305 | 0 | 0 | 25 225 | 18 253 | 51 877 | 40 558 |
-| Gestion du bâtiment | 0 | 1 815 | 2 295 | 0 | 0 | 1 827 | 1 827 | 3 642 | 4 122 |
-| + | 0 | 2 806 | 2 438 | 0 | 0 | 296 | 152 | 3 102 | 2 590 |
-| Pilotage support | 5 608 | 4 373 | 5 104 | 0 | 0 | 190 | 190 | 10 171 | 10 902 |
-| + | 5 239 | 5 040 | 4 733 | 0 | 0 | 47 | 58 | 10 326 | 10 030 |
-| Total | 5 608 | 93 316 | 96 853 | 0 | 0 | 30 611 | 30 611 | 129 535 | 133 072 |
-| + | 5 239 | 104 392 | 99 077 | 0 | 0 | 26 368 | 19 268 | 135 999 | 123 584 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre d'appels | Budget initial | 0 | 4 725 | 4 725 | 0 | 0 | 0 | 0 | 4 725 | 4 725 |
+| + | Compte financier * | 0 | 4 997 | 4 681 | 0 | 0 | 46 | 46 | 5 043 | 4 727 |
+| Editique | Budget initial | 0 | 59 463 | 59 463 | 0 | 0 | 1 599 | 1 599 | 61 062 | 61 062 |
+| + | Compte financier * | 0 | 64 846 | 62 486 | 0 | 0 | 754 | 759 | 65 600 | 63 245 |
+| Equipement PVe | Budget initial | 0 | 55 | 2 471 | 0 | 0 | 0 | 0 | 55 | 2 471 |
+| + | Compte financier * | 0 | 51 | 2 434 | 0 | 0 | 0 | 0 | 51 | 2 434 |
+| Exploitation informatique | Budget initial | 0 | 22 885 | 22 795 | 0 | 0 | 26 995 | 26 995 | 49 880 | 49 790 |
+| + | Compte financier * | 0 | 26 652 | 22 305 | 0 | 0 | 25 225 | 18 253 | 51 877 | 40 558 |
+| Gestion du bâtiment | Budget initial | 0 | 1 815 | 2 295 | 0 | 0 | 1 827 | 1 827 | 3 642 | 4 122 |
+| + | Compte financier * | 0 | 2 806 | 2 438 | 0 | 0 | 296 | 152 | 3 102 | 2 590 |
+| Pilotage support | Budget initial | 5 608 | 4 373 | 5 104 | 0 | 0 | 190 | 190 | 10 171 | 10 902 |
+| + | Compte financier * | 5 239 | 5 040 | 4 733 | 0 | 0 | 47 | 58 | 10 326 | 10 030 |
+| Total | Budget initial | 5 608 | 93 316 | 96 853 | 0 | 0 | 30 611 | 30 611 | 129 535 | 133 072 |
+| + | Compte financier * | 5 239 | 104 392 | 99 077 | 0 | 0 | 26 368 | 19 268 | 135 999 | 123 584 |
 
 * Voté
 <!-- /tableau -->

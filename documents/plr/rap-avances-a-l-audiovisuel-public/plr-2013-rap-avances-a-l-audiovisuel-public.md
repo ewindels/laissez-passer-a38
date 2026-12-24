@@ -144,23 +144,21 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| Exécution |  |  |  |  |
-| › France Télévisions |  | 2 293 114 973 | 2 293 114 973 |  |
-| + |  | 2 300 364 073 | 2 300 364 073 |  |
-| ›› ARTE France |  | 268 358 731 | 268 358 731 |  |
-| + |  | 268 123 901 | 268 123 901 |  |
-| ›› Radio France |  | 624 555 910 | 624 555 910 |  |
-| + |  | 618 174 660 | 618 174 660 |  |
-| ›› Contribution au financement de l’action audiovisuelle extérieure |  | 169 243 179 | 169 243 179 |  |
-| + |  | 169 243 179 | 169 243 179 |  |
-| ›› Institut national de l’audiovisuel |  | 92 405 809 | 92 405 809 |  |
-| + |  | 91 772 789 | 91 772 789 |  |
-| › Total | 3 447 678 602 3 448 313 109 | 3 447 678 602 | 3 447 678 602 3 447 678 602 | 0 +634 507 |
-| + |  | 3 447 678 602 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| France Télévisions | Prévision LFI |  | 2 293 114 973 | 2 293 114 973 |  |
+| + | Exécution |  | 2 300 364 073 | 2 300 364 073 |  |
+| › ARTE France | Prévision LFI |  | 268 358 731 | 268 358 731 |  |
+| + | Exécution |  | 268 123 901 | 268 123 901 |  |
+| › Radio France | Prévision LFI |  | 624 555 910 | 624 555 910 |  |
+| + | Exécution |  | 618 174 660 | 618 174 660 |  |
+| › Contribution au financement de l’action audiovisuelle extérieure | Prévision LFI |  | 169 243 179 | 169 243 179 |  |
+| + | Exécution |  | 169 243 179 | 169 243 179 |  |
+| › Institut national de l’audiovisuel | Prévision LFI |  | 92 405 809 | 92 405 809 |  |
+| + | Exécution |  | 91 772 789 | 91 772 789 |  |
+| Total | Prévision LFI | 3 447 678 602 3 448 313 109 | 3 447 678 602 | 3 447 678 602 3 447 678 602 | 0 +634 507 |
+| + | Exécution |  | 3 447 678 602 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

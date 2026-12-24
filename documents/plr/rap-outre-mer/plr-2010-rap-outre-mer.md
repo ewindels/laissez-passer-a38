@@ -225,33 +225,33 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 138 Emploi outre-mer | 1 202 255 145 | 1 325 014 450 | 1 202 255 145 | 1 315 689 607 |
-| + | 1 719 307 266 | 1 229 724 331 | 1 713 521 286 | 1 222 206 448 |
-| › 01 Soutien aux entreprises | 1 038 300 000 | 1 129 714 843 | 1 038 300 000 | 1 130 700 000 |
-| + | 1 557 305 115 | 1 047 025 627 | 1 557 264 105 | 1 046 572 933 |
-| › 02 Aide à l’insertion et à la qualification professionnelle | 163 955 145 | 195 299 607 | 163 955 145 | 184 989 607 |
-| + | 162 002 151 | 182 698 704 | 156 257 181 | 175 633 515 |
-| 123 Conditions de vie outre-mer | 774 309 529 | 859 551 951 | 683 913 771 | 724 499 001 |
-| + | 945 146 669 | 881 413 950 | 818 053 803 | 839 574 271 |
-| › 01 Logement | 255 148 516 | 274 500 000 | 206 386 477 | 216 500 000 |
-| + | 279 331 206 | 281 875 439 | 204 863 966 | 238 328 700 |
-| › 02 Aménagement du territoire | 182 061 149 | 180 948 764 | 149 611 314 | 160 765 814 |
-| + | 206 511 702 | 168 091 725 | 229 362 196 | 161 437 109 |
-| › 03 Continuité territoriale | 52 910 291 | 54 501 605 | 52 832 573 | 54 501 605 |
-| + | 48 671 674 | 48 812 482 | 47 342 871 | 49 097 002 |
-| › 04 Sanitaire, social, culture, jeunesse et sports | 35 190 092 | 34 644 590 | 35 138 451 | 34 644 590 |
-| + | 34 227 025 | 43 137 496 | 34 203 291 | 43 069 595 |
-| › 06 Collectivités territoriales | 206 573 622 | 224 156 992 | 221 281 298 | 226 286 992 |
-| + | 215 748 415 | 250 286 777 | 254 460 020 | 284 501 134 |
-| › 07 Insertion économique et coopération régionales | 2 867 949 | 2 800 000 | 2 863 736 | 2 800 000 |
-| + | 2 640 330 | 2 040 447 | 1 803 613 | 1 967 875 |
-| › 08 Fonds exceptionnel d’investissement | 39 557 910 | 40 000 000 | 15 799 922 | 17 000 000 |
-| + | 158 016 317 | 39 169 584 | 46 017 846 | 50 933 251 |
-| › 09 Appui à l’accès aux financements bancaires (nouveau) |  | 48 000 000 |  | 12 000 000 |
-| + |  | 48 000 000 |  | 10 239 605 |
+<!-- tableau id=p012-t242 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 138 Emploi outre-mer | Prévision LFI y.c. FDC et ADP | 1 202 255 145 | 1 325 014 450 | 1 202 255 145 | 1 315 689 607 |
+| + | Consommation | 1 719 307 266 | 1 229 724 331 | 1 713 521 286 | 1 222 206 448 |
+| › 01 Soutien aux entreprises | Prévision LFI y.c. FDC et ADP | 1 038 300 000 | 1 129 714 843 | 1 038 300 000 | 1 130 700 000 |
+| + | Consommation | 1 557 305 115 | 1 047 025 627 | 1 557 264 105 | 1 046 572 933 |
+| › 02 Aide à l’insertion et à la qualification professionnelle | Prévision LFI y.c. FDC et ADP | 163 955 145 | 195 299 607 | 163 955 145 | 184 989 607 |
+| + | Consommation | 162 002 151 | 182 698 704 | 156 257 181 | 175 633 515 |
+| 123 Conditions de vie outre-mer | Prévision LFI y.c. FDC et ADP | 774 309 529 | 859 551 951 | 683 913 771 | 724 499 001 |
+| + | Consommation | 945 146 669 | 881 413 950 | 818 053 803 | 839 574 271 |
+| › 01 Logement | Prévision LFI y.c. FDC et ADP | 255 148 516 | 274 500 000 | 206 386 477 | 216 500 000 |
+| + | Consommation | 279 331 206 | 281 875 439 | 204 863 966 | 238 328 700 |
+| › 02 Aménagement du territoire | Prévision LFI y.c. FDC et ADP | 182 061 149 | 180 948 764 | 149 611 314 | 160 765 814 |
+| + | Consommation | 206 511 702 | 168 091 725 | 229 362 196 | 161 437 109 |
+| › 03 Continuité territoriale | Prévision LFI y.c. FDC et ADP | 52 910 291 | 54 501 605 | 52 832 573 | 54 501 605 |
+| + | Consommation | 48 671 674 | 48 812 482 | 47 342 871 | 49 097 002 |
+| › 04 Sanitaire, social, culture, jeunesse et sports | Prévision LFI y.c. FDC et ADP | 35 190 092 | 34 644 590 | 35 138 451 | 34 644 590 |
+| + | Consommation | 34 227 025 | 43 137 496 | 34 203 291 | 43 069 595 |
+| › 06 Collectivités territoriales | Prévision LFI y.c. FDC et ADP | 206 573 622 | 224 156 992 | 221 281 298 | 226 286 992 |
+| + | Consommation | 215 748 415 | 250 286 777 | 254 460 020 | 284 501 134 |
+| › 07 Insertion économique et coopération régionales | Prévision LFI y.c. FDC et ADP | 2 867 949 | 2 800 000 | 2 863 736 | 2 800 000 |
+| + | Consommation | 2 640 330 | 2 040 447 | 1 803 613 | 1 967 875 |
+| › 08 Fonds exceptionnel d’investissement | Prévision LFI y.c. FDC et ADP | 39 557 910 | 40 000 000 | 15 799 922 | 17 000 000 |
+| + | Consommation | 158 016 317 | 39 169 584 | 46 017 846 | 50 933 251 |
+| › 09 Appui à l’accès aux financements bancaires (nouveau) | Prévision LFI y.c. FDC et ADP |  | 48 000 000 |  | 12 000 000 |
+| + | Consommation |  | 48 000 000 |  | 10 239 605 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -259,41 +259,41 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t242 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 138 / Emploi outre-mer | 1 202 255 145 | 1 325 014 450 | 1 202 255 145 | 1 315 689 607 |
-| + | 1 719 307 266 | 1 229 724 331 | 1 713 521 286 | 1 222 206 448 |
-| Titre 2. Dépenses de personnel | 87 302 645 | 93 190 729 | 87 302 645 | 93 190 729 |
-| + | 87 011 516 | 91 089 839 | 87 011 516 | 91 089 839 |
-| Autres dépenses : | 1 114 952 500 | 1 231 823 721 | 1 114 952 500 | 1 222 498 878 |
-| + | 1 632 295 750 | 1 138 634 492 | 1 626 509 770 | 1 131 116 609 |
-| Titre 3. Dépenses de fonctionnement | 37 273 789 | 42 042 667 | 37 273 789 | 42 042 667 |
-| + | 39 656 529 | 40 615 107 | 38 949 405 | 41 381 606 |
-| Titre 5. Dépenses d’investissement | 7 050 000 | 28 740 000 | 7 050 000 | 17 430 000 |
-| + | 6 278 787 | 26 967 652 | 4 998 840 | 12 553 422 |
-| Titre 6. Dépenses d’intervention | 1 070 628 711 | 1 161 041 054 | 1 070 628 711 | 1 163 026 211 |
-| + | 1 586 360 434 | 1 071 051 733 | 1 582 561 525 | 1 077 181 581 |
-| 123 / Conditions de vie outre-mer | 774 309 529 | 859 551 951 | 683 913 771 | 724 499 001 |
-| + | 945 146 669 | 881 413 950 | 818 053 803 | 839 574 271 |
-| Titre 3. Dépenses de fonctionnement | 687 738 | 687 738 | 687 738 | 687 738 |
-| + | 5 759 183 | 5 483 776 | 3 828 316 | 5 746 380 |
-| Titre 5. Dépenses d’investissement | 6 790 058 | 6 524 188 | 4 808 360 | 4 224 032 |
-| Titre 6. Dépenses d’intervention | 773 621 791 | 858 864 213 | 683 226 033 | 723 811 263 |
-| + | 932 597 428 | 869 405 986 | 809 417 127 | 829 603 859 |
-| Total des crédits prévus | 1 976 564 674 | 2 184 566 401 | 1 886 168 916 | 2 040 188 608 |
-| Total des crédits consommés | 2 664 453 935 | 2 111 138 281 | 2 531 575 089 | 2 061 780 719 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 87 302 645 | 93 190 729 | 87 302 645 | 93 190 729 |
-| + | 87 011 516 | 91 089 839 | 87 011 516 | 91 089 839 |
-| Autres dépenses : | 1 889 262 029 | 2 091 375 672 | 1 798 866 271 | 1 946 997 879 |
-| + | 2 577 442 419 | 2 020 048 442 | 2 444 563 573 | 1 970 690 880 |
-| Titre 3. Dépenses de fonctionnement | 37 961 527 | 42 730 405 | 37 961 527 | 42 730 405 |
-| + | 45 415 712 | 46 098 883 | 42 777 721 | 47 127 986 |
-| Titre 5. Dépenses d’investissement | 7 050 000 | 28 740 000 | 7 050 000 | 17 430 000 |
-| + | 13 068 845 | 33 491 840 | 9 807 200 | 16 777 454 |
-| Titre 6. Dépenses d’intervention | 1 844 250 502 | 2 019 905 267 | 1 753 854 744 | 1 886 837 474 |
-| + | 2 518 957 862 | 1 940 457 719 | 2 391 978 652 | 1 906 785 440 |
+<!-- tableau id=p013-t242 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 138 / Emploi outre-mer | Prévision LFI y.c. FDC et ADP | 1 202 255 145 | 1 325 014 450 | 1 202 255 145 | 1 315 689 607 |
+| + | Consommation | 1 719 307 266 | 1 229 724 331 | 1 713 521 286 | 1 222 206 448 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 87 302 645 | 93 190 729 | 87 302 645 | 93 190 729 |
+| + | Consommation | 87 011 516 | 91 089 839 | 87 011 516 | 91 089 839 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 114 952 500 | 1 231 823 721 | 1 114 952 500 | 1 222 498 878 |
+| + | Consommation | 1 632 295 750 | 1 138 634 492 | 1 626 509 770 | 1 131 116 609 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 37 273 789 | 42 042 667 | 37 273 789 | 42 042 667 |
+| + | Consommation | 39 656 529 | 40 615 107 | 38 949 405 | 41 381 606 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 7 050 000 | 28 740 000 | 7 050 000 | 17 430 000 |
+| + | Consommation | 6 278 787 | 26 967 652 | 4 998 840 | 12 553 422 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 070 628 711 | 1 161 041 054 | 1 070 628 711 | 1 163 026 211 |
+| + | Consommation | 1 586 360 434 | 1 071 051 733 | 1 582 561 525 | 1 077 181 581 |
+| 123 / Conditions de vie outre-mer | Prévision LFI y.c. FDC et ADP | 774 309 529 | 859 551 951 | 683 913 771 | 724 499 001 |
+| + | Consommation | 945 146 669 | 881 413 950 | 818 053 803 | 839 574 271 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 687 738 | 687 738 | 687 738 | 687 738 |
+| + | Consommation | 5 759 183 | 5 483 776 | 3 828 316 | 5 746 380 |
+| Titre 5. Dépenses d’investissement |  | 6 790 058 | 6 524 188 | 4 808 360 | 4 224 032 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 773 621 791 | 858 864 213 | 683 226 033 | 723 811 263 |
+| + | Consommation | 932 597 428 | 869 405 986 | 809 417 127 | 829 603 859 |
+| Total des crédits prévus |  | 1 976 564 674 | 2 184 566 401 | 1 886 168 916 | 2 040 188 608 |
+| Total des crédits consommés |  | 2 664 453 935 | 2 111 138 281 | 2 531 575 089 | 2 061 780 719 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 87 302 645 | 93 190 729 | 87 302 645 | 93 190 729 |
+| + | Consommation | 87 011 516 | 91 089 839 | 87 011 516 | 91 089 839 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 889 262 029 | 2 091 375 672 | 1 798 866 271 | 1 946 997 879 |
+| + | Consommation | 2 577 442 419 | 2 020 048 442 | 2 444 563 573 | 1 970 690 880 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 37 961 527 | 42 730 405 | 37 961 527 | 42 730 405 |
+| + | Consommation | 45 415 712 | 46 098 883 | 42 777 721 | 47 127 986 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 7 050 000 | 28 740 000 | 7 050 000 | 17 430 000 |
+| + | Consommation | 13 068 845 | 33 491 840 | 9 807 200 | 16 777 454 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 844 250 502 | 2 019 905 267 | 1 753 854 744 | 1 886 837 474 |
+| + | Consommation | 2 518 957 862 | 1 940 457 719 | 2 391 978 652 | 1 906 785 440 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -366,38 +366,38 @@ INDICATEUR 2.2 Taux d’insertion professionnelle des jeunes ayant bénéficié 
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises |  |  |  | 1 129 714 843 | 1 129 714 843 | 1 129 714 843 |
-| + |  |  | 171 399 |  | 1 046 854 228 | 1 047 025 627 |  |
-| 02 | Aide à l’insertion et à la qualification professionnelle | 93 190 729 | 29 752 667 | 28 220 000 | 31 326 211 | 182 489 607 | 195 299 607 |
-| + |  | 91 089 839 | 40 443 708 | 26 967 652 | 24 197 505 | 182 698 704 |  |
-| Total des AE prévues en LFI |  | 93 190 729 | 29 752 667 | 28 220 000 | 1 161 041 054 | 1 312 204 450 | 1 325 014 450 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+10 445 379 |  |  | \+10 445 379 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -465 954 | -61 590 475 |  |  | -62 056 429 |  |
-| Total des AE ouvertes |  | 92 724 775 | 1 167 868 625 |  |  | 1 260 593 400 |  |
-| Total des AE consommées |  | 91 089 839 | 40 615 107 | 26 967 652 | 1 071 051 733 | 1 229 724 331 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux entreprises | Prévision LFI 2010 |  |  |  | 1 129 714 843 | 1 129 714 843 | 1 129 714 843 |
+| + |  | Consommation 2010 |  | 171 399 |  | 1 046 854 228 | 1 047 025 627 |  |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2010 | 93 190 729 | 29 752 667 | 28 220 000 | 31 326 211 | 182 489 607 | 195 299 607 |
+| + |  | Consommation 2010 | 91 089 839 | 40 443 708 | 26 967 652 | 24 197 505 | 182 698 704 |  |
+| Total des AE prévues en LFI |  |  | 93 190 729 | 29 752 667 | 28 220 000 | 1 161 041 054 | 1 312 204 450 | 1 325 014 450 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+10 445 379 |  |  | \+10 445 379 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -465 954 | -61 590 475 |  |  | -62 056 429 |  |
+| Total des AE ouvertes |  |  | 92 724 775 | 1 167 868 625 |  |  | 1 260 593 400 |  |
+| Total des AE consommées |  |  | 91 089 839 | 40 615 107 | 26 967 652 | 1 071 051 733 | 1 229 724 331 |  |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t456 pages=18 -->
+<!-- tableau id=p018-t456 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises |  |  |  | 1 130 700 000 | 1 130 700 000 | 1 130 700 000 |
-| + |  |  | 106 205 |  | 1 046 466 728 | 1 046 572 933 |  |
-| 02 | Aide à l’insertion et à la qualification professionnelle | 93 190 729 | 29 752 667 | 16 910 000 | 32 326 211 | 172 179 607 | 184 989 607 |
-| + |  | 91 089 839 | 41 275 401 | 12 553 422 | 30 714 853 | 175 633 515 |  |
-| Total des CP prévus en LFI |  | 93 190 729 | 29 752 667 | 16 910 000 | 1 163 026 211 | 1 302 879 607 | 1 315 689 607 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+10 445 379 |  |  | \+10 445 379 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -465 954 | -65 703 394 |  |  | -66 169 348 |  |
-| Total des CP ouverts |  | 92 724 775 | 1 154 430 863 |  |  | 1 247 155 638 |  |
-| Total des CP consommés |  | 91 089 839 | 41 381 606 | 12 553 422 | 1 077 181 581 | 1 222 206 448 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux entreprises | Prévision LFI 2010 |  |  |  | 1 130 700 000 | 1 130 700 000 | 1 130 700 000 |
+| + |  | Consommation 2010 |  | 106 205 |  | 1 046 466 728 | 1 046 572 933 |  |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2010 | 93 190 729 | 29 752 667 | 16 910 000 | 32 326 211 | 172 179 607 | 184 989 607 |
+| + |  | Consommation 2010 | 91 089 839 | 41 275 401 | 12 553 422 | 30 714 853 | 175 633 515 |  |
+| Total des CP prévus en LFI |  |  | 93 190 729 | 29 752 667 | 16 910 000 | 1 163 026 211 | 1 302 879 607 | 1 315 689 607 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+10 445 379 |  |  | \+10 445 379 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -465 954 | -65 703 394 |  |  | -66 169 348 |  |
+| Total des CP ouverts |  |  | 92 724 775 | 1 154 430 863 |  |  | 1 247 155 638 |  |
+| Total des CP consommés |  |  | 91 089 839 | 41 381 606 | 12 553 422 | 1 077 181 581 | 1 222 206 448 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -407,36 +407,32 @@ INDICATEUR 2.2 Taux d’insertion professionnelle des jeunes ayant bénéficié 
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |  |
-| 01 | Soutien aux entreprises |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
-| + |  |  | 82 021 |  | 1 557 223 094 |  | 1 557 305 115 |
-| 02 | Aide à l’insertion et à la qualification professionnelle | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
-| + |  | 87 011 516 | 39 574 508 | 6 278 787 | 29 137 340 |  | 162 002 151 |
-| Total des AE prévues en LFI |  | 87 302 645 | 27 473 789 | 6 100 000 | 1 070 628 711 | 1 191 505 145 | 1 202 255 145 |
-| Total des AE consommées |  | 87 011 516 | 39 656 529 | 6 278 787 | 1 586 360 434 |  | 1 719 307 266 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux entreprises | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
+| + |  | Consommation 2009 |  | 82 021 |  | 1 557 223 094 |  | 1 557 305 115 |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2009 | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
+| + |  | Consommation 2009 | 87 011 516 | 39 574 508 | 6 278 787 | 29 137 340 |  | 162 002 151 |
+| Total des AE prévues en LFI |  |  | 87 302 645 | 27 473 789 | 6 100 000 | 1 070 628 711 | 1 191 505 145 | 1 202 255 145 |
+| Total des AE consommées |  |  | 87 011 516 | 39 656 529 | 6 278 787 | 1 586 360 434 |  | 1 719 307 266 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t418 pages=19 -->
+<!-- tableau id=p019-t418 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |  |
-| 01 | Soutien aux entreprises |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
-| + |  |  | 41 011 |  | 1 557 223 094 |  | 1 557 264 105 |
-| 02 | Aide à l’insertion et à la qualification professionnelle | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
-| + |  | 87 011 516 | 38 908 394 | 4 998 840 | 25 338 431 |  | 156 257 181 |
-| Total des CP prévus en LFI |  | 87 302 645 | 27 473 789 | 6 100 000 | 1 070 628 711 | 1 191 505 145 | 1 202 255 145 |
-| Total des CP consommés |  | 87 011 516 | 38 949 405 | 4 998 840 | 1 582 561 525 |  | 1 713 521 286 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux entreprises | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
+| + |  | Consommation 2009 |  | 41 011 |  | 1 557 223 094 |  | 1 557 264 105 |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2009 | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
+| + |  | Consommation 2009 | 87 011 516 | 38 908 394 | 4 998 840 | 25 338 431 |  | 156 257 181 |
+| Total des CP prévus en LFI |  |  | 87 302 645 | 27 473 789 | 6 100 000 | 1 070 628 711 | 1 191 505 145 | 1 202 255 145 |
+| Total des CP consommés |  |  | 87 011 516 | 38 949 405 | 4 998 840 | 1 582 561 525 |  | 1 713 521 286 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -809,20 +805,20 @@ Cette amélioration du taux d’insertion résulte d’un ciblage des formations
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p032-t221 pages=32 -->
+<!-- tableau id=p032-t221 pages=32 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises |  | 1 129 714 843 | 1 129 714 843 |  | 1 130 700 000 | 1 130 700 000 |
-| + |  |  | 1 047 025 627 | 1 047 025 627 |  | 1 046 572 933 | 1 046 572 933 |
-| 02 | Aide à l’insertion et à la qualification professionnelle | 93 190 729 | 89 298 878 | 195 299 607 | 93 190 729 | 78 988 878 | 184 989 607 |
-| + |  | 91 089 839 | 91 608 865 | 182 698 704 | 91 089 839 | 84 543 676 | 175 633 515 |
-| Total des crédits prévus en LFI |  | 93 190 729 | 1 219 013 721 | 1 325 014 450 | 93 190 729 | 1 209 688 878 | 1 315 689 607 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -465 954 | -51 145 096 | -51 611 050 | -465 954 | -55 258 015 | -55 723 969 |
-| Total des crédits ouverts |  | 92 724 775 | 1 167 868 625 | 1 260 593 400 | 92 724 775 | 1 154 430 863 | 1 247 155 638 |
-| Total des crédits consommés |  | 91 089 839 | 1 138 634 492 | 1 229 724 331 | 91 089 839 | 1 131 116 609 | 1 222 206 448 |
-| Crédits consommés - crédits ouverts |  | -1 634 936 | -29 234 133 | -30 869 069 | -1 634 936 | -23 314 254 | -24 949 190 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux entreprises | Prévision LFI |  | 1 129 714 843 | 1 129 714 843 |  | 1 130 700 000 | 1 130 700 000 |
+| + |  | Consommation |  | 1 047 025 627 | 1 047 025 627 |  | 1 046 572 933 | 1 046 572 933 |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI | 93 190 729 | 89 298 878 | 195 299 607 | 93 190 729 | 78 988 878 | 184 989 607 |
+| + |  | Consommation | 91 089 839 | 91 608 865 | 182 698 704 | 91 089 839 | 84 543 676 | 175 633 515 |
+| Total des crédits prévus en LFI |  |  | 93 190 729 | 1 219 013 721 | 1 325 014 450 | 93 190 729 | 1 209 688 878 | 1 315 689 607 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -465 954 | -51 145 096 | -51 611 050 | -465 954 | -55 258 015 | -55 723 969 |
+| Total des crédits ouverts |  |  | 92 724 775 | 1 167 868 625 | 1 260 593 400 | 92 724 775 | 1 154 430 863 | 1 247 155 638 |
+| Total des crédits consommés |  |  | 91 089 839 | 1 138 634 492 | 1 229 724 331 | 91 089 839 | 1 131 116 609 | 1 222 206 448 |
+| Crédits consommés - crédits ouverts |  |  | -1 634 936 | -29 234 133 | -30 869 069 | -1 634 936 | -23 314 254 | -24 949 190 |
 <!-- /tableau -->
 
 <!-- tableau id=p032-t456 pages=32 -->
@@ -1879,32 +1875,32 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p062-t254 pages=62 -->
+<!-- tableau id=p062-t254 pages=62 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Logement |  |  | 274 500 000 | 274 500 000 | 274 500 000 |
-| + |  | 848 825 | -8 610 | 281 035 224 | 281 875 439 |  |
-| 02 | Aménagement du territoire | 100 000 |  | 176 887 539 | 176 987 539 | 180 948 764 |
-| + |  | 3 237 659 | 6 348 021 | 158 506 045 | 168 091 725 |  |
-| 03 | Continuité territoriale |  |  | 54 501 605 | 54 501 605 | 54 501 605 |
-| + |  | 555 000 | -150 000 | 48 407 482 | 48 812 482 |  |
-| 04 | Sanitaire, social, culture, jeunesse et sports |  |  | 34 644 590 | 34 644 590 | 34 644 590 |
-| + |  | 19 622 |  | 43 117 874 | 43 137 496 |  |
-| 06 | Collectivités territoriales | 326 314 |  | 223 830 678 | 224 156 992 | 224 156 992 |
-| + |  | 484 968 | 334 777 | 249 467 032 | 250 286 777 |  |
-| 07 | Insertion économique et coopération régionales | 111 424 |  | 2 688 576 | 2 800 000 | 2 800 000 |
-| + |  | 337 702 |  | 1 702 745 | 2 040 447 |  |
-| 08 | Fonds exceptionnel d’investissement |  |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  |  |  | 39 169 584 | 39 169 584 |  |
-| 09 | Appui à l’accès aux financements bancaires (nouveau) |  |  | 48 000 000 | 48 000 000 | 48 000 000 |
-| + |  |  |  | 48 000 000 | 48 000 000 |  |
-| Total des AE prévues en LFI |  | 537 738 |  | 855 052 988 | 855 590 726 | 859 551 951 |
-| Ouvertures par voie de FDC et ADP |  | \+4 069 975 |  |  | \+4 069 975 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+55 768 430 |  |  | \+55 768 430 |  |
-| Total des AE ouvertes |  | 915 429 131 |  |  | 915 429 131 |  |
-| Total des AE consommées |  | 5 483 776 | 6 524 188 | 869 405 986 | 881 413 950 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Logement | Prévision LFI 2010 |  |  | 274 500 000 | 274 500 000 | 274 500 000 |
+| + |  | Consommation 2010 | 848 825 | -8 610 | 281 035 224 | 281 875 439 |  |
+| 02 | Aménagement du territoire | Prévision LFI 2010 | 100 000 |  | 176 887 539 | 176 987 539 | 180 948 764 |
+| + |  | Consommation 2010 | 3 237 659 | 6 348 021 | 158 506 045 | 168 091 725 |  |
+| 03 | Continuité territoriale | Prévision LFI 2010 |  |  | 54 501 605 | 54 501 605 | 54 501 605 |
+| + |  | Consommation 2010 | 555 000 | -150 000 | 48 407 482 | 48 812 482 |  |
+| 04 | Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2010 |  |  | 34 644 590 | 34 644 590 | 34 644 590 |
+| + |  | Consommation 2010 | 19 622 |  | 43 117 874 | 43 137 496 |  |
+| 06 | Collectivités territoriales | Prévision LFI 2010 | 326 314 |  | 223 830 678 | 224 156 992 | 224 156 992 |
+| + |  | Consommation 2010 | 484 968 | 334 777 | 249 467 032 | 250 286 777 |  |
+| 07 | Insertion économique et coopération régionales | Prévision LFI 2010 | 111 424 |  | 2 688 576 | 2 800 000 | 2 800 000 |
+| + |  | Consommation 2010 | 337 702 |  | 1 702 745 | 2 040 447 |  |
+| 08 | Fonds exceptionnel d’investissement | Prévision LFI 2010 |  |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + |  | Consommation 2010 |  |  | 39 169 584 | 39 169 584 |  |
+| 09 | Appui à l’accès aux financements bancaires (nouveau) | Prévision LFI 2010 |  |  | 48 000 000 | 48 000 000 | 48 000 000 |
+| + |  | Consommation 2010 |  |  | 48 000 000 | 48 000 000 |  |
+| Total des AE prévues en LFI |  |  | 537 738 |  | 855 052 988 | 855 590 726 | 859 551 951 |
+| Ouvertures par voie de FDC et ADP |  |  | \+4 069 975 |  |  | \+4 069 975 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+55 768 430 |  |  | \+55 768 430 |  |
+| Total des AE ouvertes |  |  | 915 429 131 |  |  | 915 429 131 |  |
+| Total des AE consommées |  |  | 5 483 776 | 6 524 188 | 869 405 986 | 881 413 950 |  |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -1912,32 +1908,32 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p063-t254 pages=63 -->
+<!-- tableau id=p063-t254 pages=63 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Logement |  |  | 216 500 000 | 216 500 000 | 216 500 000 |
-| + |  | 628 274 | 0 | 237 700 426 | 238 328 700 |  |
-| 02 | Aménagement du territoire | 100 000 |  | 156 704 589 | 156 804 589 | 160 765 814 |
-| + |  | 3 910 746 | 4 224 032 | 153 302 331 | 161 437 109 |  |
-| 03 | Continuité territoriale |  |  | 54 501 605 | 54 501 605 | 54 501 605 |
-| + |  | 564 000 | 0 | 48 533 002 | 49 097 002 |  |
-| 04 | Sanitaire, social, culture, jeunesse et sports |  |  | 34 644 590 | 34 644 590 | 34 644 590 |
-| + |  | 19 622 |  | 43 049 973 | 43 069 595 |  |
-| 06 | Collectivités territoriales | 326 314 |  | 225 960 678 | 226 286 992 | 226 286 992 |
-| + |  | 406 363 | 0 | 284 094 771 | 284 501 134 |  |
-| 07 | Insertion économique et coopération régionales | 111 424 |  | 2 688 576 | 2 800 000 | 2 800 000 |
-| + |  | 217 375 |  | 1 750 500 | 1 967 875 |  |
-| 08 | Fonds exceptionnel d’investissement |  |  | 17 000 000 | 17 000 000 | 17 000 000 |
-| + |  |  |  | 50 933 251 | 50 933 251 |  |
-| 09 | Appui à l’accès aux financements bancaires (nouveau) |  |  | 12 000 000 | 12 000 000 | 12 000 000 |
-| + |  |  |  | 10 239 605 | 10 239 605 |  |
-| Total des CP prévus en LFI |  | 537 738 |  | 720 000 038 | 720 537 776 | 724 499 001 |
-| Ouvertures par voie de FDC et ADP |  | \+4 069 975 |  |  | \+4 069 975 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+138 528 674 |  |  | \+138 528 674 |  |
-| Total des CP ouverts |  | 863 136 425 |  |  | 863 136 425 |  |
-| Total des CP consommés |  | 5 746 380 | 4 224 032 | 829 603 859 | 839 574 271 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Logement | Prévision LFI 2010 |  |  | 216 500 000 | 216 500 000 | 216 500 000 |
+| + |  | Consommation 2010 | 628 274 | 0 | 237 700 426 | 238 328 700 |  |
+| 02 | Aménagement du territoire | Prévision LFI 2010 | 100 000 |  | 156 704 589 | 156 804 589 | 160 765 814 |
+| + |  | Consommation 2010 | 3 910 746 | 4 224 032 | 153 302 331 | 161 437 109 |  |
+| 03 | Continuité territoriale | Prévision LFI 2010 |  |  | 54 501 605 | 54 501 605 | 54 501 605 |
+| + |  | Consommation 2010 | 564 000 | 0 | 48 533 002 | 49 097 002 |  |
+| 04 | Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2010 |  |  | 34 644 590 | 34 644 590 | 34 644 590 |
+| + |  | Consommation 2010 | 19 622 |  | 43 049 973 | 43 069 595 |  |
+| 06 | Collectivités territoriales | Prévision LFI 2010 | 326 314 |  | 225 960 678 | 226 286 992 | 226 286 992 |
+| + |  | Consommation 2010 | 406 363 | 0 | 284 094 771 | 284 501 134 |  |
+| 07 | Insertion économique et coopération régionales | Prévision LFI 2010 | 111 424 |  | 2 688 576 | 2 800 000 | 2 800 000 |
+| + |  | Consommation 2010 | 217 375 |  | 1 750 500 | 1 967 875 |  |
+| 08 | Fonds exceptionnel d’investissement | Prévision LFI 2010 |  |  | 17 000 000 | 17 000 000 | 17 000 000 |
+| + |  | Consommation 2010 |  |  | 50 933 251 | 50 933 251 |  |
+| 09 | Appui à l’accès aux financements bancaires (nouveau) | Prévision LFI 2010 |  |  | 12 000 000 | 12 000 000 | 12 000 000 |
+| + |  | Consommation 2010 |  |  | 10 239 605 | 10 239 605 |  |
+| Total des CP prévus en LFI |  |  | 537 738 |  | 720 000 038 | 720 537 776 | 724 499 001 |
+| Ouvertures par voie de FDC et ADP |  |  | \+4 069 975 |  |  | \+4 069 975 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+138 528 674 |  |  | \+138 528 674 |  |
+| Total des CP ouverts |  |  | 863 136 425 |  |  | 863 136 425 |  |
+| Total des CP consommés |  |  | 5 746 380 | 4 224 032 | 829 603 859 | 839 574 271 |  |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -1947,56 +1943,52 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p064-t255 pages=64 -->
+<!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Logement |  |  | 255 148 516 | 255 148 516 | 255 148 516 |
-| + |  | 1 708 800 |  | 277 622 406 |  | 279 331 206 |
-| 02 | Aménagement du territoire | 100 000 |  | 177 999 924 | 178 099 924 | 182 061 149 |
-| + |  | 2 816 631 | 6 640 058 | 197 055 013 |  | 206 511 702 |
-| 03 | Continuité territoriale |  |  | 52 910 291 | 52 910 291 | 52 910 291 |
-| + |  | 602 886 | 150 000 | 47 918 788 |  | 48 671 674 |
-| 04 | Sanitaire, social, culture, jeunesse et sports |  |  | 35 190 092 | 35 190 092 | 35 190 092 |
-| + |  | 55 895 |  | 34 171 130 |  | 34 227 025 |
-| 06 | Collectivités territoriales | 326 314 |  | 206 247 308 | 206 573 622 | 206 573 622 |
-| + |  | 375 179 |  | 215 373 236 |  | 215 748 415 |
-| 07 | Insertion économique et coopération régionales | 111 424 |  | 2 756 525 | 2 867 949 | 2 867 949 |
-| + |  | 199 792 |  | 2 440 538 |  | 2 640 330 |
-| 08 | Fonds exceptionnel d’investissement |  |  | 39 557 910 | 39 557 910 | 39 557 910 |
-| + |  |  |  | 158 016 317 |  | 158 016 317 |
-| Total des AE prévues en LFI |  | 537 738 |  | 769 810 566 | 770 348 304 | 774 309 529 |
-| Total des AE consommées |  | 5 759 183 | 6 790 058 | 932 597 428 |  | 945 146 669 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Logement | Prévision LFI 2009 |  |  | 255 148 516 | 255 148 516 | 255 148 516 |
+| + |  | Consommation 2009 | 1 708 800 |  | 277 622 406 |  | 279 331 206 |
+| 02 | Aménagement du territoire | Prévision LFI 2009 | 100 000 |  | 177 999 924 | 178 099 924 | 182 061 149 |
+| + |  | Consommation 2009 | 2 816 631 | 6 640 058 | 197 055 013 |  | 206 511 702 |
+| 03 | Continuité territoriale | Prévision LFI 2009 |  |  | 52 910 291 | 52 910 291 | 52 910 291 |
+| + |  | Consommation 2009 | 602 886 | 150 000 | 47 918 788 |  | 48 671 674 |
+| 04 | Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2009 |  |  | 35 190 092 | 35 190 092 | 35 190 092 |
+| + |  | Consommation 2009 | 55 895 |  | 34 171 130 |  | 34 227 025 |
+| 06 | Collectivités territoriales | Prévision LFI 2009 | 326 314 |  | 206 247 308 | 206 573 622 | 206 573 622 |
+| + |  | Consommation 2009 | 375 179 |  | 215 373 236 |  | 215 748 415 |
+| 07 | Insertion économique et coopération régionales | Prévision LFI 2009 | 111 424 |  | 2 756 525 | 2 867 949 | 2 867 949 |
+| + |  | Consommation 2009 | 199 792 |  | 2 440 538 |  | 2 640 330 |
+| 08 | Fonds exceptionnel d’investissement | Prévision LFI 2009 |  |  | 39 557 910 | 39 557 910 | 39 557 910 |
+| + |  | Consommation 2009 |  |  | 158 016 317 |  | 158 016 317 |
+| Total des AE prévues en LFI |  |  | 537 738 |  | 769 810 566 | 770 348 304 | 774 309 529 |
+| Total des AE consommées |  |  | 5 759 183 | 6 790 058 | 932 597 428 |  | 945 146 669 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p064-t534 pages=64 -->
+<!-- tableau id=p064-t534 pages=64 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Logement |  |  | 206 386 477 | 206 386 477 | 206 386 477 |
-| + |  | 351 461 |  | 204 512 505 |  | 204 863 966 |
-| 02 | Aménagement du territoire | 100 000 |  | 145 550 089 | 145 650 089 | 149 611 314 |
-| + |  | 2 367 529 | 4 808 360 | 222 186 307 |  | 229 362 196 |
-| 03 | Continuité territoriale |  |  | 52 832 573 | 52 832 573 | 52 832 573 |
-| + |  | 600 000 | 0 | 46 742 871 |  | 47 342 871 |
-| 04 | Sanitaire, social, culture, jeunesse et sports |  |  | 35 138 451 | 35 138 451 | 35 138 451 |
-| + |  | 10 785 |  | 34 192 506 |  | 34 203 291 |
-| 06 | Collectivités territoriales | 326 314 |  | 220 954 984 | 221 281 298 | 221 281 298 |
-| + |  | 330 374 |  | 254 129 646 |  | 254 460 020 |
-| 07 | Insertion économique et coopération régionales | 111 424 |  | 2 752 312 | 2 863 736 | 2 863 736 |
-| + |  | 168 167 |  | 1 635 446 |  | 1 803 613 |
-| 08 | Fonds exceptionnel d’investissement |  |  | 15 799 922 | 15 799 922 | 15 799 922 |
-| + |  |  |  | 46 017 846 |  | 46 017 846 |
-| Total des CP prévus en LFI |  | 537 738 |  | 679 414 808 | 679 952 546 | 683 913 771 |
-| Total des CP consommés |  | 3 828 316 | 4 808 360 | 809 417 127 |  | 818 053 803 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Logement | Prévision LFI 2009 |  |  | 206 386 477 | 206 386 477 | 206 386 477 |
+| + |  | Consommation 2009 | 351 461 |  | 204 512 505 |  | 204 863 966 |
+| 02 | Aménagement du territoire | Prévision LFI 2009 | 100 000 |  | 145 550 089 | 145 650 089 | 149 611 314 |
+| + |  | Consommation 2009 | 2 367 529 | 4 808 360 | 222 186 307 |  | 229 362 196 |
+| 03 | Continuité territoriale | Prévision LFI 2009 |  |  | 52 832 573 | 52 832 573 | 52 832 573 |
+| + |  | Consommation 2009 | 600 000 | 0 | 46 742 871 |  | 47 342 871 |
+| 04 | Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2009 |  |  | 35 138 451 | 35 138 451 | 35 138 451 |
+| + |  | Consommation 2009 | 10 785 |  | 34 192 506 |  | 34 203 291 |
+| 06 | Collectivités territoriales | Prévision LFI 2009 | 326 314 |  | 220 954 984 | 221 281 298 | 221 281 298 |
+| + |  | Consommation 2009 | 330 374 |  | 254 129 646 |  | 254 460 020 |
+| 07 | Insertion économique et coopération régionales | Prévision LFI 2009 | 111 424 |  | 2 752 312 | 2 863 736 | 2 863 736 |
+| + |  | Consommation 2009 | 168 167 |  | 1 635 446 |  | 1 803 613 |
+| 08 | Fonds exceptionnel d’investissement | Prévision LFI 2009 |  |  | 15 799 922 | 15 799 922 | 15 799 922 |
+| + |  | Consommation 2009 |  |  | 46 017 846 |  | 46 017 846 |
+| Total des CP prévus en LFI |  |  | 537 738 |  | 679 414 808 | 679 952 546 | 683 913 771 |
+| Total des CP consommés |  |  | 3 828 316 | 4 808 360 | 809 417 127 |  | 818 053 803 |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2646,33 +2638,33 @@ La politique menée en faveur de la continuité territoriale vise à faciliter l
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p083-t221 pages=83 -->
+<!-- tableau id=p083-t221 pages=83 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Logement |  | 274 500 000 | 274 500 000 |  | 216 500 000 | 216 500 000 |
-| + |  |  | 281 875 439 | 281 875 439 |  | 238 328 700 | 238 328 700 |
-| 02 | Aménagement du territoire |  | 176 987 539 | 180 948 764 |  | 156 804 589 | 160 765 814 |
-| + |  |  | 168 091 725 | 168 091 725 |  | 161 437 109 | 161 437 109 |
-| 03 | Continuité territoriale |  | 54 501 605 | 54 501 605 |  | 54 501 605 | 54 501 605 |
-| + |  |  | 48 812 482 | 48 812 482 |  | 49 097 002 | 49 097 002 |
-| 04 | Sanitaire, social, culture, jeunesse et sports |  | 34 644 590 | 34 644 590 |  | 34 644 590 | 34 644 590 |
-| + |  |  | 43 137 496 | 43 137 496 |  | 43 069 595 | 43 069 595 |
-| 06 | Collectivités territoriales |  | 224 156 992 | 224 156 992 |  | 226 286 992 | 226 286 992 |
-| + |  |  | 250 286 777 | 250 286 777 |  | 284 501 134 | 284 501 134 |
-| 07 | Insertion économique et coopération régionales |  | 2 800 000 | 2 800 000 |  | 2 800 000 | 2 800 000 |
-| + |  |  | 2 040 447 | 2 040 447 |  | 1 967 875 | 1 967 875 |
-| 08 | Fonds exceptionnel d’investissement |  | 40 000 000 | 40 000 000 |  | 17 000 000 | 17 000 000 |
-| + |  |  | 39 169 584 | 39 169 584 |  | 50 933 251 | 50 933 251 |
-| 09 | Appui à l’accès aux financements bancaires |  | 48 000 000 | 48 000 000 |  | 12 000 000 | 12 000 000 |
-| + |  |  | 48 000 000 | 48 000 000 |  | 10 239 605 | 10 239 605 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 855 590 726 | 859 551 951 |  | 720 537 776 | 724 499 001 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+59 838 405 | \+59 838 405 | 0 | \+142 598 649 | \+142 598 649 |
-| Total des crédits ouverts |  | 0 | 915 429 131 | 915 429 131 | 0 | 863 136 425 | 863 136 425 |
-| Total des crédits consommés |  |  | 881 413 950 | 881 413 950 |  | 839 574 271 | 839 574 271 |
-| Crédits consommés - crédits ouverts |  | 0 | -34 015 181 | -34 015 181 | 0 | -23 562 154 | -23 562 154 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Logement | Prévision LFI |  | 274 500 000 | 274 500 000 |  | 216 500 000 | 216 500 000 |
+| + |  | Consommation |  | 281 875 439 | 281 875 439 |  | 238 328 700 | 238 328 700 |
+| 02 | Aménagement du territoire | Prévision LFI |  | 176 987 539 | 180 948 764 |  | 156 804 589 | 160 765 814 |
+| + |  | Consommation |  | 168 091 725 | 168 091 725 |  | 161 437 109 | 161 437 109 |
+| 03 | Continuité territoriale | Prévision LFI |  | 54 501 605 | 54 501 605 |  | 54 501 605 | 54 501 605 |
+| + |  | Consommation |  | 48 812 482 | 48 812 482 |  | 49 097 002 | 49 097 002 |
+| 04 | Sanitaire, social, culture, jeunesse et sports | Prévision LFI |  | 34 644 590 | 34 644 590 |  | 34 644 590 | 34 644 590 |
+| + |  | Consommation |  | 43 137 496 | 43 137 496 |  | 43 069 595 | 43 069 595 |
+| 06 | Collectivités territoriales | Prévision LFI |  | 224 156 992 | 224 156 992 |  | 226 286 992 | 226 286 992 |
+| + |  | Consommation |  | 250 286 777 | 250 286 777 |  | 284 501 134 | 284 501 134 |
+| 07 | Insertion économique et coopération régionales | Prévision LFI |  | 2 800 000 | 2 800 000 |  | 2 800 000 | 2 800 000 |
+| + |  | Consommation |  | 2 040 447 | 2 040 447 |  | 1 967 875 | 1 967 875 |
+| 08 | Fonds exceptionnel d’investissement | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 17 000 000 | 17 000 000 |
+| + |  | Consommation |  | 39 169 584 | 39 169 584 |  | 50 933 251 | 50 933 251 |
+| 09 | Appui à l’accès aux financements bancaires | Prévision LFI |  | 48 000 000 | 48 000 000 |  | 12 000 000 | 12 000 000 |
+| + |  | Consommation |  | 48 000 000 | 48 000 000 |  | 10 239 605 | 10 239 605 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  |  | 855 590 726 | 859 551 951 |  | 720 537 776 | 724 499 001 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+59 838 405 | \+59 838 405 | 0 | \+142 598 649 | \+142 598 649 |
+| Total des crédits ouverts |  |  | 0 | 915 429 131 | 915 429 131 | 0 | 863 136 425 | 863 136 425 |
+| Total des crédits consommés |  |  |  | 881 413 950 | 881 413 950 |  | 839 574 271 | 839 574 271 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -34 015 181 | -34 015 181 | 0 | -23 562 154 | -23 562 154 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE

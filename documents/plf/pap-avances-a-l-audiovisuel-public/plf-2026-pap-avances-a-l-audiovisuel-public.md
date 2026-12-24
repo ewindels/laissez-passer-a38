@@ -283,33 +283,33 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t225 pages=11 -->
-| Section / Programme 2026 2027 2028 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 841 - France Télévisions |  | 2 440 577 000 | 2 440 577 000 |  |
-| + |  | 2 378 650 000 | 2 378 650 000 |  |
-| + |  | 2 338 000 000 | 2 338 000 000 |  |
-| 842 - ARTE France |  | 298 114 886 | 298 114 886 |  |
-| + |  | 298 114 886 | 298 114 886 |  |
-| + |  | 298 114 886 | 298 114 886 |  |
-| 843 - Radio France |  | 648 033 908 | 648 033 908 |  |
-| + |  | 645 600 000 | 645 600 000 |  |
-| + |  | 643 100 000 | 643 100 000 |  |
-| 844 - France Médias Monde |  | 303 883 551 | 303 883 551 |  |
-| + |  | 303 883 551 | 303 883 551 |  |
-| + |  | 303 883 551 | 303 883 551 |  |
-| 845 - Institut national de l'audiovisuel |  | 103 461 144 | 103 461 144 |  |
-| + |  | 102 923 318 | 102 923 318 |  |
-| + |  | 102 457 909 | 102 457 909 |  |
-| 847 - TV5 Monde |  | 84 242 456 | 84 242 456 |  |
-| + |  | 84 242 456 | 84 242 456 |  |
-| + |  | 84 242 456 | 84 242 456 |  |
-| 848 - Programme de transformation |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Total | 3 878 312 945 | 3 878 312 945 | 3 878 312 945 |  |
-| + | 3 813 414 211 | 3 813 414 211 | 3 813 414 211 |  |
-| + | 3 769 798 802 | 3 769 798 802 | 3 769 798 802 |  |
+<!-- tableau id=p011-t225 pages=11 lignes=2026|2027|2028 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 841 - France Télévisions | 2026 |  | 2 440 577 000 | 2 440 577 000 |  |
+| + | 2027 |  | 2 378 650 000 | 2 378 650 000 |  |
+| + | 2028 |  | 2 338 000 000 | 2 338 000 000 |  |
+| 842 - ARTE France | 2026 |  | 298 114 886 | 298 114 886 |  |
+| + | 2027 |  | 298 114 886 | 298 114 886 |  |
+| + | 2028 |  | 298 114 886 | 298 114 886 |  |
+| 843 - Radio France | 2026 |  | 648 033 908 | 648 033 908 |  |
+| + | 2027 |  | 645 600 000 | 645 600 000 |  |
+| + | 2028 |  | 643 100 000 | 643 100 000 |  |
+| 844 - France Médias Monde | 2026 |  | 303 883 551 | 303 883 551 |  |
+| + | 2027 |  | 303 883 551 | 303 883 551 |  |
+| + | 2028 |  | 303 883 551 | 303 883 551 |  |
+| 845 - Institut national de l'audiovisuel | 2026 |  | 103 461 144 | 103 461 144 |  |
+| + | 2027 |  | 102 923 318 | 102 923 318 |  |
+| + | 2028 |  | 102 457 909 | 102 457 909 |  |
+| 847 - TV5 Monde | 2026 |  | 84 242 456 | 84 242 456 |  |
+| + | 2027 |  | 84 242 456 | 84 242 456 |  |
+| + | 2028 |  | 84 242 456 | 84 242 456 |  |
+| 848 - Programme de transformation | 2026 |  | 0 | 0 |  |
+| + | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| Total | 2026 | 3 878 312 945 | 3 878 312 945 | 3 878 312 945 |  |
+| + | 2027 | 3 813 414 211 | 3 813 414 211 | 3 813 414 211 |  |
+| + | 2028 | 3 769 798 802 | 3 769 798 802 | 3 769 798 802 |  |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -333,42 +333,42 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p013-t225 pages=13 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 841 – France Télévisions | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
-| + | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
-| 01 – France Télévisions | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
-| + | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
-| 842 – ARTE France | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| 01 – ARTE France | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| 843 – Radio France | 652 133 908 |  |  | 652 133 908 |  |  |
-| + | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
-| 01 – Radio France | 652 133 908 |  |  | 652 133 908 |  |  |
-| + | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
-| 844 – France Médias Monde | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| 01 – France Médias Monde | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| 845 – Institut national de l'audiovisuel | 104 961 144 |  |  | 104 961 144 |  |  |
-| + | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
-| 01 – Institut national de l'audiovisuel | 104 961 144 |  |  | 104 961 144 |  |  |
-| + | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
-| 847 – TV5 Monde | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| 01 – TV5 Monde | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| 848 – Programme de transformation |  |  |  |  |  |  |
-| 01 – France Télévisions |  |  |  |  |  |  |
-| 02 – ARTE France |  |  |  |  |  |  |
-| 03 – Radio France |  |  |  |  |  |  |
-| 04 – France Médias Monde |  |  |  |  |  |  |
-| 05 – Institut national de l'audiovisuel |  |  |  |  |  |  |
-| 06 – TV5 Monde |  |  |  |  |  |  |
-| Totaux | 3 949 162 945 |  |  | 3 949 162 945 |  |  |
-| + | 3 878 312 945 | -1,79 % |  | 3 878 312 945 | -1,79 % |  |
+<!-- tableau id=p013-t225 pages=13 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | LFI 2025 | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
+| + | PLF 2026 | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
+| 01 – France Télévisions | LFI 2025 | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
+| + | PLF 2026 | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
+| 842 – ARTE France | LFI 2025 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | PLF 2026 | 298 114 886 |  |  | 298 114 886 |  |  |
+| 01 – ARTE France | LFI 2025 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | PLF 2026 | 298 114 886 |  |  | 298 114 886 |  |  |
+| 843 – Radio France | LFI 2025 | 652 133 908 |  |  | 652 133 908 |  |  |
+| + | PLF 2026 | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
+| 01 – Radio France | LFI 2025 | 652 133 908 |  |  | 652 133 908 |  |  |
+| + | PLF 2026 | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
+| 844 – France Médias Monde | LFI 2025 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | PLF 2026 | 303 883 551 |  |  | 303 883 551 |  |  |
+| 01 – France Médias Monde | LFI 2025 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | PLF 2026 | 303 883 551 |  |  | 303 883 551 |  |  |
+| 845 – Institut national de l'audiovisuel | LFI 2025 | 104 961 144 |  |  | 104 961 144 |  |  |
+| + | PLF 2026 | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
+| 01 – Institut national de l'audiovisuel | LFI 2025 | 104 961 144 |  |  | 104 961 144 |  |  |
+| + | PLF 2026 | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
+| 847 – TV5 Monde | LFI 2025 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | PLF 2026 | 84 242 456 |  |  | 84 242 456 |  |  |
+| 01 – TV5 Monde | LFI 2025 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | PLF 2026 | 84 242 456 |  |  | 84 242 456 |  |  |
+| 848 – Programme de transformation |  |  |  |  |  |  |  |
+| 01 – France Télévisions |  |  |  |  |  |  |  |
+| 02 – ARTE France |  |  |  |  |  |  |  |
+| 03 – Radio France |  |  |  |  |  |  |  |
+| 04 – France Médias Monde |  |  |  |  |  |  |  |
+| 05 – Institut national de l'audiovisuel |  |  |  |  |  |  |  |
+| 06 – TV5 Monde |  |  |  |  |  |  |  |
+| Totaux | LFI 2025 | 3 949 162 945 |  |  | 3 949 162 945 |  |  |
+| + | PLF 2026 | 3 878 312 945 | -1,79 % |  | 3 878 312 945 | -1,79 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -376,66 +376,62 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p014-t159 pages=14 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 841 – France Télévisions | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
-| + | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
-| + | 2 378 650 000 | -2,54 % |  | 2 378 650 000 | -2,54 % |  |
-| + | 2 338 000 000 | -1,71 % |  | 2 338 000 000 | -1,71 % |  |
-| › Titre 6 – Dépenses d’intervention | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
-| + | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
-| + | 2 378 650 000 | -2,54 % |  | 2 378 650 000 | -2,54 % |  |
-| + | 2 338 000 000 | -1,71 % |  | 2 338 000 000 | -1,71 % |  |
-| 842 – ARTE France | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| › Titre 6 – Dépenses d’intervention | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| + | 298 114 886 |  |  | 298 114 886 |  |  |
-| 843 – Radio France | 652 133 908 |  |  | 652 133 908 |  |  |
-| + | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
-| + | 645 600 000 | -0,38 % |  | 645 600 000 | -0,38 % |  |
-| + | 643 100 000 | -0,39 % |  | 643 100 000 | -0,39 % |  |
-| › Titre 6 – Dépenses d’intervention | 652 133 908 |  |  | 652 133 908 |  |  |
-| + | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
-| + | 645 600 000 | -0,38 % |  | 645 600 000 | -0,38 % |  |
-| + | 643 100 000 | -0,39 % |  | 643 100 000 | -0,39 % |  |
-| 844 – France Médias Monde | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| › Titre 6 – Dépenses d’intervention | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| + | 303 883 551 |  |  | 303 883 551 |  |  |
-| 845 – Institut national de l'audiovisuel | 104 961 144 |  |  | 104 961 144 |  |  |
-| + | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
-| + | 102 923 318 | -0,52 % |  | 102 923 318 | -0,52 % |  |
-| + | 102 457 909 | -0,45 % |  | 102 457 909 | -0,45 % |  |
-| › Titre 6 – Dépenses d’intervention | 104 961 144 |  |  | 104 961 144 |  |  |
-| + | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
-| + | 102 923 318 | -0,52 % |  | 102 923 318 | -0,52 % |  |
-| + | 102 457 909 | -0,45 % |  | 102 457 909 | -0,45 % |  |
-| 847 – TV5 Monde | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| › Titre 6 – Dépenses d’intervention | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| + | 84 242 456 |  |  | 84 242 456 |  |  |
-| 848 – Programme de transformation |  |  |  |  |  |  |
-| Totaux | 3 949 162 945 |  |  | 3 949 162 945 |  |  |
-| + | 3 878 312 945 | -1,79 % |  | 3 878 312 945 | -1,79 % |  |
-| + | 3 813 414 211 | -1,67 % |  | 3 813 414 211 | -1,67 % |  |
-| + | 3 769 798 802 | -1,14 % |  | 3 769 798 802 | -1,14 % |  |
+<!-- tableau id=p014-t159 pages=14 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | LFI 2025 | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
+| + | PLF 2026 | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
+| + | Prévision indicative 2027 | 2 378 650 000 | -2,54 % |  | 2 378 650 000 | -2,54 % |  |
+| + | Prévision indicative 2028 | 2 338 000 000 | -1,71 % |  | 2 338 000 000 | -1,71 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 2 505 827 000 |  |  | 2 505 827 000 |  |  |
+| + | PLF 2026 | 2 440 577 000 | -2,60 % |  | 2 440 577 000 | -2,60 % |  |
+| + | Prévision indicative 2027 | 2 378 650 000 | -2,54 % |  | 2 378 650 000 | -2,54 % |  |
+| + | Prévision indicative 2028 | 2 338 000 000 | -1,71 % |  | 2 338 000 000 | -1,71 % |  |
+| 842 – ARTE France | LFI 2025 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | PLF 2026 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | Prévision indicative 2027 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | Prévision indicative 2028 | 298 114 886 |  |  | 298 114 886 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | PLF 2026 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | Prévision indicative 2027 | 298 114 886 |  |  | 298 114 886 |  |  |
+| + | Prévision indicative 2028 | 298 114 886 |  |  | 298 114 886 |  |  |
+| 843 – Radio France | LFI 2025 | 652 133 908 |  |  | 652 133 908 |  |  |
+| + | PLF 2026 | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
+| + | Prévision indicative 2027 | 645 600 000 | -0,38 % |  | 645 600 000 | -0,38 % |  |
+| + | Prévision indicative 2028 | 643 100 000 | -0,39 % |  | 643 100 000 | -0,39 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 652 133 908 |  |  | 652 133 908 |  |  |
+| + | PLF 2026 | 648 033 908 | -0,63 % |  | 648 033 908 | -0,63 % |  |
+| + | Prévision indicative 2027 | 645 600 000 | -0,38 % |  | 645 600 000 | -0,38 % |  |
+| + | Prévision indicative 2028 | 643 100 000 | -0,39 % |  | 643 100 000 | -0,39 % |  |
+| 844 – France Médias Monde | LFI 2025 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | PLF 2026 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | Prévision indicative 2027 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | Prévision indicative 2028 | 303 883 551 |  |  | 303 883 551 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | PLF 2026 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | Prévision indicative 2027 | 303 883 551 |  |  | 303 883 551 |  |  |
+| + | Prévision indicative 2028 | 303 883 551 |  |  | 303 883 551 |  |  |
+| 845 – Institut national de l'audiovisuel | LFI 2025 | 104 961 144 |  |  | 104 961 144 |  |  |
+| + | PLF 2026 | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
+| + | Prévision indicative 2027 | 102 923 318 | -0,52 % |  | 102 923 318 | -0,52 % |  |
+| + | Prévision indicative 2028 | 102 457 909 | -0,45 % |  | 102 457 909 | -0,45 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 104 961 144 |  |  | 104 961 144 |  |  |
+| + | PLF 2026 | 103 461 144 | -1,43 % |  | 103 461 144 | -1,43 % |  |
+| + | Prévision indicative 2027 | 102 923 318 | -0,52 % |  | 102 923 318 | -0,52 % |  |
+| + | Prévision indicative 2028 | 102 457 909 | -0,45 % |  | 102 457 909 | -0,45 % |  |
+| 847 – TV5 Monde | LFI 2025 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | PLF 2026 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | Prévision indicative 2027 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | Prévision indicative 2028 | 84 242 456 |  |  | 84 242 456 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | PLF 2026 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | Prévision indicative 2027 | 84 242 456 |  |  | 84 242 456 |  |  |
+| + | Prévision indicative 2028 | 84 242 456 |  |  | 84 242 456 |  |  |
+| 848 – Programme de transformation |  |  |  |  |  |  |  |
+| Totaux | LFI 2025 | 3 949 162 945 |  |  | 3 949 162 945 |  |  |
+| + | PLF 2026 | 3 878 312 945 | -1,79 % |  | 3 878 312 945 | -1,79 % |  |
+| + | Prévision indicative 2027 | 3 813 414 211 | -1,67 % |  | 3 813 414 211 | -1,67 % |  |
+| + | Prévision indicative 2028 | 3 769 798 802 | -1,14 % |  | 3 769 798 802 | -1,14 % |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -893,38 +889,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p029-t222 pages=29 -->
+<!-- tableau id=p029-t222 pages=29 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 2 505 827 000 |  | 2 505 827 000 |  |
-| + | 2 440 577 000 |  | 2 440 577 000 |  |
-| + | 2 378 650 000 |  | 2 378 650 000 |  |
-| + | 2 338 000 000 |  | 2 338 000 000 |  |
-| Totaux | 2 505 827 000 |  | 2 505 827 000 |  |
-| + | 2 440 577 000 |  | 2 440 577 000 |  |
-| + | 2 378 650 000 |  | 2 378 650 000 |  |
-| + | 2 338 000 000 |  | 2 338 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 2 505 827 000 |  | 2 505 827 000 |  |
+| + | PLF 2026 | 2 440 577 000 |  | 2 440 577 000 |  |
+| + | Prévision indicative 2027 | 2 378 650 000 |  | 2 378 650 000 |  |
+| + | Prévision indicative 2028 | 2 338 000 000 |  | 2 338 000 000 |  |
+| Totaux | LFI 2025 | 2 505 827 000 |  | 2 505 827 000 |  |
+| + | PLF 2026 | 2 440 577 000 |  | 2 440 577 000 |  |
+| + | Prévision indicative 2027 | 2 378 650 000 |  | 2 378 650 000 |  |
+| + | Prévision indicative 2028 | 2 338 000 000 |  | 2 338 000 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p029-t481 pages=29 -->
+<!-- tableau id=p029-t481 pages=29 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 2 505 827 000 | 0 | 2 505 827 000 | 0 |
-| + | 2 440 577 000 | 0 | 2 440 577 000 | 0 |
-| 62 – Transferts aux entreprises | 2 505 827 000 | 0 | 2 505 827 000 | 0 |
-| + | 2 440 577 000 | 0 | 2 440 577 000 | 0 |
-| Totaux | 2 505 827 000 | 0 | 2 505 827 000 | 0 |
-| + | 2 440 577 000 | 0 | 2 440 577 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 2 505 827 000 | 0 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 | 2 440 577 000 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 2 505 827 000 | 0 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 | 2 440 577 000 | 0 |
+| Totaux | LFI 2025 | 2 505 827 000 | 0 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 | 2 440 577 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1298,38 +1290,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p043-t222 pages=43 -->
+<!-- tableau id=p043-t222 pages=43 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 298 114 886 |  | 298 114 886 |  |
-| + | 298 114 886 |  | 298 114 886 |  |
-| + | 298 114 886 |  | 298 114 886 |  |
-| + | 298 114 886 |  | 298 114 886 |  |
-| Totaux | 298 114 886 |  | 298 114 886 |  |
-| + | 298 114 886 |  | 298 114 886 |  |
-| + | 298 114 886 |  | 298 114 886 |  |
-| + | 298 114 886 |  | 298 114 886 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 298 114 886 |  | 298 114 886 |  |
+| + | PLF 2026 | 298 114 886 |  | 298 114 886 |  |
+| + | Prévision indicative 2027 | 298 114 886 |  | 298 114 886 |  |
+| + | Prévision indicative 2028 | 298 114 886 |  | 298 114 886 |  |
+| Totaux | LFI 2025 | 298 114 886 |  | 298 114 886 |  |
+| + | PLF 2026 | 298 114 886 |  | 298 114 886 |  |
+| + | Prévision indicative 2027 | 298 114 886 |  | 298 114 886 |  |
+| + | Prévision indicative 2028 | 298 114 886 |  | 298 114 886 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p043-t481 pages=43 -->
+<!-- tableau id=p043-t481 pages=43 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 298 114 886 | 0 | 298 114 886 | 0 |
-| + | 298 114 886 | 0 | 298 114 886 | 0 |
-| 62 – Transferts aux entreprises | 298 114 886 | 0 | 298 114 886 | 0 |
-| + | 298 114 886 | 0 | 298 114 886 | 0 |
-| Totaux | 298 114 886 | 0 | 298 114 886 | 0 |
-| + | 298 114 886 | 0 | 298 114 886 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 298 114 886 | 0 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 | 298 114 886 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 298 114 886 | 0 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 | 298 114 886 | 0 |
+| Totaux | LFI 2025 | 298 114 886 | 0 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 | 298 114 886 | 0 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1842,40 +1830,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p060-t222 pages=60 -->
+<!-- tableau id=p060-t222 pages=60 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 652 133 908 |  | 652 133 908 |  |
-| + | 648 033 908 |  | 648 033 908 |  |
-| + | 645 600 000 |  | 645 600 000 |  |
-| + | 643 100 000 |  | 643 100 000 |  |
-| Totaux | 652 133 908 |  | 652 133 908 |  |
-| + | 648 033 908 |  | 648 033 908 |  |
-| + | 645 600 000 |  | 645 600 000 |  |
-| + | 643 100 000 |  | 643 100 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 652 133 908 |  | 652 133 908 |  |
+| + | PLF 2026 | 648 033 908 |  | 648 033 908 |  |
+| + | Prévision indicative 2027 | 645 600 000 |  | 645 600 000 |  |
+| + | Prévision indicative 2028 | 643 100 000 |  | 643 100 000 |  |
+| Totaux | LFI 2025 | 652 133 908 |  | 652 133 908 |  |
+| + | PLF 2026 | 648 033 908 |  | 648 033 908 |  |
+| + | Prévision indicative 2027 | 645 600 000 |  | 645 600 000 |  |
+| + | Prévision indicative 2028 | 643 100 000 |  | 643 100 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p060-t481 pages=60 -->
+<!-- tableau id=p060-t481 pages=60 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 6 – Dépenses d’intervention | 652 133 908 | 0 | 652 133 908 | 0 |
-| + | 648 033 908 | 0 | 648 033 908 | 0 |
-| 62 – Transferts aux entreprises | 652 133 908 | 0 | 652 133 908 | 0 |
-| + | 648 033 908 | 0 | 648 033 908 | 0 |
-| Totaux | 652 133 908 | 0 | 652 133 908 | 0 |
-| + | 648 033 908 | 0 | 648 033 908 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 652 133 908 | 0 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 | 648 033 908 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 652 133 908 | 0 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 | 648 033 908 | 0 |
+| Totaux | LFI 2025 | 652 133 908 | 0 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 | 648 033 908 | 0 |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -2537,38 +2519,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p079-t222 pages=79 -->
+<!-- tableau id=p079-t222 pages=79 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 303 883 551 |  | 303 883 551 |  |
-| + | 303 883 551 |  | 303 883 551 |  |
-| + | 303 883 551 |  | 303 883 551 |  |
-| + | 303 883 551 |  | 303 883 551 |  |
-| Totaux | 303 883 551 |  | 303 883 551 |  |
-| + | 303 883 551 |  | 303 883 551 |  |
-| + | 303 883 551 |  | 303 883 551 |  |
-| + | 303 883 551 |  | 303 883 551 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 303 883 551 |  | 303 883 551 |  |
+| + | PLF 2026 | 303 883 551 |  | 303 883 551 |  |
+| + | Prévision indicative 2027 | 303 883 551 |  | 303 883 551 |  |
+| + | Prévision indicative 2028 | 303 883 551 |  | 303 883 551 |  |
+| Totaux | LFI 2025 | 303 883 551 |  | 303 883 551 |  |
+| + | PLF 2026 | 303 883 551 |  | 303 883 551 |  |
+| + | Prévision indicative 2027 | 303 883 551 |  | 303 883 551 |  |
+| + | Prévision indicative 2028 | 303 883 551 |  | 303 883 551 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p079-t481 pages=79 -->
+<!-- tableau id=p079-t481 pages=79 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 303 883 551 | 0 | 303 883 551 | 0 |
-| + | 303 883 551 | 0 | 303 883 551 | 0 |
-| 62 – Transferts aux entreprises | 303 883 551 | 0 | 303 883 551 | 0 |
-| + | 303 883 551 | 0 | 303 883 551 | 0 |
-| Totaux | 303 883 551 | 0 | 303 883 551 | 0 |
-| + | 303 883 551 | 0 | 303 883 551 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 303 883 551 | 0 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 | 303 883 551 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 303 883 551 | 0 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 | 303 883 551 | 0 |
+| Totaux | LFI 2025 | 303 883 551 | 0 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 | 303 883 551 | 0 |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -3051,40 +3029,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p096-t222 pages=96 -->
+<!-- tableau id=p096-t222 pages=96 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 104 961 144 |  | 104 961 144 |  |
-| + | 103 461 144 |  | 103 461 144 |  |
-| + | 102 923 318 |  | 102 923 318 |  |
-| + | 102 457 909 |  | 102 457 909 |  |
-| Totaux | 104 961 144 |  | 104 961 144 |  |
-| + | 103 461 144 |  | 103 461 144 |  |
-| + | 102 923 318 |  | 102 923 318 |  |
-| + | 102 457 909 |  | 102 457 909 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 104 961 144 |  | 104 961 144 |  |
+| + | PLF 2026 | 103 461 144 |  | 103 461 144 |  |
+| + | Prévision indicative 2027 | 102 923 318 |  | 102 923 318 |  |
+| + | Prévision indicative 2028 | 102 457 909 |  | 102 457 909 |  |
+| Totaux | LFI 2025 | 104 961 144 |  | 104 961 144 |  |
+| + | PLF 2026 | 103 461 144 |  | 103 461 144 |  |
+| + | Prévision indicative 2027 | 102 923 318 |  | 102 923 318 |  |
+| + | Prévision indicative 2028 | 102 457 909 |  | 102 457 909 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p096-t481 pages=96 -->
+<!-- tableau id=p096-t481 pages=96 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 6 – Dépenses d’intervention | 104 961 144 | 0 | 104 961 144 | 0 |
-| + | 103 461 144 | 0 | 103 461 144 | 0 |
-| 62 – Transferts aux entreprises | 104 961 144 | 0 | 104 961 144 | 0 |
-| + | 103 461 144 | 0 | 103 461 144 | 0 |
-| Totaux | 104 961 144 | 0 | 104 961 144 | 0 |
-| + | 103 461 144 | 0 | 103 461 144 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 104 961 144 | 0 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 | 103 461 144 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 104 961 144 | 0 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 | 103 461 144 | 0 |
+| Totaux | LFI 2025 | 104 961 144 | 0 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 | 103 461 144 | 0 |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -3528,40 +3500,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p112-t222 pages=112 -->
+<!-- tableau id=p112-t222 pages=112 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 6 - Dépenses d’intervention | 84 242 456 |  | 84 242 456 |  |
-| + | 84 242 456 |  | 84 242 456 |  |
-| + | 84 242 456 |  | 84 242 456 |  |
-| + | 84 242 456 |  | 84 242 456 |  |
-| Totaux | 84 242 456 |  | 84 242 456 |  |
-| + | 84 242 456 |  | 84 242 456 |  |
-| + | 84 242 456 |  | 84 242 456 |  |
-| + | 84 242 456 |  | 84 242 456 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2025 | 84 242 456 |  | 84 242 456 |  |
+| + | PLF 2026 | 84 242 456 |  | 84 242 456 |  |
+| + | Prévision indicative 2027 | 84 242 456 |  | 84 242 456 |  |
+| + | Prévision indicative 2028 | 84 242 456 |  | 84 242 456 |  |
+| Totaux | LFI 2025 | 84 242 456 |  | 84 242 456 |  |
+| + | PLF 2026 | 84 242 456 |  | 84 242 456 |  |
+| + | Prévision indicative 2027 | 84 242 456 |  | 84 242 456 |  |
+| + | Prévision indicative 2028 | 84 242 456 |  | 84 242 456 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p112-t481 pages=112 -->
+<!-- tableau id=p112-t481 pages=112 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 6 – Dépenses d’intervention | 84 242 456 | 0 | 84 242 456 | 0 |
-| + | 84 242 456 | 0 | 84 242 456 | 0 |
-| 62 – Transferts aux entreprises | 84 242 456 | 0 | 84 242 456 | 0 |
-| + | 84 242 456 | 0 | 84 242 456 | 0 |
-| Totaux | 84 242 456 | 0 | 84 242 456 | 0 |
-| + | 84 242 456 | 0 | 84 242 456 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2025 | 84 242 456 | 0 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 | 84 242 456 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 84 242 456 | 0 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 | 84 242 456 | 0 |
+| Totaux | LFI 2025 | 84 242 456 | 0 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 | 84 242 456 | 0 |
 <!-- /tableau -->
 
 <!-- p. 113 -->
@@ -3682,48 +3648,48 @@ En raison de la situation contrainte des finances publiques, le « Programme de 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p119-t251 pages=119 -->
+<!-- tableau id=p119-t251 pages=119 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 1 Dotations des pouvoirs publics | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 0 | 0 |
-| + | 0 | 0 |
-| 02 – ARTE France | 0 | 0 |
-| + | 0 | 0 |
-| 03 – Radio France | 0 | 0 |
-| + | 0 | 0 |
-| 04 – France Médias Monde | 0 | 0 |
-| + | 0 | 0 |
-| 05 – Institut national de l'audiovisuel | 0 | 0 |
-| + | 0 | 0 |
-| 06 – TV5 Monde | 0 | 0 |
-| + | 0 | 0 |
-| Totaux | 0 | 0 |
-| + | 0 | 0 |
+| Action / Sous-action |  | Titre 1 Dotations des pouvoirs publics | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 02 – ARTE France | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 03 – Radio France | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 04 – France Médias Monde | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 05 – Institut national de l'audiovisuel | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 06 – TV5 Monde | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p119-t477 pages=119 -->
+<!-- tableau id=p119-t477 pages=119 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 1 Dotations des pouvoirs publics | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 0 | 0 |
-| + | 0 | 0 |
-| 02 – ARTE France | 0 | 0 |
-| + | 0 | 0 |
-| 03 – Radio France | 0 | 0 |
-| + | 0 | 0 |
-| 04 – France Médias Monde | 0 | 0 |
-| + | 0 | 0 |
-| 05 – Institut national de l'audiovisuel | 0 | 0 |
-| + | 0 | 0 |
-| 06 – TV5 Monde | 0 | 0 |
-| + | 0 | 0 |
-| Totaux | 0 | 0 |
-| + | 0 | 0 |
+| Action / Sous-action |  | Titre 1 Dotations des pouvoirs publics | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 02 – ARTE France | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 03 – Radio France | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 04 – France Médias Monde | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 05 – Institut national de l'audiovisuel | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| 06 – TV5 Monde | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -3749,19 +3715,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p120-t481 pages=120 -->
+<!-- tableau id=p120-t481 pages=120 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| 1 – Dotations des pouvoirs publics | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 10 – Cat Dotations des pouvoirs publics | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| Totaux | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 1 – Dotations des pouvoirs publics | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 10 – Cat Dotations des pouvoirs publics | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 121 -->

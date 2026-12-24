@@ -299,73 +299,73 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t242 pages=13-14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 166 Justice judiciaire | 4 284 774 304 | 3 589 252 194 | 2 961 525 131 | 2 962 377 768 |
-| + | 2 912 229 502 | 4 300 391 238 | 2 901 464 674 | 2 998 892 522 |
-| › 01 Traitement et jugement des contentieux civils | 931 206 881 | 924 619 618 | 911 445 382 | 924 619 618 |
-| + | 869 733 863 | 907 823 521 | 893 401 072 | 907 465 756 |
-| › 02 Conduite de la politique pénale et jugement des affaires pénales | 1 131 754 159 | 1 039 740 648 | 1 026 816 446 | 1 039 740 648 |
-| + | 998 970 093 | 951 547 254 | 984 979 221 | 952 269 794 |
-| › 03 Cassation | 66 744 864 | 59 004 376 | 66 707 382 | 59 004 376 |
-| + | 71 079 574 | 57 294 865 | 64 681 008 | 57 369 155 |
-| › 04 Conseil supérieur de la magistrature (ancien) | 2 929 394 |  | 2 929 394 |  |
-| + | 2 673 745 |  | 2 393 541 |  |
-| › 05 Enregistrement des décisions judiciaires | 14 013 519 | 13 552 975 | 14 013 519 | 13 552 975 |
-| + | 13 001 238 | 13 331 085 | 13 081 770 | 13 344 729 |
-| › 06 Soutien | 2 027 938 413 | 1 440 024 830 | 829 430 834 | 813 150 404 |
-| + | 850 891 212 | 2 247 825 722 | 837 079 610 | 945 894 710 |
-| › 07 Formation | 81 441 877 | 84 275 231 | 81 436 977 | 84 275 231 |
-| + | 79 146 199 | 96 605 726 | 79 114 874 | 96 585 313 |
-| › 08 Support à l’accès au droit et à la justice | 28 745 197 | 28 034 516 | 28 745 197 | 28 034 516 |
-| + | 26 733 578 | 25 963 065 | 26 733 578 | 25 963 065 |
-| 107 Administration pénitentiaire | 3 281 415 996 | 4 692 593 061 | 2 823 191 921 | 3 015 350 006 |
-| + | 2 966 988 775 | 3 337 977 506 | 2 813 708 625 | 2 965 644 379 |
-| › 01 Garde et contrôle des personnes placées sous main de justice | 2 251 638 568 | 3 696 112 551 | 1 647 277 818 | 1 829 616 499 |
-| + | 1 849 611 368 | 2 557 441 257 | 1 635 087 051 | 1 800 822 589 |
-| › 02 Accueil et accompagnement des personnes placées sous main de justice | 653 166 382 | 734 950 195 | 820 066 382 | 924 203 192 |
-| + | 824 201 484 | 462 345 594 | 875 244 486 | 859 428 760 |
-| › 04 Soutien et formation | 376 611 046 | 261 530 315 | 355 847 721 | 261 530 315 |
-| + | 293 175 923 | 318 190 655 | 303 377 088 | 305 393 030 |
-| 182 Protection judiciaire de la jeunesse | 757 666 987 | 792 051 180 | 757 642 451 | 772 051 180 |
-| + | 763 566 812 | 771 505 827 | 764 101 174 | 754 551 565 |
-| › 01 Mise en oeuvre des décisions judiciaires : mineurs délinquants | 561 550 759 | 602 377 512 | 561 550 759 | 582 377 512 |
-| + | 554 442 642 | 572 809 782 | 553 769 177 | 561 105 593 |
-| › 03 Soutien | 98 141 377 | 89 572 099 | 98 116 841 | 89 572 099 |
-| + | 108 234 266 | 106 345 582 | 109 886 754 | 104 580 434 |
-| › 04 Formation (Ecole nationale de Protection judiciaire de la jeunesse) | 33 791 585 | 31 361 569 | 33 791 585 | 31 361 569 |
-| + | 31 951 128 | 30 052 969 | 31 616 145 | 28 011 215 |
-| › 05 Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | 64 183 266 | 68 740 000 | 64 183 266 | 68 740 000 |
-| + | 68 938 776 | 62 297 494 | 68 829 098 | 60 854 323 |
-| 101 Accès au droit et à la justice | 388 037 825 | 402 945 004 | 331 337 825 | 354 910 004 |
-| + | 362 119 473 | 311 068 988 | 362 500 552 | 311 098 772 |
-| 01 Aide juridictionnelle | 369 000 000 | 384 335 000 | 312 300 000 | 336 300 000 |
-| + | 344 541 194 | 292 918 908 | 344 452 132 | 292 907 627 |
-| 02 Développement de l’accès au droit et du réseau judiciaire de proximité | 6 000 000 | 5 955 500 | 6 000 000 | 5 955 500 |
-| + | 4 943 909 | 5 171 757 | 4 999 845 | 5 207 822 |
-| 03 Aide aux victimes | 10 475 000 | 10 212 504 | 10 475 000 | 10 212 504 |
-| + | 9 889 138 | 10 173 973 | 10 299 319 | 10 178 973 |
-| 04 Médiation familiale et espaces de rencontre | 2 562 825 | 2 442 000 | 2 562 825 | 2 442 000 |
-| + | 2 745 232 | 2 804 350 | 2 749 256 | 2 804 350 |
-| 310 Conduite et pilotage de la politique de la justice | 251 240 818 | 286 282 905 | 270 343 935 | 283 768 336 |
-| + | 247 289 954 | 491 654 210 | 265 622 058 | 267 032 497 |
-| › 01 État major | 9 362 692 | 10 562 282 | 9 362 582 | 10 562 282 |
-| + | 9 841 878 | 9 036 904 | 9 822 839 | 8 946 805 |
-| › 02 Activité normative | 20 627 432 | 21 568 998 | 20 627 432 | 21 568 998 |
-| + | 22 615 163 | 22 330 135 | 22 615 163 | 22 330 135 |
-| › 03 Évaluation, contrôle, études et recherche | 11 032 794 | 11 757 064 | 11 032 733 | 11 757 064 |
-| + | 12 819 340 | 13 312 433 | 12 970 931 | 13 159 773 |
-| › 04 Gestion de l’administration centrale | 70 371 039 | 86 332 822 | 90 631 417 | 100 948 253 |
-| + | 71 238 929 | 314 245 442 | 90 036 668 | 96 003 443 |
-| › 09 Action informatique ministérielle | 102 668 442 | 117 703 590 | 101 512 587 | 100 573 590 |
-| + | 96 935 727 | 99 095 425 | 95 351 441 | 92 687 233 |
-| › 10 Action sociale ministérielle | 37 178 419 | 38 358 149 | 37 177 184 | 38 358 149 |
-| + | 33 838 917 | 33 633 871 | 34 825 016 | 33 905 108 |
-| 335 Conseil supérieur de la magistrature (nouveau) |  | 3 661 023 |  | 3 517 493 |
-| + |  | 2 917 068 |  | 3 019 825 |
-| › 01 Conseil supérieur de la magistrature (nouveau) |  | 3 661 023 |  | 3 517 493 |
-| + |  | 2 917 068 |  | 3 019 825 |
+<!-- tableau id=p013-t242 pages=13-14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 166 Justice judiciaire | Prévision LFI y.c. FDC et ADP | 4 284 774 304 | 3 589 252 194 | 2 961 525 131 | 2 962 377 768 |
+| + | Consommation | 2 912 229 502 | 4 300 391 238 | 2 901 464 674 | 2 998 892 522 |
+| › 01 Traitement et jugement des contentieux civils | Prévision LFI y.c. FDC et ADP | 931 206 881 | 924 619 618 | 911 445 382 | 924 619 618 |
+| + | Consommation | 869 733 863 | 907 823 521 | 893 401 072 | 907 465 756 |
+| › 02 Conduite de la politique pénale et jugement des affaires pénales | Prévision LFI y.c. FDC et ADP | 1 131 754 159 | 1 039 740 648 | 1 026 816 446 | 1 039 740 648 |
+| + | Consommation | 998 970 093 | 951 547 254 | 984 979 221 | 952 269 794 |
+| › 03 Cassation | Prévision LFI y.c. FDC et ADP | 66 744 864 | 59 004 376 | 66 707 382 | 59 004 376 |
+| + | Consommation | 71 079 574 | 57 294 865 | 64 681 008 | 57 369 155 |
+| › 04 Conseil supérieur de la magistrature (ancien) | Prévision LFI y.c. FDC et ADP | 2 929 394 |  | 2 929 394 |  |
+| + | Consommation | 2 673 745 |  | 2 393 541 |  |
+| › 05 Enregistrement des décisions judiciaires | Prévision LFI y.c. FDC et ADP | 14 013 519 | 13 552 975 | 14 013 519 | 13 552 975 |
+| + | Consommation | 13 001 238 | 13 331 085 | 13 081 770 | 13 344 729 |
+| › 06 Soutien | Prévision LFI y.c. FDC et ADP | 2 027 938 413 | 1 440 024 830 | 829 430 834 | 813 150 404 |
+| + | Consommation | 850 891 212 | 2 247 825 722 | 837 079 610 | 945 894 710 |
+| › 07 Formation | Prévision LFI y.c. FDC et ADP | 81 441 877 | 84 275 231 | 81 436 977 | 84 275 231 |
+| + | Consommation | 79 146 199 | 96 605 726 | 79 114 874 | 96 585 313 |
+| › 08 Support à l’accès au droit et à la justice | Prévision LFI y.c. FDC et ADP | 28 745 197 | 28 034 516 | 28 745 197 | 28 034 516 |
+| + | Consommation | 26 733 578 | 25 963 065 | 26 733 578 | 25 963 065 |
+| 107 Administration pénitentiaire | Prévision LFI y.c. FDC et ADP | 3 281 415 996 | 4 692 593 061 | 2 823 191 921 | 3 015 350 006 |
+| + | Consommation | 2 966 988 775 | 3 337 977 506 | 2 813 708 625 | 2 965 644 379 |
+| › 01 Garde et contrôle des personnes placées sous main de justice | Prévision LFI y.c. FDC et ADP | 2 251 638 568 | 3 696 112 551 | 1 647 277 818 | 1 829 616 499 |
+| + | Consommation | 1 849 611 368 | 2 557 441 257 | 1 635 087 051 | 1 800 822 589 |
+| › 02 Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI y.c. FDC et ADP | 653 166 382 | 734 950 195 | 820 066 382 | 924 203 192 |
+| + | Consommation | 824 201 484 | 462 345 594 | 875 244 486 | 859 428 760 |
+| › 04 Soutien et formation | Prévision LFI y.c. FDC et ADP | 376 611 046 | 261 530 315 | 355 847 721 | 261 530 315 |
+| + | Consommation | 293 175 923 | 318 190 655 | 303 377 088 | 305 393 030 |
+| 182 Protection judiciaire de la jeunesse | Prévision LFI y.c. FDC et ADP | 757 666 987 | 792 051 180 | 757 642 451 | 772 051 180 |
+| + | Consommation | 763 566 812 | 771 505 827 | 764 101 174 | 754 551 565 |
+| › 01 Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI y.c. FDC et ADP | 561 550 759 | 602 377 512 | 561 550 759 | 582 377 512 |
+| + | Consommation | 554 442 642 | 572 809 782 | 553 769 177 | 561 105 593 |
+| › 03 Soutien | Prévision LFI y.c. FDC et ADP | 98 141 377 | 89 572 099 | 98 116 841 | 89 572 099 |
+| + | Consommation | 108 234 266 | 106 345 582 | 109 886 754 | 104 580 434 |
+| › 04 Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI y.c. FDC et ADP | 33 791 585 | 31 361 569 | 33 791 585 | 31 361 569 |
+| + | Consommation | 31 951 128 | 30 052 969 | 31 616 145 | 28 011 215 |
+| › 05 Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI y.c. FDC et ADP | 64 183 266 | 68 740 000 | 64 183 266 | 68 740 000 |
+| + | Consommation | 68 938 776 | 62 297 494 | 68 829 098 | 60 854 323 |
+| 101 Accès au droit et à la justice | Prévision LFI y.c. FDC et ADP | 388 037 825 | 402 945 004 | 331 337 825 | 354 910 004 |
+| + | Consommation | 362 119 473 | 311 068 988 | 362 500 552 | 311 098 772 |
+| 01 Aide juridictionnelle | Prévision LFI y.c. FDC et ADP | 369 000 000 | 384 335 000 | 312 300 000 | 336 300 000 |
+| + | Consommation | 344 541 194 | 292 918 908 | 344 452 132 | 292 907 627 |
+| 02 Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI y.c. FDC et ADP | 6 000 000 | 5 955 500 | 6 000 000 | 5 955 500 |
+| + | Consommation | 4 943 909 | 5 171 757 | 4 999 845 | 5 207 822 |
+| 03 Aide aux victimes | Prévision LFI y.c. FDC et ADP | 10 475 000 | 10 212 504 | 10 475 000 | 10 212 504 |
+| + | Consommation | 9 889 138 | 10 173 973 | 10 299 319 | 10 178 973 |
+| 04 Médiation familiale et espaces de rencontre | Prévision LFI y.c. FDC et ADP | 2 562 825 | 2 442 000 | 2 562 825 | 2 442 000 |
+| + | Consommation | 2 745 232 | 2 804 350 | 2 749 256 | 2 804 350 |
+| 310 Conduite et pilotage de la politique de la justice | Prévision LFI y.c. FDC et ADP | 251 240 818 | 286 282 905 | 270 343 935 | 283 768 336 |
+| + | Consommation | 247 289 954 | 491 654 210 | 265 622 058 | 267 032 497 |
+| › 01 État major | Prévision LFI y.c. FDC et ADP | 9 362 692 | 10 562 282 | 9 362 582 | 10 562 282 |
+| + | Consommation | 9 841 878 | 9 036 904 | 9 822 839 | 8 946 805 |
+| › 02 Activité normative | Prévision LFI y.c. FDC et ADP | 20 627 432 | 21 568 998 | 20 627 432 | 21 568 998 |
+| + | Consommation | 22 615 163 | 22 330 135 | 22 615 163 | 22 330 135 |
+| › 03 Évaluation, contrôle, études et recherche | Prévision LFI y.c. FDC et ADP | 11 032 794 | 11 757 064 | 11 032 733 | 11 757 064 |
+| + | Consommation | 12 819 340 | 13 312 433 | 12 970 931 | 13 159 773 |
+| › 04 Gestion de l’administration centrale | Prévision LFI y.c. FDC et ADP | 70 371 039 | 86 332 822 | 90 631 417 | 100 948 253 |
+| + | Consommation | 71 238 929 | 314 245 442 | 90 036 668 | 96 003 443 |
+| › 09 Action informatique ministérielle | Prévision LFI y.c. FDC et ADP | 102 668 442 | 117 703 590 | 101 512 587 | 100 573 590 |
+| + | Consommation | 96 935 727 | 99 095 425 | 95 351 441 | 92 687 233 |
+| › 10 Action sociale ministérielle | Prévision LFI y.c. FDC et ADP | 37 178 419 | 38 358 149 | 37 177 184 | 38 358 149 |
+| + | Consommation | 33 838 917 | 33 633 871 | 34 825 016 | 33 905 108 |
+| 335 Conseil supérieur de la magistrature (nouveau) | Prévision LFI y.c. FDC et ADP |  | 3 661 023 |  | 3 517 493 |
+| + | Consommation |  | 2 917 068 |  | 3 019 825 |
+| › 01 Conseil supérieur de la magistrature (nouveau) | Prévision LFI y.c. FDC et ADP |  | 3 661 023 |  | 3 517 493 |
+| + | Consommation |  | 2 917 068 |  | 3 019 825 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -376,86 +376,86 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t242 pages=15-16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 166 / Justice judiciaire | 4 284 774 304 | 3 589 252 194 | 2 961 525 131 | 2 962 377 768 |
-| + | 2 912 229 502 | 4 300 391 238 | 2 901 464 674 | 2 998 892 522 |
-| Titre 2. Dépenses de personnel | 2 036 702 415 | 2 063 970 256 | 2 036 702 415 | 2 063 970 256 |
-| + | 2 003 073 671 | 2 046 665 244 | 2 003 073 671 | 2 046 665 244 |
-| Autres dépenses : | 2 248 071 889 | 1 525 281 938 | 924 822 716 | 898 407 512 |
-| + | 909 155 831 | 2 253 725 994 | 898 391 003 | 952 227 278 |
-| Titre 3. Dépenses de fonctionnement | 902 816 110 | 754 449 507 | 752 830 520 | 763 275 081 |
-| + | 766 522 464 | 760 941 126 | 778 713 754 | 743 765 977 |
-| Titre 5. Dépenses d’investissement | 1 332 123 348 | 766 200 000 | 158 859 765 | 130 500 000 |
-| + | 96 280 750 | 1 427 784 421 | 67 722 881 | 142 905 287 |
-| Titre 6. Dépenses d’intervention | 13 132 431 | 4 632 431 | 13 132 431 | 4 632 431 |
-| + | 46 352 617 | 65 000 447 | 51 954 368 | 65 556 014 |
-| 107 / Administration pénitentiaire | 3 281 415 996 | 4 692 593 061 | 2 823 191 921 | 3 015 350 006 |
-| + | 2 966 988 775 | 3 337 977 506 | 2 813 708 625 | 2 965 644 379 |
-| Titre 2. Dépenses de personnel | 1 809 828 599 | 1 877 852 478 | 1 809 828 599 | 1 877 852 478 |
-| + | 1 822 091 552 | 1 900 661 012 | 1 822 091 552 | 1 900 661 012 |
-| Autres dépenses : | 1 471 587 397 | 2 814 740 583 | 1 013 363 322 | 1 137 497 528 |
-| + | 1 144 897 223 | 1 437 316 494 | 991 617 073 | 1 064 983 367 |
-| Titre 3. Dépenses de fonctionnement | 511 885 897 | 524 337 083 | 658 022 572 | 713 590 080 |
-| + | 498 660 946 | 518 968 458 | 689 760 014 | 717 363 039 |
-| Titre 5. Dépenses d’investissement | 878 743 261 | 2 211 441 521 | 267 982 511 | 337 385 469 |
-| + | 553 918 678 | 833 474 936 | 210 675 483 | 252 324 817 |
-| Titre 6. Dépenses d’intervention | 80 958 239 | 78 961 979 | 87 358 239 | 86 521 979 |
-| + | 92 316 771 | 84 870 601 | 91 180 748 | 95 295 215 |
-| Titre 7. Dépenses d’opérations financières | 828 | 2 499 | 828 | 296 |
-| 182 / Protection judiciaire de la jeunesse | 757 666 987 | 792 051 180 | 757 642 451 | 772 051 180 |
-| + | 763 566 812 | 771 505 827 | 764 101 174 | 754 551 565 |
-| Titre 2. Dépenses de personnel | 428 198 453 | 432 946 409 | 428 198 453 | 432 946 409 |
-| + | 430 114 750 | 430 604 026 | 430 114 750 | 430 604 026 |
-| Autres dépenses : | 329 468 534 | 359 104 771 | 329 443 998 | 339 104 771 |
-| + | 333 452 062 | 340 901 801 | 333 986 424 | 323 947 539 |
-| Titre 3. Dépenses de fonctionnement | 312 636 517 | 312 831 135 | 312 611 981 | 312 831 135 |
-| + | 320 498 020 | 324 902 721 | 320 643 355 | 311 585 969 |
-| Titre 4. Charges de la dette de l’État | 22 |  | 22 |  |
-| Titre 5. Dépenses d’investissement | 13 632 017 | 43 113 636 | 13 632 017 | 23 113 636 |
-| + | 10 788 692 | 14 058 311 | 11 142 537 | 10 550 751 |
-| Titre 6. Dépenses d’intervention | 3 200 000 | 3 160 000 | 3 200 000 | 3 160 000 |
-| + | 2 165 328 | 1 940 769 | 2 200 510 | 1 810 819 |
-| 101 / Accès au droit et à la justice | 388 037 825 | 402 945 004 | 331 337 825 | 354 910 004 |
-| + | 362 119 473 | 311 068 988 | 362 500 552 | 311 098 772 |
-| › Titre 3. Dépenses de fonctionnement | 484 400 | 462 725 | 484 400 | 462 725 |
-| + | 2 684 211 | 163 133 | 2 684 861 | 153 854 |
-| › Titre 6. Dépenses d’intervention | 387 553 425 | 402 482 279 | 330 853 425 | 354 447 279 |
-| + | 359 435 262 | 310 905 855 | 359 815 691 | 310 944 918 |
-| 310 / Conduite et pilotage de la politique de la justice | 251 240 818 | 286 282 905 | 270 343 935 | 283 768 336 |
-| + | 247 289 954 | 491 654 210 | 265 622 058 | 267 032 497 |
-| Titre 2. Dépenses de personnel | 100 025 281 | 119 487 774 | 100 025 281 | 119 487 774 |
-| + | 99 004 591 | 112 853 278 | 99 004 591 | 112 853 278 |
-| Autres dépenses : | 151 215 537 | 166 795 131 | 170 318 654 | 164 280 562 |
-| + | 148 285 363 | 378 800 932 | 166 617 467 | 154 179 219 |
-| Titre 3. Dépenses de fonctionnement | 122 265 537 | 129 495 638 | 141 368 654 | 144 111 069 |
-| + | 136 450 475 | 152 765 541 | 151 177 066 | 143 101 780 |
-| Titre 5. Dépenses d’investissement | 27 140 000 | 35 320 000 | 27 140 000 | 18 190 000 |
-| + | 9 465 780 | 224 127 593 | 13 071 293 | 9 169 641 |
-| Titre 6. Dépenses d’intervention | 1 810 000 | 1 979 493 | 1 810 000 | 1 979 493 |
-| + | 2 369 108 | 1 907 798 | 2 369 108 | 1 907 798 |
-| 335 / Conseil supérieur de la magistrature (nouveau) |  | 3 661 023 |  | 3 517 493 |
-| + |  | 2 917 068 |  | 3 019 825 |
-| › Titre 2. Dépenses de personnel |  | 2 485 818 |  | 2 485 818 |
-| + |  | 2 440 365 |  | 2 440 365 |
-| › Titre 3. Dépenses de fonctionnement |  | 1 175 205 |  | 1 031 675 |
-| + |  | 476 703 |  | 579 460 |
-| Total des crédits prévus | 8 963 135 930 | 9 766 785 367 | 7 144 041 263 | 7 391 974 787 |
-| Total des crédits consommés | 7 252 194 516 | 9 215 514 837 | 7 107 397 083 | 7 300 239 560 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 4 374 754 748 | 4 496 742 735 | 4 374 754 748 | 4 496 742 735 |
-| + | 4 354 284 564 | 4 493 223 925 | 4 354 284 564 | 4 493 223 925 |
-| Autres dépenses : | 4 588 381 182 | 5 270 042 632 | 2 769 286 515 | 2 895 232 052 |
-| + | 2 897 909 952 | 4 722 290 912 | 2 753 112 519 | 2 807 015 635 |
-| Titre 3. Dépenses de fonctionnement | 1 850 088 461 | 1 722 751 293 | 1 865 318 127 | 1 935 301 765 |
-| + | 1 724 816 116 | 1 758 217 682 | 1 942 979 050 | 1 916 550 079 |
-| Titre 4. Charges de la dette de l’État | 22 |  | 22 |  |
-| Titre 5. Dépenses d’investissement | 2 251 638 626 | 3 056 075 157 | 467 614 293 | 509 189 105 |
-| + | 670 453 900 | 2 499 445 261 | 302 612 194 | 414 950 496 |
-| Titre 6. Dépenses d’intervention | 486 654 095 | 491 216 182 | 436 354 095 | 450 741 182 |
-| + | 502 639 086 | 464 625 470 | 507 520 425 | 475 514 764 |
-| Titre 7. Dépenses d’opérations financières | 828 | 2 499 | 828 | 296 |
+<!-- tableau id=p015-t242 pages=15-16 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 166 / Justice judiciaire | Prévision LFI y.c. FDC et ADP | 4 284 774 304 | 3 589 252 194 | 2 961 525 131 | 2 962 377 768 |
+| + | Consommation | 2 912 229 502 | 4 300 391 238 | 2 901 464 674 | 2 998 892 522 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 2 036 702 415 | 2 063 970 256 | 2 036 702 415 | 2 063 970 256 |
+| + | Consommation | 2 003 073 671 | 2 046 665 244 | 2 003 073 671 | 2 046 665 244 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 2 248 071 889 | 1 525 281 938 | 924 822 716 | 898 407 512 |
+| + | Consommation | 909 155 831 | 2 253 725 994 | 898 391 003 | 952 227 278 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 902 816 110 | 754 449 507 | 752 830 520 | 763 275 081 |
+| + | Consommation | 766 522 464 | 760 941 126 | 778 713 754 | 743 765 977 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 332 123 348 | 766 200 000 | 158 859 765 | 130 500 000 |
+| + | Consommation | 96 280 750 | 1 427 784 421 | 67 722 881 | 142 905 287 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 13 132 431 | 4 632 431 | 13 132 431 | 4 632 431 |
+| + | Consommation | 46 352 617 | 65 000 447 | 51 954 368 | 65 556 014 |
+| 107 / Administration pénitentiaire | Prévision LFI y.c. FDC et ADP | 3 281 415 996 | 4 692 593 061 | 2 823 191 921 | 3 015 350 006 |
+| + | Consommation | 2 966 988 775 | 3 337 977 506 | 2 813 708 625 | 2 965 644 379 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 1 809 828 599 | 1 877 852 478 | 1 809 828 599 | 1 877 852 478 |
+| + | Consommation | 1 822 091 552 | 1 900 661 012 | 1 822 091 552 | 1 900 661 012 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 471 587 397 | 2 814 740 583 | 1 013 363 322 | 1 137 497 528 |
+| + | Consommation | 1 144 897 223 | 1 437 316 494 | 991 617 073 | 1 064 983 367 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 511 885 897 | 524 337 083 | 658 022 572 | 713 590 080 |
+| + | Consommation | 498 660 946 | 518 968 458 | 689 760 014 | 717 363 039 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 878 743 261 | 2 211 441 521 | 267 982 511 | 337 385 469 |
+| + | Consommation | 553 918 678 | 833 474 936 | 210 675 483 | 252 324 817 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 80 958 239 | 78 961 979 | 87 358 239 | 86 521 979 |
+| + | Consommation | 92 316 771 | 84 870 601 | 91 180 748 | 95 295 215 |
+| Titre 7. Dépenses d’opérations financières |  | 828 | 2 499 | 828 | 296 |
+| 182 / Protection judiciaire de la jeunesse | Prévision LFI y.c. FDC et ADP | 757 666 987 | 792 051 180 | 757 642 451 | 772 051 180 |
+| + | Consommation | 763 566 812 | 771 505 827 | 764 101 174 | 754 551 565 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 428 198 453 | 432 946 409 | 428 198 453 | 432 946 409 |
+| + | Consommation | 430 114 750 | 430 604 026 | 430 114 750 | 430 604 026 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 329 468 534 | 359 104 771 | 329 443 998 | 339 104 771 |
+| + | Consommation | 333 452 062 | 340 901 801 | 333 986 424 | 323 947 539 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 312 636 517 | 312 831 135 | 312 611 981 | 312 831 135 |
+| + | Consommation | 320 498 020 | 324 902 721 | 320 643 355 | 311 585 969 |
+| Titre 4. Charges de la dette de l’État |  | 22 |  | 22 |  |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 13 632 017 | 43 113 636 | 13 632 017 | 23 113 636 |
+| + | Consommation | 10 788 692 | 14 058 311 | 11 142 537 | 10 550 751 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 3 200 000 | 3 160 000 | 3 200 000 | 3 160 000 |
+| + | Consommation | 2 165 328 | 1 940 769 | 2 200 510 | 1 810 819 |
+| 101 / Accès au droit et à la justice | Prévision LFI y.c. FDC et ADP | 388 037 825 | 402 945 004 | 331 337 825 | 354 910 004 |
+| + | Consommation | 362 119 473 | 311 068 988 | 362 500 552 | 311 098 772 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 484 400 | 462 725 | 484 400 | 462 725 |
+| + | Consommation | 2 684 211 | 163 133 | 2 684 861 | 153 854 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 387 553 425 | 402 482 279 | 330 853 425 | 354 447 279 |
+| + | Consommation | 359 435 262 | 310 905 855 | 359 815 691 | 310 944 918 |
+| 310 / Conduite et pilotage de la politique de la justice | Prévision LFI y.c. FDC et ADP | 251 240 818 | 286 282 905 | 270 343 935 | 283 768 336 |
+| + | Consommation | 247 289 954 | 491 654 210 | 265 622 058 | 267 032 497 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 100 025 281 | 119 487 774 | 100 025 281 | 119 487 774 |
+| + | Consommation | 99 004 591 | 112 853 278 | 99 004 591 | 112 853 278 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 151 215 537 | 166 795 131 | 170 318 654 | 164 280 562 |
+| + | Consommation | 148 285 363 | 378 800 932 | 166 617 467 | 154 179 219 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 122 265 537 | 129 495 638 | 141 368 654 | 144 111 069 |
+| + | Consommation | 136 450 475 | 152 765 541 | 151 177 066 | 143 101 780 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 27 140 000 | 35 320 000 | 27 140 000 | 18 190 000 |
+| + | Consommation | 9 465 780 | 224 127 593 | 13 071 293 | 9 169 641 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 810 000 | 1 979 493 | 1 810 000 | 1 979 493 |
+| + | Consommation | 2 369 108 | 1 907 798 | 2 369 108 | 1 907 798 |
+| 335 / Conseil supérieur de la magistrature (nouveau) | Prévision LFI y.c. FDC et ADP |  | 3 661 023 |  | 3 517 493 |
+| + | Consommation |  | 2 917 068 |  | 3 019 825 |
+| › Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP |  | 2 485 818 |  | 2 485 818 |
+| + | Consommation |  | 2 440 365 |  | 2 440 365 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 1 175 205 |  | 1 031 675 |
+| + | Consommation |  | 476 703 |  | 579 460 |
+| Total des crédits prévus |  | 8 963 135 930 | 9 766 785 367 | 7 144 041 263 | 7 391 974 787 |
+| Total des crédits consommés |  | 7 252 194 516 | 9 215 514 837 | 7 107 397 083 | 7 300 239 560 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 4 374 754 748 | 4 496 742 735 | 4 374 754 748 | 4 496 742 735 |
+| + | Consommation | 4 354 284 564 | 4 493 223 925 | 4 354 284 564 | 4 493 223 925 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 4 588 381 182 | 5 270 042 632 | 2 769 286 515 | 2 895 232 052 |
+| + | Consommation | 2 897 909 952 | 4 722 290 912 | 2 753 112 519 | 2 807 015 635 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 850 088 461 | 1 722 751 293 | 1 865 318 127 | 1 935 301 765 |
+| + | Consommation | 1 724 816 116 | 1 758 217 682 | 1 942 979 050 | 1 916 550 079 |
+| Titre 4. Charges de la dette de l’État |  | 22 |  | 22 |  |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 2 251 638 626 | 3 056 075 157 | 467 614 293 | 509 189 105 |
+| + | Consommation | 670 453 900 | 2 499 445 261 | 302 612 194 | 414 950 496 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 486 654 095 | 491 216 182 | 436 354 095 | 450 741 182 |
+| + | Consommation | 502 639 086 | 464 625 470 | 507 520 425 | 475 514 764 |
+| Titre 7. Dépenses d’opérations financières |  | 828 | 2 499 | 828 | 296 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -1267,30 +1267,30 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t254 pages=36 -->
+<!-- tableau id=p036-t254 pages=36 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Traitement et jugement des contentieux civils | 861 519 618 | 63 100 000 |  |  | 924 619 618 | 924 619 618 |
-| + |  | 847 745 281 | 60 075 849 | 398 | 1 993 | 907 823 521 |  |
-| 02 | Conduite de la politique pénale et jugement des affaires pénales | 714 140 648 | 325 600 000 |  |  | 1 039 740 648 | 1 039 740 648 |
-| + |  | 687 606 452 | 263 936 953 |  | 3 849 | 951 547 254 |  |
-| 03 | Cassation | 58 729 376 | 275 000 |  |  | 59 004 376 | 59 004 376 |
-| + |  | 57 295 474 | -609 | 0 |  | 57 294 865 |  |
-| 05 | Enregistrement des décisions judiciaires | 12 027 975 | 1 525 000 |  |  | 13 552 975 | 13 552 975 |
-| + |  | 11 841 698 | 1 489 387 |  |  | 13 331 085 |  |
-| 06 | Soutien | 337 127 892 | 330 439 507 | 766 200 000 | 4 632 431 | 1 438 399 830 | 1 440 024 830 |
-| + |  | 346 924 293 | 408 122 801 | 1 427 784 023 | 64 994 605 | 2 247 825 722 |  |
-| 07 | Formation | 52 390 231 | 31 885 000 |  |  | 84 275 231 | 84 275 231 |
-| + |  | 69 288 981 | 27 316 745 |  |  | 96 605 726 |  |
-| 08 | Support à l’accès au droit et à la justice | 28 034 516 |  |  |  | 28 034 516 | 28 034 516 |
-| + |  | 25 963 065 |  |  |  | 25 963 065 |  |
-| Total des AE prévues en LFI |  | 2 063 970 256 | 752 824 507 | 766 200 000 | 4 632 431 | 3 587 627 194 | 3 589 252 194 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+3 756 527 |  |  | \+3 756 527 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -12 350 000 | \+1 018 879 464 |  |  | \+1 006 529 464 |  |
-| Total des AE ouvertes |  | 2 051 620 256 | 2 546 292 929 |  |  | 4 597 913 185 |  |
-| Total des AE consommées |  | 2 046 665 244 | 760 941 126 | 1 427 784 421 | 65 000 447 | 4 300 391 238 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Traitement et jugement des contentieux civils | Prévision LFI 2012 | 861 519 618 | 63 100 000 |  |  | 924 619 618 | 924 619 618 |
+| + |  | Consommation 2012 | 847 745 281 | 60 075 849 | 398 | 1 993 | 907 823 521 |  |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | Prévision LFI 2012 | 714 140 648 | 325 600 000 |  |  | 1 039 740 648 | 1 039 740 648 |
+| + |  | Consommation 2012 | 687 606 452 | 263 936 953 |  | 3 849 | 951 547 254 |  |
+| 03 | Cassation | Prévision LFI 2012 | 58 729 376 | 275 000 |  |  | 59 004 376 | 59 004 376 |
+| + |  | Consommation 2012 | 57 295 474 | -609 | 0 |  | 57 294 865 |  |
+| 05 | Enregistrement des décisions judiciaires | Prévision LFI 2012 | 12 027 975 | 1 525 000 |  |  | 13 552 975 | 13 552 975 |
+| + |  | Consommation 2012 | 11 841 698 | 1 489 387 |  |  | 13 331 085 |  |
+| 06 | Soutien | Prévision LFI 2012 | 337 127 892 | 330 439 507 | 766 200 000 | 4 632 431 | 1 438 399 830 | 1 440 024 830 |
+| + |  | Consommation 2012 | 346 924 293 | 408 122 801 | 1 427 784 023 | 64 994 605 | 2 247 825 722 |  |
+| 07 | Formation | Prévision LFI 2012 | 52 390 231 | 31 885 000 |  |  | 84 275 231 | 84 275 231 |
+| + |  | Consommation 2012 | 69 288 981 | 27 316 745 |  |  | 96 605 726 |  |
+| 08 | Support à l’accès au droit et à la justice | Prévision LFI 2012 | 28 034 516 |  |  |  | 28 034 516 | 28 034 516 |
+| + |  | Consommation 2012 | 25 963 065 |  |  |  | 25 963 065 |  |
+| Total des AE prévues en LFI |  |  | 2 063 970 256 | 752 824 507 | 766 200 000 | 4 632 431 | 3 587 627 194 | 3 589 252 194 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+3 756 527 |  |  | \+3 756 527 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -12 350 000 | \+1 018 879 464 |  |  | \+1 006 529 464 |  |
+| Total des AE ouvertes |  |  | 2 051 620 256 | 2 546 292 929 |  |  | 4 597 913 185 |  |
+| Total des AE consommées |  |  | 2 046 665 244 | 760 941 126 | 1 427 784 421 | 65 000 447 | 4 300 391 238 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1298,30 +1298,30 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t254 pages=37 -->
+<!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Traitement et jugement des contentieux civils | 861 519 618 | 63 100 000 |  |  | 924 619 618 | 924 619 618 |
-| + |  | 847 745 281 | 59 718 482 | 0 | 1 993 | 907 465 756 |  |
-| 02 | Conduite de la politique pénale et jugement des affaires pénales | 714 140 648 | 325 600 000 |  |  | 1 039 740 648 | 1 039 740 648 |
-| + |  | 687 606 452 | 264 659 493 |  | 3 849 | 952 269 794 |  |
-| 03 | Cassation | 58 729 376 | 275 000 |  |  | 59 004 376 | 59 004 376 |
-| + |  | 57 295 474 | 12 374 | 61 307 |  | 57 369 155 |  |
-| 05 | Enregistrement des décisions judiciaires | 12 027 975 | 1 525 000 |  |  | 13 552 975 | 13 552 975 |
-| + |  | 11 841 698 | 1 503 031 |  |  | 13 344 729 |  |
-| 06 | Soutien | 337 127 892 | 339 265 081 | 130 500 000 | 4 632 431 | 811 525 404 | 813 150 404 |
-| + |  | 346 924 293 | 390 576 265 | 142 843 980 | 65 550 172 | 945 894 710 |  |
-| 07 | Formation | 52 390 231 | 31 885 000 |  |  | 84 275 231 | 84 275 231 |
-| + |  | 69 288 981 | 27 296 332 |  |  | 96 585 313 |  |
-| 08 | Support à l’accès au droit et à la justice | 28 034 516 |  |  |  | 28 034 516 | 28 034 516 |
-| + |  | 25 963 065 |  |  |  | 25 963 065 |  |
-| Total des CP prévus en LFI |  | 2 063 970 256 | 761 650 081 | 130 500 000 | 4 632 431 | 2 960 752 768 | 2 962 377 768 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+3 756 527 |  |  | \+3 756 527 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -12 350 000 | \+63 434 006 |  |  | \+51 084 006 |  |
-| Total des CP ouverts |  | 2 051 620 256 | 963 973 045 |  |  | 3 015 593 301 |  |
-| Total des CP consommés |  | 2 046 665 244 | 743 765 977 | 142 905 287 | 65 556 014 | 2 998 892 522 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Traitement et jugement des contentieux civils | Prévision LFI 2012 | 861 519 618 | 63 100 000 |  |  | 924 619 618 | 924 619 618 |
+| + |  | Consommation 2012 | 847 745 281 | 59 718 482 | 0 | 1 993 | 907 465 756 |  |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | Prévision LFI 2012 | 714 140 648 | 325 600 000 |  |  | 1 039 740 648 | 1 039 740 648 |
+| + |  | Consommation 2012 | 687 606 452 | 264 659 493 |  | 3 849 | 952 269 794 |  |
+| 03 | Cassation | Prévision LFI 2012 | 58 729 376 | 275 000 |  |  | 59 004 376 | 59 004 376 |
+| + |  | Consommation 2012 | 57 295 474 | 12 374 | 61 307 |  | 57 369 155 |  |
+| 05 | Enregistrement des décisions judiciaires | Prévision LFI 2012 | 12 027 975 | 1 525 000 |  |  | 13 552 975 | 13 552 975 |
+| + |  | Consommation 2012 | 11 841 698 | 1 503 031 |  |  | 13 344 729 |  |
+| 06 | Soutien | Prévision LFI 2012 | 337 127 892 | 339 265 081 | 130 500 000 | 4 632 431 | 811 525 404 | 813 150 404 |
+| + |  | Consommation 2012 | 346 924 293 | 390 576 265 | 142 843 980 | 65 550 172 | 945 894 710 |  |
+| 07 | Formation | Prévision LFI 2012 | 52 390 231 | 31 885 000 |  |  | 84 275 231 | 84 275 231 |
+| + |  | Consommation 2012 | 69 288 981 | 27 296 332 |  |  | 96 585 313 |  |
+| 08 | Support à l’accès au droit et à la justice | Prévision LFI 2012 | 28 034 516 |  |  |  | 28 034 516 | 28 034 516 |
+| + |  | Consommation 2012 | 25 963 065 |  |  |  | 25 963 065 |  |
+| Total des CP prévus en LFI |  |  | 2 063 970 256 | 761 650 081 | 130 500 000 | 4 632 431 | 2 960 752 768 | 2 962 377 768 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+3 756 527 |  |  | \+3 756 527 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -12 350 000 | \+63 434 006 |  |  | \+51 084 006 |  |
+| Total des CP ouverts |  |  | 2 051 620 256 | 963 973 045 |  |  | 3 015 593 301 |  |
+| Total des CP consommés |  |  | 2 046 665 244 | 743 765 977 | 142 905 287 | 65 556 014 | 2 998 892 522 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1331,60 +1331,56 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p038-t255 pages=38 -->
+<!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |
-| 01 | Traitement et jugement des contentieux civils | 851 445 382 | 79 761 499 |  |  | 931 206 881 | 931 206 881 |
-| + |  | 830 022 046 | 39 703 877 | 7 325 | 615 |  | 869 733 863 |
-| 02 | Conduite de la politique pénale et jugement des affaires pénales | 708 512 318 | 423 241 841 |  |  | 1 131 754 159 | 1 131 754 159 |
-| + |  | 682 742 035 | 316 227 520 |  | 538 |  | 998 970 093 |
-| 03 | Cassation | 57 242 987 | 9 201 877 |  |  | 66 444 864 | 66 744 864 |
-| + |  | 57 035 001 | 14 664 564 | -187 781 | -432 210 |  | 71 079 574 |
-| 04 | Conseil supérieur de la magistrature | 2 047 307 | 882 087 |  |  | 2 929 394 | 2 929 394 |
-| + |  | 2 032 046 | 641 699 |  |  |  | 2 673 745 |
-| 05 | Enregistrement des décisions judiciaires | 12 161 519 | 1 852 000 |  |  | 14 013 519 | 14 013 519 |
-| + |  | 11 564 569 | 1 499 459 | -62 790 |  |  | 13 001 238 |
-| 06 | Soutien | 327 377 743 | 354 344 891 | 1 332 123 348 | 13 132 431 | 2 026 978 413 | 2 027 938 413 |
-| + |  | 342 617 645 | 364 965 897 | 96 523 996 | 46 783 674 |  | 850 891 212 |
-| 07 | Formation | 49 169 962 | 32 271 915 |  |  | 81 441 877 | 81 441 877 |
-| + |  | 50 326 751 | 28 819 448 |  |  |  | 79 146 199 |
-| 08 | Support à l’accès au droit et à la justice | 28 745 197 |  |  |  | 28 745 197 | 28 745 197 |
-| + |  | 26 733 578 |  |  |  |  | 26 733 578 |
-| Total des AE prévues en LFI |  | 2 036 702 415 | 901 556 110 | 1 332 123 348 | 13 132 431 | 4 283 514 304 | 4 284 774 304 |
-| Total des AE consommées |  | 2 003 073 671 | 766 522 464 | 96 280 750 | 46 352 617 |  | 2 912 229 502 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Traitement et jugement des contentieux civils | Prévision LFI 2011 | 851 445 382 | 79 761 499 |  |  | 931 206 881 | 931 206 881 |
+| + |  | Consommation 2011 | 830 022 046 | 39 703 877 | 7 325 | 615 |  | 869 733 863 |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | Prévision LFI 2011 | 708 512 318 | 423 241 841 |  |  | 1 131 754 159 | 1 131 754 159 |
+| + |  | Consommation 2011 | 682 742 035 | 316 227 520 |  | 538 |  | 998 970 093 |
+| 03 | Cassation | Prévision LFI 2011 | 57 242 987 | 9 201 877 |  |  | 66 444 864 | 66 744 864 |
+| + |  | Consommation 2011 | 57 035 001 | 14 664 564 | -187 781 | -432 210 |  | 71 079 574 |
+| 04 | Conseil supérieur de la magistrature | Prévision LFI 2011 | 2 047 307 | 882 087 |  |  | 2 929 394 | 2 929 394 |
+| + |  | Consommation 2011 | 2 032 046 | 641 699 |  |  |  | 2 673 745 |
+| 05 | Enregistrement des décisions judiciaires | Prévision LFI 2011 | 12 161 519 | 1 852 000 |  |  | 14 013 519 | 14 013 519 |
+| + |  | Consommation 2011 | 11 564 569 | 1 499 459 | -62 790 |  |  | 13 001 238 |
+| 06 | Soutien | Prévision LFI 2011 | 327 377 743 | 354 344 891 | 1 332 123 348 | 13 132 431 | 2 026 978 413 | 2 027 938 413 |
+| + |  | Consommation 2011 | 342 617 645 | 364 965 897 | 96 523 996 | 46 783 674 |  | 850 891 212 |
+| 07 | Formation | Prévision LFI 2011 | 49 169 962 | 32 271 915 |  |  | 81 441 877 | 81 441 877 |
+| + |  | Consommation 2011 | 50 326 751 | 28 819 448 |  |  |  | 79 146 199 |
+| 08 | Support à l’accès au droit et à la justice | Prévision LFI 2011 | 28 745 197 |  |  |  | 28 745 197 | 28 745 197 |
+| + |  | Consommation 2011 | 26 733 578 |  |  |  |  | 26 733 578 |
+| Total des AE prévues en LFI |  |  | 2 036 702 415 | 901 556 110 | 1 332 123 348 | 13 132 431 | 4 283 514 304 | 4 284 774 304 |
+| Total des AE consommées |  |  | 2 003 073 671 | 766 522 464 | 96 280 750 | 46 352 617 |  | 2 912 229 502 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p038-t534 pages=38 -->
+<!-- tableau id=p038-t534 pages=38 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |
-| 01 | Traitement et jugement des contentieux civils | 851 445 382 | 60 000 000 |  |  | 911 445 382 | 911 445 382 |
-| + |  | 830 022 046 | 63 371 086 | 7 325 | 615 |  | 893 401 072 |
-| 02 | Conduite de la politique pénale et jugement des affaires pénales | 708 512 318 | 318 304 128 |  |  | 1 026 816 446 | 1 026 816 446 |
-| + |  | 682 742 035 | 302 237 128 |  | 58 |  | 984 979 221 |
-| 03 | Cassation | 57 242 987 | 9 164 395 |  |  | 66 407 382 | 66 707 382 |
-| + |  | 57 035 001 | 7 323 169 | 322 838 | 0 |  | 64 681 008 |
-| 04 | Conseil supérieur de la magistrature | 2 047 307 | 882 087 |  |  | 2 929 394 | 2 929 394 |
-| + |  | 2 032 046 | 361 495 |  |  |  | 2 393 541 |
-| 05 | Enregistrement des décisions judiciaires | 12 161 519 | 1 852 000 |  |  | 14 013 519 | 14 013 519 |
-| + |  | 11 564 569 | 1 517 201 | 0 |  |  | 13 081 770 |
-| 06 | Soutien | 327 377 743 | 329 100 895 | 158 859 765 | 13 132 431 | 828 470 834 | 829 430 834 |
-| + |  | 342 617 645 | 375 115 552 | 67 392 718 | 51 953 695 |  | 837 079 610 |
-| 07 | Formation | 49 169 962 | 32 267 015 |  |  | 81 436 977 | 81 436 977 |
-| + |  | 50 326 751 | 28 788 123 |  |  |  | 79 114 874 |
-| 08 | Support à l’accès au droit et à la justice | 28 745 197 |  |  |  | 28 745 197 | 28 745 197 |
-| + |  | 26 733 578 |  |  |  |  | 26 733 578 |
-| Total des CP prévus en LFI |  | 2 036 702 415 | 751 570 520 | 158 859 765 | 13 132 431 | 2 960 265 131 | 2 961 525 131 |
-| Total des CP consommés |  | 2 003 073 671 | 778 713 754 | 67 722 881 | 51 954 368 |  | 2 901 464 674 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Traitement et jugement des contentieux civils | Prévision LFI 2011 | 851 445 382 | 60 000 000 |  |  | 911 445 382 | 911 445 382 |
+| + |  | Consommation 2011 | 830 022 046 | 63 371 086 | 7 325 | 615 |  | 893 401 072 |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | Prévision LFI 2011 | 708 512 318 | 318 304 128 |  |  | 1 026 816 446 | 1 026 816 446 |
+| + |  | Consommation 2011 | 682 742 035 | 302 237 128 |  | 58 |  | 984 979 221 |
+| 03 | Cassation | Prévision LFI 2011 | 57 242 987 | 9 164 395 |  |  | 66 407 382 | 66 707 382 |
+| + |  | Consommation 2011 | 57 035 001 | 7 323 169 | 322 838 | 0 |  | 64 681 008 |
+| 04 | Conseil supérieur de la magistrature | Prévision LFI 2011 | 2 047 307 | 882 087 |  |  | 2 929 394 | 2 929 394 |
+| + |  | Consommation 2011 | 2 032 046 | 361 495 |  |  |  | 2 393 541 |
+| 05 | Enregistrement des décisions judiciaires | Prévision LFI 2011 | 12 161 519 | 1 852 000 |  |  | 14 013 519 | 14 013 519 |
+| + |  | Consommation 2011 | 11 564 569 | 1 517 201 | 0 |  |  | 13 081 770 |
+| 06 | Soutien | Prévision LFI 2011 | 327 377 743 | 329 100 895 | 158 859 765 | 13 132 431 | 828 470 834 | 829 430 834 |
+| + |  | Consommation 2011 | 342 617 645 | 375 115 552 | 67 392 718 | 51 953 695 |  | 837 079 610 |
+| 07 | Formation | Prévision LFI 2011 | 49 169 962 | 32 267 015 |  |  | 81 436 977 | 81 436 977 |
+| + |  | Consommation 2011 | 50 326 751 | 28 788 123 |  |  |  | 79 114 874 |
+| 08 | Support à l’accès au droit et à la justice | Prévision LFI 2011 | 28 745 197 |  |  |  | 28 745 197 | 28 745 197 |
+| + |  | Consommation 2011 | 26 733 578 |  |  |  |  | 26 733 578 |
+| Total des CP prévus en LFI |  |  | 2 036 702 415 | 751 570 520 | 158 859 765 | 13 132 431 | 2 960 265 131 | 2 961 525 131 |
+| Total des CP consommés |  |  | 2 003 073 671 | 778 713 754 | 67 722 881 | 51 954 368 |  | 2 901 464 674 |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1595,30 +1591,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p044-t221 pages=44 -->
+<!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Traitement et jugement des contentieux civils | 861 519 618 | 63 100 000 | 924 619 618 | 861 519 618 | 63 100 000 | 924 619 618 |
-| + |  | 847 745 281 | 60 078 240 | 907 823 521 | 847 745 281 | 59 720 475 | 907 465 756 |
-| 02 | Conduite de la politique pénale et jugement des affaires pénales | 714 140 648 | 325 600 000 | 1 039 740 648 | 714 140 648 | 325 600 000 | 1 039 740 648 |
-| + |  | 687 606 452 | 263 940 802 | 951 547 254 | 687 606 452 | 264 663 342 | 952 269 794 |
-| 03 | Cassation | 58 729 376 | 275 000 | 59 004 376 | 58 729 376 | 275 000 | 59 004 376 |
-| + |  | 57 295 474 | -609 | 57 294 865 | 57 295 474 | 73 681 | 57 369 155 |
-| 05 | Enregistrement des décisions judiciaires | 12 027 975 | 1 525 000 | 13 552 975 | 12 027 975 | 1 525 000 | 13 552 975 |
-| + |  | 11 841 698 | 1 489 387 | 13 331 085 | 11 841 698 | 1 503 031 | 13 344 729 |
-| 06 | Soutien | 337 127 892 | 1 101 271 938 | 1 440 024 830 | 337 127 892 | 474 397 512 | 813 150 404 |
-| + |  | 346 924 293 | 1 900 901 429 | 2 247 825 722 | 346 924 293 | 598 970 417 | 945 894 710 |
-| 07 | Formation | 52 390 231 | 31 885 000 | 84 275 231 | 52 390 231 | 31 885 000 | 84 275 231 |
-| + |  | 69 288 981 | 27 316 745 | 96 605 726 | 69 288 981 | 27 296 332 | 96 585 313 |
-| 08 | Support à l’accès au droit et à la justice | 28 034 516 | 0 | 28 034 516 | 28 034 516 | 0 | 28 034 516 |
-| + |  | 25 963 065 | 0 | 25 963 065 | 25 963 065 | 0 | 25 963 065 |
-| Total des crédits prévus en LFI |  | 2 063 970 256 | 1 523 656 938 | 3 589 252 194 | 2 063 970 256 | 896 782 512 | 2 962 377 768 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -12 350 000 | \+1 022 635 991 | \+1 010 285 991 | -12 350 000 | \+67 190 533 | \+54 840 533 |
-| Total des crédits ouverts |  | 2 051 620 256 | 2 546 292 929 | 4 597 913 185 | 2 051 620 256 | 963 973 045 | 3 015 593 301 |
-| Total des crédits consommés |  | 2 046 665 244 | 2 253 725 994 | 4 300 391 238 | 2 046 665 244 | 952 227 278 | 2 998 892 522 |
-| Crédits ouverts - crédits consommés |  | \+4 955 012 | \+292 566 935 | \+297 521 947 | \+4 955 012 | \+11 745 767 | \+16 700 779 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Traitement et jugement des contentieux civils | Prévision LFI | 861 519 618 | 63 100 000 | 924 619 618 | 861 519 618 | 63 100 000 | 924 619 618 |
+| + |  | Consommation | 847 745 281 | 60 078 240 | 907 823 521 | 847 745 281 | 59 720 475 | 907 465 756 |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | Prévision LFI | 714 140 648 | 325 600 000 | 1 039 740 648 | 714 140 648 | 325 600 000 | 1 039 740 648 |
+| + |  | Consommation | 687 606 452 | 263 940 802 | 951 547 254 | 687 606 452 | 264 663 342 | 952 269 794 |
+| 03 | Cassation | Prévision LFI | 58 729 376 | 275 000 | 59 004 376 | 58 729 376 | 275 000 | 59 004 376 |
+| + |  | Consommation | 57 295 474 | -609 | 57 294 865 | 57 295 474 | 73 681 | 57 369 155 |
+| 05 | Enregistrement des décisions judiciaires | Prévision LFI | 12 027 975 | 1 525 000 | 13 552 975 | 12 027 975 | 1 525 000 | 13 552 975 |
+| + |  | Consommation | 11 841 698 | 1 489 387 | 13 331 085 | 11 841 698 | 1 503 031 | 13 344 729 |
+| 06 | Soutien | Prévision LFI | 337 127 892 | 1 101 271 938 | 1 440 024 830 | 337 127 892 | 474 397 512 | 813 150 404 |
+| + |  | Consommation | 346 924 293 | 1 900 901 429 | 2 247 825 722 | 346 924 293 | 598 970 417 | 945 894 710 |
+| 07 | Formation | Prévision LFI | 52 390 231 | 31 885 000 | 84 275 231 | 52 390 231 | 31 885 000 | 84 275 231 |
+| + |  | Consommation | 69 288 981 | 27 316 745 | 96 605 726 | 69 288 981 | 27 296 332 | 96 585 313 |
+| 08 | Support à l’accès au droit et à la justice | Prévision LFI | 28 034 516 | 0 | 28 034 516 | 28 034 516 | 0 | 28 034 516 |
+| + |  | Consommation | 25 963 065 | 0 | 25 963 065 | 25 963 065 | 0 | 25 963 065 |
+| Total des crédits prévus en LFI |  |  | 2 063 970 256 | 1 523 656 938 | 3 589 252 194 | 2 063 970 256 | 896 782 512 | 2 962 377 768 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -12 350 000 | \+1 022 635 991 | \+1 010 285 991 | -12 350 000 | \+67 190 533 | \+54 840 533 |
+| Total des crédits ouverts |  |  | 2 051 620 256 | 2 546 292 929 | 4 597 913 185 | 2 051 620 256 | 963 973 045 | 3 015 593 301 |
+| Total des crédits consommés |  |  | 2 046 665 244 | 2 253 725 994 | 4 300 391 238 | 2 046 665 244 | 952 227 278 | 2 998 892 522 |
+| Crédits ouverts - crédits consommés |  |  | \+4 955 012 | \+292 566 935 | \+297 521 947 | \+4 955 012 | \+11 745 767 | \+16 700 779 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3520,25 +3516,25 @@ Au final, l’exécution 2012 fait apparaître un résultat déficitaire de 1,71
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p092-t179 pages=92 unite="(en milliers d’euros)" -->
+<!-- tableau id=p092-t179 pages=92 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action 1: Assurer le recrutement des auditeurs de justice | 1 424 | 556 | 0 | 0 | 1 980 |
-| + | 1 722 | 517 | 0 | 0 | 2 239 |
-| Action 2: Assurer la formation initiale des auditeurs de justice | 4 328 | 3 324 | 0 | 160 | 7 812 |
-| + | 4 765 | 3 805 | 0 | 0 | 8 570 |
-| Action 3: Assurer la formation continue des magistrats français | 4 428 | 1 327 | 0 | 0 | 5 755 |
-| + | 4 151 | 1 386 | 0 | 0 | 5 537 |
-| Action 4: Assurer la formation des magistrats étrangers | 901 | 951 | 0 | 5 | 1 857 |
-| + | 822 | 998 | 0 | 0 | 1 820 |
-| Action 5 : Assurer la formation initiale et continue des collaborateurs de justice | 560 | 324 | 0 | 0 | 884 |
-| + | 561 | 281 | 0 | 0 | 842 |
-| Action 6: Soutien | 4 308 | 3 208 | 0 | 2 111 | 9 627 |
-| + | 4 329 | 1 543 | 0 | 3 139 | 9 011 |
-| Total des crédits prévus | 15 949 | 9 690 | 0 | 2 276 | 27 915 |
-| Total des crédits consommés | 16 350 | 8 530 | 0 | 3 139 | 28 019 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 1: Assurer le recrutement des auditeurs de justice | Prévision | 1 424 | 556 | 0 | 0 | 1 980 |
+| + | Consommation | 1 722 | 517 | 0 | 0 | 2 239 |
+| Action 2: Assurer la formation initiale des auditeurs de justice | Prévision | 4 328 | 3 324 | 0 | 160 | 7 812 |
+| + | Consommation | 4 765 | 3 805 | 0 | 0 | 8 570 |
+| Action 3: Assurer la formation continue des magistrats français | Prévision | 4 428 | 1 327 | 0 | 0 | 5 755 |
+| + | Consommation | 4 151 | 1 386 | 0 | 0 | 5 537 |
+| Action 4: Assurer la formation des magistrats étrangers | Prévision | 901 | 951 | 0 | 5 | 1 857 |
+| + | Consommation | 822 | 998 | 0 | 0 | 1 820 |
+| Action 5 : Assurer la formation initiale et continue des collaborateurs de justice | Prévision | 560 | 324 | 0 | 0 | 884 |
+| + | Consommation | 561 | 281 | 0 | 0 | 842 |
+| Action 6: Soutien | Prévision | 4 308 | 3 208 | 0 | 2 111 | 9 627 |
+| + | Consommation | 4 329 | 1 543 | 0 | 3 139 | 9 011 |
+| Total des crédits prévus |  | 15 949 | 9 690 | 0 | 2 276 | 27 915 |
+| Total des crédits consommés |  | 16 350 | 8 530 | 0 | 3 139 | 28 019 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -4506,44 +4502,44 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p119-t254 pages=119 -->
+<!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes placées sous main de justice | 1 336 312 551 | 141 400 000 | 2 210 541 521 | 6 958 479 |  | 3 695 212 551 | 3 696 112 551 |
-| + |  | 1 401 486 003 | 124 298 366 | 1 031 411 259 | 245 629 |  | 2 557 441 257 |  |
-| 02 | Accueil et accompagnement des personnes placées sous main de | 366 706 695 | 295 940 000 |  | 72 003 500 |  | 734 650 195 | 734 950 195 |
-| + |  | 302 329 534 | 294 825 366 | -198 731 457 | 63 919 952 | 2 199 | 462 345 594 |  |
-|  | justice |  |  |  |  |  |  |  |
-| 04 | Soutien et formation | 174 833 232 | 86 497 083 |  |  |  | 261 330 315 | 261 530 315 |
-| + |  | 196 845 475 | 99 844 726 | 795 134 | 20 705 020 | 300 | 318 190 655 |  |
-| Total des AE prévues en LFI |  | 1 877 852 478 | 523 837 083 | 2 210 541 521 | 78 961 979 |  | 4 691 193 061 | 4 692 593 061 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+438 044 |  |  |  | \+438 044 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | \+24 380 950 | \+71 374 977 |  |  |  | \+95 755 927 |  |
-| Total des AE ouvertes |  | 1 902 233 428 | 2 885 153 604 |  |  |  | 4 787 387 032 |  |
-| Total des AE consommées |  | 1 900 661 012 | 518 968 458 | 833 474 936 | 84 870 601 | 2 499 | 3 337 977 506 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2012 | 1 336 312 551 | 141 400 000 | 2 210 541 521 | 6 958 479 |  | 3 695 212 551 | 3 696 112 551 |
+| + |  | Consommation 2012 | 1 401 486 003 | 124 298 366 | 1 031 411 259 | 245 629 |  | 2 557 441 257 |  |
+| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2012 | 366 706 695 | 295 940 000 |  | 72 003 500 |  | 734 650 195 | 734 950 195 |
+| + |  | Consommation 2012 | 302 329 534 | 294 825 366 | -198 731 457 | 63 919 952 | 2 199 | 462 345 594 |  |
+| + | justice |  |  |  |  |  |  |  |  |
+| 04 | Soutien et formation | Prévision LFI 2012 | 174 833 232 | 86 497 083 |  |  |  | 261 330 315 | 261 530 315 |
+| + |  | Consommation 2012 | 196 845 475 | 99 844 726 | 795 134 | 20 705 020 | 300 | 318 190 655 |  |
+| Total des AE prévues en LFI |  |  | 1 877 852 478 | 523 837 083 | 2 210 541 521 | 78 961 979 |  | 4 691 193 061 | 4 692 593 061 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+438 044 |  |  |  | \+438 044 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | \+24 380 950 | \+71 374 977 |  |  |  | \+95 755 927 |  |
+| Total des AE ouvertes |  |  | 1 902 233 428 | 2 885 153 604 |  |  |  | 4 787 387 032 |  |
+| Total des AE consommées |  |  | 1 900 661 012 | 518 968 458 | 833 474 936 | 84 870 601 | 2 499 | 3 337 977 506 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p119-t484 pages=119 -->
+<!-- tableau id=p119-t484 pages=119 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes placées sous main de justice | 1 336 312 551 | 141 400 000 | 336 485 469 | 14 518 479 |  | 1 828 716 499 | 1 829 616 499 |
-| + |  | 1 401 486 003 | 142 181 227 | 248 838 208 | 8 317 151 |  | 1 800 822 589 |  |
-| 02 | Accueil et accompagnement des personnes placées sous main de | 366 706 695 | 485 192 997 |  | 72 003 500 |  | 923 903 192 | 924 203 192 |
-| + |  | 302 329 534 | 488 120 792 | 2 630 490 | 66 347 648 | 296 | 859 428 760 |  |
-|  | justice |  |  |  |  |  |  |  |
-| 04 | Soutien et formation | 174 833 232 | 86 497 083 |  |  |  | 261 330 315 | 261 530 315 |
-| + |  | 196 845 475 | 87 061 020 | 856 119 | 20 630 416 | 0 | 305 393 030 |  |
-| Total des CP prévus en LFI |  | 1 877 852 478 | 713 090 080 | 336 485 469 | 86 521 979 |  | 3 013 950 006 | 3 015 350 006 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+438 044 |  |  |  | \+438 044 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | \+24 380 950 | -67 703 330 |  |  |  | -43 322 380 |  |
-| Total des CP ouverts |  | 1 902 233 428 | 1 068 832 242 |  |  |  | 2 971 065 670 |  |
-| Total des CP consommés |  | 1 900 661 012 | 717 363 039 | 252 324 817 | 95 295 215 | 296 | 2 965 644 379 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2012 | 1 336 312 551 | 141 400 000 | 336 485 469 | 14 518 479 |  | 1 828 716 499 | 1 829 616 499 |
+| + |  | Consommation 2012 | 1 401 486 003 | 142 181 227 | 248 838 208 | 8 317 151 |  | 1 800 822 589 |  |
+| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2012 | 366 706 695 | 485 192 997 |  | 72 003 500 |  | 923 903 192 | 924 203 192 |
+| + |  | Consommation 2012 | 302 329 534 | 488 120 792 | 2 630 490 | 66 347 648 | 296 | 859 428 760 |  |
+| + | justice |  |  |  |  |  |  |  |  |
+| 04 | Soutien et formation | Prévision LFI 2012 | 174 833 232 | 86 497 083 |  |  |  | 261 330 315 | 261 530 315 |
+| + |  | Consommation 2012 | 196 845 475 | 87 061 020 | 856 119 | 20 630 416 | 0 | 305 393 030 |  |
+| Total des CP prévus en LFI |  |  | 1 877 852 478 | 713 090 080 | 336 485 469 | 86 521 979 |  | 3 013 950 006 | 3 015 350 006 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+438 044 |  |  |  | \+438 044 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | \+24 380 950 | -67 703 330 |  |  |  | -43 322 380 |  |
+| Total des CP ouverts |  |  | 1 902 233 428 | 1 068 832 242 |  |  |  | 2 971 065 670 |  |
+| Total des CP consommés |  |  | 1 900 661 012 | 717 363 039 | 252 324 817 | 95 295 215 | 296 | 2 965 644 379 |  |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -4553,42 +4549,38 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p120-t255 pages=120 -->
+<!-- tableau id=p120-t255 pages=120 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |  |
-| 01 | Garde et contrôle des personnes placées sous main de justice | 1 273 061 959 | 95 076 609 | 872 843 261 | 9 756 739 |  | 2 250 738 568 | 2 251 638 568 |
-| + |  | 1 337 817 479 | 169 003 194 | 340 524 143 | 2 266 552 |  |  | 1 849 611 368 |
-| 02 | Accueil et accompagnement des personnes placées sous main de | 358 764 882 | 222 900 000 |  | 71 201 500 |  | 652 866 382 | 653 166 382 |
-| + |  | 295 527 680 | 227 902 545 | 210 973 337 | 89 797 594 | 328 |  | 824 201 484 |
-|  | justice |  |  |  |  |  |  |  |
-| 04 | Soutien et formation | 178 001 758 | 193 409 288 | 5 000 000 |  |  | 376 411 046 | 376 611 046 |
-| + |  | 188 746 393 | 101 755 207 | 2 421 198 | 252 625 | 500 |  | 293 175 923 |
-| Total des AE prévues en LFI |  | 1 809 828 599 | 511 385 897 | 877 843 261 | 80 958 239 |  | 3 280 015 996 | 3 281 415 996 |
-| Total des AE consommées |  | 1 822 091 552 | 498 660 946 | 553 918 678 | 92 316 771 | 828 |  | 2 966 988 775 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2011 | 1 273 061 959 | 95 076 609 | 872 843 261 | 9 756 739 |  | 2 250 738 568 | 2 251 638 568 |
+| + |  | Consommation 2011 | 1 337 817 479 | 169 003 194 | 340 524 143 | 2 266 552 |  |  | 1 849 611 368 |
+| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2011 | 358 764 882 | 222 900 000 |  | 71 201 500 |  | 652 866 382 | 653 166 382 |
+| + |  | Consommation 2011 | 295 527 680 | 227 902 545 | 210 973 337 | 89 797 594 | 328 |  | 824 201 484 |
+| + | justice |  |  |  |  |  |  |  |  |
+| 04 | Soutien et formation | Prévision LFI 2011 | 178 001 758 | 193 409 288 | 5 000 000 |  |  | 376 411 046 | 376 611 046 |
+| + |  | Consommation 2011 | 188 746 393 | 101 755 207 | 2 421 198 | 252 625 | 500 |  | 293 175 923 |
+| Total des AE prévues en LFI |  |  | 1 809 828 599 | 511 385 897 | 877 843 261 | 80 958 239 |  | 3 280 015 996 | 3 281 415 996 |
+| Total des AE consommées |  |  | 1 822 091 552 | 498 660 946 | 553 918 678 | 92 316 771 | 828 |  | 2 966 988 775 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p120-t449 pages=120 -->
+<!-- tableau id=p120-t449 pages=120 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |  |
-| 01 | Garde et contrôle des personnes placées sous main de justice | 1 273 061 959 | 95 076 609 | 262 082 511 | 16 156 739 |  | 1 646 377 818 | 1 647 277 818 |
-| + |  | 1 337 817 479 | 95 579 591 | 199 178 696 | 2 511 285 |  |  | 1 635 087 051 |
-| 02 | Accueil et accompagnement des personnes placées sous main de | 358 764 882 | 389 800 000 |  | 71 201 500 |  | 819 766 382 | 820 066 382 |
-| + |  | 295 527 680 | 482 568 395 | 8 744 009 | 88 404 074 | 328 |  | 875 244 486 |
-|  | justice |  |  |  |  |  |  |  |
-| 04 | Soutien et formation | 178 001 758 | 172 645 963 | 5 000 000 |  |  | 355 647 721 | 355 847 721 |
-| + |  | 188 746 393 | 111 612 028 | 2 752 778 | 265 389 | 500 |  | 303 377 088 |
-| Total des CP prévus en LFI |  | 1 809 828 599 | 657 522 572 | 267 082 511 | 87 358 239 |  | 2 821 791 921 | 2 823 191 921 |
-| Total des CP consommés |  | 1 822 091 552 | 689 760 014 | 210 675 483 | 91 180 748 | 828 |  | 2 813 708 625 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2011 | 1 273 061 959 | 95 076 609 | 262 082 511 | 16 156 739 |  | 1 646 377 818 | 1 647 277 818 |
+| + |  | Consommation 2011 | 1 337 817 479 | 95 579 591 | 199 178 696 | 2 511 285 |  |  | 1 635 087 051 |
+| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2011 | 358 764 882 | 389 800 000 |  | 71 201 500 |  | 819 766 382 | 820 066 382 |
+| + |  | Consommation 2011 | 295 527 680 | 482 568 395 | 8 744 009 | 88 404 074 | 328 |  | 875 244 486 |
+| + | justice |  |  |  |  |  |  |  |  |
+| 04 | Soutien et formation | Prévision LFI 2011 | 178 001 758 | 172 645 963 | 5 000 000 |  |  | 355 647 721 | 355 847 721 |
+| + |  | Consommation 2011 | 188 746 393 | 111 612 028 | 2 752 778 | 265 389 | 500 |  | 303 377 088 |
+| Total des CP prévus en LFI |  |  | 1 809 828 599 | 657 522 572 | 267 082 511 | 87 358 239 |  | 2 821 791 921 | 2 823 191 921 |
+| Total des CP consommés |  |  | 1 822 091 552 | 689 760 014 | 210 675 483 | 91 180 748 | 828 |  | 2 813 708 625 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -4783,24 +4775,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p126-t221 pages=126 -->
+<!-- tableau id=p126-t221 pages=126 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes placées sous main | 1 336 312 551 | 2 358 900 000 | 3 696 112 551 | 1 336 312 551 | 492 403 948 | 1 829 616 499 |
-| + |  | 1 401 486 003 | 1 155 955 254 | 2 557 441 257 | 1 401 486 003 | 399 336 586 | 1 800 822 589 |
-|  | de justice |  |  |  |  |  |  |
-| 02 | Accueil et accompagnement des personnes placées sous main | 366 706 695 | 367 943 500 | 734 950 195 | 366 706 695 | 557 196 497 | 924 203 192 |
-| + |  | 302 329 534 | 160 016 060 | 462 345 594 | 302 329 534 | 557 099 226 | 859 428 760 |
-|  | de justice |  |  |  |  |  |  |
-| 04 | Soutien et formation | 174 833 232 | 86 497 083 | 261 530 315 | 174 833 232 | 86 497 083 | 261 530 315 |
-| + |  | 196 845 475 | 121 345 180 | 318 190 655 | 196 845 475 | 108 547 555 | 305 393 030 |
-| Total des crédits prévus en LFI |  | 1 877 852 478 | 2 813 340 583 | 4 692 593 061 | 1 877 852 478 | 1 136 097 528 | 3 015 350 006 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+24 380 950 | \+71 813 021 | \+96 193 971 | \+24 380 950 | -67 265 286 | -42 884 336 |
-| Total des crédits ouverts |  | 1 902 233 428 | 2 885 153 604 | 4 787 387 032 | 1 902 233 428 | 1 068 832 242 | 2 971 065 670 |
-| Total des crédits consommés |  | 1 900 661 012 | 1 437 316 494 | 3 337 977 506 | 1 900 661 012 | 1 064 983 367 | 2 965 644 379 |
-| Crédits ouverts - crédits consommés |  | \+1 572 416 | \+1 447 837 110 | \+1 449 409 526 | \+1 572 416 | \+3 848 875 | \+5 421 291 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Garde et contrôle des personnes placées sous main | Prévision LFI | 1 336 312 551 | 2 358 900 000 | 3 696 112 551 | 1 336 312 551 | 492 403 948 | 1 829 616 499 |
+| + |  | Consommation | 1 401 486 003 | 1 155 955 254 | 2 557 441 257 | 1 401 486 003 | 399 336 586 | 1 800 822 589 |
+| + | de justice |  |  |  |  |  |  |  |
+| 02 | Accueil et accompagnement des personnes placées sous main | Prévision LFI | 366 706 695 | 367 943 500 | 734 950 195 | 366 706 695 | 557 196 497 | 924 203 192 |
+| + |  | Consommation | 302 329 534 | 160 016 060 | 462 345 594 | 302 329 534 | 557 099 226 | 859 428 760 |
+| + | de justice |  |  |  |  |  |  |  |
+| 04 | Soutien et formation | Prévision LFI | 174 833 232 | 86 497 083 | 261 530 315 | 174 833 232 | 86 497 083 | 261 530 315 |
+| + |  | Consommation | 196 845 475 | 121 345 180 | 318 190 655 | 196 845 475 | 108 547 555 | 305 393 030 |
+| Total des crédits prévus en LFI |  |  | 1 877 852 478 | 2 813 340 583 | 4 692 593 061 | 1 877 852 478 | 1 136 097 528 | 3 015 350 006 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+24 380 950 | \+71 813 021 | \+96 193 971 | \+24 380 950 | -67 265 286 | -42 884 336 |
+| Total des crédits ouverts |  |  | 1 902 233 428 | 2 885 153 604 | 4 787 387 032 | 1 902 233 428 | 1 068 832 242 | 2 971 065 670 |
+| Total des crédits consommés |  |  | 1 900 661 012 | 1 437 316 494 | 3 337 977 506 | 1 900 661 012 | 1 064 983 367 | 2 965 644 379 |
+| Crédits ouverts - crédits consommés |  |  | \+1 572 416 | \+1 447 837 110 | \+1 449 409 526 | \+1 572 416 | \+3 848 875 | \+5 421 291 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -6722,46 +6714,46 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p170-t254 pages=170 -->
+<!-- tableau id=p170-t254 pages=170 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 337 103 678 | 222 184 023 | 41 489 811 | 1 600 000 | 602 377 512 | 602 377 512 |
-| + |  | 327 993 322 | 231 450 682 | 12 713 004 | 652 774 | 572 809 782 |  |
-| 03 | Soutien | 72 512 687 | 13 882 412 | 1 617 000 | 1 560 000 | 89 572 099 | 89 572 099 |
-| + |  | 82 505 070 | 21 264 728 | 1 303 304 | 1 272 480 | 106 345 582 |  |
-| 04 | Formation (Ecole nationale de | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
-|  | Protection judiciaire de la jeunesse) | 20 105 634 | 9 889 817 | 42 003 | 15 515 | 30 052 969 |  |
-| 05 | Aide à la décision des magistrats : |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
-| + | mineurs délinquants et mineurs en danger |  | 62 297 494 |  |  | 62 297 494 |  |
-| Total des AE prévues en LFI |  | 432 946 409 | 312 831 135 | 43 113 636 | 3 160 000 | 792 051 180 | 792 051 180 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+395 439 |  |  | \+395 439 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+553 200 | \+4 438 440 |  |  | \+4 991 640 |  |
-| Total des AE ouvertes |  | 433 499 609 | 363 938 650 |  |  | 797 438 259 |  |
-| Total des AE consommées |  | 430 604 026 | 324 902 721 | 14 058 311 | 1 940 769 | 771 505 827 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI 2012 | 337 103 678 | 222 184 023 | 41 489 811 | 1 600 000 | 602 377 512 | 602 377 512 |
+| + |  | Consommation 2012 | 327 993 322 | 231 450 682 | 12 713 004 | 652 774 | 572 809 782 |  |
+| 03 | Soutien | Prévision LFI 2012 | 72 512 687 | 13 882 412 | 1 617 000 | 1 560 000 | 89 572 099 | 89 572 099 |
+| + |  | Consommation 2012 | 82 505 070 | 21 264 728 | 1 303 304 | 1 272 480 | 106 345 582 |  |
+| 04 | Formation (Ecole nationale de | Prévision LFI 2012 | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
+| + | Protection judiciaire de la jeunesse) | Consommation 2012 | 20 105 634 | 9 889 817 | 42 003 | 15 515 | 30 052 969 |  |
+| 05 | Aide à la décision des magistrats : | Prévision LFI 2012 |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
+| + | mineurs délinquants et mineurs en danger | Consommation 2012 |  | 62 297 494 |  |  | 62 297 494 |  |
+| Total des AE prévues en LFI |  |  | 432 946 409 | 312 831 135 | 43 113 636 | 3 160 000 | 792 051 180 | 792 051 180 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+395 439 |  |  | \+395 439 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+553 200 | \+4 438 440 |  |  | \+4 991 640 |  |
+| Total des AE ouvertes |  |  | 433 499 609 | 363 938 650 |  |  | 797 438 259 |  |
+| Total des AE consommées |  |  | 430 604 026 | 324 902 721 | 14 058 311 | 1 940 769 | 771 505 827 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p170-t513 pages=170 -->
+<!-- tableau id=p170-t513 pages=170 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 337 103 678 | 222 184 023 | 21 489 811 | 1 600 000 | 582 377 512 | 582 377 512 |
-| + |  | 327 993 322 | 223 125 628 | 9 327 508 | 659 135 | 561 105 593 |  |
-| 03 | Soutien | 72 512 687 | 13 882 412 | 1 617 000 | 1 560 000 | 89 572 099 | 89 572 099 |
-| + |  | 82 505 070 | 19 756 405 | 1 182 790 | 1 136 169 | 104 580 434 |  |
-| 04 | Formation (Ecole nationale de | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
-|  | Protection judiciaire de la jeunesse) | 20 105 634 | 7 849 613 | 40 453 | 15 515 | 28 011 215 |  |
-| 05 | Aide à la décision des magistrats : |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
-| + | mineurs délinquants et mineurs en danger |  | 60 854 323 |  |  | 60 854 323 |  |
-| Total des CP prévus en LFI |  | 432 946 409 | 312 831 135 | 23 113 636 | 3 160 000 | 772 051 180 | 772 051 180 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+395 439 |  |  | \+395 439 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+553 200 | -11 244 727 |  |  | -10 691 527 |  |
-| Total des CP ouverts |  | 433 499 609 | 328 255 483 |  |  | 761 755 092 |  |
-| Total des CP consommés |  | 430 604 026 | 311 585 969 | 10 550 751 | 1 810 819 | 754 551 565 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI 2012 | 337 103 678 | 222 184 023 | 21 489 811 | 1 600 000 | 582 377 512 | 582 377 512 |
+| + |  | Consommation 2012 | 327 993 322 | 223 125 628 | 9 327 508 | 659 135 | 561 105 593 |  |
+| 03 | Soutien | Prévision LFI 2012 | 72 512 687 | 13 882 412 | 1 617 000 | 1 560 000 | 89 572 099 | 89 572 099 |
+| + |  | Consommation 2012 | 82 505 070 | 19 756 405 | 1 182 790 | 1 136 169 | 104 580 434 |  |
+| 04 | Formation (Ecole nationale de | Prévision LFI 2012 | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
+| + | Protection judiciaire de la jeunesse) | Consommation 2012 | 20 105 634 | 7 849 613 | 40 453 | 15 515 | 28 011 215 |  |
+| 05 | Aide à la décision des magistrats : | Prévision LFI 2012 |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
+| + | mineurs délinquants et mineurs en danger | Consommation 2012 |  | 60 854 323 |  |  | 60 854 323 |  |
+| Total des CP prévus en LFI |  |  | 432 946 409 | 312 831 135 | 23 113 636 | 3 160 000 | 772 051 180 | 772 051 180 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+395 439 |  |  | \+395 439 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+553 200 | -11 244 727 |  |  | -10 691 527 |  |
+| Total des CP ouverts |  |  | 433 499 609 | 328 255 483 |  |  | 761 755 092 |  |
+| Total des CP consommés |  |  | 430 604 026 | 311 585 969 | 10 550 751 | 1 810 819 | 754 551 565 |  |
 <!-- /tableau -->
 
 <!-- p. 171 -->
@@ -6771,46 +6763,42 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p171-t255 pages=171 -->
+<!-- tableau id=p171-t255 pages=171 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |
-| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 | 561 550 759 |
-| + |  | 322 469 190 | 221 984 244 | 9 217 111 | 772 075 |  | 554 442 642 |
-| 03 | Soutien | 78 599 175 | 16 292 202 | 1 650 000 | 1 600 000 | 98 141 377 | 98 141 377 |
-| + |  | 84 652 615 | 20 822 110 | 1 381 288 | 1 378 253 |  | 108 234 266 |
-| 04 | Formation (Ecole nationale de | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
-| + | Protection judiciaire de la jeunesse) | 22 992 945 | 8 752 890 | 190 293 | 15 000 |  | 31 951 128 |
-| 05 | Aide à la décision des magistrats : |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
-| + | mineurs délinquants et mineurs en danger |  | 68 938 776 |  |  |  | 68 938 776 |
-| Total des AE prévues en LFI |  | 428 198 453 | 312 636 517 | 13 632 017 | 3 200 000 | 757 666 987 | 757 666 987 |
-| Total des AE consommées |  | 430 114 750 | 320 498 020 | 10 788 692 | 2 165 328 |  | 763 566 812 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI 2011 | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 | 561 550 759 |
+| + |  | Consommation 2011 | 322 469 190 | 221 984 244 | 9 217 111 | 772 075 |  | 554 442 642 |
+| 03 | Soutien | Prévision LFI 2011 | 78 599 175 | 16 292 202 | 1 650 000 | 1 600 000 | 98 141 377 | 98 141 377 |
+| + |  | Consommation 2011 | 84 652 615 | 20 822 110 | 1 381 288 | 1 378 253 |  | 108 234 266 |
+| 04 | Formation (Ecole nationale de | Prévision LFI 2011 | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
+| + | Protection judiciaire de la jeunesse) | Consommation 2011 | 22 992 945 | 8 752 890 | 190 293 | 15 000 |  | 31 951 128 |
+| 05 | Aide à la décision des magistrats : | Prévision LFI 2011 |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
+| + | mineurs délinquants et mineurs en danger | Consommation 2011 |  | 68 938 776 |  |  |  | 68 938 776 |
+| Total des AE prévues en LFI |  |  | 428 198 453 | 312 636 517 | 13 632 017 | 3 200 000 | 757 666 987 | 757 666 987 |
+| Total des AE consommées |  |  | 430 114 750 | 320 498 020 | 10 788 692 | 2 165 328 |  | 763 566 812 |
 <!-- /tableau -->
 
 Consommations sur le titre 4 : 22
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p171-t486 pages=171 -->
+<!-- tableau id=p171-t486 pages=171 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |
-| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 | 561 550 759 |
-| + |  | 322 469 190 | 221 807 676 | 8 729 827 | 762 462 |  | 553 769 177 |
-| 03 | Soutien | 78 599 175 | 16 267 666 | 1 650 000 | 1 600 000 | 98 116 841 | 98 116 841 |
-| + |  | 84 652 615 | 21 588 674 | 2 222 417 | 1 423 048 |  | 109 886 754 |
-| 04 | Formation (Ecole nationale de | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
-| + | Protection judiciaire de la jeunesse) | 22 992 945 | 8 417 907 | 190 293 | 15 000 |  | 31 616 145 |
-| 05 | Aide à la décision des magistrats : |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
-| + | mineurs délinquants et mineurs en danger |  | 68 829 098 |  |  |  | 68 829 098 |
-| Total des CP prévus en LFI |  | 428 198 453 | 312 611 981 | 13 632 017 | 3 200 000 | 757 642 451 | 757 642 451 |
-| Total des CP consommés |  | 430 114 750 | 320 643 355 | 11 142 537 | 2 200 510 |  | 764 101 174 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI 2011 | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 | 561 550 759 |
+| + |  | Consommation 2011 | 322 469 190 | 221 807 676 | 8 729 827 | 762 462 |  | 553 769 177 |
+| 03 | Soutien | Prévision LFI 2011 | 78 599 175 | 16 267 666 | 1 650 000 | 1 600 000 | 98 116 841 | 98 116 841 |
+| + |  | Consommation 2011 | 84 652 615 | 21 588 674 | 2 222 417 | 1 423 048 |  | 109 886 754 |
+| 04 | Formation (Ecole nationale de | Prévision LFI 2011 | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
+| + | Protection judiciaire de la jeunesse) | Consommation 2011 | 22 992 945 | 8 417 907 | 190 293 | 15 000 |  | 31 616 145 |
+| 05 | Aide à la décision des magistrats : | Prévision LFI 2011 |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
+| + | mineurs délinquants et mineurs en danger | Consommation 2011 |  | 68 829 098 |  |  |  | 68 829 098 |
+| Total des CP prévus en LFI |  |  | 428 198 453 | 312 611 981 | 13 632 017 | 3 200 000 | 757 642 451 | 757 642 451 |
+| Total des CP consommés |  |  | 430 114 750 | 320 643 355 | 11 142 537 | 2 200 510 |  | 764 101 174 |
 <!-- /tableau -->
 
 Consommations sur le titre 4 : 22
@@ -6997,26 +6985,26 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p176-t221 pages=176 -->
+<!-- tableau id=p176-t221 pages=176 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des décisions judiciaires : mineurs | 337 103 678 | 265 273 834 | 602 377 512 | 337 103 678 | 245 273 834 | 582 377 512 |
-| + |  | 327 993 322 | 244 816 460 | 572 809 782 | 327 993 322 | 233 112 271 | 561 105 593 |
-|  | délinquants |  |  |  |  |  |  |
-| 03 | Soutien | 72 512 687 | 17 059 412 | 89 572 099 | 72 512 687 | 17 059 412 | 89 572 099 |
-| + |  | 82 505 070 | 23 840 512 | 106 345 582 | 82 505 070 | 22 075 364 | 104 580 434 |
-| 04 | Formation (Ecole nationale de | 23 330 044 | 8 031 525 | 31 361 569 | 23 330 044 | 8 031 525 | 31 361 569 |
-|  | Protection judiciaire de la jeunesse) | 20 105 634 | 9 947 335 | 30 052 969 | 20 105 634 | 7 905 581 | 28 011 215 |
-| 05 | Aide à la décision des magistrats : mineurs |  | 68 740 000 | 68 740 000 |  | 68 740 000 | 68 740 000 |
-| + |  |  | 62 297 494 | 62 297 494 |  | 60 854 323 | 60 854 323 |
-|  | délinquants et mineurs en danger |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 432 946 409 | 359 104 771 | 792 051 180 | 432 946 409 | 339 104 771 | 772 051 180 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+553 200 | \+4 833 879 | \+5 387 079 | \+553 200 | -10 849 288 | -10 296 088 |
-| Total des crédits ouverts |  | 433 499 609 | 363 938 650 | 797 438 259 | 433 499 609 | 328 255 483 | 761 755 092 |
-| Total des crédits consommés |  | 430 604 026 | 340 901 801 | 771 505 827 | 430 604 026 | 323 947 539 | 754 551 565 |
-| Crédits ouverts - crédits consommés |  | \+2 895 583 | \+23 036 849 | \+25 932 432 | \+2 895 583 | \+4 307 944 | \+7 203 527 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Mise en oeuvre des décisions judiciaires : mineurs | Prévision LFI | 337 103 678 | 265 273 834 | 602 377 512 | 337 103 678 | 245 273 834 | 582 377 512 |
+| + |  | Consommation | 327 993 322 | 244 816 460 | 572 809 782 | 327 993 322 | 233 112 271 | 561 105 593 |
+| + | délinquants |  |  |  |  |  |  |  |
+| 03 | Soutien | Prévision LFI | 72 512 687 | 17 059 412 | 89 572 099 | 72 512 687 | 17 059 412 | 89 572 099 |
+| + |  | Consommation | 82 505 070 | 23 840 512 | 106 345 582 | 82 505 070 | 22 075 364 | 104 580 434 |
+| 04 | Formation (Ecole nationale de | Prévision LFI | 23 330 044 | 8 031 525 | 31 361 569 | 23 330 044 | 8 031 525 | 31 361 569 |
+| + | Protection judiciaire de la jeunesse) | Consommation | 20 105 634 | 9 947 335 | 30 052 969 | 20 105 634 | 7 905 581 | 28 011 215 |
+| 05 | Aide à la décision des magistrats : mineurs | Prévision LFI |  | 68 740 000 | 68 740 000 |  | 68 740 000 | 68 740 000 |
+| + |  | Consommation |  | 62 297 494 | 62 297 494 |  | 60 854 323 | 60 854 323 |
+| + | délinquants et mineurs en danger |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 432 946 409 | 359 104 771 | 792 051 180 | 432 946 409 | 339 104 771 | 772 051 180 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+553 200 | \+4 833 879 | \+5 387 079 | \+553 200 | -10 849 288 | -10 296 088 |
+| Total des crédits ouverts |  |  | 433 499 609 | 363 938 650 | 797 438 259 | 433 499 609 | 328 255 483 | 761 755 092 |
+| Total des crédits consommés |  |  | 430 604 026 | 340 901 801 | 771 505 827 | 430 604 026 | 323 947 539 | 754 551 565 |
+| Crédits ouverts - crédits consommés |  |  | \+2 895 583 | \+23 036 849 | \+25 932 432 | \+2 895 583 | \+4 307 944 | \+7 203 527 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -8624,46 +8612,46 @@ Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d�
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p217-t254 pages=217 -->
+<!-- tableau id=p217-t254 pages=217 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Aide juridictionnelle |  | 384 335 000 | 384 335 000 | 384 335 000 |
-| + |  | -3 195 | 292 922 103 | 292 918 908 |  |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 462 725 | 5 492 775 | 5 955 500 | 5 955 500 |
-| + |  | 196 828 | 4 974 929 | 5 171 757 |  |
-| 03 | Aide aux victimes |  | 10 212 504 | 10 212 504 | 10 212 504 |
-| + |  | -6 000 | 10 179 973 | 10 173 973 |  |
-| 04 | Médiation familiale et espaces de rencontre |  | 2 442 000 | 2 442 000 | 2 442 000 |
-| + |  | -24 500 | 2 828 850 | 2 804 350 |  |
-| Total des AE prévues en LFI |  | 462 725 | 402 482 279 | 402 945 004 | 402 945 004 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -91 421 861 |  | -91 421 861 |  |
-| Total des AE ouvertes |  | 311 523 143 |  | 311 523 143 |  |
-| Total des AE consommées |  | 163 133 | 310 905 855 | 311 068 988 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aide juridictionnelle | Prévision LFI 2012 |  | 384 335 000 | 384 335 000 | 384 335 000 |
+| + |  | Consommation 2012 | -3 195 | 292 922 103 | 292 918 908 |  |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI 2012 | 462 725 | 5 492 775 | 5 955 500 | 5 955 500 |
+| + |  | Consommation 2012 | 196 828 | 4 974 929 | 5 171 757 |  |
+| 03 | Aide aux victimes | Prévision LFI 2012 |  | 10 212 504 | 10 212 504 | 10 212 504 |
+| + |  | Consommation 2012 | -6 000 | 10 179 973 | 10 173 973 |  |
+| 04 | Médiation familiale et espaces de rencontre | Prévision LFI 2012 |  | 2 442 000 | 2 442 000 | 2 442 000 |
+| + |  | Consommation 2012 | -24 500 | 2 828 850 | 2 804 350 |  |
+| Total des AE prévues en LFI |  |  | 462 725 | 402 482 279 | 402 945 004 | 402 945 004 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -91 421 861 |  | -91 421 861 |  |
+| Total des AE ouvertes |  |  | 311 523 143 |  | 311 523 143 |  |
+| Total des AE consommées |  |  | 163 133 | 310 905 855 | 311 068 988 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p217-t502 pages=217 -->
+<!-- tableau id=p217-t502 pages=217 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Aide juridictionnelle |  | 336 300 000 | 336 300 000 | 336 300 000 |
-| + |  | -3 195 | 292 910 822 | 292 907 627 |  |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 462 725 | 5 492 775 | 5 955 500 | 5 955 500 |
-| + |  | 187 549 | 5 020 273 | 5 207 822 |  |
-| 03 | Aide aux victimes |  | 10 212 504 | 10 212 504 | 10 212 504 |
-| + |  | -6 000 | 10 184 973 | 10 178 973 |  |
-| 04 | Médiation familiale et espaces de rencontre |  | 2 442 000 | 2 442 000 | 2 442 000 |
-| + |  | -24 500 | 2 828 850 | 2 804 350 |  |
-| Total des CP prévus en LFI |  | 462 725 | 354 447 279 | 354 910 004 | 354 910 004 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -43 410 004 |  | -43 410 004 |  |
-| Total des CP ouverts |  | 311 500 000 |  | 311 500 000 |  |
-| Total des CP consommés |  | 153 854 | 310 944 918 | 311 098 772 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aide juridictionnelle | Prévision LFI 2012 |  | 336 300 000 | 336 300 000 | 336 300 000 |
+| + |  | Consommation 2012 | -3 195 | 292 910 822 | 292 907 627 |  |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI 2012 | 462 725 | 5 492 775 | 5 955 500 | 5 955 500 |
+| + |  | Consommation 2012 | 187 549 | 5 020 273 | 5 207 822 |  |
+| 03 | Aide aux victimes | Prévision LFI 2012 |  | 10 212 504 | 10 212 504 | 10 212 504 |
+| + |  | Consommation 2012 | -6 000 | 10 184 973 | 10 178 973 |  |
+| 04 | Médiation familiale et espaces de rencontre | Prévision LFI 2012 |  | 2 442 000 | 2 442 000 | 2 442 000 |
+| + |  | Consommation 2012 | -24 500 | 2 828 850 | 2 804 350 |  |
+| Total des CP prévus en LFI |  |  | 462 725 | 354 447 279 | 354 910 004 | 354 910 004 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -43 410 004 |  | -43 410 004 |  |
+| Total des CP ouverts |  |  | 311 500 000 |  | 311 500 000 |  |
+| Total des CP consommés |  |  | 153 854 | 310 944 918 | 311 098 772 |  |
 <!-- /tableau -->
 
 <!-- p. 218 -->
@@ -8673,44 +8661,40 @@ Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d�
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p218-t255 pages=218 -->
+<!-- tableau id=p218-t255 pages=218 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| 01 | Aide juridictionnelle |  | 369 000 000 | 369 000 000 | 369 000 000 |
-| + |  | 2 543 926 | 341 997 268 |  | 344 541 194 |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 484 400 | 5 515 600 | 6 000 000 | 6 000 000 |
-| + |  | 131 285 | 4 812 624 |  | 4 943 909 |
-| 03 | Aide aux victimes |  | 10 475 000 | 10 475 000 | 10 475 000 |
-| + |  | 9 000 | 9 880 138 |  | 9 889 138 |
-| 04 | Médiation familiale et espaces de rencontre |  | 2 562 825 | 2 562 825 | 2 562 825 |
-| + |  |  | 2 745 232 |  | 2 745 232 |
-| Total des AE prévues en LFI |  | 484 400 | 387 553 425 | 388 037 825 | 388 037 825 |
-| Total des AE consommées |  | 2 684 211 | 359 435 262 |  | 362 119 473 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aide juridictionnelle | Prévision LFI 2011 |  | 369 000 000 | 369 000 000 | 369 000 000 |
+| + |  | Consommation 2011 | 2 543 926 | 341 997 268 |  | 344 541 194 |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI 2011 | 484 400 | 5 515 600 | 6 000 000 | 6 000 000 |
+| + |  | Consommation 2011 | 131 285 | 4 812 624 |  | 4 943 909 |
+| 03 | Aide aux victimes | Prévision LFI 2011 |  | 10 475 000 | 10 475 000 | 10 475 000 |
+| + |  | Consommation 2011 | 9 000 | 9 880 138 |  | 9 889 138 |
+| 04 | Médiation familiale et espaces de rencontre | Prévision LFI 2011 |  | 2 562 825 | 2 562 825 | 2 562 825 |
+| + |  | Consommation 2011 |  | 2 745 232 |  | 2 745 232 |
+| Total des AE prévues en LFI |  |  | 484 400 | 387 553 425 | 388 037 825 | 388 037 825 |
+| Total des AE consommées |  |  | 2 684 211 | 359 435 262 |  | 362 119 473 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p218-t464 pages=218 -->
+<!-- tableau id=p218-t464 pages=218 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| 01 | Aide juridictionnelle |  | 312 300 000 | 312 300 000 | 312 300 000 |
-| + |  | 2 540 219 | 341 911 913 |  | 344 452 132 |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 484 400 | 5 515 600 | 6 000 000 | 6 000 000 |
-| + |  | 135 642 | 4 864 203 |  | 4 999 845 |
-| 03 | Aide aux victimes |  | 10 475 000 | 10 475 000 | 10 475 000 |
-| + |  | 9 000 | 10 290 319 |  | 10 299 319 |
-| 04 | Médiation familiale et espaces de rencontre |  | 2 562 825 | 2 562 825 | 2 562 825 |
-| + |  |  | 2 749 256 |  | 2 749 256 |
-| Total des CP prévus en LFI |  | 484 400 | 330 853 425 | 331 337 825 | 331 337 825 |
-| Total des CP consommés |  | 2 684 861 | 359 815 691 |  | 362 500 552 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aide juridictionnelle | Prévision LFI 2011 |  | 312 300 000 | 312 300 000 | 312 300 000 |
+| + |  | Consommation 2011 | 2 540 219 | 341 911 913 |  | 344 452 132 |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI 2011 | 484 400 | 5 515 600 | 6 000 000 | 6 000 000 |
+| + |  | Consommation 2011 | 135 642 | 4 864 203 |  | 4 999 845 |
+| 03 | Aide aux victimes | Prévision LFI 2011 |  | 10 475 000 | 10 475 000 | 10 475 000 |
+| + |  | Consommation 2011 | 9 000 | 10 290 319 |  | 10 299 319 |
+| 04 | Médiation familiale et espaces de rencontre | Prévision LFI 2011 |  | 2 562 825 | 2 562 825 | 2 562 825 |
+| + |  | Consommation 2011 |  | 2 749 256 |  | 2 749 256 |
+| Total des CP prévus en LFI |  |  | 484 400 | 330 853 425 | 331 337 825 | 331 337 825 |
+| Total des CP consommés |  |  | 2 684 861 | 359 815 691 |  | 362 500 552 |
 <!-- /tableau -->
 
 <!-- p. 219 -->
@@ -8847,25 +8831,25 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p223-t221 pages=223 -->
+<!-- tableau id=p223-t221 pages=223 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide juridictionnelle |  | 384 335 000 | 384 335 000 |  | 336 300 000 | 336 300 000 |
-| + |  |  | 292 918 908 | 292 918 908 |  | 292 907 627 | 292 907 627 |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de |  | 5 955 500 | 5 955 500 |  | 5 955 500 | 5 955 500 |
-| + |  |  | 5 171 757 | 5 171 757 |  | 5 207 822 | 5 207 822 |
-|  | proximité |  |  |  |  |  |  |
-| 03 | Aide aux victimes |  | 10 212 504 | 10 212 504 |  | 10 212 504 | 10 212 504 |
-| + |  |  | 10 173 973 | 10 173 973 |  | 10 178 973 | 10 178 973 |
-| 04 | Médiation familiale et espaces de rencontre |  | 2 442 000 | 2 442 000 |  | 2 442 000 | 2 442 000 |
-| + |  |  | 2 804 350 | 2 804 350 |  | 2 804 350 | 2 804 350 |
-| Total des crédits prévus en LFI |  |  | 402 945 004 | 402 945 004 |  | 354 910 004 | 354 910 004 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -91 421 861 | -91 421 861 | 0 | -43 410 004 | -43 410 004 |
-| Total des crédits ouverts |  | 0 | 311 523 143 | 311 523 143 | 0 | 311 500 000 | 311 500 000 |
-| Total des crédits consommés |  |  | 311 068 988 | 311 068 988 |  | 311 098 772 | 311 098 772 |
-| Crédits ouverts - crédits consommés |  | 0 | \+454 155 | \+454 155 | 0 | \+401 228 | \+401 228 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aide juridictionnelle | Prévision LFI |  | 384 335 000 | 384 335 000 |  | 336 300 000 | 336 300 000 |
+| + |  | Consommation |  | 292 918 908 | 292 918 908 |  | 292 907 627 | 292 907 627 |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de | Prévision LFI |  | 5 955 500 | 5 955 500 |  | 5 955 500 | 5 955 500 |
+| + |  | Consommation |  | 5 171 757 | 5 171 757 |  | 5 207 822 | 5 207 822 |
+| + | proximité |  |  |  |  |  |  |  |
+| 03 | Aide aux victimes | Prévision LFI |  | 10 212 504 | 10 212 504 |  | 10 212 504 | 10 212 504 |
+| + |  | Consommation |  | 10 173 973 | 10 173 973 |  | 10 178 973 | 10 178 973 |
+| 04 | Médiation familiale et espaces de rencontre | Prévision LFI |  | 2 442 000 | 2 442 000 |  | 2 442 000 | 2 442 000 |
+| + |  | Consommation |  | 2 804 350 | 2 804 350 |  | 2 804 350 | 2 804 350 |
+| Total des crédits prévus en LFI |  |  |  | 402 945 004 | 402 945 004 |  | 354 910 004 | 354 910 004 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -91 421 861 | -91 421 861 | 0 | -43 410 004 | -43 410 004 |
+| Total des crédits ouverts |  |  | 0 | 311 523 143 | 311 523 143 | 0 | 311 500 000 | 311 500 000 |
+| Total des crédits consommés |  |  |  | 311 068 988 | 311 068 988 |  | 311 098 772 | 311 098 772 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+454 155 | \+454 155 | 0 | \+401 228 | \+401 228 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -9819,54 +9803,54 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p254-t232 pages=254 -->
+<!-- tableau id=p254-t232 pages=254 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État major | 9 118 187 | 874 602 |  | 569 493 | 10 562 282 | 10 562 282 |
-| + |  | 7 850 790 | 533 051 |  | 653 063 | 9 036 904 |  |
-| 02 | Activité normative | 21 568 998 |  |  |  | 21 568 998 | 21 568 998 |
-| + |  | 22 330 135 |  |  |  | 22 330 135 |  |
-| 03 | Évaluation, contrôle, études et recherche | 10 507 064 | 1 060 000 |  | 190 000 | 11 757 064 | 11 757 064 |
-| + |  | 12 281 043 | 983 890 |  | 47 500 | 13 312 433 |  |
-| 04 | Gestion de l’administration centrale | 45 071 786 | 41 041 036 |  | 220 000 | 86 332 822 | 86 332 822 |
-| + |  | 39 308 942 | 59 435 077 | 215 294 188 | 207 235 | 314 245 442 |  |
-| 09 | Action informatique ministérielle | 20 563 590 | 60 820 000 | 35 320 000 | 1 000 000 | 117 703 590 | 117 703 590 |
-| + |  | 18 679 318 | 70 582 702 | 8 833 405 | 1 000 000 | 99 095 425 |  |
-| 10 | Action sociale ministérielle | 12 658 149 | 22 400 000 |  |  | 35 058 149 | 38 358 149 |
-| + |  | 12 403 050 | 21 230 821 |  |  | 33 633 871 |  |
-| Total des AE prévues en LFI |  | 119 487 774 | 126 195 638 | 35 320 000 | 1 979 493 | 282 982 905 | 286 282 905 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+1 229 418 |  |  | \+1 229 418 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -6 350 000 | \+231 398 084 |  |  | \+225 048 084 |  |
-| Total des AE ouvertes |  | 113 137 774 | 396 122 633 |  |  | 509 260 407 |  |
-| Total des AE consommées |  | 112 853 278 | 152 765 541 | 224 127 593 | 1 907 798 | 491 654 210 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2012 | 9 118 187 | 874 602 |  | 569 493 | 10 562 282 | 10 562 282 |
+| + |  | Consommation 2012 | 7 850 790 | 533 051 |  | 653 063 | 9 036 904 |  |
+| 02 | Activité normative | Prévision LFI 2012 | 21 568 998 |  |  |  | 21 568 998 | 21 568 998 |
+| + |  | Consommation 2012 | 22 330 135 |  |  |  | 22 330 135 |  |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2012 | 10 507 064 | 1 060 000 |  | 190 000 | 11 757 064 | 11 757 064 |
+| + |  | Consommation 2012 | 12 281 043 | 983 890 |  | 47 500 | 13 312 433 |  |
+| 04 | Gestion de l’administration centrale | Prévision LFI 2012 | 45 071 786 | 41 041 036 |  | 220 000 | 86 332 822 | 86 332 822 |
+| + |  | Consommation 2012 | 39 308 942 | 59 435 077 | 215 294 188 | 207 235 | 314 245 442 |  |
+| 09 | Action informatique ministérielle | Prévision LFI 2012 | 20 563 590 | 60 820 000 | 35 320 000 | 1 000 000 | 117 703 590 | 117 703 590 |
+| + |  | Consommation 2012 | 18 679 318 | 70 582 702 | 8 833 405 | 1 000 000 | 99 095 425 |  |
+| 10 | Action sociale ministérielle | Prévision LFI 2012 | 12 658 149 | 22 400 000 |  |  | 35 058 149 | 38 358 149 |
+| + |  | Consommation 2012 | 12 403 050 | 21 230 821 |  |  | 33 633 871 |  |
+| Total des AE prévues en LFI |  |  | 119 487 774 | 126 195 638 | 35 320 000 | 1 979 493 | 282 982 905 | 286 282 905 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 229 418 |  |  | \+1 229 418 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -6 350 000 | \+231 398 084 |  |  | \+225 048 084 |  |
+| Total des AE ouvertes |  |  | 113 137 774 | 396 122 633 |  |  | 509 260 407 |  |
+| Total des AE consommées |  |  | 112 853 278 | 152 765 541 | 224 127 593 | 1 907 798 | 491 654 210 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p254-t525 pages=254 -->
+<!-- tableau id=p254-t525 pages=254 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État major | 9 118 187 | 874 602 |  | 569 493 | 10 562 282 | 10 562 282 |
-| + |  | 7 850 790 | 442 952 |  | 653 063 | 8 946 805 |  |
-| 02 | Activité normative | 21 568 998 |  |  |  | 21 568 998 | 21 568 998 |
-| + |  | 22 330 135 |  |  |  | 22 330 135 |  |
-| 03 | Évaluation, contrôle, études et recherche | 10 507 064 | 1 060 000 |  | 190 000 | 11 757 064 | 11 757 064 |
-| + |  | 12 281 043 | 831 230 |  | 47 500 | 13 159 773 |  |
-| 04 | Gestion de l’administration centrale | 45 071 786 | 55 656 467 |  | 220 000 | 100 948 253 | 100 948 253 |
-| + |  | 39 308 942 | 56 474 692 | 12 574 | 207 235 | 96 003 443 |  |
-| 09 | Action informatique ministérielle | 20 563 590 | 60 820 000 | 18 190 000 | 1 000 000 | 100 573 590 | 100 573 590 |
-| + |  | 18 679 318 | 63 850 848 | 9 157 067 | 1 000 000 | 92 687 233 |  |
-| 10 | Action sociale ministérielle | 12 658 149 | 22 400 000 |  |  | 35 058 149 | 38 358 149 |
-| + |  | 12 403 050 | 21 502 058 |  |  | 33 905 108 |  |
-| Total des CP prévus en LFI |  | 119 487 774 | 140 811 069 | 18 190 000 | 1 979 493 | 280 468 336 | 283 768 336 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+1 229 418 |  |  | \+1 229 418 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -6 350 000 | -7 336 203 |  |  | -13 686 203 |  |
-| Total des CP ouverts |  | 113 137 774 | 154 873 777 |  |  | 268 011 551 |  |
-| Total des CP consommés |  | 112 853 278 | 143 101 780 | 9 169 641 | 1 907 798 | 267 032 497 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2012 | 9 118 187 | 874 602 |  | 569 493 | 10 562 282 | 10 562 282 |
+| + |  | Consommation 2012 | 7 850 790 | 442 952 |  | 653 063 | 8 946 805 |  |
+| 02 | Activité normative | Prévision LFI 2012 | 21 568 998 |  |  |  | 21 568 998 | 21 568 998 |
+| + |  | Consommation 2012 | 22 330 135 |  |  |  | 22 330 135 |  |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2012 | 10 507 064 | 1 060 000 |  | 190 000 | 11 757 064 | 11 757 064 |
+| + |  | Consommation 2012 | 12 281 043 | 831 230 |  | 47 500 | 13 159 773 |  |
+| 04 | Gestion de l’administration centrale | Prévision LFI 2012 | 45 071 786 | 55 656 467 |  | 220 000 | 100 948 253 | 100 948 253 |
+| + |  | Consommation 2012 | 39 308 942 | 56 474 692 | 12 574 | 207 235 | 96 003 443 |  |
+| 09 | Action informatique ministérielle | Prévision LFI 2012 | 20 563 590 | 60 820 000 | 18 190 000 | 1 000 000 | 100 573 590 | 100 573 590 |
+| + |  | Consommation 2012 | 18 679 318 | 63 850 848 | 9 157 067 | 1 000 000 | 92 687 233 |  |
+| 10 | Action sociale ministérielle | Prévision LFI 2012 | 12 658 149 | 22 400 000 |  |  | 35 058 149 | 38 358 149 |
+| + |  | Consommation 2012 | 12 403 050 | 21 502 058 |  |  | 33 905 108 |  |
+| Total des CP prévus en LFI |  |  | 119 487 774 | 140 811 069 | 18 190 000 | 1 979 493 | 280 468 336 | 283 768 336 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 229 418 |  |  | \+1 229 418 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -6 350 000 | -7 336 203 |  |  | -13 686 203 |  |
+| Total des CP ouverts |  |  | 113 137 774 | 154 873 777 |  |  | 268 011 551 |  |
+| Total des CP consommés |  |  | 112 853 278 | 143 101 780 | 9 169 641 | 1 907 798 | 267 032 497 |  |
 <!-- /tableau -->
 
 <!-- p. 255 -->
@@ -9876,52 +9860,48 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p255-t231 pages=255 -->
+<!-- tableau id=p255-t231 pages=255 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |
-| 01 | État major | 7 753 945 | 1 008 747 |  | 600 000 | 9 362 692 | 9 362 692 |
-| + |  | 8 204 959 | 951 479 |  | 685 440 |  | 9 841 878 |
-| 02 | Activité normative | 20 627 432 |  |  |  | 20 627 432 | 20 627 432 |
-| + |  | 22 615 203 | -40 |  |  |  | 22 615 163 |
-| 03 | Évaluation, contrôle, études et recherche | 9 767 294 | 1 055 500 |  | 210 000 | 11 032 794 | 11 032 794 |
-| + |  | 11 371 595 | 933 478 |  | 514 267 |  | 12 819 340 |
-| 04 | Gestion de l’administration centrale | 33 792 514 | 36 578 525 |  |  | 70 371 039 | 70 371 039 |
-| + |  | 31 620 371 | 39 310 470 | 138 914 | 169 174 |  | 71 238 929 |
-| 09 | Action informatique ministérielle | 16 187 752 | 58 340 690 | 27 140 000 | 1 000 000 | 102 668 442 | 102 668 442 |
-| + |  | 13 678 126 | 72 945 390 | 9 312 211 | 1 000 000 |  | 96 935 727 |
-| 10 | Action sociale ministérielle | 11 896 344 | 21 982 075 |  |  | 33 878 419 | 37 178 419 |
-| + |  | 11 514 337 | 22 309 698 | 14 655 | 227 |  | 33 838 917 |
-| Total des AE prévues en LFI |  | 100 025 281 | 118 965 537 | 27 140 000 | 1 810 000 | 247 940 818 | 251 240 818 |
-| Total des AE consommées |  | 99 004 591 | 136 450 475 | 9 465 780 | 2 369 108 |  | 247 289 954 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2011 | 7 753 945 | 1 008 747 |  | 600 000 | 9 362 692 | 9 362 692 |
+| + |  | Consommation 2011 | 8 204 959 | 951 479 |  | 685 440 |  | 9 841 878 |
+| 02 | Activité normative | Prévision LFI 2011 | 20 627 432 |  |  |  | 20 627 432 | 20 627 432 |
+| + |  | Consommation 2011 | 22 615 203 | -40 |  |  |  | 22 615 163 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2011 | 9 767 294 | 1 055 500 |  | 210 000 | 11 032 794 | 11 032 794 |
+| + |  | Consommation 2011 | 11 371 595 | 933 478 |  | 514 267 |  | 12 819 340 |
+| 04 | Gestion de l’administration centrale | Prévision LFI 2011 | 33 792 514 | 36 578 525 |  |  | 70 371 039 | 70 371 039 |
+| + |  | Consommation 2011 | 31 620 371 | 39 310 470 | 138 914 | 169 174 |  | 71 238 929 |
+| 09 | Action informatique ministérielle | Prévision LFI 2011 | 16 187 752 | 58 340 690 | 27 140 000 | 1 000 000 | 102 668 442 | 102 668 442 |
+| + |  | Consommation 2011 | 13 678 126 | 72 945 390 | 9 312 211 | 1 000 000 |  | 96 935 727 |
+| 10 | Action sociale ministérielle | Prévision LFI 2011 | 11 896 344 | 21 982 075 |  |  | 33 878 419 | 37 178 419 |
+| + |  | Consommation 2011 | 11 514 337 | 22 309 698 | 14 655 | 227 |  | 33 838 917 |
+| Total des AE prévues en LFI |  |  | 100 025 281 | 118 965 537 | 27 140 000 | 1 810 000 | 247 940 818 | 251 240 818 |
+| Total des AE consommées |  |  | 99 004 591 | 136 450 475 | 9 465 780 | 2 369 108 |  | 247 289 954 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p255-t487 pages=255 -->
+<!-- tableau id=p255-t487 pages=255 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |  |
-| 01 | État major | 7 753 945 | 1 008 637 |  | 600 000 | 9 362 582 | 9 362 582 |
-| + |  | 8 204 959 | 932 440 |  | 685 440 |  | 9 822 839 |
-| 02 | Activité normative | 20 627 432 |  |  |  | 20 627 432 | 20 627 432 |
-| + |  | 22 615 203 | -40 |  |  |  | 22 615 163 |
-| 03 | Évaluation, contrôle, études et recherche | 9 767 294 | 1 055 439 |  | 210 000 | 11 032 733 | 11 032 733 |
-| + |  | 11 371 595 | 1 085 069 |  | 514 267 |  | 12 970 931 |
-| 04 | Gestion de l’administration centrale | 33 792 514 | 56 838 903 |  |  | 90 631 417 | 90 631 417 |
-| + |  | 31 620 371 | 57 957 333 | 289 790 | 169 174 |  | 90 036 668 |
-| 09 | Action informatique ministérielle | 16 187 752 | 57 184 835 | 27 140 000 | 1 000 000 | 101 512 587 | 101 512 587 |
-| + |  | 13 678 126 | 67 963 062 | 12 710 253 | 1 000 000 |  | 95 351 441 |
-| 10 | Action sociale ministérielle | 11 896 344 | 21 980 840 |  |  | 33 877 184 | 37 177 184 |
-| + |  | 11 514 337 | 23 239 202 | 71 250 | 227 |  | 34 825 016 |
-| Total des CP prévus en LFI |  | 100 025 281 | 138 068 654 | 27 140 000 | 1 810 000 | 267 043 935 | 270 343 935 |
-| Total des CP consommés |  | 99 004 591 | 151 177 066 | 13 071 293 | 2 369 108 |  | 265 622 058 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2011 | 7 753 945 | 1 008 637 |  | 600 000 | 9 362 582 | 9 362 582 |
+| + |  | Consommation 2011 | 8 204 959 | 932 440 |  | 685 440 |  | 9 822 839 |
+| 02 | Activité normative | Prévision LFI 2011 | 20 627 432 |  |  |  | 20 627 432 | 20 627 432 |
+| + |  | Consommation 2011 | 22 615 203 | -40 |  |  |  | 22 615 163 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2011 | 9 767 294 | 1 055 439 |  | 210 000 | 11 032 733 | 11 032 733 |
+| + |  | Consommation 2011 | 11 371 595 | 1 085 069 |  | 514 267 |  | 12 970 931 |
+| 04 | Gestion de l’administration centrale | Prévision LFI 2011 | 33 792 514 | 56 838 903 |  |  | 90 631 417 | 90 631 417 |
+| + |  | Consommation 2011 | 31 620 371 | 57 957 333 | 289 790 | 169 174 |  | 90 036 668 |
+| 09 | Action informatique ministérielle | Prévision LFI 2011 | 16 187 752 | 57 184 835 | 27 140 000 | 1 000 000 | 101 512 587 | 101 512 587 |
+| + |  | Consommation 2011 | 13 678 126 | 67 963 062 | 12 710 253 | 1 000 000 |  | 95 351 441 |
+| 10 | Action sociale ministérielle | Prévision LFI 2011 | 11 896 344 | 21 980 840 |  |  | 33 877 184 | 37 177 184 |
+| + |  | Consommation 2011 | 11 514 337 | 23 239 202 | 71 250 | 227 |  | 34 825 016 |
+| Total des CP prévus en LFI |  |  | 100 025 281 | 138 068 654 | 27 140 000 | 1 810 000 | 267 043 935 | 270 343 935 |
+| Total des CP consommés |  |  | 99 004 591 | 151 177 066 | 13 071 293 | 2 369 108 |  | 265 622 058 |
 <!-- /tableau -->
 
 <!-- p. 256 -->
@@ -10100,28 +10080,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p260-t221 pages=260 -->
+<!-- tableau id=p260-t221 pages=260 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État major | 9 118 187 | 1 444 095 | 10 562 282 | 9 118 187 | 1 444 095 | 10 562 282 |
-| + |  | 7 850 790 | 1 186 114 | 9 036 904 | 7 850 790 | 1 096 015 | 8 946 805 |
-| 02 | Activité normative | 21 568 998 | 0 | 21 568 998 | 21 568 998 | 0 | 21 568 998 |
-| + |  | 22 330 135 | 0 | 22 330 135 | 22 330 135 | 0 | 22 330 135 |
-| 03 | Évaluation, contrôle, études et recherche | 10 507 064 | 1 250 000 | 11 757 064 | 10 507 064 | 1 250 000 | 11 757 064 |
-| + |  | 12 281 043 | 1 031 390 | 13 312 433 | 12 281 043 | 878 730 | 13 159 773 |
-| 04 | Gestion de l’administration centrale | 45 071 786 | 41 261 036 | 86 332 822 | 45 071 786 | 55 876 467 | 100 948 253 |
-| + |  | 39 308 942 | 274 936 500 | 314 245 442 | 39 308 942 | 56 694 501 | 96 003 443 |
-| 09 | Action informatique ministérielle | 20 563 590 | 97 140 000 | 117 703 590 | 20 563 590 | 80 010 000 | 100 573 590 |
-| + |  | 18 679 318 | 80 416 107 | 99 095 425 | 18 679 318 | 74 007 915 | 92 687 233 |
-| 10 | Action sociale ministérielle | 12 658 149 | 22 400 000 | 38 358 149 | 12 658 149 | 22 400 000 | 38 358 149 |
-| + |  | 12 403 050 | 21 230 821 | 33 633 871 | 12 403 050 | 21 502 058 | 33 905 108 |
-| Total des crédits prévus en LFI |  | 119 487 774 | 163 495 131 | 286 282 905 | 119 487 774 | 160 980 562 | 283 768 336 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -6 350 000 | \+232 627 502 | \+226 277 502 | -6 350 000 | -6 106 785 | -12 456 785 |
-| Total des crédits ouverts |  | 113 137 774 | 396 122 633 | 509 260 407 | 113 137 774 | 154 873 777 | 268 011 551 |
-| Total des crédits consommés |  | 112 853 278 | 378 800 932 | 491 654 210 | 112 853 278 | 154 179 219 | 267 032 497 |
-| Crédits ouverts - crédits consommés |  | \+284 496 | \+17 321 701 | \+17 606 197 | \+284 496 | \+694 558 | \+979 054 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI | 9 118 187 | 1 444 095 | 10 562 282 | 9 118 187 | 1 444 095 | 10 562 282 |
+| + |  | Consommation | 7 850 790 | 1 186 114 | 9 036 904 | 7 850 790 | 1 096 015 | 8 946 805 |
+| 02 | Activité normative | Prévision LFI | 21 568 998 | 0 | 21 568 998 | 21 568 998 | 0 | 21 568 998 |
+| + |  | Consommation | 22 330 135 | 0 | 22 330 135 | 22 330 135 | 0 | 22 330 135 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI | 10 507 064 | 1 250 000 | 11 757 064 | 10 507 064 | 1 250 000 | 11 757 064 |
+| + |  | Consommation | 12 281 043 | 1 031 390 | 13 312 433 | 12 281 043 | 878 730 | 13 159 773 |
+| 04 | Gestion de l’administration centrale | Prévision LFI | 45 071 786 | 41 261 036 | 86 332 822 | 45 071 786 | 55 876 467 | 100 948 253 |
+| + |  | Consommation | 39 308 942 | 274 936 500 | 314 245 442 | 39 308 942 | 56 694 501 | 96 003 443 |
+| 09 | Action informatique ministérielle | Prévision LFI | 20 563 590 | 97 140 000 | 117 703 590 | 20 563 590 | 80 010 000 | 100 573 590 |
+| + |  | Consommation | 18 679 318 | 80 416 107 | 99 095 425 | 18 679 318 | 74 007 915 | 92 687 233 |
+| 10 | Action sociale ministérielle | Prévision LFI | 12 658 149 | 22 400 000 | 38 358 149 | 12 658 149 | 22 400 000 | 38 358 149 |
+| + |  | Consommation | 12 403 050 | 21 230 821 | 33 633 871 | 12 403 050 | 21 502 058 | 33 905 108 |
+| Total des crédits prévus en LFI |  |  | 119 487 774 | 163 495 131 | 286 282 905 | 119 487 774 | 160 980 562 | 283 768 336 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -6 350 000 | \+232 627 502 | \+226 277 502 | -6 350 000 | -6 106 785 | -12 456 785 |
+| Total des crédits ouverts |  |  | 113 137 774 | 396 122 633 | 509 260 407 | 113 137 774 | 154 873 777 | 268 011 551 |
+| Total des crédits consommés |  |  | 112 853 278 | 378 800 932 | 491 654 210 | 112 853 278 | 154 179 219 | 267 032 497 |
+| Crédits ouverts - crédits consommés |  |  | \+284 496 | \+17 321 701 | \+17 606 197 | \+284 496 | \+694 558 | \+979 054 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI Les mouvements budgétaires intervenus sur le programme sont les suivants :

@@ -193,37 +193,37 @@ Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 204 Prévention, sécurité sanitaire et offre de soins | 583 621 690 | 738 272 348 | 583 578 279 | 738 272 348 |
-| + | 543 956 596 | 683 705 814 | 547 327 559 | 682 824 381 |
-| › 11 Pilotage de la politique de santé publique | 86 081 595 | 83 943 858 | 86 101 595 | 83 943 858 |
-| + | 81 354 974 | 82 464 735 | 81 462 945 | 82 684 630 |
-| › 12 Accès à la santé et éducation à la santé | 31 657 500 | 30 720 700 | 31 657 500 | 30 720 700 |
-| + | 27 809 959 | 27 626 455 | 27 711 153 | 27 715 248 |
-| › 13 Prévention des risques infectieux et des risques liés aux soins | 9 288 000 | 9 735 330 | 9 288 000 | 9 735 330 |
-| + | 7 326 142 | 8 185 695 | 8 375 119 | 8 407 392 |
-| › 14 Prévention des maladies chroniques et qualité de vie des malades | 69 523 771 | 67 278 500 | 69 560 360 | 67 278 500 |
-| + | 64 466 255 | 60 845 462 | 65 008 569 | 61 353 147 |
-| › 15 Prévention des risques liés à l’environnement, au travail et à l’alimentation | 19 590 000 | 21 640 900 | 19 390 000 | 21 640 900 |
-| + | 17 976 049 | 18 951 974 | 18 167 964 | 18 711 632 |
-| › 16 Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | 21 300 000 | 27 263 280 | 21 300 000 | 27 263 280 |
-| + | 24 882 994 | 22 121 350 | 25 772 640 | 22 218 364 |
-| › 17 Qualité, sécurité et gestion des produits de santé et du corps humain | 13 328 500 | 161 421 160 | 13 428 500 | 161 421 160 |
-| + | 12 394 066 | 154 075 775 | 12 920 867 | 154 181 556 |
-| › 18 Projets régionaux de santé | 189 359 000 | 182 465 000 | 189 359 000 | 182 465 000 |
-| + | 182 235 443 | 173 392 354 | 182 235 443 | 173 392 354 |
-| › 19 Modernisation de l’offre de soins | 143 493 324 | 153 803 620 | 143 493 324 | 153 803 620 |
-| + | 125 510 714 | 136 042 014 | 125 672 859 | 134 160 058 |
-| 183 Protection maladie | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
-| + | 677 133 761 | 634 490 435 | 678 689 138 | 634 490 507 |
-| 01 Accès à la protection maladie complémentaire | 39 | 191 | 39 | 191 |
-| 02 Aide médicale de l’Etat | 588 000 000 | 588 000 000 | 588 000 000 | 588 000 000 |
-| + | 624 625 222 | 587 487 626 | 626 180 599 | 587 487 698 |
-| 03 Fonds d’indemnisation des victimes de l’amiante | 50 009 500 | 50 003 000 | 50 009 500 | 50 003 000 |
-| + | 47 508 500 | 47 002 618 | 47 508 500 | 47 002 618 |
-| 04 Indemnisation des victimes du benfluorex (ancien) | 5 000 000 |  | 5 000 000 |  |
+<!-- tableau id=p012-t242 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 204 Prévention, sécurité sanitaire et offre de soins | Prévision LFI y.c. FDC et ADP | 583 621 690 | 738 272 348 | 583 578 279 | 738 272 348 |
+| + | Consommation | 543 956 596 | 683 705 814 | 547 327 559 | 682 824 381 |
+| › 11 Pilotage de la politique de santé publique | Prévision LFI y.c. FDC et ADP | 86 081 595 | 83 943 858 | 86 101 595 | 83 943 858 |
+| + | Consommation | 81 354 974 | 82 464 735 | 81 462 945 | 82 684 630 |
+| › 12 Accès à la santé et éducation à la santé | Prévision LFI y.c. FDC et ADP | 31 657 500 | 30 720 700 | 31 657 500 | 30 720 700 |
+| + | Consommation | 27 809 959 | 27 626 455 | 27 711 153 | 27 715 248 |
+| › 13 Prévention des risques infectieux et des risques liés aux soins | Prévision LFI y.c. FDC et ADP | 9 288 000 | 9 735 330 | 9 288 000 | 9 735 330 |
+| + | Consommation | 7 326 142 | 8 185 695 | 8 375 119 | 8 407 392 |
+| › 14 Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI y.c. FDC et ADP | 69 523 771 | 67 278 500 | 69 560 360 | 67 278 500 |
+| + | Consommation | 64 466 255 | 60 845 462 | 65 008 569 | 61 353 147 |
+| › 15 Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI y.c. FDC et ADP | 19 590 000 | 21 640 900 | 19 390 000 | 21 640 900 |
+| + | Consommation | 17 976 049 | 18 951 974 | 18 167 964 | 18 711 632 |
+| › 16 Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI y.c. FDC et ADP | 21 300 000 | 27 263 280 | 21 300 000 | 27 263 280 |
+| + | Consommation | 24 882 994 | 22 121 350 | 25 772 640 | 22 218 364 |
+| › 17 Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI y.c. FDC et ADP | 13 328 500 | 161 421 160 | 13 428 500 | 161 421 160 |
+| + | Consommation | 12 394 066 | 154 075 775 | 12 920 867 | 154 181 556 |
+| › 18 Projets régionaux de santé | Prévision LFI y.c. FDC et ADP | 189 359 000 | 182 465 000 | 189 359 000 | 182 465 000 |
+| + | Consommation | 182 235 443 | 173 392 354 | 182 235 443 | 173 392 354 |
+| › 19 Modernisation de l’offre de soins | Prévision LFI y.c. FDC et ADP | 143 493 324 | 153 803 620 | 143 493 324 | 153 803 620 |
+| + | Consommation | 125 510 714 | 136 042 014 | 125 672 859 | 134 160 058 |
+| 183 Protection maladie | Prévision LFI y.c. FDC et ADP | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
+| + | Consommation | 677 133 761 | 634 490 435 | 678 689 138 | 634 490 507 |
+| 01 Accès à la protection maladie complémentaire |  | 39 | 191 | 39 | 191 |
+| 02 Aide médicale de l’Etat | Prévision LFI y.c. FDC et ADP | 588 000 000 | 588 000 000 | 588 000 000 | 588 000 000 |
+| + | Consommation | 624 625 222 | 587 487 626 | 626 180 599 | 587 487 698 |
+| 03 Fonds d’indemnisation des victimes de l’amiante | Prévision LFI y.c. FDC et ADP | 50 009 500 | 50 003 000 | 50 009 500 | 50 003 000 |
+| + | Consommation | 47 508 500 | 47 002 618 | 47 508 500 | 47 002 618 |
+| 04 Indemnisation des victimes du benfluorex (ancien) |  | 5 000 000 |  | 5 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -231,29 +231,29 @@ Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t242 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 204 / Prévention, sécurité sanitaire et offre de soins | 583 621 690 | 738 272 348 | 583 578 279 | 738 272 348 |
-| + | 543 956 596 | 683 705 814 | 547 327 559 | 682 824 381 |
-| › Titre 3. Dépenses de fonctionnement | 425 435 819 | 549 531 548 | 425 325 819 | 549 961 548 |
-| + | 394 395 301 | 342 711 935 | 396 273 056 | 342 709 180 |
-| › Titre 5. Dépenses d’investissement |  |  | 23 575 |  |
-| › Titre 6. Dépenses d’intervention | 158 185 871 | 188 740 800 | 158 252 460 | 188 310 800 |
-| + | 149 561 295 | 340 993 879 | 151 030 928 | 340 115 201 |
-| 183 / Protection maladie | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
-| + | 677 133 761 | 634 490 435 | 678 689 138 | 634 490 507 |
-| Titre 3. Dépenses de fonctionnement | 80 295 | 530 278 | 87 939 | 530 350 |
-| Titre 6. Dépenses d’intervention | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
-| + | 677 053 466 | 633 960 157 | 678 601 199 | 633 960 157 |
-| Total des crédits prévus | 1 221 631 190 | 1 376 275 348 | 1 221 587 779 | 1 376 275 348 |
-| Total des crédits consommés | 1 221 090 357 | 1 318 196 249 | 1 226 016 697 | 1 317 314 888 |
-| Dont : |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement | 425 435 819 | 549 531 548 | 425 325 819 | 549 961 548 |
-| + | 394 475 596 | 343 242 213 | 396 360 995 | 343 239 530 |
-| Titre 5. Dépenses d’investissement |  |  | 23 575 |  |
-| Titre 6. Dépenses d’intervention | 796 195 371 | 826 743 800 | 796 261 960 | 826 313 800 |
-| + | 826 614 761 | 974 954 036 | 829 632 127 | 974 075 358 |
+<!-- tableau id=p013-t242 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 204 / Prévention, sécurité sanitaire et offre de soins | Prévision LFI y.c. FDC et ADP | 583 621 690 | 738 272 348 | 583 578 279 | 738 272 348 |
+| + | Consommation | 543 956 596 | 683 705 814 | 547 327 559 | 682 824 381 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 425 435 819 | 549 531 548 | 425 325 819 | 549 961 548 |
+| + | Consommation | 394 395 301 | 342 711 935 | 396 273 056 | 342 709 180 |
+| › Titre 5. Dépenses d’investissement |  |  |  | 23 575 |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 158 185 871 | 188 740 800 | 158 252 460 | 188 310 800 |
+| + | Consommation | 149 561 295 | 340 993 879 | 151 030 928 | 340 115 201 |
+| 183 / Protection maladie | Prévision LFI y.c. FDC et ADP | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
+| + | Consommation | 677 133 761 | 634 490 435 | 678 689 138 | 634 490 507 |
+| Titre 3. Dépenses de fonctionnement |  | 80 295 | 530 278 | 87 939 | 530 350 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
+| + | Consommation | 677 053 466 | 633 960 157 | 678 601 199 | 633 960 157 |
+| Total des crédits prévus |  | 1 221 631 190 | 1 376 275 348 | 1 221 587 779 | 1 376 275 348 |
+| Total des crédits consommés |  | 1 221 090 357 | 1 318 196 249 | 1 226 016 697 | 1 317 314 888 |
+| Dont : |  |  |  |  |  |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 425 435 819 | 549 531 548 | 425 325 819 | 549 961 548 |
+| + | Consommation | 394 475 596 | 343 242 213 | 396 360 995 | 343 239 530 |
+| Titre 5. Dépenses d’investissement |  |  |  | 23 575 |  |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 796 195 371 | 826 743 800 | 796 261 960 | 826 313 800 |
+| + | Consommation | 826 614 761 | 974 954 036 | 829 632 127 | 974 075 358 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -897,40 +897,38 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t254 pages=34 -->
+<!-- tableau id=p034-t254 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé publique | 75 591 858 | 8 352 000 | 83 943 858 | 83 943 858 |
-| + |  | 75 043 719 | 7 421 016 | 82 464 735 |  |
-| 12 | Accès à la santé et éducation à la santé | 29 090 000 | 1 630 700 | 30 720 700 | 30 720 700 |
-| + |  | 26 432 005 | 1 194 450 | 27 626 455 |  |
-| 13 | Prévention des risques infectieux et des risques liés aux soins | 1 551 330 | 8 184 000 | 9 735 330 | 9 735 330 |
-| + |  | 483 263 | 7 702 432 | 8 185 695 |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des | 58 640 000 | 8 638 500 | 67 278 500 | 67 278 500 |
-| + |  | 55 389 997 | 5 455 465 | 60 845 462 |  |
-|  | malades |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
-| + |  | 13 867 001 | 5 084 973 | 18 951 974 |  |
-|  | l’alimentation |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | 27 263 280 |  | 27 263 280 | 27 263 280 |
-| + |  | 22 061 350 | 60 000 | 22 121 350 |  |
-|  | exceptionnelles et des crises sanitaires |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | 147 684 160 | 13 737 000 | 161 421 160 | 161 421 160 |
-| + |  | 141 298 104 | 12 777 671 | 154 075 775 |  |
-|  | humain |  |  |  |  |
-| 18 | Projets régionaux de santé | 182 464 000 | 1 000 | 182 465 000 | 182 465 000 |
-| + |  |  | 173 392 354 | 173 392 354 |  |
-| 19 | Modernisation de l’offre de soins | 10 853 520 | 142 950 100 | 153 803 620 | 153 803 620 |
-| + |  | 8 136 496 | 127 905 518 | 136 042 014 |  |
-| Total des AE prévues en LFI |  | 549 531 548 | 188 740 800 | 738 272 348 | 738 272 348 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -53 476 659 |  | -53 476 659 |  |
-| Total des AE ouvertes |  | 684 795 689 |  | 684 795 689 |  |
-| Total des AE consommées |  | 342 711 935 | 340 993 879 | 683 705 814 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2012 | 75 591 858 | 8 352 000 | 83 943 858 | 83 943 858 |
+| + |  | Consommation 2012 | 75 043 719 | 7 421 016 | 82 464 735 |  |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2012 | 29 090 000 | 1 630 700 | 30 720 700 | 30 720 700 |
+| + |  | Consommation 2012 | 26 432 005 | 1 194 450 | 27 626 455 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2012 | 1 551 330 | 8 184 000 | 9 735 330 | 9 735 330 |
+| + |  | Consommation 2012 | 483 263 | 7 702 432 | 8 185 695 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2012 | 58 640 000 | 8 638 500 | 67 278 500 | 67 278 500 |
+| + |  | Consommation 2012 | 55 389 997 | 5 455 465 | 60 845 462 |  |
+| + | malades |  |  |  |  |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2012 | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
+| + |  | Consommation 2012 | 13 867 001 | 5 084 973 | 18 951 974 |  |
+| + | l’alimentation |  |  |  |  |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2012 | 27 263 280 |  | 27 263 280 | 27 263 280 |
+| + |  | Consommation 2012 | 22 061 350 | 60 000 | 22 121 350 |  |
+| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2012 | 147 684 160 | 13 737 000 | 161 421 160 | 161 421 160 |
+| + |  | Consommation 2012 | 141 298 104 | 12 777 671 | 154 075 775 |  |
+| + | humain |  |  |  |  |  |
+| 18 | Projets régionaux de santé | Prévision LFI 2012 | 182 464 000 | 1 000 | 182 465 000 | 182 465 000 |
+| + |  | Consommation 2012 |  | 173 392 354 | 173 392 354 |  |
+| 19 | Modernisation de l’offre de soins | Prévision LFI 2012 | 10 853 520 | 142 950 100 | 153 803 620 | 153 803 620 |
+| + |  | Consommation 2012 | 8 136 496 | 127 905 518 | 136 042 014 |  |
+| Total des AE prévues en LFI |  |  | 549 531 548 | 188 740 800 | 738 272 348 | 738 272 348 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -53 476 659 |  | -53 476 659 |  |
+| Total des AE ouvertes |  |  | 684 795 689 |  | 684 795 689 |  |
+| Total des AE consommées |  |  | 342 711 935 | 340 993 879 | 683 705 814 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -938,40 +936,38 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t254 pages=35 -->
+<!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé publique | 75 711 858 | 8 232 000 | 83 943 858 | 83 943 858 |
-| + |  | 75 308 614 | 7 376 016 | 82 684 630 |  |
-| 12 | Accès à la santé et éducation à la santé | 29 090 000 | 1 630 700 | 30 720 700 | 30 720 700 |
-| + |  | 26 525 798 | 1 189 450 | 27 715 248 |  |
-| 13 | Prévention des risques infectieux et des risques liés aux soins | 1 571 330 | 8 164 000 | 9 735 330 | 9 735 330 |
-| + |  | 695 418 | 7 711 974 | 8 407 392 |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des | 58 870 000 | 8 408 500 | 67 278 500 | 67 278 500 |
-| + |  | 55 587 902 | 5 765 245 | 61 353 147 |  |
-|  | malades |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
-| + |  | 13 688 659 | 5 022 973 | 18 711 632 |  |
-|  | l’alimentation |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | 27 263 280 |  | 27 263 280 | 27 263 280 |
-| + |  | 22 158 364 | 60 000 | 22 218 364 |  |
-|  | exceptionnelles et des crises sanitaires |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | 147 744 160 | 13 677 000 | 161 421 160 | 161 421 160 |
-| + |  | 141 383 885 | 12 797 671 | 154 181 556 |  |
-|  | humain |  |  |  |  |
-| 18 | Projets régionaux de santé | 182 464 000 | 1 000 | 182 465 000 | 182 465 000 |
-| + |  |  | 173 392 354 | 173 392 354 |  |
-| 19 | Modernisation de l’offre de soins | 10 853 520 | 142 950 100 | 153 803 620 | 153 803 620 |
-| + |  | 7 360 540 | 126 799 518 | 134 160 058 |  |
-| Total des CP prévus en LFI |  | 549 961 548 | 188 310 800 | 738 272 348 | 738 272 348 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -52 284 207 |  | -52 284 207 |  |
-| Total des CP ouverts |  | 685 988 141 |  | 685 988 141 |  |
-| Total des CP consommés |  | 342 709 180 | 340 115 201 | 682 824 381 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2012 | 75 711 858 | 8 232 000 | 83 943 858 | 83 943 858 |
+| + |  | Consommation 2012 | 75 308 614 | 7 376 016 | 82 684 630 |  |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2012 | 29 090 000 | 1 630 700 | 30 720 700 | 30 720 700 |
+| + |  | Consommation 2012 | 26 525 798 | 1 189 450 | 27 715 248 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2012 | 1 571 330 | 8 164 000 | 9 735 330 | 9 735 330 |
+| + |  | Consommation 2012 | 695 418 | 7 711 974 | 8 407 392 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2012 | 58 870 000 | 8 408 500 | 67 278 500 | 67 278 500 |
+| + |  | Consommation 2012 | 55 587 902 | 5 765 245 | 61 353 147 |  |
+| + | malades |  |  |  |  |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2012 | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
+| + |  | Consommation 2012 | 13 688 659 | 5 022 973 | 18 711 632 |  |
+| + | l’alimentation |  |  |  |  |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2012 | 27 263 280 |  | 27 263 280 | 27 263 280 |
+| + |  | Consommation 2012 | 22 158 364 | 60 000 | 22 218 364 |  |
+| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2012 | 147 744 160 | 13 677 000 | 161 421 160 | 161 421 160 |
+| + |  | Consommation 2012 | 141 383 885 | 12 797 671 | 154 181 556 |  |
+| + | humain |  |  |  |  |  |
+| 18 | Projets régionaux de santé | Prévision LFI 2012 | 182 464 000 | 1 000 | 182 465 000 | 182 465 000 |
+| + |  | Consommation 2012 |  | 173 392 354 | 173 392 354 |  |
+| 19 | Modernisation de l’offre de soins | Prévision LFI 2012 | 10 853 520 | 142 950 100 | 153 803 620 | 153 803 620 |
+| + |  | Consommation 2012 | 7 360 540 | 126 799 518 | 134 160 058 |  |
+| Total des CP prévus en LFI |  |  | 549 961 548 | 188 310 800 | 738 272 348 | 738 272 348 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -52 284 207 |  | -52 284 207 |  |
+| Total des CP ouverts |  |  | 685 988 141 |  | 685 988 141 |  |
+| Total des CP consommés |  |  | 342 709 180 | 340 115 201 | 682 824 381 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -981,37 +977,35 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t255 pages=36 -->
+<!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé publique | 76 964 595 |  | 9 117 000 | 86 081 595 | 86 081 595 |
-| + |  | 74 365 911 |  | 6 989 063 |  | 81 354 974 |
-| 12 | Accès à la santé et éducation à la santé | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
-| + |  | 26 408 216 |  | 1 401 743 |  | 27 809 959 |
-| 13 | Prévention des risques infectieux et des risques liés aux soins | 1 520 000 |  | 7 768 000 | 9 288 000 | 9 288 000 |
-| + |  | 429 268 |  | 6 896 874 |  | 7 326 142 |
-| 14 | Prévention des maladies chroniques et qualité de vie des | 61 720 000 |  | 7 803 771 | 69 523 771 | 69 523 771 |
-| + |  | 57 966 716 |  | 6 499 539 |  | 64 466 255 |
-|  | malades |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | 18 350 000 |  | 1 240 000 | 19 590 000 | 19 590 000 |
-| + |  | 15 314 045 |  | 2 662 004 |  | 17 976 049 |
-|  | l’alimentation |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
-| + |  | 17 701 271 |  | 7 181 723 |  | 24 882 994 |
-|  | exceptionnelles et des crises sanitaires |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | 13 170 000 |  | 158 500 | 13 328 500 | 13 328 500 |
-| + |  | 12 274 191 |  | 119 875 |  | 12 394 066 |
-|  | humain |  |  |  |  |  |
-| 18 | Projets régionaux de santé | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
-| + |  | 182 235 443 |  |  |  | 182 235 443 |
-| 19 | Modernisation de l’offre de soins | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
-| + |  | 7 700 240 |  | 117 810 474 |  | 125 510 714 |
-| Total des AE prévues en LFI |  | 425 435 819 |  | 158 185 871 | 583 621 690 | 583 621 690 |
-| Total des AE consommées |  | 394 395 301 |  | 149 561 295 |  | 543 956 596 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2011 | 76 964 595 |  | 9 117 000 | 86 081 595 | 86 081 595 |
+| + |  | Consommation 2011 | 74 365 911 |  | 6 989 063 |  | 81 354 974 |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2011 | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
+| + |  | Consommation 2011 | 26 408 216 |  | 1 401 743 |  | 27 809 959 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2011 | 1 520 000 |  | 7 768 000 | 9 288 000 | 9 288 000 |
+| + |  | Consommation 2011 | 429 268 |  | 6 896 874 |  | 7 326 142 |
+| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2011 | 61 720 000 |  | 7 803 771 | 69 523 771 | 69 523 771 |
+| + |  | Consommation 2011 | 57 966 716 |  | 6 499 539 |  | 64 466 255 |
+| + | malades |  |  |  |  |  |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2011 | 18 350 000 |  | 1 240 000 | 19 590 000 | 19 590 000 |
+| + |  | Consommation 2011 | 15 314 045 |  | 2 662 004 |  | 17 976 049 |
+| + | l’alimentation |  |  |  |  |  |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
+| + |  | Consommation 2011 | 17 701 271 |  | 7 181 723 |  | 24 882 994 |
+| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2011 | 13 170 000 |  | 158 500 | 13 328 500 | 13 328 500 |
+| + |  | Consommation 2011 | 12 274 191 |  | 119 875 |  | 12 394 066 |
+| + | humain |  |  |  |  |  |  |
+| 18 | Projets régionaux de santé | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
+| + |  | Consommation 2011 | 182 235 443 |  |  |  | 182 235 443 |
+| 19 | Modernisation de l’offre de soins | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
+| + |  | Consommation 2011 | 7 700 240 |  | 117 810 474 |  | 125 510 714 |
+| Total des AE prévues en LFI |  |  | 425 435 819 |  | 158 185 871 | 583 621 690 | 583 621 690 |
+| Total des AE consommées |  |  | 394 395 301 |  | 149 561 295 |  | 543 956 596 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1019,37 +1013,35 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t254 pages=37 -->
+<!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé publique | 77 274 595 |  | 8 827 000 | 86 101 595 | 86 101 595 |
-| + |  | 74 393 882 |  | 7 069 063 |  | 81 462 945 |
-| 12 | Accès à la santé et éducation à la santé | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
-| + |  | 26 309 410 |  | 1 401 743 |  | 27 711 153 |
-| 13 | Prévention des risques infectieux et des risques liés aux soins | 1 330 000 |  | 7 958 000 | 9 288 000 | 9 288 000 |
-| + |  | 714 372 |  | 7 660 747 |  | 8 375 119 |
-| 14 | Prévention des maladies chroniques et qualité de vie des | 61 590 000 |  | 7 970 360 | 69 560 360 | 69 560 360 |
-| + |  | 58 029 770 |  | 6 978 799 |  | 65 008 569 |
-|  | malades |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | 18 150 000 |  | 1 240 000 | 19 390 000 | 19 390 000 |
-| + |  | 15 425 885 | 23 575 | 2 718 504 |  | 18 167 964 |
-|  | l’alimentation |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
-| + |  | 18 590 917 |  | 7 181 723 |  | 25 772 640 |
-|  | exceptionnelles et des crises sanitaires |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | 13 270 000 |  | 158 500 | 13 428 500 | 13 428 500 |
-| + |  | 12 780 992 |  | 139 875 |  | 12 920 867 |
-|  | humain |  |  |  |  |  |
-| 18 | Projets régionaux de santé | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
-| + |  | 182 235 443 |  |  |  | 182 235 443 |
-| 19 | Modernisation de l’offre de soins | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
-| + |  | 7 792 385 |  | 117 880 474 |  | 125 672 859 |
-| Total des CP prévus en LFI |  | 425 325 819 |  | 158 252 460 | 583 578 279 | 583 578 279 |
-| Total des CP consommés |  | 396 273 056 | 23 575 | 151 030 928 |  | 547 327 559 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2011 | 77 274 595 |  | 8 827 000 | 86 101 595 | 86 101 595 |
+| + |  | Consommation 2011 | 74 393 882 |  | 7 069 063 |  | 81 462 945 |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2011 | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
+| + |  | Consommation 2011 | 26 309 410 |  | 1 401 743 |  | 27 711 153 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2011 | 1 330 000 |  | 7 958 000 | 9 288 000 | 9 288 000 |
+| + |  | Consommation 2011 | 714 372 |  | 7 660 747 |  | 8 375 119 |
+| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2011 | 61 590 000 |  | 7 970 360 | 69 560 360 | 69 560 360 |
+| + |  | Consommation 2011 | 58 029 770 |  | 6 978 799 |  | 65 008 569 |
+| + | malades |  |  |  |  |  |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2011 | 18 150 000 |  | 1 240 000 | 19 390 000 | 19 390 000 |
+| + |  | Consommation 2011 | 15 425 885 | 23 575 | 2 718 504 |  | 18 167 964 |
+| + | l’alimentation |  |  |  |  |  |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
+| + |  | Consommation 2011 | 18 590 917 |  | 7 181 723 |  | 25 772 640 |
+| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2011 | 13 270 000 |  | 158 500 | 13 428 500 | 13 428 500 |
+| + |  | Consommation 2011 | 12 780 992 |  | 139 875 |  | 12 920 867 |
+| + | humain |  |  |  |  |  |  |
+| 18 | Projets régionaux de santé | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
+| + |  | Consommation 2011 | 182 235 443 |  |  |  | 182 235 443 |
+| 19 | Modernisation de l’offre de soins | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
+| + |  | Consommation 2011 | 7 792 385 |  | 117 880 474 |  | 125 672 859 |
+| Total des CP prévus en LFI |  |  | 425 325 819 |  | 158 252 460 | 583 578 279 | 583 578 279 |
+| Total des CP consommés |  |  | 396 273 056 | 23 575 | 151 030 928 |  | 547 327 559 |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1249,39 +1241,39 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p044-t221 pages=44 -->
+<!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé publique |  | 83 943 858 | 83 943 858 |  | 83 943 858 | 83 943 858 |
-| + |  |  | 82 464 735 | 82 464 735 |  | 82 684 630 | 82 684 630 |
-| 12 | Accès à la santé et éducation à la santé |  | 30 720 700 | 30 720 700 |  | 30 720 700 | 30 720 700 |
-| + |  |  | 27 626 455 | 27 626 455 |  | 27 715 248 | 27 715 248 |
-| 13 | Prévention des risques infectieux et des risques liés |  | 9 735 330 | 9 735 330 |  | 9 735 330 | 9 735 330 |
-| + |  |  | 8 185 695 | 8 185 695 |  | 8 407 392 | 8 407 392 |
-|  | aux soins |  |  |  |  |  |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des |  | 67 278 500 | 67 278 500 |  | 67 278 500 | 67 278 500 |
-| + |  |  | 60 845 462 | 60 845 462 |  | 61 353 147 | 61 353 147 |
-|  | malades |  |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à |  | 21 640 900 | 21 640 900 |  | 21 640 900 | 21 640 900 |
-| + |  |  | 18 951 974 | 18 951 974 |  | 18 711 632 | 18 711 632 |
-|  | l’alimentation |  |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations |  | 27 263 280 | 27 263 280 |  | 27 263 280 | 27 263 280 |
-| + |  |  | 22 121 350 | 22 121 350 |  | 22 218 364 | 22 218 364 |
-|  | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps |  | 161 421 160 | 161 421 160 |  | 161 421 160 | 161 421 160 |
-| + |  |  | 154 075 775 | 154 075 775 |  | 154 181 556 | 154 181 556 |
-|  | humain |  |  |  |  |  |  |
-| 18 | Projets régionaux de santé |  | 182 465 000 | 182 465 000 |  | 182 465 000 | 182 465 000 |
-| + |  |  | 173 392 354 | 173 392 354 |  | 173 392 354 | 173 392 354 |
-| 19 | Modernisation de l’offre de soins |  | 153 803 620 | 153 803 620 |  | 153 803 620 | 153 803 620 |
-| + |  |  | 136 042 014 | 136 042 014 |  | 134 160 058 | 134 160 058 |
-| Total des crédits prévus en LFI |  |  | 738 272 348 | 738 272 348 |  | 738 272 348 | 738 272 348 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -53 476 659 | -53 476 659 | 0 | -52 284 207 | -52 284 207 |
-| Total des crédits ouverts |  | 0 | 684 795 689 | 684 795 689 | 0 | 685 988 141 | 685 988 141 |
-| Total des crédits consommés |  |  | 683 705 814 | 683 705 814 |  | 682 824 381 | 682 824 381 |
-| Crédits ouverts - crédits consommés |  | 0 | \+1 089 875 | \+1 089 875 | 0 | \+3 163 760 | \+3 163 760 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI |  | 83 943 858 | 83 943 858 |  | 83 943 858 | 83 943 858 |
+| + |  | Consommation |  | 82 464 735 | 82 464 735 |  | 82 684 630 | 82 684 630 |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI |  | 30 720 700 | 30 720 700 |  | 30 720 700 | 30 720 700 |
+| + |  | Consommation |  | 27 626 455 | 27 626 455 |  | 27 715 248 | 27 715 248 |
+| 13 | Prévention des risques infectieux et des risques liés | Prévision LFI |  | 9 735 330 | 9 735 330 |  | 9 735 330 | 9 735 330 |
+| + |  | Consommation |  | 8 185 695 | 8 185 695 |  | 8 407 392 | 8 407 392 |
+| + | aux soins |  |  |  |  |  |  |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI |  | 67 278 500 | 67 278 500 |  | 67 278 500 | 67 278 500 |
+| + |  | Consommation |  | 60 845 462 | 60 845 462 |  | 61 353 147 | 61 353 147 |
+| + | malades |  |  |  |  |  |  |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI |  | 21 640 900 | 21 640 900 |  | 21 640 900 | 21 640 900 |
+| + |  | Consommation |  | 18 951 974 | 18 951 974 |  | 18 711 632 | 18 711 632 |
+| + | l’alimentation |  |  |  |  |  |  |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI |  | 27 263 280 | 27 263 280 |  | 27 263 280 | 27 263 280 |
+| + |  | Consommation |  | 22 121 350 | 22 121 350 |  | 22 218 364 | 22 218 364 |
+| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI |  | 161 421 160 | 161 421 160 |  | 161 421 160 | 161 421 160 |
+| + |  | Consommation |  | 154 075 775 | 154 075 775 |  | 154 181 556 | 154 181 556 |
+| + | humain |  |  |  |  |  |  |  |
+| 18 | Projets régionaux de santé | Prévision LFI |  | 182 465 000 | 182 465 000 |  | 182 465 000 | 182 465 000 |
+| + |  | Consommation |  | 173 392 354 | 173 392 354 |  | 173 392 354 | 173 392 354 |
+| 19 | Modernisation de l’offre de soins | Prévision LFI |  | 153 803 620 | 153 803 620 |  | 153 803 620 | 153 803 620 |
+| + |  | Consommation |  | 136 042 014 | 136 042 014 |  | 134 160 058 | 134 160 058 |
+| Total des crédits prévus en LFI |  |  |  | 738 272 348 | 738 272 348 |  | 738 272 348 | 738 272 348 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -53 476 659 | -53 476 659 | 0 | -52 284 207 | -52 284 207 |
+| Total des crédits ouverts |  |  | 0 | 684 795 689 | 684 795 689 | 0 | 685 988 141 | 685 988 141 |
+| Total des crédits consommés |  |  |  | 683 705 814 | 683 705 814 |  | 682 824 381 | 682 824 381 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+1 089 875 | \+1 089 875 | 0 | \+3 163 760 | \+3 163 760 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3079,27 +3071,27 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p092-t549 pages=92 unite="(en milliers d’euros)" -->
+<!-- tableau id=p092-t549 pages=92 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Epidémiologie | 0 | 2 035 | 0 | 0 | 2 035 |
-| + | 0 | 1 201 | 0 | 0 | 1 201 |
-| Etablissement | 2 822 | 2 628 | 0 | 485 | 5 935 |
-| + | 2 724 | 1 640 | 0 | 173 | 4 537 |
-| NRBC | 0 | 8 015 | 0 | 0 | 8 015 |
-| + | 0 | 9 049 | 0 | 0 | 9 049 |
-| Pandémie grippale | 0 | 24 387 | 0 | 0 | 24 387 |
-| + | 0 | 14 574 | 0 | 0 | 14 574 |
-| Réserve sanitaire | 0 | 2 586 | 0 | 196 | 2 782 |
-| + | 250 | 3 550 |  | 129 | 3 929 |
-| Transversal produits de santé | 0 | 8 658 | 0 | 1 435 | 10 093 |
-| + | 0 | 11 145 | 0 | 1 390 | 12 535 |
-| Variole | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| Total des crédits prévus | 2 822 | 48 309 | 0 | 2 116 | 53 247 |
-| Total des crédits consommés | 2 974 | 41 159 | 0 | 1 692 | 45 825 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Epidémiologie | Prévision | 0 | 2 035 | 0 | 0 | 2 035 |
+| + | Consommation | 0 | 1 201 | 0 | 0 | 1 201 |
+| Etablissement | Prévision | 2 822 | 2 628 | 0 | 485 | 5 935 |
+| + | Consommation | 2 724 | 1 640 | 0 | 173 | 4 537 |
+| NRBC | Prévision | 0 | 8 015 | 0 | 0 | 8 015 |
+| + | Consommation | 0 | 9 049 | 0 | 0 | 9 049 |
+| Pandémie grippale | Prévision | 0 | 24 387 | 0 | 0 | 24 387 |
+| + | Consommation | 0 | 14 574 | 0 | 0 | 14 574 |
+| Réserve sanitaire | Prévision | 0 | 2 586 | 0 | 196 | 2 782 |
+| + | Consommation | 250 | 3 550 |  | 129 | 3 929 |
+| Transversal produits de santé | Prévision | 0 | 8 658 | 0 | 1 435 | 10 093 |
+| + | Consommation | 0 | 11 145 | 0 | 1 390 | 12 535 |
+| Variole | Prévision | 0 | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 | 0 |
+| Total des crédits prévus |  | 2 822 | 48 309 | 0 | 2 116 | 53 247 |
+| Total des crédits consommés |  | 2 974 | 41 159 | 0 | 1 692 | 45 825 |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -3184,23 +3176,23 @@ Par ailleurs, le montant des engagements au titre des conventions pluriannuelles
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t309 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t309 pages=95 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Information des publics | 1 104 | 5 184 | 28 | 0 | 6 316 |
-| + | 914 | 5 021 | 72 | 0 | 6 007 |
-| Pilotage et support | 4 436 | 6 414 | 40 | 217 | 11 107 |
-| + | 4 318 | 6 142 | 27 | 118 | 10 605 |
-| Recherche | 3 011 | 5 556 | 54 105 | 0 | 62 672 |
-| + | 2 791 | 3 279 | 50 063 | 0 | 56 133 |
-| Santé publique | 2 871 | 3 883 | 8 476 | 5 | 15 235 |
-| + | 2 704 | 1 841 | 7 662 | 0 | 12 207 |
-| Soins | 2 627 | 1 398 | 9 710 | 0 | 13 735 |
-| + | 2 481 | 828 | 9 226 | 0 | 12 535 |
-| Total des crédits prévus | 14 049 | 22 435 | 72 359 | 222 | 109 065 |
-| Total des crédits consommés | 13 208 | 17 111 | 67 050 | 118 | 97 487 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Information des publics | Prévision | 1 104 | 5 184 | 28 | 0 | 6 316 |
+| + | Consommation | 914 | 5 021 | 72 | 0 | 6 007 |
+| Pilotage et support | Prévision | 4 436 | 6 414 | 40 | 217 | 11 107 |
+| + | Consommation | 4 318 | 6 142 | 27 | 118 | 10 605 |
+| Recherche | Prévision | 3 011 | 5 556 | 54 105 | 0 | 62 672 |
+| + | Consommation | 2 791 | 3 279 | 50 063 | 0 | 56 133 |
+| Santé publique | Prévision | 2 871 | 3 883 | 8 476 | 5 | 15 235 |
+| + | Consommation | 2 704 | 1 841 | 7 662 | 0 | 12 207 |
+| Soins | Prévision | 2 627 | 1 398 | 9 710 | 0 | 13 735 |
+| + | Consommation | 2 481 | 828 | 9 226 | 0 | 12 535 |
+| Total des crédits prévus |  | 14 049 | 22 435 | 72 359 | 222 | 109 065 |
+| Total des crédits consommés |  | 13 208 | 17 111 | 67 050 | 118 | 97 487 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3330,25 +3322,25 @@ La progression des recettes entre le budget et l’exécution s’explique tout 
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p099-t179 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t179 pages=99 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Axe autres activités de santé publique |  |  | 10 800 |  | 10 800 |
-| + |  |  | 10 278 |  | 10 278 |
-| Axe cycle de vie et populations |  |  | 9 520 |  | 9 520 |
-| + |  |  | 7 816 |  | 7 816 |
-| Axe habitudes de vie |  |  | 29 591 |  | 29 591 |
-| + |  |  | 28 529 |  | 28 529 |
-| Axe promotion de la santé environnementale et maladies infectieuses |  |  | 9 145 |  | 9 145 |
-| + |  |  | 9 644 |  | 9 644 |
-| Axe santé sexuelle et prévention VIH IST Hépatite |  |  | 24 714 |  | 24 714 |
-| + |  |  | 24 837 |  | 24 837 |
-| Etablissement | 10 970 | 4 348 |  | 1 900 | 17 218 |
-| + | 10 563 | 4 027 |  | 821 | 15 411 |
-| Total des crédits prévus | 10 970 | 4 348 | 83 770 | 1 900 | 100 988 |
-| Total des crédits consommés | 10 563 | 4 027 | 81 104 | 821 | 96 515 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Axe autres activités de santé publique | Prévision |  |  | 10 800 |  | 10 800 |
+| + | Consommation |  |  | 10 278 |  | 10 278 |
+| Axe cycle de vie et populations | Prévision |  |  | 9 520 |  | 9 520 |
+| + | Consommation |  |  | 7 816 |  | 7 816 |
+| Axe habitudes de vie | Prévision |  |  | 29 591 |  | 29 591 |
+| + | Consommation |  |  | 28 529 |  | 28 529 |
+| Axe promotion de la santé environnementale et maladies infectieuses | Prévision |  |  | 9 145 |  | 9 145 |
+| + | Consommation |  |  | 9 644 |  | 9 644 |
+| Axe santé sexuelle et prévention VIH IST Hépatite | Prévision |  |  | 24 714 |  | 24 714 |
+| + | Consommation |  |  | 24 837 |  | 24 837 |
+| Etablissement | Prévision | 10 970 | 4 348 |  | 1 900 | 17 218 |
+| + | Consommation | 10 563 | 4 027 |  | 821 | 15 411 |
+| Total des crédits prévus |  | 10 970 | 4 348 | 83 770 | 1 900 | 100 988 |
+| Total des crédits consommés |  | 10 563 | 4 027 | 81 104 | 821 | 96 515 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3976,40 +3968,40 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p118-t254 pages=118 -->
+<!-- tableau id=p118-t254 pages=118 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire | 191 |  | 191 |  |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| + |  | 527 469 | 586 960 157 | 587 487 626 |  |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 003 000 | 50 003 000 | 50 003 000 |
-| + |  | 2 618 | 47 000 000 | 47 002 618 |  |
-| Total des AE prévues en LFI |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -3 295 131 |  | -3 295 131 |  |
-| Total des AE ouvertes |  | 634 707 869 |  | 634 707 869 |  |
-| Total des AE consommées |  | 530 278 | 633 960 157 | 634 490 435 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  | 191 |  | 191 |  |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2012 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2012 | 527 469 | 586 960 157 | 587 487 626 |  |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2012 |  | 50 003 000 | 50 003 000 | 50 003 000 |
+| + |  | Consommation 2012 | 2 618 | 47 000 000 | 47 002 618 |  |
+| Total des AE prévues en LFI |  |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -3 295 131 |  | -3 295 131 |  |
+| Total des AE ouvertes |  |  | 634 707 869 |  | 634 707 869 |  |
+| Total des AE consommées |  |  | 530 278 | 633 960 157 | 634 490 435 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p118-t479 pages=118 -->
+<!-- tableau id=p118-t479 pages=118 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire | 191 |  | 191 |  |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| + |  | 527 541 | 586 960 157 | 587 487 698 |  |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 003 000 | 50 003 000 | 50 003 000 |
-| + |  | 2 618 | 47 000 000 | 47 002 618 |  |
-| Total des CP prévus en LFI |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -3 295 131 |  | -3 295 131 |  |
-| Total des CP ouverts |  | 634 707 869 |  | 634 707 869 |  |
-| Total des CP consommés |  | 530 350 | 633 960 157 | 634 490 507 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  | 191 |  | 191 |  |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2012 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2012 | 527 541 | 586 960 157 | 587 487 698 |  |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2012 |  | 50 003 000 | 50 003 000 | 50 003 000 |
+| + |  | Consommation 2012 | 2 618 | 47 000 000 | 47 002 618 |  |
+| Total des CP prévus en LFI |  |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -3 295 131 |  | -3 295 131 |  |
+| Total des CP ouverts |  |  | 634 707 869 |  | 634 707 869 |  |
+| Total des CP consommés |  |  | 530 350 | 633 960 157 | 634 490 507 |  |
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -4185,21 +4177,21 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p124-t221 pages=124 -->
+<!-- tableau id=p124-t221 pages=124 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  | 191 | 191 |  | 191 | 191 |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
-| + |  |  | 587 487 626 | 587 487 626 |  | 587 487 698 | 587 487 698 |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 003 000 | 50 003 000 |  | 50 003 000 | 50 003 000 |
-| + |  |  | 47 002 618 | 47 002 618 |  | 47 002 618 | 47 002 618 |
-| Total des crédits prévus en LFI |  |  | 638 003 000 | 638 003 000 |  | 638 003 000 | 638 003 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -3 295 131 | -3 295 131 |  | -3 295 131 | -3 295 131 |
-| Total des crédits ouverts |  |  | 634 707 869 | 634 707 869 |  | 634 707 869 | 634 707 869 |
-| Total des crédits consommés |  |  | 634 490 435 | 634 490 435 |  | 634 490 507 | 634 490 507 |
-| Crédits ouverts - crédits consommés |  |  | \+217 434 | \+217 434 |  | \+217 362 | \+217 362 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  |  | 191 | 191 |  | 191 | 191 |
+| 02 | Aide médicale de l’Etat | Prévision LFI |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
+| + |  | Consommation |  | 587 487 626 | 587 487 626 |  | 587 487 698 | 587 487 698 |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI |  | 50 003 000 | 50 003 000 |  | 50 003 000 | 50 003 000 |
+| + |  | Consommation |  | 47 002 618 | 47 002 618 |  | 47 002 618 | 47 002 618 |
+| Total des crédits prévus en LFI |  |  |  | 638 003 000 | 638 003 000 |  | 638 003 000 | 638 003 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -3 295 131 | -3 295 131 |  | -3 295 131 | -3 295 131 |
+| Total des crédits ouverts |  |  |  | 634 707 869 | 634 707 869 |  | 634 707 869 | 634 707 869 |
+| Total des crédits consommés |  |  |  | 634 490 435 | 634 490 435 |  | 634 490 507 | 634 490 507 |
+| Crédits ouverts - crédits consommés |  |  |  | \+217 434 | \+217 434 |  | \+217 362 | \+217 362 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -118,16 +118,16 @@ b) Les frais liés à la gestion de ces aides.
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Électrification rurale |  | 369 600 000 | 369 600 000 |  |
-| + |  | 308 378 096 | 249 148 219 |  |
-| Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non |  | 7 400 000 | 7 400 000 |  |
-| + |  | 336 600 | 1 738 003 |  |
-| interconnectées, déclarations d’utilité publique et intempéries |  |  |  |  |
-| Total | 377 000 000 | 377 000 000 | 377 000 000 | 0 |
-| + | 376 435 930 | 308 714 696 | 250 886 222 | \+125 549 708 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Électrification rurale | Prévision LFI |  | 369 600 000 | 369 600 000 |  |
+| + | Exécution |  | 308 378 096 | 249 148 219 |  |
+| Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non | Prévision LFI |  | 7 400 000 | 7 400 000 |  |
+| + | Exécution |  | 336 600 | 1 738 003 |  |
+| + interconnectées, déclarations d’utilité publique et intempéries |  |  |  |  |  |
+| Total | Prévision LFI | 377 000 000 | 377 000 000 | 377 000 000 | 0 |
+| + | Exécution | 376 435 930 | 308 714 696 | 250 886 222 | \+125 549 708 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -348,30 +348,30 @@ Le regroupement est en phase de finalisation sur le département de la Manche (5
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 184 000 000 | 184 000 000 | 184 000 000 |
-| + |  | 151 417 445 | 151 417 445 |  |
-| 04 – Extension des réseaux |  | 46 700 000 | 46 700 000 | 46 700 000 |
-| + |  | 35 870 233 | 35 870 233 |  |
-| 05 – Enfouissement et pose en façade |  | 55 500 000 | 55 500 000 | 55 500 000 |
-| + |  | 49 778 455 | 49 778 455 |  |
-| 06 – Sécurisation des fils nus (hors faible section) |  | 39 000 000 | 39 000 000 | 39 000 000 |
-| + |  | 35 634 701 | 35 634 701 |  |
-| 07 – Sécurisation des fils nus de faible section |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  | 35 283 327 | 35 283 327 |  |
-| 08 – Fonctionnement | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + | 393 935 |  | 393 935 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  | 500 000 | 500 000 | 500 000 |
-| 10 – Intempéries(nouveau) |  | 500 000 | 500 000 | 500 000 |
-| Total des AE prévues en LFI | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+34 286 378 |  | \+34 286 378 |  |
-| Total des AE ouvertes | 403 886 378 |  | 403 886 378 |  |
-| Total des AE consommées | 393 935 | 307 984 161 | 308 378 096 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2014 |  | 184 000 000 | 184 000 000 | 184 000 000 |
+| + | Consommation 2014 |  | 151 417 445 | 151 417 445 |  |
+| 04 – Extension des réseaux | Prévision LFI 2014 |  | 46 700 000 | 46 700 000 | 46 700 000 |
+| + | Consommation 2014 |  | 35 870 233 | 35 870 233 |  |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2014 |  | 55 500 000 | 55 500 000 | 55 500 000 |
+| + | Consommation 2014 |  | 49 778 455 | 49 778 455 |  |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2014 |  | 39 000 000 | 39 000 000 | 39 000 000 |
+| + | Consommation 2014 |  | 35 634 701 | 35 634 701 |  |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2014 |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2014 |  | 35 283 327 | 35 283 327 |  |
+| 08 – Fonctionnement | Prévision LFI 2014 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + | Consommation 2014 | 393 935 |  | 393 935 |  |
+| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
+| 10 – Intempéries(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
+| Total des AE prévues en LFI |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+34 286 378 |  | \+34 286 378 |  |
+| Total des AE ouvertes |  | 403 886 378 |  | 403 886 378 |  |
+| Total des AE consommées |  | 393 935 | 307 984 161 | 308 378 096 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -379,30 +379,30 @@ Le regroupement est en phase de finalisation sur le département de la Manche (5
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t256 pages=20 -->
+<!-- tableau id=p020-t256 pages=20 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 184 000 000 | 184 000 000 | 184 000 000 |
-| + |  | 136 018 667 | 136 018 667 |  |
-| 04 – Extension des réseaux |  | 46 700 000 | 46 700 000 | 46 700 000 |
-| + |  | 15 739 990 | 15 739 990 |  |
-| 05 – Enfouissement et pose en façade |  | 55 500 000 | 55 500 000 | 55 500 000 |
-| + |  | 41 393 940 | 41 393 940 |  |
-| 06 – Sécurisation des fils nus (hors faible section) |  | 39 000 000 | 39 000 000 | 39 000 000 |
-| + |  | 27 202 161 | 27 202 161 |  |
-| 07 – Sécurisation des fils nus de faible section |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  | 27 194 497 | 27 194 497 |  |
-| 08 – Fonctionnement | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + | 1 598 964 |  | 1 598 964 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  | 500 000 | 500 000 | 500 000 |
-| 10 – Intempéries(nouveau) |  | 500 000 | 500 000 | 500 000 |
-| Total des CP prévus en LFI | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+146 686 766 |  | \+146 686 766 |  |
-| Total des CP ouverts | 516 286 766 |  | 516 286 766 |  |
-| Total des CP consommés | 1 598 964 | 247 549 255 | 249 148 219 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2014 |  | 184 000 000 | 184 000 000 | 184 000 000 |
+| + | Consommation 2014 |  | 136 018 667 | 136 018 667 |  |
+| 04 – Extension des réseaux | Prévision LFI 2014 |  | 46 700 000 | 46 700 000 | 46 700 000 |
+| + | Consommation 2014 |  | 15 739 990 | 15 739 990 |  |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2014 |  | 55 500 000 | 55 500 000 | 55 500 000 |
+| + | Consommation 2014 |  | 41 393 940 | 41 393 940 |  |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2014 |  | 39 000 000 | 39 000 000 | 39 000 000 |
+| + | Consommation 2014 |  | 27 202 161 | 27 202 161 |  |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2014 |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2014 |  | 27 194 497 | 27 194 497 |  |
+| 08 – Fonctionnement | Prévision LFI 2014 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + | Consommation 2014 | 1 598 964 |  | 1 598 964 |  |
+| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
+| 10 – Intempéries(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
+| Total des CP prévus en LFI |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+146 686 766 |  | \+146 686 766 |  |
+| Total des CP ouverts |  | 516 286 766 |  | 516 286 766 |  |
+| Total des CP consommés |  | 1 598 964 | 247 549 255 | 249 148 219 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -412,48 +412,48 @@ Le regroupement est en phase de finalisation sur le département de la Manche (5
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t255 pages=21 -->
+<!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 184 000 000 | 184 000 000 | 184 000 000 |
-| + |  | 203 941 592 |  | 203 941 592 |
-| 04 – Extension des réseaux |  | 46 700 000 | 46 700 000 | 46 700 000 |
-| + |  | 43 106 363 |  | 43 106 363 |
-| 05 – Enfouissement et pose en façade |  | 56 500 000 | 56 500 000 | 56 500 000 |
-| + |  | 59 341 318 |  | 59 341 318 |
-| 06 – Sécurisation des fils nus (hors faible section) |  | 39 000 000 | 39 000 000 | 39 000 000 |
-| + |  | 42 276 527 |  | 42 276 527 |
-| 07 – Sécurisation des fils nus de faible section |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  | 51 261 446 |  | 51 261 446 |
-| 08 – Fonctionnement | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + | 1 705 628 |  |  | 1 705 628 |
-| Total des AE prévues en LFI | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
-| Total des AE consommées | 1 705 628 | 400 079 446 |  | 401 785 074 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2013 |  | 184 000 000 | 184 000 000 | 184 000 000 |
+| + | Consommation 2013 |  | 203 941 592 |  | 203 941 592 |
+| 04 – Extension des réseaux | Prévision LFI 2013 |  | 46 700 000 | 46 700 000 | 46 700 000 |
+| + | Consommation 2013 |  | 43 106 363 |  | 43 106 363 |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2013 |  | 56 500 000 | 56 500 000 | 56 500 000 |
+| + | Consommation 2013 |  | 59 341 318 |  | 59 341 318 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2013 |  | 39 000 000 | 39 000 000 | 39 000 000 |
+| + | Consommation 2013 |  | 42 276 527 |  | 42 276 527 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2013 |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2013 |  | 51 261 446 |  | 51 261 446 |
+| 08 – Fonctionnement | Prévision LFI 2013 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + | Consommation 2013 | 1 705 628 |  |  | 1 705 628 |
+| Total des AE prévues en LFI |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
+| Total des AE consommées |  | 1 705 628 | 400 079 446 |  | 401 785 074 |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t513 pages=21 -->
+<!-- tableau id=p021-t513 pages=21 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 184 000 000 | 184 000 000 | 184 000 000 |
-| + |  | 213 627 242 |  | 213 627 242 |
-| 04 – Extension des réseaux |  | 46 700 000 | 46 700 000 | 46 700 000 |
-| + |  | 5 016 422 |  | 5 016 422 |
-| 05 – Enfouissement et pose en façade |  | 56 500 000 | 56 500 000 | 56 500 000 |
-| + |  | 62 143 908 |  | 62 143 908 |
-| 06 – Sécurisation des fils nus (hors faible section) |  | 39 000 000 | 39 000 000 | 39 000 000 |
-| + |  | 35 151 748 |  | 35 151 748 |
-| 07 – Sécurisation des fils nus de faible section |  | 42 000 000 | 42 000 000 | 42 000 000 |
-| + |  | 30 332 353 |  | 30 332 353 |
-| 08 – Fonctionnement | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + | 80 460 |  |  | 80 460 |
-| Total des CP prévus en LFI | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
-| Total des CP consommés | 80 460 | 346 271 673 |  | 346 352 133 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI 2013 |  | 184 000 000 | 184 000 000 | 184 000 000 |
+| + | Consommation 2013 |  | 213 627 242 |  | 213 627 242 |
+| 04 – Extension des réseaux | Prévision LFI 2013 |  | 46 700 000 | 46 700 000 | 46 700 000 |
+| + | Consommation 2013 |  | 5 016 422 |  | 5 016 422 |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2013 |  | 56 500 000 | 56 500 000 | 56 500 000 |
+| + | Consommation 2013 |  | 62 143 908 |  | 62 143 908 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2013 |  | 39 000 000 | 39 000 000 | 39 000 000 |
+| + | Consommation 2013 |  | 35 151 748 |  | 35 151 748 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2013 |  | 42 000 000 | 42 000 000 | 42 000 000 |
+| + | Consommation 2013 |  | 30 332 353 |  | 30 332 353 |
+| 08 – Fonctionnement | Prévision LFI 2013 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + | Consommation 2013 | 80 460 |  |  | 80 460 |
+| Total des CP prévus en LFI |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
+| Total des CP consommés |  | 80 460 | 346 271 673 |  | 346 352 133 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -512,30 +512,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p024-t224 pages=24 -->
+<!-- tableau id=p024-t224 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  | 184 000 000 | 184 000 000 |
-| + |  | 151 417 445 | 151 417 445 |  | 136 018 667 | 136 018 667 |
-| 04 – Extension des réseaux |  | 46 700 000 | 46 700 000 |  | 46 700 000 | 46 700 000 |
-| + |  | 35 870 233 | 35 870 233 |  | 15 739 990 | 15 739 990 |
-| 05 – Enfouissement et pose en façade |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |
-| + |  | 49 778 455 | 49 778 455 |  | 41 393 940 | 41 393 940 |
-| 06 – Sécurisation des fils nus (hors faible section) |  | 39 000 000 | 39 000 000 |  | 39 000 000 | 39 000 000 |
-| + |  | 35 634 701 | 35 634 701 |  | 27 202 161 | 27 202 161 |
-| 07 – Sécurisation des fils nus de faible section |  | 42 000 000 | 42 000 000 |  | 42 000 000 | 42 000 000 |
-| + |  | 35 283 327 | 35 283 327 |  | 27 194 497 | 27 194 497 |
-| 08 – Fonctionnement |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + |  | 393 935 | 393 935 |  | 1 598 964 | 1 598 964 |
-| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| 10 – Intempéries(nouveau) |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| Total des crédits prévus en LFI |  | 369 600 000 | 369 600 000 |  | 369 600 000 | 369 600 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+34 286 378 | \+34 286 378 | 0 | \+146 686 766 | \+146 686 766 |
-| Total des crédits ouverts | 0 | 403 886 378 | 403 886 378 | 0 | 516 286 766 | 516 286 766 |
-| Total des crédits consommés |  | 308 378 096 | 308 378 096 |  | 249 148 219 | 249 148 219 |
-| Crédits ouverts - crédits consommés | 0 | \+95 508 282 | \+95 508 282 | 0 | \+267 138 547 | \+267 138 547 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI |  | 184 000 000 | 184 000 000 |  | 184 000 000 | 184 000 000 |
+| + | Consommation |  | 151 417 445 | 151 417 445 |  | 136 018 667 | 136 018 667 |
+| 04 – Extension des réseaux | Prévision LFI |  | 46 700 000 | 46 700 000 |  | 46 700 000 | 46 700 000 |
+| + | Consommation |  | 35 870 233 | 35 870 233 |  | 15 739 990 | 15 739 990 |
+| 05 – Enfouissement et pose en façade | Prévision LFI |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |
+| + | Consommation |  | 49 778 455 | 49 778 455 |  | 41 393 940 | 41 393 940 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI |  | 39 000 000 | 39 000 000 |  | 39 000 000 | 39 000 000 |
+| + | Consommation |  | 35 634 701 | 35 634 701 |  | 27 202 161 | 27 202 161 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI |  | 42 000 000 | 42 000 000 |  | 42 000 000 | 42 000 000 |
+| + | Consommation |  | 35 283 327 | 35 283 327 |  | 27 194 497 | 27 194 497 |
+| 08 – Fonctionnement | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + | Consommation |  | 393 935 | 393 935 |  | 1 598 964 | 1 598 964 |
+| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| 10 – Intempéries(nouveau) |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| Total des crédits prévus en LFI |  |  | 369 600 000 | 369 600 000 |  | 369 600 000 | 369 600 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+34 286 378 | \+34 286 378 | 0 | \+146 686 766 | \+146 686 766 |
+| Total des crédits ouverts |  | 0 | 403 886 378 | 403 886 378 | 0 | 516 286 766 | 516 286 766 |
+| Total des crédits consommés |  |  | 308 378 096 | 308 378 096 |  | 249 148 219 | 249 148 219 |
+| Crédits ouverts - crédits consommés |  | 0 | \+95 508 282 | \+95 508 282 | 0 | \+267 138 547 | \+267 138 547 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -938,46 +938,46 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p037-t256 pages=37 -->
+<!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 02 – Sites isolés | 2 000 000 | 2 000 000 |
-| + | 258 400 |  |
-| 03 – Installations de proximité en zone non interconnectée | 4 000 000 | 4 000 000 |
-| + | 0 |  |
-| 04 – Maîtrise de la demande d'énergie | 1 400 000 | 1 400 000 |
-| + | 78 200 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | 0 |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |
-| Total des AE prévues en LFI | 7 400 000 | 7 400 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+2 603 046 |  |
-| Total des AE ouvertes | 10 003 046 |  |
-| Total des AE consommées | 336 600 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI 2014 | 2 000 000 | 2 000 000 |
+| + | Consommation 2014 | 258 400 |  |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2014 | 4 000 000 | 4 000 000 |
+| + | Consommation 2014 | 0 |  |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2014 | 1 400 000 | 1 400 000 |
+| + | Consommation 2014 | 78 200 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 0 |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
+| Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+2 603 046 |  |
+| Total des AE ouvertes |  | 10 003 046 |  |
+| Total des AE consommées |  | 336 600 |  |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t528 pages=37 -->
+<!-- tableau id=p037-t528 pages=37 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 02 – Sites isolés | 2 000 000 | 2 000 000 |
-| + | 226 688 |  |
-| 03 – Installations de proximité en zone non interconnectée | 4 000 000 | 4 000 000 |
-| + | 86 720 |  |
-| 04 – Maîtrise de la demande d'énergie | 1 400 000 | 1 400 000 |
-| + | 980 646 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | 443 949 |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |
-| Total des CP prévus en LFI | 7 400 000 | 7 400 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+5 999 596 |  |
-| Total des CP ouverts | 13 399 596 |  |
-| Total des CP consommés | 1 738 003 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI 2014 | 2 000 000 | 2 000 000 |
+| + | Consommation 2014 | 226 688 |  |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2014 | 4 000 000 | 4 000 000 |
+| + | Consommation 2014 | 86 720 |  |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2014 | 1 400 000 | 1 400 000 |
+| + | Consommation 2014 | 980 646 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 443 949 |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
+| Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+5 999 596 |  |
+| Total des CP ouverts |  | 13 399 596 |  |
+| Total des CP consommés |  | 1 738 003 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -989,42 +989,42 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p038-t255 pages=38 -->
+<!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 02 – Sites isolés | 4 920 000 | 4 920 000 |
-| + | 971 800 | 971 800 |
-| 03 – Installations de proximité en zone non interconnectée | 945 100 | 945 100 |
-| 04 – Maîtrise de la demande d'énergie | 1 480 000 | 1 480 000 |
-| + | 198 780 | 198 780 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
-| + | 0 | 0 |
-| antérieurs au 1er janvier 2013)(libellé modifié) |  |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | 800 000 | 800 000 |
-| Total des AE prévues en LFI | 7 400 000 | 7 400 000 |
-| Total des AE consommées | 2 115 680 | 2 115 680 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI 2013 | 4 920 000 | 4 920 000 |
+| + | Consommation 2013 | 971 800 | 971 800 |
+| 03 – Installations de proximité en zone non interconnectée |  | 945 100 | 945 100 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
+| + | Consommation 2013 | 198 780 | 198 780 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | Prévision LFI 2013 | 200 000 | 200 000 |
+| + | Consommation 2013 | 0 | 0 |
+| + antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 800 000 | 800 000 |
+| Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
+| Total des AE consommées |  | 2 115 680 | 2 115 680 |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p038-t510 pages=38 -->
+<!-- tableau id=p038-t510 pages=38 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 02 – Sites isolés | 4 920 000 | 4 920 000 |
-| + | 0 | 0 |
-| 03 – Installations de proximité en zone non interconnectée | 0 | 0 |
-| 04 – Maîtrise de la demande d'énergie | 1 480 000 | 1 480 000 |
-| + | 795 655 | 795 655 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
-| + | 597 141 | 597 141 |
-| antérieurs au 1er janvier 2013)(libellé modifié) |  |  |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | 800 000 | 800 000 |
-| Total des CP prévus en LFI | 7 400 000 | 7 400 000 |
-| Total des CP consommés | 1 392 796 | 1 392 796 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI 2013 | 4 920 000 | 4 920 000 |
+| + | Consommation 2013 | 0 | 0 |
+| 03 – Installations de proximité en zone non interconnectée |  | 0 | 0 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
+| + | Consommation 2013 | 795 655 | 795 655 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | Prévision LFI 2013 | 200 000 | 200 000 |
+| + | Consommation 2013 | 597 141 | 597 141 |
+| + antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 800 000 | 800 000 |
+| Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
+| Total des CP consommés |  | 1 392 796 | 1 392 796 |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1085,24 +1085,24 @@ JUSTIFICATION AU PREMIER EURO Programme n° 794
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p041-t225 pages=41 -->
+<!-- tableau id=p041-t225 pages=41 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sites isolés |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
-| + |  | 258 400 | 258 400 |  | 226 688 | 226 688 |
-| 03 – Installations de proximité en zone non interconnectée |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
-| + |  | 0 | 0 |  | 86 720 | 86 720 |
-| 04 – Maîtrise de la demande d'énergie |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| + |  | 78 200 | 78 200 |  | 980 646 | 980 646 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 0 | 0 |  | 443 949 | 443 949 |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 7 400 000 | 7 400 000 |  | 7 400 000 | 7 400 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+2 603 046 | \+2 603 046 | 0 | \+5 999 596 | \+5 999 596 |
-| Total des crédits ouverts | 0 | 10 003 046 | 10 003 046 | 0 | 13 399 596 | 13 399 596 |
-| Total des crédits consommés |  | 336 600 | 336 600 |  | 1 738 003 | 1 738 003 |
-| Crédits ouverts - crédits consommés | 0 | \+9 666 446 | \+9 666 446 | 0 | \+11 661 593 | \+11 661 593 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
+| + | Consommation |  | 258 400 | 258 400 |  | 226 688 | 226 688 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
+| + | Consommation |  | 0 | 0 |  | 86 720 | 86 720 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| + | Consommation |  | 78 200 | 78 200 |  | 980 646 | 980 646 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  | 0 | 0 |  | 443 949 | 443 949 |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 7 400 000 | 7 400 000 |  | 7 400 000 | 7 400 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 603 046 | \+2 603 046 | 0 | \+5 999 596 | \+5 999 596 |
+| Total des crédits ouverts |  | 0 | 10 003 046 | 10 003 046 | 0 | 13 399 596 | 13 399 596 |
+| Total des crédits consommés |  |  | 336 600 | 336 600 |  | 1 738 003 | 1 738 003 |
+| Crédits ouverts - crédits consommés |  | 0 | \+9 666 446 | \+9 666 446 | 0 | \+11 661 593 | \+11 661 593 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

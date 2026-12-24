@@ -182,16 +182,16 @@ Les principales réformes associées ont été engagées et mises en œuvre :
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 775 - Développement et transfert en agriculture |  | 67 930 000 | 67 930 000 |  |
-| + |  | 66 382 527 | 65 117 589 |  |
-| 776 - Recherche appliquée et innovation en agriculture |  | 78 070 000 | 78 070 000 |  |
-| + |  | 89 846 622 | 78 516 186 |  |
-| Total et solde | 141 000 000 | 146 000 000 | 146 000 000 | -5 000 000 |
-| + | 151 865 352 | 156 229 149 | 143 633 774 | \+8 231 578 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+142 506 416 |
+<!-- tableau id=p012-t239 pages=12 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 775 - Développement et transfert en agriculture | Prévision LFI |  | 67 930 000 | 67 930 000 |  |
+| + | Exécution |  | 66 382 527 | 65 117 589 |  |
+| 776 - Recherche appliquée et innovation en agriculture | Prévision LFI |  | 78 070 000 | 78 070 000 |  |
+| + | Exécution |  | 89 846 622 | 78 516 186 |  |
+| Total et solde | Prévision LFI | 141 000 000 | 146 000 000 | 146 000 000 | -5 000 000 |
+| + | Exécution | 151 865 352 | 156 229 149 | 143 633 774 | \+8 231 578 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+142 506 416 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -256,21 +256,21 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 60 480 000 | 67 930 000 | 60 480 000 | 67 930 000 |
-| + | 63 642 346 | 66 382 527 | 62 145 166 | 65 117 589 |
-| 01 – Développement et transfert | 60 405 600 | 67 855 600 | 60 405 600 | 67 855 600 |
-| + | 63 682 186 | 66 382 527 | 62 008 366 | 65 114 229 |
-| 02 – Fonction support | 74 400 | 74 400 | 74 400 | 74 400 |
-| + | -39 840 | 0 | 136 800 | 3 360 |
-| 776 – Recherche appliquée et innovation en agriculture | 65 520 000 | 78 070 000 | 65 520 000 | 78 070 000 |
-| + | 77 419 080 | 89 846 622 | 79 608 515 | 78 516 186 |
-| 01 – Recherche appliquée et innovation | 65 020 000 | 77 570 000 | 65 020 000 | 77 570 000 |
-| + | 77 186 540 | 89 746 487 | 79 468 258 | 78 443 755 |
-| 02 – Fonction support | 500 000 | 500 000 | 500 000 | 500 000 |
-| + | 232 540 | 100 135 | 140 257 | 72 430 |
+<!-- tableau id=p015-t239 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | Prévision LFI y.c. FdC et AdP | 60 480 000 | 67 930 000 | 60 480 000 | 67 930 000 |
+| + | Consommation | 63 642 346 | 66 382 527 | 62 145 166 | 65 117 589 |
+| 01 – Développement et transfert | Prévision LFI y.c. FdC et AdP | 60 405 600 | 67 855 600 | 60 405 600 | 67 855 600 |
+| + | Consommation | 63 682 186 | 66 382 527 | 62 008 366 | 65 114 229 |
+| 02 – Fonction support | Prévision LFI y.c. FdC et AdP | 74 400 | 74 400 | 74 400 | 74 400 |
+| + | Consommation | -39 840 | 0 | 136 800 | 3 360 |
+| 776 – Recherche appliquée et innovation en agriculture | Prévision LFI y.c. FdC et AdP | 65 520 000 | 78 070 000 | 65 520 000 | 78 070 000 |
+| + | Consommation | 77 419 080 | 89 846 622 | 79 608 515 | 78 516 186 |
+| 01 – Recherche appliquée et innovation | Prévision LFI y.c. FdC et AdP | 65 020 000 | 77 570 000 | 65 020 000 | 77 570 000 |
+| + | Consommation | 77 186 540 | 89 746 487 | 79 468 258 | 78 443 755 |
+| 02 – Fonction support | Prévision LFI y.c. FdC et AdP | 500 000 | 500 000 | 500 000 | 500 000 |
+| + | Consommation | 232 540 | 100 135 | 140 257 | 72 430 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -278,27 +278,27 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 60 480 000 | 67 930 000 | 60 480 000 | 67 930 000 |
-| + | 63 642 346 | 66 382 527 | 62 145 166 | 65 117 589 |
-| › Titre 3. Dépenses de fonctionnement | 74 400 | 74 400 | 74 400 | 74 400 |
-| + | -21 318 | 0 | 18 682 | 0 |
-| › Titre 6. Dépenses d’intervention | 60 405 600 | 67 855 600 | 60 405 600 | 67 855 600 |
-| + | 63 663 664 | 66 382 527 | 62 126 484 | 65 117 589 |
-| 776 – Recherche appliquée et innovation en agriculture | 65 520 000 | 78 070 000 | 65 520 000 | 78 070 000 |
-| + | 77 419 080 | 89 846 622 | 79 608 515 | 78 516 186 |
-| › Titre 3. Dépenses de fonctionnement | 500 000 | 500 000 | 500 000 | 500 000 |
-| + | 17 190 | 32 945 | 6 842 | 127 707 |
-| › Titre 6. Dépenses d’intervention | 65 020 000 | 77 570 000 | 65 020 000 | 77 570 000 |
-| + | 77 401 890 | 89 813 677 | 79 601 673 | 78 388 479 |
-| Total | 126 000 000 | 146 000 000 | 126 000 000 | 146 000 000 |
-| + | 141 061 426 | 156 229 149 | 141 753 681 | 143 633 774 |
-| Titre 3. Dépenses de fonctionnement | 574 400 | 574 400 | 574 400 | 574 400 |
-| + | -4 127 | 32 945 | 25 524 | 127 707 |
-| Titre 6. Dépenses d’intervention | 125 425 600 | 145 425 600 | 125 425 600 | 145 425 600 |
-| + | 141 065 554 | 156 196 204 | 141 728 157 | 143 506 068 |
+<!-- tableau id=p016-t239 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | Prévision LFI y.c. FdC et AdP | 60 480 000 | 67 930 000 | 60 480 000 | 67 930 000 |
+| + | Consommation | 63 642 346 | 66 382 527 | 62 145 166 | 65 117 589 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 74 400 | 74 400 | 74 400 | 74 400 |
+| + | Consommation | -21 318 | 0 | 18 682 | 0 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 60 405 600 | 67 855 600 | 60 405 600 | 67 855 600 |
+| + | Consommation | 63 663 664 | 66 382 527 | 62 126 484 | 65 117 589 |
+| 776 – Recherche appliquée et innovation en agriculture | Prévision LFI y.c. FdC et AdP | 65 520 000 | 78 070 000 | 65 520 000 | 78 070 000 |
+| + | Consommation | 77 419 080 | 89 846 622 | 79 608 515 | 78 516 186 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 500 000 | 500 000 | 500 000 | 500 000 |
+| + | Consommation | 17 190 | 32 945 | 6 842 | 127 707 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 65 020 000 | 77 570 000 | 65 020 000 | 77 570 000 |
+| + | Consommation | 77 401 890 | 89 813 677 | 79 601 673 | 78 388 479 |
+| Total | Prévision LFI y.c. FdC et AdP | 126 000 000 | 146 000 000 | 126 000 000 | 146 000 000 |
+| + | Consommation | 141 061 426 | 156 229 149 | 141 753 681 | 143 633 774 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 574 400 | 574 400 | 574 400 | 574 400 |
+| + | Consommation | -4 127 | 32 945 | 25 524 | 127 707 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 125 425 600 | 145 425 600 | 125 425 600 | 145 425 600 |
+| + | Consommation | 141 065 554 | 156 196 204 | 141 728 157 | 143 506 068 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -404,38 +404,38 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t244 pages=22 -->
+<!-- tableau id=p022-t244 pages=22 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 67 855 600 | 67 855 600 | 67 855 600 |
-| + |  | 66 382 527 | 66 382 527 |  |
-| 02 – Fonction support | 74 400 |  | 74 400 | 74 400 |
-| + |  |  | 0 |  |
-| Total des AE prévues en LFI 74 400 67 855 600 |  |  | 67 930 000 | 67 930 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+9 471 959 (hors titre 2) |  | \+9 471 959 |  |
-| Total des AE ouvertes | 77 401 959 (hors titre 2) |  | 77 401 959 |  |
-| Total des AE consommées 0 66 382 527 |  |  | 66 382 527 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2024 |  | 67 855 600 | 67 855 600 | 67 855 600 |
+| + | Consommation 2024 |  | 66 382 527 | 66 382 527 |  |
+| 02 – Fonction support | Prévision LFI 2024 | 74 400 |  | 74 400 | 74 400 |
+| + | Consommation 2024 |  |  | 0 |  |
+| Total des AE prévues en LFI 74 400 67 855 600 |  |  |  | 67 930 000 | 67 930 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+9 471 959 (hors titre 2) |  | \+9 471 959 |  |
+| Total des AE ouvertes |  | 77 401 959 (hors titre 2) |  | 77 401 959 |  |
+| Total des AE consommées 0 66 382 527 |  |  |  | 66 382 527 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p022-t451 pages=22 -->
+<!-- tableau id=p022-t451 pages=22 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 67 855 600 | 67 855 600 | 67 855 600 |
-| + |  | 65 114 229 | 65 114 229 |  |
-| 02 – Fonction support | 74 400 |  | 74 400 | 74 400 |
-| + |  | 3 360 | 3 360 |  |
-| Total des CP prévus en LFI 74 400 67 855 600 |  |  | 67 930 000 | 67 930 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+34 827 435 (hors titre 2) |  | \+34 827 435 |  |
-| Total des CP ouverts | 102 757 435 (hors titre 2) |  | 102 757 435 |  |
-| Total des CP consommés 0 65 117 589 |  |  | 65 117 589 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2024 |  | 67 855 600 | 67 855 600 | 67 855 600 |
+| + | Consommation 2024 |  | 65 114 229 | 65 114 229 |  |
+| 02 – Fonction support | Prévision LFI 2024 | 74 400 |  | 74 400 | 74 400 |
+| + | Consommation 2024 |  | 3 360 | 3 360 |  |
+| Total des CP prévus en LFI 74 400 67 855 600 |  |  |  | 67 930 000 | 67 930 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+34 827 435 (hors titre 2) |  | \+34 827 435 |  |
+| Total des CP ouverts |  | 102 757 435 (hors titre 2) |  | 102 757 435 |  |
+| Total des CP consommés 0 65 117 589 |  |  |  | 65 117 589 |  |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -445,32 +445,32 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p023-t175 pages=23 -->
+<!-- tableau id=p023-t175 pages=23 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 60 405 600 | 60 405 600 | 60 405 600 |
-| + |  | 63 682 186 |  | 63 682 186 |
-| 02 – Fonction support | 74 400 |  | 74 400 | 74 400 |
-| + | -21 318 | -18 522 |  | -39 840 |
-| Total des AE prévues en LFI 74 400 60 405 600 |  |  | 60 480 000 | 60 480 000 |
-| Total des AE consommées -21 318 63 663 664 |  |  |  | 63 642 346 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2023 |  | 60 405 600 | 60 405 600 | 60 405 600 |
+| + | Consommation 2023 |  | 63 682 186 |  | 63 682 186 |
+| 02 – Fonction support | Prévision LFI 2023 | 74 400 |  | 74 400 | 74 400 |
+| + | Consommation 2023 | -21 318 | -18 522 |  | -39 840 |
+| Total des AE prévues en LFI 74 400 60 405 600 |  |  |  | 60 480 000 | 60 480 000 |
+| Total des AE consommées -21 318 63 663 664 |  |  |  |  | 63 642 346 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p023-t340 pages=23 -->
+<!-- tableau id=p023-t340 pages=23 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 60 405 600 | 60 405 600 | 60 405 600 |
-| + |  | 62 008 366 |  | 62 008 366 |
-| 02 – Fonction support | 74 400 |  | 74 400 | 74 400 |
-| + | 18 682 | 118 118 |  | 136 800 |
-| Total des CP prévus en LFI 74 400 60 405 600 |  |  | 60 480 000 | 60 480 000 |
-| Total des CP consommés 18 682 62 126 484 |  |  |  | 62 145 166 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI 2023 |  | 60 405 600 | 60 405 600 | 60 405 600 |
+| + | Consommation 2023 |  | 62 008 366 |  | 62 008 366 |
+| 02 – Fonction support | Prévision LFI 2023 | 74 400 |  | 74 400 | 74 400 |
+| + | Consommation 2023 | 18 682 | 118 118 |  | 136 800 |
+| Total des CP prévus en LFI 74 400 60 405 600 |  |  |  | 60 480 000 | 60 480 000 |
+| Total des CP consommés 18 682 62 126 484 |  |  |  |  | 62 145 166 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -528,20 +528,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p025-t254 pages=25 -->
+<!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 67 855 600 | 67 855 600 |  | 67 855 600 | 67 855 600 |
-| + |  | 66 382 527 | 66 382 527 |  | 65 114 229 | 65 114 229 |
-| 02 – Fonction support |  | 74 400 | 74 400 |  | 74 400 | 74 400 |
-| + |  |  | 0 |  | 3 360 | 3 360 |
-| Total des crédits prévus en LFI * | 0 | 67 930 000 | 67 930 000 | 0 | 67 930 000 | 67 930 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+9 471 959 | \+9 471 959 |  | \+34 827 435 | \+34 827 435 |
-| Total des crédits ouverts | 0 | 77 401 959 | 77 401 959 | 0 | 102 757 435 | 102 757 435 |
-| Total des crédits consommés | 0 | 66 382 527 | 66 382 527 | 0 | 65 117 589 | 65 117 589 |
-| Crédits ouverts - crédits consommés |  | \+11 019 432 | \+11 019 432 |  | \+37 639 846 | \+37 639 846 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI |  | 67 855 600 | 67 855 600 |  | 67 855 600 | 67 855 600 |
+| + | Consommation |  | 66 382 527 | 66 382 527 |  | 65 114 229 | 65 114 229 |
+| 02 – Fonction support | Prévision LFI |  | 74 400 | 74 400 |  | 74 400 | 74 400 |
+| + | Consommation |  |  | 0 |  | 3 360 | 3 360 |
+| Total des crédits prévus en LFI * |  | 0 | 67 930 000 | 67 930 000 | 0 | 67 930 000 | 67 930 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+9 471 959 | \+9 471 959 |  | \+34 827 435 | \+34 827 435 |
+| Total des crédits ouverts |  | 0 | 77 401 959 | 77 401 959 | 0 | 102 757 435 | 102 757 435 |
+| Total des crédits consommés |  | 0 | 66 382 527 | 66 382 527 | 0 | 65 117 589 | 65 117 589 |
+| Crédits ouverts - crédits consommés |  |  | \+11 019 432 | \+11 019 432 |  | \+37 639 846 | \+37 639 846 |
 
 * hors FdC et AdP pour les montants de la LFI Les crédits ouverts en loi de finances initiales 2024 à hauteur de 67 930 000 € AE = CP ont été majorés par des reports de crédits 2023 sur 2024 pour 9 47 959 € en AE et 34 827 435 € en CP. Les crédits ouverts sur le programme se sont donc élevés à 77 401 959 € en AE et 102 757 435 € en CP. Par rapport aux ressources disponibles, on constate une sous-exécution de 11 019 432 € en AE et 37 639 846 € en CP. L’exécution s’établit à 66 382 527 € en AE et 65 117 589 € en CP.
 <!-- /tableau -->
@@ -886,38 +886,38 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t244 pages=39 -->
+<!-- tableau id=p039-t244 pages=39 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 77 570 000 | 77 570 000 | 77 570 000 |
-| + | -14 971 | 89 761 458 | 89 746 487 |  |
-| 02 – Fonction support | 500 000 |  | 500 000 | 500 000 |
-| + | 47 916 | 52 219 | 100 135 |  |
-| Total des AE prévues en LFI 500 000 77 570 000 |  |  | 78 070 000 | 78 070 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+20 356 702 (hors titre 2) |  | \+20 356 702 |  |
-| Total des AE ouvertes | 98 426 702 (hors titre 2) |  | 98 426 702 |  |
-| Total des AE consommées 32 945 89 813 677 |  |  | 89 846 622 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2024 |  | 77 570 000 | 77 570 000 | 77 570 000 |
+| + | Consommation 2024 | -14 971 | 89 761 458 | 89 746 487 |  |
+| 02 – Fonction support | Prévision LFI 2024 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation 2024 | 47 916 | 52 219 | 100 135 |  |
+| Total des AE prévues en LFI 500 000 77 570 000 |  |  |  | 78 070 000 | 78 070 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+20 356 702 (hors titre 2) |  | \+20 356 702 |  |
+| Total des AE ouvertes |  | 98 426 702 (hors titre 2) |  | 98 426 702 |  |
+| Total des AE consommées 32 945 89 813 677 |  |  |  | 89 846 622 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p039-t451 pages=39 -->
+<!-- tableau id=p039-t451 pages=39 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 77 570 000 | 77 570 000 | 77 570 000 |
-| + | 106 982 | 78 336 773 | 78 443 755 |  |
-| 02 – Fonction support | 500 000 |  | 500 000 | 500 000 |
-| + | 20 725 | 51 706 | 72 430 |  |
-| Total des CP prévus en LFI 500 000 77 570 000 |  |  | 78 070 000 | 78 070 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+79 015 489 (hors titre 2) |  | \+79 015 489 |  |
-| Total des CP ouverts | 157 085 489 (hors titre 2) |  | 157 085 489 |  |
-| Total des CP consommés 127 707 78 388 479 |  |  | 78 516 186 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2024 |  | 77 570 000 | 77 570 000 | 77 570 000 |
+| + | Consommation 2024 | 106 982 | 78 336 773 | 78 443 755 |  |
+| 02 – Fonction support | Prévision LFI 2024 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation 2024 | 20 725 | 51 706 | 72 430 |  |
+| Total des CP prévus en LFI 500 000 77 570 000 |  |  |  | 78 070 000 | 78 070 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+79 015 489 (hors titre 2) |  | \+79 015 489 |  |
+| Total des CP ouverts |  | 157 085 489 (hors titre 2) |  | 157 085 489 |  |
+| Total des CP consommés 127 707 78 388 479 |  |  |  | 78 516 186 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -927,32 +927,32 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p040-t175 pages=40 -->
+<!-- tableau id=p040-t175 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 65 020 000 | 65 020 000 | 65 020 000 |
-| + |  | 77 186 540 |  | 77 186 540 |
-| 02 – Fonction support | 500 000 |  | 500 000 | 500 000 |
-| + | 17 190 | 215 350 |  | 232 540 |
-| Total des AE prévues en LFI 500 000 65 020 000 |  |  | 65 520 000 | 65 520 000 |
-| Total des AE consommées 17 190 77 401 890 |  |  |  | 77 419 080 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2023 |  | 65 020 000 | 65 020 000 | 65 020 000 |
+| + | Consommation 2023 |  | 77 186 540 |  | 77 186 540 |
+| 02 – Fonction support | Prévision LFI 2023 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation 2023 | 17 190 | 215 350 |  | 232 540 |
+| Total des AE prévues en LFI 500 000 65 020 000 |  |  |  | 65 520 000 | 65 520 000 |
+| Total des AE consommées 17 190 77 401 890 |  |  |  |  | 77 419 080 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p040-t340 pages=40 -->
+<!-- tableau id=p040-t340 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 65 020 000 | 65 020 000 | 65 020 000 |
-| + |  | 79 468 258 |  | 79 468 258 |
-| 02 – Fonction support | 500 000 |  | 500 000 | 500 000 |
-| + | 6 842 | 133 415 |  | 140 257 |
-| Total des CP prévus en LFI 500 000 65 020 000 |  |  | 65 520 000 | 65 520 000 |
-| Total des CP consommés 6 842 79 601 673 |  |  |  | 79 608 515 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI 2023 |  | 65 020 000 | 65 020 000 | 65 020 000 |
+| + | Consommation 2023 |  | 79 468 258 |  | 79 468 258 |
+| 02 – Fonction support | Prévision LFI 2023 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation 2023 | 6 842 | 133 415 |  | 140 257 |
+| Total des CP prévus en LFI 500 000 65 020 000 |  |  |  | 65 520 000 | 65 520 000 |
+| Total des CP consommés 6 842 79 601 673 |  |  |  |  | 79 608 515 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1011,20 +1011,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p042-t254 pages=42 -->
+<!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 77 570 000 | 77 570 000 |  | 77 570 000 | 77 570 000 |
-| + |  | 89 746 487 | 89 746 487 |  | 78 443 755 | 78 443 755 |
-| 02 – Fonction support |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| + |  | 100 135 | 100 135 |  | 72 430 | 72 430 |
-| Total des crédits prévus en LFI * | 0 | 78 070 000 | 78 070 000 | 0 | 78 070 000 | 78 070 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+20 356 702 | \+20 356 702 |  | \+79 015 489 | \+79 015 489 |
-| Total des crédits ouverts | 0 | 98 426 702 | 98 426 702 | 0 | 157 085 489 | 157 085 489 |
-| Total des crédits consommés | 0 | 89 846 622 | 89 846 622 | 0 | 78 516 186 | 78 516 186 |
-| Crédits ouverts - crédits consommés |  | \+8 580 080 | \+8 580 080 |  | \+78 569 303 | \+78 569 303 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI |  | 77 570 000 | 77 570 000 |  | 77 570 000 | 77 570 000 |
+| + | Consommation |  | 89 746 487 | 89 746 487 |  | 78 443 755 | 78 443 755 |
+| 02 – Fonction support | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Consommation |  | 100 135 | 100 135 |  | 72 430 | 72 430 |
+| Total des crédits prévus en LFI * |  | 0 | 78 070 000 | 78 070 000 | 0 | 78 070 000 | 78 070 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+20 356 702 | \+20 356 702 |  | \+79 015 489 | \+79 015 489 |
+| Total des crédits ouverts |  | 0 | 98 426 702 | 98 426 702 | 0 | 157 085 489 | 157 085 489 |
+| Total des crédits consommés |  | 0 | 89 846 622 | 89 846 622 | 0 | 78 516 186 | 78 516 186 |
+| Crédits ouverts - crédits consommés |  |  | \+8 580 080 | \+8 580 080 |  | \+78 569 303 | \+78 569 303 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

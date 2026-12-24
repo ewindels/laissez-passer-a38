@@ -391,31 +391,31 @@ En 2023, le taux d’éloignement a continué à être impacté par les mesures 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p016-t224 pages=16 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 333 426 696 |  | 83 913 660 | 1 725 143 750 |  | 83 913 660 |
-| + | 1 360 646 008 | \+2,04 % | 83 698 038 | 1 681 331 079 | -2,54 % | 83 698 038 |
-| 01 – Circulation des étrangers et politique des visas | 520 000 |  |  | 520 000 |  |  |
-| + | 520 000 |  | 1 399 373 | 520 000 |  | 1 399 373 |
-| 02 – Garantie de l'exercice du droit d'asile | 975 655 149 |  | 35 000 000 | 1 407 226 744 |  | 35 000 000 |
-| + | 1 098 847 866 | \+12,63 % | 47 000 000 | 1 404 574 628 | -0,19 % | 47 000 000 |
-| 03 – Lutte contre l'immigration irrégulière | 299 956 841 |  | 26 246 406 | 260 699 613 |  | 26 246 406 |
-| + | 173 388 496 | -42,20 % | 33 413 564 | 199 301 960 | -23,55 % | 33 413 564 |
-| 04 – Soutien | 57 294 706 |  | 22 667 254 | 56 697 393 |  | 22 667 254 |
-| + | 87 889 646 | \+53,40 % | 1 885 101 | 76 934 491 | \+35,69 % | 1 885 101 |
-| 104 – Intégration et accès à la nationalité française | 431 411 365 |  | 10 675 893 | 431 358 922 |  | 10 675 893 |
-| + | 369 408 842 | -14,37 % | 21 152 507 | 366 422 831 | -15,05 % | 21 152 507 |
-| 11 – Accueil des étrangers primo arrivants | 245 993 580 |  |  | 245 993 580 |  |  |
-| + | 268 366 632 | \+9,09 % |  | 268 366 632 | \+9,09 % |  |
-| 12 – Intégration des étrangers primo-arrivants | 174 753 376 |  | 10 675 893 | 174 753 376 |  | 10 675 893 |
-| + | 98 333 568 | -43,73 % | 21 152 507 | 95 400 000 | -45,41 % | 21 152 507 |
-| 14 – Accès à la nationalité française | 1 364 409 |  |  | 1 311 966 |  |  |
-| + | 1 364 409 |  |  | 1 311 966 |  |  |
-| 16 – Accompagnement des résidents des foyers de travailleurs migrants | 9 300 000 |  |  | 9 300 000 |  |  |
-| + | 1 344 233 | -85,55 % |  | 1 344 233 | -85,55 % |  |
-| Totaux | 1 764 838 061 |  | 94 589 553 | 2 156 502 672 |  | 94 589 553 |
-| + | 1 730 054 850 | -1,97 % | 104 850 545 | 2 047 753 910 | -5,04 % | 104 850 545 |
+<!-- tableau id=p016-t224 pages=16 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | LFI 2024 | 1 333 426 696 |  | 83 913 660 | 1 725 143 750 |  | 83 913 660 |
+| + | PLF 2025 | 1 360 646 008 | \+2,04 % | 83 698 038 | 1 681 331 079 | -2,54 % | 83 698 038 |
+| 01 – Circulation des étrangers et politique des visas | LFI 2024 | 520 000 |  |  | 520 000 |  |  |
+| + | PLF 2025 | 520 000 |  | 1 399 373 | 520 000 |  | 1 399 373 |
+| 02 – Garantie de l'exercice du droit d'asile | LFI 2024 | 975 655 149 |  | 35 000 000 | 1 407 226 744 |  | 35 000 000 |
+| + | PLF 2025 | 1 098 847 866 | \+12,63 % | 47 000 000 | 1 404 574 628 | -0,19 % | 47 000 000 |
+| 03 – Lutte contre l'immigration irrégulière | LFI 2024 | 299 956 841 |  | 26 246 406 | 260 699 613 |  | 26 246 406 |
+| + | PLF 2025 | 173 388 496 | -42,20 % | 33 413 564 | 199 301 960 | -23,55 % | 33 413 564 |
+| 04 – Soutien | LFI 2024 | 57 294 706 |  | 22 667 254 | 56 697 393 |  | 22 667 254 |
+| + | PLF 2025 | 87 889 646 | \+53,40 % | 1 885 101 | 76 934 491 | \+35,69 % | 1 885 101 |
+| 104 – Intégration et accès à la nationalité française | LFI 2024 | 431 411 365 |  | 10 675 893 | 431 358 922 |  | 10 675 893 |
+| + | PLF 2025 | 369 408 842 | -14,37 % | 21 152 507 | 366 422 831 | -15,05 % | 21 152 507 |
+| 11 – Accueil des étrangers primo arrivants | LFI 2024 | 245 993 580 |  |  | 245 993 580 |  |  |
+| + | PLF 2025 | 268 366 632 | \+9,09 % |  | 268 366 632 | \+9,09 % |  |
+| 12 – Intégration des étrangers primo-arrivants | LFI 2024 | 174 753 376 |  | 10 675 893 | 174 753 376 |  | 10 675 893 |
+| + | PLF 2025 | 98 333 568 | -43,73 % | 21 152 507 | 95 400 000 | -45,41 % | 21 152 507 |
+| 14 – Accès à la nationalité française | LFI 2024 | 1 364 409 |  |  | 1 311 966 |  |  |
+| + | PLF 2025 | 1 364 409 |  |  | 1 311 966 |  |  |
+| 16 – Accompagnement des résidents des foyers de travailleurs migrants | LFI 2024 | 9 300 000 |  |  | 9 300 000 |  |  |
+| + | PLF 2025 | 1 344 233 | -85,55 % |  | 1 344 233 | -85,55 % |  |
+| Totaux | LFI 2024 | 1 764 838 061 |  | 94 589 553 | 2 156 502 672 |  | 94 589 553 |
+| + | PLF 2025 | 1 730 054 850 | -1,97 % | 104 850 545 | 2 047 753 910 | -5,04 % | 104 850 545 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -423,49 +423,45 @@ En 2023, le taux d’éloignement a continué à être impacté par les mesures 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p017-t169 pages=17 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |  |  |
-| PLF 2025 |  |  |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| 303 – Immigration et asile | 1 333 426 696 |  | 83 913 660 | 1 725 143 750 |  | 83 913 660 |
-| + | 1 360 646 008 | \+2,04 % | 83 698 038 | 1 681 331 079 | -2,54 % | 83 698 038 |
-| + | 2 404 777 916 | \+76,74 % | 83 698 038 | 1 631 055 245 | -2,99 % | 83 698 038 |
-| + | 1 157 615 957 | -51,86 % | 83 698 038 | 1 582 718 181 | -2,96 % | 83 698 038 |
-| › Titre 3 – Dépenses de fonctionnement | 255 273 115 |  | 48 913 660 | 262 726 460 |  | 48 913 660 |
-| + | 269 216 109 | \+5,46 % | 36 698 038 | 271 271 243 | \+3,25 % | 36 698 038 |
-| + | 475 807 043 | \+76,74 % | 36 698 038 | 263 159 582 | -2,99 % | 36 698 038 |
-| + | 229 044 779 | -51,86 % | 36 698 038 | 255 360 728 | -2,96 % | 36 698 038 |
-| › Titre 5 – Dépenses d’investissement | 187 285 666 |  |  | 139 977 780 |  |  |
-| + | 65 098 501 | -65,24 % |  | 77 990 478 | -44,28 % |  |
-| + | 115 053 759 | \+76,74 % |  | 75 658 376 | -2,99 % |  |
-| + | 55 384 768 | -51,86 % |  | 73 416 205 | -2,96 % |  |
-| › Titre 6 – Dépenses d’intervention | 890 867 915 |  | 35 000 000 | 1 322 439 510 |  | 35 000 000 |
-| + | 1 026 331 398 | \+15,21 % | 47 000 000 | 1 332 069 358 | \+0,73 % | 47 000 000 |
-| + | 1 813 917 114 | \+76,74 % | 47 000 000 | 1 292 237 287 | -2,99 % | 47 000 000 |
-| + | 873 186 410 | -51,86 % | 47 000 000 | 1 253 941 248 | -2,96 % | 47 000 000 |
-| 104 – Intégration et accès à la nationalité française | 431 411 365 |  | 10 675 893 | 431 358 922 |  | 10 675 893 |
-| + | 369 408 842 | -14,37 % | 21 152 507 | 366 422 831 | -15,05 % | 21 152 507 |
-| + | 365 426 524 | -1,08 % | 21 152 507 | 366 702 728 | \+0,08 % | 21 152 507 |
-| + | 346 904 335 | -5,07 % | 21 152 507 | 346 768 100 | -5,44 % | 21 152 507 |
-| › Titre 3 – Dépenses de fonctionnement | 321 011 177 |  |  | 320 958 734 |  |  |
-| + | 296 263 061 | -7,71 % |  | 296 710 618 | -7,55 % |  |
-| + | 293 069 272 | -1,08 % |  | 296 937 264 | \+0,08 % |  |
-| + | 278 214 619 | -5,07 % |  | 280 795 214 | -5,44 % |  |
-| › Titre 5 – Dépenses d’investissement | 10 000 000 |  |  | 10 000 000 |  |  |
-| + | 9 450 000 | -5,50 % |  | 9 450 000 | -5,50 % |  |
-| + | 9 348 127 | -1,08 % |  | 9 457 219 | \+0,08 % |  |
-| + | 8 874 303 | -5,07 % |  | 8 943 107 | -5,44 % |  |
-| › Titre 6 – Dépenses d’intervention | 100 400 188 |  | 10 675 893 | 100 400 188 |  | 10 675 893 |
-| + | 63 695 781 | -36,56 % | 21 152 507 | 60 262 213 | -39,98 % | 21 152 507 |
-| + | 63 009 125 | -1,08 % | 21 152 507 | 60 308 245 | \+0,08 % | 21 152 507 |
-| + | 59 815 413 | -5,07 % | 21 152 507 | 57 029 779 | -5,44 % | 21 152 507 |
-| Totaux | 1 764 838 061 |  | 94 589 553 | 2 156 502 672 |  | 94 589 553 |
-| + | 1 730 054 850 | -1,97 % | 104 850 545 | 2 047 753 910 | -5,04 % | 104 850 545 |
-| + | 2 770 204 440 | \+60,12 % | 104 850 545 | 1 997 757 973 | -2,44 % | 104 850 545 |
-| + | 1 504 520 292 | -45,69 % | 104 850 545 | 1 929 486 281 | -3,42 % | 104 850 545 |
+<!-- tableau id=p017-t169 pages=17 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | LFI 2024 | 1 333 426 696 |  | 83 913 660 | 1 725 143 750 |  | 83 913 660 |
+| + | PLF 2025 | 1 360 646 008 | \+2,04 % | 83 698 038 | 1 681 331 079 | -2,54 % | 83 698 038 |
+| + | Prévision indicative 2026 | 2 404 777 916 | \+76,74 % | 83 698 038 | 1 631 055 245 | -2,99 % | 83 698 038 |
+| + | Prévision indicative 2027 | 1 157 615 957 | -51,86 % | 83 698 038 | 1 582 718 181 | -2,96 % | 83 698 038 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 255 273 115 |  | 48 913 660 | 262 726 460 |  | 48 913 660 |
+| + | PLF 2025 | 269 216 109 | \+5,46 % | 36 698 038 | 271 271 243 | \+3,25 % | 36 698 038 |
+| + | Prévision indicative 2026 | 475 807 043 | \+76,74 % | 36 698 038 | 263 159 582 | -2,99 % | 36 698 038 |
+| + | Prévision indicative 2027 | 229 044 779 | -51,86 % | 36 698 038 | 255 360 728 | -2,96 % | 36 698 038 |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 187 285 666 |  |  | 139 977 780 |  |  |
+| + | PLF 2025 | 65 098 501 | -65,24 % |  | 77 990 478 | -44,28 % |  |
+| + | Prévision indicative 2026 | 115 053 759 | \+76,74 % |  | 75 658 376 | -2,99 % |  |
+| + | Prévision indicative 2027 | 55 384 768 | -51,86 % |  | 73 416 205 | -2,96 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 890 867 915 |  | 35 000 000 | 1 322 439 510 |  | 35 000 000 |
+| + | PLF 2025 | 1 026 331 398 | \+15,21 % | 47 000 000 | 1 332 069 358 | \+0,73 % | 47 000 000 |
+| + | Prévision indicative 2026 | 1 813 917 114 | \+76,74 % | 47 000 000 | 1 292 237 287 | -2,99 % | 47 000 000 |
+| + | Prévision indicative 2027 | 873 186 410 | -51,86 % | 47 000 000 | 1 253 941 248 | -2,96 % | 47 000 000 |
+| 104 – Intégration et accès à la nationalité française | LFI 2024 | 431 411 365 |  | 10 675 893 | 431 358 922 |  | 10 675 893 |
+| + | PLF 2025 | 369 408 842 | -14,37 % | 21 152 507 | 366 422 831 | -15,05 % | 21 152 507 |
+| + | Prévision indicative 2026 | 365 426 524 | -1,08 % | 21 152 507 | 366 702 728 | \+0,08 % | 21 152 507 |
+| + | Prévision indicative 2027 | 346 904 335 | -5,07 % | 21 152 507 | 346 768 100 | -5,44 % | 21 152 507 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 321 011 177 |  |  | 320 958 734 |  |  |
+| + | PLF 2025 | 296 263 061 | -7,71 % |  | 296 710 618 | -7,55 % |  |
+| + | Prévision indicative 2026 | 293 069 272 | -1,08 % |  | 296 937 264 | \+0,08 % |  |
+| + | Prévision indicative 2027 | 278 214 619 | -5,07 % |  | 280 795 214 | -5,44 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 10 000 000 |  |  | 10 000 000 |  |  |
+| + | PLF 2025 | 9 450 000 | -5,50 % |  | 9 450 000 | -5,50 % |  |
+| + | Prévision indicative 2026 | 9 348 127 | -1,08 % |  | 9 457 219 | \+0,08 % |  |
+| + | Prévision indicative 2027 | 8 874 303 | -5,07 % |  | 8 943 107 | -5,44 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 100 400 188 |  | 10 675 893 | 100 400 188 |  | 10 675 893 |
+| + | PLF 2025 | 63 695 781 | -36,56 % | 21 152 507 | 60 262 213 | -39,98 % | 21 152 507 |
+| + | Prévision indicative 2026 | 63 009 125 | -1,08 % | 21 152 507 | 60 308 245 | \+0,08 % | 21 152 507 |
+| + | Prévision indicative 2027 | 59 815 413 | -5,07 % | 21 152 507 | 57 029 779 | -5,44 % | 21 152 507 |
+| Totaux | LFI 2024 | 1 764 838 061 |  | 94 589 553 | 2 156 502 672 |  | 94 589 553 |
+| + | PLF 2025 | 1 730 054 850 | -1,97 % | 104 850 545 | 2 047 753 910 | -5,04 % | 104 850 545 |
+| + | Prévision indicative 2026 | 2 770 204 440 | \+60,12 % | 104 850 545 | 1 997 757 973 | -2,44 % | 104 850 545 |
+| + | Prévision indicative 2027 | 1 504 520 292 | -45,69 % | 104 850 545 | 1 929 486 281 | -3,42 % | 104 850 545 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -890,40 +886,40 @@ Pour 2025, la prévision est maintenue à 8 000 éloignements et départs aidés
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t252 pages=31 -->
+<!-- tableau id=p031-t252 pages=31 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 520 000 | 0 | 0 | 520 000 | 0 |
-| + | 520 000 | 0 | 0 | 520 000 | 1 399 373 |
-| 02 – Garantie de l'exercice du droit d'asile | 112 810 442 | 1 875 000 | 860 969 707 | 975 655 149 | 35 000 000 |
-| + | 102 318 985 | 842 051 | 995 686 830 | 1 098 847 866 | 47 000 000 |
-| 03 – Lutte contre l'immigration irrégulière | 133 445 633 | 136 613 000 | 29 898 208 | 299 956 841 | 26 246 406 |
-| + | 121 143 928 | 21 600 000 | 30 644 568 | 173 388 496 | 33 413 564 |
-| 04 – Soutien | 8 497 040 | 48 797 666 | 0 | 57 294 706 | 22 667 254 |
-| + | 45 233 196 | 42 656 450 | 0 | 87 889 646 | 1 885 101 |
-| Totaux | 255 273 115 | 187 285 666 | 890 867 915 | 1 333 426 696 | 83 913 660 |
-| + | 269 216 109 | 65 098 501 | 1 026 331 398 | 1 360 646 008 | 83 698 038 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | LFI 2024 | 520 000 | 0 | 0 | 520 000 | 0 |
+| + | PLF 2025 | 520 000 | 0 | 0 | 520 000 | 1 399 373 |
+| 02 – Garantie de l'exercice du droit d'asile | LFI 2024 | 112 810 442 | 1 875 000 | 860 969 707 | 975 655 149 | 35 000 000 |
+| + | PLF 2025 | 102 318 985 | 842 051 | 995 686 830 | 1 098 847 866 | 47 000 000 |
+| 03 – Lutte contre l'immigration irrégulière | LFI 2024 | 133 445 633 | 136 613 000 | 29 898 208 | 299 956 841 | 26 246 406 |
+| + | PLF 2025 | 121 143 928 | 21 600 000 | 30 644 568 | 173 388 496 | 33 413 564 |
+| 04 – Soutien | LFI 2024 | 8 497 040 | 48 797 666 | 0 | 57 294 706 | 22 667 254 |
+| + | PLF 2025 | 45 233 196 | 42 656 450 | 0 | 87 889 646 | 1 885 101 |
+| Totaux | LFI 2024 | 255 273 115 | 187 285 666 | 890 867 915 | 1 333 426 696 | 83 913 660 |
+| + | PLF 2025 | 269 216 109 | 65 098 501 | 1 026 331 398 | 1 360 646 008 | 83 698 038 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t449 pages=31 -->
+<!-- tableau id=p031-t449 pages=31 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 520 000 | 0 | 0 | 520 000 | 0 |
-| + | 520 000 | 0 | 0 | 520 000 | 1 399 373 |
-| 02 – Garantie de l'exercice du droit d'asile | 112 810 442 | 1 875 000 | 1 292 541 302 | 1 407 226 744 | 35 000 000 |
-| + | 102 318 985 | 842 051 | 1 301 413 592 | 1 404 574 628 | 47 000 000 |
-| 03 – Lutte contre l'immigration irrégulière | 140 898 978 | 89 902 427 | 29 898 208 | 260 699 613 | 26 246 406 |
-| + | 125 454 062 | 43 192 132 | 30 655 766 | 199 301 960 | 33 413 564 |
-| 04 – Soutien | 8 497 040 | 48 200 353 | 0 | 56 697 393 | 22 667 254 |
-| + | 42 978 196 | 33 956 295 | 0 | 76 934 491 | 1 885 101 |
-| Totaux | 262 726 460 | 139 977 780 | 1 322 439 510 | 1 725 143 750 | 83 913 660 |
-| + | 271 271 243 | 77 990 478 | 1 332 069 358 | 1 681 331 079 | 83 698 038 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | LFI 2024 | 520 000 | 0 | 0 | 520 000 | 0 |
+| + | PLF 2025 | 520 000 | 0 | 0 | 520 000 | 1 399 373 |
+| 02 – Garantie de l'exercice du droit d'asile | LFI 2024 | 112 810 442 | 1 875 000 | 1 292 541 302 | 1 407 226 744 | 35 000 000 |
+| + | PLF 2025 | 102 318 985 | 842 051 | 1 301 413 592 | 1 404 574 628 | 47 000 000 |
+| 03 – Lutte contre l'immigration irrégulière | LFI 2024 | 140 898 978 | 89 902 427 | 29 898 208 | 260 699 613 | 26 246 406 |
+| + | PLF 2025 | 125 454 062 | 43 192 132 | 30 655 766 | 199 301 960 | 33 413 564 |
+| 04 – Soutien | LFI 2024 | 8 497 040 | 48 200 353 | 0 | 56 697 393 | 22 667 254 |
+| + | PLF 2025 | 42 978 196 | 33 956 295 | 0 | 76 934 491 | 1 885 101 |
+| Totaux | LFI 2024 | 262 726 460 | 139 977 780 | 1 322 439 510 | 1 725 143 750 | 83 913 660 |
+| + | PLF 2025 | 271 271 243 | 77 990 478 | 1 332 069 358 | 1 681 331 079 | 83 698 038 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -931,62 +927,58 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p032-t152 pages=32 -->
+<!-- tableau id=p032-t152 pages=32 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 255 273 115 | 48 913 660 | 262 726 460 | 48 913 660 |
-| + | 269 216 109 | 36 698 038 | 271 271 243 | 36 698 038 |
-| + | 475 807 043 | 36 698 038 | 263 159 582 | 36 698 038 |
-| + | 229 044 779 | 36 698 038 | 255 360 728 | 36 698 038 |
-| 5 - Dépenses d’investissement | 187 285 666 |  | 139 977 780 |  |
-| + | 65 098 501 |  | 77 990 478 |  |
-| + | 115 053 759 |  | 75 658 376 |  |
-| + | 55 384 768 |  | 73 416 205 |  |
-| 6 - Dépenses d’intervention | 890 867 915 | 35 000 000 | 1 322 439 510 | 35 000 000 |
-| + | 1 026 331 398 | 47 000 000 | 1 332 069 358 | 47 000 000 |
-| + | 1 813 917 114 | 47 000 000 | 1 292 237 287 | 47 000 000 |
-| + | 873 186 410 | 47 000 000 | 1 253 941 248 | 47 000 000 |
-| Totaux | 1 333 426 696 | 83 913 660 | 1 725 143 750 | 83 913 660 |
-| + | 1 360 646 008 | 83 698 038 | 1 681 331 079 | 83 698 038 |
-| + | 2 404 777 916 | 83 698 038 | 1 631 055 245 | 83 698 038 |
-| + | 1 157 615 957 | 83 698 038 | 1 582 718 181 | 83 698 038 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 255 273 115 | 48 913 660 | 262 726 460 | 48 913 660 |
+| + | PLF 2025 | 269 216 109 | 36 698 038 | 271 271 243 | 36 698 038 |
+| + | Prévision indicative 2026 | 475 807 043 | 36 698 038 | 263 159 582 | 36 698 038 |
+| + | Prévision indicative 2027 | 229 044 779 | 36 698 038 | 255 360 728 | 36 698 038 |
+| 5 - Dépenses d’investissement | LFI 2024 | 187 285 666 |  | 139 977 780 |  |
+| + | PLF 2025 | 65 098 501 |  | 77 990 478 |  |
+| + | Prévision indicative 2026 | 115 053 759 |  | 75 658 376 |  |
+| + | Prévision indicative 2027 | 55 384 768 |  | 73 416 205 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 890 867 915 | 35 000 000 | 1 322 439 510 | 35 000 000 |
+| + | PLF 2025 | 1 026 331 398 | 47 000 000 | 1 332 069 358 | 47 000 000 |
+| + | Prévision indicative 2026 | 1 813 917 114 | 47 000 000 | 1 292 237 287 | 47 000 000 |
+| + | Prévision indicative 2027 | 873 186 410 | 47 000 000 | 1 253 941 248 | 47 000 000 |
+| Totaux | LFI 2024 | 1 333 426 696 | 83 913 660 | 1 725 143 750 | 83 913 660 |
+| + | PLF 2025 | 1 360 646 008 | 83 698 038 | 1 681 331 079 | 83 698 038 |
+| + | Prévision indicative 2026 | 2 404 777 916 | 83 698 038 | 1 631 055 245 | 83 698 038 |
+| + | Prévision indicative 2027 | 1 157 615 957 | 83 698 038 | 1 582 718 181 | 83 698 038 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p032-t503 pages=32 -->
+<!-- tableau id=p032-t503 pages=32 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 255 273 115 | 48 913 660 | 262 726 460 | 48 913 660 |
-| + | 269 216 109 | 36 698 038 | 271 271 243 | 36 698 038 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 142 462 673 | 48 913 660 | 149 916 018 | 48 913 660 |
-| + | 166 897 124 | 36 698 038 | 168 952 258 | 36 698 038 |
-| 32 – Subventions pour charges de service public | 112 810 442 |  | 112 810 442 |  |
-| + | 102 318 985 |  | 102 318 985 |  |
-| 5 – Dépenses d’investissement | 187 285 666 |  | 139 977 780 |  |
-| + | 65 098 501 |  | 77 990 478 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 185 410 666 |  | 138 102 780 |  |
-| + | 64 256 450 |  | 77 148 427 |  |
-| 53 – Subventions pour charges d'investissement | 1 875 000 |  | 1 875 000 |  |
-| + | 842 051 |  | 842 051 |  |
-| 6 – Dépenses d’intervention | 890 867 915 | 35 000 000 | 1 322 439 510 | 35 000 000 |
-| + | 1 026 331 398 | 47 000 000 | 1 332 069 358 | 47 000 000 |
-| 61 – Transferts aux ménages | 293 741 899 |  | 293 741 899 |  |
-| + | 353 557 785 |  | 353 557 785 |  |
-| 62 – Transferts aux entreprises | 9 762 570 |  | 9 762 570 |  |
-| + | 10 508 930 |  | 10 520 128 |  |
-| 64 – Transferts aux autres collectivités | 587 363 446 | 35 000 000 | 1 018 935 041 | 35 000 000 |
-| + | 662 264 683 | 47 000 000 | 967 991 445 | 47 000 000 |
-| Totaux | 1 333 426 696 | 83 913 660 | 1 725 143 750 | 83 913 660 |
-| + | 1 360 646 008 | 83 698 038 | 1 681 331 079 | 83 698 038 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 255 273 115 | 48 913 660 | 262 726 460 | 48 913 660 |
+| + | PLF 2025 | 269 216 109 | 36 698 038 | 271 271 243 | 36 698 038 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 142 462 673 | 48 913 660 | 149 916 018 | 48 913 660 |
+| + | PLF 2025 | 166 897 124 | 36 698 038 | 168 952 258 | 36 698 038 |
+| 32 – Subventions pour charges de service public | LFI 2024 | 112 810 442 |  | 112 810 442 |  |
+| + | PLF 2025 | 102 318 985 |  | 102 318 985 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 187 285 666 |  | 139 977 780 |  |
+| + | PLF 2025 | 65 098 501 |  | 77 990 478 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2024 | 185 410 666 |  | 138 102 780 |  |
+| + | PLF 2025 | 64 256 450 |  | 77 148 427 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 1 875 000 |  | 1 875 000 |  |
+| + | PLF 2025 | 842 051 |  | 842 051 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 890 867 915 | 35 000 000 | 1 322 439 510 | 35 000 000 |
+| + | PLF 2025 | 1 026 331 398 | 47 000 000 | 1 332 069 358 | 47 000 000 |
+| 61 – Transferts aux ménages | LFI 2024 | 293 741 899 |  | 293 741 899 |  |
+| + | PLF 2025 | 353 557 785 |  | 353 557 785 |  |
+| 62 – Transferts aux entreprises | LFI 2024 | 9 762 570 |  | 9 762 570 |  |
+| + | PLF 2025 | 10 508 930 |  | 10 520 128 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 587 363 446 | 35 000 000 | 1 018 935 041 | 35 000 000 |
+| + | PLF 2025 | 662 264 683 | 47 000 000 | 967 991 445 | 47 000 000 |
+| Totaux | LFI 2024 | 1 333 426 696 | 83 913 660 | 1 725 143 750 | 83 913 660 |
+| + | PLF 2025 | 1 360 646 008 | 83 698 038 | 1 681 331 079 | 83 698 038 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -2014,40 +2006,40 @@ Pour les décisions défavorables, l’objectif recherché est une stabilisation
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p066-t266 pages=66 -->
+<!-- tableau id=p066-t266 pages=66 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants | 217 985 136 | 10 000 000 | 18 008 444 | 245 993 580 | 0 |
-| + | 241 898 652 | 9 450 000 | 17 017 980 | 268 366 632 | 0 |
-| 12 – Intégration des étrangers primo-arrivants | 101 661 632 | 0 | 73 091 744 | 174 753 376 | 10 675 893 |
-| + | 53 000 000 | 0 | 45 333 568 | 98 333 568 | 21 152 507 |
-| 14 – Accès à la nationalité française | 1 364 409 | 0 | 0 | 1 364 409 | 0 |
-| + | 1 364 409 | 0 | 0 | 1 364 409 | 0 |
-| 16 – Accompagnement des résidents des foyers de travailleurs migrants | 0 | 0 | 9 300 000 | 9 300 000 | 0 |
-| + | 0 | 0 | 1 344 233 | 1 344 233 | 0 |
-| Totaux | 321 011 177 | 10 000 000 | 100 400 188 | 431 411 365 | 10 675 893 |
-| + | 296 263 061 | 9 450 000 | 63 695 781 | 369 408 842 | 21 152 507 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | LFI 2024 | 217 985 136 | 10 000 000 | 18 008 444 | 245 993 580 | 0 |
+| + | PLF 2025 | 241 898 652 | 9 450 000 | 17 017 980 | 268 366 632 | 0 |
+| 12 – Intégration des étrangers primo-arrivants | LFI 2024 | 101 661 632 | 0 | 73 091 744 | 174 753 376 | 10 675 893 |
+| + | PLF 2025 | 53 000 000 | 0 | 45 333 568 | 98 333 568 | 21 152 507 |
+| 14 – Accès à la nationalité française | LFI 2024 | 1 364 409 | 0 | 0 | 1 364 409 | 0 |
+| + | PLF 2025 | 1 364 409 | 0 | 0 | 1 364 409 | 0 |
+| 16 – Accompagnement des résidents des foyers de travailleurs migrants | LFI 2024 | 0 | 0 | 9 300 000 | 9 300 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 1 344 233 | 1 344 233 | 0 |
+| Totaux | LFI 2024 | 321 011 177 | 10 000 000 | 100 400 188 | 431 411 365 | 10 675 893 |
+| + | PLF 2025 | 296 263 061 | 9 450 000 | 63 695 781 | 369 408 842 | 21 152 507 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p066-t463 pages=66 -->
+<!-- tableau id=p066-t463 pages=66 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants | 217 985 136 | 10 000 000 | 18 008 444 | 245 993 580 | 0 |
-| + | 241 898 652 | 9 450 000 | 17 017 980 | 268 366 632 | 0 |
-| 12 – Intégration des étrangers primo-arrivants | 101 661 632 | 0 | 73 091 744 | 174 753 376 | 10 675 893 |
-| + | 53 500 000 | 0 | 41 900 000 | 95 400 000 | 21 152 507 |
-| 14 – Accès à la nationalité française | 1 311 966 | 0 | 0 | 1 311 966 | 0 |
-| + | 1 311 966 | 0 | 0 | 1 311 966 | 0 |
-| 16 – Accompagnement des résidents des foyers de travailleurs migrants | 0 | 0 | 9 300 000 | 9 300 000 | 0 |
-| + | 0 | 0 | 1 344 233 | 1 344 233 | 0 |
-| Totaux | 320 958 734 | 10 000 000 | 100 400 188 | 431 358 922 | 10 675 893 |
-| + | 296 710 618 | 9 450 000 | 60 262 213 | 366 422 831 | 21 152 507 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants | LFI 2024 | 217 985 136 | 10 000 000 | 18 008 444 | 245 993 580 | 0 |
+| + | PLF 2025 | 241 898 652 | 9 450 000 | 17 017 980 | 268 366 632 | 0 |
+| 12 – Intégration des étrangers primo-arrivants | LFI 2024 | 101 661 632 | 0 | 73 091 744 | 174 753 376 | 10 675 893 |
+| + | PLF 2025 | 53 500 000 | 0 | 41 900 000 | 95 400 000 | 21 152 507 |
+| 14 – Accès à la nationalité française | LFI 2024 | 1 311 966 | 0 | 0 | 1 311 966 | 0 |
+| + | PLF 2025 | 1 311 966 | 0 | 0 | 1 311 966 | 0 |
+| 16 – Accompagnement des résidents des foyers de travailleurs migrants | LFI 2024 | 0 | 0 | 9 300 000 | 9 300 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 1 344 233 | 1 344 233 | 0 |
+| Totaux | LFI 2024 | 320 958 734 | 10 000 000 | 100 400 188 | 431 358 922 | 10 675 893 |
+| + | PLF 2025 | 296 710 618 | 9 450 000 | 60 262 213 | 366 422 831 | 21 152 507 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -2055,60 +2047,56 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p067-t152 pages=67 -->
+<!-- tableau id=p067-t152 pages=67 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 321 011 177 |  | 320 958 734 |  |
-| + | 296 263 061 |  | 296 710 618 |  |
-| + | 293 069 272 |  | 296 937 264 |  |
-| + | 278 214 619 |  | 280 795 214 |  |
-| 5 - Dépenses d’investissement | 10 000 000 |  | 10 000 000 |  |
-| + | 9 450 000 |  | 9 450 000 |  |
-| + | 9 348 127 |  | 9 457 219 |  |
-| + | 8 874 303 |  | 8 943 107 |  |
-| 6 - Dépenses d’intervention | 100 400 188 | 10 675 893 | 100 400 188 | 10 675 893 |
-| + | 63 695 781 | 21 152 507 | 60 262 213 | 21 152 507 |
-| + | 63 009 125 | 21 152 507 | 60 308 245 | 21 152 507 |
-| + | 59 815 413 | 21 152 507 | 57 029 779 | 21 152 507 |
-| Totaux | 431 411 365 | 10 675 893 | 431 358 922 | 10 675 893 |
-| + | 369 408 842 | 21 152 507 | 366 422 831 | 21 152 507 |
-| + | 365 426 524 | 21 152 507 | 366 702 728 | 21 152 507 |
-| + | 346 904 335 | 21 152 507 | 346 768 100 | 21 152 507 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 321 011 177 |  | 320 958 734 |  |
+| + | PLF 2025 | 296 263 061 |  | 296 710 618 |  |
+| + | Prévision indicative 2026 | 293 069 272 |  | 296 937 264 |  |
+| + | Prévision indicative 2027 | 278 214 619 |  | 280 795 214 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 10 000 000 |  | 10 000 000 |  |
+| + | PLF 2025 | 9 450 000 |  | 9 450 000 |  |
+| + | Prévision indicative 2026 | 9 348 127 |  | 9 457 219 |  |
+| + | Prévision indicative 2027 | 8 874 303 |  | 8 943 107 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 100 400 188 | 10 675 893 | 100 400 188 | 10 675 893 |
+| + | PLF 2025 | 63 695 781 | 21 152 507 | 60 262 213 | 21 152 507 |
+| + | Prévision indicative 2026 | 63 009 125 | 21 152 507 | 60 308 245 | 21 152 507 |
+| + | Prévision indicative 2027 | 59 815 413 | 21 152 507 | 57 029 779 | 21 152 507 |
+| Totaux | LFI 2024 | 431 411 365 | 10 675 893 | 431 358 922 | 10 675 893 |
+| + | PLF 2025 | 369 408 842 | 21 152 507 | 366 422 831 | 21 152 507 |
+| + | Prévision indicative 2026 | 365 426 524 | 21 152 507 | 366 702 728 | 21 152 507 |
+| + | Prévision indicative 2027 | 346 904 335 | 21 152 507 | 346 768 100 | 21 152 507 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p067-t503 pages=67 -->
+<!-- tableau id=p067-t503 pages=67 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 321 011 177 |  | 320 958 734 |  |
-| + | 296 263 061 |  | 296 710 618 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 94 026 041 |  | 93 973 598 |  |
-| + | 46 959 409 |  | 47 406 966 |  |
-| 32 – Subventions pour charges de service public | 226 985 136 |  | 226 985 136 |  |
-| + | 249 303 652 |  | 249 303 652 |  |
-| 5 – Dépenses d’investissement | 10 000 000 |  | 10 000 000 |  |
-| + | 9 450 000 |  | 9 450 000 |  |
-| 53 – Subventions pour charges d'investissement | 10 000 000 |  | 10 000 000 |  |
-| + | 9 450 000 |  | 9 450 000 |  |
-| 6 – Dépenses d’intervention | 100 400 188 | 10 675 893 | 100 400 188 | 10 675 893 |
-| + | 63 695 781 | 21 152 507 | 60 262 213 | 21 152 507 |
-| 61 – Transferts aux ménages | 18 064 097 |  | 18 064 097 |  |
-| + | 17 072 980 |  | 17 072 980 |  |
-| 63 – Transferts aux collectivités territoriales | 15 000 000 |  | 15 000 000 |  |
-| + | 4 000 000 |  | 4 000 000 |  |
-| 64 – Transferts aux autres collectivités | 67 336 091 | 10 675 893 | 67 336 091 | 10 675 893 |
-| + | 42 622 801 | 21 152 507 | 39 189 233 | 21 152 507 |
-| Totaux | 431 411 365 | 10 675 893 | 431 358 922 | 10 675 893 |
-| + | 369 408 842 | 21 152 507 | 366 422 831 | 21 152 507 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 321 011 177 |  | 320 958 734 |  |
+| + | PLF 2025 | 296 263 061 |  | 296 710 618 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 94 026 041 |  | 93 973 598 |  |
+| + | PLF 2025 | 46 959 409 |  | 47 406 966 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 226 985 136 |  | 226 985 136 |  |
+| + | PLF 2025 | 249 303 652 |  | 249 303 652 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 10 000 000 |  | 10 000 000 |  |
+| + | PLF 2025 | 9 450 000 |  | 9 450 000 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 10 000 000 |  | 10 000 000 |  |
+| + | PLF 2025 | 9 450 000 |  | 9 450 000 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 100 400 188 | 10 675 893 | 100 400 188 | 10 675 893 |
+| + | PLF 2025 | 63 695 781 | 21 152 507 | 60 262 213 | 21 152 507 |
+| 61 – Transferts aux ménages | LFI 2024 | 18 064 097 |  | 18 064 097 |  |
+| + | PLF 2025 | 17 072 980 |  | 17 072 980 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2024 | 15 000 000 |  | 15 000 000 |  |
+| + | PLF 2025 | 4 000 000 |  | 4 000 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 67 336 091 | 10 675 893 | 67 336 091 | 10 675 893 |
+| + | PLF 2025 | 42 622 801 | 21 152 507 | 39 189 233 | 21 152 507 |
+| Totaux | LFI 2024 | 431 411 365 | 10 675 893 | 431 358 922 | 10 675 893 |
+| + | PLF 2025 | 369 408 842 | 21 152 507 | 366 422 831 | 21 152 507 |
 <!-- /tableau -->
 
 <!-- p. 68 -->

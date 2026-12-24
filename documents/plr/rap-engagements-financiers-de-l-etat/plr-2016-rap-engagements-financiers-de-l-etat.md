@@ -238,44 +238,43 @@ Indicateur P145.1.2 : Prélèvement effectué par l'Etat sur le fonds d'épargne
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t243 pages=11 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
-| + | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
-| › 01 – Dette | 43 401 000 000 | 43 532 000 000 | 43 401 000 000 | 43 532 000 000 |
-| + | 42 136 369 662 | 40 411 141 605 | 42 136 369 662 | 40 411 141 605 |
-| › 03 – Trésorerie | 936 000 000 | 920 000 000 | 936 000 000 | 920 000 000 |
-| + |  | 1 035 875 505 |  | 1 035 875 505 |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 187 966 523 | 125 000 000 | 187 966 523 | 125 000 000 |
-| + | 145 500 572 | 121 577 891 | 145 500 572 | 121 577 891 |
-| › 01 – Agriculture et environnement | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| › 02 – Soutien au domaine social, logement, santé | 10 000 000 | 16 900 000 | 10 000 000 | 16 900 000 |
-| + | 15 500 000 | 22 600 000 | 15 500 000 | 22 600 000 |
-| › 03 – Financement des entreprises et industrie | 10 000 000 | 4 000 000 | 10 000 000 | 4 000 000 |
-| + | 4 700 572 | 1 477 891 | 4 700 572 | 1 477 891 |
-| › 04 – Développement international de l'économie française | 149 300 000 | 102 600 000 | 149 300 000 | 102 600 000 |
-| + | 125 300 000 | 97 500 000 | 125 300 000 | 97 500 000 |
-| › 05 – Autres garanties | 17 666 523 | 500 000 | 17 666 523 | 500 000 |
-| 145 – Épargne | 476 700 000 | 330 990 000 | 476 700 000 | 330 990 000 |
-| + | 253 503 350 | 123 266 609 | 253 503 350 | 123 130 060 |
-| › 01 – Épargne logement | 474 342 650 | 329 193 000 | 474 342 650 | 329 193 000 |
-| + | 251 301 144 | 121 582 575 | 251 301 144 | 121 446 026 |
-| › 02 – Instruments de financement du logement | 2 357 350 | 1 797 000 | 2 357 350 | 1 797 000 |
-| + | 2 202 206 | 1 684 034 | 2 202 206 | 1 684 034 |
-| 168 – Majoration de rentes | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
-| + | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
-| › 01 – Participation de l'État aux majorations de rentes viagères | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
-| + | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
-| 336 – Dotation en capital du Mécanisme européen de stabilité | 0 | 0 | 0 | 0 |
-| › 01 – Dotation en capital du Mécanisme européen de stabilité | 0 | 0 | 0 | 0 |
-| 338 – Augmentation de capital de la Banque européenne d'investissement |  | 0 |  | 0 |
-| › 01 – Augmentation de capital de la Banque européenne d'investissement |  | 0 |  | 0 |
-| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 1 438 500 000 | 0 | 61 500 000 | 111 500 000 |
-| + | 2 999 281 360 | -43 473 480 | 29 853 000 | 197 721 906 |
-| › 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 1 438 500 000 | 0 | 61 500 000 | 111 500 000 |
-| + | 2 999 281 360 | -43 473 480 | 29 853 000 | 197 721 906 |
+<!-- tableau id=p011-t243 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
+| + | Consommation | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
+| › 01 – Dette | Prévision LFI y.c. FDC et ADP | 43 401 000 000 | 43 532 000 000 | 43 401 000 000 | 43 532 000 000 |
+| + | Consommation | 42 136 369 662 | 40 411 141 605 | 42 136 369 662 | 40 411 141 605 |
+| › 03 – Trésorerie | Prévision LFI y.c. FDC et ADP | 936 000 000 | 920 000 000 | 936 000 000 | 920 000 000 |
+| + | Consommation |  | 1 035 875 505 |  | 1 035 875 505 |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 187 966 523 | 125 000 000 | 187 966 523 | 125 000 000 |
+| + | Consommation | 145 500 572 | 121 577 891 | 145 500 572 | 121 577 891 |
+| › 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| › 02 – Soutien au domaine social, logement, santé | Prévision LFI y.c. FDC et ADP | 10 000 000 | 16 900 000 | 10 000 000 | 16 900 000 |
+| + | Consommation | 15 500 000 | 22 600 000 | 15 500 000 | 22 600 000 |
+| › 03 – Financement des entreprises et industrie | Prévision LFI y.c. FDC et ADP | 10 000 000 | 4 000 000 | 10 000 000 | 4 000 000 |
+| + | Consommation | 4 700 572 | 1 477 891 | 4 700 572 | 1 477 891 |
+| › 04 – Développement international de l'économie française | Prévision LFI y.c. FDC et ADP | 149 300 000 | 102 600 000 | 149 300 000 | 102 600 000 |
+| + | Consommation | 125 300 000 | 97 500 000 | 125 300 000 | 97 500 000 |
+| › 05 – Autres garanties |  | 17 666 523 | 500 000 | 17 666 523 | 500 000 |
+| 145 – Épargne | Prévision LFI y.c. FDC et ADP | 476 700 000 | 330 990 000 | 476 700 000 | 330 990 000 |
+| + | Consommation | 253 503 350 | 123 266 609 | 253 503 350 | 123 130 060 |
+| › 01 – Épargne logement | Prévision LFI y.c. FDC et ADP | 474 342 650 | 329 193 000 | 474 342 650 | 329 193 000 |
+| + | Consommation | 251 301 144 | 121 582 575 | 251 301 144 | 121 446 026 |
+| › 02 – Instruments de financement du logement | Prévision LFI y.c. FDC et ADP | 2 357 350 | 1 797 000 | 2 357 350 | 1 797 000 |
+| + | Consommation | 2 202 206 | 1 684 034 | 2 202 206 | 1 684 034 |
+| 168 – Majoration de rentes | Prévision LFI y.c. FDC et ADP | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
+| + | Consommation | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
+| › 01 – Participation de l'État aux majorations de rentes viagères | Prévision LFI y.c. FDC et ADP | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
+| + | Consommation | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
+| 336 – Dotation en capital du Mécanisme européen de stabilité |  | 0 | 0 | 0 | 0 |
+| › 01 – Dotation en capital du Mécanisme européen de stabilité |  | 0 | 0 | 0 | 0 |
+| 338 – Augmentation de capital de la Banque européenne d'investissement |  |  | 0 |  | 0 |
+| › 01 – Augmentation de capital de la Banque européenne d'investissement |  |  | 0 |  | 0 |
+| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | Prévision LFI y.c. FDC et ADP | 1 438 500 000 | 0 | 61 500 000 | 111 500 000 |
+| + | Consommation | 2 999 281 360 | -43 473 480 | 29 853 000 | 197 721 906 |
+| › 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | Prévision LFI y.c. FDC et ADP | 1 438 500 000 | 0 | 61 500 000 | 111 500 000 |
+| + | Consommation | 2 999 281 360 | -43 473 480 | 29 853 000 | 197 721 906 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -283,43 +282,43 @@ Indicateur P145.1.2 : Prélèvement effectué par l'Etat sur le fonds d'épargne
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| 117 / Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
-| + | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
-| › Titre 4. Charges de la dette de l’État | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
-| + | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
-| 114 / Appels en garantie de l'État (crédits évaluatifs) | 187 966 523 | 125 000 000 | 187 966 523 | 125 000 000 |
-| + | 145 500 572 | 121 577 891 | 145 500 572 | 121 577 891 |
-| › Titre 6. Dépenses d’intervention | 187 966 523 | 125 000 000 | 187 966 523 | 125 000 000 |
-| + | 145 500 572 | 121 577 891 | 145 500 572 | 121 577 891 |
-| 145 / Épargne | 476 700 000 | 330 990 000 | 476 700 000 | 330 990 000 |
-| + | 253 503 350 | 123 266 609 | 253 503 350 | 123 130 060 |
-| › Titre 3. Dépenses de fonctionnement | 2 588 800 | 2 012 000 | 2 588 800 | 2 012 000 |
-| + | 2 544 261 | 2 321 679 | 2 544 261 | 2 185 130 |
-| › Titre 6. Dépenses d’intervention | 474 111 200 | 328 978 000 | 474 111 200 | 328 978 000 |
-| + | 250 959 089 | 120 944 930 | 250 959 089 | 120 944 930 |
-| 168 / Majoration de rentes | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
-| + | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
-| › Titre 6. Dépenses d’intervention | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
-| + | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
-| 336 / Dotation en capital du Mécanisme européen de stabilité | 0 | 0 | 0 | 0 |
-| 338 / Augmentation de capital de la Banque européenne d'investissement |  | 0 |  | 0 |
-| 344 / Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 1 438 500 000 | 0 | 61 500 000 | 111 500 000 |
-| + | 2 999 281 360 | -43 473 480 | 29 853 000 | 197 721 906 |
-| › Titre 3. Dépenses de fonctionnement | 1 000 000 | 0 | 1 000 000 | 118 060 |
-| + | 285 227 | 41 520 | 0 | 163 712 |
-| › Titre 6. Dépenses d’intervention | 1 437 500 000 | 0 | 60 500 000 | 111 381 940 |
-| + | 2 998 996 133 | -43 515 000 | 29 853 000 | 197 558 194 |
-| Total des crédits prévus | 46 608 166 523 | 45 058 990 000 | 45 231 166 523 | 45 170 490 000 |
-| Total des crédits consommés dont : | 45 694 507 443 | 41 680 493 004 | 42 725 079 083 | 41 921 551 841 |
-| Titre 3. Dépenses de fonctionnement | 3 588 800 | 2 012 000 | 3 588 800 | 2 130 060 |
-| + | 2 829 488 | 2 363 199 | 2 544 261 | 2 348 842 |
-| Titre 4. Charges de la dette de l’État | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
-| + | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
-| Titre 6. Dépenses d’intervention | 2 267 577 723 | 604 978 000 | 890 577 723 | 716 359 940 |
-| + | 3 555 308 293 | 231 112 695 | 586 165 160 | 472 185 889 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 117 / Charge de la dette et trésorerie de l'État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
+| + | Consommation | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
+| › Titre 4. Charges de la dette de l’État | Prévision LFI y.c. FDC et ADP | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
+| + | Consommation | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
+| 114 / Appels en garantie de l'État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 187 966 523 | 125 000 000 | 187 966 523 | 125 000 000 |
+| + | Consommation | 145 500 572 | 121 577 891 | 145 500 572 | 121 577 891 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 187 966 523 | 125 000 000 | 187 966 523 | 125 000 000 |
+| + | Consommation | 145 500 572 | 121 577 891 | 145 500 572 | 121 577 891 |
+| 145 / Épargne | Prévision LFI y.c. FDC et ADP | 476 700 000 | 330 990 000 | 476 700 000 | 330 990 000 |
+| + | Consommation | 253 503 350 | 123 266 609 | 253 503 350 | 123 130 060 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 2 588 800 | 2 012 000 | 2 588 800 | 2 012 000 |
+| + | Consommation | 2 544 261 | 2 321 679 | 2 544 261 | 2 185 130 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 474 111 200 | 328 978 000 | 474 111 200 | 328 978 000 |
+| + | Consommation | 250 959 089 | 120 944 930 | 250 959 089 | 120 944 930 |
+| 168 / Majoration de rentes | Prévision LFI y.c. FDC et ADP | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
+| + | Consommation | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 168 000 000 | 151 000 000 | 168 000 000 | 151 000 000 |
+| + | Consommation | 159 852 499 | 32 104 874 | 159 852 499 | 32 104 874 |
+| 336 / Dotation en capital du Mécanisme européen de stabilité |  | 0 | 0 | 0 | 0 |
+| 338 / Augmentation de capital de la Banque européenne d'investissement |  |  | 0 |  | 0 |
+| 344 / Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | Prévision LFI y.c. FDC et ADP | 1 438 500 000 | 0 | 61 500 000 | 111 500 000 |
+| + | Consommation | 2 999 281 360 | -43 473 480 | 29 853 000 | 197 721 906 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 000 000 | 0 | 1 000 000 | 118 060 |
+| + | Consommation | 285 227 | 41 520 | 0 | 163 712 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 437 500 000 | 0 | 60 500 000 | 111 381 940 |
+| + | Consommation | 2 998 996 133 | -43 515 000 | 29 853 000 | 197 558 194 |
+| Total des crédits prévus |  | 46 608 166 523 | 45 058 990 000 | 45 231 166 523 | 45 170 490 000 |
+| Total des crédits consommés dont : |  | 45 694 507 443 | 41 680 493 004 | 42 725 079 083 | 41 921 551 841 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 3 588 800 | 2 012 000 | 3 588 800 | 2 130 060 |
+| + | Consommation | 2 829 488 | 2 363 199 | 2 544 261 | 2 348 842 |
+| Titre 4. Charges de la dette de l’État | Prévision LFI y.c. FDC et ADP | 44 337 000 000 | 44 452 000 000 | 44 337 000 000 | 44 452 000 000 |
+| + | Consommation | 42 136 369 662 | 41 447 017 110 | 42 136 369 662 | 41 447 017 110 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 267 577 723 | 604 978 000 | 890 577 723 | 716 359 940 |
+| + | Consommation | 3 555 308 293 | 231 112 695 | 586 165 160 | 472 185 889 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -784,38 +783,38 @@ On peut noter l’étiage qui semble avoir été atteint dans la rubrique « aut
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p027-t255 pages=27 -->
+<!-- tableau id=p027-t255 pages=27 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Dette | 43 532 000 000 | 43 532 000 000 |
-| + | 40 411 141 605 |  |
-| 03 – Trésorerie | 920 000 000 | 920 000 000 |
-| + | 1 035 875 505 |  |
-| Total des AE prévues en LFI | 44 452 000 000 | 44 452 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -3 005 000 000 |  |
-| Total des AE ouvertes | 41 447 000 000 |  |
-| Total des AE consommées | 41 447 017 110 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI 2016 | 43 532 000 000 | 43 532 000 000 |
+| + | Consommation 2016 | 40 411 141 605 |  |
+| 03 – Trésorerie | Prévision LFI 2016 | 920 000 000 | 920 000 000 |
+| + | Consommation 2016 | 1 035 875 505 |  |
+| Total des AE prévues en LFI |  | 44 452 000 000 | 44 452 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -3 005 000 000 |  |
+| Total des AE ouvertes |  | 41 447 000 000 |  |
+| Total des AE consommées |  | 41 447 017 110 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t466 pages=27 -->
+<!-- tableau id=p027-t466 pages=27 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Dette | 43 532 000 000 | 43 532 000 000 |
-| + | 40 411 141 605 |  |
-| 03 – Trésorerie | 920 000 000 | 920 000 000 |
-| + | 1 035 875 505 |  |
-| Total des CP prévus en LFI | 44 452 000 000 | 44 452 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -3 005 000 000 |  |
-| Total des CP ouverts | 41 447 000 000 |  |
-| Total des CP consommés | 41 447 017 110 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI 2016 | 43 532 000 000 | 43 532 000 000 |
+| + | Consommation 2016 | 40 411 141 605 |  |
+| 03 – Trésorerie | Prévision LFI 2016 | 920 000 000 | 920 000 000 |
+| + | Consommation 2016 | 1 035 875 505 |  |
+| Total des CP prévus en LFI |  | 44 452 000 000 | 44 452 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -3 005 000 000 |  |
+| Total des CP ouverts |  | 41 447 000 000 |  |
+| Total des CP consommés |  | 41 447 017 110 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -904,20 +903,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p031-t224 pages=31 -->
+<!-- tableau id=p031-t224 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dette |  | 43 532 000 000 | 43 532 000 000 |  | 43 532 000 000 | 43 532 000 000 |
-| + |  | 40 411 141 605 | 40 411 141 605 |  | 40 411 141 605 | 40 411 141 605 |
-| 03 – Trésorerie |  | 920 000 000 | 920 000 000 |  | 920 000 000 | 920 000 000 |
-| + |  | 1 035 875 505 | 1 035 875 505 |  | 1 035 875 505 | 1 035 875 505 |
-| Total des crédits prévus en LFI |  | 44 452 000 000 | 44 452 000 000 |  | 44 452 000 000 | 44 452 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -3 005 000 000 | -3 005 000 000 |  | -3 005 000 000 | -3 005 000 000 |
-| Total des crédits ouverts |  | 41 447 000 000 | 41 447 000 000 |  | 41 447 000 000 | 41 447 000 000 |
-| Total des crédits consommés |  | 41 447 017 110 | 41 447 017 110 |  | 41 447 017 110 | 41 447 017 110 |
-| Crédits ouverts - crédits consommés |  | -17 110 | -17 110 |  | -17 110 | -17 110 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI |  | 43 532 000 000 | 43 532 000 000 |  | 43 532 000 000 | 43 532 000 000 |
+| + | Consommation |  | 40 411 141 605 | 40 411 141 605 |  | 40 411 141 605 | 40 411 141 605 |
+| 03 – Trésorerie | Prévision LFI |  | 920 000 000 | 920 000 000 |  | 920 000 000 | 920 000 000 |
+| + | Consommation |  | 1 035 875 505 | 1 035 875 505 |  | 1 035 875 505 | 1 035 875 505 |
+| Total des crédits prévus en LFI |  |  | 44 452 000 000 | 44 452 000 000 |  | 44 452 000 000 | 44 452 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -3 005 000 000 | -3 005 000 000 |  | -3 005 000 000 | -3 005 000 000 |
+| Total des crédits ouverts |  |  | 41 447 000 000 | 41 447 000 000 |  | 41 447 000 000 | 41 447 000 000 |
+| Total des crédits consommés |  |  | 41 447 017 110 | 41 447 017 110 |  | 41 447 017 110 | 41 447 017 110 |
+| Crédits ouverts - crédits consommés |  |  | -17 110 | -17 110 |  | -17 110 | -17 110 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1672,34 +1671,34 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p054-t255 pages=54 -->
+<!-- tableau id=p054-t255 pages=54 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Agriculture et environnement | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, logement, santé | 16 900 000 | 16 900 000 |
-| + | 22 600 000 |  |
-| 03 – Financement des entreprises et industrie | 4 000 000 | 4 000 000 |
-| + | 1 477 891 |  |
-| 04 – Développement international de l'économie française | 102 600 000 | 102 600 000 |
-| + | 97 500 000 |  |
-| › 04.01 – Assurance-crédit | 0 | 0 |
-| › 04.02 – Assurance-prospection | 80 000 000 | 80 000 000 |
-| + | 79 400 000 |  |
-| › 04.03 – Garantie de change | 10 400 000 | 10 400 000 |
-| + | 7 500 000 |  |
-| › 04.04 – Garantie du risque économique | 200 000 | 200 000 |
-| + | 100 000 |  |
-| › 04.05 – Garanties de taux d'intérêt Natixis | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur | 12 000 000 | 12 000 000 |
-| + | 10 500 000 |  |
-| 05 – Autres garanties | 500 000 | 500 000 |
-| Total des AE prévues en LFI | 125 000 000 | 125 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des AE ouvertes | 125 000 000 |  |
-| Total des AE consommées | 121 577 891 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2016 | 16 900 000 | 16 900 000 |
+| + | Consommation 2016 | 22 600 000 |  |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2016 | 4 000 000 | 4 000 000 |
+| + | Consommation 2016 | 1 477 891 |  |
+| 04 – Développement international de l'économie française | Prévision LFI 2016 | 102 600 000 | 102 600 000 |
+| + | Consommation 2016 | 97 500 000 |  |
+| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2016 | 80 000 000 | 80 000 000 |
+| + | Consommation 2016 | 79 400 000 |  |
+| › 04.03 – Garantie de change | Prévision LFI 2016 | 10 400 000 | 10 400 000 |
+| + | Consommation 2016 | 7 500 000 |  |
+| › 04.04 – Garantie du risque économique | Prévision LFI 2016 | 200 000 | 200 000 |
+| + | Consommation 2016 | 100 000 |  |
+| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2016 | 12 000 000 | 12 000 000 |
+| + | Consommation 2016 | 10 500 000 |  |
+| 05 – Autres garanties |  | 500 000 | 500 000 |
+| Total des AE prévues en LFI |  | 125 000 000 | 125 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des AE ouvertes |  | 125 000 000 |  |
+| Total des AE consommées |  | 121 577 891 |  |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1707,34 +1706,34 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p055-t256 pages=55 -->
+<!-- tableau id=p055-t256 pages=55 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Agriculture et environnement | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, logement, santé | 16 900 000 | 16 900 000 |
-| + | 22 600 000 |  |
-| 03 – Financement des entreprises et industrie | 4 000 000 | 4 000 000 |
-| + | 1 477 891 |  |
-| 04 – Développement international de l'économie française | 102 600 000 | 102 600 000 |
-| + | 97 500 000 |  |
-| › 04.01 – Assurance-crédit | 0 | 0 |
-| › 04.02 – Assurance-prospection | 80 000 000 | 80 000 000 |
-| + | 79 400 000 |  |
-| › 04.03 – Garantie de change | 10 400 000 | 10 400 000 |
-| + | 7 500 000 |  |
-| › 04.04 – Garantie du risque économique | 200 000 | 200 000 |
-| + | 100 000 |  |
-| › 04.05 – Garanties de taux d'intérêt Natixis | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur | 12 000 000 | 12 000 000 |
-| + | 10 500 000 |  |
-| 05 – Autres garanties | 500 000 | 500 000 |
-| Total des CP prévus en LFI | 125 000 000 | 125 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des CP ouverts | 125 000 000 |  |
-| Total des CP consommés | 121 577 891 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2016 | 16 900 000 | 16 900 000 |
+| + | Consommation 2016 | 22 600 000 |  |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2016 | 4 000 000 | 4 000 000 |
+| + | Consommation 2016 | 1 477 891 |  |
+| 04 – Développement international de l'économie française | Prévision LFI 2016 | 102 600 000 | 102 600 000 |
+| + | Consommation 2016 | 97 500 000 |  |
+| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2016 | 80 000 000 | 80 000 000 |
+| + | Consommation 2016 | 79 400 000 |  |
+| › 04.03 – Garantie de change | Prévision LFI 2016 | 10 400 000 | 10 400 000 |
+| + | Consommation 2016 | 7 500 000 |  |
+| › 04.04 – Garantie du risque économique | Prévision LFI 2016 | 200 000 | 200 000 |
+| + | Consommation 2016 | 100 000 |  |
+| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2016 | 12 000 000 | 12 000 000 |
+| + | Consommation 2016 | 10 500 000 |  |
+| 05 – Autres garanties |  | 500 000 | 500 000 |
+| Total des CP prévus en LFI |  | 125 000 000 | 125 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des CP ouverts |  | 125 000 000 |  |
+| Total des CP consommés |  | 121 577 891 |  |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1744,31 +1743,31 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p056-t255 pages=56 -->
+<!-- tableau id=p056-t255 pages=56 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Agriculture et environnement | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, logement, santé | 10 000 000 | 10 000 000 |
-| + | 15 500 000 | 15 500 000 |
-| 03 – Financement des entreprises et industrie | 10 000 000 | 10 000 000 |
-| + | 4 700 572 | 4 700 572 |
-| 04 – Développement international de l'économie française | 149 300 000 | 149 300 000 |
-| + | 125 300 000 | 125 300 000 |
-| › 04.01 – Assurance-crédit | 0 | 0 |
-| › 04.02 – Assurance-prospection | 111 500 000 | 111 500 000 |
-| + | 111 200 000 | 111 200 000 |
-| › 04.03 – Garantie de change | 4 000 000 | 4 000 000 |
-| + | 4 300 000 | 4 300 000 |
-| › 04.04 – Garantie du risque économique | 3 800 000 | 3 800 000 |
-| + | 4 800 000 | 4 800 000 |
-| › 04.05 – Garanties de taux d'intérêt Natixis | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur | 30 000 000 | 30 000 000 |
-| + | 5 000 000 | 5 000 000 |
-| 05 – Autres garanties | 17 666 523 | 17 666 523 |
-| Total des AE prévues en LFI | 187 966 523 | 187 966 523 |
-| Total des AE consommées | 145 500 572 | 145 500 572 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
+| + | Consommation 2015 | 15 500 000 | 15 500 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
+| + | Consommation 2015 | 4 700 572 | 4 700 572 |
+| 04 – Développement international de l'économie française | Prévision LFI 2015 | 149 300 000 | 149 300 000 |
+| + | Consommation 2015 | 125 300 000 | 125 300 000 |
+| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2015 | 111 500 000 | 111 500 000 |
+| + | Consommation 2015 | 111 200 000 | 111 200 000 |
+| › 04.03 – Garantie de change | Prévision LFI 2015 | 4 000 000 | 4 000 000 |
+| + | Consommation 2015 | 4 300 000 | 4 300 000 |
+| › 04.04 – Garantie du risque économique | Prévision LFI 2015 | 3 800 000 | 3 800 000 |
+| + | Consommation 2015 | 4 800 000 | 4 800 000 |
+| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2015 | 30 000 000 | 30 000 000 |
+| + | Consommation 2015 | 5 000 000 | 5 000 000 |
+| 05 – Autres garanties |  | 17 666 523 | 17 666 523 |
+| Total des AE prévues en LFI |  | 187 966 523 | 187 966 523 |
+| Total des AE consommées |  | 145 500 572 | 145 500 572 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1776,31 +1775,31 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p057-t256 pages=57 -->
+<!-- tableau id=p057-t256 pages=57 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Agriculture et environnement | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, logement, santé | 10 000 000 | 10 000 000 |
-| + | 15 500 000 | 15 500 000 |
-| 03 – Financement des entreprises et industrie | 10 000 000 | 10 000 000 |
-| + | 4 700 572 | 4 700 572 |
-| 04 – Développement international de l'économie française | 149 300 000 | 149 300 000 |
-| + | 125 300 000 | 125 300 000 |
-| › 04.01 – Assurance-crédit | 0 | 0 |
-| › 04.02 – Assurance-prospection | 111 500 000 | 111 500 000 |
-| + | 111 200 000 | 111 200 000 |
-| › 04.03 – Garantie de change | 4 000 000 | 4 000 000 |
-| + | 4 300 000 | 4 300 000 |
-| › 04.04 – Garantie du risque économique | 3 800 000 | 3 800 000 |
-| + | 4 800 000 | 4 800 000 |
-| › 04.05 – Garanties de taux d'intérêt Natixis | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur | 30 000 000 | 30 000 000 |
-| + | 5 000 000 | 5 000 000 |
-| 05 – Autres garanties | 17 666 523 | 17 666 523 |
-| Total des CP prévus en LFI | 187 966 523 | 187 966 523 |
-| Total des CP consommés | 145 500 572 | 145 500 572 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
+| + | Consommation 2015 | 15 500 000 | 15 500 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
+| + | Consommation 2015 | 4 700 572 | 4 700 572 |
+| 04 – Développement international de l'économie française | Prévision LFI 2015 | 149 300 000 | 149 300 000 |
+| + | Consommation 2015 | 125 300 000 | 125 300 000 |
+| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2015 | 111 500 000 | 111 500 000 |
+| + | Consommation 2015 | 111 200 000 | 111 200 000 |
+| › 04.03 – Garantie de change | Prévision LFI 2015 | 4 000 000 | 4 000 000 |
+| + | Consommation 2015 | 4 300 000 | 4 300 000 |
+| › 04.04 – Garantie du risque économique | Prévision LFI 2015 | 3 800 000 | 3 800 000 |
+| + | Consommation 2015 | 4 800 000 | 4 800 000 |
+| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2015 | 30 000 000 | 30 000 000 |
+| + | Consommation 2015 | 5 000 000 | 5 000 000 |
+| 05 – Autres garanties |  | 17 666 523 | 17 666 523 |
+| Total des CP prévus en LFI |  | 187 966 523 | 187 966 523 |
+| Total des CP consommés |  | 145 500 572 | 145 500 572 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1830,34 +1829,34 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p059-t224 pages=59 -->
+<!-- tableau id=p059-t224 pages=59 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, logement, santé |  | 16 900 000 | 16 900 000 |  | 16 900 000 | 16 900 000 |
-| + |  | 22 600 000 | 22 600 000 |  | 22 600 000 | 22 600 000 |
-| 03 – Financement des entreprises et industrie |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
-| + |  | 1 477 891 | 1 477 891 |  | 1 477 891 | 1 477 891 |
-| 04 – Développement international de l'économie française |  | 102 600 000 | 102 600 000 |  | 102 600 000 | 102 600 000 |
-| + |  | 97 500 000 | 97 500 000 |  | 97 500 000 | 97 500 000 |
-| › 04.01 – Assurance-crédit |  | 0 | 0 |  | 0 | 0 |
-| › 04.02 – Assurance-prospection |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
-| + |  | 79 400 000 | 79 400 000 |  | 79 400 000 | 79 400 000 |
-| › 04.03 – Garantie de change |  | 10 400 000 | 10 400 000 |  | 10 400 000 | 10 400 000 |
-| + |  | 7 500 000 | 7 500 000 |  | 7 500 000 | 7 500 000 |
-| › 04.04 – Garantie du risque économique |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
-| + |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
-| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |  | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
-| + |  | 10 500 000 | 10 500 000 |  | 10 500 000 | 10 500 000 |
-| 05 – Autres garanties |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| Total des crédits prévus en LFI |  | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
-| Total des crédits consommés |  | 121 577 891 | 121 577 891 |  | 121 577 891 | 121 577 891 |
-| Crédits ouverts - crédits consommés |  | \+3 422 109 | \+3 422 109 |  | \+3 422 109 | \+3 422 109 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Agriculture et environnement |  |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI |  | 16 900 000 | 16 900 000 |  | 16 900 000 | 16 900 000 |
+| + | Consommation |  | 22 600 000 | 22 600 000 |  | 22 600 000 | 22 600 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
+| + | Consommation |  | 1 477 891 | 1 477 891 |  | 1 477 891 | 1 477 891 |
+| 04 – Développement international de l'économie française | Prévision LFI |  | 102 600 000 | 102 600 000 |  | 102 600 000 | 102 600 000 |
+| + | Consommation |  | 97 500 000 | 97 500 000 |  | 97 500 000 | 97 500 000 |
+| › 04.01 – Assurance-crédit |  |  | 0 | 0 |  | 0 | 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
+| + | Consommation |  | 79 400 000 | 79 400 000 |  | 79 400 000 | 79 400 000 |
+| › 04.03 – Garantie de change | Prévision LFI |  | 10 400 000 | 10 400 000 |  | 10 400 000 | 10 400 000 |
+| + | Consommation |  | 7 500 000 | 7 500 000 |  | 7 500 000 | 7 500 000 |
+| › 04.04 – Garantie du risque économique | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
+| + | Consommation |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
+| › 04.05 – Garanties de taux d'intérêt Natixis |  |  | 0 | 0 |  | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
+| + | Consommation |  | 10 500 000 | 10 500 000 |  | 10 500 000 | 10 500 000 |
+| 05 – Autres garanties |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| Total des crédits prévus en LFI |  |  | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
+| Total des crédits consommés |  |  | 121 577 891 | 121 577 891 |  | 121 577 891 | 121 577 891 |
+| Crédits ouverts - crédits consommés |  |  | \+3 422 109 | \+3 422 109 |  | \+3 422 109 | \+3 422 109 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2489,38 +2488,38 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p079-t255 pages=79 -->
+<!-- tableau id=p079-t255 pages=79 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Épargne logement | 1 285 000 | 327 908 000 | 329 193 000 | 329 193 000 |
-| + | 1 601 651 | 119 980 924 | 121 582 575 |  |
-| 02 – Instruments de financement du logement | 727 000 | 1 070 000 | 1 797 000 | 1 797 000 |
-| + | 720 028 | 964 006 | 1 684 034 |  |
-| Total des AE prévues en LFI | 2 012 000 | 328 978 000 | 330 990 000 | 330 990 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -207 556 998 |  | -207 556 998 |  |
-| Total des AE ouvertes | 123 433 002 |  | 123 433 002 |  |
-| Total des AE consommées | 2 321 679 | 120 944 930 | 123 266 609 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Épargne logement | Prévision LFI 2016 | 1 285 000 | 327 908 000 | 329 193 000 | 329 193 000 |
+| + | Consommation 2016 | 1 601 651 | 119 980 924 | 121 582 575 |  |
+| 02 – Instruments de financement du logement | Prévision LFI 2016 | 727 000 | 1 070 000 | 1 797 000 | 1 797 000 |
+| + | Consommation 2016 | 720 028 | 964 006 | 1 684 034 |  |
+| Total des AE prévues en LFI |  | 2 012 000 | 328 978 000 | 330 990 000 | 330 990 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -207 556 998 |  | -207 556 998 |  |
+| Total des AE ouvertes |  | 123 433 002 |  | 123 433 002 |  |
+| Total des AE consommées |  | 2 321 679 | 120 944 930 | 123 266 609 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p079-t459 pages=79 -->
+<!-- tableau id=p079-t459 pages=79 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Épargne logement | 1 285 000 | 327 908 000 | 329 193 000 | 329 193 000 |
-| + | 1 465 102 | 119 980 924 | 121 446 026 |  |
-| 02 – Instruments de financement du logement | 727 000 | 1 070 000 | 1 797 000 | 1 797 000 |
-| + | 720 028 | 964 006 | 1 684 034 |  |
-| Total des CP prévus en LFI | 2 012 000 | 328 978 000 | 330 990 000 | 330 990 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -207 556 998 |  | -207 556 998 |  |
-| Total des CP ouverts | 123 433 002 |  | 123 433 002 |  |
-| Total des CP consommés | 2 185 130 | 120 944 930 | 123 130 060 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Épargne logement | Prévision LFI 2016 | 1 285 000 | 327 908 000 | 329 193 000 | 329 193 000 |
+| + | Consommation 2016 | 1 465 102 | 119 980 924 | 121 446 026 |  |
+| 02 – Instruments de financement du logement | Prévision LFI 2016 | 727 000 | 1 070 000 | 1 797 000 | 1 797 000 |
+| + | Consommation 2016 | 720 028 | 964 006 | 1 684 034 |  |
+| Total des CP prévus en LFI |  | 2 012 000 | 328 978 000 | 330 990 000 | 330 990 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -207 556 998 |  | -207 556 998 |  |
+| Total des CP ouverts |  | 123 433 002 |  | 123 433 002 |  |
+| Total des CP consommés |  | 2 185 130 | 120 944 930 | 123 130 060 |  |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -2530,32 +2529,32 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p080-t255 pages=80 -->
+<!-- tableau id=p080-t255 pages=80 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Épargne logement | 1 517 000 | 472 825 650 | 474 342 650 | 474 342 650 |
-| + | 1 671 304 | 249 629 840 |  | 251 301 144 |
-| 02 – Instruments de financement du logement | 1 071 800 | 1 285 550 | 2 357 350 | 2 357 350 |
-| + | 872 957 | 1 329 249 |  | 2 202 206 |
-| Total des AE prévues en LFI | 2 588 800 | 474 111 200 | 476 700 000 | 476 700 000 |
-| Total des AE consommées | 2 544 261 | 250 959 089 |  | 253 503 350 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Épargne logement | Prévision LFI 2015 | 1 517 000 | 472 825 650 | 474 342 650 | 474 342 650 |
+| + | Consommation 2015 | 1 671 304 | 249 629 840 |  | 251 301 144 |
+| 02 – Instruments de financement du logement | Prévision LFI 2015 | 1 071 800 | 1 285 550 | 2 357 350 | 2 357 350 |
+| + | Consommation 2015 | 872 957 | 1 329 249 |  | 2 202 206 |
+| Total des AE prévues en LFI |  | 2 588 800 | 474 111 200 | 476 700 000 | 476 700 000 |
+| Total des AE consommées |  | 2 544 261 | 250 959 089 |  | 253 503 350 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p080-t421 pages=80 -->
+<!-- tableau id=p080-t421 pages=80 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Épargne logement | 1 517 000 | 472 825 650 | 474 342 650 | 474 342 650 |
-| + | 1 671 304 | 249 629 840 |  | 251 301 144 |
-| 02 – Instruments de financement du logement | 1 071 800 | 1 285 550 | 2 357 350 | 2 357 350 |
-| + | 872 957 | 1 329 249 |  | 2 202 206 |
-| Total des CP prévus en LFI | 2 588 800 | 474 111 200 | 476 700 000 | 476 700 000 |
-| Total des CP consommés | 2 544 261 | 250 959 089 |  | 253 503 350 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Épargne logement | Prévision LFI 2015 | 1 517 000 | 472 825 650 | 474 342 650 | 474 342 650 |
+| + | Consommation 2015 | 1 671 304 | 249 629 840 |  | 251 301 144 |
+| 02 – Instruments de financement du logement | Prévision LFI 2015 | 1 071 800 | 1 285 550 | 2 357 350 | 2 357 350 |
+| + | Consommation 2015 | 872 957 | 1 329 249 |  | 2 202 206 |
+| Total des CP prévus en LFI |  | 2 588 800 | 474 111 200 | 476 700 000 | 476 700 000 |
+| Total des CP consommés |  | 2 544 261 | 250 959 089 |  | 253 503 350 |
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2698,20 +2697,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p088-t224 pages=88 -->
+<!-- tableau id=p088-t224 pages=88 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Épargne logement |  | 329 193 000 | 329 193 000 |  | 329 193 000 | 329 193 000 |
-| + |  | 121 582 575 | 121 582 575 |  | 121 446 026 | 121 446 026 |
-| 02 – Instruments de financement du logement |  | 1 797 000 | 1 797 000 |  | 1 797 000 | 1 797 000 |
-| + |  | 1 684 034 | 1 684 034 |  | 1 684 034 | 1 684 034 |
-| Total des crédits prévus en LFI |  | 330 990 000 | 330 990 000 |  | 330 990 000 | 330 990 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -207 556 998 | -207 556 998 | 0 | -207 556 998 | -207 556 998 |
-| Total des crédits ouverts | 0 | 123 433 002 | 123 433 002 | 0 | 123 433 002 | 123 433 002 |
-| Total des crédits consommés |  | 123 266 609 | 123 266 609 |  | 123 130 060 | 123 130 060 |
-| Crédits ouverts - crédits consommés | 0 | \+166 393 | \+166 393 | 0 | \+302 942 | \+302 942 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Épargne logement | Prévision LFI |  | 329 193 000 | 329 193 000 |  | 329 193 000 | 329 193 000 |
+| + | Consommation |  | 121 582 575 | 121 582 575 |  | 121 446 026 | 121 446 026 |
+| 02 – Instruments de financement du logement | Prévision LFI |  | 1 797 000 | 1 797 000 |  | 1 797 000 | 1 797 000 |
+| + | Consommation |  | 1 684 034 | 1 684 034 |  | 1 684 034 | 1 684 034 |
+| Total des crédits prévus en LFI |  |  | 330 990 000 | 330 990 000 |  | 330 990 000 | 330 990 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -207 556 998 | -207 556 998 | 0 | -207 556 998 | -207 556 998 |
+| Total des crédits ouverts |  | 0 | 123 433 002 | 123 433 002 | 0 | 123 433 002 | 123 433 002 |
+| Total des crédits consommés |  |  | 123 266 609 | 123 266 609 |  | 123 130 060 | 123 130 060 |
+| Crédits ouverts - crédits consommés |  | 0 | \+166 393 | \+166 393 | 0 | \+302 942 | \+302 942 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -368,54 +368,54 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 2 113 375 174 | 1 679 078 387 | 2 221 675 174 | 1 761 299 774 |
-| + | 1 565 396 122 | 1 609 215 535 | 2 244 009 531 | 1 767 747 317 |
-| 21 – Adaptation des filières à l'évolution des marchés | 218 830 342 | 220 570 000 | 219 289 847 | 220 970 000 |
-| + | 193 584 304 | 196 412 395 | 222 966 513 | 190 588 258 |
-| 22 – Gestion des crises et des aléas de la production agricole | 5 400 008 | 5 374 381 | 5 400 008 | 5 374 381 |
-| + | 18 163 513 | 81 958 998 | 87 080 000 | 88 087 635 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | 135 956 507 | 124 197 183 | 138 565 019 | 157 058 460 |
-| + | -143 850 543 | 119 362 217 | 206 005 402 | 204 703 429 |
-| 24 – Gestion équilibrée et durable des territoires | 394 722 277 | 398 021 554 | 471 730 566 | 439 040 720 |
-| + | 324 081 887 | 357 881 331 | 460 183 698 | 427 642 739 |
-| 25 – Protection sociale | 480 392 865 | 134 892 865 | 480 392 865 | 134 892 865 |
-| + | 480 784 497 | 178 005 589 | 480 784 497 | 177 988 704 |
-| 26 – Gestion durable de la forêt et développement de la filière bois | 242 084 203 | 245 344 253 | 270 298 328 | 253 275 628 |
-| + | 171 900 635 | 215 259 468 | 268 623 738 | 227 639 819 |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | 590 816 652 | 500 978 831 | 590 816 652 | 500 978 831 |
-| + | 480 871 783 | 420 058 413 | 494 211 599 | 415 966 415 |
-| 28 – Pêche et aquaculture | 45 172 320 | 49 699 320 | 45 181 889 | 49 708 889 |
-| + | 39 860 046 | 40 277 124 | 24 154 084 | 35 130 318 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 554 137 920 | 535 855 584 | 552 137 920 | 534 955 584 |
-| + | 550 763 145 | 548 460 488 | 552 423 738 | 550 645 563 |
-| 01 – Prévention et gestion des risques inhérents à la production végétale | 30 891 000 | 30 299 317 | 30 736 000 | 30 141 340 |
-| + | 25 890 672 | 26 985 289 | 25 667 853 | 27 874 661 |
-| 02 – Lutte contre les maladies animales et protection des animaux | 100 934 695 | 85 300 794 | 99 579 695 | 83 754 816 |
-| + | 110 735 399 | 109 552 778 | 113 104 219 | 111 111 116 |
-| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | 20 456 000 | 21 204 300 | 20 433 000 | 21 180 255 |
-| + | 20 585 361 | 20 821 922 | 20 631 351 | 20 434 726 |
-| 04 – Actions transversales | 76 232 805 | 81 325 067 | 75 266 805 | 82 154 067 |
-| + | 74 974 541 | 71 585 345 | 74 790 992 | 72 038 945 |
-| 05 – Elimination des cadavres et des sous-produits animaux | 3 300 000 | 3 800 000 | 3 800 000 | 3 800 000 |
-| + | 3 200 000 | 3 500 115 | 3 200 000 | 3 500 115 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | 318 611 920 | 310 242 606 | 318 611 920 | 310 242 606 |
-| + | 311 259 099 | 311 445 637 | 311 194 376 | 311 432 287 |
-| 08 – Qualité de l'alimentation et offre alimentaire | 3 711 500 | 3 683 500 | 3 710 500 | 3 682 500 |
-| + | 4 118 073 | 4 569 402 | 3 834 947 | 4 253 713 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 654 479 131 | 622 527 118 | 660 524 680 | 630 251 467 |
-| + | 639 623 066 | 618 234 886 | 645 821 265 | 625 468 337 |
-| 01 – Moyens de l'administration centrale | 207 317 927 | 186 821 690 | 211 320 176 | 193 184 838 |
-| + | 211 331 863 | 201 556 307 | 215 343 297 | 206 365 770 |
-| 02 – Évaluation de l'impact des politiques publiques et information économique | 20 214 823 | 19 701 004 | 20 214 823 | 19 701 004 |
-| + | 17 805 458 | 16 175 670 | 18 200 595 | 16 973 450 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de | 356 475 356 | 347 510 610 | 356 475 356 | 347 510 610 |
-| + | 338 083 545 | 329 530 791 | 337 893 576 | 329 250 035 |
-| l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |
-| 04 – Moyens communs | 70 471 025 | 68 493 814 | 72 514 325 | 69 855 015 |
-| + | 72 402 200 | 70 972 117 | 74 383 797 | 72 879 081 |
+<!-- tableau id=p016-t249 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | Prévision LFI y.c. FdC et AdP | 2 113 375 174 | 1 679 078 387 | 2 221 675 174 | 1 761 299 774 |
+| + | Consommation | 1 565 396 122 | 1 609 215 535 | 2 244 009 531 | 1 767 747 317 |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI y.c. FdC et AdP | 218 830 342 | 220 570 000 | 219 289 847 | 220 970 000 |
+| + | Consommation | 193 584 304 | 196 412 395 | 222 966 513 | 190 588 258 |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI y.c. FdC et AdP | 5 400 008 | 5 374 381 | 5 400 008 | 5 374 381 |
+| + | Consommation | 18 163 513 | 81 958 998 | 87 080 000 | 88 087 635 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI y.c. FdC et AdP | 135 956 507 | 124 197 183 | 138 565 019 | 157 058 460 |
+| + | Consommation | -143 850 543 | 119 362 217 | 206 005 402 | 204 703 429 |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI y.c. FdC et AdP | 394 722 277 | 398 021 554 | 471 730 566 | 439 040 720 |
+| + | Consommation | 324 081 887 | 357 881 331 | 460 183 698 | 427 642 739 |
+| 25 – Protection sociale | Prévision LFI y.c. FdC et AdP | 480 392 865 | 134 892 865 | 480 392 865 | 134 892 865 |
+| + | Consommation | 480 784 497 | 178 005 589 | 480 784 497 | 177 988 704 |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI y.c. FdC et AdP | 242 084 203 | 245 344 253 | 270 298 328 | 253 275 628 |
+| + | Consommation | 171 900 635 | 215 259 468 | 268 623 738 | 227 639 819 |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI y.c. FdC et AdP | 590 816 652 | 500 978 831 | 590 816 652 | 500 978 831 |
+| + | Consommation | 480 871 783 | 420 058 413 | 494 211 599 | 415 966 415 |
+| 28 – Pêche et aquaculture | Prévision LFI y.c. FdC et AdP | 45 172 320 | 49 699 320 | 45 181 889 | 49 708 889 |
+| + | Consommation | 39 860 046 | 40 277 124 | 24 154 084 | 35 130 318 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | Prévision LFI y.c. FdC et AdP | 554 137 920 | 535 855 584 | 552 137 920 | 534 955 584 |
+| + | Consommation | 550 763 145 | 548 460 488 | 552 423 738 | 550 645 563 |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI y.c. FdC et AdP | 30 891 000 | 30 299 317 | 30 736 000 | 30 141 340 |
+| + | Consommation | 25 890 672 | 26 985 289 | 25 667 853 | 27 874 661 |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI y.c. FdC et AdP | 100 934 695 | 85 300 794 | 99 579 695 | 83 754 816 |
+| + | Consommation | 110 735 399 | 109 552 778 | 113 104 219 | 111 111 116 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI y.c. FdC et AdP | 20 456 000 | 21 204 300 | 20 433 000 | 21 180 255 |
+| + | Consommation | 20 585 361 | 20 821 922 | 20 631 351 | 20 434 726 |
+| 04 – Actions transversales | Prévision LFI y.c. FdC et AdP | 76 232 805 | 81 325 067 | 75 266 805 | 82 154 067 |
+| + | Consommation | 74 974 541 | 71 585 345 | 74 790 992 | 72 038 945 |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI y.c. FdC et AdP | 3 300 000 | 3 800 000 | 3 800 000 | 3 800 000 |
+| + | Consommation | 3 200 000 | 3 500 115 | 3 200 000 | 3 500 115 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI y.c. FdC et AdP | 318 611 920 | 310 242 606 | 318 611 920 | 310 242 606 |
+| + | Consommation | 311 259 099 | 311 445 637 | 311 194 376 | 311 432 287 |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI y.c. FdC et AdP | 3 711 500 | 3 683 500 | 3 710 500 | 3 682 500 |
+| + | Consommation | 4 118 073 | 4 569 402 | 3 834 947 | 4 253 713 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | Prévision LFI y.c. FdC et AdP | 654 479 131 | 622 527 118 | 660 524 680 | 630 251 467 |
+| + | Consommation | 639 623 066 | 618 234 886 | 645 821 265 | 625 468 337 |
+| 01 – Moyens de l'administration centrale | Prévision LFI y.c. FdC et AdP | 207 317 927 | 186 821 690 | 211 320 176 | 193 184 838 |
+| + | Consommation | 211 331 863 | 201 556 307 | 215 343 297 | 206 365 770 |
+| 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI y.c. FdC et AdP | 20 214 823 | 19 701 004 | 20 214 823 | 19 701 004 |
+| + | Consommation | 17 805 458 | 16 175 670 | 18 200 595 | 16 973 450 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de | Prévision LFI y.c. FdC et AdP | 356 475 356 | 347 510 610 | 356 475 356 | 347 510 610 |
+| + | Consommation | 338 083 545 | 329 530 791 | 337 893 576 | 329 250 035 |
+| + l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |
+| 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 70 471 025 | 68 493 814 | 72 514 325 | 69 855 015 |
+| + | Consommation | 72 402 200 | 70 972 117 | 74 383 797 | 72 879 081 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -423,61 +423,61 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p017-t249 pages=17-18 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 2 113 375 174 | 1 679 078 387 | 2 221 675 174 | 1 761 299 774 |
-| + | 1 565 396 122 | 1 609 215 535 | 2 244 009 531 | 1 767 747 317 |
-| › Titre 3. Dépenses de fonctionnement | 755 445 607 | 678 892 608 | 755 454 438 | 678 905 093 |
-| + | 656 758 866 | 593 969 216 | 655 881 389 | 594 920 002 |
-| › Titre 5. Dépenses d’investissement | 9 526 235 | 6 371 265 | 10 799 686 | 7 674 009 |
-| + | 1 632 255 | 1 929 880 | 1 000 290 | 2 122 618 |
-| › Titre 6. Dépenses d’intervention | 1 309 601 945 | 961 752 921 | 1 416 619 663 | 1 042 659 079 |
-| + | 778 221 432 | 895 362 722 | 1 458 332 925 | 1 052 949 607 |
-| › Titre 7. Dépenses d’opérations financières | 38 801 387 | 32 061 593 | 38 801 387 | 32 061 593 |
-| + | 128 783 569 | 117 953 716 | 128 794 927 | 117 755 089 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 554 137 920 | 535 855 584 | 552 137 920 | 534 955 584 |
-| + | 550 763 145 | 548 460 488 | 552 423 738 | 550 645 563 |
-| Titre 2. Dépenses de personnel | 317 817 920 | 308 959 606 | 317 817 920 | 308 959 606 |
-| + | 309 917 771 | 310 062 609 | 309 917 771 | 310 062 609 |
-| Autres dépenses : | 236 320 000 | 226 895 978 | 234 320 000 | 225 995 978 |
-| + | 240 845 374 | 238 397 879 | 242 505 967 | 240 582 954 |
-| Titre 3. Dépenses de fonctionnement | 170 595 000 | 160 742 978 | 168 938 000 | 159 903 978 |
-| + | 178 001 762 | 164 011 393 | 179 244 550 | 165 704 327 |
-| Titre 5. Dépenses d’investissement | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
-| + | 858 803 | 7 023 267 | 1 236 856 | 6 812 036 |
-| Titre 6. Dépenses d’intervention | 59 225 000 | 59 653 000 | 58 882 000 | 59 592 000 |
-| + | 61 984 809 | 67 363 219 | 62 004 561 | 68 066 591 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 20 000 | 0 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 654 479 131 | 622 527 118 | 660 524 680 | 630 251 467 |
-| + | 639 623 066 | 618 234 886 | 645 821 265 | 625 468 337 |
-| Titre 2. Dépenses de personnel | 568 504 538 | 555 574 243 | 568 504 538 | 555 574 243 |
-| + | 552 416 917 | 546 763 132 | 552 416 917 | 546 763 132 |
-| Autres dépenses : | 85 974 593 | 66 952 875 | 92 020 142 | 74 677 224 |
-| + | 87 206 149 | 71 471 753 | 93 404 348 | 78 705 204 |
-| Titre 3. Dépenses de fonctionnement | 76 850 183 | 60 320 924 | 82 760 124 | 67 427 170 |
-| + | 78 870 894 | 63 707 074 | 83 513 138 | 69 647 645 |
-| Titre 5. Dépenses d’investissement | 7 524 410 | 5 031 951 | 7 660 018 | 5 650 054 |
-| + | 5 375 767 | 3 484 149 | 6 099 302 | 3 980 752 |
-| Titre 6. Dépenses d’intervention | 1 600 000 | 1 600 000 | 1 600 000 | 1 600 000 |
-| + | 2 839 488 | 2 780 530 | 3 720 088 | 3 576 807 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 120 000 | 1 500 000 | 71 820 | 1 500 000 |
-| Total | 3 321 992 225 | 2 837 461 089 | 3 434 337 774 | 2 926 506 825 |
-| + | 2 755 782 333 | 2 775 910 909 | 3 442 254 534 | 2 943 861 216 |
-| Titre 2. Dépenses de personnel | 886 322 458 | 864 533 849 | 886 322 458 | 864 533 849 |
-| + | 862 334 688 | 856 825 741 | 862 334 688 | 856 825 741 |
-| Autres dépenses : | 2 435 669 767 | 1 972 927 240 | 2 548 015 316 | 2 061 972 976 |
-| + | 1 893 447 645 | 1 919 085 167 | 2 579 919 846 | 2 087 035 475 |
-| Titre 3. Dépenses de fonctionnement | 1 002 890 790 | 899 956 510 | 1 007 152 562 | 906 236 241 |
-| + | 913 631 522 | 821 687 683 | 918 639 077 | 830 271 974 |
-| Titre 5. Dépenses d’investissement | 23 550 645 | 17 903 216 | 24 959 704 | 19 824 063 |
-| + | 7 866 825 | 12 437 296 | 8 336 448 | 12 915 406 |
-| Titre 6. Dépenses d’intervention | 1 370 426 945 | 1 023 005 921 | 1 477 101 663 | 1 103 851 079 |
-| + | 843 045 729 | 965 506 472 | 1 524 057 574 | 1 124 593 006 |
-| Titre 7. Dépenses d’opérations financières | 38 801 387 | 32 061 593 | 38 801 387 | 32 061 593 |
-| + | 128 903 569 | 119 453 716 | 128 886 747 | 119 255 089 |
+<!-- tableau id=p017-t249 pages=17-18 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | Prévision LFI y.c. FdC et AdP | 2 113 375 174 | 1 679 078 387 | 2 221 675 174 | 1 761 299 774 |
+| + | Consommation | 1 565 396 122 | 1 609 215 535 | 2 244 009 531 | 1 767 747 317 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 755 445 607 | 678 892 608 | 755 454 438 | 678 905 093 |
+| + | Consommation | 656 758 866 | 593 969 216 | 655 881 389 | 594 920 002 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 9 526 235 | 6 371 265 | 10 799 686 | 7 674 009 |
+| + | Consommation | 1 632 255 | 1 929 880 | 1 000 290 | 2 122 618 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 309 601 945 | 961 752 921 | 1 416 619 663 | 1 042 659 079 |
+| + | Consommation | 778 221 432 | 895 362 722 | 1 458 332 925 | 1 052 949 607 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 38 801 387 | 32 061 593 | 38 801 387 | 32 061 593 |
+| + | Consommation | 128 783 569 | 117 953 716 | 128 794 927 | 117 755 089 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | Prévision LFI y.c. FdC et AdP | 554 137 920 | 535 855 584 | 552 137 920 | 534 955 584 |
+| + | Consommation | 550 763 145 | 548 460 488 | 552 423 738 | 550 645 563 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 317 817 920 | 308 959 606 | 317 817 920 | 308 959 606 |
+| + | Consommation | 309 917 771 | 310 062 609 | 309 917 771 | 310 062 609 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 236 320 000 | 226 895 978 | 234 320 000 | 225 995 978 |
+| + | Consommation | 240 845 374 | 238 397 879 | 242 505 967 | 240 582 954 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 170 595 000 | 160 742 978 | 168 938 000 | 159 903 978 |
+| + | Consommation | 178 001 762 | 164 011 393 | 179 244 550 | 165 704 327 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 6 500 000 | 6 500 000 | 6 500 000 | 6 500 000 |
+| + | Consommation | 858 803 | 7 023 267 | 1 236 856 | 6 812 036 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 59 225 000 | 59 653 000 | 58 882 000 | 59 592 000 |
+| + | Consommation | 61 984 809 | 67 363 219 | 62 004 561 | 68 066 591 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 20 000 | 0 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | Prévision LFI y.c. FdC et AdP | 654 479 131 | 622 527 118 | 660 524 680 | 630 251 467 |
+| + | Consommation | 639 623 066 | 618 234 886 | 645 821 265 | 625 468 337 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 568 504 538 | 555 574 243 | 568 504 538 | 555 574 243 |
+| + | Consommation | 552 416 917 | 546 763 132 | 552 416 917 | 546 763 132 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 85 974 593 | 66 952 875 | 92 020 142 | 74 677 224 |
+| + | Consommation | 87 206 149 | 71 471 753 | 93 404 348 | 78 705 204 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 76 850 183 | 60 320 924 | 82 760 124 | 67 427 170 |
+| + | Consommation | 78 870 894 | 63 707 074 | 83 513 138 | 69 647 645 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 7 524 410 | 5 031 951 | 7 660 018 | 5 650 054 |
+| + | Consommation | 5 375 767 | 3 484 149 | 6 099 302 | 3 980 752 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 600 000 | 1 600 000 | 1 600 000 | 1 600 000 |
+| + | Consommation | 2 839 488 | 2 780 530 | 3 720 088 | 3 576 807 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 120 000 | 1 500 000 | 71 820 | 1 500 000 |
+| Total | Prévision LFI y.c. FdC et AdP | 3 321 992 225 | 2 837 461 089 | 3 434 337 774 | 2 926 506 825 |
+| + | Consommation | 2 755 782 333 | 2 775 910 909 | 3 442 254 534 | 2 943 861 216 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 886 322 458 | 864 533 849 | 886 322 458 | 864 533 849 |
+| + | Consommation | 862 334 688 | 856 825 741 | 862 334 688 | 856 825 741 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 2 435 669 767 | 1 972 927 240 | 2 548 015 316 | 2 061 972 976 |
+| + | Consommation | 1 893 447 645 | 1 919 085 167 | 2 579 919 846 | 2 087 035 475 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 002 890 790 | 899 956 510 | 1 007 152 562 | 906 236 241 |
+| + | Consommation | 913 631 522 | 821 687 683 | 918 639 077 | 830 271 974 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 23 550 645 | 17 903 216 | 24 959 704 | 19 824 063 |
+| + | Consommation | 7 866 825 | 12 437 296 | 8 336 448 | 12 915 406 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 370 426 945 | 1 023 005 921 | 1 477 101 663 | 1 103 851 079 |
+| + | Consommation | 843 045 729 | 965 506 472 | 1 524 057 574 | 1 124 593 006 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 38 801 387 | 32 061 593 | 38 801 387 | 32 061 593 |
+| + | Consommation | 128 903 569 | 119 453 716 | 128 886 747 | 119 255 089 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -1020,63 +1020,63 @@ En 2019, pour 5 093 inspections programmées (en mer et au débarquement), 4 540
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t262 pages=33 -->
+<!-- tableau id=p033-t262 pages=33 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Adaptation des filières à l'évolution des marchés | 70 000 |  | 220 500 000 |  | 220 570 000 | 220 570 000 |
-| + | 5 153 850 | 3 137 | 191 255 408 |  | 196 412 395 |  |
-| 22 – Gestion des crises et des aléas de la production agricole |  |  | 5 374 381 |  | 5 374 381 | 5 374 381 |
-| + | 44 635 |  | -5 585 637 | 87 500 000 | 81 958 998 |  |
-| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles |  |  | 124 197 183 |  | 124 197 183 | 124 197 183 |
-| + | 1 100 000 |  | 118 262 217 |  | 119 362 217 |  |
-| 24 – Gestion équilibrée et durable des territoires | 700 000 | 900 000 | 396 421 554 |  | 398 021 554 | 398 021 554 |
-| + | 1 263 436 | 11 273 | 356 606 622 |  | 357 881 331 |  |
-| 25 – Protection sociale |  |  | 134 892 865 |  | 134 892 865 | 134 892 865 |
-| + | 74 757 |  | 177 930 832 |  | 178 005 589 |  |
-| 26 – Gestion durable de la forêt et développement de la filière bois | 194 183 850 | 5 471 265 | 45 689 138 |  | 245 344 253 | 245 344 253 |
-| + | 192 028 768 | 1 915 471 | 20 254 579 | 1 060 650 | 215 259 468 |  |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | 469 326 758 |  | 145 480 | 31 506 593 | 500 978 831 | 500 978 831 |
-| + | 379 440 505 |  | 11 631 842 | 28 986 066 | 420 058 413 |  |
-| interventions |  |  |  |  |  |  |
-| 28 – Pêche et aquaculture | 14 612 000 |  | 34 532 320 | 555 000 | 49 699 320 | 49 699 320 |
-| + | 14 863 266 |  | 25 006 858 | 407 000 | 40 277 124 |  |
-| Total des AE prévues en LFI | 678 892 608 | 6 371 265 | 961 752 921 | 32 061 593 | 1 679 078 387 | 1 679 078 387 |
-| Ouvertures / annulations par FdC et AdP | \+6 097 275 |  |  |  | \+6 097 275 |  |
-| Ouvertures / annulations hors FdC et AdP | \+16 487 336 |  |  |  | \+16 487 336 |  |
-| Total des AE ouvertes | 1 701 662 998 |  |  |  | 1 701 662 998 |  |
-| Total des AE consommées | 593 969 216 | 1 929 880 | 895 362 722 | 117 953 716 | 1 609 215 535 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2019 | 70 000 |  | 220 500 000 |  | 220 570 000 | 220 570 000 |
+| + | Consommation 2019 | 5 153 850 | 3 137 | 191 255 408 |  | 196 412 395 |  |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI 2019 |  |  | 5 374 381 |  | 5 374 381 | 5 374 381 |
+| + | Consommation 2019 | 44 635 |  | -5 585 637 | 87 500 000 | 81 958 998 |  |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2019 |  |  | 124 197 183 |  | 124 197 183 | 124 197 183 |
+| + | Consommation 2019 | 1 100 000 |  | 118 262 217 |  | 119 362 217 |  |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI 2019 | 700 000 | 900 000 | 396 421 554 |  | 398 021 554 | 398 021 554 |
+| + | Consommation 2019 | 1 263 436 | 11 273 | 356 606 622 |  | 357 881 331 |  |
+| 25 – Protection sociale | Prévision LFI 2019 |  |  | 134 892 865 |  | 134 892 865 | 134 892 865 |
+| + | Consommation 2019 | 74 757 |  | 177 930 832 |  | 178 005 589 |  |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2019 | 194 183 850 | 5 471 265 | 45 689 138 |  | 245 344 253 | 245 344 253 |
+| + | Consommation 2019 | 192 028 768 | 1 915 471 | 20 254 579 | 1 060 650 | 215 259 468 |  |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | Prévision LFI 2019 | 469 326 758 |  | 145 480 | 31 506 593 | 500 978 831 | 500 978 831 |
+| + | Consommation 2019 | 379 440 505 |  | 11 631 842 | 28 986 066 | 420 058 413 |  |
+| + interventions |  |  |  |  |  |  |  |
+| 28 – Pêche et aquaculture | Prévision LFI 2019 | 14 612 000 |  | 34 532 320 | 555 000 | 49 699 320 | 49 699 320 |
+| + | Consommation 2019 | 14 863 266 |  | 25 006 858 | 407 000 | 40 277 124 |  |
+| Total des AE prévues en LFI |  | 678 892 608 | 6 371 265 | 961 752 921 | 32 061 593 | 1 679 078 387 | 1 679 078 387 |
+| Ouvertures / annulations par FdC et AdP |  | \+6 097 275 |  |  |  | \+6 097 275 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+16 487 336 |  |  |  | \+16 487 336 |  |
+| Total des AE ouvertes |  | 1 701 662 998 |  |  |  | 1 701 662 998 |  |
+| Total des AE consommées |  | 593 969 216 | 1 929 880 | 895 362 722 | 117 953 716 | 1 609 215 535 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t609 pages=33-34 -->
+<!-- tableau id=p033-t609 pages=33-34 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Adaptation des filières à l'évolution des marchés | 70 000 |  | 220 900 000 |  | 220 970 000 | 220 970 000 |
-| + | 5 193 006 | 2 429 | 185 392 823 |  | 190 588 258 |  |
-| 22 – Gestion des crises et des aléas de la production agricole |  |  | 5 374 381 |  | 5 374 381 | 5 374 381 |
-| + | 44 635 |  | 543 000 | 87 500 000 | 88 087 635 |  |
-| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles |  |  | 157 058 460 |  | 157 058 460 | 157 058 460 |
-| + | 1 159 648 |  | 203 543 781 |  | 204 703 429 |  |
-| 24 – Gestion équilibrée et durable des territoires | 700 000 | 900 000 | 437 440 720 |  | 439 040 720 | 439 040 720 |
-| + | 1 231 110 | 101 239 | 426 310 390 |  | 427 642 739 |  |
-| 25 – Protection sociale |  |  | 134 892 865 |  | 134 892 865 | 134 892 865 |
-| + | 57 872 |  | 177 930 832 |  | 177 988 704 |  |
-| 26 – Gestion durable de la forêt et développement de la filière bois | 194 186 335 | 6 774 009 | 52 315 284 |  | 253 275 628 | 253 275 628 |
-| + | 192 807 202 | 2 018 950 | 31 843 666 | 970 000 | 227 639 819 |  |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | 469 326 758 |  | 145 480 | 31 506 593 | 500 978 831 | 500 978 831 |
-| + interventions | 379 406 013 |  | 7 574 336 | 28 986 066 | 415 966 415 |  |
-| 28 – Pêche et aquaculture | 14 622 000 |  | 34 531 889 | 555 000 | 49 708 889 | 49 708 889 |
-| + | 15 020 516 |  | 19 810 779 | 299 023 | 35 130 318 |  |
-| Total des CP prévus en LFI | 678 905 093 | 7 674 009 | 1 042 659 079 | 32 061 593 | 1 761 299 774 | 1 761 299 774 |
-| Ouvertures / annulations par FdC et AdP | \+6 097 275 |  |  |  | \+6 097 275 |  |
-| Ouvertures / annulations hors FdC et AdP | \+15 305 447 |  |  |  | \+15 305 447 |  |
-| Total des CP ouverts | 1 782 702 496 |  |  |  | 1 782 702 496 |  |
-| Total des CP consommés | 594 920 002 | 2 122 618 | 1 052 949 607 | 117 755 089 | 1 767 747 317 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2019 | 70 000 |  | 220 900 000 |  | 220 970 000 | 220 970 000 |
+| + | Consommation 2019 | 5 193 006 | 2 429 | 185 392 823 |  | 190 588 258 |  |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI 2019 |  |  | 5 374 381 |  | 5 374 381 | 5 374 381 |
+| + | Consommation 2019 | 44 635 |  | 543 000 | 87 500 000 | 88 087 635 |  |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2019 |  |  | 157 058 460 |  | 157 058 460 | 157 058 460 |
+| + | Consommation 2019 | 1 159 648 |  | 203 543 781 |  | 204 703 429 |  |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI 2019 | 700 000 | 900 000 | 437 440 720 |  | 439 040 720 | 439 040 720 |
+| + | Consommation 2019 | 1 231 110 | 101 239 | 426 310 390 |  | 427 642 739 |  |
+| 25 – Protection sociale | Prévision LFI 2019 |  |  | 134 892 865 |  | 134 892 865 | 134 892 865 |
+| + | Consommation 2019 | 57 872 |  | 177 930 832 |  | 177 988 704 |  |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2019 | 194 186 335 | 6 774 009 | 52 315 284 |  | 253 275 628 | 253 275 628 |
+| + | Consommation 2019 | 192 807 202 | 2 018 950 | 31 843 666 | 970 000 | 227 639 819 |  |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | Prévision LFI 2019 | 469 326 758 |  | 145 480 | 31 506 593 | 500 978 831 | 500 978 831 |
+| + interventions | Consommation 2019 | 379 406 013 |  | 7 574 336 | 28 986 066 | 415 966 415 |  |
+| 28 – Pêche et aquaculture | Prévision LFI 2019 | 14 622 000 |  | 34 531 889 | 555 000 | 49 708 889 | 49 708 889 |
+| + | Consommation 2019 | 15 020 516 |  | 19 810 779 | 299 023 | 35 130 318 |  |
+| Total des CP prévus en LFI |  | 678 905 093 | 7 674 009 | 1 042 659 079 | 32 061 593 | 1 761 299 774 | 1 761 299 774 |
+| Ouvertures / annulations par FdC et AdP |  | \+6 097 275 |  |  |  | \+6 097 275 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+15 305 447 |  |  |  | \+15 305 447 |  |
+| Total des CP ouverts |  | 1 782 702 496 |  |  |  | 1 782 702 496 |  |
+| Total des CP consommés |  | 594 920 002 | 2 122 618 | 1 052 949 607 | 117 755 089 | 1 767 747 317 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1086,30 +1086,30 @@ En 2019, pour 5 093 inspections programmées (en mer et au débarquement), 4 540
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t424 pages=34 -->
+<!-- tableau id=p034-t424 pages=34 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Adaptation des filières à l'évolution des marchés | 239 200 |  | 218 591 142 |  | 218 830 342 | 218 830 342 |
-| + | 5 269 182 |  | 188 315 122 |  |  | 193 584 304 |
-| 22 – Gestion des crises et des aléas de la production agricole |  |  | 5 400 008 |  | 5 400 008 | 5 400 008 |
-| + | 9 000 |  | -56 845 487 | 75 000 000 |  | 18 163 513 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles |  |  | 135 956 507 |  | 135 956 507 | 135 956 507 |
-| + | 29 880 |  | -143 880 423 |  |  | -143 850 543 |
-| 24 – Gestion équilibrée et durable des territoires | 40 000 | 200 000 | 394 482 277 |  | 394 722 277 | 394 722 277 |
-| + | 1 555 583 | 92 295 | 322 434 009 |  |  | 324 081 887 |
-| 25 – Protection sociale |  |  | 480 392 865 |  | 480 392 865 | 480 392 865 |
-| + | 96 063 |  | 480 688 434 |  |  | 480 784 497 |
-| 26 – Gestion durable de la forêt et développement de la filière bois | 190 574 302 | 9 326 235 | 42 183 666 |  | 242 084 203 | 242 084 203 |
-| + | 202 761 626 | 1 539 960 | -32 389 593 | -11 358 |  | 171 900 635 |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | 551 719 785 |  | 295 480 | 38 801 387 | 590 816 652 | 590 816 652 |
-| + | 430 954 923 |  | -3 223 429 | 53 140 289 |  | 480 871 783 |
-| interventions |  |  |  |  |  |  |
-| 28 – Pêche et aquaculture | 12 872 320 |  | 32 300 000 |  | 45 172 320 | 45 172 320 |
-| + | 16 082 609 |  | 23 122 799 | 654 638 |  | 39 860 046 |
-| Total des AE prévues en LFI | 755 445 607 | 9 526 235 | 1 309 601 945 | 38 801 387 | 2 113 375 174 | 2 113 375 174 |
-| Total des AE consommées | 656 758 866 | 1 632 255 | 778 221 432 | 128 783 569 |  | 1 565 396 122 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2018 | 239 200 |  | 218 591 142 |  | 218 830 342 | 218 830 342 |
+| + | Consommation 2018 | 5 269 182 |  | 188 315 122 |  |  | 193 584 304 |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI 2018 |  |  | 5 400 008 |  | 5 400 008 | 5 400 008 |
+| + | Consommation 2018 | 9 000 |  | -56 845 487 | 75 000 000 |  | 18 163 513 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2018 |  |  | 135 956 507 |  | 135 956 507 | 135 956 507 |
+| + | Consommation 2018 | 29 880 |  | -143 880 423 |  |  | -143 850 543 |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI 2018 | 40 000 | 200 000 | 394 482 277 |  | 394 722 277 | 394 722 277 |
+| + | Consommation 2018 | 1 555 583 | 92 295 | 322 434 009 |  |  | 324 081 887 |
+| 25 – Protection sociale | Prévision LFI 2018 |  |  | 480 392 865 |  | 480 392 865 | 480 392 865 |
+| + | Consommation 2018 | 96 063 |  | 480 688 434 |  |  | 480 784 497 |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2018 | 190 574 302 | 9 326 235 | 42 183 666 |  | 242 084 203 | 242 084 203 |
+| + | Consommation 2018 | 202 761 626 | 1 539 960 | -32 389 593 | -11 358 |  | 171 900 635 |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | Prévision LFI 2018 | 551 719 785 |  | 295 480 | 38 801 387 | 590 816 652 | 590 816 652 |
+| + | Consommation 2018 | 430 954 923 |  | -3 223 429 | 53 140 289 |  | 480 871 783 |
+| + interventions |  |  |  |  |  |  |  |
+| 28 – Pêche et aquaculture | Prévision LFI 2018 | 12 872 320 |  | 32 300 000 |  | 45 172 320 | 45 172 320 |
+| + | Consommation 2018 | 16 082 609 |  | 23 122 799 | 654 638 |  | 39 860 046 |
+| Total des AE prévues en LFI |  | 755 445 607 | 9 526 235 | 1 309 601 945 | 38 801 387 | 2 113 375 174 | 2 113 375 174 |
+| Total des AE consommées |  | 656 758 866 | 1 632 255 | 778 221 432 | 128 783 569 |  | 1 565 396 122 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1117,30 +1117,30 @@ En 2019, pour 5 093 inspections programmées (en mer et au débarquement), 4 540
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t136 pages=35 -->
+<!-- tableau id=p035-t136 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Adaptation des filières à l'évolution des marchés | 239 200 |  | 219 050 647 |  | 219 289 847 | 219 289 847 |
-| + | 5 282 943 |  | 217 683 570 |  |  | 222 966 513 |
-| 22 – Gestion des crises et des aléas de la production agricole |  |  | 5 400 008 |  | 5 400 008 | 5 400 008 |
-| + | 30 000 |  | 12 050 000 | 75 000 000 |  | 87 080 000 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles |  |  | 138 565 019 |  | 138 565 019 | 138 565 019 |
-| + | 14 634 |  | 205 990 768 |  |  | 206 005 402 |
-| 24 – Gestion équilibrée et durable des territoires | 40 000 | 200 000 | 471 490 566 |  | 471 730 566 | 471 730 566 |
-| + | 1 662 257 | 45 319 | 458 476 122 |  |  | 460 183 698 |
-| 25 – Protection sociale |  |  | 480 392 865 |  | 480 392 865 | 480 392 865 |
-| + | 96 063 |  | 480 688 434 |  |  | 480 784 497 |
-| 26 – Gestion durable de la forêt et développement de la filière bois | 190 573 564 | 10 599 686 | 69 125 078 |  | 270 298 328 | 270 298 328 |
-| + | 203 148 364 | 954 971 | 64 520 403 |  |  | 268 623 738 |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | 551 719 785 |  | 295 480 | 38 801 387 | 590 816 652 | 590 816 652 |
-| + | 433 439 468 |  | 7 631 842 | 53 140 289 |  | 494 211 599 |
-| interventions |  |  |  |  |  |  |
-| 28 – Pêche et aquaculture | 12 881 889 |  | 32 300 000 |  | 45 181 889 | 45 181 889 |
-| + | 12 207 660 |  | 11 291 786 | 654 638 |  | 24 154 084 |
-| Total des CP prévus en LFI | 755 454 438 | 10 799 686 | 1 416 619 663 | 38 801 387 | 2 221 675 174 | 2 221 675 174 |
-| Total des CP consommés | 655 881 389 | 1 000 290 | 1 458 332 925 | 128 794 927 |  | 2 244 009 531 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2018 | 239 200 |  | 219 050 647 |  | 219 289 847 | 219 289 847 |
+| + | Consommation 2018 | 5 282 943 |  | 217 683 570 |  |  | 222 966 513 |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI 2018 |  |  | 5 400 008 |  | 5 400 008 | 5 400 008 |
+| + | Consommation 2018 | 30 000 |  | 12 050 000 | 75 000 000 |  | 87 080 000 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2018 |  |  | 138 565 019 |  | 138 565 019 | 138 565 019 |
+| + | Consommation 2018 | 14 634 |  | 205 990 768 |  |  | 206 005 402 |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI 2018 | 40 000 | 200 000 | 471 490 566 |  | 471 730 566 | 471 730 566 |
+| + | Consommation 2018 | 1 662 257 | 45 319 | 458 476 122 |  |  | 460 183 698 |
+| 25 – Protection sociale | Prévision LFI 2018 |  |  | 480 392 865 |  | 480 392 865 | 480 392 865 |
+| + | Consommation 2018 | 96 063 |  | 480 688 434 |  |  | 480 784 497 |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2018 | 190 573 564 | 10 599 686 | 69 125 078 |  | 270 298 328 | 270 298 328 |
+| + | Consommation 2018 | 203 148 364 | 954 971 | 64 520 403 |  |  | 268 623 738 |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | Prévision LFI 2018 | 551 719 785 |  | 295 480 | 38 801 387 | 590 816 652 | 590 816 652 |
+| + | Consommation 2018 | 433 439 468 |  | 7 631 842 | 53 140 289 |  | 494 211 599 |
+| + interventions |  |  |  |  |  |  |  |
+| 28 – Pêche et aquaculture | Prévision LFI 2018 | 12 881 889 |  | 32 300 000 |  | 45 181 889 | 45 181 889 |
+| + | Consommation 2018 | 12 207 660 |  | 11 291 786 | 654 638 |  | 24 154 084 |
+| Total des CP prévus en LFI |  | 755 454 438 | 10 799 686 | 1 416 619 663 | 38 801 387 | 2 221 675 174 | 2 221 675 174 |
+| Total des CP consommés |  | 655 881 389 | 1 000 290 | 1 458 332 925 | 128 794 927 |  | 2 244 009 531 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1397,33 +1397,33 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p045-t264 pages=45 -->
+<!-- tableau id=p045-t264 pages=45 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Adaptation des filières à l'évolution des marchés |  | 220 570 000 | 220 570 000 |  | 220 970 000 | 220 970 000 |
-| + |  | 196 412 395 | 196 412 395 |  | 190 588 258 | 190 588 258 |
-| 22 – Gestion des crises et des aléas de la production agricole |  | 5 374 381 | 5 374 381 |  | 5 374 381 | 5 374 381 |
-| + |  | 81 958 998 | 81 958 998 |  | 88 087 635 | 88 087 635 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles |  | 124 197 183 | 124 197 183 |  | 157 058 460 | 157 058 460 |
-| + |  | 119 362 217 | 119 362 217 |  | 204 703 429 | 204 703 429 |
-| 24 – Gestion équilibrée et durable des territoires |  | 398 021 554 | 398 021 554 |  | 439 040 720 | 439 040 720 |
-| + |  | 357 881 331 | 357 881 331 |  | 427 642 739 | 427 642 739 |
-| 25 – Protection sociale |  | 134 892 865 | 134 892 865 |  | 134 892 865 | 134 892 865 |
-| + |  | 178 005 589 | 178 005 589 |  | 177 988 704 | 177 988 704 |
-| 26 – Gestion durable de la forêt et développement de la filière bois |  | 245 344 253 | 245 344 253 |  | 253 275 628 | 253 275 628 |
-| + |  | 215 259 468 | 215 259 468 |  | 227 639 819 | 227 639 819 |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des |  | 500 978 831 | 500 978 831 |  | 500 978 831 | 500 978 831 |
-| + |  | 420 058 413 | 420 058 413 |  | 415 966 415 | 415 966 415 |
-| interventions |  |  |  |  |  |  |
-| 28 – Pêche et aquaculture |  | 49 699 320 | 49 699 320 |  | 49 708 889 | 49 708 889 |
-| + |  | 40 277 124 | 40 277 124 |  | 35 130 318 | 35 130 318 |
-| Total des crédits prévus en LFI * |  | 1 679 078 387 | 1 679 078 387 |  | 1 761 299 774 | 1 761 299 774 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+22 584 611 | \+22 584 611 |  | \+21 402 722 | \+21 402 722 |
-| Total des crédits ouverts |  | 1 701 662 998 | 1 701 662 998 |  | 1 782 702 496 | 1 782 702 496 |
-| Total des crédits consommés |  | 1 609 215 535 | 1 609 215 535 |  | 1 767 747 317 | 1 767 747 317 |
-| Crédits ouverts - crédits consommés |  | \+92 447 463 | \+92 447 463 |  | \+14 955 179 | \+14 955 179 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI |  | 220 570 000 | 220 570 000 |  | 220 970 000 | 220 970 000 |
+| + | Consommation |  | 196 412 395 | 196 412 395 |  | 190 588 258 | 190 588 258 |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI |  | 5 374 381 | 5 374 381 |  | 5 374 381 | 5 374 381 |
+| + | Consommation |  | 81 958 998 | 81 958 998 |  | 88 087 635 | 88 087 635 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI |  | 124 197 183 | 124 197 183 |  | 157 058 460 | 157 058 460 |
+| + | Consommation |  | 119 362 217 | 119 362 217 |  | 204 703 429 | 204 703 429 |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI |  | 398 021 554 | 398 021 554 |  | 439 040 720 | 439 040 720 |
+| + | Consommation |  | 357 881 331 | 357 881 331 |  | 427 642 739 | 427 642 739 |
+| 25 – Protection sociale | Prévision LFI |  | 134 892 865 | 134 892 865 |  | 134 892 865 | 134 892 865 |
+| + | Consommation |  | 178 005 589 | 178 005 589 |  | 177 988 704 | 177 988 704 |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI |  | 245 344 253 | 245 344 253 |  | 253 275 628 | 253 275 628 |
+| + | Consommation |  | 215 259 468 | 215 259 468 |  | 227 639 819 | 227 639 819 |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des | Prévision LFI |  | 500 978 831 | 500 978 831 |  | 500 978 831 | 500 978 831 |
+| + | Consommation |  | 420 058 413 | 420 058 413 |  | 415 966 415 | 415 966 415 |
+| + interventions |  |  |  |  |  |  |  |
+| 28 – Pêche et aquaculture | Prévision LFI |  | 49 699 320 | 49 699 320 |  | 49 708 889 | 49 708 889 |
+| + | Consommation |  | 40 277 124 | 40 277 124 |  | 35 130 318 | 35 130 318 |
+| Total des crédits prévus en LFI * |  |  | 1 679 078 387 | 1 679 078 387 |  | 1 761 299 774 | 1 761 299 774 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+22 584 611 | \+22 584 611 |  | \+21 402 722 | \+21 402 722 |
+| Total des crédits ouverts |  |  | 1 701 662 998 | 1 701 662 998 |  | 1 782 702 496 | 1 782 702 496 |
+| Total des crédits consommés |  |  | 1 609 215 535 | 1 609 215 535 |  | 1 767 747 317 | 1 767 747 317 |
+| Crédits ouverts - crédits consommés |  |  | \+92 447 463 | \+92 447 463 |  | \+14 955 179 | \+14 955 179 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3004,38 +3004,38 @@ Le détail est précisé opérateur par opérateur dans le RAP opérateurs, en c
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p080-t182 pages=80 -->
+<!-- tableau id=p080-t182 pages=80 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ASP - Agence de services et de paiement |  | 1 760 | 307 | 7 | 0 | 0 |
-| + | 0 | 1 777 | 406 | 0 | 0 | 0 |
-| + | 0 | 1 795 | 204 | 3 | 0 | 0 |
-| CNPF - Centre national de la propriété forestière |  | 348 | 104 | 0 | 0 | 3 |
-| + | 0 | 345 | 105 | 0 | 0 | 0 |
-| + | 0 | 345 | 111 | 0 | 0 | 3 |
-| FranceAgriMer |  | 1 029 | 10 | 10 | 0 | 0 |
-| + | 0 | 1 030 | 10 | 10 | 0 | 0 |
-| + | 0 | 1 024 | 11 | 11 | 0 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de |  | 16 | 0 | 0 | 0 | 0 |
-| + | 0 | 16 | 0 | 0 | 0 | 0 |
-| + l'agriculture biologique | 0 | 17 | 2 | 0 | 0 | 0 |
-| IFCE - Institut français du cheval et de l'équitation |  | 746 | 13 | 0 | 11 | 0 |
-| + | 0 | 709 | 16 | 0 | 0 | 0 |
-| + | 0 | 709 | 13 | 0 | 11 | 0 |
-| INAO - Institut national de l'origine et de la qualité |  | 233 | 0 | 0 | 0 | 0 |
-| + | 0 | 235 | 0 | 0 | 0 | 0 |
-| + | 0 | 236 | 0 | 0 | 0 | 0 |
-| ODEADOM - Office de développement de l'économie agricole d'Outre-mer |  | 40 | 0 | 0 | 0 | 0 |
-| + | 0 | 41 | 0 | 0 | 0 | 0 |
-| + | 0 | 38 | 0 | 0 | 0 | 0 |
-| ONF - Office national des forêts |  | 8 441 | 597 | 597 | 0 | 0 |
-| + | 0 | 8 536 | 380 | 0 | 0 | 0 |
-| + | 0 | 8 059 | 492 | 144 | 348 | 0 |
-| Total |  | 12 613 | 1 031 | 614 | 11 | 3 |
-| + | 0 | 12 689 | 917 | 10 | 0 | 0 |
-| + | 0 | 12 223 | 833 | 158 | 359 | 3 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ASP - Agence de services et de paiement | Réalisation 2018 |  | 1 760 | 307 | 7 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 777 | 406 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 795 | 204 | 3 | 0 | 0 |
+| CNPF - Centre national de la propriété forestière | Réalisation 2018 |  | 348 | 104 | 0 | 0 | 3 |
+| + | Prévision 2019 | 0 | 345 | 105 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 345 | 111 | 0 | 0 | 3 |
+| FranceAgriMer | Réalisation 2018 |  | 1 029 | 10 | 10 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 030 | 10 | 10 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 024 | 11 | 11 | 0 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de | Réalisation 2018 |  | 16 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 16 | 0 | 0 | 0 | 0 |
+| + l'agriculture biologique | Réalisation 2019 | 0 | 17 | 2 | 0 | 0 | 0 |
+| IFCE - Institut français du cheval et de l'équitation | Réalisation 2018 |  | 746 | 13 | 0 | 11 | 0 |
+| + | Prévision 2019 | 0 | 709 | 16 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 709 | 13 | 0 | 11 | 0 |
+| INAO - Institut national de l'origine et de la qualité | Réalisation 2018 |  | 233 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 235 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 236 | 0 | 0 | 0 | 0 |
+| ODEADOM - Office de développement de l'économie agricole d'Outre-mer | Réalisation 2018 |  | 40 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 41 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 38 | 0 | 0 | 0 | 0 |
+| ONF - Office national des forêts | Réalisation 2018 |  | 8 441 | 597 | 597 | 0 | 0 |
+| + | Prévision 2019 | 0 | 8 536 | 380 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 8 059 | 492 | 144 | 348 | 0 |
+| Total | Réalisation 2018 |  | 12 613 | 1 031 | 614 | 11 | 3 |
+| + | Prévision 2019 | 0 | 12 689 | 917 | 10 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 12 223 | 833 | 158 | 359 | 3 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -3323,29 +3323,29 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p087-t394 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t394 pages=87 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 - Dépenses pour gestion des interventions | 0 | 6 473 | 6 349 | 5 295 | 5 295 | 647 | 479 | 12 415 | 12 123 |
-| + | 0 | 6 878 | 6 972 | 20 829 | 20 829 | 633 | 246 | 28 340 | 28 046 |
-| 02 - Dépenses immobilières | 0 | 13 373 | 11 919 | 0 | 0 | 2 522 | 3 456 | 15 895 | 15 375 |
-| + | 0 | 11 190 | 12 086 | 0 | 0 | 1 363 | 1 922 | 12 553 | 14 007 |
-| 03 - Dépenses affectées aux contrôles | 0 | 5 871 | 6 491 | 0 | 0 | 480 | 480 | 6 351 | 6 971 |
-| + | 0 | 4 826 | 5 082 | 0 | 0 | 431 | 385 | 5 256 | 5 467 |
-| 04 - Dépenses support | 0 | 12 527 | 11 814 | 0 | 0 | 2 458 | 2 655 | 14 985 | 14 469 |
-| + | 0 | 8 714 | 8 512 | 0 | 0 | 2 320 | 2 251 | 11 034 | 10 763 |
-| 05 - Masse salariale | 142 313 | 0 | 0 | 0 | 0 | 0 | 0 | 142 313 | 142 313 |
-| + | 141 035 | 0 | 0 | 0 | 0 | 0 | 0 | 141 035 | 141 035 |
-| 06 - Informatique : | 0 | 14 926 | 12 982 | 0 | 0 | 2 985 | 3 157 | 17 911 | 16 139 |
-| + infrastructure et architecture | 0 | 11 316 | 10 869 | 0 | 0 | 3 272 | 3 024 | 14 589 | 13 893 |
-| 07 - Informatique opérationnelle | 0 | 14 271 | 12 800 | 0 | 0 | 30 290 | 36 806 | 44 561 | 49 606 |
-| + | 0 | 9 594 | 12 551 | 0 | 0 | 32 786 | 35 779 | 42 380 | 48 329 |
-| 08 - Dépenses remboursables | 0 | 20 463 | 21 282 | 0 | 0 | 273 | 320 | 20 736 | 21 602 |
-| + | 0 | 23 278 | 22 778 | 0 | 0 | 10 | 5 | 23 287 | 22 783 |
-| Total | 142 313 | 87 904 | 83 637 | 5 295 | 5 295 | 39 655 | 47 353 | 275 167 | 278 598 |
-| + | 141 035 | 75 796 | 78 849 | 20 829 | 20 829 | 40 814 | 43 612 | 278 474 | 284 324 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 - Dépenses pour gestion des interventions | Budget initial | 0 | 6 473 | 6 349 | 5 295 | 5 295 | 647 | 479 | 12 415 | 12 123 |
+| + | Compte financier * | 0 | 6 878 | 6 972 | 20 829 | 20 829 | 633 | 246 | 28 340 | 28 046 |
+| 02 - Dépenses immobilières | Budget initial | 0 | 13 373 | 11 919 | 0 | 0 | 2 522 | 3 456 | 15 895 | 15 375 |
+| + | Compte financier * | 0 | 11 190 | 12 086 | 0 | 0 | 1 363 | 1 922 | 12 553 | 14 007 |
+| 03 - Dépenses affectées aux contrôles | Budget initial | 0 | 5 871 | 6 491 | 0 | 0 | 480 | 480 | 6 351 | 6 971 |
+| + | Compte financier * | 0 | 4 826 | 5 082 | 0 | 0 | 431 | 385 | 5 256 | 5 467 |
+| 04 - Dépenses support | Budget initial | 0 | 12 527 | 11 814 | 0 | 0 | 2 458 | 2 655 | 14 985 | 14 469 |
+| + | Compte financier * | 0 | 8 714 | 8 512 | 0 | 0 | 2 320 | 2 251 | 11 034 | 10 763 |
+| 05 - Masse salariale | Budget initial | 142 313 | 0 | 0 | 0 | 0 | 0 | 0 | 142 313 | 142 313 |
+| + | Compte financier * | 141 035 | 0 | 0 | 0 | 0 | 0 | 0 | 141 035 | 141 035 |
+| 06 - Informatique : | Budget initial | 0 | 14 926 | 12 982 | 0 | 0 | 2 985 | 3 157 | 17 911 | 16 139 |
+| + infrastructure et architecture | Compte financier * | 0 | 11 316 | 10 869 | 0 | 0 | 3 272 | 3 024 | 14 589 | 13 893 |
+| 07 - Informatique opérationnelle | Budget initial | 0 | 14 271 | 12 800 | 0 | 0 | 30 290 | 36 806 | 44 561 | 49 606 |
+| + | Compte financier * | 0 | 9 594 | 12 551 | 0 | 0 | 32 786 | 35 779 | 42 380 | 48 329 |
+| 08 - Dépenses remboursables | Budget initial | 0 | 20 463 | 21 282 | 0 | 0 | 273 | 320 | 20 736 | 21 602 |
+| + | Compte financier * | 0 | 23 278 | 22 778 | 0 | 0 | 10 | 5 | 23 287 | 22 783 |
+| Total | Budget initial | 142 313 | 87 904 | 83 637 | 5 295 | 5 295 | 39 655 | 47 353 | 275 167 | 278 598 |
+| + | Compte financier * | 141 035 | 75 796 | 78 849 | 20 829 | 20 829 | 40 814 | 43 612 | 278 474 | 284 324 |
 
 * Voté
 <!-- /tableau -->
@@ -3577,21 +3577,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p092-t394 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t394 pages=92 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 - Ressources humaines | 28 004 | 217 | 217 | 0 | 0 | 0 | 0 | 28 221 | 28 221 |
-| + | 26 877 | 190 | 194 | 0 | 0 | 0 | 0 | 27 068 | 27 071 |
-| 02 - Immobilier | 0 | 1 441 | 1 435 | 0 | 0 | 214 | 214 | 1 655 | 1 649 |
-| + | 0 | 1 357 | 1 355 | 0 | 0 | 419 | 418 | 1 776 | 1 774 |
-| 03 - Informatique | 0 | 594 | 592 | 0 | 0 | 256 | 256 | 850 | 848 |
-| + | 0 | 515 | 504 | 0 | 0 | 239 | 231 | 753 | 735 |
-| 04 - Moyens généraux | 0 | 4 849 | 4 971 | 0 | 0 | 520 | 545 | 5 369 | 5 516 |
-| + | 0 | 4 155 | 4 231 | 0 | 0 | 459 | 491 | 4 614 | 4 721 |
-| Total | 28 004 | 7 101 | 7 215 | 0 | 0 | 990 | 1 015 | 36 095 | 36 234 |
-| + | 26 877 | 6 218 | 6 284 | 0 | 0 | 1 117 | 1 140 | 34 212 | 34 300 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 - Ressources humaines | Budget initial | 28 004 | 217 | 217 | 0 | 0 | 0 | 0 | 28 221 | 28 221 |
+| + | Compte financier * | 26 877 | 190 | 194 | 0 | 0 | 0 | 0 | 27 068 | 27 071 |
+| 02 - Immobilier | Budget initial | 0 | 1 441 | 1 435 | 0 | 0 | 214 | 214 | 1 655 | 1 649 |
+| + | Compte financier * | 0 | 1 357 | 1 355 | 0 | 0 | 419 | 418 | 1 776 | 1 774 |
+| 03 - Informatique | Budget initial | 0 | 594 | 592 | 0 | 0 | 256 | 256 | 850 | 848 |
+| + | Compte financier * | 0 | 515 | 504 | 0 | 0 | 239 | 231 | 753 | 735 |
+| 04 - Moyens généraux | Budget initial | 0 | 4 849 | 4 971 | 0 | 0 | 520 | 545 | 5 369 | 5 516 |
+| + | Compte financier * | 0 | 4 155 | 4 231 | 0 | 0 | 459 | 491 | 4 614 | 4 721 |
+| Total | Budget initial | 28 004 | 7 101 | 7 215 | 0 | 0 | 990 | 1 015 | 36 095 | 36 234 |
+| + | Compte financier * | 26 877 | 6 218 | 6 284 | 0 | 0 | 1 117 | 1 140 | 34 212 | 34 300 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -3829,33 +3829,33 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p097-t709 pages=97-98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p097-t709 pages=97-98 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Immobilier | 0 | 8 479 | 19 275 | 0 | 0 | 458 | 383 | 8 937 | 19 658 |
-| + | 0 | 7 803 | 19 070 | 0 | 0 | 9 | 18 | 7 812 | 19 088 |
-| 02 Informatique | 0 | 3 533 | 3 117 | 0 | 0 | 7 526 | 7 743 | 11 059 | 10 860 |
-| + | 0 | 3 697 | 3 269 | 0 | 0 | 7 230 | 6 757 | 10 928 | 10 026 |
-| 03 Moyens généraux | 0 | 10 386 | 8 997 | 0 | 0 | 695 | 695 | 11 081 | 9 692 |
-| + | 0 | 8 590 | 7 541 | 0 | 0 | 615 | 481 | 9 205 | 8 022 |
-| 04 Ressources humaines | 80 609 | 770 | 770 | 0 | 0 | 0 | 0 | 81 379 | 81 379 |
-| + | 77 400 | 929 | 606 | 0 | 0 | 0 | 0 | 78 329 | 78 006 |
-| 05 Ecophyto | 0 | 1 100 | 1 000 | 0 | 0 | 0 | 0 | 1 100 | 1 000 |
-| + | 0 | 163 | 264 | 0 | 0 | 0 | 0 | 163 | 264 |
-| 06 Expadon | 0 | 1 025 | 1 252 | 0 | 0 | 2 626 | 3 123 | 3 651 | 4 375 |
-| + | 0 | 1 024 | 816 | 0 | 0 | 2 686 | 2 348 | 3 710 | 3 164 |
-| 07 Interventions | 0 | 0 | 0 | 140 835 | 144 782 | 0 | 0 | 140 835 | 144 782 |
-| + | 0 | 0 | 0 | 133 341 | 122 818 | 0 | 0 | 133 341 | 122 818 |
-| 08 Service public à l'équarrissage | 0 | 3 700 | 3 700 | 0 | 0 | 0 | 0 | 3 700 | 3 700 |
-| + | 0 | 3 937 | 3 937 | 0 | 0 | 0 | 0 | 3 937 | 3 937 |
-| 09 Remboursement TFA lait | 0 | 100 | 100 | 0 | 0 | 0 | 0 | 100 | 100 |
-| + | 0 | 142 | 142 | 0 | 0 | 0 | 0 | 142 | 142 |
-| 10 CERTIVETO | 0 | 850 | 850 | 0 | 0 | 0 | 0 | 850 | 850 |
-| + | 0 | 693 | 693 | 0 | 0 | 0 | 0 | 693 | 693 |
-| Total | 80 609 | 29 943 | 39 061 | 140 835 | 144 782 | 11 305 | 11 944 | 262 692 | 276 396 |
-| + | 77 400 | 26 977 | 36 338 | 133 341 | 122 818 | 10 540 | 9 604 | 248 258 | 246 160 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Immobilier | Budget initial | 0 | 8 479 | 19 275 | 0 | 0 | 458 | 383 | 8 937 | 19 658 |
+| + | Compte financier * | 0 | 7 803 | 19 070 | 0 | 0 | 9 | 18 | 7 812 | 19 088 |
+| 02 Informatique | Budget initial | 0 | 3 533 | 3 117 | 0 | 0 | 7 526 | 7 743 | 11 059 | 10 860 |
+| + | Compte financier * | 0 | 3 697 | 3 269 | 0 | 0 | 7 230 | 6 757 | 10 928 | 10 026 |
+| 03 Moyens généraux | Budget initial | 0 | 10 386 | 8 997 | 0 | 0 | 695 | 695 | 11 081 | 9 692 |
+| + | Compte financier * | 0 | 8 590 | 7 541 | 0 | 0 | 615 | 481 | 9 205 | 8 022 |
+| 04 Ressources humaines | Budget initial | 80 609 | 770 | 770 | 0 | 0 | 0 | 0 | 81 379 | 81 379 |
+| + | Compte financier * | 77 400 | 929 | 606 | 0 | 0 | 0 | 0 | 78 329 | 78 006 |
+| 05 Ecophyto | Budget initial | 0 | 1 100 | 1 000 | 0 | 0 | 0 | 0 | 1 100 | 1 000 |
+| + | Compte financier * | 0 | 163 | 264 | 0 | 0 | 0 | 0 | 163 | 264 |
+| 06 Expadon | Budget initial | 0 | 1 025 | 1 252 | 0 | 0 | 2 626 | 3 123 | 3 651 | 4 375 |
+| + | Compte financier * | 0 | 1 024 | 816 | 0 | 0 | 2 686 | 2 348 | 3 710 | 3 164 |
+| 07 Interventions | Budget initial | 0 | 0 | 0 | 140 835 | 144 782 | 0 | 0 | 140 835 | 144 782 |
+| + | Compte financier * | 0 | 0 | 0 | 133 341 | 122 818 | 0 | 0 | 133 341 | 122 818 |
+| 08 Service public à l'équarrissage | Budget initial | 0 | 3 700 | 3 700 | 0 | 0 | 0 | 0 | 3 700 | 3 700 |
+| + | Compte financier * | 0 | 3 937 | 3 937 | 0 | 0 | 0 | 0 | 3 937 | 3 937 |
+| 09 Remboursement TFA lait | Budget initial | 0 | 100 | 100 | 0 | 0 | 0 | 0 | 100 | 100 |
+| + | Compte financier * | 0 | 142 | 142 | 0 | 0 | 0 | 0 | 142 | 142 |
+| 10 CERTIVETO | Budget initial | 0 | 850 | 850 | 0 | 0 | 0 | 0 | 850 | 850 |
+| + | Compte financier * | 0 | 693 | 693 | 0 | 0 | 0 | 0 | 693 | 693 |
+| Total | Budget initial | 80 609 | 29 943 | 39 061 | 140 835 | 144 782 | 11 305 | 11 944 | 262 692 | 276 396 |
+| + | Compte financier * | 77 400 | 26 977 | 36 338 | 133 341 | 122 818 | 10 540 | 9 604 | 248 258 | 246 160 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -4064,22 +4064,22 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p102-t568 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t568 pages=102 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1- Promotion et communication | 181 | 1 438 | 1 438 | 0 | 0 | 0 | 0 | 1 619 | 1 619 |
-| + | 86 | 1 808 | 1 742 | 0 | 0 | 0 | 0 | 1 894 | 1 828 |
-| 2- Structuration des filières | 283 | 300 | 300 | 8 000 | 6 689 | 0 | 0 | 8 583 | 7 272 |
-| + | 102 | 122 | 122 | 7 901 | 5 525 | 0 | 0 | 8 125 | 5 749 |
-| 3- Observatoire national de l'agriculture | 579 | 180 | 280 | 0 | 0 | 400 | 400 | 1 159 | 1 259 |
-| + | 288 | 91 | 88 | 0 | 0 | 386 | 370 | 765 | 747 |
-| biologique |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 429 | 678 | 678 | 0 | 0 | 10 | 10 | 1 117 | 1 117 |
-| + | 842 | 575 | 576 | 0 | 0 | 21 | 21 | 1 437 | 1 439 |
-| Total | 1 472 | 2 596 | 2 696 | 8 000 | 6 689 | 410 | 410 | 12 478 | 11 267 |
-| + | 1 318 | 2 596 | 2 528 | 7 901 | 5 525 | 407 | 391 | 12 221 | 9 763 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1- Promotion et communication | Budget initial | 181 | 1 438 | 1 438 | 0 | 0 | 0 | 0 | 1 619 | 1 619 |
+| + | Compte financier * | 86 | 1 808 | 1 742 | 0 | 0 | 0 | 0 | 1 894 | 1 828 |
+| 2- Structuration des filières | Budget initial | 283 | 300 | 300 | 8 000 | 6 689 | 0 | 0 | 8 583 | 7 272 |
+| + | Compte financier * | 102 | 122 | 122 | 7 901 | 5 525 | 0 | 0 | 8 125 | 5 749 |
+| 3- Observatoire national de l'agriculture | Budget initial | 579 | 180 | 280 | 0 | 0 | 400 | 400 | 1 159 | 1 259 |
+| + | Compte financier * | 288 | 91 | 88 | 0 | 0 | 386 | 370 | 765 | 747 |
+| + biologique |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 429 | 678 | 678 | 0 | 0 | 10 | 10 | 1 117 | 1 117 |
+| + | Compte financier * | 842 | 575 | 576 | 0 | 0 | 21 | 21 | 1 437 | 1 439 |
+| Total | Budget initial | 1 472 | 2 596 | 2 696 | 8 000 | 6 689 | 410 | 410 | 12 478 | 11 267 |
+| + | Compte financier * | 1 318 | 2 596 | 2 528 | 7 901 | 5 525 | 407 | 391 | 12 221 | 9 763 |
 
 * Voté
 <!-- /tableau -->
@@ -4300,41 +4300,41 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p107-t557 pages=107-108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p107-t557 pages=107-108 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 - Expertise | 0 | 54 | 54 | 0 | 0 | 0 | 0 | 54 | 54 |
-| + règlementaire et soutien à la filière | 0 | 64 | 64 | 0 | 0 | 0 | 0 | 64 | 64 |
-| 02 - Éclairer les | 0 | 287 | 282 | 0 | 0 | 0 | 0 | 287 | 282 |
-| + décisions, contribuer a l'élaboration des stratégies de la filière équine | 0 | 483 | 517 | 0 | 0 | 0 | 0 | 483 | 517 |
-| 03 - Former les | 0 | 1 048 | 1 030 | 0 | 0 | 0 | 0 | 1 048 | 1 030 |
-| + compétences utiles aux acteurs professionnels de la filière | 0 | 967 | 856 | 0 | 0 | 1 | 1 | 967 | 858 |
-| 04 - Devenir l'institut | 0 | 1 687 | 1 658 | 0 | 0 | 0 | 0 | 1 687 | 1 658 |
-| + technique de référence de la filière équine | 0 | 1 626 | 1 557 | 0 | 0 | 2 | 6 | 1 628 | 1 562 |
-| 05 - Contribuer au | 0 | 485 | 476 | 0 | 0 | 0 | 0 | 485 | 476 |
-| + développement de la pratique des sports équestres | 0 | 427 | 460 | 0 | 0 | 0 | 0 | 427 | 460 |
-| 06 - Sécuriser la | 0 | 4 411 | 4 334 | 0 | 0 | 0 | 0 | 4 411 | 4 334 |
-| + traçabilité zootechnique et sanitaire des équidés | 0 | 3 878 | 3 637 | 0 | 0 | 0 | 0 | 3 878 | 3 637 |
-| 07 - Valoriser le patrimoine équestre | 0 | 992 | 975 | 0 | 0 | 0 | 0 | 992 | 975 |
-| + | 0 | 965 | 895 | 0 | 0 | 177 | 221 | 1 142 | 1 116 |
-| français |  |  |  |  |  |  |  |  |  |
-| 08 - Moderniser le fonctionnement et la | 0 | 412 | 412 | 0 | 0 | 0 | 0 | 412 | 412 |
-| + | 0 | 1 182 | 1 333 | 0 | 0 | 0 | 0 | 1 182 | 1 333 |
-| gouvernance de l’IFCE |  |  |  |  |  |  |  |  |  |
-| 09 - Achat et entretien des chevaux | 0 | 770 | 757 | 0 | 0 | 430 | 430 | 1 200 | 1 187 |
-| + | 0 | 151 | 152 | 0 | 0 | 463 | 463 | 614 | 615 |
-| 10 - Immobilier | 0 | 1 567 | 1 708 | 0 | 0 | 5 107 | 3 175 | 6 674 | 4 883 |
-| + | 0 | 1 725 | 1 837 | 0 | 0 | 870 | 1 044 | 2 595 | 2 882 |
-| 11 - Ressources humaines | 44 079 | 2 155 | 2 118 | 0 | 0 | 0 | 0 | 46 234 | 46 197 |
-| + | 42 283 | 1 918 | 1 783 | 0 | 0 | 0 | 0 | 44 201 | 44 066 |
-| 12 - Informatique | 0 | 1 523 | 1 496 | 0 | 0 | 1 654 | 1 355 | 3 177 | 2 851 |
-| + | 0 | 1 101 | 873 | 0 | 0 | 1 636 | 1 619 | 2 737 | 2 492 |
-| 13 - Moyens généraux | 0 | 3 210 | 3 012 | 0 | 0 | 356 | 456 | 3 566 | 3 468 |
-| + | 0 | 3 446 | 3 565 | 0 | 0 | 300 | 547 | 3 746 | 4 112 |
-| Total | 44 079 | 18 601 | 18 312 | 0 | 0 | 7 547 | 5 416 | 70 227 | 67 807 |
-| + | 42 283 | 17 933 | 17 530 | 0 | 0 | 3 448 | 3 901 | 63 664 | 63 713 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 - Expertise | Budget initial | 0 | 54 | 54 | 0 | 0 | 0 | 0 | 54 | 54 |
+| + règlementaire et soutien à la filière | Compte financier * | 0 | 64 | 64 | 0 | 0 | 0 | 0 | 64 | 64 |
+| 02 - Éclairer les | Budget initial | 0 | 287 | 282 | 0 | 0 | 0 | 0 | 287 | 282 |
+| + décisions, contribuer a l'élaboration des stratégies de la filière équine | Compte financier * | 0 | 483 | 517 | 0 | 0 | 0 | 0 | 483 | 517 |
+| 03 - Former les | Budget initial | 0 | 1 048 | 1 030 | 0 | 0 | 0 | 0 | 1 048 | 1 030 |
+| + compétences utiles aux acteurs professionnels de la filière | Compte financier * | 0 | 967 | 856 | 0 | 0 | 1 | 1 | 967 | 858 |
+| 04 - Devenir l'institut | Budget initial | 0 | 1 687 | 1 658 | 0 | 0 | 0 | 0 | 1 687 | 1 658 |
+| + technique de référence de la filière équine | Compte financier * | 0 | 1 626 | 1 557 | 0 | 0 | 2 | 6 | 1 628 | 1 562 |
+| 05 - Contribuer au | Budget initial | 0 | 485 | 476 | 0 | 0 | 0 | 0 | 485 | 476 |
+| + développement de la pratique des sports équestres | Compte financier * | 0 | 427 | 460 | 0 | 0 | 0 | 0 | 427 | 460 |
+| 06 - Sécuriser la | Budget initial | 0 | 4 411 | 4 334 | 0 | 0 | 0 | 0 | 4 411 | 4 334 |
+| + traçabilité zootechnique et sanitaire des équidés | Compte financier * | 0 | 3 878 | 3 637 | 0 | 0 | 0 | 0 | 3 878 | 3 637 |
+| 07 - Valoriser le patrimoine équestre | Budget initial | 0 | 992 | 975 | 0 | 0 | 0 | 0 | 992 | 975 |
+| + | Compte financier * | 0 | 965 | 895 | 0 | 0 | 177 | 221 | 1 142 | 1 116 |
+| + français |  |  |  |  |  |  |  |  |  |  |
+| 08 - Moderniser le fonctionnement et la | Budget initial | 0 | 412 | 412 | 0 | 0 | 0 | 0 | 412 | 412 |
+| + | Compte financier * | 0 | 1 182 | 1 333 | 0 | 0 | 0 | 0 | 1 182 | 1 333 |
+| + gouvernance de l’IFCE |  |  |  |  |  |  |  |  |  |  |
+| 09 - Achat et entretien des chevaux | Budget initial | 0 | 770 | 757 | 0 | 0 | 430 | 430 | 1 200 | 1 187 |
+| + | Compte financier * | 0 | 151 | 152 | 0 | 0 | 463 | 463 | 614 | 615 |
+| 10 - Immobilier | Budget initial | 0 | 1 567 | 1 708 | 0 | 0 | 5 107 | 3 175 | 6 674 | 4 883 |
+| + | Compte financier * | 0 | 1 725 | 1 837 | 0 | 0 | 870 | 1 044 | 2 595 | 2 882 |
+| 11 - Ressources humaines | Budget initial | 44 079 | 2 155 | 2 118 | 0 | 0 | 0 | 0 | 46 234 | 46 197 |
+| + | Compte financier * | 42 283 | 1 918 | 1 783 | 0 | 0 | 0 | 0 | 44 201 | 44 066 |
+| 12 - Informatique | Budget initial | 0 | 1 523 | 1 496 | 0 | 0 | 1 654 | 1 355 | 3 177 | 2 851 |
+| + | Compte financier * | 0 | 1 101 | 873 | 0 | 0 | 1 636 | 1 619 | 2 737 | 2 492 |
+| 13 - Moyens généraux | Budget initial | 0 | 3 210 | 3 012 | 0 | 0 | 356 | 456 | 3 566 | 3 468 |
+| + | Compte financier * | 0 | 3 446 | 3 565 | 0 | 0 | 300 | 547 | 3 746 | 4 112 |
+| Total | Budget initial | 44 079 | 18 601 | 18 312 | 0 | 0 | 7 547 | 5 416 | 70 227 | 67 807 |
+| + | Compte financier * | 42 283 | 17 933 | 17 530 | 0 | 0 | 3 448 | 3 901 | 63 664 | 63 713 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -4528,36 +4528,36 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p112-t141 pages=112 unite="(en milliers d'euros)" -->
+<!-- tableau id=p112-t141 pages=112 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Ressources humaines | 18 573 | 130 | 130 | 0 | 0 | 0 | 0 | 18 703 | 18 703 |
-| + | 17 567 | 136 | 136 | 0 | 0 | 0 | 0 | 17 703 | 17 703 |
-| 02 Experts | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 40 | 40 |
-| + | 36 | 28 | 28 | 0 | 0 | 0 | 0 | 64 | 64 |
-| 03 Immobilier (loyers et charges) | 0 | 2 392 | 2 579 | 0 | 0 | 0 | 0 | 2 392 | 2 579 |
-| + | 0 | 1 784 | 2 242 | 0 | 0 | 0 | 0 | 1 784 | 2 242 |
-| 04 Immobilier (entretien et travaux) | 0 | 15 | 15 | 0 | 0 | 25 | 25 | 40 | 40 |
-| + | 0 | 4 | 3 | 0 | 0 | 0 | 4 | 4 | 7 |
-| 05 Déplacements | 0 | 580 | 580 | 0 | 0 | 0 | 0 | 580 | 580 |
-| + | 0 | 555 | 555 | 0 | 0 | 0 | 0 | 555 | 555 |
-| 06 Locations, entretien, assurances, carburant, | 0 | 135 | 237 | 0 | 0 | 0 | 0 | 135 | 237 |
-| + | 0 | 270 | 242 | 0 | 0 | 11 | 0 | 280 | 242 |
-| péages des véhicules |  |  |  |  |  |  |  |  |  |
-| 07 Protection des SIQO | 0 | 866 | 866 | 0 | 0 | 0 | 0 | 866 | 866 |
-| + | 0 | 728 | 816 | 0 | 0 | 0 | 0 | 728 | 816 |
-| 08 Communication | 0 | 111 | 111 | 0 | 0 | 0 | 0 | 111 | 111 |
-| + | 0 | 122 | 69 | 0 | 0 | 0 | 0 | 122 | 69 |
-| 09 Informatique | 0 | 240 | 240 | 0 | 0 | 220 | 220 | 460 | 460 |
-| + | 0 | 274 | 218 | 0 | 0 | 184 | 249 | 459 | 467 |
-| 10 Autres dépenses | 0 | 514 | 459 | 0 | 0 | 30 | 30 | 544 | 489 |
-| + | 0 | 571 | 521 | 0 | 0 | 57 | 62 | 628 | 583 |
-| 12 Coopération internationale | 0 | 15 | 15 | 0 | 0 | 0 | 0 | 15 | 15 |
-| + | 0 | 21 | 21 | 0 | 0 | 0 | 0 | 21 | 21 |
-| Total | 18 613 | 4 998 | 5 232 | 0 | 0 | 275 | 275 | 23 886 | 24 120 |
-| + | 17 603 | 4 493 | 4 851 | 0 | 0 | 252 | 314 | 22 347 | 22 768 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Ressources humaines | Budget initial | 18 573 | 130 | 130 | 0 | 0 | 0 | 0 | 18 703 | 18 703 |
+| + | Compte financier * | 17 567 | 136 | 136 | 0 | 0 | 0 | 0 | 17 703 | 17 703 |
+| 02 Experts | Budget initial | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 40 | 40 |
+| + | Compte financier * | 36 | 28 | 28 | 0 | 0 | 0 | 0 | 64 | 64 |
+| 03 Immobilier (loyers et charges) | Budget initial | 0 | 2 392 | 2 579 | 0 | 0 | 0 | 0 | 2 392 | 2 579 |
+| + | Compte financier * | 0 | 1 784 | 2 242 | 0 | 0 | 0 | 0 | 1 784 | 2 242 |
+| 04 Immobilier (entretien et travaux) | Budget initial | 0 | 15 | 15 | 0 | 0 | 25 | 25 | 40 | 40 |
+| + | Compte financier * | 0 | 4 | 3 | 0 | 0 | 0 | 4 | 4 | 7 |
+| 05 Déplacements | Budget initial | 0 | 580 | 580 | 0 | 0 | 0 | 0 | 580 | 580 |
+| + | Compte financier * | 0 | 555 | 555 | 0 | 0 | 0 | 0 | 555 | 555 |
+| 06 Locations, entretien, assurances, carburant, | Budget initial | 0 | 135 | 237 | 0 | 0 | 0 | 0 | 135 | 237 |
+| + | Compte financier * | 0 | 270 | 242 | 0 | 0 | 11 | 0 | 280 | 242 |
+| + péages des véhicules |  |  |  |  |  |  |  |  |  |  |
+| 07 Protection des SIQO | Budget initial | 0 | 866 | 866 | 0 | 0 | 0 | 0 | 866 | 866 |
+| + | Compte financier * | 0 | 728 | 816 | 0 | 0 | 0 | 0 | 728 | 816 |
+| 08 Communication | Budget initial | 0 | 111 | 111 | 0 | 0 | 0 | 0 | 111 | 111 |
+| + | Compte financier * | 0 | 122 | 69 | 0 | 0 | 0 | 0 | 122 | 69 |
+| 09 Informatique | Budget initial | 0 | 240 | 240 | 0 | 0 | 220 | 220 | 460 | 460 |
+| + | Compte financier * | 0 | 274 | 218 | 0 | 0 | 184 | 249 | 459 | 467 |
+| 10 Autres dépenses | Budget initial | 0 | 514 | 459 | 0 | 0 | 30 | 30 | 544 | 489 |
+| + | Compte financier * | 0 | 571 | 521 | 0 | 0 | 57 | 62 | 628 | 583 |
+| 12 Coopération internationale | Budget initial | 0 | 15 | 15 | 0 | 0 | 0 | 0 | 15 | 15 |
+| + | Compte financier * | 0 | 21 | 21 | 0 | 0 | 0 | 0 | 21 | 21 |
+| Total | Budget initial | 18 613 | 4 998 | 5 232 | 0 | 0 | 275 | 275 | 23 886 | 24 120 |
+| + | Compte financier * | 17 603 | 4 493 | 4 851 | 0 | 0 | 252 | 314 | 22 347 | 22 768 |
 
 * Voté
 <!-- /tableau -->
@@ -4764,23 +4764,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p116-t616 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t616 pages=116 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Ressources humaines | 3 233 | 101 | 101 | 0 | 0 | 0 | 0 | 3 334 | 3 334 |
-| + | 3 124 | 70 | 76 | 0 | 0 | 0 | 0 | 3 194 | 3 199 |
-| 02 Dépenses immobilières | 0 | 501 | 501 | 0 | 0 | 0 | 0 | 501 | 501 |
-| + | 0 | 498 | 498 | 0 | 0 | 0 | 0 | 498 | 498 |
-| 03 Moyens généraux | 0 | 728 | 728 | 0 | 0 | 4 | 4 | 732 | 732 |
-| + | 0 | 656 | 681 | 0 | 0 | 0 | 0 | 656 | 681 |
-| 04 Informatique | 0 | 907 | 507 | 0 | 0 | 1 635 | 1 635 | 2 542 | 2 142 |
-| + | 0 | 271 | 317 | 0 | 0 | 1 284 | 923 | 1 554 | 1 241 |
-| 05 Interventions | 0 | 0 | 0 | 6 100 | 8 600 | 0 | 0 | 6 100 | 8 600 |
-| + | 0 | 0 | 0 | 5 986 | 5 566 | 0 | 0 | 5 986 | 5 566 |
-| Total | 3 233 | 2 237 | 1 837 | 6 100 | 8 600 | 1 639 | 1 639 | 13 209 | 15 309 |
-| + | 3 124 | 1 495 | 1 572 | 5 986 | 5 566 | 1 284 | 923 | 11 889 | 11 185 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Ressources humaines | Budget initial | 3 233 | 101 | 101 | 0 | 0 | 0 | 0 | 3 334 | 3 334 |
+| + | Compte financier * | 3 124 | 70 | 76 | 0 | 0 | 0 | 0 | 3 194 | 3 199 |
+| 02 Dépenses immobilières | Budget initial | 0 | 501 | 501 | 0 | 0 | 0 | 0 | 501 | 501 |
+| + | Compte financier * | 0 | 498 | 498 | 0 | 0 | 0 | 0 | 498 | 498 |
+| 03 Moyens généraux | Budget initial | 0 | 728 | 728 | 0 | 0 | 4 | 4 | 732 | 732 |
+| + | Compte financier * | 0 | 656 | 681 | 0 | 0 | 0 | 0 | 656 | 681 |
+| 04 Informatique | Budget initial | 0 | 907 | 507 | 0 | 0 | 1 635 | 1 635 | 2 542 | 2 142 |
+| + | Compte financier * | 0 | 271 | 317 | 0 | 0 | 1 284 | 923 | 1 554 | 1 241 |
+| 05 Interventions | Budget initial | 0 | 0 | 0 | 6 100 | 8 600 | 0 | 0 | 6 100 | 8 600 |
+| + | Compte financier * | 0 | 0 | 0 | 5 986 | 5 566 | 0 | 0 | 5 986 | 5 566 |
+| Total | Budget initial | 3 233 | 2 237 | 1 837 | 6 100 | 8 600 | 1 639 | 1 639 | 13 209 | 15 309 |
+| + | Compte financier * | 3 124 | 1 495 | 1 572 | 5 986 | 5 566 | 1 284 | 923 | 11 889 | 11 185 |
 
 * Voté
 <!-- /tableau -->
@@ -5427,60 +5427,60 @@ La progression de l'indicateur a été constante mais mesurée, conformément à
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p132-t262 pages=132 -->
+<!-- tableau id=p132-t262 pages=132 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la production végétale |  | 13 349 317 |  | 16 950 000 | 30 299 317 | 30 299 317 |
-| + |  | 8 113 126 | 85 758 | 18 786 404 | 26 985 289 |  |
-| 02 – Lutte contre les maladies animales et protection des animaux |  | 54 481 794 |  | 30 819 000 | 85 300 794 | 85 300 794 |
-| + |  | 68 304 460 | 6 479 425 | 34 768 894 | 109 552 778 |  |
-| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 14 201 300 |  | 7 003 000 | 21 204 300 | 21 204 300 |
-| + | 1 293 | 13 495 514 | 21 000 | 7 304 115 | 20 821 922 |  |
-| 04 – Actions transversales |  | 73 336 067 | 6 500 000 | 1 489 000 | 81 325 067 | 81 325 067 |
-| + |  | 68 465 262 | 437 084 | 2 682 999 | 71 585 345 |  |
-| 05 – Elimination des cadavres et des sous-produits animaux |  | 3 800 000 |  |  | 3 800 000 | 3 800 000 |
-| + |  | 3 500 115 |  | 0 | 3 500 115 |  |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
-| + | 310 061 315 | 1 366 414 |  | 17 907 | 311 445 637 |  |
-| l'alimentation |  |  |  |  |  |  |
-| 08 – Qualité de l'alimentation et offre alimentaire |  | 291 500 |  | 3 392 000 | 3 683 500 | 3 683 500 |
-| + |  | 766 502 |  | 3 802 900 | 4 569 402 |  |
-| Total des AE prévues en LFI | 308 959 606 | 160 742 978 | 6 500 000 | 59 653 000 | 535 855 584 | 535 855 584 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+6 749 501 |  | \+6 749 501 |  |
-| Ouvertures / annulations hors FdC et AdP | \+2 980 542 |  | \+17 562 532 |  | \+20 543 074 |  |
-| Total des AE ouvertes | 311 940 148 |  | 251 208 011 |  | 563 148 159 |  |
-| Total des AE consommées | 310 062 609 | 164 011 393 | 7 023 267 | 67 363 219 | 548 460 488 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2019 |  | 13 349 317 |  | 16 950 000 | 30 299 317 | 30 299 317 |
+| + | Consommation 2019 |  | 8 113 126 | 85 758 | 18 786 404 | 26 985 289 |  |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2019 |  | 54 481 794 |  | 30 819 000 | 85 300 794 | 85 300 794 |
+| + | Consommation 2019 |  | 68 304 460 | 6 479 425 | 34 768 894 | 109 552 778 |  |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2019 |  | 14 201 300 |  | 7 003 000 | 21 204 300 | 21 204 300 |
+| + | Consommation 2019 | 1 293 | 13 495 514 | 21 000 | 7 304 115 | 20 821 922 |  |
+| 04 – Actions transversales | Prévision LFI 2019 |  | 73 336 067 | 6 500 000 | 1 489 000 | 81 325 067 | 81 325 067 |
+| + | Consommation 2019 |  | 68 465 262 | 437 084 | 2 682 999 | 71 585 345 |  |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2019 |  | 3 800 000 |  |  | 3 800 000 | 3 800 000 |
+| + | Consommation 2019 |  | 3 500 115 |  | 0 | 3 500 115 |  |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI 2019 | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
+| + | Consommation 2019 | 310 061 315 | 1 366 414 |  | 17 907 | 311 445 637 |  |
+| + l'alimentation |  |  |  |  |  |  |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2019 |  | 291 500 |  | 3 392 000 | 3 683 500 | 3 683 500 |
+| + | Consommation 2019 |  | 766 502 |  | 3 802 900 | 4 569 402 |  |
+| Total des AE prévues en LFI |  | 308 959 606 | 160 742 978 | 6 500 000 | 59 653 000 | 535 855 584 | 535 855 584 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+6 749 501 |  | \+6 749 501 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+2 980 542 |  | \+17 562 532 |  | \+20 543 074 |  |
+| Total des AE ouvertes |  | 311 940 148 |  | 251 208 011 |  | 563 148 159 |  |
+| Total des AE consommées |  | 310 062 609 | 164 011 393 | 7 023 267 | 67 363 219 | 548 460 488 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p132-t588 pages=132-133 -->
+<!-- tableau id=p132-t588 pages=132-133 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la production végétale |  | 13 250 340 |  | 16 891 000 | 30 141 340 | 30 141 340 |
-| + |  | 8 957 090 | 105 131 | 18 812 440 | 27 874 661 |  |
-| 02 – Lutte contre les maladies animales et protection des animaux |  | 52 936 816 |  | 30 818 000 | 83 754 816 | 83 754 816 |
-| + |  | 68 577 234 | 6 361 590 | 36 172 293 | 111 111 116 |  |
-| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 14 177 255 |  | 7 003 000 | 21 180 255 | 21 180 255 |
-| + | 1 293 | 13 477 836 | 21 000 | 6 934 597 | 20 434 726 |  |
-| 04 – Actions transversales |  | 74 165 067 | 6 500 000 | 1 489 000 | 82 154 067 | 82 154 067 |
-| + |  | 69 069 073 | 324 315 | 2 645 556 | 72 038 945 |  |
-| 05 – Elimination des cadavres et des sous-produits animaux |  | 3 800 000 |  |  | 3 800 000 | 3 800 000 |
-| + |  | 3 500 115 |  |  | 3 500 115 |  |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
-| + | 310 061 315 | 1 353 052 |  | 17 919 | 311 432 287 |  |
-| l'alimentation |  |  |  |  |  |  |
-| 08 – Qualité de l'alimentation et offre alimentaire |  | 291 500 |  | 3 391 000 | 3 682 500 | 3 682 500 |
-| + |  | 769 928 |  | 3 483 785 | 4 253 713 |  |
-| Total des CP prévus en LFI | 308 959 606 | 159 903 978 | 6 500 000 | 59 592 000 | 534 955 584 | 534 955 584 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+6 749 501 |  | \+6 749 501 |  |
-| Ouvertures / annulations hors FdC et AdP | \+2 980 542 |  | \+15 603 889 |  | \+18 584 431 |  |
-| Total des CP ouverts | 311 940 148 |  | 248 349 368 |  | 560 289 516 |  |
-| Total des CP consommés | 310 062 609 | 165 704 327 | 6 812 036 | 68 066 591 | 550 645 563 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2019 |  | 13 250 340 |  | 16 891 000 | 30 141 340 | 30 141 340 |
+| + | Consommation 2019 |  | 8 957 090 | 105 131 | 18 812 440 | 27 874 661 |  |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2019 |  | 52 936 816 |  | 30 818 000 | 83 754 816 | 83 754 816 |
+| + | Consommation 2019 |  | 68 577 234 | 6 361 590 | 36 172 293 | 111 111 116 |  |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2019 |  | 14 177 255 |  | 7 003 000 | 21 180 255 | 21 180 255 |
+| + | Consommation 2019 | 1 293 | 13 477 836 | 21 000 | 6 934 597 | 20 434 726 |  |
+| 04 – Actions transversales | Prévision LFI 2019 |  | 74 165 067 | 6 500 000 | 1 489 000 | 82 154 067 | 82 154 067 |
+| + | Consommation 2019 |  | 69 069 073 | 324 315 | 2 645 556 | 72 038 945 |  |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2019 |  | 3 800 000 |  |  | 3 800 000 | 3 800 000 |
+| + | Consommation 2019 |  | 3 500 115 |  |  | 3 500 115 |  |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI 2019 | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
+| + | Consommation 2019 | 310 061 315 | 1 353 052 |  | 17 919 | 311 432 287 |  |
+| + l'alimentation |  |  |  |  |  |  |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2019 |  | 291 500 |  | 3 391 000 | 3 682 500 | 3 682 500 |
+| + | Consommation 2019 |  | 769 928 |  | 3 483 785 | 4 253 713 |  |
+| Total des CP prévus en LFI |  | 308 959 606 | 159 903 978 | 6 500 000 | 59 592 000 | 534 955 584 | 534 955 584 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+6 749 501 |  | \+6 749 501 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+2 980 542 |  | \+15 603 889 |  | \+18 584 431 |  |
+| Total des CP ouverts |  | 311 940 148 |  | 248 349 368 |  | 560 289 516 |  |
+| Total des CP consommés |  | 310 062 609 | 165 704 327 | 6 812 036 | 68 066 591 | 550 645 563 |  |
 <!-- /tableau -->
 
 <!-- p. 133 -->
@@ -5490,31 +5490,31 @@ La progression de l'indicateur a été constante mais mesurée, conformément à
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p133-t389 pages=133 -->
+<!-- tableau id=p133-t389 pages=133 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la production |  | 17 245 000 |  | 13 646 000 |  | 30 891 000 | 30 891 000 |
-| + |  | 8 213 376 | 98 440 | 17 578 856 |  |  | 25 890 672 |
-| végétale |  |  |  |  |  |  |  |
-| 02 – Lutte contre les maladies animales et protection des |  | 67 015 695 |  | 33 919 000 |  | 100 934 695 | 100 934 695 |
-| + |  | 78 889 933 | 106 898 | 31 738 568 |  |  | 110 735 399 |
-| animaux |  |  |  |  |  |  |  |
-| 03 – Prévention et gestion des risques sanitaires liés aux |  | 13 900 000 |  | 6 556 000 |  | 20 456 000 | 20 456 000 |
-| + |  | 14 247 245 | 16 200 | 6 321 916 |  |  | 20 585 361 |
-| denrées alimentaires |  |  |  |  |  |  |  |
-| 04 – Actions transversales |  | 68 048 805 | 6 500 000 | 1 684 000 |  | 76 232 805 | 76 232 805 |
-| + |  | 71 704 276 | 637 265 | 2 633 000 |  |  | 74 974 541 |
-| 05 – Elimination des cadavres et des sous-produits animaux |  | 3 300 000 |  |  |  | 3 300 000 | 3 300 000 |
-| + |  | 3 200 000 |  |  |  |  | 3 200 000 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires | 317 817 920 | 794 000 |  |  |  | 318 611 920 | 318 611 920 |
-| + | 309 917 771 | 1 318 242 |  | 23 086 |  |  | 311 259 099 |
-| de l'alimentation |  |  |  |  |  |  |  |
-| 08 – Qualité de l'alimentation et offre alimentaire |  | 291 500 |  | 3 420 000 |  | 3 711 500 | 3 711 500 |
-| + |  | 428 690 |  | 3 689 383 |  |  | 4 118 073 |
-| Total des AE prévues en LFI | 317 817 920 | 170 595 000 | 6 500 000 | 59 225 000 |  | 554 137 920 | 554 137 920 |
-| Total des AE consommées | 309 917 771 | 178 001 762 | 858 803 | 61 984 809 |  |  | 550 763 145 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention et gestion des risques inhérents à la production | Prévision LFI 2018 |  | 17 245 000 |  | 13 646 000 |  | 30 891 000 | 30 891 000 |
+| + | Consommation 2018 |  | 8 213 376 | 98 440 | 17 578 856 |  |  | 25 890 672 |
+| + végétale |  |  |  |  |  |  |  |  |
+| 02 – Lutte contre les maladies animales et protection des | Prévision LFI 2018 |  | 67 015 695 |  | 33 919 000 |  | 100 934 695 | 100 934 695 |
+| + | Consommation 2018 |  | 78 889 933 | 106 898 | 31 738 568 |  |  | 110 735 399 |
+| + animaux |  |  |  |  |  |  |  |  |
+| 03 – Prévention et gestion des risques sanitaires liés aux | Prévision LFI 2018 |  | 13 900 000 |  | 6 556 000 |  | 20 456 000 | 20 456 000 |
+| + | Consommation 2018 |  | 14 247 245 | 16 200 | 6 321 916 |  |  | 20 585 361 |
+| + denrées alimentaires |  |  |  |  |  |  |  |  |
+| 04 – Actions transversales | Prévision LFI 2018 |  | 68 048 805 | 6 500 000 | 1 684 000 |  | 76 232 805 | 76 232 805 |
+| + | Consommation 2018 |  | 71 704 276 | 637 265 | 2 633 000 |  |  | 74 974 541 |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2018 |  | 3 300 000 |  |  |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2018 |  | 3 200 000 |  |  |  |  | 3 200 000 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires | Prévision LFI 2018 | 317 817 920 | 794 000 |  |  |  | 318 611 920 | 318 611 920 |
+| + | Consommation 2018 | 309 917 771 | 1 318 242 |  | 23 086 |  |  | 311 259 099 |
+| + de l'alimentation |  |  |  |  |  |  |  |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2018 |  | 291 500 |  | 3 420 000 |  | 3 711 500 | 3 711 500 |
+| + | Consommation 2018 |  | 428 690 |  | 3 689 383 |  |  | 4 118 073 |
+| Total des AE prévues en LFI |  | 317 817 920 | 170 595 000 | 6 500 000 | 59 225 000 |  | 554 137 920 | 554 137 920 |
+| Total des AE consommées |  | 309 917 771 | 178 001 762 | 858 803 | 61 984 809 |  |  | 550 763 145 |
 <!-- /tableau -->
 
 <!-- p. 134 -->
@@ -5522,31 +5522,31 @@ La progression de l'indicateur a été constante mais mesurée, conformément à
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p134-t136 pages=134 -->
+<!-- tableau id=p134-t136 pages=134 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la production |  | 17 146 000 |  | 13 590 000 |  | 30 736 000 | 30 736 000 |
-| + |  | 8 161 010 | 86 545 | 17 400 298 | 20 000 |  | 25 667 853 |
-| végétale |  |  |  |  |  |  |  |
-| 02 – Lutte contre les maladies animales et protection des |  | 65 661 695 |  | 33 918 000 |  | 99 579 695 | 99 579 695 |
-| + |  | 80 808 431 | 93 610 | 32 202 178 |  |  | 113 104 219 |
-| animaux |  |  |  |  |  |  |  |
-| 03 – Prévention et gestion des risques sanitaires liés aux |  | 13 877 000 |  | 6 556 000 |  | 20 433 000 | 20 433 000 |
-| + |  | 13 983 935 | 16 200 | 6 631 216 |  |  | 20 631 351 |
-| denrées alimentaires |  |  |  |  |  |  |  |
-| 04 – Actions transversales |  | 67 367 805 | 6 500 000 | 1 399 000 |  | 75 266 805 | 75 266 805 |
-| + |  | 71 152 591 | 1 040 501 | 2 597 900 |  |  | 74 790 992 |
-| 05 – Elimination des cadavres et des sous-produits animaux |  | 3 800 000 |  |  |  | 3 800 000 | 3 800 000 |
-| + |  | 3 200 000 |  |  |  |  | 3 200 000 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires | 317 817 920 | 794 000 |  |  |  | 318 611 920 | 318 611 920 |
-| + | 309 917 771 | 1 253 242 |  | 23 363 |  |  | 311 194 376 |
-| de l'alimentation |  |  |  |  |  |  |  |
-| 08 – Qualité de l'alimentation et offre alimentaire |  | 291 500 |  | 3 419 000 |  | 3 710 500 | 3 710 500 |
-| + |  | 685 341 |  | 3 149 606 |  |  | 3 834 947 |
-| Total des CP prévus en LFI | 317 817 920 | 168 938 000 | 6 500 000 | 58 882 000 |  | 552 137 920 | 552 137 920 |
-| Total des CP consommés | 309 917 771 | 179 244 550 | 1 236 856 | 62 004 561 | 20 000 |  | 552 423 738 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention et gestion des risques inhérents à la production | Prévision LFI 2018 |  | 17 146 000 |  | 13 590 000 |  | 30 736 000 | 30 736 000 |
+| + | Consommation 2018 |  | 8 161 010 | 86 545 | 17 400 298 | 20 000 |  | 25 667 853 |
+| + végétale |  |  |  |  |  |  |  |  |
+| 02 – Lutte contre les maladies animales et protection des | Prévision LFI 2018 |  | 65 661 695 |  | 33 918 000 |  | 99 579 695 | 99 579 695 |
+| + | Consommation 2018 |  | 80 808 431 | 93 610 | 32 202 178 |  |  | 113 104 219 |
+| + animaux |  |  |  |  |  |  |  |  |
+| 03 – Prévention et gestion des risques sanitaires liés aux | Prévision LFI 2018 |  | 13 877 000 |  | 6 556 000 |  | 20 433 000 | 20 433 000 |
+| + | Consommation 2018 |  | 13 983 935 | 16 200 | 6 631 216 |  |  | 20 631 351 |
+| + denrées alimentaires |  |  |  |  |  |  |  |  |
+| 04 – Actions transversales | Prévision LFI 2018 |  | 67 367 805 | 6 500 000 | 1 399 000 |  | 75 266 805 | 75 266 805 |
+| + | Consommation 2018 |  | 71 152 591 | 1 040 501 | 2 597 900 |  |  | 74 790 992 |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2018 |  | 3 800 000 |  |  |  | 3 800 000 | 3 800 000 |
+| + | Consommation 2018 |  | 3 200 000 |  |  |  |  | 3 200 000 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires | Prévision LFI 2018 | 317 817 920 | 794 000 |  |  |  | 318 611 920 | 318 611 920 |
+| + | Consommation 2018 | 309 917 771 | 1 253 242 |  | 23 363 |  |  | 311 194 376 |
+| + de l'alimentation |  |  |  |  |  |  |  |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2018 |  | 291 500 |  | 3 419 000 |  | 3 710 500 | 3 710 500 |
+| + | Consommation 2018 |  | 685 341 |  | 3 149 606 |  |  | 3 834 947 |
+| Total des CP prévus en LFI |  | 317 817 920 | 168 938 000 | 6 500 000 | 58 882 000 |  | 552 137 920 | 552 137 920 |
+| Total des CP consommés |  | 309 917 771 | 179 244 550 | 1 236 856 | 62 004 561 | 20 000 |  | 552 423 738 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5735,31 +5735,31 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p138-t264 pages=138 -->
+<!-- tableau id=p138-t264 pages=138 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la production végétale |  | 30 299 317 | 30 299 317 |  | 30 141 340 | 30 141 340 |
-| + |  | 26 985 289 | 26 985 289 |  | 27 874 661 | 27 874 661 |
-| 02 – Lutte contre les maladies animales et protection des animaux |  | 85 300 794 | 85 300 794 |  | 83 754 816 | 83 754 816 |
-| + |  | 109 552 778 | 109 552 778 |  | 111 111 116 | 111 111 116 |
-| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 21 204 300 | 21 204 300 |  | 21 180 255 | 21 180 255 |
-| + | 1 293 | 20 820 629 | 20 821 922 | 1 293 | 20 433 433 | 20 434 726 |
-| 04 – Actions transversales |  | 81 325 067 | 81 325 067 |  | 82 154 067 | 82 154 067 |
-| + |  | 71 585 345 | 71 585 345 |  | 72 038 945 | 72 038 945 |
-| 05 – Elimination des cadavres et des sous-produits animaux |  | 3 800 000 | 3 800 000 |  | 3 800 000 | 3 800 000 |
-| + |  | 3 500 115 | 3 500 115 |  | 3 500 115 | 3 500 115 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | 308 959 606 | 1 283 000 | 310 242 606 | 308 959 606 | 1 283 000 | 310 242 606 |
-| + | 310 061 315 | 1 384 321 | 311 445 637 | 310 061 315 | 1 370 972 | 311 432 287 |
-| l'alimentation |  |  |  |  |  |  |
-| 08 – Qualité de l'alimentation et offre alimentaire |  | 3 683 500 | 3 683 500 |  | 3 682 500 | 3 682 500 |
-| + |  | 4 569 402 | 4 569 402 |  | 4 253 713 | 4 253 713 |
-| Total des crédits prévus en LFI * | 308 959 606 | 226 895 978 | 535 855 584 | 308 959 606 | 225 995 978 | 534 955 584 |
-| Ouvertures / annulations y.c. FdC et AdP | \+2 980 542 | \+24 312 033 | \+27 292 575 | \+2 980 542 | \+22 353 390 | \+25 333 932 |
-| Total des crédits ouverts | 311 940 148 | 251 208 011 | 563 148 159 | 311 940 148 | 248 349 368 | 560 289 516 |
-| Total des crédits consommés | 310 062 609 | 238 397 879 | 548 460 488 | 310 062 609 | 240 582 954 | 550 645 563 |
-| Crédits ouverts - crédits consommés | \+1 877 539 | \+12 810 132 | \+14 687 671 | \+1 877 539 | \+7 766 414 | \+9 643 953 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI |  | 30 299 317 | 30 299 317 |  | 30 141 340 | 30 141 340 |
+| + | Consommation |  | 26 985 289 | 26 985 289 |  | 27 874 661 | 27 874 661 |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI |  | 85 300 794 | 85 300 794 |  | 83 754 816 | 83 754 816 |
+| + | Consommation |  | 109 552 778 | 109 552 778 |  | 111 111 116 | 111 111 116 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI |  | 21 204 300 | 21 204 300 |  | 21 180 255 | 21 180 255 |
+| + | Consommation | 1 293 | 20 820 629 | 20 821 922 | 1 293 | 20 433 433 | 20 434 726 |
+| 04 – Actions transversales | Prévision LFI |  | 81 325 067 | 81 325 067 |  | 82 154 067 | 82 154 067 |
+| + | Consommation |  | 71 585 345 | 71 585 345 |  | 72 038 945 | 72 038 945 |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI |  | 3 800 000 | 3 800 000 |  | 3 800 000 | 3 800 000 |
+| + | Consommation |  | 3 500 115 | 3 500 115 |  | 3 500 115 | 3 500 115 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI | 308 959 606 | 1 283 000 | 310 242 606 | 308 959 606 | 1 283 000 | 310 242 606 |
+| + | Consommation | 310 061 315 | 1 384 321 | 311 445 637 | 310 061 315 | 1 370 972 | 311 432 287 |
+| + l'alimentation |  |  |  |  |  |  |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI |  | 3 683 500 | 3 683 500 |  | 3 682 500 | 3 682 500 |
+| + | Consommation |  | 4 569 402 | 4 569 402 |  | 4 253 713 | 4 253 713 |
+| Total des crédits prévus en LFI * |  | 308 959 606 | 226 895 978 | 535 855 584 | 308 959 606 | 225 995 978 | 534 955 584 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+2 980 542 | \+24 312 033 | \+27 292 575 | \+2 980 542 | \+22 353 390 | \+25 333 932 |
+| Total des crédits ouverts |  | 311 940 148 | 251 208 011 | 563 148 159 | 311 940 148 | 248 349 368 | 560 289 516 |
+| Total des crédits consommés |  | 310 062 609 | 238 397 879 | 548 460 488 | 310 062 609 | 240 582 954 | 550 645 563 |
+| Crédits ouverts - crédits consommés |  | \+1 877 539 | \+12 810 132 | \+14 687 671 | \+1 877 539 | \+7 766 414 | \+9 643 953 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -7218,17 +7218,17 @@ Enfin, le programme 206 contribue au financement de différentes écoles d'ensei
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p173-t555 pages=173 -->
+<!-- tableau id=p173-t555 pages=173 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de |  | 1 279 | 54 | 0 | 8 | 4 |
-| + | 0 | 1 308 | 62 | 10 | 0 | 3 |
-| + l'environnement et du travail | 0 | 1 303 | 52 | 0 | 8 | 3 |
-| Total |  | 1 279 | 54 | 0 | 8 | 4 |
-| + | 0 | 1 308 | 62 | 10 | 0 | 3 |
-| + | 0 | 1 303 | 52 | 0 | 8 | 3 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de | Réalisation 2018 |  | 1 279 | 54 | 0 | 8 | 4 |
+| + | Prévision 2019 | 0 | 1 308 | 62 | 10 | 0 | 3 |
+| + l'environnement et du travail | Réalisation 2019 | 0 | 1 303 | 52 | 0 | 8 | 3 |
+| Total | Réalisation 2018 |  | 1 279 | 54 | 0 | 8 | 4 |
+| + | Prévision 2019 | 0 | 1 308 | 62 | 10 | 0 | 3 |
+| + | Réalisation 2019 | 0 | 1 303 | 52 | 0 | 8 | 3 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -7452,20 +7452,20 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p178-t627 pages=178 unite="(en milliers d'euros)" -->
+<!-- tableau id=p178-t627 pages=178 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Activité scientifique des laboratoires | 47 499 | 17 060 | 16 489 | 0 | 0 | 7 801 | 6 168 | 72 360 | 70 156 |
-| + | 47 687 | 14 943 | 13 531 | 0 | 0 | 3 728 | 4 244 | 66 358 | 65 462 |
-| B - Activité d'expertise d'évaluation et | 36 812 | 18 501 | 17 165 | 0 | 0 | 1 412 | 2 230 | 56 725 | 56 207 |
-| + | 36 343 | 15 128 | 12 760 | 0 | 0 | 182 | 1 708 | 51 653 | 50 810 |
-| d'autorisation |  |  |  |  |  |  |  |  |  |
-| C - Soutien aux activités de l'agence | 13 288 | 8 176 | 8 422 | 0 | 0 | 1 083 | 2 117 | 22 547 | 23 827 |
-| + | 12 189 | 10 816 | 10 052 | 0 | 0 | 2 557 | 2 637 | 25 562 | 24 878 |
-| Total | 97 599 | 43 737 | 42 076 | 0 | 0 | 10 296 | 10 515 | 151 632 | 150 190 |
-| + | 96 219 | 40 887 | 36 342 | 0 | 0 | 6 467 | 8 588 | 143 573 | 141 150 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A - Activité scientifique des laboratoires | Budget initial | 47 499 | 17 060 | 16 489 | 0 | 0 | 7 801 | 6 168 | 72 360 | 70 156 |
+| + | Compte financier * | 47 687 | 14 943 | 13 531 | 0 | 0 | 3 728 | 4 244 | 66 358 | 65 462 |
+| B - Activité d'expertise d'évaluation et | Budget initial | 36 812 | 18 501 | 17 165 | 0 | 0 | 1 412 | 2 230 | 56 725 | 56 207 |
+| + | Compte financier * | 36 343 | 15 128 | 12 760 | 0 | 0 | 182 | 1 708 | 51 653 | 50 810 |
+| + d'autorisation |  |  |  |  |  |  |  |  |  |  |
+| C - Soutien aux activités de l'agence | Budget initial | 13 288 | 8 176 | 8 422 | 0 | 0 | 1 083 | 2 117 | 22 547 | 23 827 |
+| + | Compte financier * | 12 189 | 10 816 | 10 052 | 0 | 0 | 2 557 | 2 637 | 25 562 | 24 878 |
+| Total | Budget initial | 97 599 | 43 737 | 42 076 | 0 | 0 | 10 296 | 10 515 | 151 632 | 150 190 |
+| + | Compte financier * | 96 219 | 40 887 | 36 342 | 0 | 0 | 6 467 | 8 588 | 143 573 | 141 150 |
 
 * Voté
 <!-- /tableau -->
@@ -8089,50 +8089,50 @@ La mise au point du flux SocleRH prend plus de temps que prévu. De plus, la pri
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p193-t262 pages=193 -->
+<!-- tableau id=p193-t262 pages=193 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 168 165 862 | 17 085 828 |  | 1 150 000 |  | 186 401 690 | 186 821 690 |
-| + | 180 567 351 | 19 355 636 | 66 025 | 1 567 295 |  | 201 556 307 |  |
-| 02 – Évaluation de l'impact des politiques publiques et information | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
-| + | 11 392 202 | 4 249 526 |  | 533 943 |  | 16 175 670 |  |
-| économique |  |  |  |  |  |  |  |
-| 03 – Moyens des directions régionales de l'alimentation, de | 335 488 886 | 10 521 724 |  |  |  | 346 010 610 | 347 510 610 |
-| + | 315 658 608 | 13 540 851 | 205 842 | 125 491 |  | 329 530 791 |  |
-| l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
-| 04 – Moyens communs | 39 740 155 | 22 895 708 | 4 431 951 | 450 000 |  | 67 517 814 | 68 493 814 |
-| + | 39 144 972 | 26 561 062 | 3 212 281 | 553 802 | 1 500 000 | 70 972 117 |  |
-| Total des AE prévues en LFI | 555 574 243 | 55 524 924 | 5 031 951 | 1 600 000 |  | 617 731 118 | 622 527 118 |
-| Ouvertures / annulations par FdC et AdP |  | \+10 405 568 |  |  |  | \+10 405 568 |  |
-| Ouvertures / annulations hors FdC et AdP | -492 971 | \+5 682 934 |  |  |  | \+5 189 963 |  |
-| Total des AE ouvertes | 555 081 272 | 78 245 377 |  |  |  | 633 326 649 |  |
-| Total des AE consommées | 546 763 132 | 63 707 074 | 3 484 149 | 2 780 530 | 1 500 000 | 618 234 886 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI 2019 | 168 165 862 | 17 085 828 |  | 1 150 000 |  | 186 401 690 | 186 821 690 |
+| + | Consommation 2019 | 180 567 351 | 19 355 636 | 66 025 | 1 567 295 |  | 201 556 307 |  |
+| 02 – Évaluation de l'impact des politiques publiques et information | Prévision LFI 2019 | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
+| + | Consommation 2019 | 11 392 202 | 4 249 526 |  | 533 943 |  | 16 175 670 |  |
+| + économique |  |  |  |  |  |  |  |  |
+| 03 – Moyens des directions régionales de l'alimentation, de | Prévision LFI 2019 | 335 488 886 | 10 521 724 |  |  |  | 346 010 610 | 347 510 610 |
+| + | Consommation 2019 | 315 658 608 | 13 540 851 | 205 842 | 125 491 |  | 329 530 791 |  |
+| + l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |  |
+| 04 – Moyens communs | Prévision LFI 2019 | 39 740 155 | 22 895 708 | 4 431 951 | 450 000 |  | 67 517 814 | 68 493 814 |
+| + | Consommation 2019 | 39 144 972 | 26 561 062 | 3 212 281 | 553 802 | 1 500 000 | 70 972 117 |  |
+| Total des AE prévues en LFI |  | 555 574 243 | 55 524 924 | 5 031 951 | 1 600 000 |  | 617 731 118 | 622 527 118 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+10 405 568 |  |  |  | \+10 405 568 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -492 971 | \+5 682 934 |  |  |  | \+5 189 963 |  |
+| Total des AE ouvertes |  | 555 081 272 | 78 245 377 |  |  |  | 633 326 649 |  |
+| Total des AE consommées |  | 546 763 132 | 63 707 074 | 3 484 149 | 2 780 530 | 1 500 000 | 618 234 886 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p193-t607 pages=193-194 -->
+<!-- tableau id=p193-t607 pages=193-194 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 168 165 862 | 23 448 976 |  | 1 150 000 |  | 192 764 838 | 193 184 838 |
-| + | 180 567 351 | 23 526 006 | 37 119 | 2 235 295 |  | 206 365 770 |  |
-| 02 – Évaluation de l'impact des politiques publiques et information | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
-| + | 11 392 202 | 4 924 471 |  | 656 778 |  | 16 973 450 |  |
-| économique |  |  |  |  |  |  |  |
-| 03 – Moyens des directions régionales de l'alimentation, de | 335 488 886 | 10 521 724 |  |  |  | 346 010 610 | 347 510 610 |
-| + | 315 658 608 | 13 241 330 | 219 165 | 130 933 |  | 329 250 035 |  |
-| l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
-| 04 – Moyens communs | 39 740 155 | 23 638 806 | 5 050 054 | 450 000 |  | 68 879 015 | 69 855 015 |
-| + | 39 144 972 | 27 955 839 | 3 724 468 | 553 802 | 1 500 000 | 72 879 081 |  |
-| Total des CP prévus en LFI | 555 574 243 | 62 631 170 | 5 650 054 | 1 600 000 |  | 625 455 467 | 630 251 467 |
-| Ouvertures / annulations par FdC et AdP |  | \+10 405 568 |  |  |  | \+10 405 568 |  |
-| Ouvertures / annulations hors FdC et AdP | -492 971 | \+4 328 223 |  |  |  | \+3 835 252 |  |
-| Total des CP ouverts | 555 081 272 | 84 615 015 |  |  |  | 639 696 287 |  |
-| Total des CP consommés | 546 763 132 | 69 647 645 | 3 980 752 | 3 576 807 | 1 500 000 | 625 468 337 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI 2019 | 168 165 862 | 23 448 976 |  | 1 150 000 |  | 192 764 838 | 193 184 838 |
+| + | Consommation 2019 | 180 567 351 | 23 526 006 | 37 119 | 2 235 295 |  | 206 365 770 |  |
+| 02 – Évaluation de l'impact des politiques publiques et information | Prévision LFI 2019 | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
+| + | Consommation 2019 | 11 392 202 | 4 924 471 |  | 656 778 |  | 16 973 450 |  |
+| + économique |  |  |  |  |  |  |  |  |
+| 03 – Moyens des directions régionales de l'alimentation, de | Prévision LFI 2019 | 335 488 886 | 10 521 724 |  |  |  | 346 010 610 | 347 510 610 |
+| + | Consommation 2019 | 315 658 608 | 13 241 330 | 219 165 | 130 933 |  | 329 250 035 |  |
+| + l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |  |
+| 04 – Moyens communs | Prévision LFI 2019 | 39 740 155 | 23 638 806 | 5 050 054 | 450 000 |  | 68 879 015 | 69 855 015 |
+| + | Consommation 2019 | 39 144 972 | 27 955 839 | 3 724 468 | 553 802 | 1 500 000 | 72 879 081 |  |
+| Total des CP prévus en LFI |  | 555 574 243 | 62 631 170 | 5 650 054 | 1 600 000 |  | 625 455 467 | 630 251 467 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+10 405 568 |  |  |  | \+10 405 568 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -492 971 | \+4 328 223 |  |  |  | \+3 835 252 |  |
+| Total des CP ouverts |  | 555 081 272 | 84 615 015 |  |  |  | 639 696 287 |  |
+| Total des CP consommés |  | 546 763 132 | 69 647 645 | 3 980 752 | 3 576 807 | 1 500 000 | 625 468 337 |  |
 <!-- /tableau -->
 
 <!-- p. 194 -->
@@ -8142,42 +8142,42 @@ La mise au point du flux SocleRH prend plus de temps que prévu. De plus, la pri
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p194-t389 pages=194 -->
+<!-- tableau id=p194-t389 pages=194 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 172 029 019 | 33 718 908 |  | 1 150 000 |  | 206 897 927 | 207 317 927 |
-| + | 175 824 020 | 33 811 486 | 176 943 | 1 519 414 |  |  | 211 331 863 |
-| 02 – Évaluation de l'impact des politiques publiques et information | 12 463 159 | 4 551 664 | 1 300 000 |  |  | 18 314 823 | 20 214 823 |
-| + | 12 618 495 | 4 525 149 |  | 661 814 |  |  | 17 805 458 |
-| économique |  |  |  |  |  |  |  |
-| 03 – Moyens des directions régionales de l'alimentation, de | 343 344 282 | 11 131 074 |  |  |  | 354 475 356 | 356 475 356 |
-| + | 324 221 793 | 13 475 530 | 211 095 | 175 127 |  |  | 338 083 545 |
-| l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
-| 04 – Moyens communs | 40 668 078 | 22 274 537 | 6 224 410 | 450 000 |  | 69 617 025 | 70 471 025 |
-| + | 39 752 609 | 27 058 729 | 4 987 729 | 483 133 | 120 000 |  | 72 402 200 |
-| Total des AE prévues en LFI | 568 504 538 | 71 676 183 | 7 524 410 | 1 600 000 |  | 649 305 131 | 654 479 131 |
-| Total des AE consommées | 552 416 917 | 78 870 894 | 5 375 767 | 2 839 488 | 120 000 |  | 639 623 066 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI 2018 | 172 029 019 | 33 718 908 |  | 1 150 000 |  | 206 897 927 | 207 317 927 |
+| + | Consommation 2018 | 175 824 020 | 33 811 486 | 176 943 | 1 519 414 |  |  | 211 331 863 |
+| 02 – Évaluation de l'impact des politiques publiques et information | Prévision LFI 2018 | 12 463 159 | 4 551 664 | 1 300 000 |  |  | 18 314 823 | 20 214 823 |
+| + | Consommation 2018 | 12 618 495 | 4 525 149 |  | 661 814 |  |  | 17 805 458 |
+| + économique |  |  |  |  |  |  |  |  |
+| 03 – Moyens des directions régionales de l'alimentation, de | Prévision LFI 2018 | 343 344 282 | 11 131 074 |  |  |  | 354 475 356 | 356 475 356 |
+| + | Consommation 2018 | 324 221 793 | 13 475 530 | 211 095 | 175 127 |  |  | 338 083 545 |
+| + l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |  |
+| 04 – Moyens communs | Prévision LFI 2018 | 40 668 078 | 22 274 537 | 6 224 410 | 450 000 |  | 69 617 025 | 70 471 025 |
+| + | Consommation 2018 | 39 752 609 | 27 058 729 | 4 987 729 | 483 133 | 120 000 |  | 72 402 200 |
+| Total des AE prévues en LFI |  | 568 504 538 | 71 676 183 | 7 524 410 | 1 600 000 |  | 649 305 131 | 654 479 131 |
+| Total des AE consommées |  | 552 416 917 | 78 870 894 | 5 375 767 | 2 839 488 | 120 000 |  | 639 623 066 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p194-t650 pages=194-195 -->
+<!-- tableau id=p194-t650 pages=194-195 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration | 172 029 019 | 37 721 157 |  | 1 150 000 |  | 210 900 176 | 211 320 176 |
-| + centrale | 175 824 020 | 37 272 015 | 127 548 | 2 119 714 |  |  | 215 343 297 |
-| 02 – Évaluation de l'impact des | 12 463 159 | 4 551 664 | 1 300 000 |  |  | 18 314 823 | 20 214 823 |
-| + politiques publiques et information économique | 12 618 495 | 4 655 214 |  | 926 886 |  |  | 18 200 595 |
-| 03 – Moyens des directions | 343 344 282 | 11 131 074 |  |  |  | 354 475 356 | 356 475 356 |
-| + régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | 324 221 793 | 13 279 594 | 202 834 | 189 355 |  |  | 337 893 576 |
-| 04 – Moyens communs | 40 668 078 | 24 182 229 | 6 360 018 | 450 000 |  | 71 660 325 | 72 514 325 |
-| + | 39 752 609 | 28 306 315 | 5 768 920 | 484 133 | 71 820 |  | 74 383 797 |
-| Total des CP prévus en LFI | 568 504 538 | 77 586 124 | 7 660 018 | 1 600 000 |  | 655 350 680 | 660 524 680 |
-| Total des CP consommés | 552 416 917 | 83 513 138 | 6 099 302 | 3 720 088 | 71 820 |  | 645 821 265 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration | Prévision LFI 2018 | 172 029 019 | 37 721 157 |  | 1 150 000 |  | 210 900 176 | 211 320 176 |
+| + centrale | Consommation 2018 | 175 824 020 | 37 272 015 | 127 548 | 2 119 714 |  |  | 215 343 297 |
+| 02 – Évaluation de l'impact des | Prévision LFI 2018 | 12 463 159 | 4 551 664 | 1 300 000 |  |  | 18 314 823 | 20 214 823 |
+| + politiques publiques et information économique | Consommation 2018 | 12 618 495 | 4 655 214 |  | 926 886 |  |  | 18 200 595 |
+| 03 – Moyens des directions | Prévision LFI 2018 | 343 344 282 | 11 131 074 |  |  |  | 354 475 356 | 356 475 356 |
+| + régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Consommation 2018 | 324 221 793 | 13 279 594 | 202 834 | 189 355 |  |  | 337 893 576 |
+| 04 – Moyens communs | Prévision LFI 2018 | 40 668 078 | 24 182 229 | 6 360 018 | 450 000 |  | 71 660 325 | 72 514 325 |
+| + | Consommation 2018 | 39 752 609 | 28 306 315 | 5 768 920 | 484 133 | 71 820 |  | 74 383 797 |
+| Total des CP prévus en LFI |  | 568 504 538 | 77 586 124 | 7 660 018 | 1 600 000 |  | 655 350 680 | 660 524 680 |
+| Total des CP consommés |  | 552 416 917 | 83 513 138 | 6 099 302 | 3 720 088 | 71 820 |  | 645 821 265 |
 <!-- /tableau -->
 
 <!-- p. 195 -->
@@ -8365,25 +8365,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p199-t264 pages=199 -->
+<!-- tableau id=p199-t264 pages=199 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 168 165 862 | 18 235 828 | 186 821 690 | 168 165 862 | 24 598 976 | 193 184 838 |
-| + | 180 567 351 | 20 988 956 | 201 556 307 | 180 567 351 | 25 798 419 | 206 365 770 |
-| 02 – Évaluation de l'impact des politiques publiques et information économique | 12 179 340 | 5 621 664 | 19 701 004 | 12 179 340 | 5 621 664 | 19 701 004 |
-| + | 11 392 202 | 4 783 469 | 16 175 670 | 11 392 202 | 5 581 249 | 16 973 450 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, | 335 488 886 | 10 521 724 | 347 510 610 | 335 488 886 | 10 521 724 | 347 510 610 |
-| + | 315 658 608 | 13 872 184 | 329 530 791 | 315 658 608 | 13 591 427 | 329 250 035 |
-| des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |
-| 04 – Moyens communs | 39 740 155 | 27 777 659 | 68 493 814 | 39 740 155 | 29 138 860 | 69 855 015 |
-| + | 39 144 972 | 31 827 145 | 70 972 117 | 39 144 972 | 33 734 109 | 72 879 081 |
-| Total des crédits prévus en LFI * | 555 574 243 | 62 156 875 | 617 731 118 | 555 574 243 | 69 881 224 | 625 455 467 |
-| Ouvertures / annulations y.c. FdC et AdP | -492 971 | \+16 088 502 | \+15 595 531 | -492 971 | \+14 733 791 | \+14 240 820 |
-| Total des crédits ouverts | 555 081 272 | 78 245 377 | 633 326 649 | 555 081 272 | 84 615 015 | 639 696 287 |
-| Total des crédits consommés | 546 763 132 | 71 471 753 | 618 234 886 | 546 763 132 | 78 705 204 | 625 468 337 |
-| Crédits ouverts - crédits consommés | \+8 318 140 | \+6 773 624 | \+15 091 764 | \+8 318 140 | \+5 909 811 | \+14 227 950 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI | 168 165 862 | 18 235 828 | 186 821 690 | 168 165 862 | 24 598 976 | 193 184 838 |
+| + | Consommation | 180 567 351 | 20 988 956 | 201 556 307 | 180 567 351 | 25 798 419 | 206 365 770 |
+| 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI | 12 179 340 | 5 621 664 | 19 701 004 | 12 179 340 | 5 621 664 | 19 701 004 |
+| + | Consommation | 11 392 202 | 4 783 469 | 16 175 670 | 11 392 202 | 5 581 249 | 16 973 450 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, | Prévision LFI | 335 488 886 | 10 521 724 | 347 510 610 | 335 488 886 | 10 521 724 | 347 510 610 |
+| + | Consommation | 315 658 608 | 13 872 184 | 329 530 791 | 315 658 608 | 13 591 427 | 329 250 035 |
+| + des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
+| 04 – Moyens communs | Prévision LFI | 39 740 155 | 27 777 659 | 68 493 814 | 39 740 155 | 29 138 860 | 69 855 015 |
+| + | Consommation | 39 144 972 | 31 827 145 | 70 972 117 | 39 144 972 | 33 734 109 | 72 879 081 |
+| Total des crédits prévus en LFI * |  | 555 574 243 | 62 156 875 | 617 731 118 | 555 574 243 | 69 881 224 | 625 455 467 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -492 971 | \+16 088 502 | \+15 595 531 | -492 971 | \+14 733 791 | \+14 240 820 |
+| Total des crédits ouverts |  | 555 081 272 | 78 245 377 | 633 326 649 | 555 081 272 | 84 615 015 | 639 696 287 |
+| Total des crédits consommés |  | 546 763 132 | 71 471 753 | 618 234 886 | 546 763 132 | 78 705 204 | 625 468 337 |
+| Crédits ouverts - crédits consommés |  | \+8 318 140 | \+6 773 624 | \+15 091 764 | \+8 318 140 | \+5 909 811 | \+14 227 950 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -9724,17 +9724,17 @@ Enfin, des crédits de transfert du programme sont attribués à FranceAgriMer �
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p229-t182 pages=229 -->
+<!-- tableau id=p229-t182 pages=229 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INFOMA - Institut national de formation des personnels du ministère de l'agriculture |  | 5 | 0 | 0 | 0 | 0 |
-| + | 45 | 6 | 0 | 0 | 0 | 0 |
-| + | 41 | 5 | 0 | 0 | 0 | 0 |
-| Total |  | 5 | 0 | 0 | 0 | 0 |
-| + | 45 | 6 | 0 | 0 | 0 | 0 |
-| + | 41 | 5 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INFOMA - Institut national de formation des personnels du ministère de l'agriculture | Réalisation 2018 |  | 5 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 45 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 41 | 5 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 5 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 45 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 41 | 5 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -9905,21 +9905,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p232-t630 pages=232 unite="(en milliers d'euros)" -->
+<!-- tableau id=p232-t630 pages=232 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1- Formation initiale | 95 | 825 | 830 | 0 | 0 | 0 | 0 | 920 | 925 |
-| + | 83 | 906 | 916 | 0 | 0 | 0 | 0 | 989 | 1 000 |
-| 2- Formation continue | 142 | 371 | 393 | 0 | 0 | 0 | 0 | 513 | 535 |
-| + | 131 | 404 | 391 | 0 | 0 | 0 | 0 | 535 | 522 |
-| 3- Galatée | 0 | 29 | 34 | 0 | 0 | 0 | 0 | 29 | 34 |
-| + | 0 | 7 | 12 | 0 | 0 | 0 | 0 | 7 | 12 |
-| 4- Fonctions support | 28 | 365 | 366 | 0 | 0 | 311 | 311 | 704 | 705 |
-| + | 11 | 359 | 357 | 0 | 0 | 154 | 154 | 524 | 522 |
-| Total | 265 | 1 590 | 1 623 | 0 | 0 | 311 | 311 | 2 166 | 2 199 |
-| + | 226 | 1 675 | 1 676 | 0 | 0 | 154 | 154 | 2 055 | 2 056 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1- Formation initiale | Budget initial | 95 | 825 | 830 | 0 | 0 | 0 | 0 | 920 | 925 |
+| + | Compte financier * | 83 | 906 | 916 | 0 | 0 | 0 | 0 | 989 | 1 000 |
+| 2- Formation continue | Budget initial | 142 | 371 | 393 | 0 | 0 | 0 | 0 | 513 | 535 |
+| + | Compte financier * | 131 | 404 | 391 | 0 | 0 | 0 | 0 | 535 | 522 |
+| 3- Galatée | Budget initial | 0 | 29 | 34 | 0 | 0 | 0 | 0 | 29 | 34 |
+| + | Compte financier * | 0 | 7 | 12 | 0 | 0 | 0 | 0 | 7 | 12 |
+| 4- Fonctions support | Budget initial | 28 | 365 | 366 | 0 | 0 | 311 | 311 | 704 | 705 |
+| + | Compte financier * | 11 | 359 | 357 | 0 | 0 | 154 | 154 | 524 | 522 |
+| Total | Budget initial | 265 | 1 590 | 1 623 | 0 | 0 | 311 | 311 | 2 166 | 2 199 |
+| + | Compte financier * | 226 | 1 675 | 1 676 | 0 | 0 | 154 | 154 | 2 055 | 2 056 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

@@ -154,27 +154,27 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | 296 000 000 | 300 000 000 | 300 000 000 | -4 000 000 |
-| + | 302 549 635 | 34 310 049 | 267 972 031 | \+34 577 604 |
-| France |  |  |  |  |
-| Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France |  | 300 000 000 | 300 000 000 |  |
-| + |  | 34 310 049 | 267 972 031 |  |
-| Section : Prêts à des États étrangers pour consolidation de dettes envers la | 91 850 000 | 148 000 000 | 148 000 000 | -56 150 000 |
-| France | 89 482 118 | 183 249 | 183 249 | \+89 298 869 |
-| Prêts à des États étrangers pour consolidation de dettes envers la France |  | 148 000 000 | 148 000 000 |  |
-| + |  | 183 249 | 183 249 |  |
-| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 168 400 000 | 1 552 000 000 | 250 000 000 | -81 600 000 |
-| + |  | 1 392 000 000 | 225 000 000 | -225 000 000 |
-| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 1 552 000 000 | 250 000 000 |  |
-| + |  | 1 392 000 000 | 225 000 000 |  |
-| Section : Prêts aux États membres de la zone euro | 0 | 0 | 0 | 0 |
-| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 | 0 |  |
-| Total | 556 250 000 | 2 000 000 000 | 698 000 000 | -141 750 000 |
-| + | 392 031 753 | 1 426 493 298 | 493 155 280 | -101 123 527 |
-| Solde cumulé du compte depuis sa création |  |  |  | -18 736 737 647 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | Prévision LFI | 296 000 000 | 300 000 000 | 300 000 000 | -4 000 000 |
+| + | Exécution | 302 549 635 | 34 310 049 | 267 972 031 | \+34 577 604 |
+| + France |  |  |  |  |  |
+| Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI |  | 300 000 000 | 300 000 000 |  |
+| + | Exécution |  | 34 310 049 | 267 972 031 |  |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la |  | 91 850 000 | 148 000 000 | 148 000 000 | -56 150 000 |
+| France |  | 89 482 118 | 183 249 | 183 249 | \+89 298 869 |
+| Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI |  | 148 000 000 | 148 000 000 |  |
+| + | Exécution |  | 183 249 | 183 249 |  |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI | 168 400 000 | 1 552 000 000 | 250 000 000 | -81 600 000 |
+| + | Exécution |  | 1 392 000 000 | 225 000 000 | -225 000 000 |
+| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI |  | 1 552 000 000 | 250 000 000 |  |
+| + | Exécution |  | 1 392 000 000 | 225 000 000 |  |
+| Section : Prêts aux États membres de la zone euro |  | 0 | 0 | 0 | 0 |
+| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  | 0 | 0 |  |
+| Total | Prévision LFI | 556 250 000 | 2 000 000 000 | 698 000 000 | -141 750 000 |
+| + | Exécution | 392 031 753 | 1 426 493 298 | 493 155 280 | -101 123 527 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -18 736 737 647 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

@@ -131,16 +131,16 @@ a) le versement aux régions, à la collectivité territoriale de Corse et au d�
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Répartition régionale de la ressource consacrée au développement de l'apprentissage |  | 1 389 937 832 | 1 389 937 832 |  |
-| + |  | 1 389 937 832 | 1 389 937 832 |  |
-| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage |  | 242 794 452 | 242 794 452 |  |
-| + |  | 299 967 197 | 299 999 999 |  |
-| Total | 1 632 732 284 | 1 632 732 284 | 1 632 732 284 | 0 |
-| + | 1 703 911 317 | 1 689 905 029 | 1 689 937 831 | \+13 973 486 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+30 183 837 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Répartition régionale de la ressource consacrée au développement de l'apprentissage | Prévision LFI |  | 1 389 937 832 | 1 389 937 832 |  |
+| + | Exécution |  | 1 389 937 832 | 1 389 937 832 |  |
+| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage | Prévision LFI |  | 242 794 452 | 242 794 452 |  |
+| + | Exécution |  | 299 967 197 | 299 999 999 |  |
+| Total | Prévision LFI | 1 632 732 284 | 1 632 732 284 | 1 632 732 284 | 0 |
+| + | Exécution | 1 703 911 317 | 1 689 905 029 | 1 689 937 831 | \+13 973 486 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+30 183 837 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
