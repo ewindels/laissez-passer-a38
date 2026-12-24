@@ -220,31 +220,31 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | Section : Prêts et avances pour le logement des agents de l'État | 2026 |  | 50 000 | 50 000 | -50 000 |
 | + | 2027 |  | 50 000 | 50 000 | -50 000 |
 | + | 2028 |  | 50 000 | 50 000 | -50 000 |
-| 861 - Prêts et avances pour le logement des agents de l'État | 2026 |  | 50 000 | 50 000 |  |
+| › 861 - Prêts et avances pour le logement des agents de l'État | 2026 |  | 50 000 | 50 000 |  |
 | + | 2027 |  | 50 000 | 50 000 |  |
 | + | 2028 |  | 50 000 | 50 000 |  |
 | Section : Prêts pour le développement économique et social | 2026 | 159 325 178 | 75 000 000 | 75 000 000 | \+84 325 178 |
 | + | 2027 | 162 394 994 | 75 000 000 | 75 000 000 | \+87 394 994 |
 | + | 2028 | 342 196 591 | 75 000 000 | 75 000 000 | \+267 196 591 |
-| 862 - Prêts pour le développement économique et social | 2026 |  | 75 000 000 | 75 000 000 |  |
+| › 862 - Prêts pour le développement économique et social | 2026 |  | 75 000 000 | 75 000 000 |  |
 | + | 2027 |  | 75 000 000 | 75 000 000 |  |
 | + | 2028 |  | 75 000 000 | 75 000 000 |  |
-| 876 - Prêts octroyés dans le cadre des programmes des investissements d'avenir | 2026 |  | 0 | 0 |  |
+| › 876 - Prêts octroyés dans le cadre des programmes des investissements d'avenir | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + | 2028 |  | 0 | 0 |  |
-| 878 - Soutien à la filière nickel en Nouvelle Calédonie | 2026 |  | 0 | 0 |  |
+| › 878 - Soutien à la filière nickel en Nouvelle Calédonie | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + | 2028 |  | 0 | 0 |  |
-| › Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2026 |  | 0 | 150 000 000 | -150 000 000 |
+| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2026 |  | 0 | 150 000 000 | -150 000 000 |
 | + | 2027 |  | 0 | 97 088 226 | -97 088 226 |
 | + | 2028 |  | 0 | 0 |  |
-| 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2026 |  | 0 | 150 000 000 |  |
+| › 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2026 |  | 0 | 150 000 000 |  |
 | + | 2027 |  | 0 | 97 088 226 |  |
 | + | 2028 |  | 0 | 0 |  |
-| › Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | 2026 |  | 0 | 0 |  |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + conflit en Ukraine | 2028 |  | 0 | 0 |  |
-| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | 2026 |  | 0 | 0 |  |
+| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + Ukraine | 2028 |  | 0 | 0 |  |
 | Total | 2026 | 159 325 178 | 75 050 000 | 225 050 000 | -65 724 822 |

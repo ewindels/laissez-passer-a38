@@ -194,25 +194,25 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suiv
 | Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement | 2024 | 276 842 146 | 1 000 000 000 | 762 002 804 | -485 160 658 |
 | + | 2025 | 252 215 327 | 1 000 000 000 | 815 580 617 | -563 365 290 |
 | + du commerce extérieur de la France | 2026 | 244 399 221 | 1 000 000 000 | 942 269 124 | -697 869 903 |
-| 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2024 |  | 1 000 000 000 | 762 002 804 |  |
+| › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2024 |  | 1 000 000 000 | 762 002 804 |  |
 | + | 2025 |  | 1 000 000 000 | 815 580 617 |  |
 | + développement du commerce extérieur de la France | 2026 |  | 1 000 000 000 | 942 269 124 |  |
 | Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2024 | 59 127 077 | 287 122 390 | 287 122 390 | -227 995 313 |
 | + | 2025 | 38 803 158 | 66 088 415 | 66 088 415 | -27 285 257 |
 | + | 2026 | 38 828 908 | 0 | 0 | \+38 828 908 |
-| 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2024 |  | 287 122 390 | 287 122 390 |  |
+| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2024 |  | 287 122 390 | 287 122 390 |  |
 | + | 2025 |  | 66 088 415 | 66 088 415 |  |
 | + | 2026 |  | 0 | 0 |  |
 | Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2024 | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
 | + | 2025 | 106 500 000 | 0 | 85 000 000 | \+21 500 000 |
 | + des États étrangers | 2026 | 86 500 000 | 0 | 65 000 000 | \+21 500 000 |
-| 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | 2024 |  | 0 | 150 000 000 |  |
+| › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | 2024 |  | 0 | 150 000 000 |  |
 | + | 2025 |  | 0 | 85 000 000 |  |
 | + États étrangers | 2026 |  | 0 | 65 000 000 |  |
-| › Section : Prêts aux États membres de la zone euro | 2024 | 570 242 247 | 0 | 0 | \+570 242 247 |
+| Section : Prêts aux États membres de la zone euro | 2024 | 570 242 247 | 0 | 0 | \+570 242 247 |
 | + | 2025 | 570 242 247 | 0 | 0 | \+570 242 247 |
 | + | 2026 | 570 242 247 | 0 | 0 | \+570 242 247 |
-| 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2024 |  | 0 | 0 |  |
+| › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2024 |  | 0 | 0 |  |
 | + | 2025 |  | 0 | 0 |  |
 | + | 2026 |  | 0 | 0 |  |
 | Total | 2024 | 1 077 711 470 | 1 287 122 390 | 1 199 125 194 | -121 413 724 |

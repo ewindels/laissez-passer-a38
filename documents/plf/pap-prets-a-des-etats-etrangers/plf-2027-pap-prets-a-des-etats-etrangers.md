@@ -189,19 +189,19 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi 
 | › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2027 |  | 600 000 000 | 664 899 306 |  |
 | + | 2028 |  | 600 000 000 | 696 170 531 |  |
 | + développement du commerce extérieur de la France | 2029 |  | 600 000 000 | 605 854 927 |  |
-| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2027 | 38 503 338 | 11 018 639 | 11 018 639 | \+27 484 699 |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2027 | 38 503 338 | 11 018 639 | 11 018 639 | \+27 484 699 |
 | + | 2028 | 38 904 057 | 0 | 0 | \+38 904 057 |
 | + | 2029 | 36 379 804 | 0 | 0 | \+36 379 804 |
 | › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2027 |  | 11 018 639 | 11 018 639 |  |
 | + | 2028 |  | 0 | 0 |  |
 | + | 2029 |  | 0 | 0 |  |
-| › Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2027 | 151 500 000 | 0 | 115 000 000 | \+36 500 000 |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2027 | 151 500 000 | 0 | 115 000 000 | \+36 500 000 |
 | + | 2028 | 170 500 000 | 0 | 100 000 000 | \+70 500 000 |
 | + des États étrangers | 2029 | 145 500 000 | 0 | 75 000 000 | \+70 500 000 |
 | › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | 2027 |  | 0 | 115 000 000 |  |
 | + | 2028 |  | 0 | 100 000 000 |  |
 | + États étrangers | 2029 |  | 0 | 75 000 000 |  |
-| ›› Section : Prêts aux États membres de la zone euro | 2027 |  | 0 | 0 | 0 |
+| Section : Prêts aux États membres de la zone euro | 2027 |  | 0 | 0 | 0 |
 | + | 2028 |  | 0 | 0 | 0 |
 | + | 2029 | 285 121 123 | 0 | 0 | \+285 121 123 |
 | › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2027 |  | 0 | 0 |  |
