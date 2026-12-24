@@ -198,15 +198,14 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 | + | PLF 2026 | 801 946 399 | \+3,86 % |  | 801 946 399 | \+3,86 % |  |
 | 195 – Régimes de retraite des mines, de la SEITA, et divers | LFI 2025 | 1 086 795 256 |  |  | 1 086 795 256 |  |  |
 | + | PLF 2026 | 1 059 391 129 | -2,52 % |  | 1 059 391 129 | -2,52 % |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | LFI 2025 | 859 348 549 |  |  | 859 348 549 |  |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2025 | 859 348 549 |  |  | 859 348 549 |  |  |
 | + | PLF 2026 | 830 281 572 | -3,38 % |  | 830 281 572 | -3,38 % |  |
-| + dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | LFI 2025 | 128 038 385 |  |  | 128 038 385 |  |  |
 | + | PLF 2026 | 128 405 635 | \+0,29 % |  | 128 405 635 | \+0,29 % |  |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2025 | 627 725 |  |  | 627 725 |  |  |
 | + | PLF 2026 | 571 903 | -8,89 % |  | 571 903 | -8,89 % |  |
-| 05 – Caisse de retraites du personnel de la | LFI 2025 | 4 861 613 |  |  | 4 861 613 |  |  |
-| + Comédie Française | PLF 2026 | 4 772 091 | -1,84 % |  | 4 772 091 | -1,84 % |  |
+| 05 – Caisse de retraites du personnel de la Comédie Française | LFI 2025 | 4 861 613 |  |  | 4 861 613 |  |  |
+| + | PLF 2026 | 4 772 091 | -1,84 % |  | 4 772 091 | -1,84 % |  |
 | 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2025 | 22 464 485 |  |  | 22 464 485 |  |  |
 | + | PLF 2026 | 23 907 370 | \+6,42 % |  | 23 907 370 | \+6,42 % |  |
 | 07 – Versements liés à la liquidation de l'ORTF | LFI 2025 | 59 941 |  |  | 59 941 |  |  |

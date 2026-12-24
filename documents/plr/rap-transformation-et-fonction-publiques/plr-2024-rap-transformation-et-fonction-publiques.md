@@ -310,8 +310,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 31 539 520 | 28 180 487 | 34 282 915 | 29 321 857 |
 | 368 – Conduite et pilotage de la transformation et de la fonction publiques | Prévision LFI y.c. FdC et AdP | 44 396 102 | 48 365 748 | 44 396 102 | 48 365 748 |
 | + | Consommation | 43 105 858 | 46 924 715 | 43 105 858 | 46 924 715 |
-| 01 – Accompagnement des transformations des ressources humaines | Prévision LFI y.c. FdC et AdP | 33 731 563 | 33 074 400 | 33 731 563 | 33 074 400 |
-| + (DGAFP/CISIRH) | Consommation | 31 364 167 | 31 883 738 | 31 364 167 | 31 883 738 |
+| 01 – Accompagnement des transformations des ressources humaines (DGAFP/CISIRH) | Prévision LFI y.c. FdC et AdP | 33 731 563 | 33 074 400 | 33 731 563 | 33 074 400 |
+| + | Consommation | 31 364 167 | 31 883 738 | 31 364 167 | 31 883 738 |
 | 02 – Pilotage des actions de modernisation (DITP) | Prévision LFI y.c. FdC et AdP | 10 404 239 | 15 291 348 | 10 404 239 | 15 291 348 |
 | + | Consommation | 11 741 691 | 15 040 977 | 11 741 691 | 15 040 977 |
 | 03 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP | 260 300 | 0 | 260 300 | 0 |
@@ -3011,10 +3011,10 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du | Prévision LFI 2024 |  | 70 800 000 |  |  | 70 800 000 | 71 550 000 |
-| + financement des start-up d'État | Consommation 2024 |  | 31 102 289 | 2 308 726 | 1 636 961 | 35 047 975 |  |
-| 02 – Soutien au recrutement de profils | Prévision LFI 2024 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique | Consommation 2024 |  |  |  |  | 0 |  |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2024 |  | 70 800 000 |  |  | 70 800 000 | 71 550 000 |
+| + | Consommation 2024 |  | 31 102 289 | 2 308 726 | 1 636 961 | 35 047 975 |  |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2024 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2024 |  |  |  |  | 0 |  |
 | Total des AE prévues en LFI 3 000 000 71 100 000 0 0 |  |  |  |  |  | 74 100 000 | 74 850 000 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+6 460 000 (hors titre 2) |  |  | \+6 460 000 |  |
 | Ouvertures / annulations -3 000 000 -37 144 000 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -40 144 000 |  |
@@ -3029,10 +3029,10 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du | Prévision LFI 2024 |  | 70 800 000 |  |  | 70 800 000 | 71 550 000 |
-| + financement des start-up d'État | Consommation 2024 |  | 28 249 616 | 2 197 381 | 1 645 605 | 32 092 601 |  |
-| 02 – Soutien au recrutement de profils | Prévision LFI 2024 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique | Consommation 2024 |  |  |  |  | 0 |  |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2024 |  | 70 800 000 |  |  | 70 800 000 | 71 550 000 |
+| + | Consommation 2024 |  | 28 249 616 | 2 197 381 | 1 645 605 | 32 092 601 |  |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2024 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2024 |  |  |  |  | 0 |  |
 | Total des CP prévus en LFI 3 000 000 71 100 000 0 0 |  |  |  |  |  | 74 100 000 | 74 850 000 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+6 460 000 (hors titre 2) |  |  | \+6 460 000 |  |
 | Ouvertures / annulations -3 000 000 -38 142 736 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -41 142 736 |  |
@@ -3052,10 +3052,10 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du | Prévision LFI 2023 |  | 7 300 000 |  |  | 7 300 000 | 8 300 000 |
-| + financement des start-up d'État | Consommation 2023 |  | 8 655 476 | 72 180 | 745 000 |  | 9 472 656 |
-| 02 – Soutien au recrutement de profils | Prévision LFI 2023 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique | Consommation 2023 |  | 37 438 |  |  |  | 37 438 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2023 |  | 7 300 000 |  |  | 7 300 000 | 8 300 000 |
+| + | Consommation 2023 |  | 8 655 476 | 72 180 | 745 000 |  | 9 472 656 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2023 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2023 |  | 37 438 |  |  |  | 37 438 |
 | Total des AE prévues en LFI 3 000 000 7 600 000 0 0 |  |  |  |  |  | 10 600 000 | 11 600 000 |
 | Total des AE consommées 0 8 692 913 72 180 745 000 |  |  |  |  |  |  | 9 510 093 |
 <!-- /tableau -->
@@ -3067,10 +3067,10 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du | Prévision LFI 2023 |  | 7 300 000 |  |  | 7 300 000 | 8 300 000 |
-| + financement des start-up d'État | Consommation 2023 |  | 8 137 122 | 37 474 | 370 000 |  | 8 544 596 |
-| 02 – Soutien au recrutement de profils | Prévision LFI 2023 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique | Consommation 2023 |  | 39 477 |  |  |  | 39 477 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2023 |  | 7 300 000 |  |  | 7 300 000 | 8 300 000 |
+| + | Consommation 2023 |  | 8 137 122 | 37 474 | 370 000 |  | 8 544 596 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2023 | 3 000 000 | 300 000 |  |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2023 |  | 39 477 |  |  |  | 39 477 |
 | Total des CP prévus en LFI 3 000 000 7 600 000 0 0 |  |  |  |  |  | 10 600 000 | 11 600 000 |
 | Total des CP consommés 0 8 176 599 37 474 370 000 |  |  |  |  |  |  | 8 584 072 |
 <!-- /tableau -->
@@ -3215,10 +3215,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du | Prévision LFI |  | 70 800 000 | 71 550 000 |  | 70 800 000 | 71 550 000 |
-| + financement des start-up d'État | Consommation |  | 35 047 975 | 35 047 975 |  | 32 092 601 | 32 092 601 |
-| 02 – Soutien au recrutement de profils | Prévision LFI | 3 000 000 | 300 000 | 3 300 000 | 3 000 000 | 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique | Consommation |  |  | 0 |  |  | 0 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI |  | 70 800 000 | 71 550 000 |  | 70 800 000 | 71 550 000 |
+| + | Consommation |  | 35 047 975 | 35 047 975 |  | 32 092 601 | 32 092 601 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI | 3 000 000 | 300 000 | 3 300 000 | 3 000 000 | 300 000 | 3 300 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 3 000 000 | 71 100 000 | 74 100 000 | 3 000 000 | 71 100 000 | 74 100 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -3 000 000 | -30 684 000 | -33 684 000 | -3 000 000 | -31 682 736 | -34 682 736 |
 | Total des crédits ouverts |  | 0 | 40 416 000 | 40 416 000 | 0 | 39 417 264 | 39 417 264 |
@@ -5273,9 +5273,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Accompagnement des transformations des ressources | Prévision LFI | 33 074 400 |  | 33 074 400 | 33 074 400 |  | 33 074 400 |
+| 01 – Accompagnement des transformations des ressources humaines (DGAFP/CISIRH) | Prévision LFI | 33 074 400 |  | 33 074 400 | 33 074 400 |  | 33 074 400 |
 | + | Consommation | 31 883 738 |  | 31 883 738 | 31 883 738 |  | 31 883 738 |
-| + humaines (DGAFP/CISIRH) |  |  |  |  |  |  |  |
 | 02 – Pilotage des actions de modernisation (DITP) | Prévision LFI | 15 291 348 |  | 15 291 348 | 15 291 348 |  | 15 291 348 |
 | + | Consommation | 15 040 977 |  | 15 040 977 | 15 040 977 |  | 15 040 977 |
 | 03 – Renouveau démocratique | Prévision LFI |  |  | 0 |  |  | 0 |

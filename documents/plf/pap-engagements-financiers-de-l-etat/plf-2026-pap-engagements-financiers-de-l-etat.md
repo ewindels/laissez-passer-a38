@@ -208,8 +208,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 <!-- tableau id=p009-t239 pages=9 lignes="LFI 2025|PLF 2026" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
-| + (crédits évaluatifs) | PLF 2026 | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
+| + | PLF 2026 | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
 | 01 – Dette | LFI 2025 | 53 536 000 000 |  |  | 53 536 000 000 |  |  |
 | + | PLF 2026 | 58 016 000 000 | \+8,37 % |  | 58 016 000 000 | \+8,37 % |  |
 | 03 – Trésorerie | LFI 2025 | 671 000 000 |  |  | 671 000 000 |  |  |
@@ -260,8 +260,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 <!-- tableau id=p010-t169 pages=10-11 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
-| + (crédits évaluatifs) | PLF 2026 | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
+| + | PLF 2026 | 58 615 000 000 | \+8,13 % |  | 58 615 000 000 | \+8,13 % |  |
 | + | Prévision indicative 2027 | 68 660 000 000 | \+17,14 % |  | 68 660 000 000 | \+17,14 % |  |
 | + | Prévision indicative 2028 | 76 676 000 000 | \+11,67 % |  | 76 676 000 000 | \+11,67 % |  |
 | › Titre 4 – Charges de la dette de l’État | LFI 2025 | 54 207 000 000 |  |  | 54 207 000 000 |  |  |
@@ -296,8 +296,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 | + | PLF 2026 | 661 000 000 | -4,48 % |  | 661 000 000 | -4,48 % |  |
 | + | Prévision indicative 2027 | 558 000 000 | -15,58 % |  | 558 000 000 | -15,58 % |  |
 | + | Prévision indicative 2028 | 551 000 000 | -1,25 % |  | 551 000 000 | -1,25 % |  |
-| 336 – Dotation du Mécanisme européen de |  |  |  |  |  |  |  |
-| + stabilité | PLF 2026 | 37 460 000 |  |  | 37 460 000 |  |  |
+| 336 – Dotation du Mécanisme européen de stabilité |  |  |  |  |  |  |  |
+| + | PLF 2026 | 37 460 000 |  |  | 37 460 000 |  |  |
 | + | Prévision indicative 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 3 – Dépenses de fonctionnement | PLF 2026 | 37 460 000 | -100,00 % |  | 37 460 000 | -100,00 % |  |
 | › 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2025 |  |  | 11 500 000 | 171 619 269 |  | 11 500 000 |

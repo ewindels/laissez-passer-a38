@@ -2657,9 +2657,8 @@ La politique menée en faveur de la continuité territoriale vise à faciliter l
 | + |  | Consommation |  | 2 040 447 | 2 040 447 |  | 1 967 875 | 1 967 875 |
 | 08 | Fonds exceptionnel d’investissement | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 17 000 000 | 17 000 000 |
 | + |  | Consommation |  | 39 169 584 | 39 169 584 |  | 50 933 251 | 50 933 251 |
-| 09 | Appui à l’accès aux financements bancaires | Prévision LFI |  | 48 000 000 | 48 000 000 |  | 12 000 000 | 12 000 000 |
+| 09 | Appui à l’accès aux financements bancaires (nouveau) | Prévision LFI |  | 48 000 000 | 48 000 000 |  | 12 000 000 | 12 000 000 |
 | + |  | Consommation |  | 48 000 000 | 48 000 000 |  | 10 239 605 | 10 239 605 |
-| + | (nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  |  | 855 590 726 | 859 551 951 |  | 720 537 776 | 724 499 001 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+59 838 405 | \+59 838 405 | 0 | \+142 598 649 | \+142 598 649 |
 | Total des crédits ouverts |  |  | 0 | 915 429 131 | 915 429 131 | 0 | 863 136 425 | 863 136 425 |

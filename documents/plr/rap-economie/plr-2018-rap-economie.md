@@ -359,9 +359,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 144 117 036 | 154 494 955 | 139 145 128 | 147 507 664 |
 | 06 – Action régionale | Prévision LFI y.c. FDC et ADP | 58 118 182 | 54 744 415 | 58 154 577 | 54 615 396 |
 | + | Consommation | 51 831 388 | 49 893 514 | 51 836 889 | 49 884 150 |
-| 07 – Formation initiale | Prévision LFI y.c. FDC et ADP | 4 724 594 | 4 941 303 | 4 724 594 | 4 941 303 |
+| 07 – Formation initiale Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 4 724 594 | 4 941 303 | 4 724 594 | 4 941 303 |
 | + | Consommation | 5 676 069 | 6 495 490 | 5 676 069 | 6 467 290 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
 | 305 – Stratégie économique et fiscale | Prévision LFI y.c. FDC et ADP | 429 731 038 | 431 078 586 | 429 731 038 | 430 938 586 |
 | + | Consommation | 430 217 056 | 425 298 825 | 434 359 132 | 423 090 965 |
 | 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI y.c. FDC et ADP | 329 098 021 | 327 972 855 | 329 098 021 | 327 832 855 |
@@ -717,18 +716,16 @@ L’indicateur 4.1 « Impact des politiques sociales de l’ANCV » du programme
 | + | Consommation 2018 | 30 524 009 | 9 602 290 | 1 136 465 | 14 882 142 |  | 56 144 906 |  |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2018 | 97 272 551 | 4 520 236 |  | 144 050 443 |  | 245 843 230 | 245 843 230 |
 | + | Consommation 2018 | 95 255 678 | 4 983 301 |  | 134 754 173 | -17 564 750 | 217 428 402 |  |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2018 |  | 57 446 723 |  | 139 277 264 |  | 196 723 987 | 196 723 987 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2018 |  | 57 446 723 |  | 139 277 264 |  | 196 723 987 | 196 723 987 |
 | + | Consommation 2018 |  | 72 491 614 |  | 133 679 560 |  | 206 171 174 |  |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2018 |  | 153 664 288 |  |  |  | 153 664 288 | 153 664 288 |
 | + | Consommation 2018 |  | 139 590 478 |  | 3 222 166 |  | 142 812 644 |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2018 | 18 760 216 | 0 |  |  |  | 18 760 216 | 18 760 216 |
 | + | Consommation 2018 | 17 413 249 | 2 222 |  |  |  | 17 415 471 |  |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2018 | 15 571 202 | 37 944 374 |  |  |  | 53 515 576 | 53 515 576 |
 | + | Consommation 2018 | 15 185 373 | 26 808 553 |  |  | 480 507 | 42 474 433 |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2018 | 16 249 442 | 4 612 095 | 780 000 |  |  | 21 641 537 | 21 641 537 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2018 | 16 249 442 | 4 612 095 | 780 000 |  |  | 21 641 537 | 21 641 537 |
 | + | Consommation 2018 | 16 578 555 | 3 704 444 | 324 191 |  |  | 20 607 190 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2018 | 70 256 547 | 2 191 977 |  |  |  | 72 448 524 | 72 448 524 |
 | + | Consommation 2018 | 72 314 699 | 1 878 545 | 37 | 335 |  | 74 193 616 |  |
 | 17 – Protection économique du consommateur | Prévision LFI 2018 | 107 154 976 | 3 343 192 |  | 8 496 724 |  | 118 994 892 | 118 994 892 |
@@ -762,18 +759,16 @@ L’indicateur 4.1 « Impact des politiques sociales de l’ANCV » du programme
 | + | Consommation 2018 | 30 524 009 | 9 369 851 | 1 117 457 | 12 205 024 |  | 53 216 341 |  |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2018 | 97 272 551 | 4 519 628 |  | 146 250 013 |  | 248 042 192 | 248 042 192 |
 | + | Consommation 2018 | 95 255 678 | 3 988 599 |  | 139 811 258 | -17 564 750 | 221 490 785 |  |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2018 |  | 37 479 832 |  | 139 260 478 |  | 176 740 310 | 176 740 310 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2018 |  | 37 479 832 |  | 139 260 478 |  | 176 740 310 | 176 740 310 |
 | + | Consommation 2018 |  | 52 505 742 |  | 136 792 478 |  | 189 298 220 |  |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2018 |  | 154 640 136 |  |  |  | 154 640 136 | 154 640 136 |
 | + | Consommation 2018 |  | 139 307 861 |  | 3 222 166 |  | 142 530 027 |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2018 | 18 760 216 | 22 491 |  |  |  | 18 782 707 | 18 782 707 |
 | + | Consommation 2018 | 17 413 249 | 2 222 |  |  |  | 17 415 471 |  |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2018 | 15 571 202 | 11 451 927 |  |  |  | 27 023 129 | 27 023 129 |
 | + | Consommation 2018 | 15 185 373 | 9 420 944 |  |  | 480 507 | 25 086 824 |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2018 | 16 249 442 | 4 611 491 | 780 000 |  |  | 21 640 933 | 21 640 933 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2018 | 16 249 442 | 4 611 491 | 780 000 |  |  | 21 640 933 | 21 640 933 |
 | + | Consommation 2018 | 16 578 555 | 5 009 734 | 324 191 |  |  | 21 912 480 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2018 | 70 256 547 | 2 391 212 |  |  |  | 72 647 759 | 72 647 759 |
 | + | Consommation 2018 | 72 314 699 | 2 046 114 | 121 924 | 335 |  | 74 483 072 |  |
 | 17 – Protection économique du consommateur | Prévision LFI 2018 | 107 154 976 | 3 647 061 |  | 8 496 120 |  | 119 298 157 | 119 298 157 |
@@ -809,18 +804,16 @@ L’indicateur 4.1 « Impact des politiques sociales de l’ANCV » du programme
 | + | Consommation 2017 | 31 690 355 | 10 564 986 |  | 23 490 593 |  |  | 65 745 934 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2017 | 97 943 531 | 4 427 429 |  | 163 542 547 |  | 265 913 507 | 265 913 507 |
 | + | Consommation 2017 | 94 272 849 | 4 459 955 |  | 208 794 338 |  |  | 307 527 142 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2017 |  | 31 542 267 |  | 130 787 184 |  | 162 329 451 | 162 329 451 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2017 |  | 31 542 267 |  | 130 787 184 |  | 162 329 451 | 162 329 451 |
 | + | Consommation 2017 |  | 33 775 341 |  | 125 104 575 |  |  | 158 879 916 |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2017 |  | 170 059 558 |  |  |  | 170 059 558 | 170 059 558 |
 | + | Consommation 2017 |  | 138 109 278 |  | 13 934 026 | 100 000 |  | 152 143 304 |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2017 | 19 882 514 | 59 432 |  | 3 500 |  | 19 945 446 | 19 945 446 |
 | + | Consommation 2017 | 17 235 975 | 527 |  | 3 500 |  |  | 17 240 002 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2017 | 15 714 090 | 7 428 979 |  |  |  | 23 143 069 | 23 143 069 |
 | + | Consommation 2017 | 15 139 907 | 6 822 584 |  |  |  |  | 21 962 491 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2017 | 17 156 329 | 3 587 918 | 760 000 |  |  | 21 504 247 | 21 504 247 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2017 | 17 156 329 | 3 587 918 | 760 000 |  |  | 21 504 247 | 21 504 247 |
 | + | Consommation 2017 | 16 359 275 | 3 726 109 | 697 762 |  |  |  | 20 783 146 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2017 | 72 628 099 | 2 612 768 |  |  |  | 75 240 867 | 75 289 317 |
 | + | Consommation 2017 | 67 337 794 | 1 651 668 | 111 337 | 498 |  |  | 69 101 297 |
 | 17 – Protection économique du consommateur | Prévision LFI 2017 | 108 380 011 | 3 823 172 |  | 8 961 136 |  | 121 164 319 | 121 236 619 |
@@ -851,18 +844,16 @@ L’indicateur 4.1 « Impact des politiques sociales de l’ANCV » du programme
 | + | Consommation 2017 | 31 690 355 | 12 268 307 |  | 17 297 323 |  |  | 61 255 985 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2017 | 97 943 531 | 4 427 429 |  | 166 430 959 |  | 268 801 919 | 268 801 919 |
 | + | Consommation 2017 | 94 272 849 | 3 940 520 |  | 282 670 349 |  |  | 380 883 718 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2017 |  | 31 542 267 |  | 130 787 184 |  | 162 329 451 | 162 329 451 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2017 |  | 31 542 267 |  | 130 787 184 |  | 162 329 451 | 162 329 451 |
 | + | Consommation 2017 |  | 33 813 873 |  | 125 089 575 |  |  | 158 903 448 |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2017 |  | 170 059 558 |  |  |  | 170 059 558 | 170 059 558 |
 | + | Consommation 2017 |  | 138 109 278 |  | 14 039 052 | 100 000 |  | 152 248 330 |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2017 | 19 882 514 | 59 432 |  | 3 500 |  | 19 945 446 | 19 945 446 |
 | + | Consommation 2017 | 17 235 975 | 527 |  | 3 500 |  |  | 17 240 002 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2017 | 15 714 090 | 7 428 979 |  |  |  | 23 143 069 | 23 143 069 |
 | + | Consommation 2017 | 15 139 907 | 7 101 700 |  |  |  |  | 22 241 607 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2017 | 17 156 329 | 4 687 918 | 760 000 |  |  | 22 604 247 | 22 604 247 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2017 | 17 156 329 | 4 687 918 | 760 000 |  |  | 22 604 247 | 22 604 247 |
 | + | Consommation 2017 | 16 359 275 | 4 624 954 | 701 823 |  |  |  | 21 686 052 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2017 | 72 628 099 | 2 584 000 |  |  |  | 75 212 099 | 75 260 549 |
 | + | Consommation 2017 | 67 337 794 | 1 400 298 | 0 | 498 |  |  | 68 738 590 |
 | 17 – Protection économique du consommateur | Prévision LFI 2017 | 108 380 011 | 3 780 242 |  | 8 961 136 |  | 121 121 389 | 121 193 689 |
@@ -1154,18 +1145,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 | + | Consommation | 30 524 009 | 25 620 897 | 56 144 906 | 30 524 009 | 22 692 332 | 53 216 341 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI | 97 272 551 | 148 570 679 | 245 843 230 | 97 272 551 | 150 769 641 | 248 042 192 |
 | + | Consommation | 95 255 678 | 122 172 724 | 217 428 402 | 95 255 678 | 126 235 107 | 221 490 785 |
-| 04 – Développement des télécommunications, des postes et de | Prévision LFI |  | 196 723 987 | 196 723 987 |  | 176 740 310 | 176 740 310 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI |  | 196 723 987 | 196 723 987 |  | 176 740 310 | 176 740 310 |
 | + | Consommation |  | 206 171 174 | 206 171 174 |  | 189 298 220 | 189 298 220 |
-| + la société de l'information |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI |  | 153 664 288 | 153 664 288 |  | 154 640 136 | 154 640 136 |
 | + | Consommation |  | 142 812 644 | 142 812 644 |  | 142 530 027 | 142 530 027 |
 | 08 – Expertise, conseil et inspection | Prévision LFI | 18 760 216 | 0 | 18 760 216 | 18 760 216 | 22 491 | 18 782 707 |
 | + | Consommation | 17 413 249 | 2 222 | 17 415 471 | 17 413 249 | 2 222 | 17 415 471 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI | 15 571 202 | 37 944 374 | 53 515 576 | 15 571 202 | 11 451 927 | 27 023 129 |
 | + | Consommation | 15 185 373 | 27 289 060 | 42 474 433 | 15 185 373 | 9 901 451 | 25 086 824 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI | 16 249 442 | 5 392 095 | 21 641 537 | 16 249 442 | 5 391 491 | 21 640 933 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI | 16 249 442 | 5 392 095 | 21 641 537 | 16 249 442 | 5 391 491 | 21 640 933 |
 | + | Consommation | 16 578 555 | 4 028 635 | 20 607 190 | 16 578 555 | 5 333 925 | 21 912 480 |
-| + concurrence) |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI | 70 256 547 | 2 191 977 | 72 448 524 | 70 256 547 | 2 391 212 | 72 647 759 |
 | + | Consommation | 72 314 699 | 1 878 917 | 74 193 616 | 72 314 699 | 2 168 373 | 74 483 072 |
 | 17 – Protection économique du consommateur | Prévision LFI | 107 154 976 | 11 839 916 | 118 994 892 | 107 154 976 | 12 143 181 | 119 298 157 |
@@ -3145,18 +3134,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Conforter le rôle de l'établissement en tant qu'expert en matière de commerce | Budget initial 2018 |  | 186 | 186 |  |  |  |  | 186 | 186 |
+| 1. Conforter le rôle de l'établissement en tant qu'expert en matière de commerce et artisanat dans les QPV et partenaire des acteurs locaux et nationaux | Budget initial 2018 |  | 186 | 186 |  |  |  |  | 186 | 186 |
 | + | Compte de résultat 2018 (1) |  | 147 | 189 |  |  |  |  | 147 | 189 |
-| + et artisanat dans les QPV et partenaire des acteurs locaux et nationaux |  |  |  |  |  |  |  |  |  |  |
-| 2. Mettre en étude et monter de nouvelles opérations en définissant les priorités | Budget initial 2018 |  | 533 | 579 |  |  |  |  | 533 | 579 |
+| 2. Mettre en étude et monter de nouvelles opérations en définissant les priorités d'intervention | Budget initial 2018 |  | 533 | 579 |  |  |  |  | 533 | 579 |
 | + | Compte de résultat 2018 (1) |  | 511 | 537 |  |  |  |  | 511 | 537 |
-| + d'intervention |  |  |  |  |  |  |  |  |  |  |
-| 3. Mettre en oeuvre les opérations commerciales et artisanales mises en | Budget initial 2018 |  | 120 | 120 |  |  | 16 485 | 18 843 | 16 605 | 18 963 |
+| 3. Mettre en oeuvre les opérations commerciales et artisanales mises en investissement | Budget initial 2018 |  | 120 | 120 |  |  | 16 485 | 18 843 | 16 605 | 18 963 |
 | + | Compte de résultat 2018 (1) |  | 79 | 79 |  |  | 12 312 | 8 002 | 12 391 | 8 081 |
-| + investissement |  |  |  |  |  |  |  |  |  |  |
-| 4. Exploiter les équipements et accompagner les commerçants jusqu'à | Budget initial 2018 |  | 1 536 | 1 536 |  |  | 414 | 414 | 1 950 | 1 950 |
+| 4. Exploiter les équipements et accompagner les commerçants jusqu'à stabilisation économique, sociale et urbaine | Budget initial 2018 |  | 1 536 | 1 536 |  |  | 414 | 414 | 1 950 | 1 950 |
 | + | Compte de résultat 2018 (1) |  | 1 721 | 1 503 | 51 | 21 | 22 | 12 | 1 794 | 1 536 |
-| + stabilisation économique, sociale et urbaine |  |  |  |  |  |  |  |  |  |  |
 | 5. Remettre sur le marché les espaces commerciaux et artisanaux | Budget initial 2018 |  | 123 | 123 |  |  | 2 000 | 2 000 | 2 123 | 2 123 |
 | + | Compte de résultat 2018 (1) |  | 60 | 49 |  |  | 94 | 94 | 154 | 143 |
 | 6. Fonctions support | Budget initial 2018 | 3 900 | 1 312 | 1 312 |  |  | 190 | 290 | 5 402 | 5 502 |
@@ -5800,9 +5785,8 @@ Le nombre moyen de dossiers traités par agent (chiffre non stabilisé au 22/03/
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2018 | 67 305 255 | 257 967 600 |  | 1 200 000 |  | 326 472 855 | 327 972 855 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2018 | 67 305 255 | 257 967 600 |  | 1 200 000 |  | 326 472 855 | 327 972 855 |
 | + | Consommation 2018 | 64 899 620 | 259 467 726 | 0 | 3 734 542 |  | 328 101 888 |  |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2018 | 72 126 454 | 13 100 000 | 1 150 000 |  |  | 86 376 454 | 86 446 454 |
 | + | Consommation 2018 | 68 432 324 | 12 747 821 | 273 971 | 811 | 8 651 | 81 463 578 |  |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2018 | 16 659 277 |  |  |  |  | 16 659 277 | 16 659 277 |
@@ -5821,9 +5805,8 @@ Le nombre moyen de dossiers traités par agent (chiffre non stabilisé au 22/03/
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2018 | 67 305 255 | 257 827 600 |  | 1 200 000 |  | 326 332 855 | 327 832 855 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2018 | 67 305 255 | 257 827 600 |  | 1 200 000 |  | 326 332 855 | 327 832 855 |
 | + | Consommation 2018 | 64 899 620 | 257 286 652 | 81 426 | 3 734 542 |  | 326 002 240 |  |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2018 | 72 126 454 | 13 100 000 | 1 150 000 |  |  | 86 376 454 | 86 446 454 |
 | + | Consommation 2018 | 68 432 324 | 12 626 109 | 287 471 | 811 | 8 651 | 81 355 366 |  |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2018 | 16 659 277 |  |  |  |  | 16 659 277 | 16 659 277 |
@@ -5847,9 +5830,8 @@ Le nombre moyen de dossiers traités par agent (chiffre non stabilisé au 22/03/
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2017 | 64 498 293 | 261 899 728 |  | 1 200 000 |  | 327 598 021 | 329 098 021 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2017 | 64 498 293 | 261 899 728 |  | 1 200 000 |  | 327 598 021 | 329 098 021 |
 | + | Consommation 2017 | 64 242 015 | 263 057 153 | 0 | 2 109 218 |  |  | 329 408 386 |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2017 | 70 704 506 | 12 859 331 | 900 000 |  |  | 84 463 837 | 84 533 837 |
 | + | Consommation 2017 | 71 766 904 | 13 379 313 | 223 344 | 505 | 144 |  | 85 370 210 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2017 | 16 099 180 |  |  |  |  | 16 099 180 | 16 099 180 |
@@ -5865,9 +5847,8 @@ Le nombre moyen de dossiers traités par agent (chiffre non stabilisé au 22/03/
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2017 | 64 498 293 | 261 899 728 |  | 1 200 000 |  | 327 598 021 | 329 098 021 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2017 | 64 498 293 | 261 899 728 |  | 1 200 000 |  | 327 598 021 | 329 098 021 |
 | + | Consommation 2017 | 64 242 015 | 267 507 555 | 81 426 | 2 109 218 |  |  | 333 940 214 |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2017 | 70 704 506 | 12 859 331 | 900 000 |  |  | 84 463 837 | 84 533 837 |
 | + | Consommation 2017 | 71 766 904 | 13 002 605 | 210 300 | 505 | 144 |  | 84 980 458 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2017 | 16 099 180 |  |  |  |  | 16 099 180 | 16 099 180 |
@@ -6051,9 +6032,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de | Prévision LFI | 67 305 255 | 259 167 600 | 327 972 855 | 67 305 255 | 259 027 600 | 327 832 855 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI | 67 305 255 | 259 167 600 | 327 972 855 | 67 305 255 | 259 027 600 | 327 832 855 |
 | + | Consommation | 64 899 620 | 263 202 268 | 328 101 888 | 64 899 620 | 261 102 620 | 326 002 240 |
-| + la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI | 72 126 454 | 14 250 000 | 86 446 454 | 72 126 454 | 14 250 000 | 86 446 454 |
 | + | Consommation | 68 432 324 | 13 031 254 | 81 463 578 | 68 432 324 | 12 923 042 | 81 355 366 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI | 16 659 277 | 0 | 16 659 277 | 16 659 277 | 0 | 16 659 277 |

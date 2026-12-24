@@ -1340,9 +1340,8 @@ Les efforts déjà engagés doivent se poursuivre pour atteindre l’obligation 
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2018 |  | 24 527 822 |  |  | 2 547 344 | 27 075 166 | 27 075 166 |
 | + | Consommation 2018 |  | 24 294 653 |  |  | 2 161 335 | 26 455 988 |  |
 | 14 – Ordre de la Libération |  |  |  |  |  |  |  |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI 2018 | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2018 | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
 | + | Consommation 2018 | 2 028 395 | 11 412 747 | 2 562 079 | 13 165 285 |  | 29 168 506 |  |
-| + addictives |  |  |  |  |  |  |  |  |
 | 16 – Modernisation de l'action publique | Prévision LFI 2018 | 19 198 961 | 35 462 179 |  | 510 000 |  | 55 171 140 | 56 671 140 |
 | + | Consommation 2018 | 11 592 264 | 32 417 946 | 1 247 090 | 11 349 000 |  | 56 606 300 |  |
 | Total des AE prévues en LFI |  | 239 959 654 | 285 388 434 | 112 479 867 | 43 700 613 | 2 547 344 | 684 075 912 | 699 103 912 |
@@ -1375,9 +1374,8 @@ Les efforts déjà engagés doivent se poursuivre pour atteindre l’obligation 
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2018 |  | 24 527 822 |  |  | 2 547 344 | 27 075 166 | 27 075 166 |
 | + | Consommation 2018 |  | 24 294 653 |  |  | 2 161 335 | 26 455 988 |  |
 | 14 – Ordre de la Libération |  |  |  |  |  |  |  |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI 2018 | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2018 | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
 | + | Consommation 2018 | 2 028 395 | 13 014 787 | 3 499 958 | 12 246 613 |  | 30 789 753 |  |
-| + addictives |  |  |  |  |  |  |  |  |
 | 16 – Modernisation de l'action publique | Prévision LFI 2018 | 19 198 961 | 35 412 179 |  | 560 000 |  | 55 171 140 | 56 671 140 |
 | + | Consommation 2018 | 11 592 264 | 30 327 168 | 1 406 258 | 11 329 000 |  | 54 654 690 |  |
 | Total des CP prévus en LFI |  | 239 959 654 | 312 396 224 | 113 391 566 | 43 895 827 | 2 547 344 | 712 190 615 | 727 218 615 |
@@ -1412,9 +1410,8 @@ Les efforts déjà engagés doivent se poursuivre pour atteindre l’obligation 
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2017 |  | 24 534 122 |  |  | 2 567 214 | 27 101 336 | 27 101 336 |
 | + | Consommation 2017 |  | 24 061 909 |  | 6 300 | 2 361 837 |  | 26 430 046 |
 | 14 – Ordre de la Libération |  |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
 | + | Consommation 2017 | 2 039 854 | 14 098 988 | 3 890 987 | 11 852 117 |  |  | 31 881 946 |
-| + addictives |  |  |  |  |  |  |  |  |
 | 16 – Modernisation de l'action publique | Prévision LFI 2017 | 19 985 249 | 39 117 533 |  | 245 000 |  | 59 347 782 | 63 847 782 |
 | + | Consommation 2017 | 18 151 093 | 40 090 147 | 709 656 | 588 000 |  |  | 59 538 896 |
 | Total des AE prévues en LFI |  | 234 758 246 | 306 406 373 | 121 824 733 | 37 298 468 | 2 567 214 | 702 855 034 | 719 139 034 |
@@ -1444,9 +1441,8 @@ Les efforts déjà engagés doivent se poursuivre pour atteindre l’obligation 
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2017 |  | 24 534 122 |  |  | 2 567 214 | 27 101 336 | 27 101 336 |
 | + | Consommation 2017 |  | 24 061 909 |  | 6 300 | 2 361 837 |  | 26 430 046 |
 | 14 – Ordre de la Libération |  |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
 | + | Consommation 2017 | 2 039 854 | 12 907 224 | 3 668 590 | 12 401 154 |  |  | 31 016 822 |
-| + addictives |  |  |  |  |  |  |  |  |
 | 16 – Modernisation de l'action publique | Prévision LFI 2017 | 19 985 249 | 37 285 590 |  | 185 000 |  | 57 455 839 | 61 955 839 |
 | + | Consommation 2017 | 18 151 093 | 45 119 517 | 962 097 | 698 000 |  |  | 64 930 707 |
 | Total des CP prévus en LFI |  | 234 758 246 | 320 846 109 | 111 912 486 | 36 922 382 | 2 567 214 | 707 006 437 | 723 290 437 |
@@ -1688,9 +1684,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | 13 – Ordre de la Légion d'honneur | Prévision LFI |  | 27 075 166 | 27 075 166 |  | 27 075 166 | 27 075 166 |
 | + | Consommation |  | 26 455 988 | 26 455 988 |  | 26 455 988 | 26 455 988 |
 | 14 – Ordre de la Libération |  |  |  |  |  |  |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI | 2 246 376 | 15 301 053 | 30 547 429 | 2 246 376 | 15 301 053 | 30 547 429 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI | 2 246 376 | 15 301 053 | 30 547 429 | 2 246 376 | 15 301 053 | 30 547 429 |
 | + | Consommation | 2 028 395 | 27 140 111 | 29 168 506 | 2 028 395 | 28 761 358 | 30 789 753 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Modernisation de l'action publique | Prévision LFI | 19 198 961 | 35 972 179 | 56 671 140 | 19 198 961 | 35 972 179 | 56 671 140 |
 | + | Consommation | 11 592 264 | 45 014 036 | 56 606 300 | 11 592 264 | 43 062 426 | 54 654 690 |
 | Total des crédits prévus en LFI |  | 239 959 654 | 444 116 258 | 699 103 912 | 239 959 654 | 472 230 961 | 727 218 615 |
@@ -5317,9 +5312,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 3 827 326 | 1 626 935 | 5 454 261 | 3 827 326 | 1 705 790 | 5 533 116 |
 | 11 – Régulation de la distribution de la presse | Prévision LFI | 110 207 | 178 667 | 288 874 | 110 207 | 178 667 | 288 874 |
 | + | Consommation | 101 599 | 6 502 | 108 101 | 101 599 | 111 683 | 213 282 |
-| 12 – Commission nationale de contrôle des techniques de | Prévision LFI | 2 526 034 | 372 121 | 2 898 155 | 2 526 034 | 372 121 | 2 898 155 |
+| 12 – Commission nationale de contrôle des techniques de renseignement(nouveau) | Prévision LFI | 2 526 034 | 372 121 | 2 898 155 | 2 526 034 | 372 121 | 2 898 155 |
 | + | Consommation | 2 062 269 | 329 479 | 2 391 748 | 2 062 269 | 326 441 | 2 388 710 |
-| + renseignement(nouveau) |  |  |  |  |  |  |  |
 | 13 – Commission du secret de la |  | 498 938 | 73 176 | 572 114 | 498 938 | 73 176 | 572 114 |
 | Défense nationale(nouveau) |  | 202 404 | 48 195 | 250 599 | 202 404 | 48 195 | 250 599 |
 | Total des crédits prévus en LFI |  | 44 655 968 | 51 859 847 | 96 515 815 | 44 655 968 | 52 760 837 | 97 416 805 |
@@ -6472,12 +6466,12 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2018 |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
-| + directions départementales interministérielles | Consommation 2018 | 387 | 151 353 998 | 8 248 834 | 452 864 |  | 160 056 083 |  |
-| 02 – Loyers et charges immobilières | Prévision LFI 2018 |  | 478 716 114 | 3 700 000 |  |  | 482 416 114 | 482 416 114 |
-| + des administrations déconcentrées | Consommation 2018 |  | 288 419 871 | 3 786 684 | 211 510 | 2 340 | 292 420 405 |  |
-| 03 – Emplois déconcentrés des | Prévision LFI 2018 | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
-| + services du Premier ministre | Consommation 2018 | 177 612 430 | 53 068 |  |  |  | 177 665 498 |  |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2018 |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
+| + | Consommation 2018 | 387 | 151 353 998 | 8 248 834 | 452 864 |  | 160 056 083 |  |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2018 |  | 478 716 114 | 3 700 000 |  |  | 482 416 114 | 482 416 114 |
+| + | Consommation 2018 |  | 288 419 871 | 3 786 684 | 211 510 | 2 340 | 292 420 405 |  |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2018 | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
+| + | Consommation 2018 | 177 612 430 | 53 068 |  |  |  | 177 665 498 |  |
 | Total des AE prévues en LFI |  | 182 499 753 | 628 147 418 | 15 730 748 |  |  | 826 377 919 | 830 377 919 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+4 816 904 |  |  |  | \+4 816 904 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | -2 394 177 | -9 889 982 |  |  |  | -12 284 159 |  |
@@ -6492,12 +6486,12 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2018 |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
-| + directions départementales interministérielles | Consommation 2018 | 387 | 149 562 423 | 8 327 512 | 450 223 |  | 158 340 545 |  |
-| 02 – Loyers et charges immobilières | Prévision LFI 2018 |  | 323 175 046 | 3 700 000 |  |  | 326 875 046 | 326 875 046 |
-| + des administrations déconcentrées | Consommation 2018 |  | 319 432 274 | 2 550 583 | 211 510 | 2 340 | 322 196 707 |  |
-| 03 – Emplois déconcentrés des | Prévision LFI 2018 | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
-| + services du Premier ministre | Consommation 2018 | 177 612 430 | 29 550 |  |  |  | 177 641 980 |  |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2018 |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
+| + | Consommation 2018 | 387 | 149 562 423 | 8 327 512 | 450 223 |  | 158 340 545 |  |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2018 |  | 323 175 046 | 3 700 000 |  |  | 326 875 046 | 326 875 046 |
+| + | Consommation 2018 |  | 319 432 274 | 2 550 583 | 211 510 | 2 340 | 322 196 707 |  |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2018 | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
+| + | Consommation 2018 | 177 612 430 | 29 550 |  |  |  | 177 641 980 |  |
 | Total des CP prévus en LFI |  | 182 499 753 | 472 606 350 | 15 730 748 |  |  | 670 836 851 | 674 836 851 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+4 816 904 |  |  |  | \+4 816 904 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | -2 394 177 | -3 657 969 |  |  |  | -6 052 146 |  |
@@ -6517,12 +6511,12 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2017 | 0 | 148 387 711 | 12 566 453 |  |  | 160 954 164 | 164 954 164 |
-| + directions départementales interministérielles | Consommation 2017 | -49 931 | 153 376 907 | 9 939 369 | 743 956 | 2 000 |  | 164 012 301 |
-| 02 – Loyers et charges immobilières | Prévision LFI 2017 | 0 | 468 508 710 | 1 735 565 |  |  | 470 244 275 | 470 244 275 |
-| + des administrations déconcentrées | Consommation 2017 |  | 403 763 662 | 2 029 273 | 78 474 |  |  | 405 871 409 |
-| 03 – Emplois déconcentrés des | Prévision LFI 2017 | 177 558 404 |  |  |  |  | 177 558 404 | 177 558 404 |
-| + services du Premier ministre | Consommation 2017 | 176 246 261 | -38 258 |  |  |  |  | 176 208 003 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2017 | 0 | 148 387 711 | 12 566 453 |  |  | 160 954 164 | 164 954 164 |
+| + | Consommation 2017 | -49 931 | 153 376 907 | 9 939 369 | 743 956 | 2 000 |  | 164 012 301 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2017 | 0 | 468 508 710 | 1 735 565 |  |  | 470 244 275 | 470 244 275 |
+| + | Consommation 2017 |  | 403 763 662 | 2 029 273 | 78 474 |  |  | 405 871 409 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2017 | 177 558 404 |  |  |  |  | 177 558 404 | 177 558 404 |
+| + | Consommation 2017 | 176 246 261 | -38 258 |  |  |  |  | 176 208 003 |
 | Total des AE prévues en LFI |  | 177 558 404 | 616 896 421 | 14 302 018 |  |  | 808 756 843 | 812 756 843 |
 | Total des AE consommées |  | 176 196 330 | 557 102 311 | 11 968 642 | 822 430 | 2 000 |  | 746 091 713 |
 <!-- /tableau -->
@@ -6534,12 +6528,12 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2017 | 0 | 148 387 711 | 12 566 453 |  |  | 160 954 164 | 164 954 164 |
-| + directions départementales interministérielles | Consommation 2017 | -49 931 | 146 265 686 | 10 040 441 | 664 195 | 2 000 |  | 156 922 391 |
-| 02 – Loyers et charges immobilières | Prévision LFI 2017 | 0 | 322 191 389 | 1 735 565 |  |  | 323 926 954 | 323 926 954 |
-| + des administrations déconcentrées | Consommation 2017 |  | 320 304 463 | 2 318 498 | 78 474 |  |  | 322 701 435 |
-| 03 – Emplois déconcentrés des | Prévision LFI 2017 | 177 558 404 |  |  |  |  | 177 558 404 | 177 558 404 |
-| + services du Premier ministre | Consommation 2017 | 176 246 261 | 37 047 |  |  |  |  | 176 283 308 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2017 | 0 | 148 387 711 | 12 566 453 |  |  | 160 954 164 | 164 954 164 |
+| + | Consommation 2017 | -49 931 | 146 265 686 | 10 040 441 | 664 195 | 2 000 |  | 156 922 391 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2017 | 0 | 322 191 389 | 1 735 565 |  |  | 323 926 954 | 323 926 954 |
+| + | Consommation 2017 |  | 320 304 463 | 2 318 498 | 78 474 |  |  | 322 701 435 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2017 | 177 558 404 |  |  |  |  | 177 558 404 | 177 558 404 |
+| + | Consommation 2017 | 176 246 261 | 37 047 |  |  |  |  | 176 283 308 |
 | Total des CP prévus en LFI |  | 177 558 404 | 470 579 100 | 14 302 018 |  |  | 662 439 522 | 666 439 522 |
 | Total des CP consommés |  | 176 196 330 | 466 607 196 | 12 358 939 | 742 669 | 2 000 |  | 655 907 134 |
 <!-- /tableau -->
@@ -6715,12 +6709,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI |  | 161 462 052 | 165 462 052 |  | 161 462 052 | 165 462 052 |
-| + directions départementales interministérielles | Consommation | 387 | 160 055 696 | 160 056 083 | 387 | 158 340 158 | 158 340 545 |
-| 02 – Loyers et charges immobilières des | Prévision LFI |  | 482 416 114 | 482 416 114 |  | 326 875 046 | 326 875 046 |
-| + administrations déconcentrées | Consommation |  | 292 420 405 | 292 420 405 |  | 322 196 707 | 322 196 707 |
-| 03 – Emplois déconcentrés des services | Prévision LFI | 182 499 753 | 0 | 182 499 753 | 182 499 753 | 0 | 182 499 753 |
-| + du Premier ministre | Consommation | 177 612 430 | 53 068 | 177 665 498 | 177 612 430 | 29 550 | 177 641 980 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI |  | 161 462 052 | 165 462 052 |  | 161 462 052 | 165 462 052 |
+| + | Consommation | 387 | 160 055 696 | 160 056 083 | 387 | 158 340 158 | 158 340 545 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI |  | 482 416 114 | 482 416 114 |  | 326 875 046 | 326 875 046 |
+| + | Consommation |  | 292 420 405 | 292 420 405 |  | 322 196 707 | 322 196 707 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI | 182 499 753 | 0 | 182 499 753 | 182 499 753 | 0 | 182 499 753 |
+| + | Consommation | 177 612 430 | 53 068 | 177 665 498 | 177 612 430 | 29 550 | 177 641 980 |
 | Total des crédits prévus en LFI |  | 182 499 753 | 643 878 166 | 830 377 919 | 182 499 753 | 488 337 098 | 674 836 851 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -2 394 177 | -5 073 078 | -7 467 255 | -2 394 177 | \+1 158 935 | -1 235 242 |
 | Total des crédits ouverts |  | 180 105 576 | 638 805 088 | 818 910 664 | 180 105 576 | 489 496 033 | 669 601 609 |

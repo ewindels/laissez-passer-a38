@@ -2348,8 +2348,8 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation 2019 |  | 3 433 995 | 216 960 724 | 220 394 719 |  |
 | 07 – Coopération communautaire | Prévision LFI 2019 |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
 | + | Consommation 2019 |  |  | 842 408 360 | 842 408 360 |  |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2019 | 155 853 113 | 1 834 | 190 513 | 156 045 460 |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
+| + | Consommation 2019 | 155 853 113 | 1 834 | 190 513 | 156 045 460 |  |
 | 09 – Actions de co-développement |  | 31 108 |  | 1 436 610 | 1 467 719 |  |
 | Total des AE prévues en LFI |  | 153 150 588 | 853 872 | 3 040 349 060 | 3 194 353 520 | 3 194 353 520 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+5 807 744 |  | \+5 807 744 |  |
@@ -2371,8 +2371,8 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation 2019 |  | 6 334 491 | 215 960 724 | 222 295 214 |  |
 | 07 – Coopération communautaire | Prévision LFI 2019 |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
 | + | Consommation 2019 |  |  | 842 408 360 | 842 408 360 |  |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2019 | 155 853 113 | 1 834 | 190 513 | 156 045 460 |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
+| + | Consommation 2019 | 155 853 113 | 1 834 | 190 513 | 156 045 460 |  |
 | 09 – Actions de co-développement |  | 31 108 |  | 1 415 680 | 1 446 788 |  |
 | Total des CP prévus en LFI |  | 153 150 588 | 6 567 133 | 1 844 026 048 | 2 003 743 769 | 2 003 743 769 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+5 807 744 |  | \+5 807 744 |  |
@@ -2399,9 +2399,8 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation 2018 |  | 339 592 | 144 664 408 |  |  | 145 004 000 |
 | 07 – Coopération communautaire | Prévision LFI 2018 |  |  | 849 852 395 |  | 849 852 395 | 849 852 395 |
 | + | Consommation 2018 |  |  | 796 409 705 |  |  | 796 409 705 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2018 | 164 313 981 |  |  |  | 164 313 981 | 164 313 981 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2018 | 164 313 981 |  |  |  | 164 313 981 | 164 313 981 |
 | + | Consommation 2018 | 163 589 609 | 4 831 | 684 104 |  |  | 164 278 544 |
-| + pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2018 | 917 000 |  |  |  | 917 000 | 917 000 |
 | + | Consommation 2018 | 170 241 | 645 | 2 250 901 |  |  | 2 421 787 |
 | Total des AE prévues en LFI |  | 165 230 981 | 35 118 022 | 1 643 077 429 |  | 1 843 426 432 | 1 843 426 432 |
@@ -2421,9 +2420,8 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation 2018 |  | 6 122 579 | 144 783 934 |  |  | 150 906 513 |
 | 07 – Coopération communautaire | Prévision LFI 2018 |  |  | 849 852 395 |  | 849 852 395 | 849 852 395 |
 | + | Consommation 2018 |  |  | 796 409 705 |  |  | 796 409 705 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2018 | 164 313 981 |  |  |  | 164 313 981 | 164 313 981 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2018 | 164 313 981 |  |  |  | 164 313 981 | 164 313 981 |
 | + | Consommation 2018 | 163 589 609 | 4 831 | 734 104 |  |  | 164 328 544 |
-| + pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2018 | 917 000 |  |  |  | 917 000 | 917 000 |
 | + | Consommation 2018 | 170 241 | 645 | 2 250 901 |  |  | 2 421 787 |
 | Total des CP prévus en LFI |  | 165 230 981 | 40 831 283 | 1 533 039 271 |  | 1 739 101 535 | 1 739 101 535 |
@@ -2581,9 +2579,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 220 394 719 | 220 394 719 |  | 222 295 214 | 222 295 214 |
 | 07 – Coopération communautaire | Prévision LFI |  | 863 033 740 | 863 033 740 |  | 863 033 740 | 863 033 740 |
 | + | Consommation |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays | Prévision LFI | 153 150 588 |  | 153 150 588 | 153 150 588 |  | 153 150 588 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 153 150 588 |  | 153 150 588 | 153 150 588 |  | 153 150 588 |
 | + | Consommation | 155 853 113 | 192 347 | 156 045 460 | 155 853 113 | 192 347 | 156 045 460 |
-| + en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement |  | 31 108 | 1 436 610 | 1 467 719 | 31 108 | 1 415 680 | 1 446 788 |
 | Total des crédits prévus en LFI * |  | 153 150 588 | 3 041 202 932 | 3 194 353 520 | 153 150 588 | 1 850 593 181 | 2 003 743 769 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+6 047 882 | -44 819 771 | -38 771 889 | \+6 047 882 | -3 169 322 | \+2 878 560 |

@@ -532,9 +532,8 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 | 04 – Allocations de reconnaissance des anciens supplétifs | LFI 2024 | 41 702 301 |  |  | 41 702 301 |  |  |
 | + | PLF 2025 | 52 789 530 | \+26,59 % |  | 52 789 530 | \+26,59 % |  |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | PLF 2025 | 27 206 |  |  | 27 206 |  |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes | LFI 2024 | 11 855 903 |  |  | 11 855 903 |  |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | LFI 2024 | 11 855 903 |  |  | 11 855 903 |  |  |
 | + | PLF 2025 | 12 188 694 | \+2,81 % |  | 12 188 694 | \+2,81 % |  |
-| + d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | LFI 2024 | 72 000 |  |  | 72 000 |  |  |
 | + | PLF 2025 | 62 000 | -13,89 % |  | 62 000 | -13,89 % |  |
 | Totaux | LFI 2024 | 67 583 705 409 |  |  | 67 583 705 409 |  |  |

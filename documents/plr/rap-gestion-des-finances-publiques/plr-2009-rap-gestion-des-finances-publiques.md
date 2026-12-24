@@ -306,8 +306,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 70 715 892 | 70 612 138 | 70 742 056 | 70 620 967 |
 | › 09 Soutien | Prévision LFI y.c. FDC et ADP | 2 944 473 888 | 2 587 192 289 | 2 766 585 342 | 2 594 912 167 |
 | + | Consommation | 2 650 330 469 | 2 168 217 788 | 2 682 397 214 | 2 214 631 168 |
-| 311 Gestion fiscale et financière de l’État et du secteur public local : | Prévision LFI y.c. FDC et ADP | 17 000 000 | 16 800 636 | 17 000 000 | 16 800 636 |
-| + expérimentations Chorus | Consommation | 15 149 089 | 15 988 047 | 15 424 687 | 15 892 472 |
+| 311 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 17 000 000 | 16 800 636 | 17 000 000 | 16 800 636 |
+| + | Consommation | 15 149 089 | 15 988 047 | 15 424 687 | 15 892 472 |
 | 01 Fiscalité des grandes entreprises (nouveau) |  |  |  |  |  |
 | 02 Fiscalité des PME (nouveau) | Prévision LFI y.c. FDC et ADP | 500 000 | 500 000 | 500 000 | 500 000 |
 | + | Consommation | 343 423 |  | 343 423 |  |
@@ -397,8 +397,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 515 000 | 420 000 | 515 000 | 420 000 |
 | + | Consommation | 355 296 | 532 828 | 438 027 | 554 353 |
 | Titre 7. Dépenses d’opérations financières |  | 1 661 493 |  | 0 |  |
-| 311 / Gestion fiscale et financière de l’État et du secteur public local : | Prévision LFI y.c. FDC et ADP | 17 000 000 | 16 800 636 | 17 000 000 | 16 800 636 |
-| + expérimentations Chorus | Consommation | 15 149 089 | 15 988 047 | 15 424 687 | 15 892 472 |
+| 311 / Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 17 000 000 | 16 800 636 | 17 000 000 | 16 800 636 |
+| + | Consommation | 15 149 089 | 15 988 047 | 15 424 687 | 15 892 472 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 15 300 000 | 15 100 636 | 15 300 000 | 15 100 636 |
 | + | Consommation | 14 858 603 | 15 491 884 | 14 050 428 | 15 177 817 |
 | › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 700 000 | 1 700 000 | 1 700 000 | 1 700 000 |
@@ -3753,9 +3753,8 @@ ACTION n° 09 : Soutien
 | 05 | Gestion financière de l’État hors fiscalité (nouveau) |  |  | 30 990 | 30 990 |  | 31 566 | 31 566 |
 | 06 | Gestion des pensions (nouveau) | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation |  | 152 847 | 152 847 |  | 152 847 | 152 847 |
-| 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
+| 07 | Gestion financière du secteur public local hors fiscalité (nouveau) | Prévision LFI |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
 | + |  | Consommation |  | 198 407 | 198 407 |  | 198 152 | 198 152 |
-| + | (nouveau) |  |  |  |  |  |  |  |
 | 08 | Gestion des fonds déposés (nouveau) |  |  |  |  |  |  |  |
 | › 09 | Soutien (nouveau) | Prévision LFI |  | 13 300 636 | 13 300 636 |  | 13 300 636 | 13 300 636 |
 | + |  | Consommation |  | 12 578 637 | 12 578 637 |  | 12 482 741 | 12 482 741 |
@@ -4252,20 +4251,18 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2009 | 35 509 499 | 2 997 846 |  |  | 38 507 345 | 38 507 345 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2009 | 35 509 499 | 2 997 846 |  |  | 38 507 345 | 38 507 345 |
 | + |  | Consommation 2009 | 34 805 708 | 1 001 576 |  |  | 35 807 284 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2009 | 12 611 317 | 44 076 210 | 4 423 051 | 196 580 | 61 307 158 | 61 307 158 |
 | + |  | Consommation 2009 | 10 392 110 | 59 503 250 | 5 486 819 | 80 000 | 75 462 179 |  |
 | 05 | Systèmes d’information financière de l’Etat | Prévision LFI 2009 | 14 841 812 | 2 722 634 | 34 057 494 |  | 51 621 940 | 51 621 940 |
 | + |  | Consommation 2009 | 15 539 469 | 106 930 563 | 51 347 942 |  | 173 817 974 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2009 | 10 128 518 | 344 015 | 37 362 646 |  | 47 835 179 | 47 835 179 |
 | + |  | Consommation 2009 | 6 321 579 | 4 904 318 | 89 553 487 |  | 100 779 384 |  |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2009 | 10 787 208 |  |  |  | 10 787 208 | 10 787 208 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines (nouveau) | Prévision LFI 2009 | 10 787 208 |  |  |  | 10 787 208 | 10 787 208 |
 | + |  | Consommation 2009 | 10 202 878 |  |  |  | 10 202 878 |  |
-| + | ressources humaines (nouveau) |  |  |  |  |  |  |  |
-| 08 | Régulation des jeux en ligne | Prévision LFI 2009 | 3 537 007 | 10 379 427 |  |  | 13 916 434 | 13 916 434 |
-| + | (nouveau) | Consommation 2009 | 511 891 | 4 351 073 |  |  | 4 862 964 |  |
+| 08 | Régulation des jeux en ligne (nouveau) | Prévision LFI 2009 | 3 537 007 | 10 379 427 |  |  | 13 916 434 | 13 916 434 |
+| + |  | Consommation 2009 | 511 891 | 4 351 073 |  |  | 4 862 964 |  |
 | Total des AE prévues en LFI |  |  | 87 415 361 | 60 520 132 | 75 843 191 | 196 580 | 223 975 264 | 223 975 264 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 500 000 | \+311 827 549 |  |  | \+304 327 549 |  |
@@ -4283,20 +4280,18 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2009 | 35 509 499 | 3 014 232 |  |  | 38 523 731 | 38 523 731 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2009 | 35 509 499 | 3 014 232 |  |  | 38 523 731 | 38 523 731 |
 | + |  | Consommation 2009 | 34 805 708 | 800 138 |  |  | 35 605 846 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2009 | 12 611 317 | 39 928 359 | 2 964 818 | 197 655 | 55 702 149 | 55 702 149 |
 | + |  | Consommation 2009 | 10 392 110 | 43 262 320 | 4 817 733 | 80 000 | 58 552 163 |  |
 | 05 | Systèmes d’information financière de l’Etat | Prévision LFI 2009 | 14 841 812 | 2 737 515 | 133 416 816 |  | 150 996 143 | 150 996 143 |
 | + |  | Consommation 2009 | 15 539 469 | 122 288 856 | 43 868 078 |  | 181 696 403 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2009 | 10 128 518 | 317 294 | 14 269 611 |  | 24 715 423 | 24 715 423 |
 | + |  | Consommation 2009 | 6 321 579 | 3 874 864 | 33 905 307 |  | 44 101 750 |  |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2009 | 10 787 208 |  |  |  | 10 787 208 | 10 787 208 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines (nouveau) | Prévision LFI 2009 | 10 787 208 |  |  |  | 10 787 208 | 10 787 208 |
 | + |  | Consommation 2009 | 10 202 878 |  |  |  | 10 202 878 |  |
-| + | ressources humaines (nouveau) |  |  |  |  |  |  |  |
-| 08 | Régulation des jeux en ligne | Prévision LFI 2009 | 3 537 007 | 5 692 451 |  |  | 9 229 458 | 9 229 458 |
-| + | (nouveau) | Consommation 2009 | 511 891 | 595 069 |  |  | 1 106 960 |  |
+| 08 | Régulation des jeux en ligne (nouveau) | Prévision LFI 2009 | 3 537 007 | 5 692 451 |  |  | 9 229 458 | 9 229 458 |
+| + |  | Consommation 2009 | 511 891 | 595 069 |  |  | 1 106 960 |  |
 | Total des CP prévus en LFI |  |  | 87 415 361 | 51 689 851 | 150 651 245 | 197 655 | 289 954 112 | 289 954 112 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 500 000 | \+102 144 037 |  |  | \+94 644 037 |  |
@@ -4316,18 +4311,16 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2008 | 33 166 315 | 1 934 399 |  |  | 35 100 714 | 35 100 714 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2008 | 33 166 315 | 1 934 399 |  |  | 35 100 714 | 35 100 714 |
 | + |  | Consommation 2008 | 31 517 104 | 409 756 |  |  |  | 31 926 860 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2008 | 14 380 682 | 48 131 094 | 2 268 321 | 99 270 | 64 879 367 | 64 979 367 |
 | + |  | Consommation 2008 | 11 651 045 | 57 126 044 | 7 739 948 | 60 000 |  | 76 577 037 |
 | 05 | Systèmes d’information financière de l’Etat | Prévision LFI 2008 | 12 079 715 | 1 985 401 | 216 408 756 |  | 230 473 872 | 230 473 872 |
 | + |  | Consommation 2008 | 13 537 695 | 45 238 673 | 47 041 717 |  |  | 105 818 085 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2008 | 6 723 739 | 645 256 | 73 807 298 |  | 81 176 293 | 81 176 293 |
 | + |  | Consommation 2008 | 3 185 799 | 250 283 | 798 007 |  |  | 4 234 089 |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2008 | 9 448 598 |  |  |  | 9 448 598 | 9 448 598 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines (nouveau) | Prévision LFI 2008 | 9 448 598 |  |  |  | 9 448 598 | 9 448 598 |
 | + |  | Consommation 2008 | 10 117 118 |  |  |  |  | 10 117 118 |
-| + | ressources humaines (nouveau) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 75 799 049 | 52 696 150 | 292 484 375 | 99 270 | 421 078 844 | 421 178 844 |
 | Total des AE consommées |  |  | 70 008 761 | 103 024 756 | 55 579 672 | 60 000 |  | 228 673 189 |
 <!-- /tableau -->
@@ -4339,18 +4332,16 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2008 | 33 166 315 | 2 123 357 |  |  | 35 289 672 | 35 289 672 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2008 | 33 166 315 | 2 123 357 |  |  | 35 289 672 | 35 289 672 |
 | + |  | Consommation 2008 | 31 517 104 | 551 454 |  |  |  | 32 068 558 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2008 | 14 380 682 | 45 691 306 | 5 203 087 | 98 824 | 65 373 899 | 65 473 899 |
 | + |  | Consommation 2008 | 11 651 045 | 59 180 015 | 11 807 607 | 60 000 |  | 82 698 667 |
 | 05 | Systèmes d’information financière de l’Etat | Prévision LFI 2008 | 12 079 715 | 1 976 481 | 136 080 737 |  | 150 136 933 | 150 136 933 |
 | + |  | Consommation 2008 | 13 537 695 | 62 601 956 | 50 817 414 |  |  | 126 957 065 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2008 | 6 723 739 | 642 357 | 21 543 646 |  | 28 909 742 | 28 909 742 |
 | + |  | Consommation 2008 | 3 185 799 | 146 696 | 199 502 |  |  | 3 531 997 |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2008 | 9 448 598 |  |  |  | 9 448 598 | 9 448 598 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines (nouveau) | Prévision LFI 2008 | 9 448 598 |  |  |  | 9 448 598 | 9 448 598 |
 | + |  | Consommation 2008 | 10 117 128 |  |  |  |  | 10 117 128 |
-| + | ressources humaines (nouveau) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 75 799 049 | 50 433 501 | 162 827 470 | 98 824 | 289 158 844 | 289 258 844 |
 | Total des CP consommés |  |  | 70 008 771 | 122 480 121 | 62 824 523 | 60 000 |  | 255 373 415 |
 <!-- /tableau -->
@@ -4700,21 +4691,18 @@ La construction et la mise en place de la nouvelle chaîne de production de la p
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance | Prévision LFI | 35 509 499 | 2 997 846 | 38 507 345 | 35 509 499 | 3 014 232 | 38 523 731 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI | 35 509 499 | 2 997 846 | 38 507 345 | 35 509 499 | 3 014 232 | 38 523 731 |
 | + |  | Consommation | 34 805 708 | 1 001 576 | 35 807 284 | 34 805 708 | 800 138 | 35 605 846 |
-| + | des politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI | 12 611 317 | 48 695 841 | 61 307 158 | 12 611 317 | 43 090 832 | 55 702 149 |
 | + |  | Consommation | 10 392 110 | 65 070 069 | 75 462 179 | 10 392 110 | 48 160 053 | 58 552 163 |
 | 05 | Systèmes d’information financière de l’Etat | Prévision LFI | 14 841 812 | 36 780 128 | 51 621 940 | 14 841 812 | 136 154 331 | 150 996 143 |
 | + |  | Consommation | 15 539 469 | 158 278 505 | 173 817 974 | 15 539 469 | 166 156 934 | 181 696 403 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI | 10 128 518 | 37 706 661 | 47 835 179 | 10 128 518 | 14 586 905 | 24 715 423 |
 | + |  | Consommation | 6 321 579 | 94 457 805 | 100 779 384 | 6 321 579 | 37 780 171 | 44 101 750 |
-| 07 | Politique de la fonction publique et modernisation de la gestion | Prévision LFI | 10 787 208 | 0 | 10 787 208 | 10 787 208 | 0 | 10 787 208 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines (nouveau) | Prévision LFI | 10 787 208 | 0 | 10 787 208 | 10 787 208 | 0 | 10 787 208 |
 | + |  | Consommation | 10 202 878 | 0 | 10 202 878 | 10 202 878 | 0 | 10 202 878 |
-| + | des ressources humaines |  |  |  |  |  |  |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 08 | Régulation des jeux en ligne | Prévision LFI | 3 537 007 | 10 379 427 | 13 916 434 | 3 537 007 | 5 692 451 | 9 229 458 |
-| + | (nouveau) | Consommation | 511 891 | 4 351 073 | 4 862 964 | 511 891 | 595 069 | 1 106 960 |
+| 08 | Régulation des jeux en ligne (nouveau) | Prévision LFI | 3 537 007 | 10 379 427 | 13 916 434 | 3 537 007 | 5 692 451 | 9 229 458 |
+| + |  | Consommation | 511 891 | 4 351 073 | 4 862 964 | 511 891 | 595 069 | 1 106 960 |
 | Total des crédits prévus en LFI |  |  | 87 415 361 | 136 559 903 | 223 975 264 | 87 415 361 | 202 538 751 | 289 954 112 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -7 500 000 | \+311 827 549 | \+304 327 549 | -7 500 000 | \+102 144 037 | \+94 644 037 |
 | Total des crédits ouverts |  |  | 79 915 361 | 448 387 452 | 528 302 813 | 79 915 361 | 304 682 788 | 384 598 149 |
@@ -5909,9 +5897,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 | 159 439 945 | 153 257 170 | 2 613 799 |  | 180 950 | 315 491 864 |  |
 | 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2009 | 57 740 360 | 163 476 |  | 15 000 |  | 57 918 836 | 57 918 836 |
 | + |  | Consommation 2009 | 57 626 433 | 870 532 |  | 15 000 |  | 58 511 965 |  |
-| 03 | Promotion des politiques économique, financière et de | Prévision LFI 2009 | 13 802 026 | 13 710 496 |  |  |  | 27 512 522 | 27 762 522 |
+| 03 | Promotion des politiques économique, financière et de l’emploi | Prévision LFI 2009 | 13 802 026 | 13 710 496 |  |  |  | 27 512 522 | 27 762 522 |
 | + |  | Consommation 2009 | 12 040 402 | 17 668 686 |  |  |  | 29 709 088 |  |
-| + | l’emploi |  |  |  |  |  |  |  |  |
 | 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2009 | 14 302 793 | 3 014 043 |  |  |  | 17 316 836 | 17 316 836 |
 | + |  | Consommation 2009 | 14 482 466 | 3 587 332 |  |  |  | 18 069 798 |  |
 | 05 | Prestations d’appui et support | Prévision LFI 2009 | 152 106 751 | 364 902 407 | 6 408 548 | 24 490 164 |  | 547 907 870 | 553 187 870 |
@@ -5934,9 +5921,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 | 159 439 945 | 164 354 878 | 2 985 073 |  | 414 313 | 327 194 209 |  |
 | 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2009 | 57 740 360 | 163 108 |  | 15 000 |  | 57 918 468 | 57 918 468 |
 | + |  | Consommation 2009 | 57 626 433 | 870 532 |  | 15 000 |  | 58 511 965 |  |
-| 03 | Promotion des politiques économique, financière et de | Prévision LFI 2009 | 13 802 026 | 13 185 501 |  |  |  | 26 987 527 | 27 237 527 |
+| 03 | Promotion des politiques économique, financière et de l’emploi | Prévision LFI 2009 | 13 802 026 | 13 185 501 |  |  |  | 26 987 527 | 27 237 527 |
 | + |  | Consommation 2009 | 12 040 402 | 18 246 515 |  |  |  | 30 286 917 |  |
-| + | l’emploi |  |  |  |  |  |  |  |  |
 | 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2009 | 14 302 793 | 5 972 078 |  |  |  | 20 274 871 | 20 274 871 |
 | + |  | Consommation 2009 | 14 482 466 | 4 998 597 |  |  |  | 19 481 063 |  |
 | 05 | Prestations d’appui et support | Prévision LFI 2009 | 152 106 751 | 261 113 955 | 5 524 444 | 15 540 588 |  | 434 285 738 | 439 565 738 |
@@ -5964,9 +5950,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 | 149 629 845 | 161 841 639 | 2 925 030 |  | 277 282 |  | 314 673 796 |
 | 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2008 | 54 950 720 |  |  | 35 000 |  | 54 985 720 | 54 985 720 |
 | + |  | Consommation 2008 | 54 834 806 | 1 272 826 |  | 35 000 |  |  | 56 142 632 |
-| 03 | Promotion des politiques économique, financière et de | Prévision LFI 2008 | 13 782 290 | 18 823 040 |  |  |  | 32 605 330 | 32 685 330 |
+| 03 | Promotion des politiques économique, financière et de l’emploi | Prévision LFI 2008 | 13 782 290 | 18 823 040 |  |  |  | 32 605 330 | 32 685 330 |
 | + |  | Consommation 2008 | 12 953 719 | 18 396 688 | 3 827 |  |  |  | 31 354 234 |
-| + | l’emploi |  |  |  |  |  |  |  |  |
 | 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2008 | 15 085 443 | 21 077 072 |  |  |  | 36 162 515 | 36 162 515 |
 | + |  | Consommation 2008 | 14 595 998 | 7 667 736 |  |  |  |  | 22 263 734 |
 | 05 | Prestations d’appui et support | Prévision LFI 2008 | 143 588 444 | 359 324 676 | 18 420 215 | 17 778 224 |  | 539 111 559 | 540 491 559 |
@@ -5986,9 +5971,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 | 149 629 845 | 148 330 080 | 4 254 918 |  | 477 469 |  | 302 692 312 |
 | 02 | Expertise, audit, évaluation et contrôle | Prévision LFI 2008 | 54 950 720 |  |  | 35 000 |  | 54 985 720 | 54 985 720 |
 | + |  | Consommation 2008 | 54 834 806 | 1 272 826 |  | 35 000 |  |  | 56 142 632 |
-| 03 | Promotion des politiques économique, financière et de | Prévision LFI 2008 | 13 782 290 | 19 521 359 |  |  |  | 33 303 649 | 33 383 649 |
+| 03 | Promotion des politiques économique, financière et de l’emploi | Prévision LFI 2008 | 13 782 290 | 19 521 359 |  |  |  | 33 303 649 | 33 383 649 |
 | + |  | Consommation 2008 | 12 953 719 | 18 042 453 | 35 896 |  |  |  | 31 032 068 |
-| + | l’emploi |  |  |  |  |  |  |  |  |
 | 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI 2008 | 15 085 443 | 6 235 709 |  |  |  | 21 321 152 | 21 321 152 |
 | + |  | Consommation 2008 | 14 595 998 | 3 785 639 |  |  |  |  | 18 381 637 |
 | 05 | Prestations d’appui et support | Prévision LFI 2008 | 143 588 444 | 257 288 767 | 19 587 835 | 17 703 906 |  | 438 168 952 | 439 548 952 |
@@ -6675,9 +6659,8 @@ Ce résultat provient essentiellement des opérations des fusions de services et
 | + |  | Consommation | 159 439 945 | 156 051 919 | 315 491 864 | 159 439 945 | 167 754 264 | 327 194 209 |
 | 02 | Expertise, audit, évaluation et contrôle | Prévision LFI | 57 740 360 | 178 476 | 57 918 836 | 57 740 360 | 178 108 | 57 918 468 |
 | + |  | Consommation | 57 626 433 | 885 532 | 58 511 965 | 57 626 433 | 885 532 | 58 511 965 |
-| 03 | Promotion des politiques économique, financière et de | Prévision LFI | 13 802 026 | 13 710 496 | 27 762 522 | 13 802 026 | 13 185 501 | 27 237 527 |
+| 03 | Promotion des politiques économique, financière et de l’emploi | Prévision LFI | 13 802 026 | 13 710 496 | 27 762 522 | 13 802 026 | 13 185 501 | 27 237 527 |
 | + |  | Consommation | 12 040 402 | 17 668 686 | 29 709 088 | 12 040 402 | 18 246 515 | 30 286 917 |
-| + | l’emploi |  |  |  |  |  |  |  |
 | 04 | Contribution au respect du droit et à la sécurité juridique | Prévision LFI | 14 302 793 | 3 014 043 | 17 316 836 | 14 302 793 | 5 972 078 | 20 274 871 |
 | + |  | Consommation | 14 482 466 | 3 587 332 | 18 069 798 | 14 482 466 | 4 998 597 | 19 481 063 |
 | 05 | Prestations d’appui et support | Prévision LFI | 152 106 751 | 395 801 119 | 553 187 870 | 152 106 751 | 282 178 987 | 439 565 738 |
@@ -8207,18 +8190,18 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux | Prévision LFI 2009 | 253 488 049 | 21 270 964 | 3 360 251 | 672 000 |  | 278 791 264 | 279 991 264 |
-| + | de personnes et de marchandises | Consommation 2009 | 261 214 565 | -5 150 | 1 715 268 |  |  | 262 924 683 |  |
-| 02 | Lutte contre la grande fraude | Prévision LFI 2009 | 131 459 793 | 13 946 497 | 1 976 618 |  |  | 147 382 908 | 147 422 908 |
-| + | douanière | Consommation 2009 | 132 581 703 | 680 089 | 279 512 |  | 400 | 133 541 704 |  |
-| 03 | Préservation de la sécurité et de | Prévision LFI 2009 | 120 737 765 | 14 190 200 | 8 894 781 |  |  | 143 822 746 | 143 852 746 |
-| + | la sûreté de l’espace national et européen | Consommation 2009 | 118 179 246 | 14 004 288 | 21 576 491 |  |  | 153 760 025 |  |
-| 04 | Promotion des échanges | Prévision LFI 2009 | 222 967 174 | 21 233 843 | 10 522 526 | 513 971 |  | 255 237 514 | 258 077 514 |
-| + | internationaux et qualité du dédouanement | Consommation 2009 | 215 559 961 | 1 015 010 | 1 357 660 |  |  | 217 932 631 |  |
-| 05 | Encadrement des filières | Prévision LFI 2009 | 90 219 993 | 7 480 092 |  | 337 013 387 |  | 434 713 472 | 434 713 472 |
-| + | économiques soumises à régulation fiscale | Consommation 2009 | 78 941 721 | 2 091 995 | 1 287 359 | 313 385 232 |  | 395 706 307 |  |
-| 06 | Soutien des services | Prévision LFI 2009 | 205 944 345 | 56 308 607 | 12 852 906 |  |  | 275 105 858 | 280 965 858 |
-| + | opérationnels | Consommation 2009 | 209 400 802 | 148 186 901 | 10 296 358 | 0 |  | 367 884 061 |  |
+| 01 | Surveillance douanière des flux de personnes et de marchandises | Prévision LFI 2009 | 253 488 049 | 21 270 964 | 3 360 251 | 672 000 |  | 278 791 264 | 279 991 264 |
+| + |  | Consommation 2009 | 261 214 565 | -5 150 | 1 715 268 |  |  | 262 924 683 |  |
+| 02 | Lutte contre la grande fraude douanière | Prévision LFI 2009 | 131 459 793 | 13 946 497 | 1 976 618 |  |  | 147 382 908 | 147 422 908 |
+| + |  | Consommation 2009 | 132 581 703 | 680 089 | 279 512 |  | 400 | 133 541 704 |  |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2009 | 120 737 765 | 14 190 200 | 8 894 781 |  |  | 143 822 746 | 143 852 746 |
+| + |  | Consommation 2009 | 118 179 246 | 14 004 288 | 21 576 491 |  |  | 153 760 025 |  |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2009 | 222 967 174 | 21 233 843 | 10 522 526 | 513 971 |  | 255 237 514 | 258 077 514 |
+| + |  | Consommation 2009 | 215 559 961 | 1 015 010 | 1 357 660 |  |  | 217 932 631 |  |
+| 05 | Encadrement des filières économiques soumises à régulation fiscale | Prévision LFI 2009 | 90 219 993 | 7 480 092 |  | 337 013 387 |  | 434 713 472 | 434 713 472 |
+| + |  | Consommation 2009 | 78 941 721 | 2 091 995 | 1 287 359 | 313 385 232 |  | 395 706 307 |  |
+| 06 | Soutien des services opérationnels | Prévision LFI 2009 | 205 944 345 | 56 308 607 | 12 852 906 |  |  | 275 105 858 | 280 965 858 |
+| + |  | Consommation 2009 | 209 400 802 | 148 186 901 | 10 296 358 | 0 |  | 367 884 061 |  |
 | Total des AE prévues en LFI |  |  | 1 024 817 119 | 134 430 203 | 37 607 082 | 338 199 358 |  | 1 535 053 762 | 1 545 023 762 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+12 495 444 |  |  |  | \+12 495 444 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | -6 198 460 | \+32 873 629 |  |  |  | \+26 675 169 |  |
@@ -8236,18 +8219,18 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux | Prévision LFI 2009 | 253 488 049 | 21 270 181 | 3 360 127 | 672 000 |  | 278 790 357 | 279 990 357 |
-| + | de personnes et de marchandises | Consommation 2009 | 261 214 565 | 489 409 | 3 569 236 |  |  | 265 273 210 |  |
-| 02 | Lutte contre la grande fraude | Prévision LFI 2009 | 131 459 793 | 13 945 985 | 988 273 |  |  | 146 394 051 | 146 434 051 |
-| + | douanière | Consommation 2009 | 132 581 703 | 682 504 | 279 512 |  | 400 | 133 544 119 |  |
-| 03 | Préservation de la sécurité et de | Prévision LFI 2009 | 120 737 765 | 14 189 678 | 10 625 908 |  |  | 145 553 351 | 145 583 351 |
-| + | la sûreté de l’espace national et européen | Consommation 2009 | 118 179 246 | 10 169 116 | 8 466 630 |  |  | 136 814 992 |  |
-| 04 | Promotion des échanges | Prévision LFI 2009 | 222 967 174 | 21 233 062 | 11 162 540 | 513 927 |  | 255 876 703 | 258 716 703 |
-| + | internationaux et qualité du dédouanement | Consommation 2009 | 215 559 961 | 1 879 766 | 2 069 484 |  |  | 219 509 211 |  |
-| 05 | Encadrement des filières | Prévision LFI 2009 | 90 219 993 | 7 479 817 |  | 337 000 994 |  | 434 700 804 | 434 700 804 |
-| + | économiques soumises à régulation fiscale | Consommation 2009 | 78 941 721 | 26 853 | 1 093 079 | 319 268 643 |  | 399 330 296 |  |
-| 06 | Soutien des services | Prévision LFI 2009 | 205 944 345 | 56 306 536 | 9 887 615 |  |  | 272 138 496 | 277 998 496 |
-| + | opérationnels | Consommation 2009 | 209 400 802 | 150 224 156 | 16 394 817 | 2 408 216 |  | 378 427 991 |  |
+| 01 | Surveillance douanière des flux de personnes et de marchandises | Prévision LFI 2009 | 253 488 049 | 21 270 181 | 3 360 127 | 672 000 |  | 278 790 357 | 279 990 357 |
+| + |  | Consommation 2009 | 261 214 565 | 489 409 | 3 569 236 |  |  | 265 273 210 |  |
+| 02 | Lutte contre la grande fraude douanière | Prévision LFI 2009 | 131 459 793 | 13 945 985 | 988 273 |  |  | 146 394 051 | 146 434 051 |
+| + |  | Consommation 2009 | 132 581 703 | 682 504 | 279 512 |  | 400 | 133 544 119 |  |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2009 | 120 737 765 | 14 189 678 | 10 625 908 |  |  | 145 553 351 | 145 583 351 |
+| + |  | Consommation 2009 | 118 179 246 | 10 169 116 | 8 466 630 |  |  | 136 814 992 |  |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2009 | 222 967 174 | 21 233 062 | 11 162 540 | 513 927 |  | 255 876 703 | 258 716 703 |
+| + |  | Consommation 2009 | 215 559 961 | 1 879 766 | 2 069 484 |  |  | 219 509 211 |  |
+| 05 | Encadrement des filières économiques soumises à régulation fiscale | Prévision LFI 2009 | 90 219 993 | 7 479 817 |  | 337 000 994 |  | 434 700 804 | 434 700 804 |
+| + |  | Consommation 2009 | 78 941 721 | 26 853 | 1 093 079 | 319 268 643 |  | 399 330 296 |  |
+| 06 | Soutien des services opérationnels | Prévision LFI 2009 | 205 944 345 | 56 306 536 | 9 887 615 |  |  | 272 138 496 | 277 998 496 |
+| + |  | Consommation 2009 | 209 400 802 | 150 224 156 | 16 394 817 | 2 408 216 |  | 378 427 991 |  |
 | Total des CP prévus en LFI |  |  | 1 024 817 119 | 134 425 259 | 36 024 463 | 338 186 921 |  | 1 533 453 762 | 1 543 423 762 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+12 495 444 |  |  |  | \+12 495 444 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | -6 198 460 | -672 024 |  |  |  | -6 870 484 |  |
@@ -8271,15 +8254,12 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 | + |  | Consommation 2008 | 253 648 543 | 247 654 | 12 787 343 |  |  | 266 683 540 |
 | 02 | Lutte contre la grande fraude douanière | Prévision LFI 2008 | 128 217 870 | 13 630 669 | 308 027 |  | 142 156 566 | 142 196 566 |
 | + |  | Consommation 2008 | 128 257 854 | 687 021 |  |  |  | 128 944 875 |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2008 | 120 526 261 | 14 074 472 | 4 192 056 |  | 138 792 789 | 138 822 789 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2008 | 120 526 261 | 14 074 472 | 4 192 056 |  | 138 792 789 | 138 822 789 |
 | + |  | Consommation 2008 | 120 682 613 | 7 124 528 | 3 174 858 |  |  | 130 981 999 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2008 | 219 647 887 | 21 654 315 | 5 421 210 | 334 703 | 247 058 115 | 249 898 115 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2008 | 219 647 887 | 21 654 315 | 5 421 210 | 334 703 | 247 058 115 | 249 898 115 |
 | + |  | Consommation 2008 | 215 695 121 | 1 627 801 | 3 914 177 |  |  | 221 237 099 |
-| + | dédouanement |  |  |  |  |  |  |  |
-| 05 | Encadrement des filières économiques soumises à | Prévision LFI 2008 | 87 955 677 | 7 165 854 | 98 674 | 350 753 569 | 445 973 774 | 445 973 774 |
+| 05 | Encadrement des filières économiques soumises à régulation fiscale | Prévision LFI 2008 | 87 955 677 | 7 165 854 | 98 674 | 350 753 569 | 445 973 774 | 445 973 774 |
 | + |  | Consommation 2008 | 81 250 987 | 325 508 768 | 155 000 | 7 757 258 |  | 414 672 013 |
-| + | régulation fiscale |  |  |  |  |  |  |  |
 | 06 | Soutien des services opérationnels | Prévision LFI 2008 | 203 670 173 | 61 323 723 | 17 249 427 |  | 282 243 323 | 293 543 323 |
 | + |  | Consommation 2008 | 208 093 440 | 142 532 998 | 12 119 308 | 1 451 028 |  | 364 196 774 |
 | Total des AE prévues en LFI |  |  | 1 008 183 136 | 138 254 560 | 30 826 792 | 351 521 275 | 1 528 785 763 | 1 545 395 763 |
@@ -8297,15 +8277,12 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 | + |  | Consommation 2008 | 253 648 543 | 248 150 | 10 756 270 |  |  | 264 652 963 |
 | 02 | Lutte contre la grande fraude douanière | Prévision LFI 2008 | 128 217 870 | 14 309 638 | 308 090 |  | 142 835 598 | 142 875 598 |
 | + |  | Consommation 2008 | 128 257 854 | 682 900 |  |  |  | 128 940 754 |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2008 | 120 526 261 | 14 783 829 | 7 948 230 |  | 143 258 320 | 143 288 320 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2008 | 120 526 261 | 14 783 829 | 7 948 230 |  | 143 258 320 | 143 288 320 |
 | + |  | Consommation 2008 | 120 682 613 | 3 690 238 | 1 933 902 |  |  | 126 306 753 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2008 | 219 647 887 | 21 011 317 | 5 422 320 | 334 771 | 246 416 295 | 249 256 295 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2008 | 219 647 887 | 21 011 317 | 5 422 320 | 334 771 | 246 416 295 | 249 256 295 |
 | + |  | Consommation 2008 | 215 695 121 | 3 627 072 | 4 906 476 |  |  | 224 228 669 |
-| + | dédouanement |  |  |  |  |  |  |  |
-| 05 | Encadrement des filières économiques soumises à | Prévision LFI 2008 | 87 955 677 | 7 683 360 | 98 695 | 350 825 429 | 446 563 161 | 446 563 161 |
+| 05 | Encadrement des filières économiques soumises à régulation fiscale | Prévision LFI 2008 | 87 955 677 | 7 683 360 | 98 695 | 350 825 429 | 446 563 161 | 446 563 161 |
 | + |  | Consommation 2008 | 81 250 987 | 2 728 | 17 360 | 330 306 681 |  | 411 577 756 |
-| + | régulation fiscale |  |  |  |  |  |  |  |
 | 06 | Soutien des services opérationnels | Prévision LFI 2008 | 203 670 173 | 59 723 174 | 7 864 675 |  | 271 258 022 | 282 558 022 |
 | + |  | Consommation 2008 | 208 093 440 | 149 491 597 | 16 353 199 | 1 451 028 |  | 375 389 264 |
 | Total des CP prévus en LFI |  |  | 1 008 183 136 | 139 528 067 | 38 551 268 | 351 593 292 | 1 537 855 763 | 1 554 465 763 |
@@ -8796,18 +8773,18 @@ Le résultat se stabilise et témoigne des mesures prises par la DGDDI pour amé
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux | Prévision LFI | 253 488 049 | 25 303 215 | 279 991 264 | 253 488 049 | 25 302 308 | 279 990 357 |
-| + | de personnes et de marchandises | Consommation | 261 214 565 | 1 710 118 | 262 924 683 | 261 214 565 | 4 058 645 | 265 273 210 |
-| 02 | Lutte contre la grande fraude | Prévision LFI | 131 459 793 | 15 923 115 | 147 422 908 | 131 459 793 | 14 934 258 | 146 434 051 |
-| + | douanière | Consommation | 132 581 703 | 960 001 | 133 541 704 | 132 581 703 | 962 416 | 133 544 119 |
-| 03 | Préservation de la sécurité et de | Prévision LFI | 120 737 765 | 23 084 981 | 143 852 746 | 120 737 765 | 24 815 586 | 145 583 351 |
-| + | la sûreté de l’espace national et européen | Consommation | 118 179 246 | 35 580 779 | 153 760 025 | 118 179 246 | 18 635 746 | 136 814 992 |
-| 04 | Promotion des échanges | Prévision LFI | 222 967 174 | 32 270 340 | 258 077 514 | 222 967 174 | 32 909 529 | 258 716 703 |
-| + | internationaux et qualité du dédouanement | Consommation | 215 559 961 | 2 372 670 | 217 932 631 | 215 559 961 | 3 949 250 | 219 509 211 |
-| 05 | Encadrement des filières | Prévision LFI | 90 219 993 | 344 493 479 | 434 713 472 | 90 219 993 | 344 480 811 | 434 700 804 |
-| + | économiques soumises à régulation fiscale | Consommation | 78 941 721 | 316 764 586 | 395 706 307 | 78 941 721 | 320 388 575 | 399 330 296 |
-| 06 | Soutien des services | Prévision LFI | 205 944 345 | 69 161 513 | 280 965 858 | 205 944 345 | 66 194 151 | 277 998 496 |
-| + | opérationnels | Consommation | 209 400 802 | 158 483 259 | 367 884 061 | 209 400 802 | 169 027 189 | 378 427 991 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises | Prévision LFI | 253 488 049 | 25 303 215 | 279 991 264 | 253 488 049 | 25 302 308 | 279 990 357 |
+| + |  | Consommation | 261 214 565 | 1 710 118 | 262 924 683 | 261 214 565 | 4 058 645 | 265 273 210 |
+| 02 | Lutte contre la grande fraude douanière | Prévision LFI | 131 459 793 | 15 923 115 | 147 422 908 | 131 459 793 | 14 934 258 | 146 434 051 |
+| + |  | Consommation | 132 581 703 | 960 001 | 133 541 704 | 132 581 703 | 962 416 | 133 544 119 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI | 120 737 765 | 23 084 981 | 143 852 746 | 120 737 765 | 24 815 586 | 145 583 351 |
+| + |  | Consommation | 118 179 246 | 35 580 779 | 153 760 025 | 118 179 246 | 18 635 746 | 136 814 992 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI | 222 967 174 | 32 270 340 | 258 077 514 | 222 967 174 | 32 909 529 | 258 716 703 |
+| + |  | Consommation | 215 559 961 | 2 372 670 | 217 932 631 | 215 559 961 | 3 949 250 | 219 509 211 |
+| 05 | Encadrement des filières économiques soumises à régulation fiscale | Prévision LFI | 90 219 993 | 344 493 479 | 434 713 472 | 90 219 993 | 344 480 811 | 434 700 804 |
+| + |  | Consommation | 78 941 721 | 316 764 586 | 395 706 307 | 78 941 721 | 320 388 575 | 399 330 296 |
+| 06 | Soutien des services opérationnels | Prévision LFI | 205 944 345 | 69 161 513 | 280 965 858 | 205 944 345 | 66 194 151 | 277 998 496 |
+| + |  | Consommation | 209 400 802 | 158 483 259 | 367 884 061 | 209 400 802 | 169 027 189 | 378 427 991 |
 | Total des crédits prévus en LFI |  |  | 1 024 817 119 | 510 236 643 | 1 545 023 762 | 1 024 817 119 | 508 636 643 | 1 543 423 762 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -6 198 460 | \+45 369 073 | \+39 170 613 | -6 198 460 | \+11 823 420 | \+5 624 960 |
 | Total des crédits ouverts |  |  | 1 018 618 659 | 555 605 716 | 1 574 224 375 | 1 018 618 659 | 520 460 063 | 1 539 078 722 |

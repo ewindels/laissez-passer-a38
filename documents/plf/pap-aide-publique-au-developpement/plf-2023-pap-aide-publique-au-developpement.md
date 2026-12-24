@@ -237,9 +237,8 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 | + | PLF 2023 | 1 353 080 208 | \+60,21 % |  | 825 438 830 | -2,91 % |  |
 | 07 – Coopération communautaire | LFI 2022 | 487 316 032 |  |  | 487 316 032 |  |  |
 | + | PLF 2023 | 374 066 490 | -23,24 % |  | 374 066 490 | -23,24 % |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en | LFI 2022 | 157 678 170 |  |  | 157 678 170 |  |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2022 | 157 678 170 |  |  | 157 678 170 |  |  |
 | + | PLF 2023 | 161 428 965 | \+2,38 % |  | 161 428 965 | \+2,38 % |  |
-| + développement" |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 6 621 523 021 |  |  | 5 104 952 446 |  |  |
 | + | PLF 2023 | 8 041 706 700 | \+21,45 % |  | 5 923 925 612 | \+16,04 % |  |
 <!-- /tableau -->
@@ -2495,8 +2494,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 500 000 | 1 352 580 208 | 1 353 080 208 | 0 |
 | 07 – Coopération communautaire | LFI 2022 | 0 | 0 | 487 316 032 | 487 316 032 | 0 |
 | + | PLF 2023 | 0 | 0 | 374 066 490 | 374 066 490 | 0 |
-| 08 – Dépenses de personnels concourant au programme | LFI 2022 | 157 678 170 | 0 | 0 | 157 678 170 | 0 |
-| + "Solidarité à l'égard des pays en développement" | PLF 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2022 | 157 678 170 | 0 | 0 | 157 678 170 | 0 |
+| + | PLF 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
 | Totaux | LFI 2022 | 157 678 170 | 617 133 | 3 059 515 718 | 3 217 811 021 | 0 |
 | + | PLF 2023 | 161 428 965 | 717 133 | 3 892 665 470 | 4 054 811 568 | 0 |
 <!-- /tableau -->
@@ -2514,8 +2513,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 6 199 043 | 819 239 787 | 825 438 830 | 0 |
 | 07 – Coopération communautaire | LFI 2022 | 0 | 0 | 487 316 032 | 487 316 032 | 0 |
 | + | PLF 2023 | 0 | 0 | 374 066 490 | 374 066 490 | 0 |
-| 08 – Dépenses de personnels concourant au programme | LFI 2022 | 157 678 170 | 0 | 0 | 157 678 170 | 0 |
-| + "Solidarité à l'égard des pays en développement" | PLF 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2022 | 157 678 170 | 0 | 0 | 157 678 170 | 0 |
+| + | PLF 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
 | Totaux | LFI 2022 | 157 678 170 | 6 294 626 | 2 888 944 474 | 3 052 917 270 | 0 |
 | + | PLF 2023 | 161 428 965 | 6 416 176 | 3 268 170 236 | 3 436 015 377 | 0 |
 <!-- /tableau -->

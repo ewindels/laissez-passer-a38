@@ -381,8 +381,8 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 | + | PLF 2024 | 10 420 083 | -13,06 % |  | 10 420 083 | -13,06 % |  |
 | 151 – Français à l'étranger et affaires consulaires | LFI 2023 | 391 635 832 |  |  | 391 405 832 |  |  |
 | + | PLF 2024 | 437 281 702 | \+11,66 % |  | 436 881 702 | \+11,62 % |  |
-| 01 – Offre d'un service public de qualité aux | LFI 2023 | 227 453 663 |  |  | 227 223 663 |  |  |
-| + Français à l'étranger | PLF 2024 | 249 920 789 | \+9,88 % |  | 249 520 789 | \+9,81 % |  |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | LFI 2023 | 227 453 663 |  |  | 227 223 663 |  |  |
+| + | PLF 2024 | 249 920 789 | \+9,88 % |  | 249 520 789 | \+9,81 % |  |
 | 02 – Accès des élèves français au réseau AEFE et à la langue française | LFI 2023 | 105 750 000 |  |  | 105 750 000 |  |  |
 | + | PLF 2024 | 120 500 000 | \+13,95 % |  | 120 500 000 | \+13,95 % |  |
 | 03 – Instruction des demandes de visa | LFI 2023 | 58 432 169 |  |  | 58 432 169 |  |  |
@@ -3683,8 +3683,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 9 155 983 | 113 886 055 | 123 042 038 | 0 |
 | 05 – Agence pour l'enseignement français à l'étranger | LFI 2023 | 0 | 446 928 726 | 0 | 446 928 726 | 0 |
 | + | PLF 2024 | 0 | 454 928 726 | 0 | 454 928 726 | 0 |
-| 06 – Dépenses de personnel concourant au programme | LFI 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
-| + "Diplomatie culturelle et d'influence" | PLF 2024 | 84 794 416 | 0 | 0 | 84 794 416 | 0 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
+| + | PLF 2024 | 84 794 416 | 0 | 0 | 84 794 416 | 0 |
 | 07 – Diplomatie économique et attractivité | LFI 2023 | 0 | 0 | 11 985 607 | 11 985 607 | 0 |
 | + | PLF 2024 | 0 | 0 | 10 420 083 | 10 420 083 | 0 |
 | Totaux | LFI 2023 | 72 584 671 | 524 247 532 | 146 930 247 | 743 762 450 | 2 000 000 |
@@ -3708,8 +3708,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 9 155 983 | 113 886 055 | 123 042 038 | 0 |
 | 05 – Agence pour l'enseignement français à l'étranger | LFI 2023 | 0 | 446 928 726 | 0 | 446 928 726 | 0 |
 | + | PLF 2024 | 0 | 454 928 726 | 0 | 454 928 726 | 0 |
-| 06 – Dépenses de personnel concourant au programme | LFI 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
-| + "Diplomatie culturelle et d'influence" | PLF 2024 | 84 794 416 | 0 | 0 | 84 794 416 | 0 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
+| + | PLF 2024 | 84 794 416 | 0 | 0 | 84 794 416 | 0 |
 | 07 – Diplomatie économique et attractivité | LFI 2023 | 0 | 0 | 11 985 607 | 11 985 607 | 0 |
 | + | PLF 2024 | 0 | 0 | 10 420 083 | 10 420 083 | 0 |
 | Totaux | LFI 2023 | 72 584 671 | 524 247 532 | 146 930 247 | 743 762 450 | 2 000 000 |

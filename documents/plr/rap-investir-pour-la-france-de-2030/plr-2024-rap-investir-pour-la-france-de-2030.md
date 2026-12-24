@@ -697,8 +697,7 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 | 07 – Territoires d'innovation pédagogique | Prévision LFI 2024 |  | 0 | 0 |
 | + | Consommation 2024 |  | 0 |  |
 | Total des AE prévues en LFI 0 |  |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des AE ouvertes 0 |  |  | 0 |  |
 | Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
@@ -1533,8 +1532,7 @@ Un retour cumulé de 225 M€ a été déclaré à fin 2024 pour les actions « 
 | 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  | 0 |  |
 | Total des AE prévues en LFI 0 0 |  |  |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des AE ouvertes |  |  |  | 0 |  |
 | Total des AE consommées 0 0 |  |  |  | 0 |  |
 <!-- /tableau -->
@@ -1666,8 +1664,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 02 – Fonds national post-maturation | Prévision LFI |  |  | 0 |  |  | 0 |
-| + "Frontier venture" | Consommation |  |  | 0 |  |  | 0 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI |  |  | 0 |  | 60 000 000 | 60 000 000 |
 | + | Consommation |  |  | 0 |  | 60 000 000 | 60 000 000 |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI |  |  | 0 |  |  | 0 |
@@ -4298,12 +4296,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financements de l'écosystème ESRI | Prévision LFI |  |  | 0 |  | 220 000 000 | 220 000 000 |
-| + et valorisation | Consommation |  |  | 0 |  | 158 000 000 | 158 000 000 |
-| 02 – Aides à l'innovation « bottom-up » | Prévision LFI |  |  | 0 |  | 727 500 000 | 727 500 000 |
-| + (subventions et prêts) | Consommation |  |  | 0 |  | 516 785 080 | 516 785 080 |
-| 03 – Aides à l’innovation « bottom-up » | Prévision LFI |  |  | 0 |  | 705 000 000 | 705 000 000 |
-| + (fonds propres) | Consommation |  | 395 000 000 | 395 000 000 |  | 705 000 000 | 705 000 000 |
+| 01 – Financements de l'écosystème ESRI et valorisation | Prévision LFI |  |  | 0 |  | 220 000 000 | 220 000 000 |
+| + | Consommation |  |  | 0 |  | 158 000 000 | 158 000 000 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | Prévision LFI |  |  | 0 |  | 727 500 000 | 727 500 000 |
+| + | Consommation |  |  | 0 |  | 516 785 080 | 516 785 080 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | Prévision LFI |  |  | 0 |  | 705 000 000 | 705 000 000 |
+| + | Consommation |  | 395 000 000 | 395 000 000 |  | 705 000 000 | 705 000 000 |
 | Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 1 652 500 000 | 1 652 500 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+395 000 000 | \+395 000 000 |  | -272 714 920 | -272 714 920 |
 | Total des crédits ouverts |  | 0 | 395 000 000 | 395 000 000 | 0 | 1 379 785 080 | 1 379 785 080 |

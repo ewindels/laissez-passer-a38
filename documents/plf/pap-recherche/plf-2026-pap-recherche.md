@@ -984,9 +984,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2026 | 284 598 500 | \+2,01 % |  | 284 598 500 | \+2,01 % |  |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2025 | 321 228 992 |  |  | 321 228 992 |  |  |
 | + | PLF 2026 | 404 260 742 | \+25,85 % |  | 404 260 742 | \+25,85 % |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de | LFI 2025 | 115 730 359 |  |  | 115 730 359 |  |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2025 | 115 730 359 |  |  | 115 730 359 |  |  |
 | + | PLF 2026 | 169 780 979 | \+46,70 % |  | 169 780 979 | \+46,70 % |  |
-| + l'information et de la communication |  |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2025 | 632 858 771 |  |  | 632 858 771 |  |  |
 | + | PLF 2026 | 524 011 451 | -17,20 % |  | 524 011 451 | -17,20 % |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2025 | 257 919 149 |  |  | 257 919 149 |  |  |
@@ -1007,9 +1006,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2025 | 1 509 222 |  |  | 1 509 222 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et | LFI 2025 | 1 509 222 |  |  | 1 509 222 |  |  |
+| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2025 | 1 509 222 |  |  | 1 509 222 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| + du travail (ANSES) |  |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2025 | 61 700 000 |  |  | 51 289 738 |  |  |
 | + | PLF 2026 | 50 000 000 | -18,96 % |  | 58 070 050 | \+13,22 % |  |
 | 14-01 – Recherches en amont | LFI 2025 | 45 181 481 |  |  | 32 126 227 |  |  |
@@ -1037,8 +1035,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2026 | 40 000 | -60,16 % |  | 40 000 | -60,16 % |  |
 | 191 – Recherche duale (civile et militaire) | LFI 2025 | 72 656 092 |  |  | 72 656 092 |  |  |
 | + | PLF 2026 | 150 019 167 | \+106,48 % |  | 150 019 167 | \+106,48 % |  |
-| 01 – Recherche duale en lutte contre la menace | LFI 2025 | 4 308 000 |  |  | 4 308 000 |  |  |
-| + NRBC-E | PLF 2026 | 12 000 000 | \+178,55 % |  | 12 000 000 | \+178,55 % |  |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2025 | 4 308 000 |  |  | 4 308 000 |  |  |
+| + | PLF 2026 | 12 000 000 | \+178,55 % |  | 12 000 000 | \+178,55 % |  |
 | 03 – Recherche duale dans le domaine aérospatial | LFI 2025 | 64 643 920 |  |  | 64 643 920 |  |  |
 | + | PLF 2026 | 127 701 136 | \+97,55 % |  | 127 701 136 | \+97,55 % |  |
 | 04 – Autres recherches et développements technologiques duaux | LFI 2025 | 3 704 172 |  |  | 3 704 172 |  |  |
@@ -9519,9 +9517,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 65 707 795 | 6 480 860 | 212 409 845 | 284 598 500 | 0 |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2025 | 113 188 240 | 23 431 505 | 184 609 247 | 321 228 992 | 0 |
 | + | PLF 2026 | 117 171 675 | 19 500 704 | 267 588 363 | 404 260 742 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2025 | 19 941 506 | 0 | 95 788 853 | 115 730 359 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2025 | 19 941 506 | 0 | 95 788 853 | 115 730 359 | 0 |
 | + | PLF 2026 | 15 482 515 | 0 | 154 298 464 | 169 780 979 | 0 |
-| + communication |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2025 | 156 922 884 | 0 | 475 935 887 | 632 858 771 | 0 |
 | + | PLF 2026 | 136 308 064 | 0 | 387 703 387 | 524 011 451 | 0 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2025 | 218 486 850 | 0 | 39 432 299 | 257 919 149 | 0 |
@@ -9545,9 +9542,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 65 707 795 | 6 480 860 | 212 409 845 | 284 598 500 | 0 |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2025 | 113 188 240 | 23 431 505 | 184 609 247 | 321 228 992 | 0 |
 | + | PLF 2026 | 117 171 675 | 19 500 704 | 267 588 363 | 404 260 742 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2025 | 19 941 506 | 0 | 95 788 853 | 115 730 359 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2025 | 19 941 506 | 0 | 95 788 853 | 115 730 359 | 0 |
 | + | PLF 2026 | 15 482 515 | 0 | 154 298 464 | 169 780 979 | 0 |
-| + communication |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2025 | 156 922 884 | 0 | 475 935 887 | 632 858 771 | 0 |
 | + | PLF 2026 | 136 308 064 | 0 | 387 703 387 | 524 011 451 | 0 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2025 | 218 486 850 | 0 | 39 432 299 | 257 919 149 | 0 |
@@ -10518,27 +10514,26 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2025 | 1 509 222 | 0 | 0 | 1 509 222 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2025 | 1 509 222 | 0 | 0 | 1 509 222 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2025 | 1 509 222 | 0 | 0 | 1 509 222 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
-| + (ANSES) |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2025 | 0 | 45 181 481 | 16 518 519 | 61 700 000 | 0 |
 | + | PLF 2026 | 0 | 50 000 000 | 0 | 50 000 000 | 0 |
 | › 14.01 – Recherches en amont | LFI 2025 | 0 | 45 181 481 | 0 | 45 181 481 | 0 |
 | + | PLF 2026 | 0 | 50 000 000 | 0 | 50 000 000 | 0 |
 | › 14.03 – Equipementier | LFI 2025 | 0 | 0 | 16 518 519 | 16 518 519 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | LFI 2025 | 589 676 114 | 0 | 0 | 589 676 114 | 0 |
-| + CEA | PLF 2026 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2025 | 589 676 114 | 0 | 0 | 589 676 114 | 0 |
+| + | PLF 2026 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2025 | 480 819 909 | 0 | 0 | 480 819 909 | 0 |
 | + | PLF 2026 | 465 819 909 | 0 | 0 | 465 819 909 | 0 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2025 | 480 819 909 | 0 | 0 | 480 819 909 | 0 |
 | + | PLF 2026 | 465 819 909 | 0 | 0 | 465 819 909 | 0 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2025 | 181 438 926 | 0 | 0 | 181 438 926 | 0 |
 | + | PLF 2026 | 181 956 676 | 0 | 0 | 181 956 676 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| + (CEA) | PLF 2026 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2025 | 120 438 926 | 0 | 0 | 120 438 926 | 0 |
-| + (IFPEN) | PLF 2026 | 120 956 676 | 0 | 0 | 120 956 676 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| + | PLF 2026 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2025 | 120 438 926 | 0 | 0 | 120 438 926 | 0 |
+| + | PLF 2026 | 120 956 676 | 0 | 0 | 120 956 676 | 0 |
 | Totaux | LFI 2025 | 1 342 759 026 | 45 181 481 | 31 341 026 | 1 419 281 533 | 0 |
 | + | PLF 2026 | 1 427 776 585 | 50 000 000 | 0 | 1 477 776 585 | 0 |
 <!-- /tableau -->
@@ -10565,27 +10560,26 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2025 | 1 509 222 | 0 | 0 | 1 509 222 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2025 | 1 509 222 | 0 | 0 | 1 509 222 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2025 | 1 509 222 | 0 | 0 | 1 509 222 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
-| + (ANSES) |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2025 | 0 | 32 126 227 | 19 163 511 | 51 289 738 | 0 |
 | + | PLF 2026 | 0 | 58 070 050 | 0 | 58 070 050 | 0 |
 | › 14.01 – Recherches en amont | LFI 2025 | 0 | 32 126 227 | 0 | 32 126 227 | 0 |
 | + | PLF 2026 | 0 | 58 070 050 | 0 | 58 070 050 | 0 |
 | › 14.03 – Equipementier | LFI 2025 | 0 | 0 | 19 163 511 | 19 163 511 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | LFI 2025 | 589 676 114 | 0 | 0 | 589 676 114 | 0 |
-| + CEA | PLF 2026 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2025 | 589 676 114 | 0 | 0 | 589 676 114 | 0 |
+| + | PLF 2026 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2025 | 480 819 909 | 0 | 0 | 480 819 909 | 0 |
 | + | PLF 2026 | 465 819 909 | 0 | 0 | 465 819 909 | 0 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2025 | 480 819 909 | 0 | 0 | 480 819 909 | 0 |
 | + | PLF 2026 | 465 819 909 | 0 | 0 | 465 819 909 | 0 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2025 | 181 438 926 | 0 | 0 | 181 438 926 | 0 |
 | + | PLF 2026 | 181 956 676 | 0 | 0 | 181 956 676 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| + (CEA) | PLF 2026 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2025 | 120 438 926 | 0 | 0 | 120 438 926 | 0 |
-| + (IFPEN) | PLF 2026 | 120 956 676 | 0 | 0 | 120 956 676 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| + | PLF 2026 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2025 | 120 438 926 | 0 | 0 | 120 438 926 | 0 |
+| + | PLF 2026 | 120 956 676 | 0 | 0 | 120 956 676 | 0 |
 | Totaux | LFI 2025 | 1 342 759 026 | 32 126 227 | 33 986 018 | 1 408 871 271 | 0 |
 | + | PLF 2026 | 1 427 776 585 | 58 070 050 | 0 | 1 485 846 635 | 0 |
 <!-- /tableau -->

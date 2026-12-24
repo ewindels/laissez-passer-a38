@@ -745,9 +745,8 @@ Ce sont des défis majeurs auxquels répondent également le plan de lutte contr
 | + | PLF 2026 | 240 069 695 | \+1,14 % |  | 240 485 777 | \+1,32 % |  |
 | 10 – Transports scolaires | LFI 2025 | 3 322 845 |  |  | 3 322 845 |  |  |
 | + | PLF 2026 | 3 322 845 |  |  | 3 322 845 |  |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et | LFI 2025 | 232 452 204 |  |  | 232 452 204 |  |  |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2025 | 232 452 204 |  |  | 232 452 204 |  |  |
 | + | PLF 2026 | 238 288 801 | \+2,51 % |  | 238 288 801 | \+2,51 % |  |
-| + de la vie associative |  |  |  |  |  |  |  |
 | 143 – Enseignement technique agricole | LFI 2025 | 1 714 737 620 |  |  | 1 712 186 055 |  |  |
 | + | PLF 2026 | 1 733 775 175 | \+1,11 % |  | 1 714 804 367 | \+0,15 % |  |
 | 01 – Enseignement public | LFI 2025 | 860 224 417 |  |  | 860 224 417 |  |  |
@@ -9103,9 +9102,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 213 428 789 | 26 640 906 | 0 | 0 | 240 069 695 | 0 |
 | 10 – Transports scolaires | LFI 2025 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2025 | 232 452 204 | 0 | 0 | 0 | 232 452 204 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2025 | 232 452 204 | 0 | 0 | 0 | 232 452 204 | 0 |
 | + | PLF 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 2 145 480 739 | 657 371 413 | 175 939 315 | 8 423 735 | 2 987 215 202 | 7 590 000 |
 | + | PLF 2026 | 2 199 743 616 | 655 426 758 | 159 465 693 | 8 423 735 | 3 023 059 802 | 13 640 000 |
 <!-- /tableau -->
@@ -9137,9 +9135,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 213 428 789 | 27 056 988 | 0 | 0 | 240 485 777 | 0 |
 | 10 – Transports scolaires | LFI 2025 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2025 | 232 452 204 | 0 | 0 | 0 | 232 452 204 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2025 | 232 452 204 | 0 | 0 | 0 | 232 452 204 | 0 |
 | + | PLF 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 2 145 480 739 | 654 580 970 | 156 551 655 | 11 423 735 | 2 968 037 099 | 7 590 000 |
 | + | PLF 2026 | 2 199 743 616 | 673 727 202 | 172 248 991 | 10 450 544 | 3 056 170 353 | 13 640 000 |
 <!-- /tableau -->

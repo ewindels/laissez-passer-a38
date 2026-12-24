@@ -189,9 +189,9 @@ La valeur cible de la part des départements disposant d’un stock de subventio
 | 793 - Électrification rurale | 2024 |  | 357 000 000 | 357 000 000 |  |
 | + | 2025 |  | 357 000 000 | 357 000 000 |  |
 | + | 2026 |  | 357 000 000 | 357 000 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | 2024 |  | 3 000 000 | 3 000 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2024 |  | 3 000 000 | 3 000 000 |  |
 | + | 2025 |  | 3 000 000 | 3 000 000 |  |
-| + de production de proximité dans les zones non interconnectées | 2026 |  | 3 000 000 | 3 000 000 |  |
+| + | 2026 |  | 3 000 000 | 3 000 000 |  |
 | Total | 2024 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | 2025 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | 2026 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
@@ -239,9 +239,8 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 | + | PLF 2024 | 5 000 000 | -48,45 % |  | 5 000 000 | -48,45 % |  |
 | 11 – Sécurisation de fils nus | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2024 | 95 000 000 | -5,00 % |  | 95 000 000 | -5,00 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2023 | 8 500 000 |  |  | 8 500 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2023 | 8 500 000 |  |  | 8 500 000 |  |  |
 | + | PLF 2024 | 3 000 000 | -64,71 % |  | 3 000 000 | -64,71 % |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
 | 02 – Sites isolés | LFI 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | PLF 2024 | 500 000 | -50,00 % |  | 500 000 | -50,00 % |  |
 | 03 – Installations de proximité en zone non interconnectée | LFI 2023 | 3 000 000 |  |  | 3 000 000 |  |  |
@@ -276,9 +275,9 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 | + | PLF 2024 | 356 200 000 | \+1,42 % |  | 356 200 000 | \+1,42 % |  |
 | + | Prévision indicative 2025 | 356 800 000 | \+0,17 % |  | 356 800 000 | \+0,17 % |  |
 | + | Prévision indicative 2026 | 356 800 000 |  |  | 356 800 000 |  |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2023 | 8 500 000 |  |  | 8 500 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2023 | 8 500 000 |  |  | 8 500 000 |  |  |
 | + | PLF 2024 | 3 000 000 | -64,71 % |  | 3 000 000 | -64,71 % |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | Prévision indicative 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2023 | 8 500 000 |  |  | 8 500 000 |  |  |
 | + | PLF 2024 | 3 000 000 | -64,71 % |  | 3 000 000 | -64,71 % |  |

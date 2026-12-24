@@ -360,12 +360,10 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 | + | PLF 2023 | 12 702 800 038 | \+5,86 % | 15 858 015 | 12 372 926 960 | \+6,38 % | 15 858 015 |
 | 01 – Ordre public et protection de la souveraineté | LFI 2022 | 1 467 793 550 |  |  | 1 467 793 550 |  |  |
 | + | PLF 2023 | 1 488 463 529 | \+1,41 % |  | 1 488 463 529 | \+1,41 % |  |
-| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et | LFI 2022 | 75 738 148 |  |  | 75 738 148 |  |  |
+| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2022 | 75 738 148 |  |  | 75 738 148 |  |  |
 | + | PLF 2023 | 76 804 719 | \+1,41 % |  | 76 804 719 | \+1,41 % |  |
-| + cabinets |  |  |  |  |  |  |  |
-| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et | LFI 2022 | 1 392 055 402 |  |  | 1 392 055 402 |  |  |
+| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2022 | 1 392 055 402 |  |  | 1 392 055 402 |  |  |
 | + | PLF 2023 | 1 411 658 810 | \+1,41 % |  | 1 411 658 810 | \+1,41 % |  |
-| + cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2022 | 3 370 144 824 |  |  | 3 370 144 824 |  |  |
 | + | PLF 2023 | 2 831 071 118 | -16,00 % |  | 2 831 071 118 | -16,00 % |  |
 | › 02-01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2022 | 173 899 472 |  |  | 173 899 472 |  |  |
@@ -380,19 +378,16 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 | + | PLF 2023 | 377 800 160 | -15,37 % |  | 377 800 160 | -15,37 % |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2022 | 1 060 938 948 |  |  | 1 060 938 948 |  |  |
 | + | PLF 2023 | 1 046 278 161 | -1,38 % |  | 1 046 278 161 | -1,38 % |  |
-| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2022 | 54 744 450 |  |  | 54 744 450 |  |  |
+| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2022 | 54 744 450 |  |  | 54 744 450 |  |  |
 | + | PLF 2023 | 53 987 953 | -1,38 % |  | 53 987 953 | -1,38 % |  |
-| + internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2022 | 1 006 194 498 |  |  | 1 006 194 498 |  |  |
+| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2022 | 1 006 194 498 |  |  | 1 006 194 498 |  |  |
 | + | PLF 2023 | 992 290 208 | -1,38 % |  | 992 290 208 | -1,38 % |  |
-| + internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | LFI 2022 | 3 194 736 209 |  |  | 3 194 736 209 |  |  |
 | + | PLF 2023 | 2 765 912 363 | -13,42 % |  | 2 765 912 363 | -13,42 % |  |
 | › 05-01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | LFI 2022 | 164 848 388 |  |  | 164 848 388 |  |  |
 | + | PLF 2023 | 142 721 081 | -13,42 % |  | 142 721 081 | -13,42 % |  |
-| › 05-02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et | LFI 2022 | 3 029 887 821 |  |  | 3 029 887 821 |  |  |
+| › 05-02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | LFI 2022 | 3 029 887 821 |  |  | 3 029 887 821 |  |  |
 | + | PLF 2023 | 2 623 191 282 | -13,42 % |  | 2 623 191 282 | -13,42 % |  |
-| + cabinets |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | LFI 2022 | 2 434 948 507 |  | 13 864 053 | 2 066 183 697 |  | 13 864 053 |
 | + | PLF 2023 | 4 172 719 574 | \+71,37 % | 15 858 015 | 3 842 846 496 | \+85,99 % | 15 858 015 |
 | 06-01 – Formation | LFI 2022 | 41 844 509 |  |  | 41 844 509 |  |  |
@@ -422,9 +417,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 | + | PLF 2023 | 312 726 | -15,48 % |  | 312 726 | -15,48 % |  |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2022 | 2 252 632 779 |  |  | 2 252 632 779 |  |  |
 | + | PLF 2023 | 2 412 873 179 | \+7,11 % |  | 2 412 873 179 | \+7,11 % |  |
-| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et | LFI 2022 | 2 242 614 570 |  |  | 2 242 614 570 |  |  |
+| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2022 | 2 242 614 570 |  |  | 2 242 614 570 |  |  |
 | + | PLF 2023 | 2 402 057 162 | \+7,11 % |  | 2 402 057 162 | \+7,11 % |  |
-| + cabinet |  |  |  |  |  |  |  |
 | 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2022 | 10 018 209 |  |  | 10 018 209 |  |  |
 | + | PLF 2023 | 10 816 017 | \+7,96 % |  | 10 816 017 | \+7,96 % |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2022 | 3 180 364 198 |  | 159 203 055 | 2 554 238 478 |  | 159 203 055 |
@@ -1440,41 +1434,34 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | LFI 2022 | 1 467 793 550 | 0 | 0 | 0 | 0 | 1 467 793 550 | 0 |
 | + | PLF 2023 | 1 488 463 529 | 0 | 0 | 0 | 0 | 1 488 463 529 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - | LFI 2022 | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2022 | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
 | + | PLF 2023 | 76 804 719 | 0 | 0 | 0 | 0 | 76 804 719 | 0 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | LFI 2022 | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2022 | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
 | + | PLF 2023 | 1 411 658 810 | 0 | 0 | 0 | 0 | 1 411 658 810 | 0 |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2022 | 3 370 144 824 | 0 | 0 | 0 | 0 | 3 370 144 824 | 0 |
 | + | PLF 2023 | 2 831 071 118 | 0 | 0 | 0 | 0 | 2 831 071 118 | 0 |
-| › 02.01 – Sécurité et paix publiques | LFI 2022 | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
-| + - Administration centrale et cabinets | PLF 2023 | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
-| › 02.02 – Sécurité et paix publiques | LFI 2022 | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
-| + - Hors administration centrale et cabinet | PLF 2023 | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2022 | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
+| + | PLF 2023 | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2022 | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
+| + | PLF 2023 | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
 | 03 – Sécurité routière | LFI 2022 | 470 684 852 | 0 | 0 | 0 | 0 | 470 684 852 | 0 |
 | + | PLF 2023 | 398 355 293 | 0 | 0 | 0 | 0 | 398 355 293 | 0 |
-| › 03.01 – Sécurité routière - | LFI 2022 | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
-| + Administration centrale et cabinet | PLF 2023 | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | LFI 2022 | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | LFI 2022 | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
+| + | PLF 2023 | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | LFI 2022 | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
 | + | PLF 2023 | 377 800 160 | 0 | 0 | 0 | 0 | 377 800 160 | 0 |
-| + cabinets |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2022 | 1 060 938 948 | 0 | 0 | 0 | 0 | 1 060 938 948 | 0 |
 | + | PLF 2023 | 1 046 278 161 | 0 | 0 | 0 | 0 | 1 046 278 161 | 0 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2022 | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
 | + | PLF 2023 | 53 987 953 | 0 | 0 | 0 | 0 | 53 987 953 | 0 |
-| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2022 | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
 | + | PLF 2023 | 992 290 208 | 0 | 0 | 0 | 0 | 992 290 208 | 0 |
-| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | LFI 2022 | 3 194 736 209 | 0 | 0 | 0 | 0 | 3 194 736 209 | 0 |
 | + | PLF 2023 | 2 765 912 363 | 0 | 0 | 0 | 0 | 2 765 912 363 | 0 |
-| › 05.01 – Missions de police judiciaire et concours à la | LFI 2022 | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | LFI 2022 | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
 | + | PLF 2023 | 142 721 081 | 0 | 0 | 0 | 0 | 142 721 081 | 0 |
-| + justice - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 05.02 – Missions de police judiciaire et concours à la | LFI 2022 | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | LFI 2022 | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
 | + | PLF 2023 | 2 623 191 282 | 0 | 0 | 0 | 0 | 2 623 191 282 | 0 |
-| + justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | LFI 2022 | 757 487 856 | 1 058 363 425 | 583 514 931 | 33 432 295 | 2 150 000 | 2 434 948 507 | 13 864 053 |
 | + | PLF 2023 | 2 303 571 017 | 1 120 389 775 | 713 176 487 | 33 432 295 | 2 150 000 | 4 172 719 574 | 15 858 015 |
 | › 06.01 – Formation | LFI 2022 | 0 | 41 844 509 | 0 | 0 | 0 | 41 844 509 | 0 |
@@ -1483,13 +1470,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 35 495 184 | 0 | 0 | 0 | 35 495 184 | 500 000 |
 | › 06.03 – Immobilier | LFI 2022 | 0 | 0 | 402 096 386 | 0 | 2 150 000 | 404 246 386 | 0 |
 | + | PLF 2023 | 0 | 0 | 476 733 870 | 0 | 2 150 000 | 478 883 870 | 0 |
-| › 06.05 – Système d'information et de communication : hors | LFI 2022 | 0 | 65 569 752 | 25 360 670 | 0 | 0 | 90 930 422 | 0 |
+| › 06.05 – Système d'information et de communication : hors ACROPOL | LFI 2022 | 0 | 65 569 752 | 25 360 670 | 0 | 0 | 90 930 422 | 0 |
 | + | PLF 2023 | 0 | 84 867 247 | 83 615 695 | 0 | 0 | 168 482 942 | 0 |
-| + ACROPOL |  |  |  |  |  |  |  |  |
 | › 06.07 – Soutien (autres dépenses) | LFI 2022 | 718 401 482 | 914 031 493 | 156 057 875 | 33 432 295 | 0 | 1 821 923 145 | 13 364 053 |
 | + | PLF 2023 | 0 | 956 727 678 | 152 826 922 | 33 432 295 | 0 | 1 142 986 895 | 15 358 015 |
-| › 06.08 – Soutien (autres dépenses) | LFI 2022 | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
-| + - Administration centrale et cabinets | PLF 2023 | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2022 | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
+| + | PLF 2023 | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
 | Totaux | LFI 2022 | 10 321 786 239 | 1 058 363 425 | 583 514 931 | 33 432 295 | 2 150 000 | 11 999 246 890 | 13 864 053 |
 | + | PLF 2023 | 10 833 651 481 | 1 120 389 775 | 713 176 487 | 33 432 295 | 2 150 000 | 12 702 800 038 | 15 858 015 |
 <!-- /tableau -->
@@ -1506,41 +1492,34 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | LFI 2022 | 1 467 793 550 | 0 | 0 | 0 | 0 | 1 467 793 550 | 0 |
 | + | PLF 2023 | 1 488 463 529 | 0 | 0 | 0 | 0 | 1 488 463 529 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - | LFI 2022 | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2022 | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
 | + | PLF 2023 | 76 804 719 | 0 | 0 | 0 | 0 | 76 804 719 | 0 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | LFI 2022 | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2022 | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
 | + | PLF 2023 | 1 411 658 810 | 0 | 0 | 0 | 0 | 1 411 658 810 | 0 |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2022 | 3 370 144 824 | 0 | 0 | 0 | 0 | 3 370 144 824 | 0 |
 | + | PLF 2023 | 2 831 071 118 | 0 | 0 | 0 | 0 | 2 831 071 118 | 0 |
-| › 02.01 – Sécurité et paix publiques | LFI 2022 | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
-| + - Administration centrale et cabinets | PLF 2023 | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
-| › 02.02 – Sécurité et paix publiques | LFI 2022 | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
-| + - Hors administration centrale et cabinet | PLF 2023 | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2022 | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
+| + | PLF 2023 | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2022 | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
+| + | PLF 2023 | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
 | 03 – Sécurité routière | LFI 2022 | 470 684 852 | 0 | 0 | 0 | 0 | 470 684 852 | 0 |
 | + | PLF 2023 | 398 355 293 | 0 | 0 | 0 | 0 | 398 355 293 | 0 |
-| › 03.01 – Sécurité routière - | LFI 2022 | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
-| + Administration centrale et cabinet | PLF 2023 | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | LFI 2022 | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | LFI 2022 | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
+| + | PLF 2023 | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | LFI 2022 | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
 | + | PLF 2023 | 377 800 160 | 0 | 0 | 0 | 0 | 377 800 160 | 0 |
-| + cabinets |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2022 | 1 060 938 948 | 0 | 0 | 0 | 0 | 1 060 938 948 | 0 |
 | + | PLF 2023 | 1 046 278 161 | 0 | 0 | 0 | 0 | 1 046 278 161 | 0 |
-| 04.03 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
+| 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2022 | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
 | + | PLF 2023 | 53 987 953 | 0 | 0 | 0 | 0 | 53 987 953 | 0 |
-| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| 04.04 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
+| 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2022 | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
 | + | PLF 2023 | 992 290 208 | 0 | 0 | 0 | 0 | 992 290 208 | 0 |
-| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | LFI 2022 | 3 194 736 209 | 0 | 0 | 0 | 0 | 3 194 736 209 | 0 |
 | + | PLF 2023 | 2 765 912 363 | 0 | 0 | 0 | 0 | 2 765 912 363 | 0 |
-| 05.01 – Missions de police judiciaire et concours à la | LFI 2022 | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
+| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | LFI 2022 | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
 | + | PLF 2023 | 142 721 081 | 0 | 0 | 0 | 0 | 142 721 081 | 0 |
-| + justice - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| 05.02 – Missions de police judiciaire et concours à la | LFI 2022 | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
+| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | LFI 2022 | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
 | + | PLF 2023 | 2 623 191 282 | 0 | 0 | 0 | 0 | 2 623 191 282 | 0 |
-| + justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | LFI 2022 | 757 487 856 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 2 066 183 697 | 13 864 053 |
 | + | PLF 2023 | 2 303 571 017 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 150 000 | 3 842 846 496 | 15 858 015 |
 | 06.01 – Formation | LFI 2022 | 0 | 41 844 509 | 0 | 0 | 0 | 41 844 509 | 0 |
@@ -1549,13 +1528,12 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 34 625 184 | 0 | 0 | 0 | 34 625 184 | 500 000 |
 | 06.03 – Immobilier | LFI 2022 | 0 | 0 | 169 498 537 | 0 | 2 150 000 | 171 648 537 | 0 |
 | + | PLF 2023 | 0 | 0 | 226 542 729 | 0 | 2 150 000 | 228 692 729 | 0 |
-| 06.05 – Système d'information et de communication : hors | LFI 2022 | 0 | 68 790 079 | 25 450 681 | 0 | 0 | 94 240 760 | 0 |
+| 06.05 – Système d'information et de communication : hors ACROPOL | LFI 2022 | 0 | 68 790 079 | 25 450 681 | 0 | 0 | 94 240 760 | 0 |
 | + | PLF 2023 | 0 | 95 457 574 | 79 505 706 | 0 | 0 | 174 963 280 | 0 |
-| + ACROPOL |  |  |  |  |  |  |  |  |
 | 06.07 – Soutien (autres dépenses) | LFI 2022 | 718 401 482 | 775 424 194 | 156 057 875 | 33 432 295 | 0 | 1 683 315 846 | 13 364 053 |
 | + | PLF 2023 | 0 | 871 435 403 | 152 826 922 | 33 432 295 | 0 | 1 057 694 620 | 15 358 015 |
-| 06.08 – Soutien (autres dépenses) | LFI 2022 | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
-| + - Administration centrale et cabinets | PLF 2023 | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
+| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2022 | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
+| + | PLF 2023 | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
 | Totaux | LFI 2022 | 10 321 786 239 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 11 630 482 080 | 13 864 053 |
 | + | PLF 2023 | 10 833 651 481 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 150 000 | 12 372 926 960 | 15 858 015 |
 <!-- /tableau -->
@@ -4471,19 +4449,16 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 312 726 | 0 | 0 | 0 | 312 726 | 0 |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2022 | 2 252 632 779 | 0 | 0 | 0 | 2 252 632 779 | 0 |
 | + | PLF 2023 | 2 412 873 179 | 0 | 0 | 0 | 2 412 873 179 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2022 | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2022 | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
 | + | PLF 2023 | 2 402 057 162 | 0 | 0 | 0 | 2 402 057 162 | 0 |
-| + administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2022 | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2022 | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
 | + | PLF 2023 | 10 816 017 | 0 | 0 | 0 | 10 816 017 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2022 | 1 054 396 908 | 1 800 524 540 | 315 442 750 | 10 000 000 | 3 180 364 198 | 159 203 055 |
 | + | PLF 2023 | 1 103 072 495 | 1 751 652 454 | 250 878 685 | 10 000 000 | 3 115 603 634 | 182 046 779 |
 | › 04.01 – Commandement, ressources humaines et logistique | LFI 2022 | 910 339 330 | 1 800 524 540 | 315 442 750 | 10 000 000 | 3 036 306 620 | 159 203 055 |
 | + | PLF 2023 | 956 828 990 | 1 751 652 454 | 250 878 685 | 10 000 000 | 2 969 360 129 | 182 046 779 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2022 | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2022 | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
 | + | PLF 2023 | 146 243 505 | 0 | 0 | 0 | 146 243 505 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | LFI 2022 | 140 825 571 | 0 | 0 | 0 | 140 825 571 | 0 |
 | + | PLF 2023 | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2022 | 139 758 088 | 0 | 0 | 0 | 139 758 088 | 0 |
@@ -4518,19 +4493,16 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 312 726 | 0 | 0 | 0 | 312 726 | 0 |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2022 | 2 252 632 779 | 0 | 0 | 0 | 2 252 632 779 | 0 |
 | + | PLF 2023 | 2 412 873 179 | 0 | 0 | 0 | 2 412 873 179 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2022 | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2022 | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
 | + | PLF 2023 | 2 402 057 162 | 0 | 0 | 0 | 2 402 057 162 | 0 |
-| + administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2022 | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2022 | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
 | + | PLF 2023 | 10 816 017 | 0 | 0 | 0 | 10 816 017 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2022 | 1 054 396 908 | 1 208 548 728 | 284 513 484 | 6 779 358 | 2 554 238 478 | 159 203 055 |
 | + | PLF 2023 | 1 103 072 495 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 658 240 690 | 182 046 779 |
 | › 04.01 – Commandement, ressources humaines et logistique | LFI 2022 | 910 339 330 | 1 208 548 728 | 284 513 484 | 6 779 358 | 2 410 180 900 | 159 203 055 |
 | + | PLF 2023 | 956 828 990 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 511 997 185 | 182 046 779 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2022 | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2022 | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
 | + | PLF 2023 | 146 243 505 | 0 | 0 | 0 | 146 243 505 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | LFI 2022 | 140 825 571 | 0 | 0 | 0 | 140 825 571 | 0 |
 | + | PLF 2023 | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2022 | 139 758 088 | 0 | 0 | 0 | 139 758 088 | 0 |
@@ -7323,9 +7295,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | LFI 2022 | 11 602 298 | 17 741 756 | 0 | 6 140 000 | 0 | 35 484 054 | 0 |
 | + | PLF 2023 | 11 392 873 | 25 136 334 | 25 000 000 | 7 640 000 | 0 | 69 169 207 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | LFI 2022 | 171 276 829 | 281 249 060 | 37 908 525 | 0 | 0 | 490 434 414 | 995 538 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2022 | 171 276 829 | 281 249 060 | 37 908 525 | 0 | 0 | 490 434 414 | 995 538 |
 | + | PLF 2023 | 181 959 537 | 111 880 524 | 521 221 440 | 0 | 0 | 815 061 501 | 400 000 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | LFI 2022 | 2 738 541 | 16 545 060 | 0 | 117 221 548 | 4 346 176 | 140 851 325 | 0 |
 | + | PLF 2023 | 2 786 782 | 19 360 221 | 4 630 000 | 142 161 919 | 2 421 588 | 171 360 510 | 0 |
 | 14 – Fonctionnement, soutien et logistique | LFI 2022 | 4 775 238 | 6 397 415 | 32 256 | 18 000 | 0 | 11 222 909 | 0 |
@@ -7343,9 +7314,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | LFI 2022 | 11 602 298 | 17 741 756 | 2 243 352 | 6 140 000 | 0 | 37 727 406 | 0 |
 | + | PLF 2023 | 11 392 873 | 23 756 334 | 5 500 000 | 7 640 000 | 0 | 48 289 207 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | LFI 2022 | 171 276 829 | 113 764 700 | 92 883 511 | 0 | 0 | 377 925 040 | 995 538 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2022 | 171 276 829 | 113 764 700 | 92 883 511 | 0 | 0 | 377 925 040 | 995 538 |
 | + | PLF 2023 | 181 959 537 | 125 293 024 | 105 875 625 | 0 | 0 | 413 128 186 | 400 000 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | LFI 2022 | 2 738 541 | 16 545 060 | 0 | 117 624 822 | 4 346 176 | 141 254 599 | 0 |
 | + | PLF 2023 | 2 786 782 | 19 360 221 | 4 630 000 | 135 587 028 | 2 421 588 | 164 785 619 | 0 |
 | 14 – Fonctionnement, soutien et logistique | LFI 2022 | 4 775 238 | 6 397 415 | 32 256 | 18 000 | 0 | 11 222 909 | 0 |

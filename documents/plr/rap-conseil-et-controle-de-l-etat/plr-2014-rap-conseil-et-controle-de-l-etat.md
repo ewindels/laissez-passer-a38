@@ -891,9 +891,8 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 | + | Consommation 2013 | 142 775 425 | 114 633 |  |  |  | 142 890 058 |
 | 04 – Fonction consultative | Prévision LFI 2013 | 10 713 296 |  |  |  | 10 713 296 | 10 713 296 |
 | + | Consommation 2013 | 11 069 693 |  |  |  |  | 11 069 693 |
-| 05 – Fonction études, expertise et services rendus aux administrations de | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
 | + | Consommation 2013 | 14 637 752 |  |  |  |  | 14 637 752 |
-| + l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2013 | 37 565 409 | 80 580 000 | 12 000 000 | 390 000 | 130 535 409 | 130 885 409 |
 | + | Consommation 2013 | 37 264 163 | 82 488 604 | 3 852 168 | 50 000 |  | 123 654 935 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2013 | 21 593 148 |  |  |  | 21 593 148 | 21 593 148 |
@@ -917,9 +916,8 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 | + | Consommation 2013 | 142 775 425 | 113 958 |  |  |  | 142 889 383 |
 | 04 – Fonction consultative | Prévision LFI 2013 | 10 713 296 |  |  |  | 10 713 296 | 10 713 296 |
 | + | Consommation 2013 | 11 069 693 |  |  |  |  | 11 069 693 |
-| 05 – Fonction études, expertise et services rendus aux administrations de | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
 | + | Consommation 2013 | 14 637 752 |  |  |  |  | 14 637 752 |
-| + l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2013 | 37 565 409 | 54 880 000 | 10 500 000 | 390 000 | 103 335 409 | 103 685 409 |
 | + | Consommation 2013 | 37 264 163 | 58 673 628 | 6 682 061 | 50 000 |  | 102 669 852 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2013 | 21 593 148 |  |  |  | 21 593 148 | 21 593 148 |
@@ -1082,9 +1080,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Tribunaux administratifs |  | 146 611 158 | 19 996 | 146 631 154 | 146 611 158 | 19 636 | 146 630 794 |
 | 04 – Fonction consultative | Prévision LFI | 10 821 500 | 0 | 10 821 500 | 10 821 500 | 0 | 10 821 500 |
 | + | Consommation | 11 360 109 | 0 | 11 360 109 | 11 360 109 | 0 | 11 360 109 |
-| 05 – Fonction études, expertise et services rendus aux administrations | Prévision LFI | 16 037 582 | 0 | 16 037 582 | 16 037 582 | 0 | 16 037 582 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI | 16 037 582 | 0 | 16 037 582 | 16 037 582 | 0 | 16 037 582 |
 | + | Consommation | 15 030 801 | 0 | 15 030 801 | 15 030 801 | 0 | 15 030 801 |
-| + de l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI | 37 979 806 | 76 380 000 | 114 709 806 | 37 979 806 | 64 930 000 | 103 259 806 |
 | + | Consommation | 38 280 966 | 60 181 452 | 98 462 418 | 38 280 966 | 63 544 232 | 101 825 198 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI | 22 219 329 | 0 | 22 219 329 | 22 219 329 | 0 | 22 219 329 |
@@ -3658,9 +3655,8 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 | + | Consommation 2013 | 31 476 820 |  |  |  |  | 31 476 820 |
 | 25 – Information des citoyens | Prévision LFI 2013 | 6 968 040 |  |  |  | 6 968 040 | 6 968 040 |
 | + | Consommation 2013 | 6 709 903 |  |  |  |  | 6 709 903 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
 | + | Consommation 2013 | 4 303 472 |  |  |  |  | 4 303 472 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2013 | 32 516 585 | 27 644 344 | 506 000 | 50 000 | 60 716 929 | 60 776 929 |
 | + | Consommation 2013 | 28 192 765 | 25 539 170 | 2 192 305 | 43 232 |  | 55 967 472 |
 | Total des AE prévues en LFI |  | 189 358 830 | 29 044 344 | 506 000 | 50 000 | 218 959 174 | 220 342 168 |
@@ -3684,9 +3680,8 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 | + | Consommation 2013 | 31 476 820 |  |  |  |  | 31 476 820 |
 | 25 – Information des citoyens | Prévision LFI 2013 | 6 968 040 |  |  |  | 6 968 040 | 6 968 040 |
 | + | Consommation 2013 | 6 709 903 |  |  |  |  | 6 709 903 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
 | + | Consommation 2013 | 4 303 472 |  |  |  |  | 4 303 472 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2013 | 32 516 585 | 26 694 254 | 810 586 | 50 000 | 60 071 425 | 60 131 425 |
 | + | Consommation 2013 | 28 192 765 | 26 754 206 | 2 063 942 | 43 232 |  | 57 054 145 |
 | Total des CP prévus en LFI |  | 189 358 830 | 28 094 254 | 810 586 | 50 000 | 218 313 670 | 219 696 664 |
@@ -3847,9 +3842,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 32 255 609 | 0 | 32 255 609 | 32 255 609 | 0 | 32 255 609 |
 | 25 – Information des citoyens | Prévision LFI | 7 337 030 | 0 | 7 337 030 | 7 337 030 | 0 | 7 337 030 |
 | + | Consommation | 7 043 100 | 0 | 7 043 100 | 7 043 100 | 0 | 7 043 100 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI | 4 707 640 | 0 | 4 707 640 | 4 707 640 | 0 | 4 707 640 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI | 4 707 640 | 0 | 4 707 640 | 4 707 640 | 0 | 4 707 640 |
 | + | Consommation | 4 368 505 | 0 | 4 368 505 | 4 368 505 | 0 | 4 368 505 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI | 27 328 842 | 25 725 381 | 53 074 223 | 27 328 842 | 27 064 840 | 54 413 682 |
 | + | Consommation | 27 147 287 | 25 582 449 | 52 729 736 | 27 147 287 | 26 811 841 | 53 959 128 |
 | Total des crédits prévus en LFI |  | 187 955 383 | 27 125 381 | 216 200 764 | 187 955 383 | 28 464 840 | 217 540 223 |

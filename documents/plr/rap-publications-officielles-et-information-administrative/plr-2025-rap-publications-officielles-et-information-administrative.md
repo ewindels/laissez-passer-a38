@@ -1520,9 +1520,8 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 | + | Consommation 2025 |  |  |  |  | 0 |  |
 | 03 – Dépenses de personnel | Prévision LFI 2025 | 66 537 821 |  |  |  | 66 537 821 | 66 537 821 |
 | + | Consommation 2025 | 62 996 769 |  |  |  | 62 996 769 |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2025 |  | 28 500 000 |  |  | 28 500 000 | 28 500 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2025 |  | 28 500 000 |  |  | 28 500 000 | 28 500 000 |
 | + | Consommation 2025 |  | 26 533 514 |  |  | 26 533 514 |  |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 66 537 821 36 522 318 2 122 370 0 |  |  |  |  |  | 105 182 509 | 105 182 509 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+30 541 (hors titre 2) |  |  | \+30 541 |  |
@@ -1543,9 +1542,8 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 | + | Consommation 2025 |  |  |  |  | 0 |  |
 | 03 – Dépenses de personnel | Prévision LFI 2025 | 66 537 821 |  |  |  | 66 537 821 | 66 537 821 |
 | + | Consommation 2025 | 62 996 769 |  |  |  | 62 996 769 |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2025 |  | 28 500 000 |  |  | 28 500 000 | 28 500 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2025 |  | 28 500 000 |  |  | 28 500 000 | 28 500 000 |
 | + | Consommation 2025 |  | 26 533 555 |  |  | 26 533 555 |  |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 66 537 821 35 811 618 4 625 620 0 |  |  |  |  |  | 106 975 059 | 106 975 059 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+225 595 (hors titre 2) |  |  | \+225 595 |  |
@@ -1571,9 +1569,8 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
 | 03 – Dépenses de personnel | Prévision LFI 2024 | 66 271 937 |  |  |  |  | 66 271 937 | 66 271 937 |
 | + | Consommation 2024 | 63 364 013 |  |  |  |  |  | 63 364 013 |
-| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2024 |  | 27 698 276 |  |  |  |  | 27 698 276 |
-| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 66 271 937 37 716 509 7 296 400 0 0 |  |  |  |  |  |  | 111 284 846 | 111 284 846 |
 | Total des AE consommées 63 364 013 32 859 838 5 792 417 4 56 805 |  |  |  |  |  |  |  | 102 073 077 |
 <!-- /tableau -->
@@ -1591,9 +1588,8 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
 | 03 – Dépenses de personnel | Prévision LFI 2024 | 66 271 937 |  |  |  |  | 66 271 937 | 66 271 937 |
 | + | Consommation 2024 | 63 364 013 |  |  |  |  |  | 63 364 013 |
-| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2024 |  | 27 713 234 |  |  |  |  | 27 713 234 |
-| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 66 271 937 37 706 509 3 480 000 0 0 |  |  |  |  |  |  | 107 458 446 | 107 458 446 |
 | Total des CP consommés 63 364 013 33 017 329 1 290 786 4 56 805 |  |  |  |  |  |  |  | 97 728 937 |
 <!-- /tableau -->

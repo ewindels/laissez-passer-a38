@@ -658,13 +658,12 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2010 |  |  | 54 399 175 401 | 54 399 175 401 | 54 399 175 401 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2010 |  | 5 122 371 | 51 263 508 219 | 51 268 630 590 |  |
-| 02 | Avances aux départements sur le | Prévision LFI 2010 |  |  | 5 585 824 599 | 5 585 824 599 | 5 585 824 599 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2010 | -27 |  | 5 585 814 607 | 5 585 814 580 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2010 |  |  | 54 399 175 401 | 54 399 175 401 | 54 399 175 401 |
+| + |  | Consommation 2010 |  | 5 122 371 | 51 263 508 219 | 51 268 630 590 |  |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2010 |  |  | 5 585 824 599 | 5 585 824 599 | 5 585 824 599 |
+| + |  | Consommation 2010 | -27 |  | 5 585 814 607 | 5 585 814 580 |  |
 | Total des AE prévues en LFI |  |  |  |  | 59 985 000 000 | 59 985 000 000 | 59 985 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  |  | 59 985 000 000 |  | 59 985 000 000 |  |
 | Total des AE consommées |  |  | -27 | 5 122 371 | 56 849 322 826 | 56 854 445 170 |  |
 <!-- /tableau -->
@@ -676,13 +675,12 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2010 |  |  | 54 399 175 401 | 54 399 175 401 | 54 399 175 401 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2010 |  | 5 122 371 | 51 276 983 600 | 51 282 105 971 |  |
-| 02 | Avances aux départements sur le | Prévision LFI 2010 |  |  | 5 585 824 599 | 5 585 824 599 | 5 585 824 599 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2010 | 0 |  | 5 585 824 591 | 5 585 824 591 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2010 |  |  | 54 399 175 401 | 54 399 175 401 | 54 399 175 401 |
+| + |  | Consommation 2010 |  | 5 122 371 | 51 276 983 600 | 51 282 105 971 |  |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2010 |  |  | 5 585 824 599 | 5 585 824 599 | 5 585 824 599 |
+| + |  | Consommation 2010 | 0 |  | 5 585 824 591 | 5 585 824 591 |  |
 | Total des CP prévus en LFI |  |  |  |  | 59 985 000 000 | 59 985 000 000 | 59 985 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |
 | Total des CP ouverts |  |  |  | 59 985 000 000 |  | 59 985 000 000 |  |
 | Total des CP consommés |  |  | 0 | 5 122 371 | 56 862 808 191 | 56 867 930 562 |  |
 <!-- /tableau -->
@@ -699,10 +697,10 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2009 |  | 80 516 000 000 | 80 516 000 000 | 80 516 000 000 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2009 | 3 625 352 | 80 987 378 705 |  | 80 991 004 057 |
-| 02 | Avances aux départements sur le | Prévision LFI 2009 |  | 5 272 000 000 | 5 272 000 000 | 5 272 000 000 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2009 |  | 5 263 824 599 |  | 5 263 824 599 |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2009 |  | 80 516 000 000 | 80 516 000 000 | 80 516 000 000 |
+| + |  | Consommation 2009 | 3 625 352 | 80 987 378 705 |  | 80 991 004 057 |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2009 |  | 5 272 000 000 | 5 272 000 000 | 5 272 000 000 |
+| + |  | Consommation 2009 |  | 5 263 824 599 |  | 5 263 824 599 |
 | Total des AE prévues en LFI |  |  |  | 85 788 000 000 | 85 788 000 000 | 85 788 000 000 |
 | Total des AE consommées |  |  | 3 625 352 | 86 251 203 304 |  | 86 254 828 656 |
 <!-- /tableau -->
@@ -714,10 +712,10 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2009 |  | 80 516 000 000 | 80 516 000 000 | 80 516 000 000 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2009 | 4 005 094 | 81 065 163 005 |  | 81 069 168 099 |
-| 02 | Avances aux départements sur le | Prévision LFI 2009 |  | 5 272 000 000 | 5 272 000 000 | 5 272 000 000 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2009 |  | 5 263 824 599 |  | 5 263 824 599 |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2009 |  | 80 516 000 000 | 80 516 000 000 | 80 516 000 000 |
+| + |  | Consommation 2009 | 4 005 094 | 81 065 163 005 |  | 81 069 168 099 |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2009 |  | 5 272 000 000 | 5 272 000 000 | 5 272 000 000 |
+| + |  | Consommation 2009 |  | 5 263 824 599 |  | 5 263 824 599 |
 | Total des CP prévus en LFI |  |  |  | 85 788 000 000 | 85 788 000 000 | 85 788 000 000 |
 | Total des CP consommés |  |  | 4 005 094 | 86 328 987 604 |  | 86 332 992 698 |
 <!-- /tableau -->
@@ -941,10 +939,10 @@ Les résultats 2010 aboutissent à un écart de 7 924 997 €, en très nette am
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI |  | 54 399 175 401 | 54 399 175 401 |  | 54 399 175 401 | 54 399 175 401 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation |  | 51 268 630 590 | 51 268 630 590 |  | 51 282 105 971 | 51 282 105 971 |
-| 02 | Avances aux départements sur | Prévision LFI |  | 5 585 824 599 | 5 585 824 599 |  | 5 585 824 599 | 5 585 824 599 |
-| + | le produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation |  | 5 585 814 580 | 5 585 814 580 |  | 5 585 824 591 | 5 585 824 591 |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI |  | 54 399 175 401 | 54 399 175 401 |  | 54 399 175 401 | 54 399 175 401 |
+| + |  | Consommation |  | 51 268 630 590 | 51 268 630 590 |  | 51 282 105 971 | 51 282 105 971 |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI |  | 5 585 824 599 | 5 585 824 599 |  | 5 585 824 599 | 5 585 824 599 |
+| + |  | Consommation |  | 5 585 814 580 | 5 585 814 580 |  | 5 585 824 591 | 5 585 824 591 |
 | Total des crédits prévus en LFI |  |  |  | 59 985 000 000 | 59 985 000 000 |  | 59 985 000 000 | 59 985 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  |  | 59 985 000 000 | 59 985 000 000 |  | 59 985 000 000 | 59 985 000 000 |

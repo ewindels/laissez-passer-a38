@@ -270,9 +270,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 201 642 656 | 197 725 693 | 210 147 701 | 205 295 308 |
 | › 02 Évaluation de l’impact des politiques publiques et information économique | Prévision LFI y.c. FDC et ADP | 43 807 603 | 24 776 000 | 45 234 013 | 25 326 000 |
 | + | Consommation | 37 659 972 | 28 246 221 | 38 479 096 | 28 260 713 |
-| › 03 Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt; directions départementales de l’agriculture et de la forêt; | Prévision LFI y.c. FDC et ADP | 517 987 563 | 442 263 116 | 517 987 563 | 442 263 116 |
+| › 03 Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt; directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt | Prévision LFI y.c. FDC et ADP | 517 987 563 | 442 263 116 | 517 987 563 | 442 263 116 |
 | + | Consommation | 497 967 412 | 443 575 185 | 496 291 399 | 442 983 617 |
-| + directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt |  |  |  |  |  |
 | › 04 Moyens communs | Prévision LFI y.c. FDC et ADP | 88 785 723 | 70 331 983 | 81 371 939 | 75 890 067 |
 | + | Consommation | 91 286 173 | 78 374 045 | 91 484 283 | 84 193 269 |
 <!-- /tableau -->
@@ -431,18 +430,18 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Adaptation des filières à l’évolution | Prévision LFI 2011 | 100 000 |  | 482 692 100 | 482 792 100 | 482 792 100 |
-| + | des marchés | Consommation 2011 | 6 041 752 |  | 455 269 285 | 461 311 037 |  |
-| 12 | Gestion des crises et des aléas de | Prévision LFI 2011 |  |  | 43 758 399 | 43 758 399 | 43 758 399 |
-| + | la production | Consommation 2011 |  |  | 111 651 333 | 111 651 333 |  |
-| 13 | Appui au renouvellement et à la | Prévision LFI 2011 |  |  | 269 160 262 | 269 160 262 | 269 160 262 |
-| + | modernisation des exploitations agricoles | Consommation 2011 | 100 000 |  | 198 771 038 | 198 871 038 |  |
-| 14 | Gestion équilibrée et durable des | Prévision LFI 2011 | 675 000 | 500 000 | 838 087 688 | 839 262 688 | 839 262 688 |
-| + | territoires | Consommation 2011 | -2 107 545 | 337 444 | 825 416 495 | 823 646 394 |  |
-| 15 | Moyens de mise en oeuvre des | Prévision LFI 2011 | 265 609 000 |  | 8 000 000 | 273 609 000 | 273 609 000 |
-| + | politiques publiques et gestion des interventions | Consommation 2011 | 300 076 194 |  | 8 000 000 | 308 076 194 |  |
-| 16 | Gestion durable des pêches et de | Prévision LFI 2011 | 10 422 000 |  | 55 267 925 | 65 689 925 | 72 739 925 |
-| + | l’aquaculture | Consommation 2011 | 12 950 511 | 24 039 | 31 684 477 | 44 659 027 |  |
+| 11 | Adaptation des filières à l’évolution des marchés | Prévision LFI 2011 | 100 000 |  | 482 692 100 | 482 792 100 | 482 792 100 |
+| + |  | Consommation 2011 | 6 041 752 |  | 455 269 285 | 461 311 037 |  |
+| 12 | Gestion des crises et des aléas de la production | Prévision LFI 2011 |  |  | 43 758 399 | 43 758 399 | 43 758 399 |
+| + |  | Consommation 2011 |  |  | 111 651 333 | 111 651 333 |  |
+| 13 | Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2011 |  |  | 269 160 262 | 269 160 262 | 269 160 262 |
+| + |  | Consommation 2011 | 100 000 |  | 198 771 038 | 198 871 038 |  |
+| 14 | Gestion équilibrée et durable des territoires | Prévision LFI 2011 | 675 000 | 500 000 | 838 087 688 | 839 262 688 | 839 262 688 |
+| + |  | Consommation 2011 | -2 107 545 | 337 444 | 825 416 495 | 823 646 394 |  |
+| 15 | Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2011 | 265 609 000 |  | 8 000 000 | 273 609 000 | 273 609 000 |
+| + |  | Consommation 2011 | 300 076 194 |  | 8 000 000 | 308 076 194 |  |
+| 16 | Gestion durable des pêches et de l’aquaculture | Prévision LFI 2011 | 10 422 000 |  | 55 267 925 | 65 689 925 | 72 739 925 |
+| + |  | Consommation 2011 | 12 950 511 | 24 039 | 31 684 477 | 44 659 027 |  |
 | Total des AE prévues en LFI |  |  | 276 806 000 | 500 000 | 1 696 966 374 | 1 974 272 374 | 1 981 322 374 |
 | Ouvertures par voie de FDC et ADP |  |  | \+5 273 459 |  |  | \+5 273 459 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+14 168 424 |  |  | \+14 168 424 |  |
@@ -460,18 +459,18 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Adaptation des filières à l’évolution | Prévision LFI 2011 | 100 000 |  | 458 292 100 | 458 392 100 | 458 392 100 |
-| + | des marchés | Consommation 2011 | 6 014 302 |  | 403 390 043 | 409 404 345 |  |
-| 12 | Gestion des crises et des aléas de | Prévision LFI 2011 |  |  | 58 057 622 | 58 057 622 | 58 057 622 |
-| + | la production | Consommation 2011 |  |  | 90 500 407 | 90 500 407 |  |
-| 13 | Appui au renouvellement et à la | Prévision LFI 2011 |  |  | 237 432 884 | 237 432 884 | 237 432 884 |
-| + | modernisation des exploitations agricoles | Consommation 2011 | 100 000 |  | 160 425 069 | 160 525 069 |  |
-| 14 | Gestion équilibrée et durable des | Prévision LFI 2011 | 675 000 | 500 000 | 946 305 505 | 947 480 505 | 947 480 505 |
-| + | territoires | Consommation 2011 | 1 090 798 | 194 288 | 908 064 263 | 909 349 349 |  |
-| 15 | Moyens de mise en oeuvre des | Prévision LFI 2011 | 265 609 000 |  | 8 000 000 | 273 609 000 | 273 609 000 |
-| + | politiques publiques et gestion des interventions | Consommation 2011 | 300 076 194 |  | 8 000 000 | 308 076 194 |  |
-| 16 | Gestion durable des pêches et de | Prévision LFI 2011 | 11 622 650 |  | 44 194 995 | 55 817 645 | 62 867 645 |
-| + | l’aquaculture | Consommation 2011 | 11 495 647 | 135 216 | 20 278 705 | 31 909 568 |  |
+| 11 | Adaptation des filières à l’évolution des marchés | Prévision LFI 2011 | 100 000 |  | 458 292 100 | 458 392 100 | 458 392 100 |
+| + |  | Consommation 2011 | 6 014 302 |  | 403 390 043 | 409 404 345 |  |
+| 12 | Gestion des crises et des aléas de la production | Prévision LFI 2011 |  |  | 58 057 622 | 58 057 622 | 58 057 622 |
+| + |  | Consommation 2011 |  |  | 90 500 407 | 90 500 407 |  |
+| 13 | Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2011 |  |  | 237 432 884 | 237 432 884 | 237 432 884 |
+| + |  | Consommation 2011 | 100 000 |  | 160 425 069 | 160 525 069 |  |
+| 14 | Gestion équilibrée et durable des territoires | Prévision LFI 2011 | 675 000 | 500 000 | 946 305 505 | 947 480 505 | 947 480 505 |
+| + |  | Consommation 2011 | 1 090 798 | 194 288 | 908 064 263 | 909 349 349 |  |
+| 15 | Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2011 | 265 609 000 |  | 8 000 000 | 273 609 000 | 273 609 000 |
+| + |  | Consommation 2011 | 300 076 194 |  | 8 000 000 | 308 076 194 |  |
+| 16 | Gestion durable des pêches et de l’aquaculture | Prévision LFI 2011 | 11 622 650 |  | 44 194 995 | 55 817 645 | 62 867 645 |
+| + |  | Consommation 2011 | 11 495 647 | 135 216 | 20 278 705 | 31 909 568 |  |
 | Total des CP prévus en LFI |  |  | 278 006 650 | 500 000 | 1 752 283 106 | 2 030 789 756 | 2 037 839 756 |
 | Ouvertures par voie de FDC et ADP |  |  | \+5 273 459 |  |  | \+5 273 459 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+74 972 039 |  |  | \+74 972 039 |  |
@@ -491,18 +490,18 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Adaptation des filières à l’évolution | Prévision LFI 2010 | 100 000 |  | 477 196 975 | 477 296 975 | 478 296 975 |
-| + | des marchés | Consommation 2010 | 3 445 424 |  | 522 624 288 |  | 526 069 712 |
-| 12 | Gestion des crises et des aléas de | Prévision LFI 2010 |  |  | 249 100 000 | 249 100 000 | 249 100 000 |
-| + | la production | Consommation 2010 |  |  | 324 788 935 |  | 324 788 935 |
-| 13 | Appui au renouvellement et à la | Prévision LFI 2010 |  |  | 291 290 431 | 291 290 431 | 291 290 431 |
-| + | modernisation des exploitations agricoles | Consommation 2010 |  |  | 222 558 092 |  | 222 558 092 |
-| 14 | Gestion équilibrée et durable des | Prévision LFI 2010 | 700 000 | 500 000 | 552 077 050 | 553 277 050 | 553 277 050 |
-| + | territoires | Consommation 2010 | 1 027 210 | 724 205 | 999 714 064 |  | 1 001 465 479 |
-| 15 | Moyens de mise en oeuvre des | Prévision LFI 2010 | 260 631 239 |  | 14 000 000 | 274 631 239 | 274 631 239 |
-| + | politiques publiques et gestion des interventions | Consommation 2010 | 432 470 359 |  | 14 700 000 |  | 447 170 359 |
-| 16 | Gestion durable des pêches et de | Prévision LFI 2010 | 21 933 752 |  | 30 551 748 | 52 485 500 | 62 805 500 |
-| + | l’aquaculture | Consommation 2010 | 11 943 976 | -211 792 | 57 212 602 |  | 68 944 786 |
+| 11 | Adaptation des filières à l’évolution des marchés | Prévision LFI 2010 | 100 000 |  | 477 196 975 | 477 296 975 | 478 296 975 |
+| + |  | Consommation 2010 | 3 445 424 |  | 522 624 288 |  | 526 069 712 |
+| 12 | Gestion des crises et des aléas de la production | Prévision LFI 2010 |  |  | 249 100 000 | 249 100 000 | 249 100 000 |
+| + |  | Consommation 2010 |  |  | 324 788 935 |  | 324 788 935 |
+| 13 | Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2010 |  |  | 291 290 431 | 291 290 431 | 291 290 431 |
+| + |  | Consommation 2010 |  |  | 222 558 092 |  | 222 558 092 |
+| 14 | Gestion équilibrée et durable des territoires | Prévision LFI 2010 | 700 000 | 500 000 | 552 077 050 | 553 277 050 | 553 277 050 |
+| + |  | Consommation 2010 | 1 027 210 | 724 205 | 999 714 064 |  | 1 001 465 479 |
+| 15 | Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2010 | 260 631 239 |  | 14 000 000 | 274 631 239 | 274 631 239 |
+| + |  | Consommation 2010 | 432 470 359 |  | 14 700 000 |  | 447 170 359 |
+| 16 | Gestion durable des pêches et de l’aquaculture | Prévision LFI 2010 | 21 933 752 |  | 30 551 748 | 52 485 500 | 62 805 500 |
+| + |  | Consommation 2010 | 11 943 976 | -211 792 | 57 212 602 |  | 68 944 786 |
 | Total des AE prévues en LFI |  |  | 283 364 991 | 500 000 | 1 614 216 204 | 1 898 081 195 | 1 909 401 195 |
 | Total des AE consommées |  |  | 448 886 969 | 512 413 | 2 141 597 981 |  | 2 590 997 363 |
 <!-- /tableau -->
@@ -514,18 +513,18 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Adaptation des filières à l’évolution | Prévision LFI 2010 | 100 000 |  | 449 355 310 | 449 455 310 | 450 455 310 |
-| + | des marchés | Consommation 2010 | 3 456 624 |  | 485 067 002 |  | 488 523 626 |
-| 12 | Gestion des crises et des aléas de | Prévision LFI 2010 |  |  | 225 530 000 | 225 530 000 | 225 530 000 |
-| + | la production | Consommation 2010 |  |  | 282 794 315 |  | 282 794 315 |
-| 13 | Appui au renouvellement et à la | Prévision LFI 2010 |  |  | 302 216 604 | 302 216 604 | 302 216 604 |
-| + | modernisation des exploitations agricoles | Consommation 2010 |  |  | 192 725 906 |  | 192 725 906 |
-| 14 | Gestion équilibrée et durable des | Prévision LFI 2010 | 3 400 000 | 500 000 | 520 688 780 | 524 588 780 | 524 588 780 |
-| + | territoires | Consommation 2010 | 2 767 755 | 161 520 | 955 238 991 |  | 958 168 266 |
-| 15 | Moyens de mise en oeuvre des | Prévision LFI 2010 | 260 631 239 |  | 14 000 000 | 274 631 239 | 274 631 239 |
-| + | politiques publiques et gestion des interventions | Consommation 2010 | 435 795 359 |  | 11 375 000 |  | 447 170 359 |
-| 16 | Gestion durable des pêches et de | Prévision LFI 2010 | 21 377 325 |  | 63 488 175 | 84 865 500 | 95 185 500 |
-| + | l’aquaculture | Consommation 2010 | 10 620 591 | 124 035 | 86 159 680 |  | 96 904 306 |
+| 11 | Adaptation des filières à l’évolution des marchés | Prévision LFI 2010 | 100 000 |  | 449 355 310 | 449 455 310 | 450 455 310 |
+| + |  | Consommation 2010 | 3 456 624 |  | 485 067 002 |  | 488 523 626 |
+| 12 | Gestion des crises et des aléas de la production | Prévision LFI 2010 |  |  | 225 530 000 | 225 530 000 | 225 530 000 |
+| + |  | Consommation 2010 |  |  | 282 794 315 |  | 282 794 315 |
+| 13 | Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2010 |  |  | 302 216 604 | 302 216 604 | 302 216 604 |
+| + |  | Consommation 2010 |  |  | 192 725 906 |  | 192 725 906 |
+| 14 | Gestion équilibrée et durable des territoires | Prévision LFI 2010 | 3 400 000 | 500 000 | 520 688 780 | 524 588 780 | 524 588 780 |
+| + |  | Consommation 2010 | 2 767 755 | 161 520 | 955 238 991 |  | 958 168 266 |
+| 15 | Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2010 | 260 631 239 |  | 14 000 000 | 274 631 239 | 274 631 239 |
+| + |  | Consommation 2010 | 435 795 359 |  | 11 375 000 |  | 447 170 359 |
+| 16 | Gestion durable des pêches et de l’aquaculture | Prévision LFI 2010 | 21 377 325 |  | 63 488 175 | 84 865 500 | 95 185 500 |
+| + |  | Consommation 2010 | 10 620 591 | 124 035 | 86 159 680 |  | 96 904 306 |
 | Total des CP prévus en LFI |  |  | 285 508 564 | 500 000 | 1 575 278 869 | 1 861 287 433 | 1 872 607 433 |
 | Total des CP consommés |  |  | 452 640 329 | 285 555 | 2 013 360 894 |  | 2 466 286 778 |
 <!-- /tableau -->
@@ -1235,18 +1234,18 @@ L'indicateur "coût de gestion des aides PAC" connaît une baisse sensible pour 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Adaptation des filières à | Prévision LFI |  | 482 792 100 | 482 792 100 |  | 458 392 100 | 458 392 100 |
-| + | l’évolution des marchés | Consommation |  | 461 311 037 | 461 311 037 |  | 409 404 345 | 409 404 345 |
-| 12 | Gestion des crises et des aléas | Prévision LFI |  | 43 758 399 | 43 758 399 |  | 58 057 622 | 58 057 622 |
-| + | de la production | Consommation |  | 111 651 333 | 111 651 333 |  | 90 500 407 | 90 500 407 |
-| 13 | Appui au renouvellement et à la | Prévision LFI |  | 269 160 262 | 269 160 262 |  | 237 432 884 | 237 432 884 |
-| + | modernisation des exploitations agricoles | Consommation |  | 198 871 038 | 198 871 038 |  | 160 525 069 | 160 525 069 |
-| 14 | Gestion équilibrée et durable | Prévision LFI |  | 839 262 688 | 839 262 688 |  | 947 480 505 | 947 480 505 |
-| + | des territoires | Consommation |  | 823 646 394 | 823 646 394 |  | 909 349 349 | 909 349 349 |
-| 15 | Moyens de mise en oeuvre des | Prévision LFI |  | 273 609 000 | 273 609 000 |  | 273 609 000 | 273 609 000 |
-| + | politiques publiques et gestion des interventions | Consommation |  | 308 076 194 | 308 076 194 |  | 308 076 194 | 308 076 194 |
-| 16 | Gestion durable des pêches et | Prévision LFI |  | 65 689 925 | 72 739 925 |  | 55 817 645 | 62 867 645 |
-| + | de l’aquaculture | Consommation |  | 44 659 027 | 44 659 027 |  | 31 909 568 | 31 909 568 |
+| 11 | Adaptation des filières à l’évolution des marchés | Prévision LFI |  | 482 792 100 | 482 792 100 |  | 458 392 100 | 458 392 100 |
+| + |  | Consommation |  | 461 311 037 | 461 311 037 |  | 409 404 345 | 409 404 345 |
+| 12 | Gestion des crises et des aléas de la production | Prévision LFI |  | 43 758 399 | 43 758 399 |  | 58 057 622 | 58 057 622 |
+| + |  | Consommation |  | 111 651 333 | 111 651 333 |  | 90 500 407 | 90 500 407 |
+| 13 | Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI |  | 269 160 262 | 269 160 262 |  | 237 432 884 | 237 432 884 |
+| + |  | Consommation |  | 198 871 038 | 198 871 038 |  | 160 525 069 | 160 525 069 |
+| 14 | Gestion équilibrée et durable des territoires | Prévision LFI |  | 839 262 688 | 839 262 688 |  | 947 480 505 | 947 480 505 |
+| + |  | Consommation |  | 823 646 394 | 823 646 394 |  | 909 349 349 | 909 349 349 |
+| 15 | Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI |  | 273 609 000 | 273 609 000 |  | 273 609 000 | 273 609 000 |
+| + |  | Consommation |  | 308 076 194 | 308 076 194 |  | 308 076 194 | 308 076 194 |
+| 16 | Gestion durable des pêches et de l’aquaculture | Prévision LFI |  | 65 689 925 | 72 739 925 |  | 55 817 645 | 62 867 645 |
+| + |  | Consommation |  | 44 659 027 | 44 659 027 |  | 31 909 568 | 31 909 568 |
 | Total des crédits prévus en LFI |  |  |  | 1 974 272 374 | 1 981 322 374 |  | 2 030 789 756 | 2 037 839 756 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+19 441 883 | \+19 441 883 | 0 | \+80 245 498 | \+80 245 498 |
 | Total des crédits ouverts |  |  | 0 | 1 993 714 257 | 1 993 714 257 | 0 | 2 111 035 254 | 2 111 035 254 |
@@ -3174,9 +3173,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| Activités conventionnelles + Autres programmes des domaines agricole et formation | Prévision | 27 951 | 16 037 | 1 477 319 | 2 531 | 1 523 838 |
+| Activités conventionnelles + Autres programmes des domaines agricole et formation professionnelle et emploi | Prévision | 27 951 | 16 037 | 1 477 319 | 2 531 | 1 523 838 |
 | + | Consommation | 30 715 | 12 689 | 1 574 538 | 3 608 | 1 621 550 |
-| + professionnelle et emploi |  |  |  |  |  |  |
 | Contrepartie UE | Prévision |  |  | 9 072 957 |  | 9 072 957 |
 | + | Consommation |  |  | 8 743 427 |  | 8 743 427 |
 | MAAP : Mesures hors programmes |  | 2 189 | 512 |  | 33 | 2 734 |
@@ -3194,9 +3192,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | + | Consommation | 376 | 53 | 9 800 | 18 | 10 247 |
 | Programme 123 "Conditions de vie Outre-mer" | Prévision | 15 | 8 | 1 900 | 1 | 1 924 |
 | + | Consommation | 52 | 73 | 351 | 2 | 478 |
-| Programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la | Prévision | 2 447 | 1 320 | 1 235 | 17 | 5 019 |
+| Programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative" | Prévision | 2 447 | 1 320 | 1 235 | 17 | 5 019 |
 | + | Consommation | 2 400 | 1 232 | 1 041 | 46 | 4 719 |
-| + jeunesse et de la vie associative" |  |  |  |  |  |  |
 | Programme 134 "Développement des entreprises et de l’emploi" | Prévision | 57 | 19 | 5 | 2 565 | 2 646 |
 | + | Consommation | 44 | 45 | 2 294 | 8 | 2 391 |
 | Programme 138 "Emploi Outre-mer" | Prévision | 178 | 46 | 5 997 | 11 | 6 232 |
@@ -3205,9 +3202,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | + | Consommation | 68 | 41 | 5 545 | 11 | 5 665 |
 | Programme 149 "Forêt" | Prévision | 275 | 74 | 110 701 | 23 | 111 073 |
 | + | Consommation | 867 | 166 | 98 178 | 71 | 99 282 |
-| Programme 154 "Economie et développement durable de l’agriculture, de la pêche et des | Prévision | 57 847 | 31 084 | 873 983 | 11 799 | 974 713 |
+| Programme 154 "Economie et développement durable de l’agriculture, de la pêche et des territoires" | Prévision | 57 847 | 31 084 | 873 983 | 11 799 | 974 713 |
 | + | Consommation | 61 285 | 26 769 | 952 452 | 21 914 | 1 062 420 |
-| + territoires" |  |  |  |  |  |  |
 | Programme 157 "Handicap et dépendance" | Prévision | 1 063 | 274 | 2 474 850 | 57 | 2 476 244 |
 | + | Consommation | 574 | 230 | 2 558 355 | 27 | 2 559 186 |
 | Programme 162 "Interventions territoriales de l’Etat" | Prévision |  |  | 11 913 |  | 11 913 |
@@ -3234,9 +3230,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | + | Consommation | 29 | 5 | 385 | 1 | 420 |
 | Programme 776 "Recherche appliquée et innovation en agriculture" | Prévision | 0 | 0 | 5 580 | 0 | 5 580 |
 | + | Consommation | 11 | 2 | 2 176 | 1 | 2 190 |
-| Programmes 871 et 872 "Avance au titre du paiement de l’aide à l’acquisition de véhicules | Prévision | 2 605 | 720 | 353 400 | 160 | 356 885 |
+| Programmes 871 et 872 "Avance au titre du paiement de l’aide à l’acquisition de véhicules propres / Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de 15 ans" | Prévision | 2 605 | 720 | 353 400 | 160 | 356 885 |
 | + | Consommation | 1 591 | 490 | 409 355 | 59 | 411 495 |
-| + propres / Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de 15 ans" |  |  |  |  |  |  |
 | Total des crédits prévus |  | 130 001 | 65 253 | 17 331 691 | 20 381 | 17 547 326 |
 | Total des crédits consommés |  | 133 423 | 57 160 | 17 602 538 | 36 543 | 17 829 664 |
 <!-- /tableau -->
@@ -4177,14 +4172,14 @@ En dépit d’un contexte très difficile marqué par la crise économique et pa
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2011 | 13 021 949 |  | 17 240 976 | 30 262 925 | 30 262 925 |
-| + | filière forêt – bois | Consommation 2011 | 12 414 745 |  | 17 777 924 | 30 192 669 |  |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2011 | 167 700 000 | 1 000 000 |  | 168 700 000 | 168 700 000 |
-| + | forestier domanial | Consommation 2011 | 167 766 575 |  | -13 523 | 167 753 052 |  |
-| 03 | Amélioration de la gestion des | Prévision LFI 2011 | 13 694 000 |  | 110 930 338 | 124 624 338 | 124 624 338 |
-| + | forêts | Consommation 2011 | 13 835 555 |  | 100 959 171 | 114 794 726 |  |
-| 04 | Prévention des risques et | Prévision LFI 2011 | 17 334 200 | 8 920 029 | 9 999 690 | 36 253 919 | 36 253 919 |
-| + | protection de la forêt | Consommation 2011 | 13 221 631 | 3 177 321 | 16 384 896 | 32 783 848 |  |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2011 | 13 021 949 |  | 17 240 976 | 30 262 925 | 30 262 925 |
+| + |  | Consommation 2011 | 12 414 745 |  | 17 777 924 | 30 192 669 |  |
+| 02 | Régime forestier et patrimoine forestier domanial | Prévision LFI 2011 | 167 700 000 | 1 000 000 |  | 168 700 000 | 168 700 000 |
+| + |  | Consommation 2011 | 167 766 575 |  | -13 523 | 167 753 052 |  |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2011 | 13 694 000 |  | 110 930 338 | 124 624 338 | 124 624 338 |
+| + |  | Consommation 2011 | 13 835 555 |  | 100 959 171 | 114 794 726 |  |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2011 | 17 334 200 | 8 920 029 | 9 999 690 | 36 253 919 | 36 253 919 |
+| + |  | Consommation 2011 | 13 221 631 | 3 177 321 | 16 384 896 | 32 783 848 |  |
 | Total des AE prévues en LFI |  |  | 211 750 149 | 9 920 029 | 138 171 004 | 359 841 182 | 359 841 182 |
 | Ouvertures par voie de FDC et ADP |  |  | \+412 000 |  |  | \+412 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -9 501 390 |  |  | -9 501 390 |  |
@@ -4199,14 +4194,14 @@ En dépit d’un contexte très difficile marqué par la crise économique et pa
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2011 | 13 021 949 |  | 21 244 386 | 34 266 335 | 34 266 335 |
-| + | filière forêt – bois | Consommation 2011 | 12 522 143 |  | 23 555 130 | 36 077 273 |  |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2011 | 167 700 000 | 1 000 000 |  | 168 700 000 | 168 700 000 |
-| + | forestier domanial | Consommation 2011 | 167 751 833 |  | 0 | 167 751 833 |  |
-| 03 | Amélioration de la gestion des | Prévision LFI 2011 | 13 694 000 |  | 113 436 398 | 127 130 398 | 127 130 398 |
-| + | forêts | Consommation 2011 | 13 567 074 |  | 106 425 778 | 119 992 852 |  |
-| 04 | Prévention des risques et | Prévision LFI 2011 | 18 559 112 | 9 384 147 | 12 976 373 | 40 919 632 | 40 919 632 |
-| + | protection de la forêt | Consommation 2011 | 14 793 971 | 2 942 864 | 16 709 050 | 34 445 885 |  |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2011 | 13 021 949 |  | 21 244 386 | 34 266 335 | 34 266 335 |
+| + |  | Consommation 2011 | 12 522 143 |  | 23 555 130 | 36 077 273 |  |
+| 02 | Régime forestier et patrimoine forestier domanial | Prévision LFI 2011 | 167 700 000 | 1 000 000 |  | 168 700 000 | 168 700 000 |
+| + |  | Consommation 2011 | 167 751 833 |  | 0 | 167 751 833 |  |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2011 | 13 694 000 |  | 113 436 398 | 127 130 398 | 127 130 398 |
+| + |  | Consommation 2011 | 13 567 074 |  | 106 425 778 | 119 992 852 |  |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2011 | 18 559 112 | 9 384 147 | 12 976 373 | 40 919 632 | 40 919 632 |
+| + |  | Consommation 2011 | 14 793 971 | 2 942 864 | 16 709 050 | 34 445 885 |  |
 | Total des CP prévus en LFI |  |  | 212 975 061 | 10 384 147 | 147 657 157 | 371 016 365 | 371 016 365 |
 | Ouvertures par voie de FDC et ADP |  |  | \+412 000 |  |  | \+412 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -11 641 079 |  |  | -11 641 079 |  |
@@ -4226,14 +4221,14 @@ En dépit d’un contexte très difficile marqué par la crise économique et pa
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2010 | 13 262 436 |  | 17 976 447 | 31 238 883 | 31 238 883 |
-| + | filière forêt – bois | Consommation 2010 | 12 769 379 | -618 | 19 313 413 |  | 32 082 174 |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2010 | 162 680 175 | 1 000 000 |  | 163 680 175 | 163 680 175 |
-| + | forestier domanial | Consommation 2010 | 202 515 175 | 0 | -13 706 729 |  | 188 808 446 |
-| 03 | Amélioration de la gestion des | Prévision LFI 2010 | 17 874 676 |  | 114 494 703 | 132 369 379 | 137 069 379 |
-| + | forêts | Consommation 2010 | 17 657 503 | -2 613 | 112 648 788 |  | 130 303 678 |
-| 04 | Prévention des risques et | Prévision LFI 2010 | 18 066 000 | 8 920 029 | 11 788 990 | 38 775 019 | 38 775 019 |
-| + | protection de la forêt | Consommation 2010 | 18 372 565 | 3 492 304 | 12 126 636 |  | 33 991 505 |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2010 | 13 262 436 |  | 17 976 447 | 31 238 883 | 31 238 883 |
+| + |  | Consommation 2010 | 12 769 379 | -618 | 19 313 413 |  | 32 082 174 |
+| 02 | Régime forestier et patrimoine forestier domanial | Prévision LFI 2010 | 162 680 175 | 1 000 000 |  | 163 680 175 | 163 680 175 |
+| + |  | Consommation 2010 | 202 515 175 | 0 | -13 706 729 |  | 188 808 446 |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2010 | 17 874 676 |  | 114 494 703 | 132 369 379 | 137 069 379 |
+| + |  | Consommation 2010 | 17 657 503 | -2 613 | 112 648 788 |  | 130 303 678 |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2010 | 18 066 000 | 8 920 029 | 11 788 990 | 38 775 019 | 38 775 019 |
+| + |  | Consommation 2010 | 18 372 565 | 3 492 304 | 12 126 636 |  | 33 991 505 |
 | Total des AE prévues en LFI |  |  | 211 883 287 | 9 920 029 | 144 260 140 | 366 063 456 | 370 763 456 |
 | Total des AE consommées |  |  | 251 314 622 | 3 489 073 | 130 382 108 |  | 385 185 803 |
 <!-- /tableau -->
@@ -4245,14 +4240,14 @@ En dépit d’un contexte très difficile marqué par la crise économique et pa
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2010 | 13 508 653 |  | 22 901 054 | 36 409 707 | 36 409 707 |
-| + | filière forêt – bois | Consommation 2010 | 13 198 978 | 0 | 82 483 121 |  | 95 682 099 |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2010 | 162 680 175 | 1 000 000 | 4 056 213 | 167 736 388 | 167 736 388 |
-| + | forestier domanial | Consommation 2010 | 202 480 175 | 35 000 | 2 439 586 |  | 204 954 761 |
-| 03 | Amélioration de la gestion des | Prévision LFI 2010 | 17 874 676 |  | 78 916 831 | 96 791 507 | 101 491 507 |
-| + | forêts | Consommation 2010 | 17 653 073 | 0 | 89 550 433 |  | 107 203 506 |
-| 04 | Prévention des risques et | Prévision LFI 2010 | 18 026 000 | 8 584 147 | 11 251 737 | 37 861 884 | 37 861 884 |
-| + | protection de la forêt | Consommation 2010 | 16 603 534 | 3 338 002 | 16 714 784 |  | 36 656 320 |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2010 | 13 508 653 |  | 22 901 054 | 36 409 707 | 36 409 707 |
+| + |  | Consommation 2010 | 13 198 978 | 0 | 82 483 121 |  | 95 682 099 |
+| 02 | Régime forestier et patrimoine forestier domanial | Prévision LFI 2010 | 162 680 175 | 1 000 000 | 4 056 213 | 167 736 388 | 167 736 388 |
+| + |  | Consommation 2010 | 202 480 175 | 35 000 | 2 439 586 |  | 204 954 761 |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2010 | 17 874 676 |  | 78 916 831 | 96 791 507 | 101 491 507 |
+| + |  | Consommation 2010 | 17 653 073 | 0 | 89 550 433 |  | 107 203 506 |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2010 | 18 026 000 | 8 584 147 | 11 251 737 | 37 861 884 | 37 861 884 |
+| + |  | Consommation 2010 | 16 603 534 | 3 338 002 | 16 714 784 |  | 36 656 320 |
 | Total des CP prévus en LFI |  |  | 212 089 504 | 9 584 147 | 117 125 835 | 338 799 486 | 343 499 486 |
 | Total des CP consommés |  |  | 249 935 760 | 3 373 002 | 191 187 924 |  | 444 496 686 |
 <!-- /tableau -->
@@ -4599,14 +4594,14 @@ Le taux d'extinction des départs de feux (feux éteints avant qu'ils ne dépass
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de | Prévision LFI |  | 30 262 925 | 30 262 925 |  | 34 266 335 | 34 266 335 |
-| + | la filière forêt – bois | Consommation |  | 30 192 669 | 30 192 669 |  | 36 077 273 | 36 077 273 |
-| 02 | Régime forestier et patrimoine | Prévision LFI |  | 168 700 000 | 168 700 000 |  | 168 700 000 | 168 700 000 |
-| + | forestier domanial | Consommation |  | 167 753 052 | 167 753 052 |  | 167 751 833 | 167 751 833 |
-| 03 | Amélioration de la gestion des | Prévision LFI |  | 124 624 338 | 124 624 338 |  | 127 130 398 | 127 130 398 |
-| + | forêts | Consommation |  | 114 794 726 | 114 794 726 |  | 119 992 852 | 119 992 852 |
-| 04 | Prévention des risques et | Prévision LFI |  | 36 253 919 | 36 253 919 |  | 40 919 632 | 40 919 632 |
-| + | protection de la forêt | Consommation |  | 32 783 848 | 32 783 848 |  | 34 445 885 | 34 445 885 |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI |  | 30 262 925 | 30 262 925 |  | 34 266 335 | 34 266 335 |
+| + |  | Consommation |  | 30 192 669 | 30 192 669 |  | 36 077 273 | 36 077 273 |
+| 02 | Régime forestier et patrimoine forestier domanial | Prévision LFI |  | 168 700 000 | 168 700 000 |  | 168 700 000 | 168 700 000 |
+| + |  | Consommation |  | 167 753 052 | 167 753 052 |  | 167 751 833 | 167 751 833 |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI |  | 124 624 338 | 124 624 338 |  | 127 130 398 | 127 130 398 |
+| + |  | Consommation |  | 114 794 726 | 114 794 726 |  | 119 992 852 | 119 992 852 |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI |  | 36 253 919 | 36 253 919 |  | 40 919 632 | 40 919 632 |
+| + |  | Consommation |  | 32 783 848 | 32 783 848 |  | 34 445 885 | 34 445 885 |
 | Total des crédits prévus en LFI |  |  |  | 359 841 182 | 359 841 182 |  | 371 016 365 | 371 016 365 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -9 089 390 | -9 089 390 | 0 | -11 229 079 | -11 229 079 |
 | Total des crédits ouverts |  |  | 0 | 350 751 792 | 350 751 792 | 0 | 359 787 286 | 359 787 286 |
@@ -5786,20 +5781,20 @@ L’autre volet du programme 206, à savoir la qualité de l’alimentation, est
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques | Prévision LFI 2011 |  | 7 532 304 |  | 13 284 109 | 20 816 413 | 21 156 413 |
-| + | inhérents à la production végétale | Consommation 2011 |  | 5 585 597 | -564 013 | 19 079 799 | 24 101 383 |  |
-| 02 | Lutte contre les maladies animales | Prévision LFI 2011 |  | 90 285 649 |  | 21 686 467 | 111 972 116 | 150 979 704 |
-| + | et protection des animaux | Consommation 2011 |  | 81 133 403 | 11 934 | 59 681 238 | 140 826 575 |  |
-| 03 | Prévention et gestion des risques | Prévision LFI 2011 |  | 10 613 062 |  | 6 643 778 | 17 256 840 | 18 451 810 |
-| + | sanitaires liés aux denrées alimentaires | Consommation 2011 |  | 8 503 000 | 15 241 | 7 384 602 | 15 902 843 |  |
-| 04 | Acquisition et mobilisation des | Prévision LFI 2011 |  | 71 158 443 |  | 2 335 828 | 73 494 271 | 73 494 271 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2011 |  | 68 551 303 | 34 125 | 3 021 104 | 71 606 532 |  |
-| 05 | Elimination des farines et des | Prévision LFI 2011 |  |  |  | 4 000 000 | 4 000 000 | 4 000 000 |
-| + | coproduits animaux | Consommation 2011 |  | 669 |  | 4 000 000 | 4 000 669 |  |
-| 06 | Mise en oeuvre de la politique de | Prévision LFI 2011 | 270 223 505 | 1 671 367 | 99 014 |  | 271 993 886 | 272 113 886 |
-| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2011 | 274 780 200 | 4 424 311 | 489 794 | 204 307 | 279 898 612 |  |
-| 08 | Qualité de l’alimentation et offre | Prévision LFI 2011 |  | 1 260 000 |  | 4 056 615 | 5 316 615 | 5 316 615 |
-| + | alimentaire | Consommation 2011 |  | 931 209 |  | 4 073 164 | 5 004 373 |  |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2011 |  | 7 532 304 |  | 13 284 109 | 20 816 413 | 21 156 413 |
+| + |  | Consommation 2011 |  | 5 585 597 | -564 013 | 19 079 799 | 24 101 383 |  |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI 2011 |  | 90 285 649 |  | 21 686 467 | 111 972 116 | 150 979 704 |
+| + |  | Consommation 2011 |  | 81 133 403 | 11 934 | 59 681 238 | 140 826 575 |  |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2011 |  | 10 613 062 |  | 6 643 778 | 17 256 840 | 18 451 810 |
+| + |  | Consommation 2011 |  | 8 503 000 | 15 241 | 7 384 602 | 15 902 843 |  |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI 2011 |  | 71 158 443 |  | 2 335 828 | 73 494 271 | 73 494 271 |
+| + |  | Consommation 2011 |  | 68 551 303 | 34 125 | 3 021 104 | 71 606 532 |  |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI 2011 |  |  |  | 4 000 000 | 4 000 000 | 4 000 000 |
+| + |  | Consommation 2011 |  | 669 |  | 4 000 000 | 4 000 669 |  |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2011 | 270 223 505 | 1 671 367 | 99 014 |  | 271 993 886 | 272 113 886 |
+| + |  | Consommation 2011 | 274 780 200 | 4 424 311 | 489 794 | 204 307 | 279 898 612 |  |
+| 08 | Qualité de l’alimentation et offre alimentaire | Prévision LFI 2011 |  | 1 260 000 |  | 4 056 615 | 5 316 615 | 5 316 615 |
+| + |  | Consommation 2011 |  | 931 209 |  | 4 073 164 | 5 004 373 |  |
 | Total des AE prévues en LFI |  |  | 270 223 505 | 182 520 825 | 99 014 | 52 006 797 | 504 850 141 | 545 512 699 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+63 686 150 |  | \+63 686 150 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+4 700 000 |  | \+25 569 052 |  | \+30 269 052 |  |
@@ -5817,20 +5812,20 @@ L’autre volet du programme 206, à savoir la qualité de l’alimentation, est
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques | Prévision LFI 2011 |  | 7 532 304 |  | 13 284 109 | 20 816 413 | 21 156 413 |
-| + | inhérents à la production végétale | Consommation 2011 |  | 5 404 114 | 106 475 | 18 622 562 | 24 133 151 |  |
-| 02 | Lutte contre les maladies animales | Prévision LFI 2011 |  | 88 105 697 |  | 21 686 467 | 109 792 164 | 148 799 752 |
-| + | et protection des animaux | Consommation 2011 |  | 86 767 298 | 26 934 | 57 287 417 | 144 081 649 |  |
-| 03 | Prévention et gestion des risques | Prévision LFI 2011 |  | 10 591 459 |  | 6 643 778 | 17 235 237 | 18 430 207 |
-| + | sanitaires liés aux denrées alimentaires | Consommation 2011 |  | 9 379 656 | 15 241 | 6 871 370 | 16 266 267 |  |
-| 04 | Acquisition et mobilisation des | Prévision LFI 2011 |  | 69 909 715 |  | 2 513 828 | 72 423 543 | 72 423 543 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2011 |  | 67 370 974 | 34 125 | 2 730 642 | 70 135 741 |  |
-| 05 | Elimination des farines et des | Prévision LFI 2011 |  |  |  | 13 500 000 | 13 500 000 | 13 500 000 |
-| + | coproduits animaux | Consommation 2011 |  | 669 |  | 6 656 672 | 6 657 341 |  |
-| 06 | Mise en oeuvre de la politique de | Prévision LFI 2011 | 270 223 505 | 1 671 367 | 99 014 |  | 271 993 886 | 272 113 886 |
-| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2011 | 274 780 200 | 5 297 767 | 497 520 | 219 380 | 280 794 867 |  |
-| 08 | Qualité de l’alimentation et offre | Prévision LFI 2011 |  | 1 260 000 |  | 2 456 615 | 3 716 615 | 3 716 615 |
-| + | alimentaire | Consommation 2011 |  | 571 571 |  | 3 564 044 | 4 135 615 |  |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2011 |  | 7 532 304 |  | 13 284 109 | 20 816 413 | 21 156 413 |
+| + |  | Consommation 2011 |  | 5 404 114 | 106 475 | 18 622 562 | 24 133 151 |  |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI 2011 |  | 88 105 697 |  | 21 686 467 | 109 792 164 | 148 799 752 |
+| + |  | Consommation 2011 |  | 86 767 298 | 26 934 | 57 287 417 | 144 081 649 |  |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2011 |  | 10 591 459 |  | 6 643 778 | 17 235 237 | 18 430 207 |
+| + |  | Consommation 2011 |  | 9 379 656 | 15 241 | 6 871 370 | 16 266 267 |  |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI 2011 |  | 69 909 715 |  | 2 513 828 | 72 423 543 | 72 423 543 |
+| + |  | Consommation 2011 |  | 67 370 974 | 34 125 | 2 730 642 | 70 135 741 |  |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI 2011 |  |  |  | 13 500 000 | 13 500 000 | 13 500 000 |
+| + |  | Consommation 2011 |  | 669 |  | 6 656 672 | 6 657 341 |  |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2011 | 270 223 505 | 1 671 367 | 99 014 |  | 271 993 886 | 272 113 886 |
+| + |  | Consommation 2011 | 274 780 200 | 5 297 767 | 497 520 | 219 380 | 280 794 867 |  |
+| 08 | Qualité de l’alimentation et offre alimentaire | Prévision LFI 2011 |  | 1 260 000 |  | 2 456 615 | 3 716 615 | 3 716 615 |
+| + |  | Consommation 2011 |  | 571 571 |  | 3 564 044 | 4 135 615 |  |
 | Total des CP prévus en LFI |  |  | 270 223 505 | 179 070 542 | 99 014 | 60 084 797 | 509 477 858 | 550 140 416 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+64 249 951 |  | \+64 249 951 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+4 700 000 |  | \+20 710 468 |  | \+25 410 468 |  |
@@ -5850,20 +5845,20 @@ L’autre volet du programme 206, à savoir la qualité de l’alimentation, est
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques | Prévision LFI 2010 |  | 9 903 648 |  | 9 942 155 | 19 845 803 | 20 175 803 |
-| + | inhérents à la production végétale | Consommation 2010 |  | 8 473 781 | 322 367 | 11 960 120 |  | 20 756 268 |
-| 02 | Lutte contre les maladies animales | Prévision LFI 2010 |  | 76 444 279 | 100 000 | 33 513 868 | 110 058 147 | 134 508 147 |
-| + | et protection des animaux | Consommation 2010 |  | 120 732 731 | 169 611 | 14 480 754 |  | 135 383 096 |
-| 03 | Prévention et gestion des risques | Prévision LFI 2010 |  | 14 642 121 |  | 5 042 859 | 19 684 980 | 20 799 980 |
-| + | sanitaires liés aux denrées alimentaires | Consommation 2010 |  | 11 305 361 | 0 | 4 995 709 |  | 16 301 070 |
-| 04 | Acquisition et mobilisation des | Prévision LFI 2010 |  | 57 757 708 |  |  | 57 757 708 | 57 757 708 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2010 |  | 53 991 932 |  | 3 214 169 |  | 57 206 101 |
-| 05 | Elimination des farines et des | Prévision LFI 2010 |  |  |  | 22 800 000 | 22 800 000 | 22 800 000 |
-| + | coproduits animaux | Consommation 2010 |  |  |  | 17 328 000 |  | 17 328 000 |
-| 06 | Mise en oeuvre de la politique de | Prévision LFI 2010 | 286 620 688 | 19 178 190 | 1 628 621 |  | 307 427 499 | 307 767 499 |
-| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2010 | 277 364 912 | 21 043 372 | 1 634 981 | 487 359 |  | 300 530 624 |
-| 08 | Qualité de l’alimentation et offre | Prévision LFI 2010 |  | 881 000 |  | 2 085 700 | 2 966 700 | 2 966 700 |
-| + | alimentaire | Consommation 2010 |  | 484 972 |  | 2 726 883 |  | 3 211 855 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2010 |  | 9 903 648 |  | 9 942 155 | 19 845 803 | 20 175 803 |
+| + |  | Consommation 2010 |  | 8 473 781 | 322 367 | 11 960 120 |  | 20 756 268 |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI 2010 |  | 76 444 279 | 100 000 | 33 513 868 | 110 058 147 | 134 508 147 |
+| + |  | Consommation 2010 |  | 120 732 731 | 169 611 | 14 480 754 |  | 135 383 096 |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2010 |  | 14 642 121 |  | 5 042 859 | 19 684 980 | 20 799 980 |
+| + |  | Consommation 2010 |  | 11 305 361 | 0 | 4 995 709 |  | 16 301 070 |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI 2010 |  | 57 757 708 |  |  | 57 757 708 | 57 757 708 |
+| + |  | Consommation 2010 |  | 53 991 932 |  | 3 214 169 |  | 57 206 101 |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI 2010 |  |  |  | 22 800 000 | 22 800 000 | 22 800 000 |
+| + |  | Consommation 2010 |  |  |  | 17 328 000 |  | 17 328 000 |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2010 | 286 620 688 | 19 178 190 | 1 628 621 |  | 307 427 499 | 307 767 499 |
+| + |  | Consommation 2010 | 277 364 912 | 21 043 372 | 1 634 981 | 487 359 |  | 300 530 624 |
+| 08 | Qualité de l’alimentation et offre alimentaire | Prévision LFI 2010 |  | 881 000 |  | 2 085 700 | 2 966 700 | 2 966 700 |
+| + |  | Consommation 2010 |  | 484 972 |  | 2 726 883 |  | 3 211 855 |
 | Total des AE prévues en LFI |  |  | 286 620 688 | 178 806 946 | 1 728 621 | 73 384 582 | 540 540 837 | 566 775 837 |
 | Total des AE consommées |  |  | 277 364 912 | 216 032 149 | 2 126 959 | 55 192 994 |  | 550 717 014 |
 <!-- /tableau -->
@@ -5875,20 +5870,20 @@ L’autre volet du programme 206, à savoir la qualité de l’alimentation, est
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques | Prévision LFI 2010 |  | 9 903 648 |  | 11 442 155 | 21 345 803 | 21 675 803 |
-| + | inhérents à la production végétale | Consommation 2010 |  | 7 962 171 | 1 083 191 | 13 786 354 |  | 22 831 716 |
-| 02 | Lutte contre les maladies animales | Prévision LFI 2010 |  | 77 340 946 | 100 000 | 33 513 868 | 110 954 814 | 135 404 814 |
-| + | et protection des animaux | Consommation 2010 |  | 139 989 087 | 190 006 | 6 679 025 |  | 146 858 118 |
-| 03 | Prévention et gestion des risques | Prévision LFI 2010 |  | 14 642 121 |  | 5 329 197 | 19 971 318 | 21 086 318 |
-| + | sanitaires liés aux denrées alimentaires | Consommation 2010 |  | 9 926 154 | 29 785 | 7 090 575 |  | 17 046 514 |
-| 04 | Acquisition et mobilisation des | Prévision LFI 2010 |  | 57 757 708 |  |  | 57 757 708 | 57 757 708 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2010 |  | 55 556 436 |  | 2 476 721 |  | 58 033 157 |
-| 05 | Elimination des farines et des | Prévision LFI 2010 |  |  |  | 40 700 000 | 40 700 000 | 40 700 000 |
-| + | coproduits animaux | Consommation 2010 |  |  |  | 33 105 000 |  | 33 105 000 |
-| 06 | Mise en oeuvre de la politique de | Prévision LFI 2010 | 286 620 688 | 19 381 523 | 1 628 621 |  | 307 630 832 | 307 970 832 |
-| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2010 | 277 364 912 | 20 909 308 | 2 338 730 | 9 490 |  | 300 622 440 |
-| 08 | Qualité de l’alimentation et offre | Prévision LFI 2010 |  | 881 000 |  | 2 085 700 | 2 966 700 | 2 966 700 |
-| + | alimentaire | Consommation 2010 |  | 834 986 |  | 2 286 046 |  | 3 121 032 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2010 |  | 9 903 648 |  | 11 442 155 | 21 345 803 | 21 675 803 |
+| + |  | Consommation 2010 |  | 7 962 171 | 1 083 191 | 13 786 354 |  | 22 831 716 |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI 2010 |  | 77 340 946 | 100 000 | 33 513 868 | 110 954 814 | 135 404 814 |
+| + |  | Consommation 2010 |  | 139 989 087 | 190 006 | 6 679 025 |  | 146 858 118 |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2010 |  | 14 642 121 |  | 5 329 197 | 19 971 318 | 21 086 318 |
+| + |  | Consommation 2010 |  | 9 926 154 | 29 785 | 7 090 575 |  | 17 046 514 |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI 2010 |  | 57 757 708 |  |  | 57 757 708 | 57 757 708 |
+| + |  | Consommation 2010 |  | 55 556 436 |  | 2 476 721 |  | 58 033 157 |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI 2010 |  |  |  | 40 700 000 | 40 700 000 | 40 700 000 |
+| + |  | Consommation 2010 |  |  |  | 33 105 000 |  | 33 105 000 |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2010 | 286 620 688 | 19 381 523 | 1 628 621 |  | 307 630 832 | 307 970 832 |
+| + |  | Consommation 2010 | 277 364 912 | 20 909 308 | 2 338 730 | 9 490 |  | 300 622 440 |
+| 08 | Qualité de l’alimentation et offre alimentaire | Prévision LFI 2010 |  | 881 000 |  | 2 085 700 | 2 966 700 | 2 966 700 |
+| + |  | Consommation 2010 |  | 834 986 |  | 2 286 046 |  | 3 121 032 |
 | Total des CP prévus en LFI |  |  | 286 620 688 | 179 906 946 | 1 728 621 | 93 070 920 | 561 327 175 | 587 562 175 |
 | Total des CP consommés |  |  | 277 364 912 | 235 178 142 | 3 641 712 | 65 433 211 |  | 581 617 977 |
 <!-- /tableau -->
@@ -6383,20 +6378,20 @@ Taux d’enfants bénéficiant de l’action « un fruit pour la récré » La r
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des | Prévision LFI |  | 20 816 413 | 21 156 413 |  | 20 816 413 | 21 156 413 |
-| + | risques inhérents à la production végétale | Consommation |  | 24 101 383 | 24 101 383 |  | 24 133 151 | 24 133 151 |
-| 02 | Lutte contre les maladies | Prévision LFI |  | 111 972 116 | 150 979 704 |  | 109 792 164 | 148 799 752 |
-| + | animales et protection des animaux | Consommation |  | 140 826 575 | 140 826 575 |  | 144 081 649 | 144 081 649 |
-| 03 | Prévention et gestion des | Prévision LFI |  | 17 256 840 | 18 451 810 |  | 17 235 237 | 18 430 207 |
-| + | risques sanitaires liés aux denrées alimentaires | Consommation |  | 15 902 843 | 15 902 843 |  | 16 266 267 | 16 266 267 |
-| 04 | Acquisition et mobilisation des | Prévision LFI |  | 73 494 271 | 73 494 271 |  | 72 423 543 | 72 423 543 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation |  | 71 606 532 | 71 606 532 |  | 70 135 741 | 70 135 741 |
-| 05 | Elimination des farines et des | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 13 500 000 | 13 500 000 |
-| + | coproduits animaux | Consommation |  | 4 000 669 | 4 000 669 |  | 6 657 341 | 6 657 341 |
-| 06 | Mise en oeuvre de la politique | Prévision LFI | 270 223 505 | 1 770 381 | 272 113 886 | 270 223 505 | 1 770 381 | 272 113 886 |
-| + | de sécurité et de qualité sanitaires de l’alimentation | Consommation | 274 780 200 | 5 118 412 | 279 898 612 | 274 780 200 | 6 014 667 | 280 794 867 |
-| 08 | Qualité de l’alimentation et offre | Prévision LFI |  | 5 316 615 | 5 316 615 |  | 3 716 615 | 3 716 615 |
-| + | alimentaire | Consommation |  | 5 004 373 | 5 004 373 |  | 4 135 615 | 4 135 615 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI |  | 20 816 413 | 21 156 413 |  | 20 816 413 | 21 156 413 |
+| + |  | Consommation |  | 24 101 383 | 24 101 383 |  | 24 133 151 | 24 133 151 |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI |  | 111 972 116 | 150 979 704 |  | 109 792 164 | 148 799 752 |
+| + |  | Consommation |  | 140 826 575 | 140 826 575 |  | 144 081 649 | 144 081 649 |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI |  | 17 256 840 | 18 451 810 |  | 17 235 237 | 18 430 207 |
+| + |  | Consommation |  | 15 902 843 | 15 902 843 |  | 16 266 267 | 16 266 267 |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI |  | 73 494 271 | 73 494 271 |  | 72 423 543 | 72 423 543 |
+| + |  | Consommation |  | 71 606 532 | 71 606 532 |  | 70 135 741 | 70 135 741 |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 13 500 000 | 13 500 000 |
+| + |  | Consommation |  | 4 000 669 | 4 000 669 |  | 6 657 341 | 6 657 341 |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI | 270 223 505 | 1 770 381 | 272 113 886 | 270 223 505 | 1 770 381 | 272 113 886 |
+| + |  | Consommation | 274 780 200 | 5 118 412 | 279 898 612 | 274 780 200 | 6 014 667 | 280 794 867 |
+| 08 | Qualité de l’alimentation et offre alimentaire | Prévision LFI |  | 5 316 615 | 5 316 615 |  | 3 716 615 | 3 716 615 |
+| + |  | Consommation |  | 5 004 373 | 5 004 373 |  | 4 135 615 | 4 135 615 |
 | Total des crédits prévus en LFI |  |  | 270 223 505 | 234 626 636 | 545 512 699 | 270 223 505 | 239 254 353 | 550 140 416 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+4 700 000 | \+89 255 202 | \+93 955 202 | \+4 700 000 | \+84 960 419 | \+89 660 419 |
 | Total des crédits ouverts |  |  | 274 923 505 | 323 881 838 | 598 805 343 | 274 923 505 | 324 214 772 | 599 138 277 |
@@ -8399,12 +8394,10 @@ L'année 2011 a été marquée, pour le programme «Conduite et pilotage des pol
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2011 | 172 648 204 | 33 890 085 | 300 000 | 150 000 |  | 206 988 289 | 206 988 289 |
 | + |  | Consommation 2011 | 164 008 884 | 32 975 259 | 159 938 | 581 612 |  | 197 725 693 |  |
-| 02 | Évaluation de l’impact des politiques publiques et | Prévision LFI 2011 | 19 550 000 | 5 026 000 | 200 000 |  |  | 24 776 000 | 24 776 000 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2011 | 19 550 000 | 5 026 000 | 200 000 |  |  | 24 776 000 | 24 776 000 |
 | + |  | Consommation 2011 | 21 510 912 | 5 711 145 | 87 648 | 936 516 |  | 28 246 221 |  |
-| + | information économique |  |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture | Prévision LFI 2011 | 423 030 709 | 18 882 407 | 350 000 |  |  | 442 263 116 | 442 263 116 |
+| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt | Prévision LFI 2011 | 423 030 709 | 18 882 407 | 350 000 |  |  | 442 263 116 | 442 263 116 |
 | + |  | Consommation 2011 | 419 842 727 | 22 685 227 | 913 877 | 132 111 | 1 243 | 443 575 185 |  |
-| + | etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt |  |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2011 | 36 714 753 | 16 979 611 | 15 967 202 | 670 417 |  | 70 331 983 | 70 331 983 |
 | + |  | Consommation 2011 | 44 861 474 | 23 515 254 | 9 442 995 | 554 322 |  | 78 374 045 |  |
 | Total des AE prévues en LFI |  |  | 651 943 666 | 74 778 103 | 16 817 202 | 820 417 |  | 744 359 388 | 744 359 388 |
@@ -8426,12 +8419,10 @@ L'année 2011 a été marquée, pour le programme «Conduite et pilotage des pol
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2011 | 172 648 204 | 41 268 443 | 300 000 | 150 000 |  | 214 366 647 | 214 366 647 |
 | + |  | Consommation 2011 | 164 008 884 | 40 529 586 | 123 006 | 633 832 |  | 205 295 308 |  |
-| 02 | Évaluation de l’impact des politiques publiques et | Prévision LFI 2011 | 19 550 000 | 5 576 000 | 200 000 |  |  | 25 326 000 | 25 326 000 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2011 | 19 550 000 | 5 576 000 | 200 000 |  |  | 25 326 000 | 25 326 000 |
 | + |  | Consommation 2011 | 21 510 912 | 6 020 842 | 255 032 | 473 927 |  | 28 260 713 |  |
-| + | information économique |  |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture | Prévision LFI 2011 | 423 030 709 | 18 882 407 | 350 000 |  |  | 442 263 116 | 442 263 116 |
+| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt | Prévision LFI 2011 | 423 030 709 | 18 882 407 | 350 000 |  |  | 442 263 116 | 442 263 116 |
 | + |  | Consommation 2011 | 419 842 727 | 21 998 311 | 994 145 | 147 191 | 1 243 | 442 983 617 |  |
-| + | etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt |  |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2011 | 36 714 753 | 19 048 927 | 19 455 970 | 670 417 |  | 75 890 067 | 75 890 067 |
 | + |  | Consommation 2011 | 44 861 474 | 29 764 027 | 9 009 446 | 558 322 |  | 84 193 269 |  |
 | Total des CP prévus en LFI |  |  | 651 943 666 | 84 775 777 | 20 305 970 | 820 417 |  | 757 845 830 | 757 845 830 |
@@ -8455,12 +8446,10 @@ L'année 2011 a été marquée, pour le programme «Conduite et pilotage des pol
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2010 | 169 712 425 | 38 137 870 | 300 000 | 150 000 |  | 208 300 295 | 208 357 495 |
 | + |  | Consommation 2010 | 166 486 632 | 34 449 466 | 252 189 | 454 369 |  |  | 201 642 656 |
-| 02 | Évaluation de l’impact des politiques publiques et | Prévision LFI 2010 | 29 320 000 | 11 187 603 | 200 000 |  |  | 40 707 603 | 43 807 603 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2010 | 29 320 000 | 11 187 603 | 200 000 |  |  | 40 707 603 | 43 807 603 |
 | + |  | Consommation 2010 | 28 128 010 | 10 551 445 | -1 394 914 | 375 431 |  |  | 37 659 972 |
-| + | information économique |  |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture | Prévision LFI 2010 | 449 139 950 | 63 090 140 | 322 473 |  |  | 512 552 563 | 517 987 563 |
+| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt | Prévision LFI 2010 | 449 139 950 | 63 090 140 | 322 473 |  |  | 512 552 563 | 517 987 563 |
 | + |  | Consommation 2010 | 432 503 065 | 64 166 491 | 1 192 995 | 104 761 | 100 |  | 497 967 412 |
-| + | etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt |  |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2010 | 40 202 248 | 26 347 554 | 18 649 921 | 760 000 |  | 85 959 723 | 88 785 723 |
 | + |  | Consommation 2010 | 48 451 236 | 33 762 600 | 8 508 515 | 563 822 |  |  | 91 286 173 |
 | Total des AE prévues en LFI |  |  | 688 374 623 | 138 763 167 | 19 472 394 | 910 000 |  | 847 520 184 | 858 938 384 |
@@ -8476,12 +8465,10 @@ L'année 2011 a été marquée, pour le programme «Conduite et pilotage des pol
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2010 | 169 712 425 | 43 175 674 | 300 000 | 150 000 |  | 213 338 099 | 213 395 299 |
 | + |  | Consommation 2010 | 166 486 632 | 43 063 191 | 276 659 | 321 219 |  |  | 210 147 701 |
-| 02 | Évaluation de l’impact des politiques publiques et | Prévision LFI 2010 | 29 320 000 | 12 614 013 | 200 000 |  |  | 42 134 013 | 45 234 013 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2010 | 29 320 000 | 12 614 013 | 200 000 |  |  | 42 134 013 | 45 234 013 |
 | + |  | Consommation 2010 | 28 128 010 | 9 440 916 | 673 975 | 236 195 |  |  | 38 479 096 |
-| + | information économique |  |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture | Prévision LFI 2010 | 449 139 950 | 63 090 140 | 322 473 |  |  | 512 552 563 | 517 987 563 |
+| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt | Prévision LFI 2010 | 449 139 950 | 63 090 140 | 322 473 |  |  | 512 552 563 | 517 987 563 |
 | + |  | Consommation 2010 | 432 503 065 | 62 465 316 | 1 113 934 | 88 900 | 100 |  | 496 291 399 |
-| + | etdelaforêt;directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt |  |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2010 | 40 202 248 | 25 492 423 | 14 191 268 | 760 000 |  | 80 645 939 | 81 371 939 |
 | + |  | Consommation 2010 | 48 451 236 | 35 949 157 | 6 522 390 | 561 500 |  |  | 91 484 283 |
 | Total des CP prévus en LFI |  |  | 688 374 623 | 144 372 250 | 15 013 741 | 910 000 |  | 848 670 614 | 857 988 814 |
@@ -8959,12 +8946,10 @@ La mise en place des directions départementales interministérielles au 1er jan
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI | 172 648 204 | 34 340 085 | 206 988 289 | 172 648 204 | 41 718 443 | 214 366 647 |
 | + |  | Consommation | 164 008 884 | 33 716 809 | 197 725 693 | 164 008 884 | 41 286 424 | 205 295 308 |
-| 02 | Évaluation de l’impact des politiques publiques et | Prévision LFI | 19 550 000 | 5 226 000 | 24 776 000 | 19 550 000 | 5 776 000 | 25 326 000 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI | 19 550 000 | 5 226 000 | 24 776 000 | 19 550 000 | 5 776 000 | 25 326 000 |
 | + |  | Consommation | 21 510 912 | 6 735 309 | 28 246 221 | 21 510 912 | 6 749 801 | 28 260 713 |
-| + | information économique |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’alimentation, de | Prévision LFI | 423 030 709 | 19 232 407 | 442 263 116 | 423 030 709 | 19 232 407 | 442 263 116 |
+| 03 | Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt; directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt | Prévision LFI | 423 030 709 | 19 232 407 | 442 263 116 | 423 030 709 | 19 232 407 | 442 263 116 |
 | + |  | Consommation | 419 842 727 | 23 732 458 | 443 575 185 | 419 842 727 | 23 140 890 | 442 983 617 |
-| + | l’agriculture et de la forêt; directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI | 36 714 753 | 33 617 230 | 70 331 983 | 36 714 753 | 39 175 314 | 75 890 067 |
 | + |  | Consommation | 44 861 474 | 33 512 571 | 78 374 045 | 44 861 474 | 39 331 795 | 84 193 269 |
 | Total des crédits prévus en LFI |  |  | 651 943 666 | 92 415 722 | 744 359 388 | 651 943 666 | 105 902 164 | 757 845 830 |

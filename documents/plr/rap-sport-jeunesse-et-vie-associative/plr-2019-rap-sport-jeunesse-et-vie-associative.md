@@ -2645,12 +2645,10 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A - Subventions d'équipements | Budget initial | 0 | 0 | 0 | 32 000 | 42 755 | 0 | 0 | 32 000 | 42 755 |
 | + | Compte financier * | 0 | 0 | 0 | 400 | 8 479 | 0 | 0 | 400 | 8 479 |
-| B - Subventions de fonctionnement "Part | Budget initial | 0 | 0 | 0 | 115 542 | 112 345 | 0 | 0 | 115 542 | 112 345 |
+| B - Subventions de fonctionnement "Part territoriale" | Budget initial | 0 | 0 | 0 | 115 542 | 112 345 | 0 | 0 | 115 542 | 112 345 |
 | + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + territoriale" |  |  |  |  |  |  |  |  |  |  |
-| C - Subvention de fonctionnement "Part | Budget initial | 0 | 0 | 0 | 9 363 | 12 254 | 0 | 0 | 9 363 | 12 254 |
+| C - Subvention de fonctionnement "Part nationale" | Budget initial | 0 | 0 | 0 | 9 363 | 12 254 | 0 | 0 | 9 363 | 12 254 |
 | + | Compte financier * | 0 | 0 | 0 | 895 | 1 948 | 0 | 0 | 895 | 1 948 |
-| + nationale" |  |  |  |  |  |  |  |  |  |  |
 | D - Logistique et autre | Budget initial | 1 840 | 1 000 | 1 200 | 0 | 0 | 200 | 200 | 3 040 | 3 240 |
 | + | Compte financier * | 420 | 176 | 356 | 0 | 0 | 2 | 2 | 598 | 777 |
 | Total | Budget initial | 1 840 | 1 000 | 1 200 | 156 905 | 167 354 | 200 | 200 | 159 945 | 170 594 |
@@ -3083,37 +3081,30 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Activités annexes - | Budget initial | 45 | 95 | 95 | 0 | 0 | 0 | 0 | 140 | 140 |
-| + développements de partenariats | Compte financier * | 22 | 119 | 109 | 0 | 0 | 0 | 0 | 141 | 131 |
-| B - Activités annexes - | Budget initial | 49 | 60 | 60 | 0 | 0 | 0 | 0 | 109 | 109 |
-| + gestion de la boutique | Compte financier * | 49 | 57 | 49 | 0 | 0 | 0 | 0 | 106 | 98 |
-| C - Activités annexes - | Budget initial | 245 | 1 400 | 1 400 | 0 | 0 | 0 | 196 | 1 645 | 1 841 |
-| + gestion de l'événementiel | Compte financier * | 339 | 981 | 813 | 0 | 0 | 0 | 0 | 1 320 | 1 152 |
-| D - Activités annexes - | Budget initial | 112 | 67 | 67 | 0 | 0 | 0 | 0 | 179 | 179 |
-| + gestion des appels à projet recherche | Compte financier * | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 32 | 32 |
-| E - Activités annexes - | Budget initial | 337 | 425 | 425 | 0 | 0 | 0 | 0 | 762 | 762 |
-| + organisation commerciale des espaces pour l'extérieur | Compte financier * | 276 | 636 | 566 | 0 | 0 | 55 | 195 | 967 | 1 037 |
-| F - Activités annexes - soins pour le patient | Budget initial | 1 042 | 200 | 200 | 0 | 0 | 126 | 413 | 1 368 | 1 655 |
+| A - Activités annexes - développements de partenariats | Budget initial | 45 | 95 | 95 | 0 | 0 | 0 | 0 | 140 | 140 |
+| + | Compte financier * | 22 | 119 | 109 | 0 | 0 | 0 | 0 | 141 | 131 |
+| B - Activités annexes - gestion de la boutique | Budget initial | 49 | 60 | 60 | 0 | 0 | 0 | 0 | 109 | 109 |
+| + | Compte financier * | 49 | 57 | 49 | 0 | 0 | 0 | 0 | 106 | 98 |
+| C - Activités annexes - gestion de l'événementiel | Budget initial | 245 | 1 400 | 1 400 | 0 | 0 | 0 | 196 | 1 645 | 1 841 |
+| + | Compte financier * | 339 | 981 | 813 | 0 | 0 | 0 | 0 | 1 320 | 1 152 |
+| D - Activités annexes - gestion des appels à projet recherche | Budget initial | 112 | 67 | 67 | 0 | 0 | 0 | 0 | 179 | 179 |
+| + | Compte financier * | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 32 | 32 |
+| E - Activités annexes - organisation commerciale des espaces pour l'extérieur | Budget initial | 337 | 425 | 425 | 0 | 0 | 0 | 0 | 762 | 762 |
+| + | Compte financier * | 276 | 636 | 566 | 0 | 0 | 55 | 195 | 967 | 1 037 |
+| F - Activités annexes - soins pour le patient extérieur | Budget initial | 1 042 | 200 | 200 | 0 | 0 | 126 | 413 | 1 368 | 1 655 |
 | + | Compte financier * | 1 029 | 173 | 161 | 0 | 0 | 128 | 393 | 1 330 | 1 583 |
-| + extérieur |  |  |  |  |  |  |  |  |  |  |
-| G - Assurer la formation et la préparation du | Budget initial | 6 127 | 1 751 | 1 751 | 0 | 0 | 1 389 | 1 781 | 9 267 | 9 659 |
+| G - Assurer la formation et la préparation du sportif de haut niveau | Budget initial | 6 127 | 1 751 | 1 751 | 0 | 0 | 1 389 | 1 781 | 9 267 | 9 659 |
 | + | Compte financier * | 5 169 | 5 411 | 4 565 | 0 | 0 | 821 | 1 081 | 11 401 | 10 815 |
-| + sportif de haut niveau |  |  |  |  |  |  |  |  |  |  |
-| H - Concours à des programmes de | Budget initial | 2 797 | 700 | 700 | 0 | 0 | 101 | 101 | 3 598 | 3 598 |
+| H - Concours à des programmes de recherche | Budget initial | 2 797 | 700 | 700 | 0 | 0 | 101 | 101 | 3 598 | 3 598 |
 | + | Compte financier * | 2 869 | 1 612 | 1 571 | 0 | 0 | 700 | 546 | 5 181 | 4 986 |
-| + recherche |  |  |  |  |  |  |  |  |  |  |
-| I - Favoriser la mise en commun de ressources | Budget initial | 228 | 257 | 257 | 0 | 0 | 15 | 15 | 500 | 500 |
+| I - Favoriser la mise en commun de ressources et d'activités au sein d'un réseau national | Budget initial | 228 | 257 | 257 | 0 | 0 | 15 | 15 | 500 | 500 |
 | + | Compte financier * | 152 | 181 | 159 | 0 | 0 | 0 | 0 | 333 | 311 |
-| + et d'activités au sein d'un réseau national |  |  |  |  |  |  |  |  |  |  |
-| J - Mener des actions en matière de relations | Budget initial | 271 | 136 | 136 | 0 | 0 | 0 | 0 | 407 | 407 |
+| J - Mener des actions en matière de relations internationales et de coopération | Budget initial | 271 | 136 | 136 | 0 | 0 | 0 | 0 | 407 | 407 |
 | + | Compte financier * | 161 | 153 | 139 | 0 | 0 | 0 | 0 | 314 | 300 |
-| + internationales et de coopération |  |  |  |  |  |  |  |  |  |  |
-| K - Participer aux formations initiales et | Budget initial | 2 577 | 709 | 744 | 0 | 0 | 5 | 5 | 3 291 | 3 326 |
+| K - Participer aux formations initiales et continues des acteurs du développement du sport | Budget initial | 2 577 | 709 | 744 | 0 | 0 | 5 | 5 | 3 291 | 3 326 |
 | + | Compte financier * | 2 462 | 609 | 509 | 0 | 0 | 9 | 21 | 3 080 | 2 992 |
-| + continues des acteurs du développement du sport |  |  |  |  |  |  |  |  |  |  |
-| L - Produire et diffuser des connaissances et | Budget initial | 494 | 200 | 200 | 0 | 0 | 0 | 80 | 694 | 774 |
+| L - Produire et diffuser des connaissances et valoriser ses ressources documentaires | Budget initial | 494 | 200 | 200 | 0 | 0 | 0 | 80 | 694 | 774 |
 | + | Compte financier * | 720 | 130 | 106 | 0 | 0 | 0 | 0 | 850 | 826 |
-| + valoriser ses ressources documentaires |  |  |  |  |  |  |  |  |  |  |
 | M - Fonctions support | Budget initial | 4 499 | 7 283 | 7 566 | 0 | 0 | 2 101 | 2 807 | 13 883 | 14 872 |
 | + | Compte financier * | 4 062 | 3 181 | 2 728 | 0 | 0 | 652 | 2 150 | 7 895 | 8 940 |
 | N - Fonctions support management | Budget initial | 757 | 700 | 700 | 0 | 0 | 0 | 0 | 1 457 | 1 457 |
@@ -3315,9 +3306,8 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Conservation, activités scientifiques et | Budget initial | 225 | 64 | 64 | 0 | 0 | 54 | 54 | 343 | 343 |
+| A - Conservation, activités scientifiques et mise en valeur du patrimoine | Budget initial | 225 | 64 | 64 | 0 | 0 | 54 | 54 | 343 | 343 |
 | + | Compte financier * | 19 | 155 | 94 | 0 | 0 | 106 | 108 | 279 | 221 |
-| + mise en valeur du patrimoine |  |  |  |  |  |  |  |  |  |  |
 | B - Accueil du public | Budget initial | 559 | 557 | 557 | 0 | 0 | 0 | 0 | 1 116 | 1 116 |
 | + | Compte financier * | 33 | 600 | 619 | 0 | 0 | 166 | 107 | 799 | 759 |
 | C - Activités commerciales | Budget initial | 39 | 19 | 19 | 0 | 0 | 0 | 0 | 58 | 58 |
@@ -4854,23 +4844,18 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communication pour la promotion du service | Budget initial | 0 | 5 264 | 5 468 | 0 | 0 | 0 | 0 | 5 264 | 5 468 |
+| Communication pour la promotion du service civique | Budget initial | 0 | 5 264 | 5 468 | 0 | 0 | 0 | 0 | 5 264 | 5 468 |
 | + | Compte financier * | 0 | 4 104 | 1 776 | 0 | 0 | 0 | 0 | 4 104 | 1 776 |
-| + civique |  |  |  |  |  |  |  |  |  |  |
 | Contrôle et évaluation du service civique | Budget initial | 0 | 641 | 641 | 0 | 0 | 0 | 0 | 641 | 641 |
 | + | Compte financier * | 0 | 226 | 206 | 0 | 0 | 0 | 0 | 226 | 206 |
-| Développement quantitatif et qualitatif de | Budget initial | 0 | 1 887 | 1 397 | 0 | 0 | 0 | 0 | 1 887 | 1 397 |
+| Développement quantitatif et qualitatif de l'offre des missions de SC | Budget initial | 0 | 1 887 | 1 397 | 0 | 0 | 0 | 0 | 1 887 | 1 397 |
 | + | Compte financier * | 0 | 938 | 855 | 193 | 87 | 0 | 0 | 1 132 | 942 |
-| + l'offre des missions de |  |  |  |  |  |  |  |  |  |  |
-| + SC |  |  |  |  |  |  |  |  |  |  |
 | Fonctions support | Budget initial | 5 964 | 3 665 | 3 615 | 0 | 0 | 440 | 600 | 10 069 | 10 179 |
 | + | Compte financier * | 5 686 | 3 401 | 3 261 | 0 | 0 | 228 | 31 | 9 315 | 8 978 |
-| Indemnisation des volontaires et des | Budget initial | 0 | 250 | 250 | 465 238 | 465 238 | 0 | 0 | 465 488 | 465 488 |
+| Indemnisation des volontaires et des structures d'accueil | Budget initial | 0 | 250 | 250 | 465 238 | 465 238 | 0 | 0 | 465 488 | 465 488 |
 | + | Compte financier * | 0 | 200 | 206 | 503 465 | 504 803 | 0 | 0 | 503 664 | 505 009 |
-| + structures d'accueil |  |  |  |  |  |  |  |  |  |  |
-| Subvention UE - Centre de ressources Euromed | Budget initial | 0 | 0 | 0 | 349 | 499 | 0 | 0 | 349 | 499 |
+| Subvention UE - Centre de ressources Euromed - Programme Salto | Budget initial | 0 | 0 | 0 | 349 | 499 | 0 | 0 | 349 | 499 |
 | + | Compte financier * | 0 | 309 | 277 | 4 | 0 | 0 | 0 | 313 | 277 |
-| + - Programme Salto |  |  |  |  |  |  |  |  |  |  |
 | Subvention UE - |  | 0 | 4 397 | 3 695 | 21 129 | 24 181 | 0 | 0 | 25 526 | 27 876 |
 | Erasmus + |  | 0 | 1 518 | 1 548 | 20 543 | 18 707 | 0 | 0 | 22 061 | 20 255 |
 | Subvention UE - |  | 0 | 0 | 0 | 145 | 145 | 0 | 0 | 145 | 145 |

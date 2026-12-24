@@ -303,12 +303,10 @@ En ce qui concerne les faits marquants de la gestion 2007, il convient de rappel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2007 | 50 913 371 | 152 338 155 |  | 149 019 | 203 400 545 | 203 400 545 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2007 | 50 913 371 | 152 338 155 |  | 149 019 | 203 400 545 | 203 400 545 |
 | + |  | Consommation 2007 | 48 388 716 | 170 408 244 |  | 330 000 | 219 126 960 |  |
-| + | de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2007 | 24 102 122 | 1 498 952 |  |  | 25 601 074 | 25 601 074 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2007 | 24 102 122 | 1 498 952 |  |  | 25 601 074 | 25 601 074 |
 | + |  | Consommation 2007 | 22 370 735 | 775 688 |  |  | 23 146 423 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 03 | Elaboration de la législation fiscale | Prévision LFI 2007 | 12 793 382 |  |  |  | 12 793 382 | 12 793 382 |
 | + |  | Consommation 2007 | 12 610 539 |  |  |  | 12 610 539 |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2007 | 14 510 039 | 54 212 942 |  |  | 68 722 981 | 68 722 981 |
@@ -329,12 +327,10 @@ En ce qui concerne les faits marquants de la gestion 2007, il convient de rappel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2007 | 50 913 371 | 152 178 155 |  | 149 019 | 203 240 545 | 203 240 545 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2007 | 50 913 371 | 152 178 155 |  | 149 019 | 203 240 545 | 203 240 545 |
 | + |  | Consommation 2007 | 48 388 716 | 170 187 693 |  | 330 000 | 218 906 409 |  |
-| + | de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2007 | 24 102 122 | 1 677 952 |  |  | 25 780 074 | 25 780 074 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2007 | 24 102 122 | 1 677 952 |  |  | 25 780 074 | 25 780 074 |
 | + |  | Consommation 2007 | 22 370 735 | 881 851 |  |  | 23 252 586 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 03 | Elaboration de la législation fiscale | Prévision LFI 2007 | 12 793 382 |  |  |  | 12 793 382 | 12 793 382 |
 | + |  | Consommation 2007 | 12 610 539 |  |  |  | 12 610 539 |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2007 | 14 510 039 | 49 672 942 |  |  | 64 182 981 | 64 182 981 |
@@ -360,12 +356,10 @@ En ce qui concerne les faits marquants de la gestion 2007, il convient de rappel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2006 | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2006 | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
 | + |  | Consommation 2006 | 43 574 029 | 184 853 174 |  | 236 552 |  | 228 663 755 |
-| + | de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2006 | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2006 | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
 | + |  | Consommation 2006 | 25 405 677 | 153 274 |  |  |  | 25 558 951 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 03 | Elaboration de la législation fiscale | Prévision LFI 2006 | 12 471 876 | 188 115 |  |  | 12 659 991 | 12 659 991 |
 | + |  | Consommation 2006 | 12 026 322 | 123 966 |  |  |  | 12 150 288 |
 | 04 | Modernisation de l’Etat | Prévision LFI 2006 | 13 476 890 | 72 678 892 |  | 50 000 | 86 205 782 | 86 205 782 |
@@ -383,12 +377,10 @@ En ce qui concerne les faits marquants de la gestion 2007, il convient de rappel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2006 | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2006 | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
 | + |  | Consommation 2006 | 43 574 029 | 179 944 607 |  | 236 552 |  | 223 755 188 |
-| + | de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2006 | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2006 | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
 | + |  | Consommation 2006 | 25 405 677 | 2 011 916 |  |  |  | 27 417 593 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 03 | Elaboration de la législation fiscale | Prévision LFI 2006 | 12 471 876 | 188 115 |  |  | 12 659 991 | 12 659 991 |
 | + |  | Consommation 2006 | 12 026 322 | 95 214 |  |  |  | 12 121 536 |
 | 04 | Modernisation de l’Etat | Prévision LFI 2006 | 13 476 890 | 53 958 892 |  | 50 000 | 67 485 782 | 67 485 782 |
@@ -888,12 +880,10 @@ La répartition des indicateurs du budget général par catégorie (indicateurs 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et | Prévision LFI | 50 913 371 | 152 487 174 | 203 400 545 | 50 913 371 | 152 327 174 | 203 240 545 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI | 50 913 371 | 152 487 174 | 203 400 545 | 50 913 371 | 152 327 174 | 203 240 545 |
 | + |  | Consommation | 48 388 716 | 170 738 244 | 219 126 960 | 48 388 716 | 170 517 693 | 218 906 409 |
-| + | financière de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
-| 02 | Politique des finances publiques et analyse de la performance | Prévision LFI | 24 102 122 | 1 498 952 | 25 601 074 | 24 102 122 | 1 677 952 | 25 780 074 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI | 24 102 122 | 1 498 952 | 25 601 074 | 24 102 122 | 1 677 952 | 25 780 074 |
 | + |  | Consommation | 22 370 735 | 775 688 | 23 146 423 | 22 370 735 | 881 851 | 23 252 586 |
-| + | des politiques publiques |  |  |  |  |  |  |  |
 | 03 | Elaboration de la législation fiscale | Prévision LFI | 12 793 382 | 0 | 12 793 382 | 12 793 382 | 0 | 12 793 382 |
 | + |  | Consommation | 12 610 539 | 0 | 12 610 539 | 12 610 539 | 0 | 12 610 539 |
 | 04 | Modernisation de l’Etat | Prévision LFI | 14 510 039 | 54 212 942 | 68 722 981 | 14 510 039 | 49 672 942 | 64 182 981 |

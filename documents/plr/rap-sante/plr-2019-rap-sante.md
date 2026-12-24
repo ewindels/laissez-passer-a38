@@ -2080,18 +2080,14 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consolider les liens de l'ANSM avec les parties | Budget initial | 32 779 | 5 292 | 5 390 | 7 843 | 8 064 | 948 | 1 337 | 46 862 | 47 570 |
+| Consolider les liens de l'ANSM avec les parties prenantes et améliorer leurs implications | Budget initial | 32 779 | 5 292 | 5 390 | 7 843 | 8 064 | 948 | 1 337 | 46 862 | 47 570 |
 | + | Compte financier * | 31 700 | 3 314 | 2 939 | 181 | 251 | 1 131 | 1 377 | 36 324 | 36 267 |
-| + prenantes et améliorer leurs implications |  |  |  |  |  |  |  |  |  |  |
-| Favoriser un accès rapide, encadré et large | Budget initial | 27 314 | 1 386 | 1 527 | 0 | 0 | 388 | 405 | 29 088 | 29 246 |
+| Favoriser un accès rapide, encadré et large à l'ensemble des produits de santé | Budget initial | 27 314 | 1 386 | 1 527 | 0 | 0 | 388 | 405 | 29 088 | 29 246 |
 | + | Compte financier * | 28 770 | 6 167 | 5 341 | 9 576 | 9 228 | 1 834 | 1 840 | 46 347 | 45 179 |
-| + à l'ensemble des produits de santé |  |  |  |  |  |  |  |  |  |  |
-| Garantir un haut niveau de sécurité sanitaire des | Budget initial | 12 336 | 3 333 | 3 261 | 2 781 | 3 008 | 374 | 374 | 18 824 | 18 979 |
+| Garantir un haut niveau de sécurité sanitaire des produits de santé tout au long de leur cycle de vie | Budget initial | 12 336 | 3 333 | 3 261 | 2 781 | 3 008 | 374 | 374 | 18 824 | 18 979 |
 | + | Compte financier * | 10 453 | 14 825 | 13 022 | 26 | 36 | 4 730 | 4 759 | 30 034 | 28 270 |
-| + produits de santé tout au long de leur cycle de vie |  |  |  |  |  |  |  |  |  |  |
-| Renforcer l'efficience de l'ANSM et poursuivre sa | Budget initial | 9 172 | 16 440 | 15 751 | 0 | 0 | 6 193 | 6 412 | 31 805 | 31 335 |
+| Renforcer l'efficience de l'ANSM et poursuivre sa modernisation | Budget initial | 9 172 | 16 440 | 15 751 | 0 | 0 | 6 193 | 6 412 | 31 805 | 31 335 |
 | + | Compte financier * | 9 142 | 1 644 | 1 512 | 47 | 65 | 161 | 163 | 10 994 | 10 883 |
-| + modernisation |  |  |  |  |  |  |  |  |  |  |
 | Total | Budget initial | 81 601 | 26 451 | 25 929 | 10 624 | 11 072 | 7 903 | 8 528 | 126 579 | 127 130 |
 | + | Compte financier * | 80 065 | 25 949 | 22 814 | 9 829 | 9 580 | 7 856 | 8 140 | 123 699 | 120 599 |
 
@@ -2576,23 +2572,20 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 3 164 | 3 615 | 5 028 | 0 | 0 | 65 | 123 | 6 844 | 8 315 |
 | Information des publics | Budget initial | 1 406 | 6 446 | 6 660 | 40 | 40 | 0 | 0 | 7 892 | 8 106 |
 | + | Compte financier * | 1 269 | 6 382 | 5 938 | 57 | 57 | 0 | 0 | 7 708 | 7 264 |
-| Innovations | Budget initial | 970 | 265 | 226 | 10 320 | 4 652 | 0 | 0 | 11 555 | 5 848 |
-| + thérapeutiques | Compte financier * | 971 | 502 | 258 | 9 771 | 3 704 | 119 | 112 | 11 363 | 5 045 |
-| Observation et évaluation en santé | Budget initial | 1 197 | 117 | 117 | 16 735 | 6 064 | 0 | 0 | 18 049 | 7 378 |
+| Innovations thérapeutiques | Budget initial | 970 | 265 | 226 | 10 320 | 4 652 | 0 | 0 | 11 555 | 5 848 |
+| + | Compte financier * | 971 | 502 | 258 | 9 771 | 3 704 | 119 | 112 | 11 363 | 5 045 |
+| Observation et évaluation en santé publique | Budget initial | 1 197 | 117 | 117 | 16 735 | 6 064 | 0 | 0 | 18 049 | 7 378 |
 | + | Compte financier * | 1 211 | 127 | 64 | 16 549 | 5 829 | 3 | 3 | 17 890 | 7 107 |
-| + publique |  |  |  |  |  |  |  |  |  |  |
 | Organisation et qualité des soins | Budget initial | 2 610 | 859 | 1 302 | 28 | 28 | 0 | 0 | 3 497 | 3 940 |
 | + | Compte financier * | 2 195 | 591 | 1 046 | 9 | 37 | 0 | 26 | 2 795 | 3 304 |
 | Prévention/Dépistage | Budget initial | 1 491 | 775 | 905 | 4 396 | 4 008 | 0 | 0 | 6 662 | 6 404 |
 | + | Compte financier * | 1 605 | 619 | 534 | 3 566 | 3 324 | 0 | 0 | 5 790 | 5 463 |
-| Recherche en sciences humaines et sociales, | Budget initial | 575 | 361 | 361 | 7 135 | 11 201 | 225 | 225 | 8 296 | 12 362 |
+| Recherche en sciences humaines et sociales, épidémiologie et santé publique | Budget initial | 575 | 361 | 361 | 7 135 | 11 201 | 225 | 225 | 8 296 | 12 362 |
 | + | Compte financier * | 403 | 205 | 153 | 6 989 | 5 558 | 0 | 0 | 7 597 | 6 114 |
-| + épidémiologie et santé publique |  |  |  |  |  |  |  |  |  |  |
 | Recherche fondamentale et intégrée | Budget initial | 406 | 225 | 225 | 28 753 | 30 103 | 0 | 0 | 29 384 | 30 734 |
 | + | Compte financier * | 257 | 633 | 479 | 26 148 | 28 619 | 0 | 0 | 27 038 | 29 355 |
-| Recherche translationnelle et | Budget initial | 468 | 186 | 151 | 6 990 | 5 879 | 0 | 0 | 7 644 | 6 498 |
+| Recherche translationnelle et clinique | Budget initial | 468 | 186 | 151 | 6 990 | 5 879 | 0 | 0 | 7 644 | 6 498 |
 | + | Compte financier * | 848 | 425 | 138 | 7 183 | 10 869 | 263 | 67 | 8 719 | 11 922 |
-| + clinique |  |  |  |  |  |  |  |  |  |  |
 | Total | Budget initial | 13 334 | 12 893 | 15 426 | 74 522 | 62 133 | 509 | 509 | 101 258 | 91 402 |
 | + | Compte financier * | 12 933 | 13 703 | 14 075 | 70 368 | 58 134 | 450 | 331 | 97 454 | 85 473 |
 

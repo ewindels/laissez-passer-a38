@@ -241,12 +241,12 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | › 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2026 |  | 0 | 150 000 000 |  |
 | + | 2027 |  | 0 | 97 088 226 |  |
 | + | 2028 |  | 0 | 0 |  |
-| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | 2026 |  | 0 | 0 |  |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
-| + conflit en Ukraine | 2028 |  | 0 | 0 |  |
-| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | 2026 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
-| + Ukraine | 2028 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
 | Total | 2026 | 159 325 178 | 75 050 000 | 225 050 000 | -65 724 822 |
 | + | 2027 | 162 394 994 | 75 050 000 | 172 138 226 | -9 743 232 |
 | + | 2028 | 342 196 591 | 75 050 000 | 75 050 000 | \+267 146 591 |
@@ -304,12 +304,10 @@ Les recettes correspondent :
 | + | PLF 2026 | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
 | 01 – Prêts pour le développement économique et social | LFI 2025 | 25 000 000 |  |  | 25 000 000 |  |  |
 | + | PLF 2026 | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2025 |  |  |  | 225 500 000 |  |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2025 |  |  |  | 225 500 000 |  |  |
 | + | PLF 2026 |  |  |  | 150 000 000 | -33,48 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2025 |  |  |  | 225 500 000 |  |  |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2025 |  |  |  | 225 500 000 |  |  |
 | + | PLF 2026 |  |  |  | 150 000 000 | -33,48 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 25 050 000 |  |  | 250 550 000 |  |  |
 | + | PLF 2026 | 75 050 000 | \+199,60 % |  | 225 050 000 | -10,18 % |  |
 <!-- /tableau -->
@@ -338,9 +336,9 @@ Les recettes correspondent :
 | + | PLF 2026 | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
 | + | Prévision indicative 2027 | 75 000 000 |  |  | 75 000 000 |  |  |
 | + | Prévision indicative 2028 | 75 000 000 |  |  | 75 000 000 |  |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2025 |  |  |  | 225 500 000 |  |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2025 |  |  |  | 225 500 000 |  |  |
 | + | PLF 2026 |  |  |  | 150 000 000 | -33,48 % |  |
-| + Charles de Gaulle | Prévision indicative 2027 |  |  |  | 97 088 226 | -35,27 % |  |
+| + | Prévision indicative 2027 |  |  |  | 97 088 226 | -35,27 % |  |
 | + | Prévision indicative 2028 |  |  |  |  | -100,00 % |  |
 | Titre 7 – Dépenses d’opérations financières | LFI 2025 |  |  |  | 225 500 000 |  |  |
 | + | PLF 2026 |  |  |  | 150 000 000 | -33,48 % |  |

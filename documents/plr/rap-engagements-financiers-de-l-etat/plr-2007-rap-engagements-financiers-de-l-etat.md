@@ -323,8 +323,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | + |  | Consommation 2007 | 3 578 805 |  |
 | 03 | Trésorerie de l’Etat |  | 0 | 0 |
 | Totaux des AE prévues en LFI |  |  | 39 191 000 000 | 39 191 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des AE ouvertes |  |  | 39 191 000 000 |  |
 | Totaux des AE consommées |  |  | 39 550 398 822 |  |
 <!-- /tableau -->
@@ -342,8 +341,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | + |  | Consommation 2007 | 3 578 805 |  |
 | 03 | Trésorerie de l’Etat |  | 0 | 0 |
 | Totaux des CP prévus en LFI |  |  | 39 191 000 000 | 39 191 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des CP ouverts |  |  | 39 191 000 000 |  |
 | Totaux des CP consommés |  |  | 39 550 398 822 |  |
 <!-- /tableau -->
@@ -1396,18 +1394,17 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 | + |  | Consommation 2007 | 13 000 000 |  |
 | › 04 | Développement international de l’économie française | Prévision LFI 2007 | 52 000 000 | 52 000 000 |
 | + |  | Consommation 2007 | 40 700 000 |  |
-| › 04-01 | Assurance-crédit |  |  |  |
-| + | 04-02 Assurance-prospection | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
+| › 04-01 | Assurance-crédit 04-02 Assurance-prospection |  |  |  |
+| + |  | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
 | + |  | Consommation 2007 | 29 300 000 |  |
-| › 04-03 | Garantie de change |  |  |  |
-| + | 04-04 Garantie du risque économique | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
+| › 04-03 | Garantie de change 04-04 Garantie du risque économique |  |  |  |
+| + |  | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2007 | 11 400 000 |  |
 | › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |
 | › 05 | Autres garanties | Prévision LFI 2007 | 179 100 000 | 179 100 000 |
 | + |  | Consommation 2007 | 206 865 570 |  |
 | Totaux des AE prévues en LFI |  |  | 292 600 000 | 292 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des AE ouvertes |  |  | 292 600 000 |  |
 | Totaux des AE consommées |  |  | 282 541 548 |  |
 <!-- /tableau -->
@@ -1429,18 +1426,17 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 | + |  | Consommation 2007 | 13 000 000 |  |
 | › 04 | Développement international de l’économie française | Prévision LFI 2007 | 52 000 000 | 52 000 000 |
 | + |  | Consommation 2007 | 40 700 000 |  |
-| › 04-01 | Assurance-crédit |  |  |  |
-| + | 04-02 Assurance-prospection | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
+| › 04-01 | Assurance-crédit 04-02 Assurance-prospection |  |  |  |
+| + |  | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
 | + |  | Consommation 2007 | 29 300 000 |  |
-| › 04-03 | Garantie de change |  |  |  |
-| + | 04-04 Garantie du risque économique | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
+| › 04-03 | Garantie de change 04-04 Garantie du risque économique |  |  |  |
+| + |  | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2007 | 11 400 000 |  |
 | › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |
 | › 05 | Autres garanties | Prévision LFI 2007 | 179 100 000 | 179 100 000 |
 | + |  | Consommation 2007 | 206 865 570 |  |
 | Totaux des CP prévus en LFI |  |  | 292 600 000 | 292 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des CP ouverts |  |  | 292 600 000 |  |
 | Totaux des CP consommés |  |  | 282 539 728 |  |
 <!-- /tableau -->
@@ -1725,11 +1721,11 @@ L’assurance prospection donne lieu à l’ouverture annuelle de crédits éval
 | + |  | Consommation |  | 13 000 000 | 13 000 000 |  | 13 000 000 | 13 000 000 |
 | 04 | Développement international de l’économie française | Prévision LFI |  | 52 000 000 | 52 000 000 |  | 52 000 000 | 52 000 000 |
 | + |  | Consommation |  | 40 700 000 | 40 700 000 |  | 40 700 000 | 40 700 000 |
-| › 04-01 | Assurance-crédit |  |  |  |  |  |  |  |
-| + | 04-02 Assurance-prospection | Prévision LFI |  | 32 000 000 | 32 000 000 |  | 32 000 000 | 32 000 000 |
+| › 04-01 | Assurance-crédit 04-02 Assurance-prospection |  |  |  |  |  |  |  |
+| + |  | Prévision LFI |  | 32 000 000 | 32 000 000 |  | 32 000 000 | 32 000 000 |
 | + |  | Consommation |  | 29 300 000 | 29 300 000 |  | 29 300 000 | 29 300 000 |
-| › 04-03 | Garantie de change |  |  |  |  |  |  |  |
-| + | 04-04 Garantie du risque économique | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| › 04-03 | Garantie de change 04-04 Garantie du risque économique |  |  |  |  |  |  |  |
+| + |  | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + |  | Consommation |  | 11 400 000 | 11 400 000 |  | 11 400 000 | 11 400 000 |
 | › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |  |  |  |  |
 | 05 | Autres garanties | Prévision LFI |  | 179 100 000 | 179 100 000 |  | 179 100 000 | 179 100 000 |

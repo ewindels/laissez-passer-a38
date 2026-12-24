@@ -294,9 +294,8 @@ Par convention et eu égard à l’imprévisibilité des recettes et des dépens
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2025 | 4 415 500 000 |  |  | 4 415 500 000 |  |  |
 | + | PLF 2026 | 5 421 152 655 | \+22,78 % |  | 5 421 152 655 | \+22,78 % |  |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | LFI 2025 | 4 313 500 000 |  |  | 4 313 500 000 |  |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2025 | 4 313 500 000 |  |  | 4 313 500 000 |  |  |
 | + | PLF 2026 | 4 127 952 655 | -4,30 % |  | 4 127 952 655 | -4,30 % |  |
-| + assimilés |  |  |  |  |  |  |  |
 | 03 – Achats ou souscriptions de titres, parts ou droits de société | PLF 2026 | 510 000 000 |  |  | 510 000 000 |  |  |
 | 04 – Autres investissements financiers de nature patrimoniale | LFI 2025 | 102 000 000 |  |  | 102 000 000 |  |  |
 | + | PLF 2026 | 735 200 000 | \+620,78 % |  | 735 200 000 | \+620,78 % |  |

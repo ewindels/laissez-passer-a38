@@ -399,8 +399,8 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 | + |  | Consommation 2010 | 27 471 623 | 100 899 893 | 13 925 181 | 530 000 | 142 826 697 |  |
 | 03 | Coordination de la politique européenne | Prévision LFI 2010 | 10 500 529 | 2 787 034 |  |  | 13 287 563 | 13 737 563 |
 | + |  | Consommation 2010 | 9 968 547 | 2 459 361 |  |  | 12 427 908 |  |
-| 05 | Administration territoriale | Prévision LFI 2010 | 27 621 412 |  |  |  | 27 621 412 | 27 621 412 |
-| + | (nouveau) | Consommation 2010 | 46 145 978 | 137 763 |  |  | 46 283 741 |  |
+| 05 | Administration territoriale (nouveau) | Prévision LFI 2010 | 27 621 412 |  |  |  | 27 621 412 | 27 621 412 |
+| + |  | Consommation 2010 | 46 145 978 | 137 763 |  |  | 46 283 741 |  |
 | 10 | Soutien | Prévision LFI 2010 | 28 483 870 | 40 660 601 | 4 658 999 | 793 798 | 74 597 268 | 74 637 268 |
 | + |  | Consommation 2010 | 26 942 232 | 62 905 058 | 1 478 642 | 250 000 | 91 575 932 |  |
 | 11 | Stratégie et prospective | Prévision LFI 2010 | 13 682 716 | 10 073 738 |  | 5 546 573 | 29 303 027 | 29 403 027 |
@@ -434,8 +434,8 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 | + |  | Consommation 2010 | 27 471 623 | 101 700 683 | 16 056 530 | 530 000 | 145 758 836 |  |
 | 03 | Coordination de la politique européenne | Prévision LFI 2010 | 10 500 529 | 2 792 732 |  |  | 13 293 261 | 13 743 261 |
 | + |  | Consommation 2010 | 9 968 547 | 2 445 354 |  |  | 12 413 901 |  |
-| 05 | Administration territoriale | Prévision LFI 2010 | 27 621 412 |  |  |  | 27 621 412 | 27 621 412 |
-| + | (nouveau) | Consommation 2010 | 46 145 978 | 137 763 |  |  | 46 283 741 |  |
+| 05 | Administration territoriale (nouveau) | Prévision LFI 2010 | 27 621 412 |  |  |  | 27 621 412 | 27 621 412 |
+| + |  | Consommation 2010 | 46 145 978 | 137 763 |  |  | 46 283 741 |  |
 | 10 | Soutien | Prévision LFI 2010 | 28 483 870 | 42 549 772 | 4 374 820 | 793 798 | 76 202 260 | 76 242 260 |
 | + |  | Consommation 2010 | 26 942 232 | 48 591 543 | 1 994 110 | 125 000 | 77 652 885 |  |
 | 11 | Stratégie et prospective | Prévision LFI 2010 | 13 682 716 | 10 101 304 |  | 5 546 573 | 29 330 593 | 29 430 593 |
@@ -471,8 +471,8 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 | + |  | Consommation 2009 | 26 235 854 | 97 773 794 | 20 954 680 | 30 000 |  | 144 994 328 |
 | 03 | Coordination de la politique européenne | Prévision LFI 2009 | 10 369 221 | 2 530 837 |  |  | 12 900 058 | 13 384 504 |
 | + |  | Consommation 2009 | 9 613 579 | 2 779 797 |  |  |  | 12 393 376 |
-| 05 | Administration territoriale | Prévision LFI 2009 | 5 055 178 |  |  |  | 5 055 178 | 5 055 178 |
-| + | (nouveau) | Consommation 2009 | 8 014 837 |  |  |  |  | 8 014 837 |
+| 05 | Administration territoriale (nouveau) | Prévision LFI 2009 | 5 055 178 |  |  |  | 5 055 178 | 5 055 178 |
+| + |  | Consommation 2009 | 8 014 837 |  |  |  |  | 8 014 837 |
 | 10 | Soutien | Prévision LFI 2009 | 26 128 941 | 40 371 187 | 5 576 871 |  | 72 076 999 | 72 116 999 |
 | + |  | Consommation 2009 | 27 219 192 | 46 855 221 | 2 992 041 |  |  | 77 066 454 |
 | 11 | Stratégie et prospective | Prévision LFI 2009 | 13 980 549 | 12 902 472 |  | 5 635 619 | 32 518 640 | 32 618 640 |
@@ -503,8 +503,8 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 | + |  | Consommation 2009 | 26 235 854 | 95 275 924 | 13 047 591 | 280 000 |  | 134 839 369 |
 | 03 | Coordination de la politique européenne | Prévision LFI 2009 | 10 369 221 | 2 530 837 |  |  | 12 900 058 | 13 384 504 |
 | + |  | Consommation 2009 | 9 613 579 | 2 769 586 |  |  |  | 12 383 165 |
-| 05 | Administration territoriale | Prévision LFI 2009 | 5 055 178 |  |  |  | 5 055 178 | 5 055 178 |
-| + | (nouveau) | Consommation 2009 | 8 014 837 |  |  |  |  | 8 014 837 |
+| 05 | Administration territoriale (nouveau) | Prévision LFI 2009 | 5 055 178 |  |  |  | 5 055 178 | 5 055 178 |
+| + |  | Consommation 2009 | 8 014 837 |  |  |  |  | 8 014 837 |
 | 10 | Soutien | Prévision LFI 2009 | 26 128 941 | 35 422 044 | 4 223 914 |  | 65 774 899 | 65 814 899 |
 | + |  | Consommation 2009 | 27 219 192 | 41 408 003 | 2 949 056 |  |  | 71 576 251 |
 | 11 | Stratégie et prospective | Prévision LFI 2009 | 13 980 549 | 12 902 472 |  | 5 635 619 | 32 518 640 | 32 618 640 |
@@ -1146,8 +1146,8 @@ En France, si le secrétariat général des affaires européennes (SGAE) a bien 
 | + |  | Consommation | 27 471 623 | 115 355 074 | 142 826 697 | 27 471 623 | 118 287 213 | 145 758 836 |
 | 03 | Coordination de la politique européenne | Prévision LFI | 10 500 529 | 2 787 034 | 13 737 563 | 10 500 529 | 2 792 732 | 13 743 261 |
 | + |  | Consommation | 9 968 547 | 2 459 361 | 12 427 908 | 9 968 547 | 2 445 354 | 12 413 901 |
-| 05 | Administration territoriale | Prévision LFI | 27 621 412 | 0 | 27 621 412 | 27 621 412 | 0 | 27 621 412 |
-| + | (nouveau) | Consommation | 46 145 978 | 137 763 | 46 283 741 | 46 145 978 | 137 763 | 46 283 741 |
+| 05 | Administration territoriale (nouveau) | Prévision LFI | 27 621 412 | 0 | 27 621 412 | 27 621 412 | 0 | 27 621 412 |
+| + |  | Consommation | 46 145 978 | 137 763 | 46 283 741 | 46 145 978 | 137 763 | 46 283 741 |
 | 10 | Soutien | Prévision LFI | 28 483 870 | 46 113 398 | 74 637 268 | 28 483 870 | 47 718 390 | 76 242 260 |
 | + |  | Consommation | 26 942 232 | 64 633 700 | 91 575 932 | 26 942 232 | 50 710 653 | 77 652 885 |
 | 11 | Stratégie et prospective | Prévision LFI | 13 682 716 | 15 620 311 | 29 403 027 | 13 682 716 | 15 647 877 | 29 430 593 |
@@ -1156,9 +1156,8 @@ En France, si le secrétariat général des affaires européennes (SGAE) a bien 
 | + |  | Consommation |  | 22 188 821 | 22 188 821 |  | 22 188 821 | 22 188 821 |
 | 14 | Ordre de la Libération | Prévision LFI |  | 1 077 762 | 1 077 762 |  | 1 077 762 | 1 077 762 |
 | + |  | Consommation |  | 1 357 837 | 1 357 837 |  | 1 357 837 | 1 357 837 |
-| 15 | Mission interministérielle de lutte contre la drogue et la | Prévision LFI | 1 816 349 | 27 731 682 | 31 548 031 | 1 816 349 | 27 784 241 | 31 600 590 |
+| 15 | Mission interministérielle de lutte contre la drogue et la toxicomanie | Prévision LFI | 1 816 349 | 27 731 682 | 31 548 031 | 1 816 349 | 27 784 241 | 31 600 590 |
 | + |  | Consommation | 1 715 667 | 31 384 233 | 33 099 900 | 1 715 667 | 32 309 750 | 34 025 417 |
-| + | toxicomanie |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 154 956 142 | 323 089 290 | 481 385 432 | 154 956 142 | 311 866 033 | 470 162 175 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+29 811 061 | \+18 416 613 | \+48 227 674 | \+29 811 061 | \+8 016 760 | \+37 827 821 |
 | Total des crédits ouverts |  |  | 184 767 203 | 341 505 903 | 526 273 106 | 184 767 203 | 319 882 793 | 504 649 996 |

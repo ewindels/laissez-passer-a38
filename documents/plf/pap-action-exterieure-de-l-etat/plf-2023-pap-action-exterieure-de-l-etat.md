@@ -406,8 +406,8 @@ En raison du contexte sanitaire, les moyens de traitement de visas ont été pon
 | + | PLF 2023 | 11 985 607 | -61,17 % |  | 11 985 607 | -61,17 % |  |
 | 151 – Français à l'étranger et affaires consulaires | LFI 2022 | 373 920 293 |  |  | 374 045 293 |  |  |
 | + | PLF 2023 | 391 635 832 | \+4,74 % |  | 391 405 832 | \+4,64 % |  |
-| 01 – Offre d'un service public de qualité aux | LFI 2022 | 224 215 227 |  |  | 224 340 227 |  |  |
-| + Français à l'étranger | PLF 2023 | 227 453 663 | \+1,44 % |  | 227 223 663 | \+1,29 % |  |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | LFI 2022 | 224 215 227 |  |  | 224 340 227 |  |  |
+| + | PLF 2023 | 227 453 663 | \+1,44 % |  | 227 223 663 | \+1,29 % |  |
 | 02 – Accès des élèves français au réseau AEFE | LFI 2022 | 95 520 225 |  |  | 95 520 225 |  |  |
 | + | PLF 2023 | 105 750 000 | \+10,71 % |  | 105 750 000 | \+10,71 % |  |
 | 03 – Instruction des demandes de visa | LFI 2022 | 54 184 841 |  |  | 54 184 841 |  |  |
@@ -3860,8 +3860,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 8 705 983 | 92 451 020 | 101 157 003 | 0 |
 | 05 – Agence pour l'enseignement français à l'étranger | LFI 2022 | 0 | 416 928 726 | 0 | 416 928 726 | 0 |
 | + | PLF 2023 | 0 | 446 928 726 | 0 | 446 928 726 | 0 |
-| 06 – Dépenses de personnel concourant au programme | LFI 2022 | 70 678 650 | 0 | 0 | 70 678 650 | 0 |
-| + "Diplomatie culturelle et d'influence" | PLF 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2022 | 70 678 650 | 0 | 0 | 70 678 650 | 0 |
+| + | PLF 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
 | 07 – Diplomatie économique et attractivité | LFI 2022 | 0 | 28 691 020 | 2 178 500 | 30 869 520 | 0 |
 | + | PLF 2023 | 0 | 0 | 11 985 607 | 11 985 607 | 0 |
 | Totaux | LFI 2022 | 70 678 650 | 522 766 296 | 137 367 398 | 730 812 344 | 2 000 000 |
@@ -3885,8 +3885,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 8 705 983 | 92 451 020 | 101 157 003 | 0 |
 | 05 – Agence pour l'enseignement français à l'étranger | LFI 2022 | 0 | 416 928 726 | 0 | 416 928 726 | 0 |
 | + | PLF 2023 | 0 | 446 928 726 | 0 | 446 928 726 | 0 |
-| 06 – Dépenses de personnel concourant au programme | LFI 2022 | 70 678 650 | 0 | 0 | 70 678 650 | 0 |
-| + "Diplomatie culturelle et d'influence" | PLF 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2022 | 70 678 650 | 0 | 0 | 70 678 650 | 0 |
+| + | PLF 2023 | 72 584 671 | 0 | 0 | 72 584 671 | 0 |
 | 07 – Diplomatie économique et attractivité | LFI 2022 | 0 | 28 691 020 | 2 178 500 | 30 869 520 | 0 |
 | + | PLF 2023 | 0 | 0 | 11 985 607 | 11 985 607 | 0 |
 | Totaux | LFI 2022 | 70 678 650 | 522 766 296 | 137 367 398 | 730 812 344 | 2 000 000 |

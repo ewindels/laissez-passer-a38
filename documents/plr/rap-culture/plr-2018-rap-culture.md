@@ -757,8 +757,8 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Monuments Historiques et patrimoine monumental (libellé modifié) | Prévision LFI 2018 | 40 839 115 | 102 796 968 | 177 947 324 | 54 949 395 | 376 532 802 | 379 682 802 |
 | + | Consommation 2018 | 37 632 895 | 66 276 983 | 143 216 904 | 93 983 628 | 341 110 410 |  |
-| 02 – Architecture et espaces protégés | Prévision LFI 2018 | 17 621 775 |  | 13 823 500 | 685 313 | 32 130 588 | 32 480 588 |
-| + (libellé modifié) | Consommation 2018 | 22 078 943 | -14 541 | 9 236 428 | 930 488 | 32 231 318 |  |
+| 02 – Architecture et espaces protégés (libellé modifié) | Prévision LFI 2018 | 17 621 775 |  | 13 823 500 | 685 313 | 32 130 588 | 32 480 588 |
+| + | Consommation 2018 | 22 078 943 | -14 541 | 9 236 428 | 930 488 | 32 231 318 |  |
 | 03 – Patrimoine des musées de France | Prévision LFI 2018 | 285 731 257 | 11 403 293 | 26 844 959 | 13 417 486 | 337 396 995 | 337 796 995 |
 | + | Consommation 2018 | 290 965 957 | 5 327 773 | 27 511 369 | 18 916 465 | 342 721 564 |  |
 | 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI 2018 | 17 586 543 | 9 541 200 | 5 480 050 |  | 32 607 793 | 33 457 793 |
@@ -788,8 +788,8 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Monuments Historiques et patrimoine monumental (libellé modifié) | Prévision LFI 2018 | 40 552 667 | 77 995 248 | 164 410 979 | 49 949 395 | 332 908 289 | 338 458 289 |
 | + | Consommation 2018 | 38 136 577 | 85 588 419 | 122 201 778 | 81 556 050 | 327 482 824 |  |
-| 02 – Architecture et espaces protégés | Prévision LFI 2018 | 17 621 775 |  | 13 823 500 | 685 313 | 32 130 588 | 32 580 588 |
-| + (libellé modifié) | Consommation 2018 | 21 296 115 | 45 273 | 8 640 453 | 930 488 | 30 912 329 |  |
+| 02 – Architecture et espaces protégés (libellé modifié) | Prévision LFI 2018 | 17 621 775 |  | 13 823 500 | 685 313 | 32 130 588 | 32 580 588 |
+| + | Consommation 2018 | 21 296 115 | 45 273 | 8 640 453 | 930 488 | 30 912 329 |  |
 | 03 – Patrimoine des musées de France | Prévision LFI 2018 | 284 336 204 | 14 095 932 | 26 844 959 | 25 417 486 | 350 694 581 | 351 094 581 |
 | + | Consommation 2018 | 285 548 221 | 9 482 962 | 24 066 245 | 31 322 395 | 350 419 823 |  |
 | 04 – Patrimoine archivistique et célébrations nationales | Prévision LFI 2018 | 13 411 024 | 17 645 113 | 5 480 050 |  | 36 536 187 | 37 386 187 |
@@ -1070,9 +1070,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Monuments Historiques et patrimoine monumental(libellé | Prévision LFI |  | 376 532 802 | 379 682 802 |  | 332 908 289 | 338 458 289 |
+| 01 – Monuments Historiques et patrimoine monumental(libellé modifié) | Prévision LFI |  | 376 532 802 | 379 682 802 |  | 332 908 289 | 338 458 289 |
 | + | Consommation |  | 341 110 410 | 341 110 410 |  | 327 482 824 | 327 482 824 |
-| + modifié) |  |  |  |  |  |  |  |
 | 02 – Architecture et espaces protégés(libellé modifié) | Prévision LFI |  | 32 130 588 | 32 480 588 |  | 32 130 588 | 32 580 588 |
 | + | Consommation |  | 32 231 318 | 32 231 318 |  | 30 912 329 | 30 912 329 |
 | 03 – Patrimoine des musées de France | Prévision LFI |  | 337 396 995 | 337 796 995 |  | 350 694 581 | 351 094 581 |
@@ -6037,10 +6036,10 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2018 | 273 482 387 | 51 489 000 | 404 325 498 | 10 166 000 | 739 462 885 | 739 462 885 |
-| + et à la diffusion du spectacle vivant | Consommation 2018 | 274 151 090 | 1 160 135 | 400 653 754 | 67 665 740 | 743 630 719 |  |
-| 02 – Soutien à la création, à la production | Prévision LFI 2018 | 16 676 756 | 38 452 000 | 50 964 950 | 2 960 000 | 109 053 706 | 109 253 706 |
-| + et à la diffusion des arts plastiques | Consommation 2018 | 17 391 565 | 37 583 818 | 46 026 273 | 5 680 700 | 106 682 356 |  |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2018 | 273 482 387 | 51 489 000 | 404 325 498 | 10 166 000 | 739 462 885 | 739 462 885 |
+| + | Consommation 2018 | 274 151 090 | 1 160 135 | 400 653 754 | 67 665 740 | 743 630 719 |  |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2018 | 16 676 756 | 38 452 000 | 50 964 950 | 2 960 000 | 109 053 706 | 109 253 706 |
+| + | Consommation 2018 | 17 391 565 | 37 583 818 | 46 026 273 | 5 680 700 | 106 682 356 |  |
 | Total des AE prévues en LFI |  | 290 159 143 | 89 941 000 | 455 290 448 | 13 126 000 | 848 516 591 | 848 716 591 |
 | Ouvertures par voie de FDC et ADP |  | \+430 738 |  |  |  | \+430 738 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+25 189 455 |  |  |  | \+25 189 455 |  |
@@ -6055,10 +6054,10 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2018 | 273 482 387 | 23 039 000 | 397 628 498 | 10 766 000 | 704 915 885 | 704 915 885 |
-| + et à la diffusion du spectacle vivant | Consommation 2018 | 274 339 285 | 1 283 938 | 393 128 422 | 52 766 740 | 721 518 385 |  |
-| 02 – Soutien à la création, à la production | Prévision LFI 2018 | 16 276 564 | 6 402 000 | 48 339 950 | 2 960 000 | 73 978 514 | 74 178 514 |
-| + et à la diffusion des arts plastiques | Consommation 2018 | 16 891 704 | 4 622 176 | 47 070 763 | 5 680 700 | 74 265 343 |  |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2018 | 273 482 387 | 23 039 000 | 397 628 498 | 10 766 000 | 704 915 885 | 704 915 885 |
+| + | Consommation 2018 | 274 339 285 | 1 283 938 | 393 128 422 | 52 766 740 | 721 518 385 |  |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2018 | 16 276 564 | 6 402 000 | 48 339 950 | 2 960 000 | 73 978 514 | 74 178 514 |
+| + | Consommation 2018 | 16 891 704 | 4 622 176 | 47 070 763 | 5 680 700 | 74 265 343 |  |
 | Total des CP prévus en LFI |  | 289 758 951 | 29 441 000 | 445 968 448 | 13 726 000 | 778 894 399 | 779 094 399 |
 | Ouvertures par voie de FDC et ADP |  | \+430 738 |  |  |  | \+430 738 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+20 260 996 |  |  |  | \+20 260 996 |  |
@@ -6078,10 +6077,10 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2017 | 275 232 387 | 22 000 000 | 399 091 016 | 10 166 000 | 706 489 403 | 706 489 403 |
-| + et à la diffusion du spectacle vivant | Consommation 2017 | 281 238 986 | 1 692 810 | 394 441 655 | 23 983 420 |  | 701 356 871 |
-| 02 – Soutien à la création, à la production | Prévision LFI 2017 | 16 367 256 | 21 586 834 | 49 623 950 | 2 960 000 | 90 538 040 | 90 738 040 |
-| + et à la diffusion des arts plastiques | Consommation 2017 | 17 224 932 | 13 802 344 | 43 800 031 | 4 303 608 |  | 79 130 915 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2017 | 275 232 387 | 22 000 000 | 399 091 016 | 10 166 000 | 706 489 403 | 706 489 403 |
+| + | Consommation 2017 | 281 238 986 | 1 692 810 | 394 441 655 | 23 983 420 |  | 701 356 871 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2017 | 16 367 256 | 21 586 834 | 49 623 950 | 2 960 000 | 90 538 040 | 90 738 040 |
+| + | Consommation 2017 | 17 224 932 | 13 802 344 | 43 800 031 | 4 303 608 |  | 79 130 915 |
 | Total des AE prévues en LFI |  | 291 599 643 | 43 586 834 | 448 714 966 | 13 126 000 | 797 027 443 | 797 227 443 |
 | Total des AE consommées |  | 298 463 918 | 15 495 154 | 438 241 686 | 28 287 028 |  | 780 487 786 |
 <!-- /tableau -->
@@ -6093,10 +6092,10 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2017 | 275 232 387 | 15 050 000 | 397 626 322 | 13 366 000 | 701 274 709 | 701 274 709 |
-| + et à la diffusion du spectacle vivant | Consommation 2017 | 280 877 247 | 2 913 827 | 393 465 274 | 24 603 420 |  | 701 859 768 |
-| 02 – Soutien à la création, à la production | Prévision LFI 2017 | 16 335 357 | 8 266 834 | 49 623 950 | 2 960 000 | 77 186 141 | 77 736 141 |
-| + et à la diffusion des arts plastiques | Consommation 2017 | 16 903 796 | 14 361 074 | 46 777 949 | 4 303 608 |  | 82 346 427 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2017 | 275 232 387 | 15 050 000 | 397 626 322 | 13 366 000 | 701 274 709 | 701 274 709 |
+| + | Consommation 2017 | 280 877 247 | 2 913 827 | 393 465 274 | 24 603 420 |  | 701 859 768 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2017 | 16 335 357 | 8 266 834 | 49 623 950 | 2 960 000 | 77 186 141 | 77 736 141 |
+| + | Consommation 2017 | 16 903 796 | 14 361 074 | 46 777 949 | 4 303 608 |  | 82 346 427 |
 | Total des CP prévus en LFI |  | 291 567 744 | 23 316 834 | 447 250 272 | 16 326 000 | 778 460 850 | 779 010 850 |
 | Total des CP consommés |  | 297 781 043 | 17 274 901 | 440 243 223 | 28 907 028 |  | 784 206 195 |
 <!-- /tableau -->
@@ -6282,10 +6281,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la | Prévision LFI |  | 739 462 885 | 739 462 885 |  | 704 915 885 | 704 915 885 |
-| + production et à la diffusion du spectacle vivant | Consommation |  | 743 630 719 | 743 630 719 |  | 721 518 385 | 721 518 385 |
-| 02 – Soutien à la création, à la | Prévision LFI |  | 109 053 706 | 109 253 706 |  | 73 978 514 | 74 178 514 |
-| + production et à la diffusion des arts plastiques | Consommation |  | 106 682 356 | 106 682 356 |  | 74 265 343 | 74 265 343 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI |  | 739 462 885 | 739 462 885 |  | 704 915 885 | 704 915 885 |
+| + | Consommation |  | 743 630 719 | 743 630 719 |  | 721 518 385 | 721 518 385 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI |  | 109 053 706 | 109 253 706 |  | 73 978 514 | 74 178 514 |
+| + | Consommation |  | 106 682 356 | 106 682 356 |  | 74 265 343 | 74 265 343 |
 | Total des crédits prévus en LFI |  |  | 848 516 591 | 848 716 591 |  | 778 894 399 | 779 094 399 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+25 620 193 | \+25 620 193 | 0 | \+20 691 734 | \+20 691 734 |
 | Total des crédits ouverts |  | 0 | 874 136 784 | 874 136 784 | 0 | 799 586 133 | 799 586 133 |
@@ -9550,18 +9549,16 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2018 |  | 141 662 026 | 20 207 846 | 94 189 936 | 8 896 581 | 264 956 389 | 266 056 389 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2018 |  | 141 662 026 | 20 207 846 | 94 189 936 | 8 896 581 | 264 956 389 | 266 056 389 |
 | + | Consommation 2018 |  | 137 647 893 | 5 027 163 | 78 343 118 | 19 077 953 | 240 096 127 |  |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2018 |  | 4 000 000 | 2 000 000 | 162 158 153 |  | 168 158 153 | 168 158 153 |
 | + | Consommation 2018 |  | 17 224 054 | 52 235 | 136 682 748 |  | 153 959 037 |  |
 | 06 – Action culturelle internationale | Prévision LFI 2018 |  |  |  | 8 187 159 |  | 8 187 159 | 8 187 159 |
 | + | Consommation 2018 |  | 687 169 |  | 5 694 420 |  | 6 381 589 |  |
 | 07 – Fonctions de soutien du ministère | Prévision LFI 2018 | 711 388 328 | 73 631 709 | 9 906 420 |  |  | 794 926 457 | 795 502 457 |
 | + | Consommation 2018 | 708 990 424 | 82 178 718 | 13 667 337 | 582 405 | 853 000 | 806 271 884 |  |
-| 08 – Développement et professionnalisation de l'emploi dans | Prévision LFI 2018 |  |  |  | 90 000 000 |  | 90 000 000 | 90 888 437 |
+| 08 – Développement et professionnalisation de l'emploi dans le spectacle | Prévision LFI 2018 |  |  |  | 90 000 000 |  | 90 000 000 | 90 888 437 |
 | + | Consommation 2018 |  | 107 000 |  | 18 624 000 |  | 18 731 000 |  |
-| + le spectacle |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 711 388 328 | 219 293 735 | 32 114 266 | 354 535 248 | 8 896 581 | 1 326 228 158 | 1 328 792 595 |
 | Ouvertures par voie de FDC et ADP |  | \+24 820 | \+2 051 301 |  |  |  | \+2 076 121 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | -1 223 458 | -96 335 342 |  |  |  | -97 558 800 |  |
@@ -9576,18 +9573,16 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2018 |  | 141 662 026 | 22 504 914 | 92 239 936 | 8 896 581 | 265 303 457 | 266 903 457 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2018 |  | 141 662 026 | 22 504 914 | 92 239 936 | 8 896 581 | 265 303 457 | 266 903 457 |
 | + | Consommation 2018 |  | 137 814 756 | 5 090 394 | 75 898 343 | 16 877 953 | 235 681 446 |  |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2018 |  | 4 000 000 | 2 000 000 | 162 158 153 |  | 168 158 153 | 168 158 153 |
 | + | Consommation 2018 |  | 15 600 624 | 243 023 | 134 466 708 |  | 150 310 355 |  |
 | 06 – Action culturelle internationale | Prévision LFI 2018 |  |  |  | 8 187 159 |  | 8 187 159 | 8 187 159 |
 | + | Consommation 2018 |  | 685 022 |  | 5 949 559 |  | 6 634 581 |  |
 | 07 – Fonctions de soutien du ministère | Prévision LFI 2018 | 711 388 328 | 71 484 918 | 11 224 239 |  |  | 794 097 485 | 794 673 485 |
 | + | Consommation 2018 | 708 990 424 | 81 238 030 | 15 970 528 | 582 405 | 853 000 | 807 634 387 |  |
-| 08 – Développement et professionnalisation de l'emploi dans | Prévision LFI 2018 |  |  |  | 25 000 000 |  | 25 000 000 | 25 888 437 |
+| 08 – Développement et professionnalisation de l'emploi dans le spectacle | Prévision LFI 2018 |  |  |  | 25 000 000 |  | 25 000 000 | 25 888 437 |
 | + | Consommation 2018 |  | 80 000 |  | 18 624 000 |  | 18 704 000 |  |
-| + le spectacle |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 711 388 328 | 217 146 944 | 35 729 153 | 287 585 248 | 8 896 581 | 1 260 746 254 | 1 263 810 691 |
 | Ouvertures par voie de FDC et ADP |  | \+24 820 | \+2 551 301 |  |  |  | \+2 576 121 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | -1 223 458 | -38 225 748 |  |  |  | -39 449 206 |  |
@@ -9607,18 +9602,16 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2017 |  | 142 586 369 | 14 850 000 | 97 668 936 | 8 896 581 | 264 001 886 | 264 001 886 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2017 |  | 142 586 369 | 14 850 000 | 97 668 936 | 8 896 581 | 264 001 886 | 264 001 886 |
 | + | Consommation 2017 |  | 143 866 813 | 2 917 371 | 77 400 960 | 23 802 976 |  | 247 988 120 |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2017 |  |  |  | 119 168 406 |  | 119 168 406 | 119 168 406 |
 | + | Consommation 2017 |  | 2 284 462 | 0 | 107 231 302 | 0 |  | 109 515 764 |
 | 06 – Action culturelle internationale | Prévision LFI 2017 |  |  |  | 8 392 159 |  | 8 392 159 | 8 392 159 |
 | + | Consommation 2017 |  | 449 956 |  | 5 346 744 |  |  | 5 796 700 |
 | 07 – Fonctions de soutien du ministère | Prévision LFI 2017 | 696 703 840 | 76 267 103 | 11 477 323 |  |  | 784 448 266 | 785 428 266 |
 | + | Consommation 2017 | 696 773 637 | 87 536 014 | 37 040 335 | 285 667 | 940 000 |  | 822 575 653 |
-| 08 – Développement et professionnalisation de l'emploi dans | Prévision LFI 2017 |  |  |  | 90 000 000 |  | 90 000 000 | 90 000 000 |
+| 08 – Développement et professionnalisation de l'emploi dans le spectacle | Prévision LFI 2017 |  |  |  | 90 000 000 |  | 90 000 000 | 90 000 000 |
 | + | Consommation 2017 |  |  |  | 10 170 000 |  |  | 10 170 000 |
-| + le spectacle |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 696 703 840 | 218 853 472 | 26 327 323 | 315 229 501 | 8 896 581 | 1 266 010 717 | 1 266 990 717 |
 | Total des AE consommées |  | 696 773 637 | 234 137 245 | 39 957 706 | 200 434 673 | 24 742 976 |  | 1 196 046 237 |
 <!-- /tableau -->
@@ -9630,18 +9623,16 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2017 |  | 142 586 369 | 25 350 000 | 97 468 936 | 8 896 581 | 274 301 886 | 276 151 886 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2017 |  | 142 586 369 | 25 350 000 | 97 468 936 | 8 896 581 | 274 301 886 | 276 151 886 |
 | + | Consommation 2017 |  | 143 669 397 | 9 495 011 | 80 192 252 | 18 292 976 |  | 251 649 636 |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2017 |  |  |  | 119 168 406 |  | 119 168 406 | 119 168 406 |
 | + | Consommation 2017 |  | 2 222 798 | 126 137 | 107 714 197 | 740 000 |  | 110 803 132 |
 | 06 – Action culturelle internationale | Prévision LFI 2017 |  |  |  | 8 392 159 |  | 8 392 159 | 8 392 159 |
 | + | Consommation 2017 |  | 527 195 |  | 5 368 446 |  |  | 5 895 641 |
 | 07 – Fonctions de soutien du ministère | Prévision LFI 2017 | 696 703 840 | 70 126 875 | 9 574 239 |  |  | 776 404 954 | 777 384 954 |
 | + | Consommation 2017 | 696 773 637 | 84 580 622 | 26 095 079 | 292 667 | 940 000 |  | 808 682 005 |
-| 08 – Développement et professionnalisation de l'emploi dans | Prévision LFI 2017 |  |  |  | 55 000 000 |  | 55 000 000 | 55 000 000 |
+| 08 – Développement et professionnalisation de l'emploi dans le spectacle | Prévision LFI 2017 |  |  |  | 55 000 000 |  | 55 000 000 | 55 000 000 |
 | + | Consommation 2017 |  |  |  | 10 170 000 |  |  | 10 170 000 |
-| + le spectacle |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 696 703 840 | 212 713 244 | 34 924 239 | 280 029 501 | 8 896 581 | 1 233 267 405 | 1 236 097 405 |
 | Total des CP consommés |  | 696 773 637 | 231 000 012 | 35 716 227 | 203 737 562 | 19 972 976 |  | 1 187 200 414 |
 <!-- /tableau -->
@@ -9822,18 +9813,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et insertion | Prévision LFI |  | 264 956 389 | 266 056 389 |  | 265 303 457 | 266 903 457 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI |  | 264 956 389 | 266 056 389 |  | 265 303 457 | 266 903 457 |
 | + | Consommation |  | 240 096 127 | 240 096 127 |  | 235 681 446 | 235 681 446 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 168 158 153 | 168 158 153 |  | 168 158 153 | 168 158 153 |
 | + | Consommation |  | 153 959 037 | 153 959 037 |  | 150 310 355 | 150 310 355 |
 | 06 – Action culturelle internationale | Prévision LFI |  | 8 187 159 | 8 187 159 |  | 8 187 159 | 8 187 159 |
 | + | Consommation |  | 6 381 589 | 6 381 589 |  | 6 634 581 | 6 634 581 |
 | 07 – Fonctions de soutien du ministère | Prévision LFI | 711 388 328 | 83 538 129 | 795 502 457 | 711 388 328 | 82 709 157 | 794 673 485 |
 | + | Consommation | 708 990 424 | 97 281 460 | 806 271 884 | 708 990 424 | 98 643 963 | 807 634 387 |
-| 08 – Développement et professionnalisation de l'emploi dans | Prévision LFI |  | 90 000 000 | 90 888 437 |  | 25 000 000 | 25 888 437 |
+| 08 – Développement et professionnalisation de l'emploi dans le spectacle | Prévision LFI |  | 90 000 000 | 90 888 437 |  | 25 000 000 | 25 888 437 |
 | + | Consommation |  | 18 731 000 | 18 731 000 |  | 18 704 000 | 18 704 000 |
-| + le spectacle |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 711 388 328 | 614 839 830 | 1 328 792 595 | 711 388 328 | 549 357 926 | 1 263 810 691 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -1 198 638 | -94 284 041 | -95 482 679 | -1 198 638 | -35 674 447 | -36 873 085 |
 | Total des crédits ouverts |  | 710 189 690 | 520 555 789 | 1 230 745 479 | 710 189 690 | 513 683 479 | 1 223 873 169 |

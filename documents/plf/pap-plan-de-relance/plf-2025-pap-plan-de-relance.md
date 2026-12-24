@@ -259,9 +259,8 @@ Ces différents résultats devraient être complétés à l’automne par une é
 | 02 – Souveraineté technologique et résilience | LFI 2024 |  |  |  | 27 400 000 |  |  |
 | + | PLF 2025 |  |  |  | 13 537 336 | -50,59 % |  |
 | 03 – Plan de soutien à l'export | LFI 2024 |  |  |  | 8 000 000 | -100,00 % |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation | LFI 2024 |  |  |  | 20 585 600 |  |  |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2024 |  |  |  | 20 585 600 |  |  |
 | + | PLF 2025 |  |  |  | 15 724 552 | -23,61 % |  |
-| + des administrations régaliennes |  |  |  |  |  |  |  |
 | 06 – Commandes militaires | LFI 2024 |  |  |  | 10 000 000 |  |  |
 | + | PLF 2025 |  |  |  | 39 738 112 | \+297,38 % |  |
 | 364 – Cohésion | LFI 2024 |  |  |  | 178 900 000 | -100,00 % |  |
@@ -1464,9 +1463,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 03 – Plan de soutien à l'export | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
-| + régaliennes |  |  |  |  |  |  |
 | 06 – Commandes militaires | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | Totaux | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
@@ -1484,9 +1482,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 0 | 13 537 336 | 13 537 336 | 0 |
 | 03 – Plan de soutien à l'export | LFI 2024 | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | LFI 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 0 |
 | + | PLF 2025 | 7 040 176 | 8 684 376 | 0 | 15 724 552 | 0 |
-| + régaliennes |  |  |  |  |  |  |
 | 06 – Commandes militaires | LFI 2024 | 0 | 10 000 000 | 0 | 10 000 000 | 0 |
 | + | PLF 2025 | 0 | 39 738 112 | 0 | 39 738 112 | 0 |
 | Totaux | LFI 2024 | 231 982 | 28 691 485 | 37 062 133 | 65 985 600 | 0 |

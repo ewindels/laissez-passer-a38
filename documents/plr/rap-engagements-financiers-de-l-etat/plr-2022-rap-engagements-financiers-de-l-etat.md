@@ -1797,8 +1797,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  |  | 0 |  |  | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI |  | 18 000 000 | 18 000 000 |  | 18 000 000 | 18 000 000 |
 | + | Consommation |  | 2 882 227 | 2 882 227 |  | 2 882 227 | 2 882 227 |
-| › 04.07 – CAP Francexport et CAP | Prévision LFI |  |  | 0 |  |  | 0 |
-| + Francexport + | Consommation |  |  | 0 |  |  | 0 |
+| › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 05 – Autres garanties | Prévision LFI |  | 514 009 318 | 514 009 318 |  | 514 009 318 | 514 009 318 |
 | + | Consommation |  | 26 348 579 | 26 348 579 |  | 26 348 579 | 26 348 579 |
 | Total des crédits prévus en LFI * |  | 0 | 3 500 909 318 | 3 500 909 318 | 0 | 3 500 909 318 | 3 500 909 318 |
@@ -2077,12 +2077,12 @@ ACTION 04 – Développement international de l'économie française
 | + | Réalisation |  | 1 854 841 | 1 854 841 |  | 1 854 841 | 1 854 841 |
 | › 04.04 – Garantie du risque économique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
 | + | Réalisation |  |  | 0 |  |  | 0 |
-| › 04.05 – Garanties de taux d'intérêt | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
-| + Natixis | Réalisation |  |  | 0 |  |  | 0 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI y.c. FdC et AdP |  | 18 000 000 | 18 000 000 |  | 18 000 000 | 18 000 000 |
 | + | Réalisation |  | 2 882 227 | 2 882 227 |  | 2 882 227 | 2 882 227 |
-| › 04.07 – CAP Francexport et CAP | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
-| + Francexport + | Réalisation |  |  | 0 |  |  | 0 |
+| › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -198,9 +198,8 @@ Enfin le CAS contribue au désendettement de l’État, une partie du produit de
 | + | Exécution | 1 564 907 266 | 1 533 752 017 | 1 533 300 508 | \+31 606 758 |
 | 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 26 180 665 | 26 180 665 |  |
 | + | Exécution |  | 26 180 665 | 26 180 665 |  |
-| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la | Prévision LFI |  | 776 777 533 | 776 777 533 |  |
+| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI |  | 776 777 533 | 776 777 533 |  |
 | + | Exécution |  | 778 796 967 | 778 345 458 |  |
-| + sécurité et de la circulation routières |  |  |  |  |  |
 | 755 - Désendettement de l'État | Prévision LFI |  | 724 878 191 | 724 878 191 |  |
 | + | Exécution |  | 728 774 385 | 728 774 385 |  |
 | Total et solde | Prévision LFI | 1 864 195 831 | 1 864 176 496 | 1 864 176 496 | \+19 335 |
@@ -299,12 +298,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 26 200 000 | 26 180 665 | 26 200 000 | 26 180 665 |
 | 01 – Déploiement du procès-verbal électronique | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 180 665 | 26 200 000 | 26 180 665 |
 | + | Consommation | 26 200 000 | 26 180 665 | 26 200 000 | 26 180 665 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 666 844 266 | 776 777 533 | 666 844 266 | 776 777 533 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI y.c. FdC et AdP | 666 844 266 | 776 777 533 | 666 844 266 | 776 777 533 |
 | + | Consommation | 737 115 830 | 778 796 967 | 735 665 422 | 778 345 458 |
-| + circulation routières |  |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 666 844 266 | 776 777 533 | 666 844 266 | 776 777 533 |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI y.c. FdC et AdP | 666 844 266 | 776 777 533 | 666 844 266 | 776 777 533 |
 | + | Consommation | 737 115 830 | 778 796 967 | 735 665 422 | 778 345 458 |
-| + circulation routières |  |  |  |  |  |
 | 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 627 390 199 | 724 878 191 | 627 390 199 | 724 878 191 |
 | + | Consommation | 715 137 656 | 728 774 385 | 715 137 656 | 728 774 385 |
 | 01 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 627 390 199 | 724 878 191 | 627 390 199 | 724 878 191 |
@@ -570,8 +567,7 @@ La moyenne du taux de disponibilité en 2025 est de 83,3 %. La reprise des trava
 | 04 – Système d'information Education routière et permis de conduire | Prévision LFI 2025 | 24 250 000 | 13 450 000 |  | 37 700 000 | 37 700 000 |
 | + | Consommation 2025 | 19 735 448 | 22 155 380 |  | 41 890 829 |  |
 | Total des AE prévues en LFI 261 590 107 74 750 000 0 |  |  |  |  | 336 340 107 | 336 340 107 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 336 340 107 (hors titre 2) |  |  | 336 340 107 |  |
 | Total des AE consommées 280 377 143 48 118 185 3 230 529 |  |  |  |  | 331 725 856 |  |
 <!-- /tableau -->

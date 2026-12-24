@@ -1490,9 +1490,8 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 | + | Consommation 2021 | 13 544 838 | 4 222 385 |  | 2 828 048 |  | 20 595 270 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2021 |  | 25 400 000 |  |  | 2 549 089 | 27 949 089 | 27 949 089 |
 | + | Consommation 2021 |  | 25 094 574 |  |  | 2 116 205 | 27 210 779 |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2021 | 2 107 628 | 2 902 385 |  | 11 592 232 |  | 16 602 245 | 36 602 245 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2021 | 2 107 628 | 2 902 385 |  | 11 592 232 |  | 16 602 245 | 36 602 245 |
 | + | Consommation 2021 | 1 790 316 | 15 220 285 | 3 277 328 | 13 746 709 |  | 34 034 638 |  |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2021 | 17 074 327 | 31 665 044 |  |  |  | 48 739 371 | 49 489 371 |
 | + | Consommation 2021 | 14 960 936 | 32 385 649 | -187 288 | 635 678 |  | 47 794 975 |  |
 | Total des AE prévues en LFI |  | 236 548 927 | 287 023 697 | 148 039 738 | 46 721 305 | 2 549 089 | 720 882 756 | 742 332 756 |
@@ -1521,10 +1520,10 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 | + | Consommation 2021 | 13 544 838 | 4 802 835 |  | 3 294 721 |  | 21 642 394 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2021 |  | 25 400 000 |  |  | 2 549 089 | 27 949 089 | 27 949 089 |
 | + | Consommation 2021 |  | 25 094 574 |  |  | 2 116 205 | 27 210 779 |  |
-| 15 – Mission interministérielle de | Prévision LFI 2021 | 2 107 628 | 2 902 385 |  | 11 592 232 |  | 16 602 245 | 36 602 245 |
-| + lutte contre les drogues et les conduites addictives | Consommation 2021 | 1 790 316 | 15 584 697 | 4 005 840 | 13 852 916 |  | 35 233 769 |  |
-| 16 – Coordination de la politique | Prévision LFI 2021 | 17 074 327 | 28 503 044 |  |  |  | 45 577 371 | 46 327 371 |
-| + numérique | Consommation 2021 | 14 960 936 | 67 270 766 | 147 522 | 183 983 |  | 82 563 208 |  |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2021 | 2 107 628 | 2 902 385 |  | 11 592 232 |  | 16 602 245 | 36 602 245 |
+| + | Consommation 2021 | 1 790 316 | 15 584 697 | 4 005 840 | 13 852 916 |  | 35 233 769 |  |
+| 16 – Coordination de la politique numérique | Prévision LFI 2021 | 17 074 327 | 28 503 044 |  |  |  | 45 577 371 | 46 327 371 |
+| + | Consommation 2021 | 14 960 936 | 67 270 766 | 147 522 | 183 983 |  | 82 563 208 |  |
 | Total des CP prévus en LFI 236 548 927 299 527 108 122 699 592 46 037 746 2 549 089 |  |  |  |  |  |  | 707 362 462 | 728 812 462 |
 | Ouvertures / annulations +55 926 +59 560 800 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+59 616 726 |  |
 | Ouvertures / annulations +1 387 990 +22 186 106 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+23 574 096 |  |
@@ -1556,9 +1555,8 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 | + | Consommation 2020 | 13 514 016 | 4 210 771 |  | 3 200 381 |  |  | 20 925 167 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2020 |  | 25 150 000 |  |  | 2 837 595 | 27 987 595 | 27 987 595 |
 | + | Consommation 2020 |  | 24 854 791 |  |  | 2 392 171 |  | 27 246 962 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
 | + | Consommation 2020 | 1 877 313 | 16 697 148 | 5 847 891 | 14 049 584 |  |  | 38 471 936 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2020 | 14 714 047 | 29 594 596 |  |  |  | 44 308 643 | 44 708 643 |
 | + | Consommation 2020 | 13 752 978 | 70 173 294 | 1 177 597 | 229 600 |  |  | 85 333 469 |
 | Total des AE prévues en LFI 225 370 136 318 565 850 117 408 689 46 207 246 2 837 595 |  |  |  |  |  |  | 710 389 516 | 729 704 516 |
@@ -1587,9 +1585,8 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 | + | Consommation 2020 | 13 514 016 | 3 837 265 |  | 3 096 220 |  |  | 20 447 500 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2020 |  | 25 150 000 |  |  | 2 837 595 | 27 987 595 | 27 987 595 |
 | + | Consommation 2020 |  | 24 854 791 |  |  | 2 392 171 |  | 27 246 962 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
 | + | Consommation 2020 | 1 877 313 | 12 466 190 | 4 761 380 | 13 751 917 |  |  | 32 856 800 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2020 | 14 714 047 | 26 644 596 |  |  |  | 41 358 643 | 41 758 643 |
 | + | Consommation 2020 | 13 752 978 | 30 116 632 | 428 566 | 209 600 |  |  | 44 507 776 |
 | Total des CP prévus en LFI 225 370 136 298 843 656 117 172 322 45 807 513 2 837 595 |  |  |  |  |  |  | 690 031 222 | 709 346 222 |
@@ -1836,9 +1833,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation | 13 544 838 | 7 050 432 | 20 595 270 | 13 544 838 | 8 097 556 | 21 642 394 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI |  | 27 949 089 | 27 949 089 |  | 27 949 089 | 27 949 089 |
 | + | Consommation |  | 27 210 779 | 27 210 779 |  | 27 210 779 | 27 210 779 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI | 2 107 628 | 14 494 617 | 36 602 245 | 2 107 628 | 14 494 617 | 36 602 245 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI | 2 107 628 | 14 494 617 | 36 602 245 | 2 107 628 | 14 494 617 | 36 602 245 |
 | + | Consommation | 1 790 316 | 32 244 322 | 34 034 638 | 1 790 316 | 33 443 454 | 35 233 769 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI | 17 074 327 | 31 665 044 | 49 489 371 | 17 074 327 | 28 503 044 | 46 327 371 |
 | + | Consommation | 14 960 936 | 32 834 039 | 47 794 975 | 14 960 936 | 67 602 272 | 82 563 208 |
 | Total des crédits prévus en LFI * |  | 236 548 927 | 484 333 829 | 720 882 756 | 236 548 927 | 470 813 535 | 707 362 462 |
@@ -5542,8 +5538,8 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 | + | Consommation 2020 | 4 832 021 | 2 134 226 | 45 240 |  |  | 7 011 487 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2020 | 2 403 537 | 366 423 |  |  | 2 769 960 | 2 769 960 |
 | + | Consommation 2020 | 2 122 574 | 316 846 |  |  |  | 2 439 420 |
-| 13 – Commission du secret de la | Prévision LFI 2020 | 576 751 | 72 055 |  |  | 648 806 | 648 806 |
-| + Défense nationale | Consommation 2020 | 359 282 | 47 563 |  |  |  | 406 845 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2020 | 576 751 | 72 055 |  |  | 648 806 | 648 806 |
+| + | Consommation 2020 | 359 282 | 47 563 |  |  |  | 406 845 |
 | Total des AE prévues en LFI 48 405 597 14 379 446 150 000 37 565 893 |  |  |  |  |  | 100 500 936 | 100 500 936 |
 | Total des AE consommées 44 891 630 13 323 668 64 421 36 870 593 |  |  |  |  |  |  | 95 150 313 |
 <!-- /tableau -->
@@ -5569,8 +5565,8 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 | + | Consommation 2020 | 4 832 021 | 2 165 537 | 45 240 |  |  | 7 042 798 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2020 | 2 403 537 | 366 423 |  |  | 2 769 960 | 2 769 960 |
 | + | Consommation 2020 | 2 122 574 | 317 869 |  |  |  | 2 440 442 |
-| 13 – Commission du secret de la | Prévision LFI 2020 | 576 751 | 72 055 |  |  | 648 806 | 648 806 |
-| + Défense nationale | Consommation 2020 | 359 282 | 47 563 |  |  |  | 406 845 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2020 | 576 751 | 72 055 |  |  | 648 806 | 648 806 |
+| + | Consommation 2020 | 359 282 | 47 563 |  |  |  | 406 845 |
 | Total des CP prévus en LFI 48 405 597 14 798 172 150 000 37 565 893 |  |  |  |  |  | 100 919 662 | 100 919 662 |
 | Total des CP consommés 44 891 630 13 997 599 64 421 36 872 093 |  |  |  |  |  |  | 95 825 744 |
 <!-- /tableau -->
@@ -6923,12 +6919,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Activités obligatoires et traditionnelles | Prévision LFI |  | 47 160 906 | 47 160 906 |  | 18 206 978 | 18 206 978 |
-| + de la Présidence | Consommation |  | 9 345 765 | 9 345 765 |  | 1 326 748 | 1 326 748 |
-| 02 – Manifestations correspondant à | Prévision LFI |  | 56 963 073 | 56 963 073 |  | 19 065 407 | 19 065 407 |
-| + l'initiative propre de la Présidence | Consommation |  | 18 237 396 | 18 237 396 |  | 7 086 144 | 7 086 144 |
-| 03 – Fonctionnement du SGPFUE et « | Prévision LFI |  | 21 840 772 | 21 840 772 |  | 9 532 811 | 9 532 811 |
-| + biens collectifs » | Consommation |  | 8 864 140 | 8 864 140 |  | 1 297 866 | 1 297 866 |
+| 01 – Activités obligatoires et traditionnelles de la Présidence | Prévision LFI |  | 47 160 906 | 47 160 906 |  | 18 206 978 | 18 206 978 |
+| + | Consommation |  | 9 345 765 | 9 345 765 |  | 1 326 748 | 1 326 748 |
+| 02 – Manifestations correspondant à l'initiative propre de la Présidence | Prévision LFI |  | 56 963 073 | 56 963 073 |  | 19 065 407 | 19 065 407 |
+| + | Consommation |  | 18 237 396 | 18 237 396 |  | 7 086 144 | 7 086 144 |
+| 03 – Fonctionnement du SGPFUE et « biens collectifs » | Prévision LFI |  | 21 840 772 | 21 840 772 |  | 9 532 811 | 9 532 811 |
+| + | Consommation |  | 8 864 140 | 8 864 140 |  | 1 297 866 | 1 297 866 |
 | Total des crédits prévus en LFI * |  | 0 | 125 964 751 | 125 964 751 | 0 | 46 805 196 | 46 805 196 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -2 502 650 | -2 502 650 |  | -2 502 650 | -2 502 650 |
 | Total des crédits ouverts |  | 0 | 123 462 101 | 123 462 101 | 0 | 44 302 546 | 44 302 546 |

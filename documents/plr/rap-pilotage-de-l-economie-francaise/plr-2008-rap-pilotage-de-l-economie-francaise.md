@@ -138,8 +138,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 186 546 766 | 147 184 480 | 160 425 704 | 154 422 751 |
 | › 03 Elaboration de la législation fiscale (nouveau) | Prévision LFI y.c. FDC et ADP | 12 793 382 | 13 084 696 | 12 793 382 | 13 084 696 |
 | + | Consommation | 12 610 539 | 12 962 603 | 12 610 539 | 12 962 603 |
-| › 04 Moyens des programmes "accès et retour à l’emploi" et | Prévision LFI y.c. FDC et ADP |  | 20 063 107 |  | 20 063 087 |
-| + "accompagnement des mutations économiques et développement de l’emploi" (nouveau) | Consommation |  | 19 562 638 |  | 19 562 638 |
+| › 04 Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi" (nouveau) | Prévision LFI y.c. FDC et ADP |  | 20 063 107 |  | 20 063 087 |
+| + | Consommation |  | 19 562 638 |  | 19 562 638 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -1727,15 +1727,14 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la | Prévision LFI 2008 | 55 499 754 | 131 078 964 | 0 | 147 288 | 186 726 006 | 186 726 006 |
-| + | politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Consommation 2008 | 50 574 582 | 167 172 535 |  | 1 657 038 | 219 404 155 |  |
-| 02 | Développement international de | Prévision LFI 2008 | 133 614 028 | 34 776 834 | 2 500 000 |  | 170 890 862 | 170 890 862 |
-| + | l’économie française (nouveau) | Consommation 2008 | 122 445 385 | 22 231 588 | 2 507 507 | 0 | 147 184 480 |  |
-| 03 | Elaboration de la législation fiscale | Prévision LFI 2008 | 13 084 696 |  |  |  | 13 084 696 | 13 084 696 |
-| + | (nouveau) | Consommation 2008 | 12 962 603 |  |  |  | 12 962 603 |  |
-| 04 | Moyens des programmes "accès et | Prévision LFI 2008 | 18 238 795 | 1 824 312 |  |  | 20 063 107 | 20 063 107 |
-| + | retour à l’emploi" et | Consommation 2008 | 17 826 472 | 1 736 166 |  |  | 19 562 638 |  |
-| + | "accompagnement des mutations économiques et développement de l’emploi" (nouveau) |  |  |  |  |  |  |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2008 | 55 499 754 | 131 078 964 | 0 | 147 288 | 186 726 006 | 186 726 006 |
+| + |  | Consommation 2008 | 50 574 582 | 167 172 535 |  | 1 657 038 | 219 404 155 |  |
+| 02 | Développement international de l’économie française (nouveau) | Prévision LFI 2008 | 133 614 028 | 34 776 834 | 2 500 000 |  | 170 890 862 | 170 890 862 |
+| + |  | Consommation 2008 | 122 445 385 | 22 231 588 | 2 507 507 | 0 | 147 184 480 |  |
+| 03 | Elaboration de la législation fiscale (nouveau) | Prévision LFI 2008 | 13 084 696 |  |  |  | 13 084 696 | 13 084 696 |
+| + |  | Consommation 2008 | 12 962 603 |  |  |  | 12 962 603 |  |
+| 04 | Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi" (nouveau) | Prévision LFI 2008 | 18 238 795 | 1 824 312 |  |  | 20 063 107 | 20 063 107 |
+| + |  | Consommation 2008 | 17 826 472 | 1 736 166 |  |  | 19 562 638 |  |
 | Total des AE prévues en LFI |  |  | 220 437 273 | 167 680 110 | 2 500 000 | 147 288 | 390 764 671 | 390 764 671 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -500 000 |  | \+45 502 917 |  | \+45 002 917 |  |
@@ -1750,15 +1749,14 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la | Prévision LFI 2008 | 55 499 754 | 130 924 947 | 0 | 147 372 | 186 572 073 | 186 572 073 |
-| + | politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Consommation 2008 | 50 574 582 | 165 406 751 |  | 1 657 038 | 217 638 371 |  |
-| 02 | Développement international de | Prévision LFI 2008 | 133 614 028 | 34 776 438 | 2 500 000 |  | 170 890 466 | 170 890 466 |
-| + | l’économie française (nouveau) | Consommation 2008 | 122 445 385 | 29 594 539 | 2 370 454 | 12 373 | 154 422 751 |  |
-| 03 | Elaboration de la législation fiscale | Prévision LFI 2008 | 13 084 696 |  |  |  | 13 084 696 | 13 084 696 |
-| + | (nouveau) | Consommation 2008 | 12 962 603 |  |  |  | 12 962 603 |  |
-| 04 | Moyens des programmes "accès et | Prévision LFI 2008 | 18 238 795 | 1 824 292 |  |  | 20 063 087 | 20 063 087 |
-| + | retour à l’emploi" et | Consommation 2008 | 17 826 472 | 1 736 166 |  |  | 19 562 638 |  |
-| + | "accompagnement des mutations économiques et développement de l’emploi" (nouveau) |  |  |  |  |  |  |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2008 | 55 499 754 | 130 924 947 | 0 | 147 372 | 186 572 073 | 186 572 073 |
+| + |  | Consommation 2008 | 50 574 582 | 165 406 751 |  | 1 657 038 | 217 638 371 |  |
+| 02 | Développement international de l’économie française (nouveau) | Prévision LFI 2008 | 133 614 028 | 34 776 438 | 2 500 000 |  | 170 890 466 | 170 890 466 |
+| + |  | Consommation 2008 | 122 445 385 | 29 594 539 | 2 370 454 | 12 373 | 154 422 751 |  |
+| 03 | Elaboration de la législation fiscale (nouveau) | Prévision LFI 2008 | 13 084 696 |  |  |  | 13 084 696 | 13 084 696 |
+| + |  | Consommation 2008 | 12 962 603 |  |  |  | 12 962 603 |  |
+| 04 | Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi" (nouveau) | Prévision LFI 2008 | 18 238 795 | 1 824 292 |  |  | 20 063 087 | 20 063 087 |
+| + |  | Consommation 2008 | 17 826 472 | 1 736 166 |  |  | 19 562 638 |  |
 | Total des CP prévus en LFI |  |  | 220 437 273 | 167 525 677 | 2 500 000 | 147 372 | 390 610 322 | 390 610 322 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -500 000 |  | \+31 597 192 |  | \+31 097 192 |  |
@@ -1778,12 +1776,12 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la | Prévision LFI 2007 | 50 913 371 | 152 338 155 |  | 149 019 | 203 400 545 | 203 400 545 |
-| + | politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Consommation 2007 | 48 388 716 | 170 408 244 |  | 330 000 |  | 219 126 960 |
-| 02 | Développement international de | Prévision LFI 2007 | 131 976 479 | 64 543 860 | 1 141 490 |  | 197 661 829 | 199 561 829 |
-| + | l’économie française (nouveau) | Consommation 2007 | 127 340 652 | 56 487 071 | 2 719 043 |  |  | 186 546 766 |
-| 03 | Elaboration de la législation fiscale | Prévision LFI 2007 | 12 793 382 |  |  |  | 12 793 382 | 12 793 382 |
-| + | (nouveau) | Consommation 2007 | 12 610 539 |  |  |  |  | 12 610 539 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2007 | 50 913 371 | 152 338 155 |  | 149 019 | 203 400 545 | 203 400 545 |
+| + |  | Consommation 2007 | 48 388 716 | 170 408 244 |  | 330 000 |  | 219 126 960 |
+| 02 | Développement international de l’économie française (nouveau) | Prévision LFI 2007 | 131 976 479 | 64 543 860 | 1 141 490 |  | 197 661 829 | 199 561 829 |
+| + |  | Consommation 2007 | 127 340 652 | 56 487 071 | 2 719 043 |  |  | 186 546 766 |
+| 03 | Elaboration de la législation fiscale (nouveau) | Prévision LFI 2007 | 12 793 382 |  |  |  | 12 793 382 | 12 793 382 |
+| + |  | Consommation 2007 | 12 610 539 |  |  |  |  | 12 610 539 |
 | Total des AE prévues en LFI |  |  | 195 683 232 | 216 882 015 | 1 141 490 | 149 019 | 413 855 756 | 415 755 756 |
 | Total des AE consommées |  |  | 188 339 907 | 226 895 315 | 2 719 043 | 330 000 |  | 418 284 265 |
 <!-- /tableau -->
@@ -1795,12 +1793,12 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la | Prévision LFI 2007 | 50 913 371 | 152 178 155 |  | 149 019 | 203 240 545 | 203 240 545 |
-| + | politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Consommation 2007 | 48 388 716 | 170 187 693 |  | 330 000 |  | 218 906 409 |
-| 02 | Développement international de | Prévision LFI 2007 | 131 976 479 | 36 263 721 | 1 141 375 |  | 169 381 575 | 171 281 575 |
-| + | l’économie française (nouveau) | Consommation 2007 | 127 340 652 | 30 503 144 | 2 581 908 |  |  | 160 425 704 |
-| 03 | Elaboration de la législation fiscale | Prévision LFI 2007 | 12 793 382 |  |  |  | 12 793 382 | 12 793 382 |
-| + | (nouveau) | Consommation 2007 | 12 610 539 |  |  |  |  | 12 610 539 |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2007 | 50 913 371 | 152 178 155 |  | 149 019 | 203 240 545 | 203 240 545 |
+| + |  | Consommation 2007 | 48 388 716 | 170 187 693 |  | 330 000 |  | 218 906 409 |
+| 02 | Développement international de l’économie française (nouveau) | Prévision LFI 2007 | 131 976 479 | 36 263 721 | 1 141 375 |  | 169 381 575 | 171 281 575 |
+| + |  | Consommation 2007 | 127 340 652 | 30 503 144 | 2 581 908 |  |  | 160 425 704 |
+| 03 | Elaboration de la législation fiscale (nouveau) | Prévision LFI 2007 | 12 793 382 |  |  |  | 12 793 382 | 12 793 382 |
+| + |  | Consommation 2007 | 12 610 539 |  |  |  |  | 12 610 539 |
 | Total des CP prévus en LFI |  |  | 195 683 232 | 188 441 876 | 1 141 375 | 149 019 | 385 415 502 | 387 315 502 |
 | Total des CP consommés |  |  | 188 339 907 | 200 690 837 | 2 581 908 | 330 000 |  | 391 942 652 |
 <!-- /tableau -->
@@ -2181,16 +2179,14 @@ Le premier indicateur mesure le flux de directives non transposées dans les dé
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de | Prévision LFI | 55 499 754 | 131 226 252 | 186 726 006 | 55 499 754 | 131 072 319 | 186 572 073 |
-| + | la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Consommation | 50 574 582 | 168 829 573 | 219 404 155 | 50 574 582 | 167 063 789 | 217 638 371 |
-| 02 | Développement international de | Prévision LFI | 133 614 028 | 37 276 834 | 170 890 862 | 133 614 028 | 37 276 438 | 170 890 466 |
-| + | l’économie française (nouveau) | Consommation | 122 445 385 | 24 739 095 | 147 184 480 | 122 445 385 | 31 977 366 | 154 422 751 |
-| 03 | Elaboration de la législation | Prévision LFI | 13 084 696 | 0 | 13 084 696 | 13 084 696 | 0 | 13 084 696 |
-| + | fiscale (nouveau) | Consommation | 12 962 603 | 0 | 12 962 603 | 12 962 603 | 0 | 12 962 603 |
-| 04 | Moyens des programmes "accès | Prévision LFI | 18 238 795 | 1 824 312 | 20 063 107 | 18 238 795 | 1 824 292 | 20 063 087 |
-| + | et retour à l’emploi" et | Consommation | 17 826 472 | 1 736 166 | 19 562 638 | 17 826 472 | 1 736 166 | 19 562 638 |
-| + | "accompagnement des mutations économiques et développement de l’emploi" |  |  |  |  |  |  |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI | 55 499 754 | 131 226 252 | 186 726 006 | 55 499 754 | 131 072 319 | 186 572 073 |
+| + |  | Consommation | 50 574 582 | 168 829 573 | 219 404 155 | 50 574 582 | 167 063 789 | 217 638 371 |
+| 02 | Développement international de l’économie française (nouveau) | Prévision LFI | 133 614 028 | 37 276 834 | 170 890 862 | 133 614 028 | 37 276 438 | 170 890 466 |
+| + |  | Consommation | 122 445 385 | 24 739 095 | 147 184 480 | 122 445 385 | 31 977 366 | 154 422 751 |
+| 03 | Elaboration de la législation fiscale (nouveau) | Prévision LFI | 13 084 696 | 0 | 13 084 696 | 13 084 696 | 0 | 13 084 696 |
+| + |  | Consommation | 12 962 603 | 0 | 12 962 603 | 12 962 603 | 0 | 12 962 603 |
+| 04 | Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi" (nouveau) | Prévision LFI | 18 238 795 | 1 824 312 | 20 063 107 | 18 238 795 | 1 824 292 | 20 063 087 |
+| + |  | Consommation | 17 826 472 | 1 736 166 | 19 562 638 | 17 826 472 | 1 736 166 | 19 562 638 |
 | Total des crédits prévus en LFI |  |  | 220 437 273 | 170 327 398 | 390 764 671 | 220 437 273 | 170 173 049 | 390 610 322 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -500 000 | \+45 502 917 | \+45 002 917 | -500 000 | \+31 597 192 | \+31 097 192 |
 | Total des crédits ouverts |  |  | 219 937 273 | 215 830 315 | 435 767 588 | 219 937 273 | 201 770 241 | 421 707 514 |

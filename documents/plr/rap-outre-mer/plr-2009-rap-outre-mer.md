@@ -317,10 +317,10 @@ Action 02 : Aide à l’insertion et à la qualification professionnelle Disposi
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises (libellé | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
-| + | modifié) | Consommation 2009 |  | 82 021 |  | 1 557 223 094 | 1 557 305 115 |  |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2009 | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
-| + | qualification professionnelle | Consommation 2009 | 87 011 516 | 39 574 508 | 6 278 787 | 29 137 340 | 162 002 151 |  |
+| 01 | Soutien aux entreprises (libellé modifié) | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
+| + |  | Consommation 2009 |  | 82 021 |  | 1 557 223 094 | 1 557 305 115 |  |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2009 | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
+| + |  | Consommation 2009 | 87 011 516 | 39 574 508 | 6 278 787 | 29 137 340 | 162 002 151 |  |
 | Total des AE prévues en LFI |  |  | 87 302 645 | 27 473 789 | 6 100 000 | 1 070 628 711 | 1 191 505 145 | 1 202 255 145 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+14 098 249 |  |  | \+14 098 249 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+518 886 639 |  |  | \+518 886 639 |  |
@@ -335,10 +335,10 @@ Action 02 : Aide à l’insertion et à la qualification professionnelle Disposi
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises (libellé | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
-| + | modifié) | Consommation 2009 |  | 41 011 |  | 1 557 223 094 | 1 557 264 105 |  |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2009 | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
-| + | qualification professionnelle | Consommation 2009 | 87 011 516 | 38 908 394 | 4 998 840 | 25 338 431 | 156 257 181 |  |
+| 01 | Soutien aux entreprises (libellé modifié) | Prévision LFI 2009 |  |  |  | 1 038 300 000 | 1 038 300 000 | 1 038 300 000 |
+| + |  | Consommation 2009 |  | 41 011 |  | 1 557 223 094 | 1 557 264 105 |  |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2009 | 87 302 645 | 27 473 789 | 6 100 000 | 32 328 711 | 153 205 145 | 163 955 145 |
+| + |  | Consommation 2009 | 87 011 516 | 38 908 394 | 4 998 840 | 25 338 431 | 156 257 181 |  |
 | Total des CP prévus en LFI |  |  | 87 302 645 | 27 473 789 | 6 100 000 | 1 070 628 711 | 1 191 505 145 | 1 202 255 145 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+14 098 249 |  |  | \+14 098 249 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+516 328 860 |  |  | \+516 328 860 |  |
@@ -358,10 +358,10 @@ Action 02 : Aide à l’insertion et à la qualification professionnelle Disposi
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises (libellé | Prévision LFI 2008 |  |  |  | 856 727 353 | 856 727 353 | 856 727 353 |
-| + | modifié) | Consommation 2008 |  |  |  | 1 074 009 000 |  | 1 074 009 000 |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2008 | 83 572 000 | 27 375 540 | 4 940 758 | 18 210 888 | 134 099 186 | 143 549 186 |
-| + | qualification professionnelle | Consommation 2008 | 83 553 070 | 35 860 399 | 5 973 332 | 23 509 283 |  | 148 896 084 |
+| 01 | Soutien aux entreprises (libellé modifié) | Prévision LFI 2008 |  |  |  | 856 727 353 | 856 727 353 | 856 727 353 |
+| + |  | Consommation 2008 |  |  |  | 1 074 009 000 |  | 1 074 009 000 |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2008 | 83 572 000 | 27 375 540 | 4 940 758 | 18 210 888 | 134 099 186 | 143 549 186 |
+| + |  | Consommation 2008 | 83 553 070 | 35 860 399 | 5 973 332 | 23 509 283 |  | 148 896 084 |
 | Total des AE prévues en LFI |  |  | 83 572 000 | 27 375 540 | 4 940 758 | 874 938 241 | 990 826 539 | 1 000 276 539 |
 | Total des AE consommées |  |  | 83 553 070 | 35 860 399 | 5 973 332 | 1 097 518 283 |  | 1 222 905 084 |
 <!-- /tableau -->
@@ -373,10 +373,10 @@ Action 02 : Aide à l’insertion et à la qualification professionnelle Disposi
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises (libellé | Prévision LFI 2008 |  |  |  | 856 804 638 | 856 804 638 | 856 804 638 |
-| + | modifié) | Consommation 2008 |  |  |  | 1 074 031 668 |  | 1 074 031 668 |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2008 | 83 572 000 | 27 378 009 | 7 905 927 | 22 125 965 | 140 981 901 | 150 431 901 |
-| + | qualification professionnelle | Consommation 2008 | 83 553 070 | 37 572 510 | 5 798 172 | 33 532 835 |  | 160 456 587 |
+| 01 | Soutien aux entreprises (libellé modifié) | Prévision LFI 2008 |  |  |  | 856 804 638 | 856 804 638 | 856 804 638 |
+| + |  | Consommation 2008 |  |  |  | 1 074 031 668 |  | 1 074 031 668 |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI 2008 | 83 572 000 | 27 378 009 | 7 905 927 | 22 125 965 | 140 981 901 | 150 431 901 |
+| + |  | Consommation 2008 | 83 553 070 | 37 572 510 | 5 798 172 | 33 532 835 |  | 160 456 587 |
 | Total des CP prévus en LFI |  |  | 83 572 000 | 27 378 009 | 7 905 927 | 878 930 603 | 997 786 539 | 1 007 236 539 |
 | Total des CP consommés |  |  | 83 553 070 | 37 572 510 | 5 798 172 | 1 107 564 503 |  | 1 234 488 255 |
 <!-- /tableau -->
@@ -723,10 +723,10 @@ Le taux d’insertion des volontaires pour 2009 (77,2%), supérieur à la prévi
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux entreprises (libellé | Prévision LFI |  | 1 038 300 000 | 1 038 300 000 |  | 1 038 300 000 | 1 038 300 000 |
-| + | modifié) | Consommation |  | 1 557 305 115 | 1 557 305 115 |  | 1 557 264 105 | 1 557 264 105 |
-| 02 | Aide à l’insertion et à la | Prévision LFI | 87 302 645 | 65 902 500 | 163 955 145 | 87 302 645 | 65 902 500 | 163 955 145 |
-| + | qualification professionnelle | Consommation | 87 011 516 | 74 990 635 | 162 002 151 | 87 011 516 | 69 245 665 | 156 257 181 |
+| 01 | Soutien aux entreprises (libellé modifié) | Prévision LFI |  | 1 038 300 000 | 1 038 300 000 |  | 1 038 300 000 | 1 038 300 000 |
+| + |  | Consommation |  | 1 557 305 115 | 1 557 305 115 |  | 1 557 264 105 | 1 557 264 105 |
+| 02 | Aide à l’insertion et à la qualification professionnelle | Prévision LFI | 87 302 645 | 65 902 500 | 163 955 145 | 87 302 645 | 65 902 500 | 163 955 145 |
+| + |  | Consommation | 87 011 516 | 74 990 635 | 162 002 151 | 87 011 516 | 69 245 665 | 156 257 181 |
 | Total des crédits prévus en LFI |  |  | 87 302 645 | 1 104 202 500 | 1 202 255 145 | 87 302 645 | 1 104 202 500 | 1 202 255 145 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+532 984 888 | \+532 984 888 | 0 | \+530 427 109 | \+530 427 109 |
 | Total des crédits ouverts |  |  | 87 302 645 | 1 637 187 388 | 1 724 490 033 | 87 302 645 | 1 634 629 609 | 1 721 932 254 |
@@ -2385,9 +2385,8 @@ En 2009, ce sont près de 8,3 M€ qui ont été consacrés à l’aide aux vict
 | + |  | Consommation |  | 206 511 702 | 206 511 702 |  | 229 362 196 | 229 362 196 |
 | 03 | Continuité territoriale | Prévision LFI |  | 52 910 291 | 52 910 291 |  | 52 832 573 | 52 832 573 |
 | + |  | Consommation |  | 48 671 674 | 48 671 674 |  | 47 342 871 | 47 342 871 |
-| 04 | Sanitaire, social, culture, jeunesse et sports (libellé | Prévision LFI |  | 35 190 092 | 35 190 092 |  | 35 138 451 | 35 138 451 |
+| 04 | Sanitaire, social, culture, jeunesse et sports (libellé modifié) | Prévision LFI |  | 35 190 092 | 35 190 092 |  | 35 138 451 | 35 138 451 |
 | + |  | Consommation |  | 34 227 025 | 34 227 025 |  | 34 203 291 | 34 203 291 |
-| + | modifié) |  |  |  |  |  |  |  |
 | 06 | Collectivités territoriales | Prévision LFI |  | 206 573 622 | 206 573 622 |  | 221 281 298 | 221 281 298 |
 | + |  | Consommation |  | 215 748 415 | 215 748 415 |  | 254 460 020 | 254 460 020 |
 | 07 | Insertion économique et coopération régionales | Prévision LFI |  | 2 867 949 | 2 867 949 |  | 2 863 736 | 2 863 736 |

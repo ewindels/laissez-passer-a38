@@ -455,9 +455,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 175 594 588 | \+19,89 % | 3 650 000 | 159 045 602 | \+7,69 % | 3 650 000 |
 | 06-03 – Reconversion | LFI 2022 | 31 657 580 |  |  | 31 657 579 |  |  |
 | + | PLF 2023 | 34 980 000 | \+10,49 % |  | 34 980 000 | \+10,49 % |  |
-| 06-04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des | LFI 2022 | 114 806 798 |  | 1 450 000 | 116 032 798 |  | 1 450 000 |
+| 06-04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) | LFI 2022 | 114 806 798 |  | 1 450 000 | 116 032 798 |  | 1 450 000 |
 | + | PLF 2023 | 140 614 588 | \+22,48 % | 3 650 000 | 124 065 602 | \+6,92 % | 3 650 000 |
-| + agents) |  |  |  |  |  |  |  |
 | 08 – Politique culturelle et éducative | LFI 2022 | 57 745 319 |  | 150 000 | 53 535 320 |  | 150 000 |
 | + | PLF 2023 | 57 435 460 | -0,54 % | 150 000 | 68 081 644 | \+27,17 % | 150 000 |
 | › 08-01 – Actions culturelles et mise en valeur du patrimoine | LFI 2022 | 52 664 069 |  |  | 48 654 070 |  |  |
@@ -498,10 +497,10 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 192 599 095 | \+7,45 % |  | 192 599 095 | \+7,45 % |  |
 | › 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2022 | 241 594 588 |  |  | 241 594 588 |  |  |
 | + | PLF 2023 | 257 848 616 | \+6,73 % |  | 257 848 616 | \+6,73 % |  |
-| › 54-04 – EMA/Organismes interarmées /SC | LFI 2022 | 134 298 899 |  |  | 134 298 899 |  |  |
-| + Performance | PLF 2023 | 140 206 785 | \+4,40 % |  | 140 206 785 | \+4,40 % |  |
-| › 54-05 – EMA / Relations internationales militaires / | LFI 2022 | 144 315 846 |  |  | 144 315 846 |  |  |
-| + PPE | PLF 2023 | 154 015 026 | \+6,72 % |  | 154 015 026 | \+6,72 % |  |
+| › 54-04 – EMA/Organismes interarmées /SC Performance | LFI 2022 | 134 298 899 |  |  | 134 298 899 |  |  |
+| + | PLF 2023 | 140 206 785 | \+4,40 % |  | 140 206 785 | \+4,40 % |  |
+| › 54-05 – EMA / Relations internationales militaires / PPE | LFI 2022 | 144 315 846 |  |  | 144 315 846 |  |  |
+| + | PLF 2023 | 154 015 026 | \+6,72 % |  | 154 015 026 | \+6,72 % |  |
 | › 54-06 – Renseignement d'intérêt militaire | LFI 2022 | 179 416 710 |  |  | 179 416 710 |  |  |
 | + | PLF 2023 | 187 539 973 | \+4,53 % |  | 187 539 973 | \+4,53 % |  |
 | › 54-07 – Systèmes d'information et de communication | LFI 2022 | 517 559 777 |  |  | 517 559 777 |  |  |
@@ -516,13 +515,12 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | emploi des forces" |  |  |  |  |  |  |  |
 | › 56-01 – Ressources humaines des forces navales | LFI 2022 | 2 568 687 795 |  |  | 2 568 687 795 |  |  |
 | + | PLF 2023 | 2 733 984 398 | \+6,44 % |  | 2 733 984 398 | \+6,44 % |  |
-| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et | LFI 2022 | 2 568 999 556 |  |  | 2 568 999 556 |  |  |
-| + emploi des forces" | PLF 2023 | 2 720 662 680 | \+5,90 % |  | 2 720 662 680 | \+5,90 % |  |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 2 568 999 556 |  |  | 2 568 999 556 |  |  |
+| + | PLF 2023 | 2 720 662 680 | \+5,90 % |  | 2 720 662 680 | \+5,90 % |  |
 | 57-01 – Ressources humaines des forces aériennes | LFI 2022 | 2 568 999 556 |  |  | 2 568 999 556 |  |  |
 | + | PLF 2023 | 2 720 662 680 | \+5,90 % |  | 2 720 662 680 | \+5,90 % |  |
-| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et | LFI 2022 | 2 705 170 118 |  | 271 272 954 | 2 705 170 118 |  | 271 272 954 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 2 705 170 118 |  | 271 272 954 | 2 705 170 118 |  | 271 272 954 |
 | + | PLF 2023 | 2 795 364 490 | \+3,33 % | 263 215 896 | 2 795 364 490 | \+3,33 % | 263 215 896 |
-| + emploi des forces" |  |  |  |  |  |  |  |
 | 58-01 – Fonction pétrolière | LFI 2022 | 135 978 814 |  |  | 135 978 814 |  |  |
 | + | PLF 2023 | 141 976 652 | \+4,41 % |  | 141 976 652 | \+4,41 % |  |
 | 58-02 – Logistique et soutien interarmées / CICoS | LFI 2022 | 73 482 301 |  |  | 73 482 301 |  |  |
@@ -533,9 +531,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 1 508 207 123 | \+1,28 % |  | 1 508 207 123 | \+1,28 % |  |
 | 58-06 – Fonction santé | LFI 2022 | 914 785 831 |  | 271 272 954 | 914 785 831 |  | 271 272 954 |
 | + | PLF 2023 | 950 755 933 | \+3,93 % | 263 215 896 | 950 755 933 | \+3,93 % | 263 215 896 |
-| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et | LFI 2022 | 350 000 000 |  |  | 350 000 000 |  |  |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 350 000 000 |  |  | 350 000 000 |  |  |
 | + | PLF 2023 | 350 000 000 |  |  | 350 000 000 |  |  |
-| + emploi des forces" |  |  |  |  |  |  |  |
 | 59-01 – Surcoûts liés aux opérations extérieures | LFI 2022 | 250 000 000 |  |  | 250 000 000 |  |  |
 | + | PLF 2023 | 250 000 000 |  |  | 250 000 000 |  |  |
 | 59-02 – Surcoûts liés aux opérations intérieures | LFI 2022 | 100 000 000 |  |  | 100 000 000 |  |  |
@@ -546,14 +543,12 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 293 130 356 | -1,90 % |  | 293 130 356 | -1,90 % |  |
 | 61-01 – Actions sociales et autres politiques des ressources humaines | LFI 2022 | 156 042 618 |  |  | 156 042 618 |  |  |
 | + | PLF 2023 | 162 022 178 | \+3,83 % |  | 162 022 178 | \+3,83 % |  |
-| 61-02 – Reconversion des personnels militaires - | LFI 2022 | 133 802 356 |  |  | 133 802 356 |  |  |
-| + Chômage | PLF 2023 | 121 237 363 | -9,39 % |  | 121 237 363 | -9,39 % |  |
-| 61-03 – Reconversion des personnels civils - | LFI 2022 | 8 976 478 |  |  | 8 976 478 |  |  |
-| + Chômage | PLF 2023 | 9 870 815 | \+9,96 % |  | 9 870 815 | \+9,96 % |  |
-| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la | LFI 2022 | 40 989 647 |  |  | 40 989 647 |  |  |
+| 61-02 – Reconversion des personnels militaires - Chômage | LFI 2022 | 133 802 356 |  |  | 133 802 356 |  |  |
+| + | PLF 2023 | 121 237 363 | -9,39 % |  | 121 237 363 | -9,39 % |  |
+| 61-03 – Reconversion des personnels civils - Chômage | LFI 2022 | 8 976 478 |  |  | 8 976 478 |  |  |
+| + | PLF 2023 | 9 870 815 | \+9,96 % |  | 9 870 815 | \+9,96 % |  |
+| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2022 | 40 989 647 |  |  | 40 989 647 |  |  |
 | + | PLF 2023 | 40 942 394 | -0,12 % |  | 40 942 394 | -0,12 % |  |
-| + défense - Personnel travaillant pour l'action |  |  |  |  |  |  |  |
-| + "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | LFI 2022 | 52 544 445 |  |  | 52 544 445 |  |  |
 | + | PLF 2023 | 52 044 355 | -0,95 % |  | 52 044 355 | -0,95 % |  |
 | 63-01 – Restructurations Personnels civils | LFI 2022 | 27 140 099 |  |  | 27 140 099 |  |  |
@@ -568,37 +563,33 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 66 601 268 | \+0,95 % |  | 66 601 268 | \+0,95 % |  |
 | 64-08 – Personnel de l'agence de reconversion de la Défense | LFI 2022 | 49 195 876 |  |  | 49 195 876 |  |  |
 | + | PLF 2023 | 49 070 493 | -0,25 % |  | 49 070 493 | -0,25 % |  |
-| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance | LFI 2022 | 120 341 117 |  |  | 120 341 117 |  |  |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2022 | 120 341 117 |  |  | 120 341 117 |  |  |
 | + | PLF 2023 | 118 791 578 | -1,29 % |  | 118 791 578 | -1,29 % |  |
-| + et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | LFI 2022 | 41 981 256 |  |  | 41 981 256 |  |  |
 | + | PLF 2023 | 43 495 523 | \+3,61 % |  | 43 495 523 | \+3,61 % |  |
-| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA | LFI 2022 | 15 502 829 |  |  | 15 502 829 |  |  |
+| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2022 | 15 502 829 |  |  | 15 502 829 |  |  |
 | + | PLF 2023 | 15 773 228 | \+1,74 % |  | 15 773 228 | \+1,74 % |  |
-| + Mindef |  |  |  |  |  |  |  |
-| 66-05 – Pilotage, soutien et communication - | LFI 2022 | 1 395 045 |  |  | 1 395 045 |  |  |
-| + Elèves des classes préparatoires des lycées de la défense | PLF 2023 | 1 398 223 | \+0,23 % |  | 1 398 223 | \+0,23 % |  |
-| 66-06 – Pilotage, soutien et communication - | LFI 2022 | 25 083 382 |  |  | 25 083 382 |  |  |
-| + Secrétariat général de la défense et de la sécurité nationale | PLF 2023 | 26 324 072 | \+4,95 % |  | 26 324 072 | \+4,95 % |  |
+| 66-05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2022 | 1 395 045 |  |  | 1 395 045 |  |  |
+| + | PLF 2023 | 1 398 223 | \+0,23 % |  | 1 398 223 | \+0,23 % |  |
+| 66-06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2022 | 25 083 382 |  |  | 25 083 382 |  |  |
+| + | PLF 2023 | 26 324 072 | \+4,95 % |  | 26 324 072 | \+4,95 % |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des | LFI 2022 | 85 554 678 |  |  | 85 554 678 |  |  |
 | + | PLF 2023 | 88 905 288 | \+3,92 % |  | 88 905 288 | \+3,92 % |  |
 | organismes rattachés / RH |  |  |  |  |  |  |  |
-| › 67-01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des | LFI 2022 | 31 310 161 |  |  | 31 310 161 |  |  |
+| › 67-01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2022 | 31 310 161 |  |  | 31 310 161 |  |  |
 | + | PLF 2023 | 33 226 164 | \+6,12 % |  | 33 226 164 | \+6,12 % |  |
-| + armées - sous-direction des cabinets |  |  |  |  |  |  |  |
 | › 67-02 – Contrôle général des armées | LFI 2022 | 21 826 723 |  |  | 21 826 723 |  |  |
 | + | PLF 2023 | 22 308 730 | \+2,21 % |  | 22 308 730 | \+2,21 % |  |
 | › 67-03 – Direction Générale du Numérique | LFI 2022 | 8 002 589 |  |  | 8 002 589 |  |  |
 | + | PLF 2023 | 7 910 463 | -1,15 % |  | 7 910 463 | -1,15 % |  |
-| › 67-04 – Délégation à l'Information et la | LFI 2022 | 10 970 196 |  |  | 10 970 196 |  |  |
-| + Communication de la Défense | PLF 2023 | 11 224 491 | \+2,32 % |  | 11 224 491 | \+2,32 % |  |
-| › 67-05 – Gendarmerie de la Sureté de l'Armement | LFI 2022 | 5 170 791 |  |  | 5 170 791 |  |  |
-| + Nucléaire | PLF 2023 | 5 445 127 | \+5,31 % |  | 5 445 127 | \+5,31 % |  |
-| › 67-06 – Contrôle Budgétaire et Comptable | LFI 2022 | 5 440 945 |  |  | 5 440 945 |  |  |
-| + Ministériel défense - Agence Comptable des | PLF 2023 | 4 995 117 | -8,19 % |  | 4 995 117 | -8,19 % |  |
-| + Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67-07 – Direction de la Protection des | LFI 2022 | 2 833 273 |  |  | 2 833 273 |  |  |
-| + Installations, moyens et activités de la Défense | PLF 2023 | 3 795 196 | \+33,95 % |  | 3 795 196 | \+33,95 % |  |
+| › 67-04 – Délégation à l'Information et la Communication de la Défense | LFI 2022 | 10 970 196 |  |  | 10 970 196 |  |  |
+| + | PLF 2023 | 11 224 491 | \+2,32 % |  | 11 224 491 | \+2,32 % |  |
+| › 67-05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2022 | 5 170 791 |  |  | 5 170 791 |  |  |
+| + | PLF 2023 | 5 445 127 | \+5,31 % |  | 5 445 127 | \+5,31 % |  |
+| › 67-06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2022 | 5 440 945 |  |  | 5 440 945 |  |  |
+| + | PLF 2023 | 4 995 117 | -8,19 % |  | 4 995 117 | -8,19 % |  |
+| › 67-07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2022 | 2 833 273 |  |  | 2 833 273 |  |  |
+| + | PLF 2023 | 3 795 196 | \+33,95 % |  | 3 795 196 | \+33,95 % |  |
 | 146 – Équipement des forces | LFI 2022 | 17 087 541 038 |  | 176 701 500 | 14 503 558 864 |  | 176 701 500 |
 | + | PLF 2023 | 23 588 828 660 | \+38,05 % | 160 331 984 | 15 404 135 746 | \+6,21 % | 160 331 984 |
 | 06 – Dissuasion | LFI 2022 | 6 277 497 755 |  | 1 790 000 | 4 362 800 000 |  | 1 790 000 |
@@ -607,16 +598,14 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 543 667 306 | -66,13 % |  | 809 846 010 | \+1,79 % |  |
 | › 06-15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | LFI 2022 |  |  |  | 2 980 479 |  |  |
 | + | PLF 2023 |  |  |  |  | -100,00 % |  |
-| › 06-17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré | LFI 2022 | 50 825 319 |  |  | 127 134 455 |  |  |
+| › 06-17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2022 | 50 825 319 |  |  | 127 134 455 |  |  |
 | + | PLF 2023 | 64 060 000 | \+26,04 % |  | 144 610 000 | \+13,75 % |  |
-| + (ASMPA) |  |  |  |  |  |  |  |
 | › 06-18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2022 | 562 760 000 |  |  | 616 770 000 |  |  |
 | + | PLF 2023 | 531 180 000 | -5,61 % |  | 543 710 000 | -11,85 % |  |
 | › 06-19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2022 | 2 087 994 166 |  | 1 790 000 | 1 281 582 612 |  | 1 790 000 |
 | + | PLF 2023 | 1 705 503 923 | -18,32 % | 2 000 000 | 1 408 272 086 | \+9,89 % | 2 000 000 |
-| › 06-22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des | LFI 2022 | 1 146 110 239 |  |  | 830 692 602 |  |  |
+| › 06-22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | LFI 2022 | 1 146 110 239 |  |  | 830 692 602 |  |  |
 | + | PLF 2023 | 1 069 218 773 | -6,71 % |  | 922 383 530 | \+11,04 % |  |
-| + forces - toutes opérations |  |  |  |  |  |  |  |
 | › 06-23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2022 | 824 775 358 |  |  | 372 108 507 |  |  |
 | + | PLF 2023 | 247 770 000 | -69,96 % |  | 388 947 914 | \+4,53 % |  |
 | › 06-24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2022 |  |  |  | 335 921 588 |  |  |
@@ -625,16 +614,15 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 2 964 813 278 | \+0,58 % | 24 091 710 | 2 613 287 737 | \+0,07 % | 24 091 710 |
 | › 07-23 – Commander et conduire - ARTEMIS IA | LFI 2022 | 19 000 000 |  |  | 17 690 190 |  |  |
 | + | PLF 2023 | 36 930 000 | \+94,37 % |  | 26 703 103 | \+50,95 % |  |
-| › 07-24 – Commander et conduire - Système de commandement et de conduite des opérations | LFI 2022 | 918 151 436 |  | 6 055 422 | 230 031 870 |  | 6 055 422 |
+| › 07-24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2022 | 918 151 436 |  | 6 055 422 | 230 031 870 |  | 6 055 422 |
 | + | PLF 2023 | 12 900 000 | -98,60 % | 3 826 710 | 273 480 339 | \+18,89 % | 3 826 710 |
-| + aériennes (SCCOA) |  |  |  |  |  |  |  |
 | › 07-25 – Commander et conduire - Système d'information TERRE | LFI 2022 | 28 423 973 |  |  | 57 864 048 |  |  |
 | + | PLF 2023 | 35 075 502 | \+23,40 % |  | 75 356 478 | \+30,23 % |  |
 | › 07-27 – Commander et conduire - Géographie numérique | PLF 2023 | 5 000 000 341 000 000 | \+6 720,00 % |  | 85 077 797 82 860 452 | -2,61 % |  |
 | › 07-28 – Commander et conduire - Autres opérations | LFI 2022 | 27 789 683 |  |  | 50 924 212 |  |  |
 | + | PLF 2023 | 25 075 079 | -9,77 % |  | 49 881 522 | -2,05 % |  |
-| › 07-29 – Commander et conduire - Système | LFI 2022 | 70 640 000 |  |  | 96 143 703 |  |  |
-| + d'information des armées (SIA) | PLF 2023 | 167 058 200 | \+136,49 % |  | 106 547 062 | \+10,82 % |  |
+| › 07-29 – Commander et conduire - Système d'information des armées (SIA) | LFI 2022 | 70 640 000 |  |  | 96 143 703 |  |  |
+| + | PLF 2023 | 167 058 200 | \+136,49 % |  | 106 547 062 | \+10,82 % |  |
 | › 07-30 – Communiquer - Cyber | LFI 2022 | 259 560 502 |  |  | 98 701 310 |  |  |
 | + | PLF 2023 | 17 139 000 | -93,40 % |  | 170 640 075 | \+72,89 % |  |
 | › 07-35 – Communiquer - Autres opérations | LFI 2022 | 117 270 014 |  | 280 000 | 184 354 251 |  | 280 000 |
@@ -651,8 +639,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 145 450 000 | -31,07 % |  | 84 602 731 | -5,03 % |  |
 | › 07-45 – Espace - Maîtrise de l'Espace | LFI 2022 | 110 000 000 |  |  | 12 248 661 |  |  |
 | + | PLF 2023 | 400 000 000 | \+263,64 % |  | 34 951 292 | \+185,35 % |  |
-| › 07-46 – Espace - Commander et conduire - | LFI 2022 |  |  |  | 44 033 776 |  |  |
-| + OMEGA | PLF 2023 | 41 000 000 |  |  | 52 003 961 | \+18,10 % |  |
+| › 07-46 – Espace - Commander et conduire - OMEGA | LFI 2022 |  |  |  | 44 033 776 |  |  |
+| + | PLF 2023 | 41 000 000 |  |  | 52 003 961 | \+18,10 % |  |
 | › 07-50 – Communiquer - Transmission | LFI 2022 | 432 600 000 |  |  | 25 708 535 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 32 618 813 | \+26,88 % |  |
 | › 07-60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2022 |  |  |  | 23 687 308 |  |  |
@@ -705,12 +693,12 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 1 574 688 587 | \+53,83 % |  | 214 638 063 | \+35,67 % |  |
 | 09-66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | LFI 2022 |  |  |  | 7 977 336 |  |  |
 | + | PLF 2023 |  |  |  | 5 276 994 | -33,85 % |  |
-| 09-68 – Opérer en milieu hostile - Hélicoptère | LFI 2022 |  |  |  | 175 043 742 |  |  |
-| + TIGRE | PLF 2023 | 300 000 |  |  | 272 618 323 | \+55,74 % |  |
+| 09-68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2022 |  |  |  | 175 043 742 |  |  |
+| + | PLF 2023 | 300 000 |  |  | 272 618 323 | \+55,74 % |  |
 | 09-69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2022 |  |  |  | 40 271 509 |  |  |
 | + | PLF 2023 |  |  |  | 31 129 713 | -22,70 % |  |
-| 09-71 – Opérer en milieu hostile - Evolution | LFI 2022 |  |  |  | 62 775 475 |  |  |
-| + Exocet | PLF 2023 | 118 100 000 |  |  | 47 871 133 | -23,74 % |  |
+| 09-71 – Opérer en milieu hostile - Evolution Exocet | LFI 2022 |  |  |  | 62 775 475 |  |  |
+| + | PLF 2023 | 118 100 000 |  |  | 47 871 133 | -23,74 % |  |
 | 09-73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2022 | 27 400 000 |  |  | 427 938 204 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 338 150 077 | -20,98 % |  |
 | 09-74 – Opérer en milieu hostile - SNA Barracuda | LFI 2022 | 497 695 627 |  |  | 772 696 446 |  |  |
@@ -734,30 +722,24 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 |  |  |  | 235 987 186 | -33,71 % |  |
 | 10 – Protection et sauvegarde | LFI 2022 | 841 685 614 |  | 6 748 020 | 699 574 398 |  | 6 748 020 |
 | + | PLF 2023 | 3 082 427 676 | \+266,22 % | 507 020 | 901 399 826 | \+28,85 % | 507 020 |
-| 10-74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2022 |  |  |  | 19 861 295 |  |  |
+| 10-74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | LFI 2022 |  |  |  | 19 861 295 |  |  |
 | + | PLF 2023 | 130 150 000 |  |  | 51 799 540 | \+160,81 % |  |
-| + SECOIA |  |  |  |  |  |  |  |
-| 10-75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2022 |  |  |  | 98 518 336 |  |  |
+| 10-75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | LFI 2022 |  |  |  | 98 518 336 |  |  |
 | + | PLF 2023 | 1 435 200 000 |  |  | 114 086 924 | \+15,80 % |  |
-| + Patrouilleur futur |  |  |  |  |  |  |  |
-| 10-76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2022 | 15 000 000 |  |  | 194 619 237 |  |  |
+| 10-76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | LFI 2022 | 15 000 000 |  |  | 194 619 237 |  |  |
 | + | PLF 2023 | 41 200 000 | \+174,67 % |  | 178 986 281 | -8,03 % |  |
-| + Missiles |  |  |  |  |  |  |  |
-| 10-77 – Assurer la sûreté des approches, la | LFI 2022 | 3 165 000 |  | 6 241 000 | 92 031 506 |  | 6 241 000 |
-| + sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | PLF 2023 | 74 390 000 | \+2 250,39 % |  | 114 033 934 | \+23,91 % |  |
-| 10-79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2022 | 50 198 614 |  | 507 020 | 51 985 691 |  | 507 020 |
+| 10-77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | LFI 2022 | 3 165 000 |  | 6 241 000 | 92 031 506 |  | 6 241 000 |
+| + | PLF 2023 | 74 390 000 | \+2 250,39 % |  | 114 033 934 | \+23,91 % |  |
+| 10-79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2022 | 50 198 614 |  | 507 020 | 51 985 691 |  | 507 020 |
 | + | PLF 2023 | 111 242 676 | \+121,61 % | 507 020 | 71 969 881 | \+38,44 % | 507 020 |
-| + Autres opérations |  |  |  |  |  |  |  |
 | 10-82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2022 | 501 200 000 |  |  | 139 953 035 |  |  |
 | + | PLF 2023 | 930 400 000 | \+85,63 % |  | 174 230 805 | \+24,49 % |  |
-| 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection | LFI 2022 | 77 122 000 |  |  | 76 407 435 |  |  |
+| 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2022 | 77 122 000 |  |  | 76 407 435 |  |  |
 | + | PLF 2023 | 354 345 000 | \+359,46 % |  | 166 876 395 | \+118,40 % |  |
-| + de l'homme |  |  |  |  |  |  |  |
 | 10-87 – Assurer la protection de l'homme - e-SAN | LFI 2022 | 8 000 000 |  |  | 2 213 316 |  |  |
 | + | PLF 2023 | 500 000 | -93,75 % |  | 2 594 160 | \+17,21 % |  |
-| 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2022 | 117 000 000 |  |  | 989 033 |  |  |
+| 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2022 | 117 000 000 |  |  | 989 033 |  |  |
 | + | PLF 2023 | 5 000 000 | -95,73 % |  | 1 758 997 | \+77,85 % |  |
-| + BALLASTIERES |  |  |  |  |  |  |  |
 | 10-89 – Assurer la protection des forces et des sites - LAD | LFI 2022 | 70 000 000 |  |  | 22 995 514 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 25 062 909 | \+8,99 % |  |
 | 11 – Préparation et conduite des opérations d'armement | LFI 2022 | 246 381 722 |  | 56 970 000 | 217 207 998 |  | 56 970 000 |
@@ -4098,9 +4080,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 191 201 457 | 0 | 0 | 0 | 191 201 457 | 720 000 |
 | › 02.05 – Ressources humaines des forces terrestres | LFI 2022 | 88 364 179 | 0 | 0 | 0 | 88 364 179 | 230 000 |
 | + | PLF 2023 | 107 440 290 | 0 | 0 | 0 | 107 440 290 | 550 000 |
-| › 02.07 – Maintien en condition opérationnelle du matériel des forces | LFI 2022 | 2 489 509 605 | 0 | 0 | 0 | 2 489 509 605 | 3 030 000 |
+| › 02.07 – Maintien en condition opérationnelle du matériel des forces terrestres | LFI 2022 | 2 489 509 605 | 0 | 0 | 0 | 2 489 509 605 | 3 030 000 |
 | + | PLF 2023 | 1 106 735 490 | 0 | 0 | 0 | 1 106 735 490 | 4 230 000 |
-| + terrestres |  |  |  |  |  |  |  |
 | › 02.08 – Environnement opérationnel des forces terrestres | LFI 2022 | 185 135 983 | 126 087 984 | 4 700 000 | 0 | 315 923 967 | 2 970 000 |
 | + | PLF 2023 | 99 868 934 | 157 067 251 | 4 700 000 | 0 | 261 636 185 | 700 000 |
 | › 02.11 – Infrastructures terrestres | LFI 2022 | 0 | 64 042 312 | 0 | 0 | 64 042 312 | 0 |
@@ -4111,9 +4092,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 452 310 621 | 0 | 0 | 0 | 452 310 621 | 2 500 000 |
 | › 03.05 – Ressources humaines des forces navales | LFI 2022 | 61 487 684 | 7 078 000 | 0 | 1 245 000 | 69 810 684 | 2 000 000 |
 | + | PLF 2023 | 59 982 023 | 8 327 650 | 0 | 0 | 68 309 673 | 2 000 000 |
-| › 03.07 – Maintien en condition opérationnelle du matériel des forces | LFI 2022 | 3 186 323 076 | 135 003 000 | 0 | 0 | 3 321 326 076 | 8 200 000 |
+| › 03.07 – Maintien en condition opérationnelle du matériel des forces navales | LFI 2022 | 3 186 323 076 | 135 003 000 | 0 | 0 | 3 321 326 076 | 8 200 000 |
 | + | PLF 2023 | 1 553 823 374 | 183 165 289 | 0 | 0 | 1 736 988 663 | 8 450 000 |
-| + navales |  |  |  |  |  |  |  |
 | › 03.08 – Environnement opérationnel des forces navales | LFI 2022 | 122 286 855 | 5 960 000 | 0 | 0 | 128 246 855 | 2 300 000 |
 | + | PLF 2023 | 118 123 595 | 6 130 776 | 0 | 0 | 124 254 371 | 2 300 000 |
 | › 03.11 – Infrastructures maritimes | LFI 2022 | 0 | 236 715 109 | 0 | 0 | 236 715 109 | 0 |
@@ -4184,9 +4164,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 188 588 296 | 0 | 0 | 0 | 188 588 296 | 720 000 |
 | › 02.05 – Ressources humaines des forces terrestres | LFI 2022 | 87 917 107 | 0 | 0 | 0 | 87 917 107 | 230 000 |
 | + | PLF 2023 | 104 088 511 | 0 | 0 | 0 | 104 088 511 | 550 000 |
-| › 02.07 – Maintien en condition opérationnelle du matériel des forces | LFI 2022 | 1 060 169 124 | 0 | 0 | 0 | 1 060 169 124 | 3 030 000 |
+| › 02.07 – Maintien en condition opérationnelle du matériel des forces terrestres | LFI 2022 | 1 060 169 124 | 0 | 0 | 0 | 1 060 169 124 | 3 030 000 |
 | + | PLF 2023 | 1 234 716 294 | 0 | 0 | 0 | 1 234 716 294 | 4 230 000 |
-| + terrestres |  |  |  |  |  |  |  |
 | › 02.08 – Environnement opérationnel des forces terrestres | LFI 2022 | 119 604 851 | 133 419 593 | 4 700 000 | 0 | 257 724 444 | 2 970 000 |
 | + | PLF 2023 | 116 033 970 | 146 975 997 | 4 700 000 | 0 | 267 709 967 | 700 000 |
 | › 02.11 – Infrastructures terrestres | LFI 2022 | 0 | 86 278 532 | 0 | 0 | 86 278 532 | 0 |
@@ -4197,9 +4176,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 339 412 751 | 0 | 0 | 0 | 339 412 751 | 2 500 000 |
 | › 03.05 – Ressources humaines des forces navales | LFI 2022 | 60 084 210 | 7 078 000 | 0 | 1 245 000 | 68 407 210 | 2 000 000 |
 | + | PLF 2023 | 58 396 144 | 7 894 281 | 0 | 0 | 66 290 425 | 2 000 000 |
-| › 03.07 – Maintien en condition opérationnelle du matériel des forces | LFI 2022 | 1 957 082 968 | 143 881 000 | 0 | 0 | 2 100 963 968 | 8 200 000 |
+| › 03.07 – Maintien en condition opérationnelle du matériel des forces navales | LFI 2022 | 1 957 082 968 | 143 881 000 | 0 | 0 | 2 100 963 968 | 8 200 000 |
 | + | PLF 2023 | 2 122 445 829 | 165 210 165 | 0 | 0 | 2 287 655 994 | 8 450 000 |
-| + navales |  |  |  |  |  |  |  |
 | › 03.08 – Environnement opérationnel des forces navales | LFI 2022 | 117 624 897 | 5 960 000 | 0 | 0 | 123 584 897 | 2 300 000 |
 | + | PLF 2023 | 112 191 780 | 5 984 603 | 0 | 0 | 118 176 383 | 2 300 000 |
 | › 03.11 – Infrastructures maritimes | LFI 2022 | 0 | 243 979 519 | 0 | 0 | 243 979 519 | 0 |
@@ -8281,30 +8259,27 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 175 561 588 | 0 | 33 000 | 0 | 175 594 588 | 3 650 000 |
 | › 06.03 – Reconversion | LFI 2022 | 0 | 31 394 080 | 200 000 | 63 500 | 0 | 31 657 580 | 0 |
 | + | PLF 2023 | 0 | 34 947 000 | 0 | 33 000 | 0 | 34 980 000 | 0 |
-| › 06.04 – Action sociale et autres politiques de ressources | LFI 2022 | 0 | 114 806 798 | 0 | 0 | 0 | 114 806 798 | 1 450 000 |
+| › 06.04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) | LFI 2022 | 0 | 114 806 798 | 0 | 0 | 0 | 114 806 798 | 1 450 000 |
 | + | PLF 2023 | 0 | 140 614 588 | 0 | 0 | 0 | 140 614 588 | 3 650 000 |
-| + humaines (hors rémunérations des agents) |  |  |  |  |  |  |  |  |
 | 08 – Politique culturelle et éducative | LFI 2022 | 0 | 32 341 071 | 0 | 578 635 | 24 825 613 | 57 745 319 | 150 000 |
 | + | PLF 2023 | 0 | 36 753 001 | 20 048 948 | 633 511 | 0 | 57 435 460 | 150 000 |
 | › 08.01 – Actions culturelles et mise en valeur du patrimoine | LFI 2022 | 0 | 27 259 821 | 0 | 578 635 | 24 825 613 | 52 664 069 | 0 |
 | + | PLF 2023 | 0 | 31 506 919 | 20 048 948 | 633 511 | 0 | 52 189 378 | 0 |
-| › 08.02 – Gestion et communication des archives historiques de la | LFI 2022 | 0 | 5 081 250 | 0 | 0 | 0 | 5 081 250 | 150 000 |
+| › 08.02 – Gestion et communication des archives historiques de la défense | LFI 2022 | 0 | 5 081 250 | 0 | 0 | 0 | 5 081 250 | 150 000 |
 | + | PLF 2023 | 0 | 5 246 082 | 0 | 0 | 0 | 5 246 082 | 150 000 |
-| + défense |  |  |  |  |  |  |  |  |
 | 10 – Restructurations | LFI 2022 | 0 | 588 444 | 37 193 000 | 6 412 481 | 0 | 44 193 925 | 0 |
 | + | PLF 2023 | 0 | 446 000 | 4 719 000 | 10 665 162 | 0 | 15 830 162 | 0 |
 | 11 – Pilotage, soutien et communication | LFI 2022 | 0 | 335 984 531 | 26 994 298 | 100 000 | 3 349 815 | 366 428 644 | 975 000 |
 | + | PLF 2023 | 0 | 338 954 739 | 19 884 012 | 100 000 | 0 | 358 938 751 | 1 100 000 |
-| 50 – Recherche et exploitation du renseignement intéressant la | LFI 2022 | 630 624 069 | 0 | 0 | 0 | 0 | 630 624 069 | 0 |
+| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - | LFI 2022 | 630 624 069 | 0 | 0 | 0 | 0 | 630 624 069 | 0 |
 | + | PLF 2023 | 655 061 685 | 0 | 0 | 0 | 0 | 655 061 685 | 0 |
-| + sécurité de la France - |  |  |  |  |  |  |  |  |
 | Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" |  |  |  |  |  |  |  |  |
 | › 50.01 – Renseignement extérieur | LFI 2022 | 498 635 038 | 0 | 0 | 0 | 0 | 498 635 038 | 0 |
 | + | PLF 2023 | 516 451 365 | 0 | 0 | 0 | 0 | 516 451 365 | 0 |
 | › 50.02 – Renseignement de sécurité et de défense | LFI 2022 | 131 989 031 | 0 | 0 | 0 | 0 | 131 989 031 | 0 |
 | + | PLF 2023 | 138 610 320 | 0 | 0 | 0 | 0 | 138 610 320 | 0 |
-| 51 – Prospective de défense - | LFI 2022 | 25 246 328 | 0 | 0 | 0 | 0 | 25 246 328 | 0 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | PLF 2023 | 27 120 250 | 0 | 0 | 0 | 0 | 27 120 250 | 0 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | LFI 2022 | 25 246 328 | 0 | 0 | 0 | 0 | 25 246 328 | 0 |
+| + | PLF 2023 | 27 120 250 | 0 | 0 | 0 | 0 | 27 120 250 | 0 |
 | › 51.01 – DGRIS / Administration centrale | LFI 2022 | 25 246 328 | 0 | 0 | 0 | 0 | 25 246 328 | 0 |
 | + | PLF 2023 | 27 120 250 | 0 | 0 | 0 | 0 | 27 120 250 | 0 |
 | 52 – Relations internationales | LFI 2022 | 70 924 379 | 0 | 0 | 0 | 0 | 70 924 379 | 0 |
@@ -8348,9 +8323,8 @@ AUTORISATIONS D'ENGAGEMENT
 | pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 57.01 – Ressources humaines des forces aériennes | LFI 2022 | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
 | + | PLF 2023 | 2 720 662 680 | 0 | 0 | 0 | 0 | 2 720 662 680 | 0 |
-| 58 – Logistique et soutien interarmées - Personnel | LFI 2022 | 2 705 170 118 | 0 | 0 | 0 | 0 | 2 705 170 118 | 271 272 954 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme | LFI 2022 | 2 705 170 118 | 0 | 0 | 0 | 0 | 2 705 170 118 | 271 272 954 |
 | + | PLF 2023 | 2 795 364 490 | 0 | 0 | 0 | 0 | 2 795 364 490 | 263 215 896 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |  |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 58.01 – Fonction pétrolière | LFI 2022 | 135 978 814 | 0 | 0 | 0 | 0 | 135 978 814 | 0 |
 | + | PLF 2023 | 141 976 652 | 0 | 0 | 0 | 0 | 141 976 652 | 0 |
@@ -8362,80 +8336,64 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 1 508 207 123 | 0 | 0 | 0 | 0 | 1 508 207 123 | 0 |
 | › 58.06 – Fonction santé | LFI 2022 | 914 785 831 | 0 | 0 | 0 | 0 | 914 785 831 | 271 272 954 |
 | + | PLF 2023 | 950 755 933 | 0 | 0 | 0 | 0 | 950 755 933 | 263 215 896 |
-| 59 – Surcoûts liés aux opérations - | LFI 2022 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2023 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
+| + | PLF 2023 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
 | › 59.01 – Surcoûts liés aux opérations extérieures | LFI 2022 | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
 | + | PLF 2023 | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | LFI 2022 | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | + | PLF 2023 | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
-| › 60 – Politique immobilière - | LFI 2022 | 487 816 346 | 0 | 0 | 0 | 0 | 487 816 346 | 0 |
-| + Personnel travaillant pour l'action "Politique immobilière" | PLF 2023 | 501 682 637 | 0 | 0 | 0 | 0 | 501 682 637 | 0 |
+| › 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | LFI 2022 | 487 816 346 | 0 | 0 | 0 | 0 | 487 816 346 | 0 |
+| + | PLF 2023 | 501 682 637 | 0 | 0 | 0 | 0 | 501 682 637 | 0 |
 | › 61 – Action sociale, chômage et pensions | LFI 2022 | 298 821 452 | 0 | 0 | 0 | 0 | 298 821 452 | 0 |
 | + | PLF 2023 | 293 130 356 | 0 | 0 | 0 | 0 | 293 130 356 | 0 |
-| › 61.01 – Actions sociales et autres politiques des ressources | LFI 2022 | 156 042 618 | 0 | 0 | 0 | 0 | 156 042 618 | 0 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | LFI 2022 | 156 042 618 | 0 | 0 | 0 | 0 | 156 042 618 | 0 |
 | + | PLF 2023 | 162 022 178 | 0 | 0 | 0 | 0 | 162 022 178 | 0 |
-| + humaines |  |  |  |  |  |  |  |  |
 | › 61.02 – Reconversion des personnels militaires - Chômage | LFI 2022 | 133 802 356 | 0 | 0 | 0 | 0 | 133 802 356 | 0 |
 | + | PLF 2023 | 121 237 363 | 0 | 0 | 0 | 0 | 121 237 363 | 0 |
 | › 61.03 – Reconversion des personnels civils - Chômage | LFI 2022 | 8 976 478 | 0 | 0 | 0 | 0 | 8 976 478 | 0 |
 | + | PLF 2023 | 9 870 815 | 0 | 0 | 0 | 0 | 9 870 815 | 0 |
-| › 62 – Politique culturelle et éducative - gestion et | LFI 2022 | 40 989 647 | 0 | 0 | 0 | 0 | 40 989 647 | 0 |
+| › 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2022 | 40 989 647 | 0 | 0 | 0 | 0 | 40 989 647 | 0 |
 | + | PLF 2023 | 40 942 394 | 0 | 0 | 0 | 0 | 40 942 394 | 0 |
-| + communication des archives historiques de la défense - |  |  |  |  |  |  |  |  |
-| + Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | › 63 – Restructurations - RH | LFI 2022 | 52 544 445 | 0 | 0 | 0 | 0 | 52 544 445 | 0 |
 | + | PLF 2023 | 52 044 355 | 0 | 0 | 0 | 0 | 52 044 355 | 0 |
-| › 63.01 – Restructurations | LFI 2022 | 27 140 099 | 0 | 0 | 0 | 0 | 27 140 099 | 0 |
-| + Personnels civils | PLF 2023 | 29 025 884 | 0 | 0 | 0 | 0 | 29 025 884 | 0 |
-| › 63.02 – Restructurations | LFI 2022 | 25 404 346 | 0 | 0 | 0 | 0 | 25 404 346 | 0 |
-| + Personnels militaires | PLF 2023 | 23 018 471 | 0 | 0 | 0 | 0 | 23 018 471 | 0 |
-| › 64 – Pilotage, soutien - Personnel travaillant pour l'action " | LFI 2022 | 391 743 719 | 0 | 0 | 0 | 0 | 391 743 719 | 0 |
+| › 63.01 – Restructurations Personnels civils | LFI 2022 | 27 140 099 | 0 | 0 | 0 | 0 | 27 140 099 | 0 |
+| + | PLF 2023 | 29 025 884 | 0 | 0 | 0 | 0 | 29 025 884 | 0 |
+| › 63.02 – Restructurations Personnels militaires | LFI 2022 | 25 404 346 | 0 | 0 | 0 | 0 | 25 404 346 | 0 |
+| + | PLF 2023 | 23 018 471 | 0 | 0 | 0 | 0 | 23 018 471 | 0 |
+| › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | LFI 2022 | 391 743 719 | 0 | 0 | 0 | 0 | 391 743 719 | 0 |
 | + | PLF 2023 | 392 896 700 | 0 | 0 | 0 | 0 | 392 896 700 | 0 |
-| + Pilotage, soutien " |  |  |  |  |  |  |  |  |
 | › 64.01 – Personnel du SGA employeur | LFI 2022 | 276 573 827 | 0 | 0 | 0 | 0 | 276 573 827 | 0 |
 | + | PLF 2023 | 277 224 939 | 0 | 0 | 0 | 0 | 277 224 939 | 0 |
 | › 64.07 – Personnel de l'action sociale | LFI 2022 | 65 974 016 | 0 | 0 | 0 | 0 | 65 974 016 | 0 |
 | + | PLF 2023 | 66 601 268 | 0 | 0 | 0 | 0 | 66 601 268 | 0 |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | LFI 2022 | 49 195 876 | 0 | 0 | 0 | 0 | 49 195 876 | 0 |
 | + | PLF 2023 | 49 070 493 | 0 | 0 | 0 | 0 | 49 070 493 | 0 |
-| › 65 – Journée défense et citoyenneté - Personnel | LFI 2022 | 120 341 117 | 0 | 0 | 0 | 0 | 120 341 117 | 0 |
+| › 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2022 | 120 341 117 | 0 | 0 | 0 | 0 | 120 341 117 | 0 |
 | + | PLF 2023 | 118 791 578 | 0 | 0 | 0 | 0 | 118 791 578 | 0 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |  |
-| + "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |  |
 | › 66 – Rayonnement et contribution extérieure | LFI 2022 | 41 981 256 | 0 | 0 | 0 | 0 | 41 981 256 | 0 |
 | + | PLF 2023 | 43 495 523 | 0 | 0 | 0 | 0 | 43 495 523 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs | LFI 2022 | 15 502 829 | 0 | 0 | 0 | 0 | 15 502 829 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2022 | 15 502 829 | 0 | 0 | 0 | 0 | 15 502 829 | 0 |
 | + | PLF 2023 | 15 773 228 | 0 | 0 | 0 | 0 | 15 773 228 | 0 |
-| + sortants non remboursés sous |  |  |  |  |  |  |  |  |
-| + PMEA Mindef |  |  |  |  |  |  |  |  |
-| › 66.05 – Pilotage, soutien et communication - Elèves des | LFI 2022 | 1 395 045 | 0 | 0 | 0 | 0 | 1 395 045 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2022 | 1 395 045 | 0 | 0 | 0 | 0 | 1 395 045 | 0 |
 | + | PLF 2023 | 1 398 223 | 0 | 0 | 0 | 0 | 1 398 223 | 0 |
-| + classes préparatoires des lycées de la défense |  |  |  |  |  |  |  |  |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat | LFI 2022 | 25 083 382 | 0 | 0 | 0 | 0 | 25 083 382 | 0 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2022 | 25 083 382 | 0 | 0 | 0 | 0 | 25 083 382 | 0 |
 | + | PLF 2023 | 26 324 072 | 0 | 0 | 0 | 0 | 26 324 072 | 0 |
-| + général de la défense et de la sécurité nationale |  |  |  |  |  |  |  |  |
-| › 67 – Pilotage, soutien et communication - dépenses de | LFI 2022 | 85 554 678 | 0 | 0 | 0 | 0 | 85 554 678 | 0 |
+| › 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | LFI 2022 | 85 554 678 | 0 | 0 | 0 | 0 | 85 554 678 | 0 |
 | + | PLF 2023 | 88 905 288 | 0 | 0 | 0 | 0 | 88 905 288 | 0 |
-| + personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre | LFI 2022 | 31 310 161 | 0 | 0 | 0 | 0 | 31 310 161 | 0 |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2022 | 31 310 161 | 0 | 0 | 0 | 0 | 31 310 161 | 0 |
 | + | PLF 2023 | 33 226 164 | 0 | 0 | 0 | 0 | 33 226 164 | 0 |
-| + délégué auprès du Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |  |
 | › 67.02 – Contrôle général des armées | LFI 2022 | 21 826 723 | 0 | 0 | 0 | 0 | 21 826 723 | 0 |
 | + | PLF 2023 | 22 308 730 | 0 | 0 | 0 | 0 | 22 308 730 | 0 |
-| › 67.03 – Direction Générale du | LFI 2022 | 8 002 589 | 0 | 0 | 0 | 0 | 8 002 589 | 0 |
-| + Numérique | PLF 2023 | 7 910 463 | 0 | 0 | 0 | 0 | 7 910 463 | 0 |
-| › 67.04 – Délégation à l'Information et la Communication de la | LFI 2022 | 10 970 196 | 0 | 0 | 0 | 0 | 10 970 196 | 0 |
+| › 67.03 – Direction Générale du Numérique | LFI 2022 | 8 002 589 | 0 | 0 | 0 | 0 | 8 002 589 | 0 |
+| + | PLF 2023 | 7 910 463 | 0 | 0 | 0 | 0 | 7 910 463 | 0 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | LFI 2022 | 10 970 196 | 0 | 0 | 0 | 0 | 10 970 196 | 0 |
 | + | PLF 2023 | 11 224 491 | 0 | 0 | 0 | 0 | 11 224 491 | 0 |
-| + Défense |  |  |  |  |  |  |  |  |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2022 | 5 170 791 | 0 | 0 | 0 | 0 | 5 170 791 | 0 |
 | + | PLF 2023 | 5 445 127 | 0 | 0 | 0 | 0 | 5 445 127 | 0 |
-| › 67.06 – Contrôle Budgétaire et | LFI 2022 | 5 440 945 | 0 | 0 | 0 | 0 | 5 440 945 | 0 |
-| + Comptable Ministériel défense - | PLF 2023 | 4 995 117 | 0 | 0 | 0 | 0 | 4 995 117 | 0 |
-| + Agence Comptable des |  |  |  |  |  |  |  |  |
-| + Services Industriels de l'Armement |  |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des Installations, moyens et | LFI 2022 | 2 833 273 | 0 | 0 | 0 | 0 | 2 833 273 | 0 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2022 | 5 440 945 | 0 | 0 | 0 | 0 | 5 440 945 | 0 |
+| + | PLF 2023 | 4 995 117 | 0 | 0 | 0 | 0 | 4 995 117 | 0 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2022 | 2 833 273 | 0 | 0 | 0 | 0 | 2 833 273 | 0 |
 | + | PLF 2023 | 3 795 196 | 0 | 0 | 0 | 0 | 3 795 196 | 0 |
-| + activités de la Défense |  |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 21 222 499 951 | 768 741 840 | 3 425 304 546 | 14 478 616 | 28 175 428 | 25 459 200 381 | 292 652 621 |
 | + | PLF 2023 | 22 416 354 127 | 774 728 568 | 689 105 759 | 17 848 673 | 0 | 23 898 037 127 | 285 635 896 |
 <!-- /tableau -->
@@ -8458,30 +8416,27 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 159 012 602 | 0 | 33 000 | 0 | 159 045 602 | 3 650 000 |
 | › 06.03 – Reconversion | LFI 2022 | 0 | 31 394 079 | 200 000 | 63 500 | 0 | 31 657 579 | 0 |
 | + | PLF 2023 | 0 | 34 947 000 | 0 | 33 000 | 0 | 34 980 000 | 0 |
-| › 06.04 – Action sociale et autres politiques de ressources | LFI 2022 | 0 | 116 032 798 | 0 | 0 | 0 | 116 032 798 | 1 450 000 |
+| › 06.04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) | LFI 2022 | 0 | 116 032 798 | 0 | 0 | 0 | 116 032 798 | 1 450 000 |
 | + | PLF 2023 | 0 | 124 065 602 | 0 | 0 | 0 | 124 065 602 | 3 650 000 |
-| + humaines (hors rémunérations des agents) |  |  |  |  |  |  |  |  |
 | 08 – Politique culturelle et éducative | LFI 2022 | 0 | 32 062 595 | 0 | 477 958 | 20 994 767 | 53 535 320 | 150 000 |
 | + | PLF 2023 | 0 | 36 753 001 | 30 695 132 | 633 511 | 0 | 68 081 644 | 150 000 |
 | › 08.01 – Actions culturelles et mise en valeur du patrimoine | LFI 2022 | 0 | 27 181 345 | 0 | 477 958 | 20 994 767 | 48 654 070 | 0 |
 | + | PLF 2023 | 0 | 31 506 919 | 30 695 132 | 633 511 | 0 | 62 835 562 | 0 |
-| › 08.02 – Gestion et communication des archives historiques de la | LFI 2022 | 0 | 4 881 250 | 0 | 0 | 0 | 4 881 250 | 150 000 |
+| › 08.02 – Gestion et communication des archives historiques de la défense | LFI 2022 | 0 | 4 881 250 | 0 | 0 | 0 | 4 881 250 | 150 000 |
 | + | PLF 2023 | 0 | 5 246 082 | 0 | 0 | 0 | 5 246 082 | 150 000 |
-| + défense |  |  |  |  |  |  |  |  |
 | 10 – Restructurations | LFI 2022 | 0 | 588 444 | 17 372 991 | 6 412 481 | 0 | 24 373 916 | 0 |
 | + | PLF 2023 | 0 | 436 000 | 7 550 479 | 10 354 447 | 0 | 18 340 926 | 0 |
 | 11 – Pilotage, soutien et communication | LFI 2022 | 0 | 339 416 609 | 30 411 976 | 100 000 | 3 349 815 | 373 278 400 | 975 000 |
 | + | PLF 2023 | 0 | 350 460 948 | 34 986 195 | 100 000 | 0 | 385 547 143 | 1 100 000 |
-| 50 – Recherche et exploitation du renseignement intéressant la | LFI 2022 | 630 624 069 | 0 | 0 | 0 | 0 | 630 624 069 | 0 |
+| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - | LFI 2022 | 630 624 069 | 0 | 0 | 0 | 0 | 630 624 069 | 0 |
 | + | PLF 2023 | 655 061 685 | 0 | 0 | 0 | 0 | 655 061 685 | 0 |
-| + sécurité de la France - |  |  |  |  |  |  |  |  |
 | Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" |  |  |  |  |  |  |  |  |
 | › 50.01 – Renseignement extérieur | LFI 2022 | 498 635 038 | 0 | 0 | 0 | 0 | 498 635 038 | 0 |
 | + | PLF 2023 | 516 451 365 | 0 | 0 | 0 | 0 | 516 451 365 | 0 |
 | › 50.02 – Renseignement de sécurité et de défense | LFI 2022 | 131 989 031 | 0 | 0 | 0 | 0 | 131 989 031 | 0 |
 | + | PLF 2023 | 138 610 320 | 0 | 0 | 0 | 0 | 138 610 320 | 0 |
-| 51 – Prospective de défense - | LFI 2022 | 25 246 328 | 0 | 0 | 0 | 0 | 25 246 328 | 0 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | PLF 2023 | 27 120 250 | 0 | 0 | 0 | 0 | 27 120 250 | 0 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | LFI 2022 | 25 246 328 | 0 | 0 | 0 | 0 | 25 246 328 | 0 |
+| + | PLF 2023 | 27 120 250 | 0 | 0 | 0 | 0 | 27 120 250 | 0 |
 | › 51.01 – DGRIS / Administration centrale | LFI 2022 | 25 246 328 | 0 | 0 | 0 | 0 | 25 246 328 | 0 |
 | + | PLF 2023 | 27 120 250 | 0 | 0 | 0 | 0 | 27 120 250 | 0 |
 | › 52 – Relations internationales | LFI 2022 | 70 924 379 | 0 | 0 | 0 | 0 | 70 924 379 | 0 |
@@ -8490,14 +8445,12 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 6 521 183 | 0 | 0 | 0 | 0 | 6 521 183 | 0 |
 | › 52.02 – DGRIS / Diplomatie de défense | LFI 2022 | 64 162 767 | 0 | 0 | 0 | 0 | 64 162 767 | 0 |
 | + | PLF 2023 | 67 348 313 | 0 | 0 | 0 | 0 | 67 348 313 | 0 |
-| › 53 – Préparation et conduite des opérations d'armement - | LFI 2022 | 2 110 459 810 | 0 | 0 | 0 | 0 | 2 110 459 810 | 0 |
+| › 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | LFI 2022 | 2 110 459 810 | 0 | 0 | 0 | 0 | 2 110 459 810 | 0 |
 | + | PLF 2023 | 2 245 664 703 | 0 | 0 | 0 | 0 | 2 245 664 703 | 0 |
-| + Personnel travaillant pour le programme "Équipement des forces " |  |  |  |  |  |  |  |  |
 | › 53.01 – Soutien aux opérations d'armement | LFI 2022 | 2 110 459 810 | 0 | 0 | 0 | 0 | 2 110 459 810 | 0 |
 | + | PLF 2023 | 2 245 664 703 | 0 | 0 | 0 | 0 | 2 245 664 703 | 0 |
-| › 54 – Planification des moyens et conduite des opérations - | LFI 2022 | 1 396 436 217 | 0 | 0 | 0 | 0 | 1 396 436 217 | 0 |
+| › 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 1 396 436 217 | 0 | 0 | 0 | 0 | 1 396 436 217 | 0 |
 | + | PLF 2023 | 1 477 506 572 | 0 | 0 | 0 | 0 | 1 477 506 572 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 54.01 – Commandement des armées | LFI 2022 | 179 250 397 | 0 | 0 | 0 | 0 | 179 250 397 | 0 |
 | + | PLF 2023 | 192 599 095 | 0 | 0 | 0 | 0 | 192 599 095 | 0 |
 | › 54.02 – Organismes interarmées à vocation opérationnelle | LFI 2022 | 241 594 588 | 0 | 0 | 0 | 0 | 241 594 588 | 0 |
@@ -8510,25 +8463,20 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 187 539 973 | 0 | 0 | 0 | 0 | 187 539 973 | 0 |
 | › 54.07 – Systèmes d'information et de communication | LFI 2022 | 517 559 777 | 0 | 0 | 0 | 0 | 517 559 777 | 0 |
 | + | PLF 2023 | 545 297 077 | 0 | 0 | 0 | 0 | 545 297 077 | 0 |
-| › 55 – Préparation des forces terrestres - Personnel travaillant | LFI 2022 | 7 276 159 019 | 0 | 0 | 0 | 0 | 7 276 159 019 | 1 040 000 |
+| › 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 7 276 159 019 | 0 | 0 | 0 | 0 | 7 276 159 019 | 1 040 000 |
 | + | PLF 2023 | 7 805 231 022 | 0 | 0 | 0 | 0 | 7 805 231 022 | 920 000 |
-| + pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 55.01 – Ressources humaines des forces terrestres | LFI 2022 | 7 276 159 019 | 0 | 0 | 0 | 0 | 7 276 159 019 | 1 040 000 |
 | + | PLF 2023 | 7 805 231 022 | 0 | 0 | 0 | 0 | 7 805 231 022 | 920 000 |
-| › 56 – Préparation des forces navales - Personnel travaillant | LFI 2022 | 2 568 687 795 | 0 | 0 | 0 | 0 | 2 568 687 795 | 0 |
+| › 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 2 568 687 795 | 0 | 0 | 0 | 0 | 2 568 687 795 | 0 |
 | + | PLF 2023 | 2 733 984 398 | 0 | 0 | 0 | 0 | 2 733 984 398 | 0 |
-| + pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 56.01 – Ressources humaines des forces navales | LFI 2022 | 2 568 687 795 | 0 | 0 | 0 | 0 | 2 568 687 795 | 0 |
 | + | PLF 2023 | 2 733 984 398 | 0 | 0 | 0 | 0 | 2 733 984 398 | 0 |
-| › 57 – Préparation des forces aériennes- Personnel travaillant | LFI 2022 | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
+| › 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
 | + | PLF 2023 | 2 720 662 680 | 0 | 0 | 0 | 0 | 2 720 662 680 | 0 |
-| + pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 57.01 – Ressources humaines des forces aériennes | LFI 2022 | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
 | + | PLF 2023 | 2 720 662 680 | 0 | 0 | 0 | 0 | 2 720 662 680 | 0 |
-| › 58 – Logistique et soutien interarmées - Personnel | LFI 2022 | 2 705 170 118 | 0 | 0 | 0 | 0 | 2 705 170 118 | 271 272 954 |
+| › 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 2 705 170 118 | 0 | 0 | 0 | 0 | 2 705 170 118 | 271 272 954 |
 | + | PLF 2023 | 2 795 364 490 | 0 | 0 | 0 | 0 | 2 795 364 490 | 263 215 896 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |  |
-| + "Préparation et emploi des forces" |  |  |  |  |  |  |  |  |
 | › 58.01 – Fonction pétrolière | LFI 2022 | 135 978 814 | 0 | 0 | 0 | 0 | 135 978 814 | 0 |
 | + | PLF 2023 | 141 976 652 | 0 | 0 | 0 | 0 | 141 976 652 | 0 |
 | › 58.02 – Logistique et soutien interarmées / CICoS | LFI 2022 | 73 482 301 | 0 | 0 | 0 | 0 | 73 482 301 | 0 |
@@ -8539,33 +8487,30 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 1 508 207 123 | 0 | 0 | 0 | 0 | 1 508 207 123 | 0 |
 | › 58.06 – Fonction santé | LFI 2022 | 914 785 831 | 0 | 0 | 0 | 0 | 914 785 831 | 271 272 954 |
 | + | PLF 2023 | 950 755 933 | 0 | 0 | 0 | 0 | 950 755 933 | 263 215 896 |
-| 59 – Surcoûts liés aux opérations - | LFI 2022 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2023 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2022 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
+| + | PLF 2023 | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
 | › 59.01 – Surcoûts liés aux opérations extérieures | LFI 2022 | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
 | + | PLF 2023 | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | LFI 2022 | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | + | PLF 2023 | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
-| 60 – Politique immobilière - | LFI 2022 | 487 816 346 | 0 | 0 | 0 | 0 | 487 816 346 | 0 |
-| + Personnel travaillant pour l'action "Politique immobilière" | PLF 2023 | 501 682 637 | 0 | 0 | 0 | 0 | 501 682 637 | 0 |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | LFI 2022 | 487 816 346 | 0 | 0 | 0 | 0 | 487 816 346 | 0 |
+| + | PLF 2023 | 501 682 637 | 0 | 0 | 0 | 0 | 501 682 637 | 0 |
 | 61 – Action sociale, chômage et pensions | LFI 2022 | 298 821 452 | 0 | 0 | 0 | 0 | 298 821 452 | 0 |
 | + | PLF 2023 | 293 130 356 | 0 | 0 | 0 | 0 | 293 130 356 | 0 |
-| › 61.01 – Actions sociales et autres politiques des ressources | LFI 2022 | 156 042 618 | 0 | 0 | 0 | 0 | 156 042 618 | 0 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | LFI 2022 | 156 042 618 | 0 | 0 | 0 | 0 | 156 042 618 | 0 |
 | + | PLF 2023 | 162 022 178 | 0 | 0 | 0 | 0 | 162 022 178 | 0 |
-| + humaines |  |  |  |  |  |  |  |  |
 | › 61.02 – Reconversion des personnels militaires - Chômage | LFI 2022 | 133 802 356 | 0 | 0 | 0 | 0 | 133 802 356 | 0 |
 | + | PLF 2023 | 121 237 363 | 0 | 0 | 0 | 0 | 121 237 363 | 0 |
 | › 61.03 – Reconversion des personnels civils - Chômage | LFI 2022 | 8 976 478 | 0 | 0 | 0 | 0 | 8 976 478 | 0 |
 | + | PLF 2023 | 9 870 815 | 0 | 0 | 0 | 0 | 9 870 815 | 0 |
-| 62 – Politique culturelle et éducative - gestion et | LFI 2022 | 40 989 647 | 0 | 0 | 0 | 0 | 40 989 647 | 0 |
+| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2022 | 40 989 647 | 0 | 0 | 0 | 0 | 40 989 647 | 0 |
 | + | PLF 2023 | 40 942 394 | 0 | 0 | 0 | 0 | 40 942 394 | 0 |
-| + communication des archives historiques de la défense - |  |  |  |  |  |  |  |  |
-| + Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | LFI 2022 | 52 544 445 | 0 | 0 | 0 | 0 | 52 544 445 | 0 |
 | + | PLF 2023 | 52 044 355 | 0 | 0 | 0 | 0 | 52 044 355 | 0 |
-| › 63.01 – Restructurations | LFI 2022 | 27 140 099 | 0 | 0 | 0 | 0 | 27 140 099 | 0 |
-| + Personnels civils | PLF 2023 | 29 025 884 | 0 | 0 | 0 | 0 | 29 025 884 | 0 |
-| › 63.02 – Restructurations | LFI 2022 | 25 404 346 | 0 | 0 | 0 | 0 | 25 404 346 | 0 |
-| + Personnels militaires | PLF 2023 | 23 018 471 | 0 | 0 | 0 | 0 | 23 018 471 | 0 |
+| › 63.01 – Restructurations Personnels civils | LFI 2022 | 27 140 099 | 0 | 0 | 0 | 0 | 27 140 099 | 0 |
+| + | PLF 2023 | 29 025 884 | 0 | 0 | 0 | 0 | 29 025 884 | 0 |
+| › 63.02 – Restructurations Personnels militaires | LFI 2022 | 25 404 346 | 0 | 0 | 0 | 0 | 25 404 346 | 0 |
+| + | PLF 2023 | 23 018 471 | 0 | 0 | 0 | 0 | 23 018 471 | 0 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | LFI 2022 | 391 743 719 | 0 | 0 | 0 | 0 | 391 743 719 | 0 |
 | + | PLF 2023 | 392 896 700 | 0 | 0 | 0 | 0 | 392 896 700 | 0 |
 | Pilotage, soutien " |  |  |  |  |  |  |  |  |
@@ -8575,44 +8520,33 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 66 601 268 | 0 | 0 | 0 | 0 | 66 601 268 | 0 |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | LFI 2022 | 49 195 876 | 0 | 0 | 0 | 0 | 49 195 876 | 0 |
 | + | PLF 2023 | 49 070 493 | 0 | 0 | 0 | 0 | 49 070 493 | 0 |
-| 65 – Journée défense et citoyenneté - Personnel | LFI 2022 | 120 341 117 | 0 | 0 | 0 | 0 | 120 341 117 | 0 |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2022 | 120 341 117 | 0 | 0 | 0 | 0 | 120 341 117 | 0 |
 | + | PLF 2023 | 118 791 578 | 0 | 0 | 0 | 0 | 118 791 578 | 0 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |  |
-| + "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | LFI 2022 | 41 981 256 | 0 | 0 | 0 | 0 | 41 981 256 | 0 |
 | + | PLF 2023 | 43 495 523 | 0 | 0 | 0 | 0 | 43 495 523 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs | LFI 2022 | 15 502 829 | 0 | 0 | 0 | 0 | 15 502 829 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2022 | 15 502 829 | 0 | 0 | 0 | 0 | 15 502 829 | 0 |
 | + | PLF 2023 | 15 773 228 | 0 | 0 | 0 | 0 | 15 773 228 | 0 |
-| + sortants non remboursés sous |  |  |  |  |  |  |  |  |
-| + PMEA Mindef |  |  |  |  |  |  |  |  |
-| › 66.05 – Pilotage, soutien et communication - Elèves des | LFI 2022 | 1 395 045 | 0 | 0 | 0 | 0 | 1 395 045 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2022 | 1 395 045 | 0 | 0 | 0 | 0 | 1 395 045 | 0 |
 | + | PLF 2023 | 1 398 223 | 0 | 0 | 0 | 0 | 1 398 223 | 0 |
-| + classes préparatoires des lycées de la défense |  |  |  |  |  |  |  |  |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat | LFI 2022 | 25 083 382 | 0 | 0 | 0 | 0 | 25 083 382 | 0 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2022 | 25 083 382 | 0 | 0 | 0 | 0 | 25 083 382 | 0 |
 | + | PLF 2023 | 26 324 072 | 0 | 0 | 0 | 0 | 26 324 072 | 0 |
-| + général de la défense et de la sécurité nationale |  |  |  |  |  |  |  |  |
 | 67 – Pilotage, soutien et communication - dépenses de | LFI 2022 | 85 554 678 | 0 | 0 | 0 | 0 | 85 554 678 | 0 |
 | + | PLF 2023 | 88 905 288 | 0 | 0 | 0 | 0 | 88 905 288 | 0 |
 | personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre | LFI 2022 | 31 310 161 | 0 | 0 | 0 | 0 | 31 310 161 | 0 |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2022 | 31 310 161 | 0 | 0 | 0 | 0 | 31 310 161 | 0 |
 | + | PLF 2023 | 33 226 164 | 0 | 0 | 0 | 0 | 33 226 164 | 0 |
-| + délégué auprès du Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |  |
 | › 67.02 – Contrôle général des armées | LFI 2022 | 21 826 723 | 0 | 0 | 0 | 0 | 21 826 723 | 0 |
 | + | PLF 2023 | 22 308 730 | 0 | 0 | 0 | 0 | 22 308 730 | 0 |
-| › 67.03 – Direction Générale du | LFI 2022 | 8 002 589 | 0 | 0 | 0 | 0 | 8 002 589 | 0 |
-| + Numérique | PLF 2023 | 7 910 463 | 0 | 0 | 0 | 0 | 7 910 463 | 0 |
-| › 67.04 – Délégation à l'Information et la Communication de la | LFI 2022 | 10 970 196 | 0 | 0 | 0 | 0 | 10 970 196 | 0 |
+| › 67.03 – Direction Générale du Numérique | LFI 2022 | 8 002 589 | 0 | 0 | 0 | 0 | 8 002 589 | 0 |
+| + | PLF 2023 | 7 910 463 | 0 | 0 | 0 | 0 | 7 910 463 | 0 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | LFI 2022 | 10 970 196 | 0 | 0 | 0 | 0 | 10 970 196 | 0 |
 | + | PLF 2023 | 11 224 491 | 0 | 0 | 0 | 0 | 11 224 491 | 0 |
-| + Défense |  |  |  |  |  |  |  |  |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2022 | 5 170 791 | 0 | 0 | 0 | 0 | 5 170 791 | 0 |
 | + | PLF 2023 | 5 445 127 | 0 | 0 | 0 | 0 | 5 445 127 | 0 |
-| › 67.06 – Contrôle Budgétaire et | LFI 2022 | 5 440 945 | 0 | 0 | 0 | 0 | 5 440 945 | 0 |
-| + Comptable Ministériel défense - | PLF 2023 | 4 995 117 | 0 | 0 | 0 | 0 | 4 995 117 | 0 |
-| + Agence Comptable des |  |  |  |  |  |  |  |  |
-| + Services Industriels de l'Armement |  |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des Installations, moyens et | LFI 2022 | 2 833 273 | 0 | 0 | 0 | 0 | 2 833 273 | 0 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2022 | 5 440 945 | 0 | 0 | 0 | 0 | 5 440 945 | 0 |
+| + | PLF 2023 | 4 995 117 | 0 | 0 | 0 | 0 | 4 995 117 | 0 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2022 | 2 833 273 | 0 | 0 | 0 | 0 | 2 833 273 | 0 |
 | + | PLF 2023 | 3 795 196 | 0 | 0 | 0 | 0 | 3 795 196 | 0 |
-| + activités de la Défense |  |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 21 222 499 951 | 728 276 850 | 490 035 602 | 14 377 939 | 24 344 582 | 22 479 534 924 | 292 652 621 |
 | + | PLF 2023 | 22 416 354 127 | 766 300 367 | 573 719 282 | 17 537 958 | 0 | 23 773 911 734 | 285 635 896 |
 <!-- /tableau -->
@@ -12541,31 +12475,30 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | LFI 2022 | 852 439 896 | 5 425 057 859 | 0 | 6 277 497 755 | 1 790 000 |
 | + | PLF 2023 | 1 085 091 905 | 3 076 308 097 | 0 | 4 161 400 002 | 2 000 000 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion | LFI 2022 | 0 | 1 605 032 673 | 0 | 1 605 032 673 | 0 |
-| + M51 | PLF 2023 | 17 338 096 | 526 329 210 | 0 | 543 667 306 | 0 |
-| › 06.15 – Assurer la crédibilité technique de la dissuasion | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + SNLE NG : adaptation M51 | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
-| › 06.17 – Assurer la crédibilité technique de la dissuasion - | LFI 2022 | 0 | 50 825 319 | 0 | 50 825 319 | 0 |
-| + Air sol moyenne portée amélioré (ASMPA) | PLF 2023 | 0 | 64 060 000 | 0 | 64 060 000 | 0 |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion | LFI 2022 | 0 | 562 760 000 | 0 | 562 760 000 | 0 |
-| + Simulation | PLF 2023 | 0 | 531 180 000 | 0 | 531 180 000 | 0 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - | LFI 2022 | 215 798 770 | 1 872 195 396 | 0 | 2 087 994 166 | 1 790 000 |
-| + Autres opérations | PLF 2023 | 358 967 502 | 1 346 536 421 | 0 | 1 705 503 923 | 2 000 000 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion | LFI 2022 | 542 067 480 | 604 042 759 | 0 | 1 146 110 239 | 0 |
-| + - soutien et mise en oeuvre des forces - toutes opérations | PLF 2023 | 527 806 307 | 541 412 466 | 0 | 1 069 218 773 | 0 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2022 | 0 | 1 605 032 673 | 0 | 1 605 032 673 | 0 |
+| + | PLF 2023 | 17 338 096 | 526 329 210 | 0 | 543 667 306 | 0 |
+| › 06.15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2022 | 0 | 50 825 319 | 0 | 50 825 319 | 0 |
+| + | PLF 2023 | 0 | 64 060 000 | 0 | 64 060 000 | 0 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2022 | 0 | 562 760 000 | 0 | 562 760 000 | 0 |
+| + | PLF 2023 | 0 | 531 180 000 | 0 | 531 180 000 | 0 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2022 | 215 798 770 | 1 872 195 396 | 0 | 2 087 994 166 | 1 790 000 |
+| + | PLF 2023 | 358 967 502 | 1 346 536 421 | 0 | 1 705 503 923 | 2 000 000 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | LFI 2022 | 542 067 480 | 604 042 759 | 0 | 1 146 110 239 | 0 |
+| + | PLF 2023 | 527 806 307 | 541 412 466 | 0 | 1 069 218 773 | 0 |
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2022 | 94 573 646 | 730 201 712 | 0 | 824 775 358 | 0 |
 | + | PLF 2023 | 180 980 000 | 66 790 000 | 0 | 247 770 000 | 0 |
-| › 06.24 – Assurer la crédibilité technique de la dissuasion – | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + SNLE 3G | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 07 – Commandement et maîtrise de l'information | LFI 2022 | 447 070 454 | 2 500 621 649 | 0 | 2 947 692 103 | 17 410 422 |
 | + | PLF 2023 | 881 918 169 | 2 082 895 109 | 0 | 2 964 813 278 | 24 091 710 |
 | 07.23 – Commander et conduire - ARTEMIS IA | LFI 2022 | 0 | 19 000 000 | 0 | 19 000 000 | 0 |
 | + | PLF 2023 | 0 | 36 930 000 | 0 | 36 930 000 | 0 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | LFI 2022 | 9 332 235 | 908 819 201 | 0 | 918 151 436 | 6 055 422 |
+| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2022 | 9 332 235 | 908 819 201 | 0 | 918 151 436 | 6 055 422 |
 | + | PLF 2023 | 4 773 000 | 8 127 000 | 0 | 12 900 000 | 3 826 710 |
-| + (SCCOA) |  |  |  |  |  |  |
-| 07.25 – Commander et conduire - Système d'information | LFI 2022 | 10 232 630 | 18 191 343 | 0 | 28 423 973 | 0 |
-| + TERRE | PLF 2023 | 7 015 100 | 28 060 402 | 0 | 35 075 502 | 0 |
+| 07.25 – Commander et conduire - Système d'information TERRE | LFI 2022 | 10 232 630 | 18 191 343 | 0 | 28 423 973 | 0 |
+| + | PLF 2023 | 7 015 100 | 28 060 402 | 0 | 35 075 502 | 0 |
 | 07.27 – Commander et conduire - Géographie numérique | LFI 2022 | 0 | 5 000 000 | 0 | 5 000 000 | 0 |
 | + | PLF 2023 | 266 950 000 | 74 050 000 | 0 | 341 000 000 | 0 |
 | 07.28 – Commander et conduire - Autres opérations | LFI 2022 | 8 336 905 | 19 452 778 | 0 | 27 789 683 | 0 |
@@ -12592,24 +12525,24 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 41 000 000 | 0 | 41 000 000 | 0 |
 | 07.50 – Communiquer - Transmission | LFI 2022 | 0 | 432 600 000 | 0 | 432 600 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + ALSR | PLF 2023 | 536 098 | 2 263 902 | 0 | 2 800 000 | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + CUGE | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 10 850 000 | 46 150 000 | 0 | 57 000 000 | 0 |
-| + Drones aériens | PLF 2023 | 49 461 561 | 334 738 439 | 0 | 384 200 000 | 0 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 25 000 | 475 000 | 0 | 500 000 | 0 |
-| + Hawkeye | PLF 2023 | 50 000 | 950 000 | 0 | 1 000 000 | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 20 260 064 | 245 097 356 | 0 | 265 357 420 | 150 000 |
-| + ROEM | PLF 2023 | 34 412 693 | 103 479 571 | 0 | 137 892 264 | 210 000 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + SDCA | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 536 098 | 2 263 902 | 0 | 2 800 000 | 0 |
+| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | LFI 2022 | 10 850 000 | 46 150 000 | 0 | 57 000 000 | 0 |
+| + | PLF 2023 | 49 461 561 | 334 738 439 | 0 | 384 200 000 | 0 |
+| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | LFI 2022 | 25 000 | 475 000 | 0 | 500 000 | 0 |
+| + | PLF 2023 | 50 000 | 950 000 | 0 | 1 000 000 | 0 |
+| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2022 | 20 260 064 | 245 097 356 | 0 | 265 357 420 | 150 000 |
+| + | PLF 2023 | 34 412 693 | 103 479 571 | 0 | 137 892 264 | 210 000 |
+| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 07.68 – Renseigner, surveiller, acquérir - Autres opérations | LFI 2022 | 57 345 579 | 15 653 914 | 0 | 72 999 493 | 0 |
 | + | PLF 2023 | 51 172 500 | 23 017 500 | 0 | 74 190 000 | 8 550 000 |
 | 08 – Projection - mobilité - soutien | LFI 2022 | 104 528 615 | 974 851 023 | 0 | 1 079 379 638 | 0 |
 | + | PLF 2023 | 372 928 526 | 1 621 155 660 | 0 | 1 994 084 186 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur | LFI 2022 | 5 610 928 | 5 610 928 | 0 | 11 221 856 | 0 |
-| + (A400M) | PLF 2023 | 6 103 137 | 42 583 737 | 0 | 48 686 874 | 0 |
+| 08.42 – Projeter les forces - Avion de transport futur (A400M) | LFI 2022 | 5 610 928 | 5 610 928 | 0 | 11 221 856 | 0 |
+| + | PLF 2023 | 6 103 137 | 42 583 737 | 0 | 48 686 874 | 0 |
 | 08.43 – Projeter les forces - Autres opérations | LFI 2022 | 34 370 555 | 443 441 665 | 0 | 477 812 220 | 0 |
 | + | PLF 2023 | 112 650 677 | 84 349 323 | 0 | 197 000 000 | 0 |
 | 08.44 – Assurer la mobilité - VLTP | LFI 2022 | 0 | 56 000 000 | 0 | 56 000 000 | 0 |
@@ -12634,8 +12567,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 09 – Engagement et combat | LFI 2022 | 307 178 021 | 5 318 575 836 | 69 150 349 | 5 694 904 206 | 93 783 058 |
 | + | PLF 2023 | 4 178 071 521 | 6 854 932 337 | 52 629 660 | 11 085 633 518 | 85 973 254 |
-| 09.56 – Frapper à distance - Missile de croisière naval | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + (MDCN) | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 09.59 – Frapper à distance - RAFALE | LFI 2022 | 24 503 284 | 50 079 730 | 0 | 74 583 014 | 92 530 000 |
 | + | PLF 2023 | 1 673 041 151 | 4 395 729 493 | 0 | 6 068 770 644 | 85 573 254 |
 | 09.61 – Frapper à distance - Autres opérations | LFI 2022 | 62 847 701 | 63 633 422 | 617 949 | 127 099 072 | 0 |
@@ -12648,12 +12581,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 300 000 | 0 | 300 000 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + (FTL) | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 09.71 – Opérer en milieu hostile - Evolution Exocet | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 62 703 894 | 55 396 106 | 0 | 118 100 000 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions | LFI 2022 | 0 | 27 400 000 | 0 | 27 400 000 | 0 |
-| + (FREMM) | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2022 | 0 | 27 400 000 | 0 | 27 400 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 09.74 – Opérer en milieu hostile - SNA Barracuda | LFI 2022 | 5 702 869 | 491 992 758 | 0 | 497 695 627 | 0 |
 | + | PLF 2023 | 1 830 151 | 42 279 849 | 0 | 44 110 000 | 0 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2022 | 142 552 542 | 181 669 220 | 68 532 400 | 392 754 162 | 853 058 |
@@ -12670,8 +12603,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 137 757 575 | 1 060 461 035 | 3 061 390 | 1 201 280 000 | 0 |
 | 09.86 – Opérer en milieu hostile - ATL2 | LFI 2022 | 8 939 493 | 4 060 507 | 0 | 13 000 000 | 0 |
 | + | PLF 2023 | 17 191 332 | 7 808 668 | 0 | 25 000 000 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
-| + MMP | PLF 2023 | 176 500 000 | 176 500 000 | 0 | 353 000 000 | 0 |
+| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 176 500 000 | 176 500 000 | 0 | 353 000 000 | 0 |
 | 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | 10 – Protection et sauvegarde | LFI 2022 | 45 484 383 | 796 201 231 | 0 | 841 685 614 | 6 748 020 |
@@ -12686,8 +12619,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 3 719 500 | 70 670 500 | 0 | 74 390 000 | 0 |
 | › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2022 | 11 177 533 | 39 021 081 | 0 | 50 198 614 | 507 020 |
 | + | PLF 2023 | 18 168 535 | 93 074 141 | 0 | 111 242 676 | 507 020 |
-| › 10.82 – Assurer la protection des forces et des sites - | LFI 2022 | 0 | 501 200 000 | 0 | 501 200 000 | 0 |
-| + Famille de systèmes sol-air futurs (FSAF) | PLF 2023 | 40 317 334 | 890 082 666 | 0 | 930 400 000 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2022 | 0 | 501 200 000 | 0 | 501 200 000 | 0 |
+| + | PLF 2023 | 40 317 334 | 890 082 666 | 0 | 930 400 000 | 0 |
 | › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2022 | 33 678 600 | 43 443 400 | 0 | 77 122 000 | 0 |
 | + | PLF 2023 | 245 191 935 | 109 153 065 | 0 | 354 345 000 | 0 |
 | › 10.87 – Assurer la protection de l'homme - e-SAN | LFI 2022 | 470 000 | 7 530 000 | 0 | 8 000 000 | 0 |
@@ -12721,31 +12654,30 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | LFI 2022 | 777 921 830 | 3 584 878 170 | 0 | 4 362 800 000 | 1 790 000 |
 | + | PLF 2023 | 875 043 181 | 3 770 156 819 | 0 | 4 645 200 000 | 2 000 000 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion | LFI 2022 | 66 646 782 | 728 962 975 | 0 | 795 609 757 | 0 |
-| + M51 | PLF 2023 | 55 541 761 | 754 304 249 | 0 | 809 846 010 | 0 |
-| › 06.15 – Assurer la crédibilité technique de la dissuasion | LFI 2022 | 219 822 | 2 760 657 | 0 | 2 980 479 | 0 |
-| + SNLE NG : adaptation M51 | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
-| › 06.17 – Assurer la crédibilité technique de la dissuasion - | LFI 2022 | 3 091 800 | 124 042 655 | 0 | 127 134 455 | 0 |
-| + Air sol moyenne portée amélioré (ASMPA) | PLF 2023 | 49 730 000 | 94 880 000 | 0 | 144 610 000 | 0 |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion | LFI 2022 | 0 | 616 770 000 | 0 | 616 770 000 | 0 |
-| + Simulation | PLF 2023 | 0 | 543 710 000 | 0 | 543 710 000 | 0 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - | LFI 2022 | 171 015 815 | 1 110 566 797 | 0 | 1 281 582 612 | 1 790 000 |
-| + Autres opérations | PLF 2023 | 188 145 986 | 1 220 126 100 | 0 | 1 408 272 086 | 2 000 000 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion | LFI 2022 | 364 288 924 | 466 403 678 | 0 | 830 692 602 | 0 |
-| + - soutien et mise en oeuvre des forces - toutes opérations | PLF 2023 | 405 135 509 | 517 248 021 | 0 | 922 383 530 | 0 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2022 | 66 646 782 | 728 962 975 | 0 | 795 609 757 | 0 |
+| + | PLF 2023 | 55 541 761 | 754 304 249 | 0 | 809 846 010 | 0 |
+| › 06.15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | LFI 2022 | 219 822 | 2 760 657 | 0 | 2 980 479 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2022 | 3 091 800 | 124 042 655 | 0 | 127 134 455 | 0 |
+| + | PLF 2023 | 49 730 000 | 94 880 000 | 0 | 144 610 000 | 0 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2022 | 0 | 616 770 000 | 0 | 616 770 000 | 0 |
+| + | PLF 2023 | 0 | 543 710 000 | 0 | 543 710 000 | 0 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2022 | 171 015 815 | 1 110 566 797 | 0 | 1 281 582 612 | 1 790 000 |
+| + | PLF 2023 | 188 145 986 | 1 220 126 100 | 0 | 1 408 272 086 | 2 000 000 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | LFI 2022 | 364 288 924 | 466 403 678 | 0 | 830 692 602 | 0 |
+| + | PLF 2023 | 405 135 509 | 517 248 021 | 0 | 922 383 530 | 0 |
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2022 | 138 464 718 | 233 643 789 | 0 | 372 108 507 | 0 |
 | + | PLF 2023 | 159 007 686 | 229 940 228 | 0 | 388 947 914 | 0 |
-| › 06.24 – Assurer la crédibilité technique de la dissuasion – | LFI 2022 | 34 193 969 | 301 727 619 | 0 | 335 921 588 | 0 |
-| + SNLE 3G | PLF 2023 | 17 482 239 | 409 948 221 | 0 | 427 430 460 | 0 |
+| › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2022 | 34 193 969 | 301 727 619 | 0 | 335 921 588 | 0 |
+| + | PLF 2023 | 17 482 239 | 409 948 221 | 0 | 427 430 460 | 0 |
 | 07 – Commandement et maîtrise de l'information | LFI 2022 | 765 381 587 | 1 845 840 542 | 110 909 | 2 611 333 038 | 17 410 422 |
 | + | PLF 2023 | 761 339 772 | 1 851 903 545 | 44 420 | 2 613 287 737 | 24 091 710 |
 | › 07.23 – Commander et conduire - ARTEMIS IA | LFI 2022 | 0 | 17 690 190 | 0 | 17 690 190 | 0 |
 | + | PLF 2023 | 0 | 26 703 103 | 0 | 26 703 103 | 0 |
-| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | LFI 2022 | 48 691 907 | 181 339 963 | 0 | 230 031 870 | 6 055 422 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2022 | 48 691 907 | 181 339 963 | 0 | 230 031 870 | 6 055 422 |
 | + | PLF 2023 | 26 581 357 | 246 898 982 | 0 | 273 480 339 | 3 826 710 |
-| + (SCCOA) |  |  |  |  |  |  |
-| › 07.25 – Commander et conduire - Système d'information | LFI 2022 | 17 896 445 | 39 967 603 | 0 | 57 864 048 | 0 |
-| + TERRE | PLF 2023 | 21 451 182 | 53 905 296 | 0 | 75 356 478 | 0 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | LFI 2022 | 17 896 445 | 39 967 603 | 0 | 57 864 048 | 0 |
+| + | PLF 2023 | 21 451 182 | 53 905 296 | 0 | 75 356 478 | 0 |
 | › 07.27 – Commander et conduire - Géographie numérique | LFI 2022 | 58 699 259 | 26 378 538 | 0 | 85 077 797 | 0 |
 | + | PLF 2023 | 57 227 873 | 25 632 579 | 0 | 82 860 452 | 0 |
 | › 07.28 – Commander et conduire - Autres opérations | LFI 2022 | 12 765 374 | 38 158 838 | 0 | 50 924 212 | 0 |
@@ -12772,24 +12704,24 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 52 003 961 | 0 | 52 003 961 | 0 |
 | › 07.50 – Communiquer - Transmission | LFI 2022 | 3 090 069 | 22 618 466 | 0 | 25 708 535 | 0 |
 | + | PLF 2023 | 0 | 32 618 813 | 0 | 32 618 813 | 0 |
-| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 8 223 959 | 15 463 349 | 0 | 23 687 308 | 0 |
-| + ALSR | PLF 2023 | 5 666 474 | 12 888 243 | 0 | 18 554 717 | 0 |
-| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 9 757 120 | 119 671 494 | 0 | 129 428 614 | 0 |
-| + CUGE | PLF 2023 | 103 833 642 | 1 253 286 | 0 | 105 086 928 | 0 |
-| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 45 088 512 | 220 816 873 | 12 013 | 265 917 398 | 0 |
-| + Drones aériens | PLF 2023 | 104 655 968 | 119 470 939 | 44 420 | 224 171 327 | 0 |
-| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 2 628 684 | 53 298 718 | 0 | 55 927 402 | 0 |
-| + Hawkeye | PLF 2023 | 4 134 851 | 78 617 701 | 0 | 82 752 552 | 0 |
-| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 29 080 548 | 60 927 466 | 0 | 90 008 014 | 150 000 |
-| + ROEM | PLF 2023 | 29 117 858 | 89 941 818 | 0 | 119 059 676 | 210 000 |
-| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2022 | 17 074 578 | 34 416 095 | 0 | 51 490 673 | 0 |
-| + SDCA | PLF 2023 | 6 006 302 | 11 090 528 | 0 | 17 096 830 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2022 | 8 223 959 | 15 463 349 | 0 | 23 687 308 | 0 |
+| + | PLF 2023 | 5 666 474 | 12 888 243 | 0 | 18 554 717 | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | LFI 2022 | 9 757 120 | 119 671 494 | 0 | 129 428 614 | 0 |
+| + | PLF 2023 | 103 833 642 | 1 253 286 | 0 | 105 086 928 | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | LFI 2022 | 45 088 512 | 220 816 873 | 12 013 | 265 917 398 | 0 |
+| + | PLF 2023 | 104 655 968 | 119 470 939 | 44 420 | 224 171 327 | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | LFI 2022 | 2 628 684 | 53 298 718 | 0 | 55 927 402 | 0 |
+| + | PLF 2023 | 4 134 851 | 78 617 701 | 0 | 82 752 552 | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2022 | 29 080 548 | 60 927 466 | 0 | 90 008 014 | 150 000 |
+| + | PLF 2023 | 29 117 858 | 89 941 818 | 0 | 119 059 676 | 210 000 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | LFI 2022 | 17 074 578 | 34 416 095 | 0 | 51 490 673 | 0 |
+| + | PLF 2023 | 6 006 302 | 11 090 528 | 0 | 17 096 830 | 0 |
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | LFI 2022 | 35 622 194 | 22 404 207 | 0 | 58 026 401 | 0 |
 | + | PLF 2023 | 30 903 473 | 26 840 260 | 0 | 57 743 733 | 8 550 000 |
 | 08 – Projection - mobilité - soutien | LFI 2022 | 214 042 065 | 1 440 647 307 | 248 744 | 1 654 938 116 | 0 |
 | + | PLF 2023 | 183 920 273 | 1 604 635 543 | 129 567 | 1 788 685 383 | 0 |
-| › 08.42 – Projeter les forces - Avion de transport futur | LFI 2022 | 7 103 191 | 225 029 137 | 0 | 232 132 328 | 0 |
-| + (A400M) | PLF 2023 | 9 726 621 | 237 956 513 | 0 | 247 683 134 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | LFI 2022 | 7 103 191 | 225 029 137 | 0 | 232 132 328 | 0 |
+| + | PLF 2023 | 9 726 621 | 237 956 513 | 0 | 247 683 134 | 0 |
 | › 08.43 – Projeter les forces - Autres opérations | LFI 2022 | 46 773 532 | 120 537 630 | 0 | 167 311 162 | 0 |
 | + | PLF 2023 | 27 955 519 | 70 685 830 | 0 | 98 641 349 | 0 |
 | › 08.44 – Assurer la mobilité - VLTP | LFI 2022 | 6 199 847 | 39 336 481 | 0 | 45 536 328 | 0 |
@@ -12814,8 +12746,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 129 604 | 239 102 695 | 129 567 | 239 361 866 | 0 |
 | 09 – Engagement et combat | LFI 2022 | 1 272 500 582 | 3 660 777 178 | 24 427 554 | 4 957 705 314 | 93 783 058 |
 | + | PLF 2023 | 1 811 550 261 | 3 356 651 879 | 29 588 309 | 5 197 790 449 | 85 973 254 |
-| 09.56 – Frapper à distance - Missile de croisière naval | LFI 2022 | 36 837 833 | 7 498 186 | 0 | 44 336 019 | 0 |
-| + (MDCN) | PLF 2023 | 17 616 794 | 2 523 735 | 0 | 20 140 529 | 0 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2022 | 36 837 833 | 7 498 186 | 0 | 44 336 019 | 0 |
+| + | PLF 2023 | 17 616 794 | 2 523 735 | 0 | 20 140 529 | 0 |
 | 09.59 – Frapper à distance - RAFALE | LFI 2022 | 114 235 159 | 460 050 096 | 0 | 574 285 255 | 92 530 000 |
 | + | PLF 2023 | 380 435 554 | 824 049 675 | 0 | 1 204 485 229 | 85 573 254 |
 | 09.61 – Frapper à distance - Autres opérations | LFI 2022 | 87 458 888 | 95 506 140 | 249 933 | 183 214 961 | 0 |
@@ -12828,12 +12760,12 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 4 760 475 | 516 519 | 0 | 5 276 994 | 0 |
 | 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2022 | 11 484 560 | 158 814 066 | 4 745 116 | 175 043 742 | 0 |
 | + | PLF 2023 | 18 188 129 | 251 725 558 | 2 704 636 | 272 618 323 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde | LFI 2022 | 17 595 773 | 22 675 736 | 0 | 40 271 509 | 0 |
-| + (FTL) | PLF 2023 | 18 475 806 | 12 653 907 | 0 | 31 129 713 | 0 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2022 | 17 595 773 | 22 675 736 | 0 | 40 271 509 | 0 |
+| + | PLF 2023 | 18 475 806 | 12 653 907 | 0 | 31 129 713 | 0 |
 | 09.71 – Opérer en milieu hostile - Evolution Exocet | LFI 2022 | 19 077 126 | 43 698 349 | 0 | 62 775 475 | 0 |
 | + | PLF 2023 | 15 230 012 | 32 641 121 | 0 | 47 871 133 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions | LFI 2022 | 28 902 006 | 395 111 044 | 3 925 154 | 427 938 204 | 0 |
-| + (FREMM) | PLF 2023 | 21 883 850 | 313 292 001 | 2 974 226 | 338 150 077 | 0 |
+| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2022 | 28 902 006 | 395 111 044 | 3 925 154 | 427 938 204 | 0 |
+| + | PLF 2023 | 21 883 850 | 313 292 001 | 2 974 226 | 338 150 077 | 0 |
 | 09.74 – Opérer en milieu hostile - SNA Barracuda | LFI 2022 | 5 488 416 | 767 208 030 | 0 | 772 696 446 | 0 |
 | + | PLF 2023 | 4 621 947 | 660 606 836 | 0 | 665 228 783 | 0 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2022 | 225 703 925 | 164 979 128 | 14 391 575 | 405 074 628 | 853 058 |
@@ -12850,8 +12782,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 10 121 918 | 69 968 154 | 214 661 | 80 304 733 | 0 |
 | 09.86 – Opérer en milieu hostile - ATL2 | LFI 2022 | 19 231 390 | 44 134 989 | 0 | 63 366 379 | 0 |
 | + | PLF 2023 | 16 633 671 | 20 786 129 | 0 | 37 419 800 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée | LFI 2022 | 28 511 293 | 15 631 294 | 0 | 44 142 587 | 0 |
-| + MMP | PLF 2023 | 15 136 179 | 15 136 179 | 0 | 30 272 358 | 0 |
+| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2022 | 28 511 293 | 15 631 294 | 0 | 44 142 587 | 0 |
+| + | PLF 2023 | 15 136 179 | 15 136 179 | 0 | 30 272 358 | 0 |
 | 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2022 | 16 698 758 | 339 279 162 | 0 | 355 977 920 | 0 |
 | + | PLF 2023 | 5 909 831 | 230 077 355 | 0 | 235 987 186 | 0 |
 | 10 – Protection et sauvegarde | LFI 2022 | 178 873 089 | 519 728 843 | 972 466 | 699 574 398 | 6 748 020 |
@@ -12866,8 +12798,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 8 038 649 | 105 995 285 | 0 | 114 033 934 | 0 |
 | 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2022 | 5 263 069 | 46 722 622 | 0 | 51 985 691 | 507 020 |
 | + | PLF 2023 | 8 460 133 | 63 509 748 | 0 | 71 969 881 | 507 020 |
-| 10.82 – Assurer la protection des forces et des sites - | LFI 2022 | 6 725 439 | 132 255 130 | 972 466 | 139 953 035 | 0 |
-| + Famille de systèmes sol-air futurs (FSAF) | PLF 2023 | 7 722 442 | 166 508 363 | 0 | 174 230 805 | 0 |
+| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2022 | 6 725 439 | 132 255 130 | 972 466 | 139 953 035 | 0 |
+| + | PLF 2023 | 7 722 442 | 166 508 363 | 0 | 174 230 805 | 0 |
 | 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2022 | 29 920 515 | 46 486 920 | 0 | 76 407 435 | 0 |
 | + | PLF 2023 | 87 143 889 | 79 732 506 | 0 | 166 876 395 | 0 |
 | 10.87 – Assurer la protection de l'homme - e-SAN | LFI 2022 | 467 907 | 1 745 409 | 0 | 2 213 316 | 0 |

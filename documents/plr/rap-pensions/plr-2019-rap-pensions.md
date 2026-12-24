@@ -1720,8 +1720,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | + | Consommation 2019 | 1 004 746 | 4 136 | 1 008 882 |  |
 | 04 – Gestion du régime | Prévision LFI 2019 |  | 7 300 000 | 7 300 000 | 7 300 000 |
 | + | Consommation 2019 |  | 5 803 579 | 5 803 579 |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | Prévision LFI 2019 | 55 130 000 | 570 000 | 55 700 000 | 55 700 000 |
-| + (RATOCEM) | Consommation 2019 | 54 998 698 | 560 504 | 55 559 202 |  |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2019 | 55 130 000 | 570 000 | 55 700 000 | 55 700 000 |
+| + | Consommation 2019 | 54 998 698 | 560 504 | 55 559 202 |  |
 | Total des AE prévues en LFI |  | 1 927 030 000 | 7 870 000 | 1 934 900 000 | 1 934 900 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+43 651 028 | \+1 654 820 | \+45 305 848 |  |
@@ -1742,8 +1742,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | + | Consommation 2019 | 1 004 746 | 4 136 | 1 008 882 |  |
 | 04 – Gestion du régime | Prévision LFI 2019 |  | 7 300 000 | 7 300 000 | 7 300 000 |
 | + | Consommation 2019 |  | 5 803 579 | 5 803 579 |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | Prévision LFI 2019 | 55 130 000 | 570 000 | 55 700 000 | 55 700 000 |
-| + (RATOCEM) | Consommation 2019 | 54 998 698 | 560 504 | 55 559 202 |  |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2019 | 55 130 000 | 570 000 | 55 700 000 | 55 700 000 |
+| + | Consommation 2019 | 54 998 698 | 560 504 | 55 559 202 |  |
 | Total des CP prévus en LFI |  | 1 927 030 000 | 7 870 000 | 1 934 900 000 | 1 934 900 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+43 651 028 | \+1 654 820 | \+45 305 848 |  |
@@ -1769,8 +1769,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | + | Consommation 2018 | 1 849 165 | 18 058 |  | 1 867 223 |
 | 04 – Gestion du régime | Prévision LFI 2018 |  | 7 567 000 | 7 567 000 | 7 567 000 |
 | + | Consommation 2018 |  | 7 914 576 |  | 7 914 576 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | Prévision LFI 2018 | 67 024 000 | 587 000 | 67 611 000 | 67 611 000 |
-| + (RATOCEM) | Consommation 2018 | 55 287 692 | 566 546 |  | 55 854 238 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2018 | 67 024 000 | 587 000 | 67 611 000 | 67 611 000 |
+| + | Consommation 2018 | 55 287 692 | 566 546 |  | 55 854 238 |
 | Total des AE prévues en LFI |  | 1 913 414 000 | 8 154 000 | 1 921 568 000 | 1 921 568 000 |
 | Total des AE consommées |  | 1 909 762 971 | 8 499 180 |  | 1 918 262 151 |
 <!-- /tableau -->
@@ -1788,8 +1788,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | + | Consommation 2018 | 1 849 165 | 18 058 |  | 1 867 223 |
 | 04 – Gestion du régime | Prévision LFI 2018 |  | 7 567 000 | 7 567 000 | 7 567 000 |
 | + | Consommation 2018 |  | 7 914 576 |  | 7 914 576 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | Prévision LFI 2018 | 67 024 000 | 587 000 | 67 611 000 | 67 611 000 |
-| + (RATOCEM) | Consommation 2018 | 55 287 692 | 566 546 |  | 55 854 238 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2018 | 67 024 000 | 587 000 | 67 611 000 | 67 611 000 |
+| + | Consommation 2018 | 55 287 692 | 566 546 |  | 55 854 238 |
 | Total des CP prévus en LFI |  | 1 913 414 000 | 8 154 000 | 1 921 568 000 | 1 921 568 000 |
 | Total des CP consommés |  | 1 909 762 971 | 8 499 180 |  | 1 918 262 151 |
 <!-- /tableau -->
@@ -1858,9 +1858,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 1 004 746 | 4 136 | 1 008 882 | 1 004 746 | 4 136 | 1 008 882 |
 | 04 – Gestion du régime | Prévision LFI |  | 7 300 000 | 7 300 000 |  | 7 300 000 | 7 300 000 |
 | + | Consommation |  | 5 803 579 | 5 803 579 |  | 5 803 579 | 5 803 579 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | Prévision LFI | 55 130 000 | 570 000 | 55 700 000 | 55 130 000 | 570 000 | 55 700 000 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI | 55 130 000 | 570 000 | 55 700 000 | 55 130 000 | 570 000 | 55 700 000 |
 | + | Consommation | 54 998 698 | 560 504 | 55 559 202 | 54 998 698 | 560 504 | 55 559 202 |
-| + (RATOCEM) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 1 927 030 000 | 7 870 000 | 1 934 900 000 | 1 927 030 000 | 7 870 000 | 1 934 900 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+43 651 028 | \+1 654 820 | \+45 305 848 | \+43 651 028 | \+1 654 820 | \+45 305 848 |
 | Total des crédits ouverts |  | 1 970 681 028 | 9 524 820 | 1 980 205 848 | 1 970 681 028 | 9 524 820 | 1 980 205 848 |
@@ -2332,9 +2331,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 19 706 618 | 19 706 618 |  | 19 706 618 | 19 706 618 |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
 | + | Consommation |  | 49 933 | 49 933 |  | 49 933 | 49 933 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI |  | 12 530 000 | 12 530 000 |  | 12 530 000 | 12 530 000 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI |  | 12 530 000 | 12 530 000 |  | 12 530 000 | 12 530 000 |
 | + | Consommation |  | 12 097 302 | 12 097 302 |  | 12 097 302 | 12 097 302 |
-| + victimes d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI |  | 140 000 | 140 000 |  | 140 000 | 140 000 |
 | + | Consommation |  | 121 470 | 121 470 |  | 121 470 | 121 470 |
 | Total des crédits prévus en LFI * |  | 16 000 000 | 1 703 840 000 | 1 719 840 000 | 16 000 000 | 1 703 840 000 | 1 719 840 000 |

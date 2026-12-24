@@ -486,9 +486,8 @@ Les ETPT évoluent à la hausse de 15,67 ETPT, du fait d’une promotion à 70 �
 | + | PLF 2025 | 16 603 139 | -0,25 % | 50 000 000 | 16 603 139 | -0,25 % | 50 000 000 |
 | 16 – Coordination de la politique numérique | LFI 2024 | 61 298 105 |  |  | 66 760 105 |  |  |
 | + | PLF 2025 | 85 935 663 | \+40,19 % | 5 750 000 | 86 486 505 | \+29,55 % | 5 750 000 |
-| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur | LFI 2024 | 50 361 352 |  |  | 50 361 352 |  |  |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | LFI 2024 | 50 361 352 |  |  | 50 361 352 |  |  |
 | + | PLF 2025 | 50 002 822 | -0,71 % |  | 50 002 822 | -0,71 % |  |
-| + et dirigeant de l’Etat |  |  |  |  |  |  |  |
 | 308 – Protection des droits et libertés | LFI 2024 | 139 451 701 |  |  | 135 402 866 |  |  |
 | + | PLF 2025 | 153 728 147 | \+10,24 % |  | 141 455 030 | \+4,47 % |  |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2024 | 28 646 143 |  |  | 28 646 143 |  |  |
@@ -1593,14 +1592,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 15 446 924 | 4 985 781 | 0 | 3 014 219 | 23 446 924 | 70 000 |
 | 13 – Ordre de la Légion d'honneur | LFI 2024 | 0 | 27 800 995 | 3 236 859 | 0 | 31 037 854 | 0 |
 | + | PLF 2025 | 0 | 28 506 693 | 2 993 307 | 0 | 31 500 000 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | LFI 2024 | 2 362 492 | 3 406 993 | 0 | 10 875 475 | 16 644 960 | 35 000 000 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2024 | 2 362 492 | 3 406 993 | 0 | 10 875 475 | 16 644 960 | 35 000 000 |
 | + | PLF 2025 | 2 431 086 | 3 296 578 | 0 | 10 875 475 | 16 603 139 | 50 000 000 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | LFI 2024 | 21 388 864 | 33 409 241 | 6 400 000 | 100 000 | 61 298 105 | 0 |
 | + | PLF 2025 | 26 095 166 | 59 040 497 | 0 | 800 000 | 85 935 663 | 5 750 000 |
-| 17 – Coordination de la politique des ressources humaines en matière | LFI 2024 | 3 281 880 | 47 079 472 | 0 | 0 | 50 361 352 | 0 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | LFI 2024 | 3 281 880 | 47 079 472 | 0 | 0 | 50 361 352 | 0 |
 | + | PLF 2025 | 3 372 822 | 46 630 000 | 0 | 0 | 50 002 822 | 0 |
-| + d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 293 331 006 | 383 311 559 | 147 938 501 | 57 112 743 | 881 693 809 | 37 572 397 |
 | + | PLF 2025 | 300 025 769 | 409 024 035 | 144 210 876 | 55 988 571 | 909 249 251 | 57 282 000 |
 <!-- /tableau -->
@@ -1624,14 +1621,12 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 15 446 924 | 4 985 781 | 0 | 3 014 219 | 23 446 924 | 70 000 |
 | 13 – Ordre de la Légion d'honneur | LFI 2024 | 0 | 27 800 995 | 3 236 859 | 0 | 31 037 854 | 0 |
 | + | PLF 2025 | 0 | 28 506 693 | 2 993 307 | 0 | 31 500 000 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | LFI 2024 | 2 362 492 | 3 406 993 | 0 | 10 875 475 | 16 644 960 | 35 000 000 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2024 | 2 362 492 | 3 406 993 | 0 | 10 875 475 | 16 644 960 | 35 000 000 |
 | + | PLF 2025 | 2 431 086 | 3 296 578 | 0 | 10 875 475 | 16 603 139 | 50 000 000 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | LFI 2024 | 21 388 864 | 35 621 241 | 9 650 000 | 100 000 | 66 760 105 | 0 |
 | + | PLF 2025 | 26 095 166 | 59 591 339 | 0 | 800 000 | 86 486 505 | 5 750 000 |
-| 17 – Coordination de la politique des ressources humaines en matière | LFI 2024 | 3 281 880 | 47 079 472 | 0 | 0 | 50 361 352 | 0 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | LFI 2024 | 3 281 880 | 47 079 472 | 0 | 0 | 50 361 352 | 0 |
 | + | PLF 2025 | 3 372 822 | 46 630 000 | 0 | 0 | 50 002 822 | 0 |
-| + d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 293 331 006 | 417 127 637 | 149 862 462 | 57 112 743 | 917 433 848 | 37 572 397 |
 | + | PLF 2025 | 300 025 769 | 431 403 038 | 136 794 104 | 56 106 617 | 924 329 528 | 57 282 000 |
 <!-- /tableau -->
@@ -4950,9 +4945,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2024 | 24 243 904 | 4 347 239 | 40 000 | 15 000 | 28 646 143 | 0 |
 | + | PLF 2025 | 26 190 262 | 4 367 239 | 20 000 | 15 000 | 30 592 501 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2024 | 0 | 0 | 0 | 50 939 100 | 50 939 100 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2024 | 0 | 0 | 0 | 50 939 100 | 50 939 100 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 51 235 879 | 51 235 879 | 0 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | LFI 2024 | 4 930 591 | 5 377 918 | 0 | 0 | 10 308 509 | 0 |
 | + | PLF 2025 | 5 074 748 | 736 674 | 0 | 0 | 5 811 422 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2024 | 3 517 878 | 1 446 887 | 0 | 70 000 | 5 034 765 | 0 |
@@ -4969,8 +4963,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 7 206 275 | 18 090 000 | 0 | 0 | 25 296 275 | 0 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2024 | 3 035 601 | 484 587 | 0 | 0 | 3 520 188 | 0 |
 | + | PLF 2025 | 3 161 387 | 368 823 | 0 | 0 | 3 530 210 | 0 |
-| 13 – Commission du secret de la | LFI 2024 | 582 265 | 71 694 | 0 | 0 | 653 959 | 0 |
-| + Défense nationale | PLF 2025 | 675 397 | 71 694 | 0 | 0 | 747 091 | 0 |
+| 13 – Commission du secret de la Défense nationale | LFI 2024 | 582 265 | 71 694 | 0 | 0 | 653 959 | 0 |
+| + | PLF 2025 | 675 397 | 71 694 | 0 | 0 | 747 091 | 0 |
 | Totaux | LFI 2024 | 63 729 867 | 24 357 734 | 340 000 | 51 024 100 | 139 451 701 | 0 |
 | + | PLF 2025 | 68 055 039 | 34 332 229 | 20 000 | 51 320 879 | 153 728 147 | 0 |
 <!-- /tableau -->
@@ -4984,9 +4978,8 @@ CREDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2024 | 24 243 904 | 4 347 239 | 40 000 | 15 000 | 28 646 143 | 0 |
 | + | PLF 2025 | 26 190 262 | 4 367 239 | 20 000 | 15 000 | 30 592 501 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2024 | 0 | 0 | 0 | 50 939 100 | 50 939 100 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2024 | 0 | 0 | 0 | 50 939 100 | 50 939 100 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 51 235 879 | 51 235 879 | 0 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | LFI 2024 | 4 930 591 | 1 329 083 | 0 | 0 | 6 259 674 | 0 |
 | + | PLF 2025 | 5 074 748 | 1 213 557 | 0 | 0 | 6 288 305 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2024 | 3 517 878 | 1 446 887 | 0 | 70 000 | 5 034 765 | 0 |
@@ -5003,8 +4996,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 7 206 275 | 5 340 000 | 0 | 0 | 12 546 275 | 0 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2024 | 3 035 601 | 484 587 | 0 | 0 | 3 520 188 | 0 |
 | + | PLF 2025 | 3 161 387 | 368 823 | 0 | 0 | 3 530 210 | 0 |
-| 13 – Commission du secret de la | LFI 2024 | 582 265 | 71 694 | 0 | 0 | 653 959 | 0 |
-| + Défense nationale | PLF 2025 | 675 397 | 71 694 | 0 | 0 | 747 091 | 0 |
+| 13 – Commission du secret de la Défense nationale | LFI 2024 | 582 265 | 71 694 | 0 | 0 | 653 959 | 0 |
+| + | PLF 2025 | 675 397 | 71 694 | 0 | 0 | 747 091 | 0 |
 | Totaux | LFI 2024 | 63 729 867 | 20 308 899 | 340 000 | 51 024 100 | 135 402 866 | 0 |
 | + | PLF 2025 | 68 055 039 | 22 059 112 | 20 000 | 51 320 879 | 141 455 030 | 0 |
 <!-- /tableau -->

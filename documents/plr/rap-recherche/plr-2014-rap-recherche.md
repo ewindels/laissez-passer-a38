@@ -465,9 +465,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 564 278 087 | 563 681 078 | 476 254 491 | 448 357 659 |
 | 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI y.c. FDC et ADP | 1 220 908 022 | 1 217 934 845 | 1 220 908 022 | 1 217 934 845 |
 | + | Consommation | 1 219 270 627 | 1 220 200 466 | 1 219 270 627 | 1 193 175 753 |
-| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro | Prévision LFI y.c. FDC et ADP | 524 798 481 | 522 619 720 | 524 798 481 | 522 619 720 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI y.c. FDC et ADP | 524 798 481 | 522 619 720 | 524 798 481 | 522 619 720 |
 | + | Consommation | 524 763 621 | 523 887 547 | 524 763 621 | 509 192 330 |
-| + et nanotechnologies |  |  |  |  |  |
 | 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Prévision LFI y.c. FDC et ADP | 673 309 734 | 670 992 894 | 673 309 734 | 670 992 894 |
 | + | Consommation | 673 309 734 | 659 707 199 | 651 709 734 | 639 534 076 |
 | 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI y.c. FDC et ADP | 344 008 799 | 343 074 432 | 344 008 799 | 343 074 432 |
@@ -1779,21 +1778,16 @@ La politique du MENESR, avec l’abandon de toute référence aux surfaces dans 
 | + | Consommation 2014 |  |  |  | 74 044 130 |  | 74 044 130 |  |
 | 05 – Bibliothèques et documentation | Prévision LFI 2014 | 29 273 007 | 403 691 953 |  | 568 000 |  | 433 532 960 | 433 532 960 |
 | + | Consommation 2014 | 38 782 152 | 402 317 771 |  | 2 828 742 |  | 443 928 665 |  |
-| 06 – Recherche universitaire en sciences de la vie, biotechnologies et | Prévision LFI 2014 | 25 300 955 | 745 412 850 |  |  |  | 770 713 805 | 770 713 805 |
+| 06 – Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision LFI 2014 | 25 300 955 | 745 412 850 |  |  |  | 770 713 805 | 770 713 805 |
 | + | Consommation 2014 | 26 320 435 | 748 981 483 |  | 31 400 |  | 775 333 318 |  |
-| + santé |  |  |  |  |  |  |  |  |
-| 07 – Recherche universitaire en mathématiques, sciences et | Prévision LFI 2014 | 15 441 851 | 354 892 320 |  |  |  | 370 334 171 | 370 334 171 |
+| 07 – Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2014 | 15 441 851 | 354 892 320 |  |  |  | 370 334 171 | 370 334 171 |
 | + | Consommation 2014 | 10 830 870 | 352 690 045 |  |  |  | 363 520 915 |  |
-| + techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |
-| 08 – Recherche universitaire en physique, chimie et sciences pour | Prévision LFI 2014 | 48 024 628 | 501 175 952 |  |  |  | 549 200 580 | 549 200 580 |
+| 08 – Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2014 | 48 024 628 | 501 175 952 |  |  |  | 549 200 580 | 549 200 580 |
 | + | Consommation 2014 | 34 454 431 | 493 945 521 |  | 418 618 |  | 528 818 570 |  |
-| + l'ingénieur |  |  |  |  |  |  |  |  |
-| 09 – Recherche universitaire en physique nucléaire et des hautes | Prévision LFI 2014 | 427 129 | 12 933 491 |  |  |  | 13 360 620 | 13 360 620 |
+| 09 – Recherche universitaire en physique nucléaire et des hautes énergies | Prévision LFI 2014 | 427 129 | 12 933 491 |  |  |  | 13 360 620 | 13 360 620 |
 | + | Consommation 2014 |  | 12 277 286 |  |  |  | 12 277 286 |  |
-| + énergies |  |  |  |  |  |  |  |  |
-| 10 – Recherche universitaire en sciences de la terre, de l'univers et | Prévision LFI 2014 | 28 499 041 | 137 320 824 |  |  |  | 165 819 865 | 165 819 865 |
+| 10 – Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2014 | 28 499 041 | 137 320 824 |  |  |  | 165 819 865 | 165 819 865 |
 | + | Consommation 2014 | 36 675 346 | 133 879 947 |  |  |  | 170 555 293 |  |
-| + de l'environnement |  |  |  |  |  |  |  |  |
 | 11 – Recherche universitaire en sciences de l'homme et de la société | Prévision LFI 2014 | 21 059 068 | 964 065 347 |  |  |  | 985 124 415 | 985 124 415 |
 | + | Consommation 2014 | 10 126 094 | 962 955 347 |  |  |  | 973 081 441 |  |
 | 12 – Recherche universitaire interdisciplinaire et transversale | Prévision LFI 2014 | 24 997 128 | 900 503 650 |  | 10 000 |  | 925 510 778 | 925 510 778 |
@@ -1831,21 +1825,16 @@ La politique du MENESR, avec l’abandon de toute référence aux surfaces dans 
 | + | Consommation 2014 |  |  |  | 74 044 130 |  | 74 044 130 |  |
 | 05 – Bibliothèques et documentation | Prévision LFI 2014 | 29 273 007 | 403 691 953 |  | 568 000 |  | 433 532 960 | 433 532 960 |
 | + | Consommation 2014 | 38 782 152 | 402 317 772 |  | 2 828 742 |  | 443 928 666 |  |
-| 06 – Recherche universitaire en sciences de la vie, biotechnologies et | Prévision LFI 2014 | 25 300 955 | 745 412 850 |  |  |  | 770 713 805 | 770 713 805 |
+| 06 – Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision LFI 2014 | 25 300 955 | 745 412 850 |  |  |  | 770 713 805 | 770 713 805 |
 | + | Consommation 2014 | 26 320 435 | 748 981 483 |  | 31 400 |  | 775 333 318 |  |
-| + santé |  |  |  |  |  |  |  |  |
-| 07 – Recherche universitaire en mathématiques, sciences et | Prévision LFI 2014 | 15 441 851 | 354 892 320 |  |  |  | 370 334 171 | 370 334 171 |
+| 07 – Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2014 | 15 441 851 | 354 892 320 |  |  |  | 370 334 171 | 370 334 171 |
 | + | Consommation 2014 | 10 830 870 | 352 690 045 |  |  |  | 363 520 915 |  |
-| + techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |
-| 08 – Recherche universitaire en physique, chimie et sciences pour | Prévision LFI 2014 | 48 024 628 | 501 175 952 |  |  |  | 549 200 580 | 549 200 580 |
+| 08 – Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2014 | 48 024 628 | 501 175 952 |  |  |  | 549 200 580 | 549 200 580 |
 | + | Consommation 2014 | 34 454 431 | 493 945 521 |  | 418 618 |  | 528 818 570 |  |
-| + l'ingénieur |  |  |  |  |  |  |  |  |
-| 09 – Recherche universitaire en physique nucléaire et des hautes | Prévision LFI 2014 | 427 129 | 12 933 491 |  |  |  | 13 360 620 | 13 360 620 |
+| 09 – Recherche universitaire en physique nucléaire et des hautes énergies | Prévision LFI 2014 | 427 129 | 12 933 491 |  |  |  | 13 360 620 | 13 360 620 |
 | + | Consommation 2014 |  | 12 277 286 |  |  |  | 12 277 286 |  |
-| + énergies |  |  |  |  |  |  |  |  |
-| 10 – Recherche universitaire en sciences de la terre, de l'univers et | Prévision LFI 2014 | 28 499 041 | 137 320 824 |  |  |  | 165 819 865 | 165 819 865 |
+| 10 – Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2014 | 28 499 041 | 137 320 824 |  |  |  | 165 819 865 | 165 819 865 |
 | + | Consommation 2014 | 36 675 346 | 133 879 703 |  |  |  | 170 555 049 |  |
-| + de l'environnement |  |  |  |  |  |  |  |  |
 | 11 – Recherche universitaire en sciences de l'homme et de la société | Prévision LFI 2014 | 21 059 068 | 964 065 347 |  |  |  | 985 124 415 | 985 124 415 |
 | + | Consommation 2014 | 10 126 094 | 962 955 347 |  |  |  | 973 081 441 |  |
 | 12 – Recherche universitaire interdisciplinaire et transversale | Prévision LFI 2014 | 24 997 128 | 900 503 650 |  | 10 000 |  | 925 510 778 | 925 510 778 |
@@ -1885,21 +1874,16 @@ La politique du MENESR, avec l’abandon de toute référence aux surfaces dans 
 | + | Consommation 2013 | -951 |  |  | 81 080 736 |  |  | 81 079 785 |
 | 05 – Bibliothèques et documentation | Prévision LFI 2013 | 35 933 317 | 397 329 096 |  | 567 000 |  | 433 829 413 | 433 829 413 |
 | + | Consommation 2013 | 42 919 443 | 398 483 425 |  | 3 133 367 |  |  | 444 536 235 |
-| 06 – Recherche universitaire en sciences de la vie, biotechnologies et | Prévision LFI 2013 | 31 057 529 | 738 779 304 |  |  |  | 769 836 833 | 769 836 833 |
+| 06 – Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision LFI 2013 | 31 057 529 | 738 779 304 |  |  |  | 769 836 833 | 769 836 833 |
 | + | Consommation 2013 | 27 397 440 | 755 000 559 |  | 46 400 |  |  | 782 444 399 |
-| + santé |  |  |  |  |  |  |  |  |
-| 07 – Recherche universitaire en mathématiques, sciences et | Prévision LFI 2013 | 18 955 242 | 351 168 324 |  |  |  | 370 123 566 | 370 123 566 |
+| 07 – Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2013 | 18 955 242 | 351 168 324 |  |  |  | 370 123 566 | 370 123 566 |
 | + | Consommation 2013 | 9 856 227 | 357 174 190 |  |  |  |  | 367 030 417 |
-| + techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |
-| 08 – Recherche universitaire en physique, chimie et sciences pour | Prévision LFI 2013 | 58 951 382 | 489 785 681 |  |  |  | 548 737 063 | 548 737 063 |
+| 08 – Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2013 | 58 951 382 | 489 785 681 |  |  |  | 548 737 063 | 548 737 063 |
 | + | Consommation 2013 | 30 754 877 | 496 572 709 |  | 443 618 |  |  | 527 771 204 |
-| + l'ingénieur |  |  |  |  |  |  |  |  |
-| 09 – Recherche universitaire en physique nucléaire et des hautes | Prévision LFI 2013 | 524 311 | 12 796 603 |  |  |  | 13 320 914 | 13 320 914 |
+| 09 – Recherche universitaire en physique nucléaire et des hautes énergies | Prévision LFI 2013 | 524 311 | 12 796 603 |  |  |  | 13 320 914 | 13 320 914 |
 | + | Consommation 2013 |  | 12 277 286 |  |  |  |  | 12 277 286 |
-| + énergies |  |  |  |  |  |  |  |  |
-| 10 – Recherche universitaire en sciences de la terre, de l'univers et | Prévision LFI 2013 | 34 983 255 | 131 036 411 |  |  |  | 166 019 666 | 166 019 666 |
+| 10 – Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2013 | 34 983 255 | 131 036 411 |  |  |  | 166 019 666 | 166 019 666 |
 | + | Consommation 2013 | 38 335 642 | 132 424 218 |  |  |  |  | 170 759 860 |
-| + de l'environnement |  |  |  |  |  |  |  |  |
 | 11 – Recherche universitaire en sciences de l'homme et de la société | Prévision LFI 2013 | 25 850 511 | 950 264 590 |  | 5 000 |  | 976 120 101 | 976 120 101 |
 | + | Consommation 2013 | 8 773 090 | 971 925 355 |  | 155 000 |  |  | 980 853 445 |
 | 12 – Recherche universitaire interdisciplinaire et transversale | Prévision LFI 2013 | 30 684 573 | 900 959 606 |  |  |  | 931 644 179 | 931 644 179 |
@@ -1934,21 +1918,16 @@ La politique du MENESR, avec l’abandon de toute référence aux surfaces dans 
 | + | Consommation 2013 | -951 |  |  | 81 080 736 |  |  | 81 079 785 |
 | 05 – Bibliothèques et documentation | Prévision LFI 2013 | 35 933 317 | 397 329 096 |  | 567 000 |  | 433 829 413 | 433 829 413 |
 | + | Consommation 2013 | 42 919 443 | 398 483 425 |  | 3 133 367 |  |  | 444 536 235 |
-| 06 – Recherche universitaire en sciences de la vie, biotechnologies et | Prévision LFI 2013 | 31 057 529 | 738 779 304 |  |  |  | 769 836 833 | 769 836 833 |
+| 06 – Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision LFI 2013 | 31 057 529 | 738 779 304 |  |  |  | 769 836 833 | 769 836 833 |
 | + | Consommation 2013 | 27 397 440 | 755 000 559 |  | 46 400 |  |  | 782 444 399 |
-| + santé |  |  |  |  |  |  |  |  |
-| 07 – Recherche universitaire en mathématiques, sciences et | Prévision LFI 2013 | 18 955 242 | 351 168 324 |  |  |  | 370 123 566 | 370 123 566 |
+| 07 – Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2013 | 18 955 242 | 351 168 324 |  |  |  | 370 123 566 | 370 123 566 |
 | + | Consommation 2013 | 9 856 227 | 357 174 190 |  |  |  |  | 367 030 417 |
-| + techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |
-| 08 – Recherche universitaire en physique, chimie et sciences pour | Prévision LFI 2013 | 58 951 382 | 489 785 681 |  |  |  | 548 737 063 | 548 737 063 |
+| 08 – Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2013 | 58 951 382 | 489 785 681 |  |  |  | 548 737 063 | 548 737 063 |
 | + | Consommation 2013 | 30 754 877 | 496 572 709 |  | 443 618 |  |  | 527 771 204 |
-| + l'ingénieur |  |  |  |  |  |  |  |  |
-| 09 – Recherche universitaire en physique nucléaire et des hautes | Prévision LFI 2013 | 524 311 | 12 796 603 |  |  |  | 13 320 914 | 13 320 914 |
+| 09 – Recherche universitaire en physique nucléaire et des hautes énergies | Prévision LFI 2013 | 524 311 | 12 796 603 |  |  |  | 13 320 914 | 13 320 914 |
 | + | Consommation 2013 |  | 12 277 286 |  |  |  |  | 12 277 286 |
-| + énergies |  |  |  |  |  |  |  |  |
-| 10 – Recherche universitaire en sciences de la terre, de l'univers et | Prévision LFI 2013 | 34 983 255 | 131 036 411 |  |  |  | 166 019 666 | 166 019 666 |
+| 10 – Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2013 | 34 983 255 | 131 036 411 |  |  |  | 166 019 666 | 166 019 666 |
 | + | Consommation 2013 | 38 335 642 | 132 423 180 |  |  |  |  | 170 758 822 |
-| + de l'environnement |  |  |  |  |  |  |  |  |
 | 11 – Recherche universitaire en sciences de l'homme et de la société | Prévision LFI 2013 | 25 850 511 | 950 264 590 |  | 5 000 |  | 976 120 101 | 976 120 101 |
 | + | Consommation 2013 | 8 773 090 | 971 925 355 |  | 155 000 |  |  | 980 853 445 |
 | 12 – Recherche universitaire interdisciplinaire et transversale | Prévision LFI 2013 | 30 684 573 | 900 959 606 |  |  |  | 931 644 179 | 931 644 179 |
@@ -2187,21 +2166,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | + | Consommation |  | 74 044 130 | 74 044 130 |  | 74 044 130 | 74 044 130 |
 | 05 – Bibliothèques et documentation | Prévision LFI | 29 273 007 | 404 259 953 | 433 532 960 | 29 273 007 | 404 259 953 | 433 532 960 |
 | + | Consommation | 38 782 152 | 405 146 513 | 443 928 665 | 38 782 152 | 405 146 514 | 443 928 666 |
-| 06 – Recherche universitaire en sciences de la vie, biotechnologies | Prévision LFI | 25 300 955 | 745 412 850 | 770 713 805 | 25 300 955 | 745 412 850 | 770 713 805 |
+| 06 – Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision LFI | 25 300 955 | 745 412 850 | 770 713 805 | 25 300 955 | 745 412 850 | 770 713 805 |
 | + | Consommation | 26 320 435 | 749 012 883 | 775 333 318 | 26 320 435 | 749 012 883 | 775 333 318 |
-| + et santé |  |  |  |  |  |  |  |
-| 07 – Recherche universitaire en mathématiques, sciences et | Prévision LFI | 15 441 851 | 354 892 320 | 370 334 171 | 15 441 851 | 354 892 320 | 370 334 171 |
+| 07 – Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI | 15 441 851 | 354 892 320 | 370 334 171 | 15 441 851 | 354 892 320 | 370 334 171 |
 | + | Consommation | 10 830 870 | 352 690 045 | 363 520 915 | 10 830 870 | 352 690 045 | 363 520 915 |
-| + techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |
-| 08 – Recherche universitaire en physique, chimie et sciences pour | Prévision LFI | 48 024 628 | 501 175 952 | 549 200 580 | 48 024 628 | 501 175 952 | 549 200 580 |
+| 08 – Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision LFI | 48 024 628 | 501 175 952 | 549 200 580 | 48 024 628 | 501 175 952 | 549 200 580 |
 | + | Consommation | 34 454 431 | 494 364 139 | 528 818 570 | 34 454 431 | 494 364 139 | 528 818 570 |
-| + l'ingénieur |  |  |  |  |  |  |  |
-| 09 – Recherche universitaire en physique nucléaire et des hautes | Prévision LFI | 427 129 | 12 933 491 | 13 360 620 | 427 129 | 12 933 491 | 13 360 620 |
+| 09 – Recherche universitaire en physique nucléaire et des hautes énergies | Prévision LFI | 427 129 | 12 933 491 | 13 360 620 | 427 129 | 12 933 491 | 13 360 620 |
 | + | Consommation |  | 12 277 286 | 12 277 286 |  | 12 277 286 | 12 277 286 |
-| + énergies |  |  |  |  |  |  |  |
-| 10 – Recherche universitaire en sciences de la terre, de l'univers et | Prévision LFI | 28 499 041 | 137 320 824 | 165 819 865 | 28 499 041 | 137 320 824 | 165 819 865 |
+| 10 – Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Prévision LFI | 28 499 041 | 137 320 824 | 165 819 865 | 28 499 041 | 137 320 824 | 165 819 865 |
 | + | Consommation | 36 675 346 | 133 879 947 | 170 555 293 | 36 675 346 | 133 879 703 | 170 555 049 |
-| + de l'environnement |  |  |  |  |  |  |  |
 | 11 – Recherche universitaire en sciences de l'homme et de la société | Prévision LFI | 21 059 068 | 964 065 347 | 985 124 415 | 21 059 068 | 964 065 347 | 985 124 415 |
 | + | Consommation | 10 126 094 | 962 955 347 | 973 081 441 | 10 126 094 | 962 955 347 | 973 081 441 |
 | 12 – Recherche universitaire interdisciplinaire et transversale | Prévision LFI | 24 997 128 | 900 513 650 | 925 510 778 | 24 997 128 | 900 513 650 | 925 510 778 |
@@ -4364,9 +4338,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 235 294 | 99 246 |  | 3 994 | 338 534 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision | 841 416 | 181 923 |  | 81 421 | 1 104 760 |
 | + | Consommation | 797 919 | 143 741 |  | 67 902 | 1 009 562 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la | Prévision | 448 416 | 82 117 |  | 27 005 | 557 538 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision | 448 416 | 82 117 |  | 27 005 | 557 538 |
 | + | Consommation | 402 745 | 49 977 |  | 19 311 | 472 033 |
-| + communication, micro et nanotechnologies |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision | 557 791 | 127 123 |  | 106 207 | 791 121 |
 | + | Consommation | 517 425 | 87 047 |  | 71 646 | 676 118 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | Prévision | 15 287 | 1 251 |  | 111 | 16 649 |
@@ -4640,9 +4613,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 5 652 | 4 694 |  | 114 | 10 460 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision | 14 020 | 7 795 |  | 3 750 | 25 565 |
 | + | Consommation | 12 210 | 3 784 |  | 3 433 | 19 427 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la | Prévision | 60 886 | 24 160 |  | 17 038 | 102 084 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision | 60 886 | 24 160 |  | 17 038 | 102 084 |
 | + | Consommation | 62 198 | 13 600 |  | 10 459 | 86 257 |
-| + communication, micro et nanotechnologies |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Prévision | 109 616 | 48 682 |  | 38 246 | 196 544 |
 | + | Consommation | 106 344 | 32 832 |  | 28 323 | 167 499 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | Prévision | 511 | 100 |  | 12 | 623 |
@@ -4939,9 +4911,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 29 087 | 12 513 |  | 784 | 42 384 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision | 22 055 | 8 235 |  | 4 553 | 34 843 |
 | + | Consommation | 22 078 | 6 632 |  | 4 050 | 32 760 |
-| 107 Recherche universitaire en mathématique, sciences et techniques de l'information et de la | Prévision | 18 072 | 3 639 |  | 935 | 22 646 |
+| 107 Recherche universitaire en mathématique, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision | 18 072 | 3 639 |  | 935 | 22 646 |
 | + | Consommation | 11 883 | 2 560 |  | 667 | 15 110 |
-| + communication, micro et nanotechnologies |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur | Prévision | 27 620 | 7 291 |  | 6 392 | 41 303 |
 | + | Consommation | 25 765 | 6 237 |  | 3 216 | 35 218 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | Prévision | 40 | 71 |  | 34 | 145 |
@@ -5117,8 +5088,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 4 435 | 100 856 |  |  | 105 291 |
 | 202 Aides indirectes | Prévision |  | 68 |  |  | 68 |
 | + | Consommation |  | 69 |  |  | 69 |
-| 203 Santé des étudiants et activités associatives, | Prévision | 43 | 18 |  |  | 61 |
-| + culturelles et sportives | Consommation | 46 | 16 |  |  | 62 |
+| 203 Santé des étudiants et activités associatives, culturelles et sportives | Prévision | 43 | 18 |  |  | 61 |
+| + | Consommation | 46 | 16 |  |  | 62 |
 | Total des crédits prévus |  | 23 267 | 127 796 |  | 70 405 | 221 468 |
 | Total des crédits consommés |  | 21 713 | 196 582 |  | 32 424 | 250 719 |
 <!-- /tableau -->
@@ -8183,21 +8154,16 @@ Aussi, l’un des enjeux nationaux est-il d’encourager les partenariats et les
 | + | Consommation 2014 | 33 815 393 | 93 000 956 | 7 283 895 | 134 100 244 |  |
 | 02 – Agence nationale de la recherche | Prévision LFI 2014 | 30 000 000 | 575 154 491 |  | 605 154 491 | 605 154 491 |
 | + | Consommation 2014 | 28 787 401 | 534 893 677 |  | 563 681 078 |  |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, | Prévision LFI 2014 | 1 114 749 182 | 103 185 663 |  | 1 217 934 845 | 1 217 934 845 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI 2014 | 1 114 749 182 | 103 185 663 |  | 1 217 934 845 | 1 217 934 845 |
 | + | Consommation 2014 | 1 119 585 739 | 100 614 727 |  | 1 220 200 466 |  |
-| + biotechnologies et santé |  |  |  |  |  |  |
-| 06 – Recherches scientifiques et technologiques en mathématiques, | Prévision LFI 2014 | 522 038 720 | 581 000 |  | 522 619 720 | 522 619 720 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2014 | 522 038 720 | 581 000 |  | 522 619 720 | 522 619 720 |
 | + | Consommation 2014 | 523 347 217 | 540 330 |  | 523 887 547 |  |
-| + sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et | Prévision LFI 2014 | 578 992 894 | 92 000 000 |  | 670 992 894 | 670 992 894 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2014 | 578 992 894 | 92 000 000 |  | 670 992 894 | 670 992 894 |
 | + | Consommation 2014 | 579 568 350 | 80 138 849 |  | 659 707 199 |  |
-| + sciences pour l'ingénieur |  |  |  |  |  |  |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire | Prévision LFI 2014 | 224 750 812 | 118 323 620 |  | 343 074 432 | 343 074 432 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI 2014 | 224 750 812 | 118 323 620 |  | 343 074 432 | 343 074 432 |
 | + | Consommation 2014 | 225 104 306 | 138 410 631 |  | 363 514 937 |  |
-| + et des hautes énergies |  |  |  |  |  |  |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, | Prévision LFI 2014 | 283 305 808 | 29 795 686 |  | 313 101 494 | 313 101 494 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2014 | 283 305 808 | 29 795 686 |  | 313 101 494 | 313 101 494 |
 | + | Consommation 2014 | 282 132 775 | 33 462 296 |  | 315 595 071 |  |
-| + de l'univers et de l'environnement |  |  |  |  |  |  |
 | 10 – Recherches scientifiques en sciences de l'homme et de la société | Prévision LFI 2014 | 328 420 707 | 1 259 875 |  | 329 680 582 | 329 680 582 |
 | + | Consommation 2014 | 328 420 708 | 1 167 034 |  | 329 587 742 |  |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2014 | 62 420 918 |  |  | 62 420 918 | 62 420 918 |
@@ -8229,21 +8195,16 @@ Aussi, l’un des enjeux nationaux est-il d’encourager les partenariats et les
 | + | Consommation 2014 | 34 843 797 | 94 313 130 | 6 581 865 | 135 738 792 |  |
 | 02 – Agence nationale de la recherche | Prévision LFI 2014 | 30 000 000 | 575 154 491 |  | 605 154 491 | 605 154 491 |
 | + | Consommation 2014 | 28 787 401 | 419 570 258 |  | 448 357 659 |  |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, | Prévision LFI 2014 | 1 114 749 182 | 103 185 663 |  | 1 217 934 845 | 1 217 934 845 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI 2014 | 1 114 749 182 | 103 185 663 |  | 1 217 934 845 | 1 217 934 845 |
 | + | Consommation 2014 | 1 092 561 026 | 100 614 727 |  | 1 193 175 753 |  |
-| + biotechnologies et santé |  |  |  |  |  |  |
-| 06 – Recherches scientifiques et technologiques en mathématiques, | Prévision LFI 2014 | 522 038 720 | 581 000 |  | 522 619 720 | 522 619 720 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2014 | 522 038 720 | 581 000 |  | 522 619 720 | 522 619 720 |
 | + | Consommation 2014 | 508 652 000 | 540 330 |  | 509 192 330 |  |
-| + sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et | Prévision LFI 2014 | 578 992 894 | 92 000 000 |  | 670 992 894 | 670 992 894 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2014 | 578 992 894 | 92 000 000 |  | 670 992 894 | 670 992 894 |
 | + | Consommation 2014 | 553 764 076 | 85 770 000 |  | 639 534 076 |  |
-| + sciences pour l'ingénieur |  |  |  |  |  |  |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire | Prévision LFI 2014 | 224 750 812 | 118 323 620 |  | 343 074 432 | 343 074 432 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI 2014 | 224 750 812 | 118 323 620 |  | 343 074 432 | 343 074 432 |
 | + | Consommation 2014 | 215 740 520 | 138 410 631 |  | 354 151 151 |  |
-| + et des hautes énergies |  |  |  |  |  |  |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, | Prévision LFI 2014 | 283 305 808 | 29 795 686 |  | 313 101 494 | 313 101 494 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2014 | 283 305 808 | 29 795 686 |  | 313 101 494 | 313 101 494 |
 | + | Consommation 2014 | 269 670 229 | 33 462 296 |  | 303 132 525 |  |
-| + de l'univers et de l'environnement |  |  |  |  |  |  |
 | 10 – Recherches scientifiques en sciences de l'homme et de la société | Prévision LFI 2014 | 328 420 707 | 1 259 875 |  | 329 680 582 | 329 680 582 |
 | + | Consommation 2014 | 312 588 338 | 1 167 034 |  | 313 755 372 |  |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2014 | 62 420 918 |  |  | 62 420 918 | 62 420 918 |
@@ -8277,21 +8238,16 @@ Aussi, l’un des enjeux nationaux est-il d’encourager les partenariats et les
 | + | Consommation 2013 | 49 383 470 | 90 835 384 |  | 140 218 854 |
 | 02 – Agence nationale de la recherche | Prévision LFI 2013 | 30 500 000 | 656 154 491 | 686 654 491 | 686 654 491 |
 | + | Consommation 2013 | 29 492 865 | 534 785 222 |  | 564 278 087 |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, | Prévision LFI 2013 | 1 117 748 154 | 103 159 868 | 1 220 908 022 | 1 220 908 022 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI 2013 | 1 117 748 154 | 103 159 868 | 1 220 908 022 | 1 220 908 022 |
 | + | Consommation 2013 | 1 117 604 589 | 101 666 038 |  | 1 219 270 627 |
-| + biotechnologies et santé |  |  |  |  |  |
-| 06 – Recherches scientifiques et technologiques en mathématiques, | Prévision LFI 2013 | 524 217 481 | 581 000 | 524 798 481 | 524 798 481 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2013 | 524 217 481 | 581 000 | 524 798 481 | 524 798 481 |
 | + | Consommation 2013 | 524 217 481 | 546 140 |  | 524 763 621 |
-| + sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et | Prévision LFI 2013 | 581 309 734 | 92 000 000 | 673 309 734 | 673 309 734 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2013 | 581 309 734 | 92 000 000 | 673 309 734 | 673 309 734 |
 | + | Consommation 2013 | 581 309 734 | 92 000 000 |  | 673 309 734 |
-| + sciences pour l'ingénieur |  |  |  |  |  |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire | Prévision LFI 2013 | 225 685 179 | 118 323 620 | 344 008 799 | 344 008 799 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI 2013 | 225 685 179 | 118 323 620 | 344 008 799 | 344 008 799 |
 | + | Consommation 2013 | 225 685 179 | 136 405 539 |  | 362 090 718 |
-| + et des hautes énergies |  |  |  |  |  |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, | Prévision LFI 2013 | 284 396 519 | 29 795 686 | 314 192 205 | 314 192 205 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2013 | 284 396 519 | 29 795 686 | 314 192 205 | 314 192 205 |
 | + | Consommation 2013 | 283 203 037 | 30 136 492 |  | 313 339 529 |
-| + de l'univers et de l'environnement |  |  |  |  |  |
 | 10 – Recherches scientifiques en sciences de l'homme et de la société | Prévision LFI 2013 | 329 635 200 | 1 294 621 | 330 929 821 | 330 929 821 |
 | + | Consommation 2013 | 329 635 199 | 1 216 944 |  | 330 852 143 |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2013 | 62 706 000 |  | 62 706 000 | 62 706 000 |
@@ -8320,21 +8276,16 @@ Aussi, l’un des enjeux nationaux est-il d’encourager les partenariats et les
 | + | Consommation 2013 | 48 900 080 | 97 736 357 |  | 146 636 437 |
 | 02 – Agence nationale de la recherche | Prévision LFI 2013 | 30 500 000 | 656 154 491 | 686 654 491 | 686 654 491 |
 | + | Consommation 2013 | 29 492 865 | 446 761 626 |  | 476 254 491 |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, | Prévision LFI 2013 | 1 117 748 154 | 103 159 868 | 1 220 908 022 | 1 220 908 022 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI 2013 | 1 117 748 154 | 103 159 868 | 1 220 908 022 | 1 220 908 022 |
 | + | Consommation 2013 | 1 117 604 589 | 101 666 038 |  | 1 219 270 627 |
-| + biotechnologies et santé |  |  |  |  |  |
-| 06 – Recherches scientifiques et technologiques en mathématiques, | Prévision LFI 2013 | 524 217 481 | 581 000 | 524 798 481 | 524 798 481 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI 2013 | 524 217 481 | 581 000 | 524 798 481 | 524 798 481 |
 | + | Consommation 2013 | 524 217 481 | 546 140 |  | 524 763 621 |
-| + sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et | Prévision LFI 2013 | 581 309 734 | 92 000 000 | 673 309 734 | 673 309 734 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Prévision LFI 2013 | 581 309 734 | 92 000 000 | 673 309 734 | 673 309 734 |
 | + | Consommation 2013 | 581 309 734 | 70 400 000 |  | 651 709 734 |
-| + sciences pour l'ingénieur |  |  |  |  |  |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire | Prévision LFI 2013 | 225 685 179 | 118 323 620 | 344 008 799 | 344 008 799 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI 2013 | 225 685 179 | 118 323 620 | 344 008 799 | 344 008 799 |
 | + | Consommation 2013 | 225 685 179 | 137 605 539 |  | 363 290 718 |
-| + et des hautes énergies |  |  |  |  |  |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, | Prévision LFI 2013 | 284 396 519 | 29 795 686 | 314 192 205 | 314 192 205 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Prévision LFI 2013 | 284 396 519 | 29 795 686 | 314 192 205 | 314 192 205 |
 | + | Consommation 2013 | 283 203 037 | 30 136 492 |  | 313 339 529 |
-| + de l'univers et de l'environnement |  |  |  |  |  |
 | 10 – Recherches scientifiques en sciences de l'homme et de la société | Prévision LFI 2013 | 329 635 200 | 1 294 621 | 330 929 821 | 330 929 821 |
 | + | Consommation 2013 | 329 635 199 | 1 216 944 |  | 330 852 143 |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2013 | 62 706 000 |  | 62 706 000 | 62 706 000 |
@@ -8501,28 +8452,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 | + | Consommation |  | 134 100 244 | 134 100 244 |  | 135 738 792 | 135 738 792 |
 | 02 – Agence nationale de la recherche | Prévision LFI |  | 605 154 491 | 605 154 491 |  | 605 154 491 | 605 154 491 |
 | + | Consommation |  | 563 681 078 | 563 681 078 |  | 448 357 659 | 448 357 659 |
-| 05 – Recherches scientifiques et technologiques en sciences de la | Prévision LFI |  | 1 217 934 845 | 1 217 934 845 |  | 1 217 934 845 | 1 217 934 845 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI |  | 1 217 934 845 | 1 217 934 845 |  | 1 217 934 845 | 1 217 934 845 |
 | + | Consommation |  | 1 220 200 466 | 1 220 200 466 |  | 1 193 175 753 | 1 193 175 753 |
-| + vie, biotechnologies et santé |  |  |  |  |  |  |  |
-| 06 – Recherches scientifiques et technologiques en mathématiques, | Prévision LFI |  | 522 619 720 | 522 619 720 |  | 522 619 720 | 522 619 720 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Prévision LFI |  | 522 619 720 | 522 619 720 |  | 522 619 720 | 522 619 720 |
 | + | Consommation |  | 523 887 547 | 523 887 547 |  | 509 192 330 | 509 192 330 |
-| + sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |
-| 07 – Recherches scientifiques et technologiques en physique, chimie | Prévision LFI |  | 670 992 894 | 670 992 894 |  | 670 992 894 | 670 992 894 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Prévision LFI |  | 670 992 894 | 670 992 894 |  | 670 992 894 | 670 992 894 |
 | + | Consommation |  | 659 707 199 | 659 707 199 |  | 639 534 076 | 639 534 076 |
-| + et sciences pour l'ingénieur |  |  |  |  |  |  |  |
-| 08 – Recherches scientifiques et technologiques en physique | Prévision LFI |  | 343 074 432 | 343 074 432 |  | 343 074 432 | 343 074 432 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI |  | 343 074 432 | 343 074 432 |  | 343 074 432 | 343 074 432 |
 | + | Consommation |  | 363 514 937 | 363 514 937 |  | 354 151 151 | 354 151 151 |
-| + nucléaire et des hautes énergies |  |  |  |  |  |  |  |
-| 09 – Recherches scientifiques et technologiques en sciences de la | Prévision LFI |  | 313 101 494 | 313 101 494 |  | 313 101 494 | 313 101 494 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Prévision LFI |  | 313 101 494 | 313 101 494 |  | 313 101 494 | 313 101 494 |
 | + | Consommation |  | 315 595 071 | 315 595 071 |  | 303 132 525 | 303 132 525 |
-| + terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |
 | 10 – Recherches scientifiques en sciences de l'homme et de la société | Prévision LFI |  | 329 680 582 | 329 680 582 |  | 329 680 582 | 329 680 582 |
 | + | Consommation |  | 329 587 742 | 329 587 742 |  | 313 755 372 | 313 755 372 |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI |  | 62 420 918 | 62 420 918 |  | 62 420 918 | 62 420 918 |
 | + | Consommation |  | 56 502 015 | 56 502 015 |  | 54 523 499 | 54 523 499 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des | Prévision LFI |  | 78 639 878 | 78 639 878 |  | 78 639 878 | 78 639 878 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI |  | 78 639 878 | 78 639 878 |  | 78 639 878 | 78 639 878 |
 | + | Consommation |  | 78 639 877 | 78 639 877 |  | 76 429 380 | 76 429 380 |
-| + technologies |  |  |  |  |  |  |  |
 | 13 – Grandes infrastructures de recherche | Prévision LFI |  | 242 393 000 | 242 393 000 |  | 242 393 000 | 242 393 000 |
 | + | Consommation |  | 245 032 631 | 245 032 631 |  | 235 868 164 | 235 868 164 |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI |  | 524 917 545 | 524 917 545 |  | 524 917 545 | 524 917 545 |
@@ -11971,22 +11916,22 @@ La dynamique de participation à la construction de l’Espace européen de la r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Recherches scientifiques et | Prévision LFI 2014 | 280 507 145 | 280 507 145 |
-| + technologiques sur les ressources, les milieux et leur biodiversité | Consommation 2014 | 280 787 878 |  |
-| 02 – Recherches scientifiques et | Prévision LFI 2014 | 281 416 543 | 281 416 543 |
-| + technologiques sur les systèmes de production et de transformation associés | Consommation 2014 | 281 549 411 |  |
-| 03 – Recherches scientifiques et | Prévision LFI 2014 | 89 288 148 | 89 288 148 |
-| + technologiques sur les systèmes socio-économiques associés | Consommation 2014 | 89 771 033 |  |
-| 04 – Recherches scientifiques et | Prévision LFI 2014 | 73 651 361 | 73 651 361 |
-| + technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Consommation 2014 | 73 719 212 |  |
-| 05 – Recherches scientifiques et | Prévision LFI 2014 | 174 347 131 | 174 347 131 |
-| + technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Consommation 2014 | 173 920 407 |  |
-| 06 – Diffusion, valorisation et transfert | Prévision LFI 2014 | 74 832 211 | 74 832 211 |
-| + des connaissances et des technologies | Consommation 2014 | 73 616 464 |  |
-| 07 – Grandes infrastructures de | Prévision LFI 2014 | 49 504 000 | 49 504 000 |
-| + recherche | Consommation 2014 | 49 954 287 |  |
-| 08 – Moyens généraux et d'appui à la | Prévision LFI 2014 | 254 031 372 | 254 031 372 |
-| + recherche | Consommation 2014 | 237 759 219 |  |
+| 01 – Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2014 | 280 507 145 | 280 507 145 |
+| + | Consommation 2014 | 280 787 878 |  |
+| 02 – Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | Prévision LFI 2014 | 281 416 543 | 281 416 543 |
+| + | Consommation 2014 | 281 549 411 |  |
+| 03 – Recherches scientifiques et technologiques sur les systèmes socio-économiques associés | Prévision LFI 2014 | 89 288 148 | 89 288 148 |
+| + | Consommation 2014 | 89 771 033 |  |
+| 04 – Recherches scientifiques et technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Prévision LFI 2014 | 73 651 361 | 73 651 361 |
+| + | Consommation 2014 | 73 719 212 |  |
+| 05 – Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Prévision LFI 2014 | 174 347 131 | 174 347 131 |
+| + | Consommation 2014 | 173 920 407 |  |
+| 06 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2014 | 74 832 211 | 74 832 211 |
+| + | Consommation 2014 | 73 616 464 |  |
+| 07 – Grandes infrastructures de recherche | Prévision LFI 2014 | 49 504 000 | 49 504 000 |
+| + | Consommation 2014 | 49 954 287 |  |
+| 08 – Moyens généraux et d'appui à la recherche | Prévision LFI 2014 | 254 031 372 | 254 031 372 |
+| + | Consommation 2014 | 237 759 219 |  |
 | Total des AE prévues en LFI |  | 1 277 577 911 | 1 277 577 911 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -16 500 000 |  |
@@ -12004,22 +11949,22 @@ La dynamique de participation à la construction de l’Espace européen de la r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Recherches scientifiques et | Prévision LFI 2014 | 280 507 145 | 280 507 145 |
-| + technologiques sur les ressources, les milieux et leur biodiversité | Consommation 2014 | 280 787 878 |  |
-| 02 – Recherches scientifiques et | Prévision LFI 2014 | 281 416 543 | 281 416 543 |
-| + technologiques sur les systèmes de production et de transformation associés | Consommation 2014 | 281 549 411 |  |
-| 03 – Recherches scientifiques et | Prévision LFI 2014 | 89 288 148 | 89 288 148 |
-| + technologiques sur les systèmes socio-économiques associés | Consommation 2014 | 89 771 033 |  |
-| 04 – Recherches scientifiques et | Prévision LFI 2014 | 73 651 361 | 73 651 361 |
-| + technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Consommation 2014 | 73 719 212 |  |
-| 05 – Recherches scientifiques et | Prévision LFI 2014 | 174 347 131 | 174 347 131 |
-| + technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Consommation 2014 | 173 920 407 |  |
-| 06 – Diffusion, valorisation et transfert | Prévision LFI 2014 | 74 832 211 | 74 832 211 |
-| + des connaissances et des technologies | Consommation 2014 | 73 616 464 |  |
-| 07 – Grandes infrastructures de | Prévision LFI 2014 | 49 504 000 | 49 504 000 |
-| + recherche | Consommation 2014 | 49 954 287 |  |
-| 08 – Moyens généraux et d'appui à la | Prévision LFI 2014 | 254 031 372 | 254 031 372 |
-| + recherche | Consommation 2014 | 237 759 219 |  |
+| 01 – Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2014 | 280 507 145 | 280 507 145 |
+| + | Consommation 2014 | 280 787 878 |  |
+| 02 – Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | Prévision LFI 2014 | 281 416 543 | 281 416 543 |
+| + | Consommation 2014 | 281 549 411 |  |
+| 03 – Recherches scientifiques et technologiques sur les systèmes socio-économiques associés | Prévision LFI 2014 | 89 288 148 | 89 288 148 |
+| + | Consommation 2014 | 89 771 033 |  |
+| 04 – Recherches scientifiques et technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Prévision LFI 2014 | 73 651 361 | 73 651 361 |
+| + | Consommation 2014 | 73 719 212 |  |
+| 05 – Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Prévision LFI 2014 | 174 347 131 | 174 347 131 |
+| + | Consommation 2014 | 173 920 407 |  |
+| 06 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2014 | 74 832 211 | 74 832 211 |
+| + | Consommation 2014 | 73 616 464 |  |
+| 07 – Grandes infrastructures de recherche | Prévision LFI 2014 | 49 504 000 | 49 504 000 |
+| + | Consommation 2014 | 49 954 287 |  |
+| 08 – Moyens généraux et d'appui à la recherche | Prévision LFI 2014 | 254 031 372 | 254 031 372 |
+| + | Consommation 2014 | 237 759 219 |  |
 | Total des CP prévus en LFI |  | 1 277 577 911 | 1 277 577 911 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -16 500 000 |  |
@@ -12039,22 +11984,22 @@ La dynamique de participation à la construction de l’Espace européen de la r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Recherches scientifiques et | Prévision LFI 2013 | 282 051 181 | 282 051 181 |
-| + technologiques sur les ressources, les milieux et leur biodiversité | Consommation 2013 | 282 051 181 | 282 051 181 |
-| 02 – Recherches scientifiques et | Prévision LFI 2013 | 282 472 013 | 282 472 013 |
-| + technologiques sur les systèmes de production et de transformation associés | Consommation 2013 | 282 472 014 | 282 472 014 |
-| 03 – Recherches scientifiques et | Prévision LFI 2013 | 89 827 753 | 89 827 753 |
-| + technologiques sur les systèmes socio-économiques associés | Consommation 2013 | 89 827 753 | 89 827 753 |
-| 04 – Recherches scientifiques et | Prévision LFI 2013 | 73 877 125 | 73 877 125 |
-| + technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Consommation 2013 | 73 877 125 | 73 877 125 |
-| 05 – Recherches scientifiques et | Prévision LFI 2013 | 175 148 805 | 175 148 805 |
-| + technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Consommation 2013 | 175 148 804 | 175 148 804 |
-| 06 – Diffusion, valorisation et transfert | Prévision LFI 2013 | 75 410 292 | 75 410 292 |
-| + des connaissances et des technologies | Consommation 2013 | 75 410 292 | 75 410 292 |
-| 07 – Grandes infrastructures de | Prévision LFI 2013 | 47 651 000 | 47 651 000 |
-| + recherche | Consommation 2013 | 47 651 000 | 47 651 000 |
-| 08 – Moyens généraux et d'appui à la | Prévision LFI 2013 | 255 333 964 | 255 333 964 |
-| + recherche | Consommation 2013 | 246 989 563 | 246 989 563 |
+| 01 – Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2013 | 282 051 181 | 282 051 181 |
+| + | Consommation 2013 | 282 051 181 | 282 051 181 |
+| 02 – Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | Prévision LFI 2013 | 282 472 013 | 282 472 013 |
+| + | Consommation 2013 | 282 472 014 | 282 472 014 |
+| 03 – Recherches scientifiques et technologiques sur les systèmes socio-économiques associés | Prévision LFI 2013 | 89 827 753 | 89 827 753 |
+| + | Consommation 2013 | 89 827 753 | 89 827 753 |
+| 04 – Recherches scientifiques et technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Prévision LFI 2013 | 73 877 125 | 73 877 125 |
+| + | Consommation 2013 | 73 877 125 | 73 877 125 |
+| 05 – Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Prévision LFI 2013 | 175 148 805 | 175 148 805 |
+| + | Consommation 2013 | 175 148 804 | 175 148 804 |
+| 06 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2013 | 75 410 292 | 75 410 292 |
+| + | Consommation 2013 | 75 410 292 | 75 410 292 |
+| 07 – Grandes infrastructures de recherche | Prévision LFI 2013 | 47 651 000 | 47 651 000 |
+| + | Consommation 2013 | 47 651 000 | 47 651 000 |
+| 08 – Moyens généraux et d'appui à la recherche | Prévision LFI 2013 | 255 333 964 | 255 333 964 |
+| + | Consommation 2013 | 246 989 563 | 246 989 563 |
 | Total des AE prévues en LFI |  | 1 281 772 133 | 1 281 772 133 |
 | Total des AE consommées |  | 1 273 427 732 | 1 273 427 732 |
 <!-- /tableau -->
@@ -12069,22 +12014,22 @@ La dynamique de participation à la construction de l’Espace européen de la r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Recherches scientifiques et | Prévision LFI 2013 | 282 051 181 | 282 051 181 |
-| + technologiques sur les ressources, les milieux et leur biodiversité | Consommation 2013 | 282 051 181 | 282 051 181 |
-| 02 – Recherches scientifiques et | Prévision LFI 2013 | 282 472 013 | 282 472 013 |
-| + technologiques sur les systèmes de production et de transformation associés | Consommation 2013 | 282 472 014 | 282 472 014 |
-| 03 – Recherches scientifiques et | Prévision LFI 2013 | 89 827 753 | 89 827 753 |
-| + technologiques sur les systèmes socio-économiques associés | Consommation 2013 | 89 827 753 | 89 827 753 |
-| 04 – Recherches scientifiques et | Prévision LFI 2013 | 73 877 125 | 73 877 125 |
-| + technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Consommation 2013 | 73 877 125 | 73 877 125 |
-| 05 – Recherches scientifiques et | Prévision LFI 2013 | 175 148 805 | 175 148 805 |
-| + technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Consommation 2013 | 175 148 804 | 175 148 804 |
-| 06 – Diffusion, valorisation et transfert | Prévision LFI 2013 | 75 410 292 | 75 410 292 |
-| + des connaissances et des technologies | Consommation 2013 | 75 410 292 | 75 410 292 |
-| 07 – Grandes infrastructures de | Prévision LFI 2013 | 47 651 000 | 47 651 000 |
-| + recherche | Consommation 2013 | 47 651 000 | 47 651 000 |
-| 08 – Moyens généraux et d'appui à la | Prévision LFI 2013 | 255 333 964 | 255 333 964 |
-| + recherche | Consommation 2013 | 246 989 563 | 246 989 563 |
+| 01 – Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2013 | 282 051 181 | 282 051 181 |
+| + | Consommation 2013 | 282 051 181 | 282 051 181 |
+| 02 – Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | Prévision LFI 2013 | 282 472 013 | 282 472 013 |
+| + | Consommation 2013 | 282 472 014 | 282 472 014 |
+| 03 – Recherches scientifiques et technologiques sur les systèmes socio-économiques associés | Prévision LFI 2013 | 89 827 753 | 89 827 753 |
+| + | Consommation 2013 | 89 827 753 | 89 827 753 |
+| 04 – Recherches scientifiques et technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Prévision LFI 2013 | 73 877 125 | 73 877 125 |
+| + | Consommation 2013 | 73 877 125 | 73 877 125 |
+| 05 – Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Prévision LFI 2013 | 175 148 805 | 175 148 805 |
+| + | Consommation 2013 | 175 148 804 | 175 148 804 |
+| 06 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2013 | 75 410 292 | 75 410 292 |
+| + | Consommation 2013 | 75 410 292 | 75 410 292 |
+| 07 – Grandes infrastructures de recherche | Prévision LFI 2013 | 47 651 000 | 47 651 000 |
+| + | Consommation 2013 | 47 651 000 | 47 651 000 |
+| 08 – Moyens généraux et d'appui à la recherche | Prévision LFI 2013 | 255 333 964 | 255 333 964 |
+| + | Consommation 2013 | 246 989 563 | 246 989 563 |
 | Total des CP prévus en LFI |  | 1 281 772 133 | 1 281 772 133 |
 | Total des CP consommés |  | 1 273 427 732 | 1 273 427 732 |
 <!-- /tableau -->
@@ -12146,22 +12091,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherches scientifiques et | Prévision LFI |  | 280 507 145 | 280 507 145 |  | 280 507 145 | 280 507 145 |
-| + technologiques sur les ressources, les milieux et leur biodiversité | Consommation |  | 280 787 878 | 280 787 878 |  | 280 787 878 | 280 787 878 |
-| 02 – Recherches scientifiques et | Prévision LFI |  | 281 416 543 | 281 416 543 |  | 281 416 543 | 281 416 543 |
-| + technologiques sur les systèmes de production et de transformation associés | Consommation |  | 281 549 411 | 281 549 411 |  | 281 549 411 | 281 549 411 |
-| 03 – Recherches scientifiques et | Prévision LFI |  | 89 288 148 | 89 288 148 |  | 89 288 148 | 89 288 148 |
-| + technologiques sur les systèmes socio-économiques associés | Consommation |  | 89 771 033 | 89 771 033 |  | 89 771 033 | 89 771 033 |
-| 04 – Recherches scientifiques et | Prévision LFI |  | 73 651 361 | 73 651 361 |  | 73 651 361 | 73 651 361 |
-| + technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Consommation |  | 73 719 212 | 73 719 212 |  | 73 719 212 | 73 719 212 |
-| 05 – Recherches scientifiques et | Prévision LFI |  | 174 347 131 | 174 347 131 |  | 174 347 131 | 174 347 131 |
-| + technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Consommation |  | 173 920 407 | 173 920 407 |  | 173 920 407 | 173 920 407 |
-| 06 – Diffusion, valorisation et transfert | Prévision LFI |  | 74 832 211 | 74 832 211 |  | 74 832 211 | 74 832 211 |
-| + des connaissances et des technologies | Consommation |  | 73 616 464 | 73 616 464 |  | 73 616 464 | 73 616 464 |
-| 07 – Grandes infrastructures de | Prévision LFI |  | 49 504 000 | 49 504 000 |  | 49 504 000 | 49 504 000 |
-| + recherche | Consommation |  | 49 954 287 | 49 954 287 |  | 49 954 287 | 49 954 287 |
-| 08 – Moyens généraux et d'appui à la | Prévision LFI |  | 254 031 372 | 254 031 372 |  | 254 031 372 | 254 031 372 |
-| + recherche | Consommation |  | 237 759 219 | 237 759 219 |  | 237 759 219 | 237 759 219 |
+| 01 – Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI |  | 280 507 145 | 280 507 145 |  | 280 507 145 | 280 507 145 |
+| + | Consommation |  | 280 787 878 | 280 787 878 |  | 280 787 878 | 280 787 878 |
+| 02 – Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | Prévision LFI |  | 281 416 543 | 281 416 543 |  | 281 416 543 | 281 416 543 |
+| + | Consommation |  | 281 549 411 | 281 549 411 |  | 281 549 411 | 281 549 411 |
+| 03 – Recherches scientifiques et technologiques sur les systèmes socio-économiques associés | Prévision LFI |  | 89 288 148 | 89 288 148 |  | 89 288 148 | 89 288 148 |
+| + | Consommation |  | 89 771 033 | 89 771 033 |  | 89 771 033 | 89 771 033 |
+| 04 – Recherches scientifiques et technologiques sur l'alimentation, ses produits et leurs effets sur le bien-être | Prévision LFI |  | 73 651 361 | 73 651 361 |  | 73 651 361 | 73 651 361 |
+| + | Consommation |  | 73 719 212 | 73 719 212 |  | 73 719 212 | 73 719 212 |
+| 05 – Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | Prévision LFI |  | 174 347 131 | 174 347 131 |  | 174 347 131 | 174 347 131 |
+| + | Consommation |  | 173 920 407 | 173 920 407 |  | 173 920 407 | 173 920 407 |
+| 06 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI |  | 74 832 211 | 74 832 211 |  | 74 832 211 | 74 832 211 |
+| + | Consommation |  | 73 616 464 | 73 616 464 |  | 73 616 464 | 73 616 464 |
+| 07 – Grandes infrastructures de recherche | Prévision LFI |  | 49 504 000 | 49 504 000 |  | 49 504 000 | 49 504 000 |
+| + | Consommation |  | 49 954 287 | 49 954 287 |  | 49 954 287 | 49 954 287 |
+| 08 – Moyens généraux et d'appui à la recherche | Prévision LFI |  | 254 031 372 | 254 031 372 |  | 254 031 372 | 254 031 372 |
+| + | Consommation |  | 237 759 219 | 237 759 219 |  | 237 759 219 | 237 759 219 |
 | Total des crédits prévus en LFI |  |  | 1 277 577 911 | 1 277 577 911 |  | 1 277 577 911 | 1 277 577 911 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -16 500 000 | -16 500 000 |  | -16 500 000 | -16 500 000 |
 | Total des crédits ouverts |  |  | 1 261 077 911 | 1 261 077 911 |  | 1 261 077 911 | 1 261 077 911 |
@@ -12911,15 +12856,14 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- | --- |
 | Activités de service | Prévision | 9 256 | 5 349 | 0 | 0 | 14 605 |
 | + | Consommation | 6 012 | 3 739 | 0 | 0 | 9 751 |
-| Ecole nationale d'applications des géosciences | Prévision | 708 | 409 |  |  | 1 117 |
-| + (ENAG) | Consommation | 727 | 452 |  |  | 1 179 |
+| Ecole nationale d'applications des géosciences (ENAG) | Prévision | 708 | 409 |  |  | 1 117 |
+| + | Consommation | 727 | 452 |  |  | 1 179 |
 | Mission "Après-mine" | Prévision | 3 200 | 27 717 |  |  | 30 917 |
 | + | Consommation | 3 466 | 29 948 |  |  | 33 414 |
 | Opérations non répartissables par destination | Prévision |  |  |  | 7 812 | 7 812 |
 | + | Consommation |  |  |  | 6 145 | 6 145 |
-| Recherche scientifique | Prévision | 26 377 | 15 242 |  |  | 41 619 |
+| Recherche scientifique Recherche scientifique, appui aux politiques publiques, ENAG | Prévision | 26 377 | 15 242 |  |  | 41 619 |
 | + | Consommation | 26 995 | 16 790 |  |  | 43 785 |
-| + Recherche scientifique, appui aux politiques publiques, ENAG |  |  |  |  |  |  |
 | Service public | Prévision | 29 089 | 16 809 |  |  | 45 898 |
 | + | Consommation | 30 564 | 19 009 |  |  | 49 573 |
 | Total des crédits prévus |  | 68 630 | 65 526 | 0 | 7 812 | 141 968 |
@@ -13343,9 +13287,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 17 899 | 2 751 |  | 2 247 | 22 897 |
 | Flotte océanographique | Prévision | 6 253 | 41 688 |  | 4 658 | 52 599 |
 | + | Consommation | 6 076 | 41 303 |  | 7 043 | 54 422 |
-| Moyens des laboratoires | Prévision | 8 538 | 14 248 |  | 4 249 | 27 035 |
+| Moyens des laboratoires Opérations non répartissables par destination | Prévision | 8 538 | 14 248 |  | 4 249 | 27 035 |
 | + | Consommation | 7 728 | 14 188 |  | 3 379 | 25 295 |
-| + Opérations non répartissables par destination |  |  |  |  |  |  |
 | Programmes scientifiques et recherche innovante | Prévision | 75 965 | 17 299 |  | 6 403 | 99 667 |
 | + | Consommation | 73 563 | 19 250 |  | 6 476 | 99 289 |
 | Total des crédits prévus |  | 109 263 | 77 252 |  | 17 470 | 203 985 |
@@ -14361,12 +14304,10 @@ L’évolution de certains indicateurs est largement explicable par la conjonctu
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2014 | 72 138 089 | 109 187 668 | 181 325 757 | 181 325 757 |
 | + | Consommation 2014 | 71 092 254 | 109 187 668 | 180 279 922 |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2014 | 167 360 365 | 110 399 638 | 277 760 003 | 277 760 003 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2014 | 167 360 365 | 110 399 638 | 277 760 003 | 277 760 003 |
 | + | Consommation 2014 | 164 934 028 | 110 399 638 | 275 333 666 |  |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2014 | 29 432 341 | 87 635 906 | 117 068 247 | 117 068 247 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2014 | 29 432 341 | 87 635 906 | 117 068 247 | 117 068 247 |
 | + | Consommation 2014 | 29 005 640 | 87 635 906 | 116 641 546 |  |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2014 | 135 042 500 | 372 807 219 | 507 849 719 | 507 849 719 |
 | + | Consommation 2014 | 133 084 698 | 333 807 219 | 466 891 917 |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2014 | 115 420 941 | 105 287 184 | 220 708 125 | 220 708 125 |
@@ -14394,12 +14335,10 @@ L’évolution de certains indicateurs est largement explicable par la conjonctu
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2014 | 72 138 089 | 109 187 668 | 181 325 757 | 181 325 757 |
 | + | Consommation 2014 | 71 092 254 | 109 187 668 | 180 279 922 |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2014 | 167 360 365 | 110 399 638 | 277 760 003 | 277 760 003 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2014 | 167 360 365 | 110 399 638 | 277 760 003 | 277 760 003 |
 | + | Consommation 2014 | 164 934 028 | 110 399 638 | 275 333 666 |  |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2014 | 29 432 341 | 87 635 906 | 117 068 247 | 117 068 247 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2014 | 29 432 341 | 87 635 906 | 117 068 247 | 117 068 247 |
 | + | Consommation 2014 | 29 005 640 | 87 635 906 | 116 641 546 |  |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2014 | 135 042 500 | 372 807 219 | 507 849 719 | 507 849 719 |
 | + | Consommation 2014 | 133 084 698 | 324 006 769 | 457 091 467 |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2014 | 115 420 941 | 105 287 184 | 220 708 125 | 220 708 125 |
@@ -14429,12 +14368,10 @@ L’évolution de certains indicateurs est largement explicable par la conjonctu
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2013 | 72 915 276 | 107 508 943 | 180 424 219 | 180 424 219 |
 | + | Consommation 2013 | 72 915 276 | 107 508 943 |  | 180 424 219 |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2013 | 169 163 440 | 108 708 478 | 277 871 918 | 277 871 918 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2013 | 169 163 440 | 108 708 478 | 277 871 918 | 277 871 918 |
 | + | Consommation 2013 | 169 163 440 | 108 708 478 |  | 277 871 918 |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2013 | 29 749 433 | 86 292 926 | 116 042 359 | 116 042 359 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2013 | 29 749 433 | 86 292 926 | 116 042 359 | 116 042 359 |
 | + | Consommation 2013 | 29 749 433 | 86 292 926 |  | 116 042 359 |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2013 | 136 497 396 | 367 099 554 | 503 596 950 | 503 596 950 |
 | + | Consommation 2013 | 136 497 396 | 367 099 554 |  | 503 596 950 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2013 | 116 664 441 | 103 670 634 | 220 335 075 | 220 335 075 |
@@ -14456,12 +14393,10 @@ L’évolution de certains indicateurs est largement explicable par la conjonctu
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2013 | 72 915 276 | 107 508 943 | 180 424 219 | 180 424 219 |
 | + | Consommation 2013 | 72 915 276 | 107 508 943 |  | 180 424 219 |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2013 | 169 163 440 | 108 708 478 | 277 871 918 | 277 871 918 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2013 | 169 163 440 | 108 708 478 | 277 871 918 | 277 871 918 |
 | + | Consommation 2013 | 169 163 440 | 108 708 478 |  | 277 871 918 |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2013 | 29 749 433 | 86 292 926 | 116 042 359 | 116 042 359 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2013 | 29 749 433 | 86 292 926 | 116 042 359 | 116 042 359 |
 | + | Consommation 2013 | 29 749 433 | 86 292 926 |  | 116 042 359 |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2013 | 136 497 396 | 367 099 554 | 503 596 950 | 503 596 950 |
 | + | Consommation 2013 | 136 497 396 | 367 099 554 |  | 503 596 950 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2013 | 116 664 441 | 103 670 634 | 220 335 075 | 220 335 075 |
@@ -14545,17 +14480,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI |  | 181 325 757 | 181 325 757 |  | 181 325 757 | 181 325 757 |
 | + | Consommation |  | 180 279 922 | 180 279 922 |  | 180 279 922 | 180 279 922 |
-| 02 – Développement de la technologie spatiale au service de l'observation | Prévision LFI |  | 277 760 003 | 277 760 003 |  | 277 760 003 | 277 760 003 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI |  | 277 760 003 | 277 760 003 |  | 277 760 003 | 277 760 003 |
 | + | Consommation |  | 275 333 666 | 275 333 666 |  | 275 333 666 | 275 333 666 |
-| + de la terre |  |  |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche | Prévision LFI |  | 117 068 247 | 117 068 247 |  | 117 068 247 | 117 068 247 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI |  | 117 068 247 | 117 068 247 |  | 117 068 247 | 117 068 247 |
 | + | Consommation |  | 116 641 546 | 116 641 546 |  | 116 641 546 | 116 641 546 |
-| + en sciences de l'information et de la communication |  |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI |  | 507 849 719 | 507 849 719 |  | 507 849 719 | 507 849 719 |
 | + | Consommation |  | 466 891 917 | 466 891 917 |  | 457 091 467 | 457 091 467 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation | Prévision LFI |  | 220 708 125 | 220 708 125 |  | 220 708 125 | 220 708 125 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI |  | 220 708 125 | 220 708 125 |  | 220 708 125 | 220 708 125 |
 | + | Consommation |  | 219 034 789 | 219 034 789 |  | 219 034 789 | 219 034 789 |
-| + technologique |  |  |  |  |  |  |  |
 | 06 – Moyens généraux et d'appui à la recherche | Prévision LFI |  | 81 827 856 | 81 827 856 |  | 81 827 856 | 81 827 856 |
 | + | Consommation |  | 58 065 555 | 58 065 555 |  | 58 065 555 | 58 065 555 |
 | 07 – Développement des satellites de météorologie | Prévision LFI |  | 42 568 853 | 42 568 853 |  | 42 568 853 | 42 568 853 |
@@ -16759,36 +16691,32 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
 | + | Consommation 2014 | 85 810 428 | 15 256 213 | 4 857 134 | 105 923 775 |  |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
 | + | Consommation 2014 | 85 810 428 | 14 000 |  | 85 824 428 |  |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2014 |  | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation 2014 |  | 15 242 213 | 4 857 134 | 20 099 347 |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2014 | 28 706 415 | 2 979 906 |  | 31 686 321 | 31 686 321 |
 | + | Consommation 2014 | -158 330 528 | 1 949 533 |  | -156 380 995 |  |
 | durable |  |  |  |  |  |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
 | + | Consommation 2014 | 1 526 839 |  |  | 1 526 839 |  |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2014 | 26 123 831 |  |  | 26 123 831 | 26 123 831 |
 | + | Consommation 2014 | -161 360 163 |  |  | -161 360 163 |  |
 | › 13.03 – Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport | Prévision LFI 2014 | 236 311 | 708 938 |  | 945 249 | 945 249 |
-| + (PREDIT) | Consommation 2014 | 612 623 | 8 839 |  | 621 462 |  |
-| › 13.05 – Construction (PREBAT, C2D2, | Prévision LFI 2014 | 113 457 | 340 370 |  | 453 827 | 453 827 |
-| + RGCU) | Consommation 2014 | 12 855 | 363 106 |  | 375 961 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI 2014 | 199 105 | 597 316 |  | 796 421 | 796 421 |
-| + MUTS) | Consommation 2014 | 408 526 | 216 765 |  | 625 291 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2014 | 236 311 | 708 938 |  | 945 249 | 945 249 |
+| + | Consommation 2014 | 612 623 | 8 839 |  | 621 462 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2014 | 113 457 | 340 370 |  | 453 827 | 453 827 |
+| + | Consommation 2014 | 12 855 | 363 106 |  | 375 961 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2014 | 199 105 | 597 316 |  | 796 421 | 796 421 |
+| + | Consommation 2014 | 408 526 | 216 765 |  | 625 291 |  |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2014 | 94 547 | 283 641 |  | 378 188 | 378 188 |
 | + | Consommation 2014 | 168 | 455 830 |  | 455 998 |  |
 | › 13.08 – Risque, santé, environnement | Prévision LFI 2014 | 188 539 | 565 614 |  | 754 153 | 754 153 |
 | + | Consommation 2014 | 272 266 | 328 489 |  | 600 755 |  |
 | › 13.09 – Biodiversité | Prévision LFI 2014 | 94 547 | 283 642 |  | 378 189 | 378 189 |
 | + | Consommation 2014 | 91 256 | 367 677 |  | 458 933 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI 2014 | 66 795 | 200 385 |  | 267 180 | 267 180 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2014 | 66 795 | 200 385 |  | 267 180 | 267 180 |
 | + | Consommation 2014 | 105 102 | 208 827 |  | 313 929 |  |
-| + l'aménagement durable |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2014 |  | 60 000 000 | 23 088 336 | 83 088 336 | 333 088 336 |
 | + | Consommation 2014 |  | 243 157 566 | 264 080 738 | 507 238 304 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2014 |  | 59 872 000 |  | 59 872 000 | 59 872 000 |
@@ -16839,36 +16767,32 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
 | + | Consommation 2014 | 85 810 428 | 15 256 213 | 4 857 134 | 105 923 775 |  |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
 | + | Consommation 2014 | 85 810 428 | 14 000 |  | 85 824 428 |  |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2014 |  | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation 2014 |  | 15 242 213 | 4 857 134 | 20 099 347 |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2014 | 29 206 415 | 8 479 906 |  | 37 686 321 | 37 686 321 |
 | + | Consommation 2014 | -156 974 830 | 6 593 306 |  | -150 381 524 |  |
 | durable |  |  |  |  |  |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
 | + | Consommation 2014 | 1 526 839 |  |  | 1 526 839 |  |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2014 | 26 123 831 |  |  | 26 123 831 | 26 123 831 |
 | + | Consommation 2014 | -160 748 434 |  |  | -160 748 434 |  |
 | › 13.03 – Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport | Prévision LFI 2014 | 494 395 | 1 794 007 |  | 2 288 402 | 2 288 402 |
-| + (PREDIT) | Consommation 2014 | 762 856 | 699 897 |  | 1 462 753 |  |
-| › 13.05 – Construction (PREBAT, C2D2, | Prévision LFI 2014 | 130 170 | 876 922 |  | 1 007 092 | 1 007 092 |
-| + RGCU) | Consommation 2014 | 186 260 | 996 113 |  | 1 182 373 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI 2014 | 234 851 | 1 642 278 |  | 1 877 129 | 1 877 129 |
-| + MUTS) | Consommation 2014 | 745 033 | 1 379 688 |  | 2 124 721 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2014 | 494 395 | 1 794 007 |  | 2 288 402 | 2 288 402 |
+| + | Consommation 2014 | 762 856 | 699 897 |  | 1 462 753 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2014 | 130 170 | 876 922 |  | 1 007 092 | 1 007 092 |
+| + | Consommation 2014 | 186 260 | 996 113 |  | 1 182 373 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2014 | 234 851 | 1 642 278 |  | 1 877 129 | 1 877 129 |
+| + | Consommation 2014 | 745 033 | 1 379 688 |  | 2 124 721 |  |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2014 | 117 807 | 1 144 300 |  | 1 262 107 | 1 262 107 |
 | + | Consommation 2014 | 0 | 1 218 120 |  | 1 218 120 |  |
 | › 13.08 – Risque, santé, environnement | Prévision LFI 2014 | 161 401 | 1 229 769 |  | 1 391 170 | 1 391 170 |
 | + | Consommation 2014 | 235 623 | 632 010 |  | 867 633 |  |
 | › 13.09 – Biodiversité | Prévision LFI 2014 | 133 698 | 1 301 349 |  | 1 435 047 | 1 435 047 |
 | + | Consommation 2014 | 129 732 | 1 332 013 |  | 1 461 745 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI 2014 | 220 979 | 491 281 |  | 712 260 | 712 260 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2014 | 220 979 | 491 281 |  | 712 260 | 712 260 |
 | + | Consommation 2014 | 187 261 | 335 465 |  | 522 726 |  |
-| + l'aménagement durable |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2014 |  | 64 000 000 | 23 088 336 | 87 088 336 | 337 088 336 |
 | + | Consommation 2014 |  | 249 158 833 | 265 983 029 | 515 141 862 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2014 |  | 63 872 000 |  | 63 872 000 | 63 872 000 |
@@ -16921,35 +16845,31 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2013 | 89 500 000 | 22 910 000 |  | 112 410 000 | 112 410 000 |
 | + | Consommation 2013 | 87 612 139 | 20 816 030 |  |  | 108 428 169 |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2013 | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2013 | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
 | + | Consommation 2013 | 87 612 139 |  |  |  | 87 612 139 |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2013 |  | 22 910 000 |  | 22 910 000 | 22 910 000 |
 | + | Consommation 2013 |  | 20 816 030 |  |  | 20 816 030 |
 | 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2013 | 31 400 000 | 8 000 000 |  | 39 400 000 | 39 400 000 |
 | + | Consommation 2013 | 14 188 346 | 8 436 188 |  |  | 22 624 534 |
 | durable |  |  |  |  |  |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2013 | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2013 | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
 | + | Consommation 2013 | 1 506 640 |  |  |  | 1 506 640 |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2013 | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
 | + | Consommation 2013 | 9 765 122 |  |  |  | 9 765 122 |
-| › 13.04 – Recherche en matière de transport | Prévision LFI 2013 | 356 859 | 1 903 248 |  | 2 260 107 | 2 260 107 |
-| + (PREDIT) | Consommation 2013 | 1 293 539 | 1 066 209 |  |  | 2 359 748 |
-| › 13.05 – Construction (PREBAT, C2D2, | Prévision LFI 2013 | 171 333 | 913 774 |  | 1 085 107 | 1 085 107 |
-| + RGCU) | Consommation 2013 | -103 241 | 749 674 |  |  | 646 433 |
-| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI 2013 | 300 672 | 1 603 584 |  | 1 904 256 | 1 904 256 |
-| + MUTS) | Consommation 2013 | 845 971 | 791 735 |  |  | 1 637 706 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2013 | 356 859 | 1 903 248 |  | 2 260 107 | 2 260 107 |
+| + | Consommation 2013 | 1 293 539 | 1 066 209 |  |  | 2 359 748 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2013 | 171 333 | 913 774 |  | 1 085 107 | 1 085 107 |
+| + | Consommation 2013 | -103 241 | 749 674 |  |  | 646 433 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2013 | 300 672 | 1 603 584 |  | 1 904 256 | 1 904 256 |
+| + | Consommation 2013 | 845 971 | 791 735 |  |  | 1 637 706 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2013 | 142 777 | 761 478 |  | 904 255 | 904 255 |
 | + | Consommation 2013 | 92 362 | 814 229 |  |  | 906 591 |
 | › 13.08 – Risque, santé, environnement | Prévision LFI 2013 | 284 714 | 1 518 476 |  | 1 803 190 | 1 803 190 |
 | + | Consommation 2013 | 398 063 | 4 363 568 |  |  | 4 761 631 |
 | › 13.09 – Biodiversité | Prévision LFI 2013 | 142 777 | 761 478 |  | 904 255 | 904 255 |
 | + | Consommation 2013 | 87 365 | 529 985 |  |  | 617 350 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI 2013 | 100 868 | 537 962 |  | 638 830 | 638 830 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2013 | 100 868 | 537 962 |  | 638 830 | 638 830 |
 | + | Consommation 2013 | 302 525 | 120 788 |  |  | 423 313 |
-| + l'aménagement durable |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2013 |  | 60 000 000 | 72 500 000 | 132 500 000 | 332 500 000 |
 | + | Consommation 2013 |  | 60 115 220 | 259 973 043 |  | 320 088 263 |
 | › 14.01 – Recherches en amont | Prévision LFI 2013 |  | 59 872 000 |  | 59 872 000 | 59 872 000 |
@@ -16996,35 +16916,31 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2013 | 89 500 000 | 22 910 000 |  | 112 410 000 | 112 410 000 |
 | + | Consommation 2013 | 87 612 139 | 20 816 030 |  |  | 108 428 169 |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2013 | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2013 | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
 | + | Consommation 2013 | 87 612 139 |  |  |  | 87 612 139 |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2013 |  | 22 910 000 |  | 22 910 000 | 22 910 000 |
 | + | Consommation 2013 |  | 20 816 030 |  |  | 20 816 030 |
 | 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2013 | 32 200 000 | 10 500 000 |  | 42 700 000 | 42 700 000 |
 | + | Consommation 2013 | 16 510 240 | 10 701 219 |  |  | 27 211 459 |
 | durable |  |  |  |  |  |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2013 | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2013 | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
 | + | Consommation 2013 | 1 506 640 |  |  |  | 1 506 640 |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2013 | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
 | + | Consommation 2013 | 10 911 377 |  |  |  | 10 911 377 |
-| › 13.04 – Recherche en matière de transport | Prévision LFI 2013 | 760 517 | 2 222 030 |  | 2 982 547 | 2 982 547 |
-| + (PREDIT) | Consommation 2013 | 1 906 778 | 1 898 344 |  |  | 3 805 122 |
-| › 13.05 – Construction (PREBAT, C2D2, | Prévision LFI 2013 | 200 767 | 1 086 092 |  | 1 286 859 | 1 286 859 |
-| + RGCU) | Consommation 2013 | 141 634 | 1 540 381 |  |  | 1 682 015 |
-| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI 2013 | 362 163 | 2 033 672 |  | 2 395 835 | 2 395 835 |
-| + MUTS) | Consommation 2013 | 1 171 926 | 2 685 796 |  |  | 3 857 722 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2013 | 760 517 | 2 222 030 |  | 2 982 547 | 2 982 547 |
+| + | Consommation 2013 | 1 906 778 | 1 898 344 |  |  | 3 805 122 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2013 | 200 767 | 1 086 092 |  | 1 286 859 | 1 286 859 |
+| + | Consommation 2013 | 141 634 | 1 540 381 |  |  | 1 682 015 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2013 | 362 163 | 2 033 672 |  | 2 395 835 | 2 395 835 |
+| + | Consommation 2013 | 1 171 926 | 2 685 796 |  |  | 3 857 722 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2013 | 181 616 | 1 415 910 |  | 1 597 526 | 1 597 526 |
 | + | Consommation 2013 | 66 314 | 1 600 870 |  |  | 1 667 184 |
 | › 13.08 – Risque, santé, environnement | Prévision LFI 2013 | 249 432 | 1 523 838 |  | 1 773 270 | 1 773 270 |
 | + | Consommation 2013 | 5 978 | 1 690 233 |  |  | 1 696 211 |
 | › 13.09 – Biodiversité | Prévision LFI 2013 | 205 981 | 1 609 912 |  | 1 815 893 | 1 815 893 |
 | + | Consommation 2013 | 183 838 | 897 768 |  |  | 1 081 606 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI 2013 | 339 524 | 608 546 |  | 948 070 | 948 070 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2013 | 339 524 | 608 546 |  | 948 070 | 948 070 |
 | + | Consommation 2013 | 615 755 | 387 827 |  |  | 1 003 582 |
-| + l'aménagement durable |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2013 |  | 65 700 000 | 25 500 000 | 91 200 000 | 291 200 000 |
 | + | Consommation 2013 |  | 67 587 326 | 214 919 635 |  | 282 506 961 |
 | › 14.01 – Recherches en amont | Prévision LFI 2013 |  | 65 572 000 |  | 65 572 000 | 65 572 000 |
@@ -17178,56 +17094,46 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 – Recherche dans le domaine de l'énergie | Prévision LFI |  | 654 685 063 | 654 685 063 |  | 654 685 063 | 654 685 063 |
 | + | Consommation |  | 640 440 221 | 640 440 221 |  | 645 640 221 | 645 640 221 |
-| › 10.01 – Commissariat à l'énergie atomique et aux énergies alternatives | Prévision LFI |  | 511 550 307 | 511 550 307 |  | 511 550 307 | 511 550 307 |
+| › 10.01 – Commissariat à l'énergie atomique et aux énergies alternatives (CEA) | Prévision LFI |  | 511 550 307 | 511 550 307 |  | 511 550 307 | 511 550 307 |
 | + | Consommation |  | 503 817 186 | 503 817 186 |  | 503 817 186 | 503 817 186 |
-| + (CEA) |  |  |  |  |  |  |  |
 | › 10.02 – IFP Energies nouvelles (IFPEN) | Prévision LFI |  | 142 638 105 | 142 638 105 |  | 142 638 105 | 142 638 105 |
 | + | Consommation |  | 136 166 231 | 136 166 231 |  | 141 366 231 | 141 366 231 |
-| › 10.03 – Gestion des matières et déchets radioactifs : CNE - reprise des | Prévision LFI |  | 496 651 | 496 651 |  | 496 651 | 496 651 |
+| › 10.03 – Gestion des matières et déchets radioactifs : CNE - reprise des sources | Prévision LFI |  | 496 651 | 496 651 |  | 496 651 | 496 651 |
 | + | Consommation |  | 456 804 | 456 804 |  | 456 804 | 456 804 |
-| + sources |  |  |  |  |  |  |  |
 | 11 – Recherche dans le domaine des risques | Prévision LFI |  | 192 608 396 | 192 608 396 |  | 192 608 396 | 192 608 396 |
 | + | Consommation |  | 182 909 982 | 182 909 982 |  | 182 909 982 | 182 909 982 |
-| › 11.01 – Institut national de l'environnement industriel et des | Prévision LFI |  | 6 832 690 | 6 832 690 |  | 6 832 690 | 6 832 690 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI |  | 6 832 690 | 6 832 690 |  | 6 832 690 | 6 832 690 |
 | + | Consommation |  | 6 529 606 | 6 529 606 |  | 6 529 606 | 6 529 606 |
-| + risques (INERIS) |  |  |  |  |  |  |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 185 775 706 | 185 775 706 |  | 185 775 706 | 185 775 706 |
 | + | Consommation |  | 176 380 376 | 176 380 376 |  | 176 380 376 | 176 380 376 |
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 109 651 050 | 109 651 050 |  | 109 651 050 | 109 651 050 |
 | + | Consommation |  | 105 923 775 | 105 923 775 |  | 105 923 775 | 105 923 775 |
 | l'aménagement |  |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI |  | 87 798 416 | 87 798 416 |  | 87 798 416 | 87 798 416 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 87 798 416 | 87 798 416 |  | 87 798 416 | 87 798 416 |
 | + | Consommation |  | 85 824 428 | 85 824 428 |  | 85 824 428 | 85 824 428 |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 21 852 634 | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation |  | 20 099 347 | 20 099 347 |  | 20 099 347 | 20 099 347 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI |  | 31 686 321 | 31 686 321 |  | 37 686 321 | 37 686 321 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI |  | 31 686 321 | 31 686 321 |  | 37 686 321 | 37 686 321 |
 | + | Consommation |  | -156 380 995 | -156 380 995 |  | -150 381 524 | -150 381 524 |
-| + durable |  |  |  |  |  |  |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, | Prévision LFI |  | 1 589 283 | 1 589 283 |  | 1 589 283 | 1 589 283 |
+| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI |  | 1 589 283 | 1 589 283 |  | 1 589 283 | 1 589 283 |
 | + | Consommation |  | 1 526 839 | 1 526 839 |  | 1 526 839 | 1 526 839 |
-| + de l'environnement et du travail |  |  |  |  |  |  |  |
-| + (ANSES) |  |  |  |  |  |  |  |
 | 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI |  | 26 123 831 | 26 123 831 |  | 26 123 831 | 26 123 831 |
 | + | Consommation |  | -161 360 163 | -161 360 163 |  | -160 748 434 | -160 748 434 |
 | 13.03 – Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |  |
 | 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI |  | 945 249 | 945 249 |  | 2 288 402 | 2 288 402 |
 | + | Consommation |  | 621 462 | 621 462 |  | 1 462 753 | 1 462 753 |
-| 13.05 – Construction (PREBAT, C2D2, | Prévision LFI |  | 453 827 | 453 827 |  | 1 007 092 | 1 007 092 |
-| + RGCU) | Consommation |  | 375 961 | 375 961 |  | 1 182 373 | 1 182 373 |
-| 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI |  | 796 421 | 796 421 |  | 1 877 129 | 1 877 129 |
-| + MUTS) | Consommation |  | 625 291 | 625 291 |  | 2 124 721 | 2 124 721 |
-| 13.07 – Changement global (GMES, adaptation au changement | Prévision LFI |  | 378 188 | 378 188 |  | 1 262 107 | 1 262 107 |
+| 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI |  | 453 827 | 453 827 |  | 1 007 092 | 1 007 092 |
+| + | Consommation |  | 375 961 | 375 961 |  | 1 182 373 | 1 182 373 |
+| 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI |  | 796 421 | 796 421 |  | 1 877 129 | 1 877 129 |
+| + | Consommation |  | 625 291 | 625 291 |  | 2 124 721 | 2 124 721 |
+| 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  | 378 188 | 378 188 |  | 1 262 107 | 1 262 107 |
 | + | Consommation |  | 455 998 | 455 998 |  | 1 218 120 | 1 218 120 |
-| + climatique) |  |  |  |  |  |  |  |
 | 13.08 – Risque, santé, environnement | Prévision LFI |  | 754 153 | 754 153 |  | 1 391 170 | 1 391 170 |
 | + | Consommation |  | 600 755 | 600 755 |  | 867 633 | 867 633 |
 | 13.09 – Biodiversité | Prévision LFI |  | 378 189 | 378 189 |  | 1 435 047 | 1 435 047 |
 | + | Consommation |  | 458 933 | 458 933 |  | 1 461 745 | 1 461 745 |
-| 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI |  | 267 180 | 267 180 |  | 712 260 | 712 260 |
+| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI |  | 267 180 | 267 180 |  | 712 260 | 712 260 |
 | + | Consommation |  | 313 929 | 313 929 |  | 522 726 | 522 726 |
-| + l'aménagement durable |  |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI |  | 83 088 336 | 333 088 336 |  | 87 088 336 | 337 088 336 |
 | + | Consommation |  | 507 238 304 | 507 238 304 |  | 515 141 862 | 515 141 862 |
 | 14.01 – Recherches en amont | Prévision LFI |  | 59 872 000 | 59 872 000 |  | 63 872 000 | 63 872 000 |
@@ -18394,8 +18300,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 15 230 | 3 696 | 0 | 553 | 19 479 |
 | Dotation à répartir | Prévision | 4 568 | 2 660 | 0 | 0 | 7 228 |
 | + | Consommation | 0 | 0 | 0 | 0 | 0 |
-| Mieux prendre en compte le changement | Prévision | 13 335 | 1 693 | 0 | 527 | 15 555 |
-| + climatique, les risques naturels et les impacts environnementaux et sanitaires en milieu anthropisé | Consommation | 13 075 | 1 160 | 0 | 371 | 14 606 |
+| Mieux prendre en compte le changement climatique, les risques naturels et les impacts environnementaux et sanitaires en milieu anthropisé | Prévision | 13 335 | 1 693 | 0 | 527 | 15 555 |
+| + | Consommation | 13 075 | 1 160 | 0 | 371 | 14 606 |
 | Penser et aménager les villes et territoires durables |  | 10 868 | 1 371 | 0 | 427 | 12 666 |
 | : approche systémiques et multi-échelles |  | 12 543 | 1 096 | 0 | 193 | 13 832 |
 | Total des crédits prévus |  | 62 414 | 10 053 | 0 | 2 300 | 74 767 |
@@ -19592,12 +19498,12 @@ Indicateur 5.3 La diminution apparente du taux de ressources propres entre 2012 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure | Prévision LFI 2014 | 101 014 219 | 199 648 105 | 4 952 998 | 305 615 322 | 305 615 322 |
-| + et de recherche | Consommation 2014 | 99 912 660 | 194 223 551 | 4 921 303 | 299 057 514 |  |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2014 |  | 14 314 798 | 366 628 456 | 380 943 254 | 380 943 254 |
-| + technologique | Consommation 2014 |  | 13 876 251 | 329 211 220 | 343 087 471 |  |
-| 03 – Soutien de la recherche industrielle | Prévision LFI 2014 |  |  | 276 478 132 | 276 478 132 | 276 478 132 |
-| + stratégique | Consommation 2014 |  | 0 | 273 871 457 | 273 871 457 |  |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2014 | 101 014 219 | 199 648 105 | 4 952 998 | 305 615 322 | 305 615 322 |
+| + | Consommation 2014 | 99 912 660 | 194 223 551 | 4 921 303 | 299 057 514 |  |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2014 |  | 14 314 798 | 366 628 456 | 380 943 254 | 380 943 254 |
+| + | Consommation 2014 |  | 13 876 251 | 329 211 220 | 343 087 471 |  |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2014 |  |  | 276 478 132 | 276 478 132 | 276 478 132 |
+| + | Consommation 2014 |  | 0 | 273 871 457 | 273 871 457 |  |
 | Total des AE prévues en LFI |  | 101 014 219 | 213 962 903 | 648 059 586 | 963 036 708 | 963 036 708 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -1 101 522 | -29 254 667 |  | -30 356 189 |  |
@@ -19612,12 +19518,12 @@ Indicateur 5.3 La diminution apparente du taux de ressources propres entre 2012 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure | Prévision LFI 2014 | 101 014 219 | 199 648 105 | 4 952 998 | 305 615 322 | 305 615 322 |
-| + et de recherche | Consommation 2014 | 99 912 660 | 194 223 552 | 4 921 303 | 299 057 515 |  |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2014 |  | 14 314 798 | 366 628 456 | 380 943 254 | 380 943 254 |
-| + technologique | Consommation 2014 |  | 13 876 251 | 331 911 220 | 345 787 471 |  |
-| 03 – Soutien de la recherche industrielle | Prévision LFI 2014 |  |  | 297 611 385 | 297 611 385 | 297 611 385 |
-| + stratégique | Consommation 2014 |  | 2 233 | 297 299 246 | 297 301 479 |  |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2014 | 101 014 219 | 199 648 105 | 4 952 998 | 305 615 322 | 305 615 322 |
+| + | Consommation 2014 | 99 912 660 | 194 223 552 | 4 921 303 | 299 057 515 |  |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2014 |  | 14 314 798 | 366 628 456 | 380 943 254 | 380 943 254 |
+| + | Consommation 2014 |  | 13 876 251 | 331 911 220 | 345 787 471 |  |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2014 |  |  | 297 611 385 | 297 611 385 | 297 611 385 |
+| + | Consommation 2014 |  | 2 233 | 297 299 246 | 297 301 479 |  |
 | Total des CP prévus en LFI |  | 101 014 219 | 213 962 903 | 669 192 839 | 984 169 961 | 984 169 961 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -1 101 522 | -32 455 408 |  | -33 556 930 |  |
@@ -19637,12 +19543,12 @@ Indicateur 5.3 La diminution apparente du taux de ressources propres entre 2012 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation | Prévision LFI 2013 | 100 024 394 | 201 022 175 |  | 4 617 787 |  | 305 664 356 | 305 664 356 |
-| + supérieure et de recherche | Consommation 2013 | 98 393 668 | 193 802 019 | -5 | 4 693 819 | 0 |  | 296 889 501 |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2013 |  | 14 857 635 |  | 362 798 579 |  | 377 656 214 | 377 656 214 |
-| + technologique | Consommation 2013 |  | 14 329 364 |  | 398 446 664 | -19 500 000 |  | 393 276 028 |
-| 03 – Soutien de la recherche | Prévision LFI 2013 |  |  |  | 265 389 112 |  | 265 389 112 | 265 389 112 |
-| + industrielle stratégique | Consommation 2013 |  | 9 180 |  | 277 077 530 |  |  | 277 086 710 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2013 | 100 024 394 | 201 022 175 |  | 4 617 787 |  | 305 664 356 | 305 664 356 |
+| + | Consommation 2013 | 98 393 668 | 193 802 019 | -5 | 4 693 819 | 0 |  | 296 889 501 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2013 |  | 14 857 635 |  | 362 798 579 |  | 377 656 214 | 377 656 214 |
+| + | Consommation 2013 |  | 14 329 364 |  | 398 446 664 | -19 500 000 |  | 393 276 028 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2013 |  |  |  | 265 389 112 |  | 265 389 112 | 265 389 112 |
+| + | Consommation 2013 |  | 9 180 |  | 277 077 530 |  |  | 277 086 710 |
 | Total des AE prévues en LFI |  | 100 024 394 | 215 879 810 |  | 632 805 478 |  | 948 709 682 | 948 709 682 |
 | Total des AE consommées |  | 98 393 668 | 208 140 563 | -5 | 680 218 013 | -19 500 000 |  | 967 252 239 |
 <!-- /tableau -->
@@ -19654,12 +19560,12 @@ Indicateur 5.3 La diminution apparente du taux de ressources propres entre 2012 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation | Prévision LFI 2013 | 100 024 394 | 201 022 175 |  | 4 617 787 | 40 000 | 305 704 356 | 305 704 356 |
-| + supérieure et de recherche | Consommation 2013 | 98 393 668 | 193 853 682 | 0 | 4 693 819 | 40 000 |  | 296 981 169 |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2013 |  | 14 857 635 |  | 362 798 579 |  | 377 656 214 | 377 656 214 |
-| + technologique | Consommation 2013 |  | 14 329 364 |  | 395 770 719 | -19 500 000 |  | 390 600 083 |
-| 03 – Soutien de la recherche | Prévision LFI 2013 |  |  |  | 322 362 445 |  | 322 362 445 | 322 362 445 |
-| + industrielle stratégique | Consommation 2013 |  | 2 483 |  | 315 792 937 |  |  | 315 795 420 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2013 | 100 024 394 | 201 022 175 |  | 4 617 787 | 40 000 | 305 704 356 | 305 704 356 |
+| + | Consommation 2013 | 98 393 668 | 193 853 682 | 0 | 4 693 819 | 40 000 |  | 296 981 169 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2013 |  | 14 857 635 |  | 362 798 579 |  | 377 656 214 | 377 656 214 |
+| + | Consommation 2013 |  | 14 329 364 |  | 395 770 719 | -19 500 000 |  | 390 600 083 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2013 |  |  |  | 322 362 445 |  | 322 362 445 | 322 362 445 |
+| + | Consommation 2013 |  | 2 483 |  | 315 792 937 |  |  | 315 795 420 |
 | Total des CP prévus en LFI |  | 100 024 394 | 215 879 810 |  | 689 778 811 | 40 000 | 1 005 723 015 | 1 005 723 015 |
 | Total des CP consommés |  | 98 393 668 | 208 185 529 | 0 | 716 257 475 | -19 460 000 |  | 1 003 376 672 |
 <!-- /tableau -->
@@ -19822,12 +19728,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation | Prévision LFI | 101 014 219 | 204 601 103 | 305 615 322 | 101 014 219 | 204 601 103 | 305 615 322 |
-| + supérieure et de recherche | Consommation | 99 912 660 | 199 144 854 | 299 057 514 | 99 912 660 | 199 144 855 | 299 057 515 |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI |  | 380 943 254 | 380 943 254 |  | 380 943 254 | 380 943 254 |
-| + technologique | Consommation |  | 343 087 471 | 343 087 471 |  | 345 787 471 | 345 787 471 |
-| 03 – Soutien de la recherche | Prévision LFI |  | 276 478 132 | 276 478 132 |  | 297 611 385 | 297 611 385 |
-| + industrielle stratégique | Consommation |  | 273 871 457 | 273 871 457 |  | 297 301 479 | 297 301 479 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI | 101 014 219 | 204 601 103 | 305 615 322 | 101 014 219 | 204 601 103 | 305 615 322 |
+| + | Consommation | 99 912 660 | 199 144 854 | 299 057 514 | 99 912 660 | 199 144 855 | 299 057 515 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI |  | 380 943 254 | 380 943 254 |  | 380 943 254 | 380 943 254 |
+| + | Consommation |  | 343 087 471 | 343 087 471 |  | 345 787 471 | 345 787 471 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI |  | 276 478 132 | 276 478 132 |  | 297 611 385 | 297 611 385 |
+| + | Consommation |  | 273 871 457 | 273 871 457 |  | 297 301 479 | 297 301 479 |
 | Total des crédits prévus en LFI |  | 101 014 219 | 862 022 489 | 963 036 708 | 101 014 219 | 883 155 742 | 984 169 961 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -1 101 522 | -29 254 667 | -30 356 189 | -1 101 522 | -32 455 408 | -33 556 930 |
 | Total des crédits ouverts |  | 99 912 697 | 832 767 822 | 932 680 519 | 99 912 697 | 850 700 334 | 950 613 031 |
@@ -21525,14 +21431,14 @@ Cet indicateur a donc été abandonné au PAP 2015.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2014 | 11 808 299 |  |  | 11 808 299 | 11 808 299 |
-| + vivant | Consommation 2014 | 3 800 000 |  |  | 3 800 000 |  |
-| 02 – Recherche duale en sciences et | Prévision LFI 2014 | 3 505 888 | 6 000 |  | 3 511 888 | 3 511 888 |
-| + techniques de l'information et de la communication | Consommation 2014 | 2 318 031 |  |  | 2 318 031 |  |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2014 |  |  | 158 756 714 | 158 756 714 | 158 756 714 |
-| + aérospatial | Consommation 2014 |  |  | 49 256 714 | 49 256 714 |  |
-| 04 – Autres recherches et | Prévision LFI 2014 | 17 997 844 |  |  | 17 997 844 | 17 997 844 |
-| + développements technologiques duaux | Consommation 2014 | 5 700 000 |  |  | 5 700 000 |  |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2014 | 11 808 299 |  |  | 11 808 299 | 11 808 299 |
+| + | Consommation 2014 | 3 800 000 |  |  | 3 800 000 |  |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2014 | 3 505 888 | 6 000 |  | 3 511 888 | 3 511 888 |
+| + | Consommation 2014 | 2 318 031 |  |  | 2 318 031 |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2014 |  |  | 158 756 714 | 158 756 714 | 158 756 714 |
+| + | Consommation 2014 |  |  | 49 256 714 | 49 256 714 |  |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2014 | 17 997 844 |  |  | 17 997 844 | 17 997 844 |
+| + | Consommation 2014 | 5 700 000 |  |  | 5 700 000 |  |
 | Total des AE prévues en LFI |  | 33 312 031 | 6 000 | 158 756 714 | 192 074 745 | 192 074 745 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -131 000 000 |  |  | -131 000 000 |  |
@@ -21547,14 +21453,14 @@ Cet indicateur a donc été abandonné au PAP 2015.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2014 | 11 808 299 |  |  | 11 808 299 | 11 808 299 |
-| + vivant | Consommation 2014 | 3 800 000 |  |  | 3 800 000 |  |
-| 02 – Recherche duale en sciences et | Prévision LFI 2014 | 3 505 888 | 6 000 |  | 3 511 888 | 3 511 888 |
-| + techniques de l'information et de la communication | Consommation 2014 | 2 318 031 |  |  | 2 318 031 |  |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2014 |  |  | 158 756 714 | 158 756 714 | 158 756 714 |
-| + aérospatial | Consommation 2014 |  |  | 49 256 714 | 49 256 714 |  |
-| 04 – Autres recherches et | Prévision LFI 2014 | 17 997 844 |  |  | 17 997 844 | 17 997 844 |
-| + développements technologiques duaux | Consommation 2014 | 5 700 000 |  |  | 5 700 000 |  |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2014 | 11 808 299 |  |  | 11 808 299 | 11 808 299 |
+| + | Consommation 2014 | 3 800 000 |  |  | 3 800 000 |  |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2014 | 3 505 888 | 6 000 |  | 3 511 888 | 3 511 888 |
+| + | Consommation 2014 | 2 318 031 |  |  | 2 318 031 |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2014 |  |  | 158 756 714 | 158 756 714 | 158 756 714 |
+| + | Consommation 2014 |  |  | 49 256 714 | 49 256 714 |  |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2014 | 17 997 844 |  |  | 17 997 844 | 17 997 844 |
+| + | Consommation 2014 | 5 700 000 |  |  | 5 700 000 |  |
 | Total des CP prévus en LFI |  | 33 312 031 | 6 000 | 158 756 714 | 192 074 745 | 192 074 745 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -131 000 000 |  |  | -131 000 000 |  |
@@ -21574,14 +21480,14 @@ Cet indicateur a donc été abandonné au PAP 2015.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2013 | 11 808 299 |  | 11 808 299 | 11 808 299 |
-| + vivant | Consommation 2013 | 10 934 826 |  |  | 10 934 826 |
-| 02 – Recherche duale en sciences et | Prévision LFI 2013 | 3 505 888 |  | 3 505 888 | 3 505 888 |
-| + techniques de l'information et de la communication | Consommation 2013 | 4 436 658 |  |  | 4 436 658 |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2013 |  | 158 862 924 | 158 862 924 | 158 862 924 |
-| + aérospatial | Consommation 2013 |  | 145 198 372 |  | 145 198 372 |
-| 04 – Autres recherches et | Prévision LFI 2013 | 18 021 634 |  | 18 021 634 | 18 021 634 |
-| + développements technologiques duaux | Consommation 2013 | 16 870 872 |  |  | 16 870 872 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2013 | 11 808 299 |  | 11 808 299 | 11 808 299 |
+| + | Consommation 2013 | 10 934 826 |  |  | 10 934 826 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2013 | 3 505 888 |  | 3 505 888 | 3 505 888 |
+| + | Consommation 2013 | 4 436 658 |  |  | 4 436 658 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2013 |  | 158 862 924 | 158 862 924 | 158 862 924 |
+| + | Consommation 2013 |  | 145 198 372 |  | 145 198 372 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2013 | 18 021 634 |  | 18 021 634 | 18 021 634 |
+| + | Consommation 2013 | 16 870 872 |  |  | 16 870 872 |
 | Total des AE prévues en LFI |  | 33 335 821 | 158 862 924 | 192 198 745 | 192 198 745 |
 | Total des AE consommées |  | 32 242 356 | 145 198 372 |  | 177 440 728 |
 <!-- /tableau -->
@@ -21593,14 +21499,14 @@ Cet indicateur a donc été abandonné au PAP 2015.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2013 | 11 808 299 |  | 11 808 299 | 11 808 299 |
-| + vivant | Consommation 2013 | 10 934 826 |  |  | 10 934 826 |
-| 02 – Recherche duale en sciences et | Prévision LFI 2013 | 3 505 888 |  | 3 505 888 | 3 505 888 |
-| + techniques de l'information et de la communication | Consommation 2013 | 4 436 658 |  |  | 4 436 658 |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2013 |  | 158 862 924 | 158 862 924 | 158 862 924 |
-| + aérospatial | Consommation 2013 |  | 145 198 372 |  | 145 198 372 |
-| 04 – Autres recherches et | Prévision LFI 2013 | 18 021 634 |  | 18 021 634 | 18 021 634 |
-| + développements technologiques duaux | Consommation 2013 | 16 870 872 |  |  | 16 870 872 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2013 | 11 808 299 |  | 11 808 299 | 11 808 299 |
+| + | Consommation 2013 | 10 934 826 |  |  | 10 934 826 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2013 | 3 505 888 |  | 3 505 888 | 3 505 888 |
+| + | Consommation 2013 | 4 436 658 |  |  | 4 436 658 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2013 |  | 158 862 924 | 158 862 924 | 158 862 924 |
+| + | Consommation 2013 |  | 145 198 372 |  | 145 198 372 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2013 | 18 021 634 |  | 18 021 634 | 18 021 634 |
+| + | Consommation 2013 | 16 870 872 |  |  | 16 870 872 |
 | Total des CP prévus en LFI |  | 33 335 821 | 158 862 924 | 192 198 745 | 192 198 745 |
 | Total des CP consommés |  | 32 242 356 | 145 198 372 |  | 177 440 728 |
 <!-- /tableau -->
@@ -21676,14 +21582,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI |  | 11 808 299 | 11 808 299 |  | 11 808 299 | 11 808 299 |
-| + vivant | Consommation |  | 3 800 000 | 3 800 000 |  | 3 800 000 | 3 800 000 |
-| 02 – Recherche duale en sciences et | Prévision LFI |  | 3 511 888 | 3 511 888 |  | 3 511 888 | 3 511 888 |
-| + techniques de l'information et de la communication | Consommation |  | 2 318 031 | 2 318 031 |  | 2 318 031 | 2 318 031 |
-| 03 – Recherche duale dans le domaine | Prévision LFI |  | 158 756 714 | 158 756 714 |  | 158 756 714 | 158 756 714 |
-| + aérospatial | Consommation |  | 49 256 714 | 49 256 714 |  | 49 256 714 | 49 256 714 |
-| 04 – Autres recherches et | Prévision LFI |  | 17 997 844 | 17 997 844 |  | 17 997 844 | 17 997 844 |
-| + développements technologiques duaux | Consommation |  | 5 700 000 | 5 700 000 |  | 5 700 000 | 5 700 000 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI |  | 11 808 299 | 11 808 299 |  | 11 808 299 | 11 808 299 |
+| + | Consommation |  | 3 800 000 | 3 800 000 |  | 3 800 000 | 3 800 000 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI |  | 3 511 888 | 3 511 888 |  | 3 511 888 | 3 511 888 |
+| + | Consommation |  | 2 318 031 | 2 318 031 |  | 2 318 031 | 2 318 031 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI |  | 158 756 714 | 158 756 714 |  | 158 756 714 | 158 756 714 |
+| + | Consommation |  | 49 256 714 | 49 256 714 |  | 49 256 714 | 49 256 714 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI |  | 17 997 844 | 17 997 844 |  | 17 997 844 | 17 997 844 |
+| + | Consommation |  | 5 700 000 | 5 700 000 |  | 5 700 000 | 5 700 000 |
 | Total des crédits prévus en LFI |  |  | 192 074 745 | 192 074 745 |  | 192 074 745 | 192 074 745 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -131 000 000 | -131 000 000 |  | -131 000 000 | -131 000 000 |
 | Total des crédits ouverts |  |  | 61 074 745 | 61 074 745 |  | 61 074 745 | 61 074 745 |

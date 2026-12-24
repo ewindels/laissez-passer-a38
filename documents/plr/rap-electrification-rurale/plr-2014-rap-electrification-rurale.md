@@ -123,9 +123,8 @@ b) Les frais liés à la gestion de ces aides.
 | --- | --- | --- | --- | --- | --- |
 | Électrification rurale | Prévision LFI |  | 369 600 000 | 369 600 000 |  |
 | + | Exécution |  | 308 378 096 | 249 148 219 |  |
-| Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non | Prévision LFI |  | 7 400 000 | 7 400 000 |  |
+| Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | Prévision LFI |  | 7 400 000 | 7 400 000 |  |
 | + | Exécution |  | 336 600 | 1 738 003 |  |
-| + interconnectées, déclarations d’utilité publique et intempéries |  |  |  |  |  |
 | Total | Prévision LFI | 377 000 000 | 377 000 000 | 377 000 000 | 0 |
 | + | Exécution | 376 435 930 | 308 714 696 | 250 886 222 | \+125 549 708 |
 <!-- /tableau -->
@@ -999,9 +998,8 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 | 03 – Installations de proximité en zone non interconnectée |  | 945 100 | 945 100 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
 | + | Consommation 2013 | 198 780 | 198 780 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | Prévision LFI 2013 | 200 000 | 200 000 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Prévision LFI 2013 | 200 000 | 200 000 |
 | + | Consommation 2013 | 0 | 0 |
-| + antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 800 000 | 800 000 |
 | Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
 | Total des AE consommées |  | 2 115 680 | 2 115 680 |
@@ -1019,9 +1017,8 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 | 03 – Installations de proximité en zone non interconnectée |  | 0 | 0 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
 | + | Consommation 2013 | 795 655 | 795 655 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | Prévision LFI 2013 | 200 000 | 200 000 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Prévision LFI 2013 | 200 000 | 200 000 |
 | + | Consommation 2013 | 597 141 | 597 141 |
-| + antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 800 000 | 800 000 |
 | Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
 | Total des CP consommés |  | 1 392 796 | 1 392 796 |

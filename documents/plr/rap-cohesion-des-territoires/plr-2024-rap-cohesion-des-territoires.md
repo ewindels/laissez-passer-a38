@@ -581,8 +581,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 132 106 051 | 151 912 533 | 126 318 923 | 154 097 453 |
 | 13 – Soutien aux Opérateurs | Prévision LFI y.c. FdC et AdP | 67 961 442 | 93 061 442 | 67 961 442 | 93 061 442 |
 | + | Consommation | 78 502 069 | 93 502 149 | 78 036 412 | 94 046 926 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte | Prévision LFI y.c. FdC et AdP | 0 | 0 | 12 297 672 | 7 297 312 |
-| + Etat-métropoles | Consommation | -2 062 346 | -774 140 | 4 921 492 | 3 716 285 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI y.c. FdC et AdP | 0 | 0 | 12 297 672 | 7 297 312 |
+| + | Consommation | -2 062 346 | -774 140 | 4 921 492 | 3 716 285 |
 | 147 – Politique de la ville | Prévision LFI y.c. FdC et AdP | 597 891 138 | 640 029 153 | 597 891 138 | 640 029 153 |
 | + | Consommation | 565 354 518 | 523 882 536 | 565 534 111 | 524 099 315 |
 | 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI y.c. FdC et AdP | 523 102 402 | 530 952 402 | 523 102 402 | 530 952 402 |
@@ -1167,9 +1167,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (8)
 | + | Consommation |  | 41 610 428 | 41 610 428 |  | 42 952 038 | 42 952 038 |
 | 12 – Hébergement et logement adapté | Prévision LFI |  | 2 860 872 226 | 2 860 872 226 |  | 2 885 625 670 | 2 885 625 670 |
 | + | Consommation |  | 3 046 243 687 | 3 046 243 687 |  | 3 073 791 658 | 3 073 791 658 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI |  | 8 272 700 | 8 272 700 |  | 8 272 700 | 8 272 700 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI |  | 8 272 700 | 8 272 700 |  | 8 272 700 | 8 272 700 |
 | + | Consommation |  | 15 690 806 | 15 690 806 |  | 14 557 878 | 14 557 878 |
-| + sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 2 900 915 926 | 2 900 915 926 | 0 | 2 925 669 370 | 2 925 669 370 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+281 314 369 | \+281 314 369 |  | \+304 077 240 | \+304 077 240 |
 | Total des crédits ouverts |  | 0 | 3 182 230 295 | 3 182 230 295 | 0 | 3 229 746 610 | 3 229 746 610 |
@@ -2052,9 +2051,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI |  | 13 647 000 000 | 13 647 000 000 |  | 13 647 000 000 | 13 647 000 000 |
 | + | Consommation |  | 13 092 997 000 | 13 092 997 000 |  | 13 092 997 000 | 13 092 997 000 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 9 400 000 | 9 400 000 |  | 9 400 000 | 9 400 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 9 400 000 | 9 400 000 |  | 9 400 000 | 9 400 000 |
 | + | Consommation |  | 9 211 733 | 9 211 733 |  | 9 211 733 | 9 211 733 |
-| + difficulté |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 13 656 400 000 | 13 656 400 000 | 0 | 13 656 400 000 | 13 656 400 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -524 191 058 | -524 191 058 |  | -524 191 058 | -524 191 058 |
 | Total des crédits ouverts |  | 0 | 13 132 208 942 | 13 132 208 942 | 0 | 13 132 208 942 | 13 132 208 942 |
@@ -5922,9 +5920,8 @@ En 2024, les communes dont la population est inférieure à 3 500 habitants ont 
 | + | Consommation 2024 | 4 192 740 | 945 674 |  | 146 774 119 | 151 912 533 |  |
 | 13 – Soutien aux Opérateurs | Prévision LFI 2024 |  | 89 261 442 | 3 800 000 |  | 93 061 442 | 93 061 442 |
 | + | Consommation 2024 |  | 81 632 149 | 9 450 000 | 2 420 000 | 93 502 149 |  |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | -774 140 | -774 140 |  |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 8 000 000 94 261 442 3 800 000 291 870 025 |  |  |  |  |  | 397 931 467 | 444 901 867 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+49 058 225 (hors titre 2) |  |  | \+49 058 225 |  |
 | Ouvertures / annulations -2 937 654 -24 122 127 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -27 059 781 |  |
@@ -5945,9 +5942,8 @@ En 2024, les communes dont la population est inférieure à 3 500 habitants ont 
 | + | Consommation 2024 | 4 192 740 | 350 373 |  | 149 554 340 | 154 097 453 |  |
 | 13 – Soutien aux Opérateurs | Prévision LFI 2024 |  | 89 261 442 | 3 800 000 |  | 93 061 442 | 93 061 442 |
 | + | Consommation 2024 |  | 81 651 649 | 9 450 000 | 2 945 277 | 94 046 926 |  |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | Prévision LFI 2024 |  |  |  | 7 297 312 | 7 297 312 | 7 297 312 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI 2024 |  |  |  | 7 297 312 | 7 297 312 | 7 297 312 |
 | + | Consommation 2024 |  |  |  | 3 716 285 | 3 716 285 |  |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 8 000 000 94 261 442 3 800 000 242 459 087 |  |  |  |  |  | 348 520 529 | 395 490 929 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+49 058 225 (hors titre 2) |  |  | \+49 058 225 |  |
 | Ouvertures / annulations -2 937 654 -4 683 048 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -7 620 702 |  |
@@ -5973,9 +5969,8 @@ En 2024, les communes dont la population est inférieure à 3 500 habitants ont 
 | + | Consommation 2023 | 354 045 |  | 131 752 006 |  |  | 132 106 051 |
 | 13 – Soutien aux Opérateurs | Prévision LFI 2023 | 67 961 442 |  |  |  | 67 961 442 | 67 961 442 |
 | + | Consommation 2023 | 67 258 031 | 2 000 000 | 5 444 038 | 3 800 000 |  | 78 502 069 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  | -2 062 346 |  |  | -2 062 346 |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 67 961 442 0 261 460 025 0 |  |  |  |  |  | 329 421 467 | 380 771 467 |
 | Total des AE consommées 69 121 222 2 000 000 321 926 969 3 800 000 |  |  |  |  |  |  | 396 848 191 |
 <!-- /tableau -->
@@ -5993,9 +5988,8 @@ En 2024, les communes dont la population est inférieure à 3 500 habitants ont 
 | + | Consommation 2023 | 367 441 |  | 125 951 482 |  |  | 126 318 923 |
 | 13 – Soutien aux Opérateurs | Prévision LFI 2023 | 67 961 442 |  |  |  | 67 961 442 | 67 961 442 |
 | + | Consommation 2023 | 67 267 695 | 2 000 000 | 4 968 718 | 3 800 000 |  | 78 036 412 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | Prévision LFI 2023 |  |  | 12 297 672 |  | 12 297 672 | 12 297 672 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI 2023 |  |  | 12 297 672 |  | 12 297 672 | 12 297 672 |
 | + | Consommation 2023 |  |  | 4 921 492 |  |  | 4 921 492 |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 67 961 442 0 194 486 702 0 |  |  |  |  |  | 262 448 144 | 313 798 144 |
 | Total des CP consommés 68 417 594 2 000 000 265 916 322 3 800 000 |  |  |  |  |  |  | 340 133 915 |
 <!-- /tableau -->
@@ -6237,9 +6231,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
 | + | Consommation | 4 192 740 | 147 719 793 | 151 912 533 | 4 192 740 | 149 904 713 | 154 097 453 |
 | 13 – Soutien aux Opérateurs | Prévision LFI |  | 93 061 442 | 93 061 442 |  | 93 061 442 | 93 061 442 |
 | + | Consommation |  | 93 502 149 | 93 502 149 |  | 94 046 926 | 94 046 926 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | Prévision LFI |  |  | 0 |  | 7 297 312 | 7 297 312 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI |  |  | 0 |  | 7 297 312 | 7 297 312 |
 | + | Consommation |  | -774 140 | -774 140 |  | 3 716 285 | 3 716 285 |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 8 000 000 | 389 931 467 | 397 931 467 | 8 000 000 | 340 520 529 | 348 520 529 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -2 937 654 | \+24 936 098 | \+21 998 444 | -2 937 654 | \+44 375 177 | \+41 437 523 |
 | Total des crédits ouverts |  | 5 062 346 | 414 867 565 | 419 929 911 | 5 062 346 | 384 895 706 | 389 958 052 |
@@ -9224,8 +9217,8 @@ Les « micro-folies » ne font plus parties du PITE dans le CCT 2024 – 2027. D
 | + | Consommation 2023 | 981 564 |  | 5 697 671 |  | 6 679 236 |
 | 09 – Plan littoral 21 | Prévision LFI 2023 | 700 000 |  | 9 300 000 | 10 000 000 | 10 000 000 |
 | + | Consommation 2023 | -954 |  | 8 400 000 |  | 8 399 046 |
-| 10 – Fonds interministériel pour la transformation de la | Prévision LFI 2023 | 222 988 | 2 815 227 | 9 077 115 | 12 115 330 | 64 298 330 |
-| + Guyane | Consommation 2023 | 698 072 | 27 296 286 | 12 896 500 |  | 40 890 857 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2023 | 222 988 | 2 815 227 | 9 077 115 | 12 115 330 | 64 298 330 |
+| + | Consommation 2023 | 698 072 | 27 296 286 | 12 896 500 |  | 40 890 857 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2023 |  |  | 59 491 | 59 491 | 59 491 |
 | + | Consommation 2023 |  |  | 56 516 |  | 56 516 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2023 |  |  | 2 158 091 | 2 158 091 | 2 158 091 |
@@ -9251,8 +9244,8 @@ Les « micro-folies » ne font plus parties du PITE dans le CCT 2024 – 2027. D
 | + | Consommation 2023 | 1 248 184 |  | 5 319 227 |  | 6 567 410 |
 | 09 – Plan littoral 21 | Prévision LFI 2023 | 200 000 |  | 4 226 794 | 4 426 794 | 4 426 794 |
 | + | Consommation 2023 |  |  | 3 861 187 |  | 3 861 187 |
-| 10 – Fonds interministériel pour la transformation de la | Prévision LFI 2023 | 449 586 | 3 774 477 | 7 922 955 | 12 147 018 | 55 076 768 |
-| + Guyane | Consommation 2023 | 111 360 | 55 087 664 | 10 387 992 |  | 65 587 015 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2023 | 449 586 | 3 774 477 | 7 922 955 | 12 147 018 | 55 076 768 |
+| + | Consommation 2023 | 111 360 | 55 087 664 | 10 387 992 |  | 65 587 015 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2023 |  |  | 693 403 | 693 403 | 693 403 |
 | + | Consommation 2023 |  |  | 1 308 733 |  | 1 308 733 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2023 |  |  | 2 158 025 | 2 158 025 | 2 158 025 |

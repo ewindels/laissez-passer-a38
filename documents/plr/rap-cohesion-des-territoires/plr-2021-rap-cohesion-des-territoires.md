@@ -726,8 +726,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 48 210 956 | 91 363 114 | 55 463 573 | 86 042 209 |
 | 13 – Soutien aux Opérateurs | Prévision LFI y.c. FdC et AdP | 56 486 483 | 65 344 907 | 56 486 483 | 65 344 907 |
 | + | Consommation | 71 398 161 | 68 601 450 | 73 443 770 | 68 929 789 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte | Prévision LFI y.c. FdC et AdP | 3 000 000 | 0 | 43 925 508 | 22 500 000 |
-| + État-métropoles | Consommation | -4 737 185 | -2 342 915 | 32 535 492 | 21 778 083 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | Prévision LFI y.c. FdC et AdP | 3 000 000 | 0 | 43 925 508 | 22 500 000 |
+| + | Consommation | -4 737 185 | -2 342 915 | 32 535 492 | 21 778 083 |
 | 147 – Politique de la ville | Prévision LFI y.c. FdC et AdP | 469 737 729 | 513 245 065 | 494 737 729 | 513 245 065 |
 | + | Consommation | 563 537 865 | 523 312 931 | 565 074 449 | 523 853 436 |
 | 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI y.c. FdC et AdP | 417 994 599 | 443 371 675 | 417 994 599 | 443 371 675 |
@@ -1261,9 +1261,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 | + | Consommation |  | 72 170 109 | 72 170 109 |  | 71 787 166 | 71 787 166 |
 | 12 – Hébergement et logement adapté | Prévision LFI |  | 2 113 024 919 | 2 113 024 919 |  | 2 138 506 152 | 2 138 506 152 |
 | + | Consommation |  | 2 786 966 161 | 2 786 966 161 |  | 2 809 370 004 | 2 809 370 004 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI |  | 9 132 657 | 9 132 657 |  | 9 132 657 | 9 132 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI |  | 9 132 657 | 9 132 657 |  | 9 132 657 | 9 132 657 |
 | + | Consommation |  | 17 461 199 | 17 461 199 |  | 16 694 437 | 16 694 437 |
-| + sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 2 174 518 767 | 2 174 518 767 | 0 | 2 200 000 000 | 2 200 000 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+703 740 005 | \+703 740 005 |  | \+708 992 265 | \+708 992 265 |
 | Total des crédits ouverts |  | 0 | 2 878 258 772 | 2 878 258 772 | 0 | 2 908 992 265 | 2 908 992 265 |
@@ -2110,9 +2109,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI |  | 12 427 000 000 | 12 427 000 000 |  | 12 427 000 000 | 12 427 000 000 |
 | + | Consommation |  | 12 429 661 500 | 12 429 661 500 |  | 12 428 768 588 | 12 428 768 588 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 11 300 000 | 11 300 000 |  | 11 300 000 | 11 300 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 11 300 000 | 11 300 000 |  | 11 300 000 | 11 300 000 |
 | + | Consommation |  | 8 638 500 | 8 638 500 |  | 8 638 500 | 8 638 500 |
-| + difficulté |  |  |  |  |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 12 439 300 000 | 12 439 300 000 | 0 | 12 439 300 000 | 12 439 300 000 |
@@ -5961,9 +5959,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation |  | 91 363 114 | 91 363 114 |  | 86 042 209 | 86 042 209 |
 | 13 – Soutien aux Opérateurs | Prévision LFI |  | 65 344 907 | 65 344 907 |  | 65 344 907 | 65 344 907 |
 | + | Consommation |  | 68 601 450 | 68 601 450 |  | 68 929 789 | 68 929 789 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État- | Prévision LFI |  |  | 0 |  | 22 500 000 | 22 500 000 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | Prévision LFI |  |  | 0 |  | 22 500 000 | 22 500 000 |
 | + | Consommation |  | -2 342 915 | -2 342 915 |  | 21 778 083 | 21 778 083 |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 175 021 330 | 175 021 330 | 0 | 229 976 690 | 229 976 690 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+144 624 828 | \+144 624 828 |  | \+78 612 439 | \+78 612 439 |
 | Total des crédits ouverts |  | 0 | 319 646 158 | 319 646 158 | 0 | 308 589 129 | 308 589 129 |

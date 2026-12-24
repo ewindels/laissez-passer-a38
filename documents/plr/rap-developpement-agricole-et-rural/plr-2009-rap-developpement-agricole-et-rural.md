@@ -539,8 +539,8 @@ Si cette tendance se confirme, il faudrait revoir la cible 2011 légèrement à 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement et transfert | Prévision LFI |  | 52 000 000 | 52 000 000 |  | 54 500 000 | 54 500 000 |
-| + | (libellé modifié) | Consommation |  | 48 696 832 | 48 696 832 |  | 49 126 013 | 49 126 013 |
+| 01 | Développement et transfert (libellé modifié) | Prévision LFI |  | 52 000 000 | 52 000 000 |  | 54 500 000 | 54 500 000 |
+| + |  | Consommation |  | 48 696 832 | 48 696 832 |  | 49 126 013 | 49 126 013 |
 | 02 | Fonction support | Prévision LFI |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
 | + |  | Consommation |  | 91 820 | 91 820 |  | 65 424 | 65 424 |
 | Total des crédits prévus en LFI |  |  |  | 52 100 000 | 52 100 000 |  | 54 600 000 | 54 600 000 |
@@ -767,8 +767,8 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche appliquée et innovation | Prévision LFI 2009 |  |  | 61 000 000 | 61 000 000 | 61 000 000 |
-| + | (libellé modifié) | Consommation 2009 |  |  | 67 751 611 | 67 751 611 |  |
+| 01 | Recherche appliquée et innovation (libellé modifié) | Prévision LFI 2009 |  |  | 61 000 000 | 61 000 000 | 61 000 000 |
+| + |  | Consommation 2009 |  |  | 67 751 611 | 67 751 611 |  |
 | 02 | Fonction support | Prévision LFI 2009 | 400 000 |  |  | 400 000 | 400 000 |
 | + |  | Consommation 2009 | 302 216 | 11 637 |  | 313 853 |  |
 | Total des AE prévues en LFI |  |  | 400 000 |  | 61 000 000 | 61 400 000 | 61 400 000 |
@@ -785,8 +785,8 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche appliquée et innovation | Prévision LFI 2009 |  |  | 63 500 000 | 63 500 000 | 63 500 000 |
-| + | (libellé modifié) | Consommation 2009 |  |  | 62 875 403 | 62 875 403 |  |
+| 01 | Recherche appliquée et innovation (libellé modifié) | Prévision LFI 2009 |  |  | 63 500 000 | 63 500 000 | 63 500 000 |
+| + |  | Consommation 2009 |  |  | 62 875 403 | 62 875 403 |  |
 | 02 | Fonction support | Prévision LFI 2009 | 400 000 |  |  | 400 000 | 400 000 |
 | + |  | Consommation 2009 | 266 106 | 11 637 |  | 277 743 |  |
 | Total des CP prévus en LFI |  |  | 400 000 |  | 63 500 000 | 63 900 000 | 63 900 000 |

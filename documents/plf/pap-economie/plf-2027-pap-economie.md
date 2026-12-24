@@ -279,16 +279,14 @@ Les cibles proposées de 2026 à 2029 correspondent au maintien d’un différen
 | + | PLF 2027 | 86 748 503 | -0,65 % |  | 168 548 357 | \+0,08 % |  |
 | 08 – Expertise, conseil et inspection | LFI 2026 | 17 337 810 |  |  | 17 337 810 |  |  |
 | + | PLF 2027 | 18 184 834 | \+4,89 % |  | 18 184 834 | \+4,89 % |  |
-| 13 – Régulation des communications électroniques, des postes et de la distribution de | LFI 2026 | 23 064 405 |  |  | 25 496 092 |  |  |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2026 | 23 064 405 |  |  | 25 496 092 |  |  |
 | + | PLF 2027 | 23 095 701 | \+0,14 % |  | 24 915 701 | -2,28 % |  |
-| + la presse (ARCEP) |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence | LFI 2026 | 25 809 089 |  | 500 | 27 809 089 |  | 500 |
-| + (Autorité de la concurrence) | PLF 2027 | 26 195 713 | \+1,50 % |  | 28 195 713 | \+1,39 % |  |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2026 | 25 809 089 |  | 500 | 27 809 089 |  | 500 |
+| + | PLF 2027 | 26 195 713 | \+1,50 % |  | 28 195 713 | \+1,39 % |  |
 | 23 – Industrie et services | LFI 2026 | 1 418 407 428 |  | 11 150 | 922 190 846 |  | 11 150 |
 | + | PLF 2027 | 1 283 960 018 | -9,48 % |  | 1 033 960 018 | \+12,12 % |  |
-| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du | LFI 2026 | 270 063 401 |  | 45 289 | 270 824 879 |  | 45 289 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2026 | 270 063 401 |  | 45 289 | 270 824 879 |  | 45 289 |
 | + | PLF 2027 | 270 684 377 | \+0,23 % | 45 265 | 271 109 578 | \+0,11 % | 45 265 |
-| + consommateur |  |  |  |  |  |  |  |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | LFI 2026 | 15 299 558 |  |  | 15 299 558 |  |  |
 | + | PLF 2027 | 10 627 102 | -30,54 % |  | 10 627 102 | -30,54 % |  |
 | 343 – Plan France Très haut débit | LFI 2026 | 15 906 709 |  |  | 282 279 410 |  |  |
@@ -311,9 +309,8 @@ Les cibles proposées de 2026 à 2029 correspondent au maintien d’un différen
 | + | PLF 2027 | 157 842 920 | \+1,13 % | 4 800 000 | 156 231 229 | \+3,60 % | 4 800 000 |
 | 305 – Stratégies économiques | LFI 2026 | 664 279 101 |  | 2 500 000 | 665 794 968 |  | 2 500 000 |
 | + | PLF 2027 | 654 208 580 | -1,52 % | 2 675 000 | 656 208 759 | -1,44 % | 2 675 000 |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le | LFI 2026 | 574 892 262 |  | 2 500 000 | 575 206 055 |  | 2 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2026 | 574 892 262 |  | 2 500 000 | 575 206 055 |  | 2 500 000 |
 | + | PLF 2027 | 560 659 874 | -2,48 % | 2 675 000 | 561 457 841 | -2,39 % | 2 675 000 |
-| + cadre national, international et européen |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2026 | 72 446 839 |  |  | 72 456 071 |  |  |
 | + | PLF 2027 | 75 408 706 | \+4,09 % |  | 75 418 076 | \+4,09 % |  |
 | 04 – Économie sociale, solidaire et responsable | LFI 2026 | 16 940 000 |  |  | 18 132 842 |  |  |
@@ -898,25 +895,20 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | LFI 2026 | 593 916 714 | 0 | 39 493 151 | 0 | 0 | 633 409 865 | 0 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2026 | 593 916 714 | 0 | 39 493 151 | 0 | 0 | 633 409 865 | 0 |
 | + | PLF 2027 | 563 156 614 | 0 | 39 270 749 | 0 | 0 | 602 427 363 | 0 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | LFI 2026 | 0 | 0 | 87 311 696 | 0 | 0 | 87 311 696 | 0 |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2026 | 0 | 0 | 87 311 696 | 0 | 0 | 87 311 696 | 0 |
 | + | PLF 2027 | 0 | 0 | 86 748 503 | 0 | 0 | 86 748 503 | 0 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | LFI 2026 | 0 | 17 249 674 | 88 136 | 0 | 0 | 17 337 810 | 0 |
 | + | PLF 2027 | 0 | 18 096 698 | 88 136 | 0 | 0 | 18 184 834 | 0 |
-| 13 – Régulation des communications électroniques, | LFI 2026 | 0 | 17 670 613 | 5 175 792 | 200 000 | 18 000 | 23 064 405 | 0 |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2026 | 0 | 17 670 613 | 5 175 792 | 200 000 | 18 000 | 23 064 405 | 0 |
 | + | PLF 2027 | 0 | 17 865 701 | 5 030 000 | 200 000 | 0 | 23 095 701 | 0 |
-| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2026 | 0 | 21 567 371 | 4 241 718 | 0 | 0 | 25 809 089 | 500 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2026 | 0 | 21 567 371 | 4 241 718 | 0 | 0 | 25 809 089 | 500 |
 | + | PLF 2027 | 0 | 21 895 713 | 4 300 000 | 0 | 0 | 26 195 713 | 0 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 23 – Industrie et services | LFI 2026 | 1 266 344 622 | 123 229 937 | 28 832 869 | 0 | 0 | 1 418 407 428 | 11 150 |
 | + | PLF 2027 | 1 134 926 638 | 120 670 104 | 28 363 276 | 0 | 0 | 1 283 960 018 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2026 | 10 195 382 | 251 474 965 | 8 393 054 | 0 | 0 | 270 063 401 | 45 289 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2026 | 10 195 382 | 251 474 965 | 8 393 054 | 0 | 0 | 270 063 401 | 45 289 |
 | + | PLF 2027 | 3 000 000 | 255 484 324 | 12 200 053 | 0 | 0 | 270 684 377 | 45 265 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | LFI 2026 | 15 059 558 | 0 | 240 000 | 0 | 0 | 15 299 558 | 0 |
 | + | PLF 2027 | 10 467 102 | 0 | 160 000 | 0 | 0 | 10 627 102 | 0 |
 | Totaux | LFI 2026 | 1 885 516 276 | 431 192 560 | 173 776 416 | 200 000 | 18 000 | 2 490 703 252 | 56 939 |
@@ -930,25 +922,20 @@ CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | LFI 2026 | 593 615 543 | 0 | 39 493 151 | 0 | 0 | 633 108 694 | 0 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2026 | 593 615 543 | 0 | 39 493 151 | 0 | 0 | 633 108 694 | 0 |
 | + | PLF 2027 | 563 156 614 | 0 | 39 270 749 | 0 | 0 | 602 427 363 | 0 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | LFI 2026 | 0 | 0 | 168 411 551 | 0 | 0 | 168 411 551 | 0 |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2026 | 0 | 0 | 168 411 551 | 0 | 0 | 168 411 551 | 0 |
 | + | PLF 2027 | 0 | 0 | 168 548 357 | 0 | 0 | 168 548 357 | 0 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | LFI 2026 | 0 | 17 249 674 | 88 136 | 0 | 0 | 17 337 810 | 0 |
 | + | PLF 2027 | 0 | 18 096 698 | 88 136 | 0 | 0 | 18 184 834 | 0 |
-| 13 – Régulation des communications électroniques, | LFI 2026 | 0 | 17 670 613 | 7 607 479 | 200 000 | 18 000 | 25 496 092 | 0 |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2026 | 0 | 17 670 613 | 7 607 479 | 200 000 | 18 000 | 25 496 092 | 0 |
 | + | PLF 2027 | 0 | 17 865 701 | 6 850 000 | 200 000 | 0 | 24 915 701 | 0 |
-| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2026 | 0 | 21 567 371 | 6 241 718 | 0 | 0 | 27 809 089 | 500 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2026 | 0 | 21 567 371 | 6 241 718 | 0 | 0 | 27 809 089 | 500 |
 | + | PLF 2027 | 0 | 21 895 713 | 6 300 000 | 0 | 0 | 28 195 713 | 0 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 23 – Industrie et services | LFI 2026 | 770 128 040 | 123 229 937 | 28 832 869 | 0 | 0 | 922 190 846 | 11 150 |
 | + | PLF 2027 | 884 926 638 | 120 670 104 | 28 363 276 | 0 | 0 | 1 033 960 018 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2026 | 10 195 382 | 251 474 965 | 9 154 532 | 0 | 0 | 270 824 879 | 45 289 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2026 | 10 195 382 | 251 474 965 | 9 154 532 | 0 | 0 | 270 824 879 | 45 289 |
 | + | PLF 2027 | 3 000 000 | 255 484 324 | 12 625 254 | 0 | 0 | 271 109 578 | 45 265 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | LFI 2026 | 15 059 558 | 0 | 240 000 | 0 | 0 | 15 299 558 | 0 |
 | + | PLF 2027 | 10 467 102 | 0 | 160 000 | 0 | 0 | 10 627 102 | 0 |
 | Totaux | LFI 2026 | 1 388 998 523 | 431 192 560 | 260 069 436 | 200 000 | 18 000 | 2 080 478 519 | 56 939 |
@@ -3842,9 +3829,8 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2026 | 252 860 000 | 82 231 814 | 239 800 448 | 574 892 262 | 2 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2026 | 252 860 000 | 82 231 814 | 239 800 448 | 574 892 262 | 2 500 000 |
 | + | PLF 2027 | 226 804 100 | 82 785 711 | 251 070 063 | 560 659 874 | 2 675 000 |
-| + international et européen |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2026 | 0 | 66 907 639 | 5 539 200 | 72 446 839 | 0 |
 | + | PLF 2027 | 0 | 69 786 418 | 5 622 288 | 75 408 706 | 0 |
 | 04 – Économie sociale, solidaire et responsable | LFI 2026 | 16 940 000 | 0 | 0 | 16 940 000 | 0 |
@@ -3860,9 +3846,8 @@ CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2026 | 253 640 000 | 82 231 814 | 239 334 241 | 575 206 055 | 2 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2026 | 253 640 000 | 82 231 814 | 239 334 241 | 575 206 055 | 2 500 000 |
 | + | PLF 2027 | 227 540 329 | 82 785 711 | 251 131 801 | 561 457 841 | 2 675 000 |
-| + international et européen |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2026 | 0 | 66 907 639 | 5 548 432 | 72 456 071 | 0 |
 | + | PLF 2027 | 0 | 69 786 418 | 5 631 658 | 75 418 076 | 0 |
 | 04 – Économie sociale, solidaire et responsable | LFI 2026 | 18 132 842 | 0 | 0 | 18 132 842 | 0 |

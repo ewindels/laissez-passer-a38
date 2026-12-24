@@ -326,16 +326,14 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 145 986 045 | 1 159 180 000 | 1 145 986 104 | 1 159 180 000 |
 | 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI y.c. FdC et AdP | 8 000 000 | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation | 7 520 000 | 7 560 000 | 7 520 000 | 7 560 000 |
-| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | Prévision LFI y.c. FdC et AdP | 1 930 400 000 | 1 248 900 000 | 1 930 400 000 | 1 248 900 000 |
+| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 1 930 400 000 | 1 248 900 000 | 1 930 400 000 | 1 248 900 000 |
 | + | Consommation | 2 120 400 000 | 1 248 900 000 | 2 120 400 000 | 1 248 900 000 |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |
 | 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 190 000 000 | 0 | 190 000 000 | 0 |
 | 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP | 1 930 400 000 | 906 900 000 | 1 930 400 000 | 906 900 000 |
 | + | Consommation | 1 930 400 000 | 906 900 000 | 1 930 400 000 | 906 900 000 |
-| 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux | Prévision LFI y.c. FdC et AdP | 0 | 342 000 000 | 0 | 342 000 000 |
+| 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL | Prévision LFI y.c. FdC et AdP | 0 | 342 000 000 | 0 | 342 000 000 |
 | + | Consommation | 0 | 342 000 000 | 0 | 342 000 000 |
-| + Maladie/CNRACL |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -364,9 +362,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | -13 955 | 0 | -13 896 | 0 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 220 300 000 | 1 216 300 000 | 1 220 300 000 | 1 216 300 000 |
 | + | Consommation | 1 153 520 000 | 1 166 740 000 | 1 153 520 000 | 1 166 740 000 |
-| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | Prévision LFI y.c. FdC et AdP | 1 930 400 000 | 1 248 900 000 | 1 930 400 000 | 1 248 900 000 |
+| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 1 930 400 000 | 1 248 900 000 | 1 930 400 000 | 1 248 900 000 |
 | + | Consommation | 2 120 400 000 | 1 248 900 000 | 2 120 400 000 | 1 248 900 000 |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 930 400 000 | 1 248 900 000 | 1 930 400 000 | 1 248 900 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -3102,8 +3099,7 @@ A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 pré
 | 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL | Prévision LFI 2024 | 342 000 000 |  | 342 000 000 | 342 000 000 |
 | + | Consommation 2024 |  | 342 000 000 | 342 000 000 |  |
 | Total des AE prévues en LFI 1 248 900 000 0 |  |  |  | 1 248 900 000 | 1 248 900 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des AE ouvertes |  | 1 248 900 000 (hors titre 2) |  | 1 248 900 000 |  |
 | Total des AE consommées 0 1 248 900 000 |  |  |  | 1 248 900 000 |  |
 <!-- /tableau -->
@@ -3122,8 +3118,7 @@ A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 pré
 | 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL | Prévision LFI 2024 | 342 000 000 |  | 342 000 000 | 342 000 000 |
 | + | Consommation 2024 |  | 342 000 000 | 342 000 000 |  |
 | Total des CP prévus en LFI 1 248 900 000 0 |  |  |  | 1 248 900 000 | 1 248 900 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des CP ouverts |  | 1 248 900 000 (hors titre 2) |  | 1 248 900 000 |  |
 | Total des CP consommés 0 1 248 900 000 |  |  |  | 1 248 900 000 |  |
 <!-- /tableau -->

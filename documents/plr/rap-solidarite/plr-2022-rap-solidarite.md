@@ -508,8 +508,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 153 433 458 | 301 315 844 | 151 486 520 | 285 859 359 |
 | 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI y.c. FdC et AdP | 1 732 621 | 2 111 988 | 1 732 621 | 2 111 988 |
 | + | Consommation | 1 000 000 | 0 | 1 000 000 | 0 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la | Prévision LFI y.c. FdC et AdP | 252 600 000 | 327 600 000 | 252 600 000 | 327 600 000 |
-| + Pauvreté des Enfants et des Jeunes | Consommation | 257 503 348 | 292 328 542 | 256 993 435 | 282 127 487 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI y.c. FdC et AdP | 252 600 000 | 327 600 000 | 252 600 000 | 327 600 000 |
+| + | Consommation | 257 503 348 | 292 328 542 | 256 993 435 | 282 127 487 |
 | 21 – Allocations et dépenses d'aide sociale | Prévision LFI y.c. FdC et AdP | 0 | 34 000 000 | 0 | 34 000 000 |
 | + | Consommation | 0 | 34 652 605 | 0 | 34 660 342 |
 | 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -3398,10 +3398,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des | Prévision LFI |  | 13 203 172 716 | 13 203 172 716 |  | 13 203 172 716 | 13 203 172 716 |
-| + personnes handicapées | Consommation |  | 13 355 493 396 | 13 355 493 396 |  | 13 355 723 779 | 13 355 723 779 |
-| 13 – Pilotage du programme et animation | Prévision LFI |  | 34 015 304 | 34 015 304 |  | 35 311 754 | 35 311 754 |
-| + des politiques inclusives | Consommation |  | 39 590 634 | 39 590 634 |  | 40 683 200 | 40 683 200 |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI |  | 13 203 172 716 | 13 203 172 716 |  | 13 203 172 716 | 13 203 172 716 |
+| + | Consommation |  | 13 355 493 396 | 13 355 493 396 |  | 13 355 723 779 | 13 355 723 779 |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI |  | 34 015 304 | 34 015 304 |  | 35 311 754 | 35 311 754 |
+| + | Consommation |  | 39 590 634 | 39 590 634 |  | 40 683 200 | 40 683 200 |
 | Total des crédits prévus en LFI * |  | 0 | 13 237 188 020 | 13 237 188 020 | 0 | 13 238 484 470 | 13 238 484 470 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+158 527 636 | \+158 527 636 |  | \+159 211 253 | \+159 211 253 |
 | Total des crédits ouverts |  | 0 | 13 395 715 656 | 13 395 715 656 | 0 | 13 397 695 723 | 13 397 695 723 |
@@ -4405,12 +4405,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 23 – Soutien du programme égalité entre | Prévision LFI |  | 1 560 107 | 1 560 107 |  | 1 560 107 | 1 560 107 |
-| + les femmes et les hommes | Consommation |  | 553 100 | 553 100 |  | 591 574 | 591 574 |
-| 24 – Accès aux droits et égalité | Prévision LFI |  | 20 966 894 | 20 966 894 |  | 20 966 894 | 20 966 894 |
-| + professionnelle | Consommation |  | 19 321 136 | 19 321 136 |  | 19 404 410 | 19 404 410 |
-| 25 – Prévention et lutte contre les | Prévision LFI |  | 24 861 580 | 24 861 580 |  | 28 082 402 | 28 082 402 |
-| + violences et la prostitution | Consommation |  | 30 036 727 | 30 036 727 |  | 33 242 924 | 33 242 924 |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI |  | 1 560 107 | 1 560 107 |  | 1 560 107 | 1 560 107 |
+| + | Consommation |  | 553 100 | 553 100 |  | 591 574 | 591 574 |
+| 24 – Accès aux droits et égalité professionnelle | Prévision LFI |  | 20 966 894 | 20 966 894 |  | 20 966 894 | 20 966 894 |
+| + | Consommation |  | 19 321 136 | 19 321 136 |  | 19 404 410 | 19 404 410 |
+| 25 – Prévention et lutte contre les violences et la prostitution | Prévision LFI |  | 24 861 580 | 24 861 580 |  | 28 082 402 | 28 082 402 |
+| + | Consommation |  | 30 036 727 | 30 036 727 |  | 33 242 924 | 33 242 924 |
 | Total des crédits prévus en LFI * |  | 0 | 47 388 581 | 47 388 581 | 0 | 50 609 403 | 50 609 403 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+3 414 835 | \+3 414 835 |  | \+3 888 988 | \+3 888 988 |
 | Total des crédits ouverts |  | 0 | 50 803 416 | 50 803 416 | 0 | 54 498 391 | 54 498 391 |
@@ -5346,9 +5346,8 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 | + | Consommation 2022 | 249 950 579 |  |  |  | 249 950 579 |  |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2022 | 12 987 312 |  |  |  | 12 987 312 | 12 987 312 |
 | + | Consommation 2022 | 13 882 747 |  |  |  | 13 882 747 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2022 | 52 436 103 |  |  |  | 52 436 103 | 52 436 103 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2022 | 52 436 103 |  |  |  | 52 436 103 | 52 436 103 |
 | + | Consommation 2022 | 51 967 755 |  |  |  | 51 967 755 |  |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI 2022 | 82 236 573 |  |  |  | 82 236 573 | 82 236 573 |
 | + | Consommation 2022 | 86 777 036 |  |  |  | 86 777 036 |  |
 | 23 – Politique des ressources humaines | Prévision LFI 2022 |  | 26 353 030 |  |  | 26 353 030 | 26 633 030 |
@@ -5390,9 +5389,8 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 | + | Consommation 2022 | 249 950 579 |  |  |  | 249 950 579 |  |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2022 | 12 987 312 |  |  |  | 12 987 312 | 12 987 312 |
 | + | Consommation 2022 | 13 882 747 |  |  |  | 13 882 747 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2022 | 52 436 103 |  |  |  | 52 436 103 | 52 436 103 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2022 | 52 436 103 |  |  |  | 52 436 103 | 52 436 103 |
 | + | Consommation 2022 | 51 967 755 |  |  |  | 51 967 755 |  |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI 2022 | 82 236 573 |  |  |  | 82 236 573 | 82 236 573 |
 | + | Consommation 2022 | 86 777 036 |  |  |  | 86 777 036 |  |
 | 23 – Politique des ressources humaines | Prévision LFI 2022 |  | 26 394 572 |  |  | 26 394 572 | 26 674 572 |
@@ -5459,8 +5457,8 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 | 21 – Personnels mettant en œuvre les 53 068 575 politiques de la ville, du logement et de 47 122 662 l'hébergement |  |  |  |  |  | 53 068 575 | 53 068 575 47 122 662 |
 | 22 – Personnels transversaux et de 81 758 300 soutien 89 167 994 |  |  |  |  |  | 81 758 300 | 81 758 300 89 167 994 |
 | 23 – Politique des ressources humaines 25 385 344 15 283 21 396 652 33 185 |  |  |  |  |  | 25 385 344 | 25 385 344 21 445 120 |
-| 26 – Formations à des métiers de la | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
-| + santé et du soin | Consommation 2021 |  |  |  |  |  | 0 |
+| 26 – Formations à des métiers de la santé et du soin | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI 388 921 982 764 331 375 0 5 969 797 |  |  |  |  |  | 1 159 223 154 | 1 160 028 154 |
 | Total des CP consommés 398 553 139 770 148 788 1 795 912 5 963 603 |  |  |  |  |  |  | 1 176 461 443 |
 <!-- /tableau -->
@@ -5700,9 +5698,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 249 950 579 |  | 249 950 579 | 249 950 579 |  | 249 950 579 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI | 12 987 312 |  | 12 987 312 | 12 987 312 |  | 12 987 312 |
 | + | Consommation | 13 882 747 |  | 13 882 747 | 13 882 747 |  | 13 882 747 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI | 52 436 103 |  | 52 436 103 | 52 436 103 |  | 52 436 103 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI | 52 436 103 |  | 52 436 103 | 52 436 103 |  | 52 436 103 |
 | + | Consommation | 51 967 755 |  | 51 967 755 | 51 967 755 |  | 51 967 755 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI | 82 236 573 |  | 82 236 573 | 82 236 573 |  | 82 236 573 |
 | + | Consommation | 86 777 036 |  | 86 777 036 | 86 777 036 |  | 86 777 036 |
 | 23 – Politique des ressources humaines | Prévision LFI |  | 26 353 030 | 26 633 030 |  | 26 394 572 | 26 674 572 |

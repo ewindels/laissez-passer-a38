@@ -441,9 +441,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 782 216 395 | 5 325 216 894 | 1 782 216 395 | 5 325 216 894 |
 | 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI y.c. FdC et AdP | 260 000 000 | 310 000 000 | 260 000 000 | 310 000 000 |
 | + | Consommation | 732 350 000 | 1 754 450 000 | 732 350 000 | 1 754 450 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 7 806 261 | 0 | 7 806 261 |
-| + l'État |  |  |  |  |  |
 | 732 – Désendettement de l'État et d'établissements publics de l'État | Prévision LFI y.c. FdC et AdP | 100 000 000 | 1 885 050 000 | 100 000 000 | 1 885 050 000 |
 | + | Consommation | 0 | 1 885 050 000 | 0 | 1 885 050 000 |
 | 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI y.c. FdC et AdP | 100 000 000 | 1 885 050 000 | 100 000 000 | 1 885 050 000 |
@@ -933,16 +932,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI |  | 5 835 000 000 | 5 835 000 000 |  | 5 835 000 000 | 5 835 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation |  | 3 388 139 867 | 3 388 139 867 |  | 3 388 139 867 | 3 388 139 867 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI |  | 1 562 000 000 | 1 562 000 000 |  | 1 562 000 000 | 1 562 000 000 |
-| + parts ou droits de société | Consommation |  | 5 325 216 894 | 5 325 216 894 |  | 5 325 216 894 | 5 325 216 894 |
-| 04 – Autres investissements financiers de | Prévision LFI |  | 310 000 000 | 310 000 000 |  | 310 000 000 | 310 000 000 |
-| + nature patrimoniale | Consommation |  | 1 754 450 000 | 1 754 450 000 |  | 1 754 450 000 | 1 754 450 000 |
-| 05 – Prestations de services : | Prévision LFI |  |  | 0 |  |  | 0 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation |  | 7 806 261 | 7 806 261 |  | 7 806 261 | 7 806 261 |
-| 06 – Versements au profit du Mécanisme | Prévision LFI |  |  | 0 |  |  | 0 |
-| + européen de stabilité | Consommation |  |  | 0 |  |  | 0 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI |  | 5 835 000 000 | 5 835 000 000 |  | 5 835 000 000 | 5 835 000 000 |
+| + | Consommation |  | 3 388 139 867 | 3 388 139 867 |  | 3 388 139 867 | 3 388 139 867 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI |  | 1 562 000 000 | 1 562 000 000 |  | 1 562 000 000 | 1 562 000 000 |
+| + | Consommation |  | 5 325 216 894 | 5 325 216 894 |  | 5 325 216 894 | 5 325 216 894 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 310 000 000 | 310 000 000 |  | 310 000 000 | 310 000 000 |
+| + | Consommation |  | 1 754 450 000 | 1 754 450 000 |  | 1 754 450 000 | 1 754 450 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 7 806 261 | 7 806 261 |  | 7 806 261 | 7 806 261 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 7 707 000 000 | 7 707 000 000 | 0 | 7 707 000 000 | 7 707 000 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+12 418 094 009 | \+12 418 094 009 |  | \+12 418 094 009 | \+12 418 094 009 |
 | Total des crédits ouverts |  | 0 | 20 125 094 009 | 20 125 094 009 | 0 | 20 125 094 009 | 20 125 094 009 |

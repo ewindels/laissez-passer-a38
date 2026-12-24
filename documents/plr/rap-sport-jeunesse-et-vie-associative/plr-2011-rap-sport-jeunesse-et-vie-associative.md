@@ -2869,12 +2869,12 @@ L’année 2011, déclarée Année européenne du volontariat et du bénévolat 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2011 | 500 000 |  | 13 580 900 | 14 080 900 | 14 080 900 |
-| + | associative (libellé modifié) | Consommation 2011 | 393 115 |  | 12 386 255 | 12 779 370 |  |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2011 | 4 822 040 |  | 72 369 660 | 77 191 700 | 77 531 700 |
-| + | de l’éducation populaire (libellé modifié) | Consommation 2011 | 5 753 949 | -80 | 71 911 528 | 77 665 397 |  |
-| 04 | Actions particulières en direction | Prévision LFI 2011 | 75 258 000 |  | 46 984 472 | 122 242 472 | 122 242 472 |
-| + | de la jeunesse (nouveau) | Consommation 2011 | 70 254 232 |  | 53 707 557 | 123 961 789 |  |
+| 01 | Développement de la vie associative (libellé modifié) | Prévision LFI 2011 | 500 000 |  | 13 580 900 | 14 080 900 | 14 080 900 |
+| + |  | Consommation 2011 | 393 115 |  | 12 386 255 | 12 779 370 |  |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | Prévision LFI 2011 | 4 822 040 |  | 72 369 660 | 77 191 700 | 77 531 700 |
+| + |  | Consommation 2011 | 5 753 949 | -80 | 71 911 528 | 77 665 397 |  |
+| 04 | Actions particulières en direction de la jeunesse (nouveau) | Prévision LFI 2011 | 75 258 000 |  | 46 984 472 | 122 242 472 | 122 242 472 |
+| + |  | Consommation 2011 | 70 254 232 |  | 53 707 557 | 123 961 789 |  |
 | Total des AE prévues en LFI |  |  | 80 580 040 |  | 132 935 032 | 213 515 072 | 213 855 072 |
 | Ouvertures par voie de FDC et ADP |  |  | \+238 000 |  |  | \+238 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 861 899 |  |  | \+1 861 899 |  |
@@ -2889,12 +2889,12 @@ L’année 2011, déclarée Année européenne du volontariat et du bénévolat 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2011 | 500 000 |  | 13 580 900 | 14 080 900 | 14 080 900 |
-| + | associative (libellé modifié) | Consommation 2011 | 451 470 |  | 12 386 815 | 12 838 285 |  |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2011 | 4 822 040 |  | 72 369 660 | 77 191 700 | 77 531 700 |
-| + | de l’éducation populaire (libellé modifié) | Consommation 2011 | 5 820 512 | 0 | 72 188 034 | 78 008 546 |  |
-| 04 | Actions particulières en direction | Prévision LFI 2011 | 75 258 000 |  | 46 968 668 | 122 226 668 | 122 226 668 |
-| + | de la jeunesse (nouveau) | Consommation 2011 | 68 816 827 |  | 53 707 557 | 122 524 384 |  |
+| 01 | Développement de la vie associative (libellé modifié) | Prévision LFI 2011 | 500 000 |  | 13 580 900 | 14 080 900 | 14 080 900 |
+| + |  | Consommation 2011 | 451 470 |  | 12 386 815 | 12 838 285 |  |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | Prévision LFI 2011 | 4 822 040 |  | 72 369 660 | 77 191 700 | 77 531 700 |
+| + |  | Consommation 2011 | 5 820 512 | 0 | 72 188 034 | 78 008 546 |  |
+| 04 | Actions particulières en direction de la jeunesse (nouveau) | Prévision LFI 2011 | 75 258 000 |  | 46 968 668 | 122 226 668 | 122 226 668 |
+| + |  | Consommation 2011 | 68 816 827 |  | 53 707 557 | 122 524 384 |  |
 | Total des CP prévus en LFI |  |  | 80 580 040 |  | 132 919 228 | 213 499 268 | 213 839 268 |
 | Ouvertures par voie de FDC et ADP |  |  | \+238 000 |  |  | \+238 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 598 899 |  |  | \+1 598 899 |  |
@@ -2914,12 +2914,12 @@ L’année 2011, déclarée Année européenne du volontariat et du bénévolat 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2010 | 655 000 |  | 11 595 400 | 12 250 400 | 12 250 400 |
-| + | associative (libellé modifié) | Consommation 2010 | 24 967 066 |  | 22 224 445 |  | 47 191 511 |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2010 | 5 860 433 |  | 89 721 973 | 95 582 406 | 95 632 406 |
-| + | de l’éducation populaire (libellé modifié) | Consommation 2010 | 3 192 760 |  | 79 177 113 |  | 82 369 873 |
-| 03 | Promotion des actions en faveur de | Prévision LFI 2010 | 0 |  | 0 | 0 | 0 |
-| + | l’éducation populaire et des métiers de l’animation | Consommation 2010 | 2 214 007 | 0 | 43 857 947 |  | 46 071 954 |
+| 01 | Développement de la vie associative (libellé modifié) | Prévision LFI 2010 | 655 000 |  | 11 595 400 | 12 250 400 | 12 250 400 |
+| + |  | Consommation 2010 | 24 967 066 |  | 22 224 445 |  | 47 191 511 |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | Prévision LFI 2010 | 5 860 433 |  | 89 721 973 | 95 582 406 | 95 632 406 |
+| + |  | Consommation 2010 | 3 192 760 |  | 79 177 113 |  | 82 369 873 |
+| 03 | Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation | Prévision LFI 2010 | 0 |  | 0 | 0 | 0 |
+| + |  | Consommation 2010 | 2 214 007 | 0 | 43 857 947 |  | 46 071 954 |
 | Total des AE prévues en LFI |  |  | 34 191 053 |  | 158 391 753 | 192 582 806 | 192 632 806 |
 | Total des AE consommées |  |  | 30 373 833 | 0 | 145 259 505 |  | 175 633 338 |
 <!-- /tableau -->
@@ -2931,12 +2931,12 @@ L’année 2011, déclarée Année européenne du volontariat et du bénévolat 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2010 | 655 000 |  | 11 595 400 | 12 250 400 | 12 250 400 |
-| + | associative (libellé modifié) | Consommation 2010 | 25 021 134 |  | 22 467 572 |  | 47 488 706 |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2010 | 5 860 433 |  | 90 024 288 | 95 884 721 | 95 934 721 |
-| + | de l’éducation populaire (libellé modifié) | Consommation 2010 | 3 279 171 |  | 79 333 758 |  | 82 612 929 |
-| 03 | Promotion des actions en faveur de | Prévision LFI 2010 | 0 |  | 0 | 0 | 0 |
-| + | l’éducation populaire et des métiers de l’animation | Consommation 2010 | 2 388 006 | 14 096 | 43 763 884 |  | 46 165 986 |
+| 01 | Développement de la vie associative (libellé modifié) | Prévision LFI 2010 | 655 000 |  | 11 595 400 | 12 250 400 | 12 250 400 |
+| + |  | Consommation 2010 | 25 021 134 |  | 22 467 572 |  | 47 488 706 |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | Prévision LFI 2010 | 5 860 433 |  | 90 024 288 | 95 884 721 | 95 934 721 |
+| + |  | Consommation 2010 | 3 279 171 |  | 79 333 758 |  | 82 612 929 |
+| 03 | Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation | Prévision LFI 2010 | 0 |  | 0 | 0 | 0 |
+| + |  | Consommation 2010 | 2 388 006 | 14 096 | 43 763 884 |  | 46 165 986 |
 | Total des CP prévus en LFI |  |  | 34 191 053 |  | 158 894 068 | 193 085 121 | 193 135 121 |
 | Total des CP consommés |  |  | 30 688 311 | 14 096 | 145 565 214 |  | 176 267 621 |
 <!-- /tableau -->
@@ -3449,14 +3449,12 @@ Entre le 1er septembre 2010 et le 31 août 2011, cinq appels à projets ont fait
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI |  | 14 080 900 | 14 080 900 |  | 14 080 900 | 14 080 900 |
-| + | associative (libellé modifié) | Consommation |  | 12 779 370 | 12 779 370 |  | 12 838 285 | 12 838 285 |
-| 02 | Actions en faveur de la jeunesse | Prévision LFI |  | 77 191 700 | 77 531 700 |  | 77 191 700 | 77 531 700 |
-| + | et de l’éducation populaire | Consommation |  | 77 665 397 | 77 665 397 |  | 78 008 546 | 78 008 546 |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Actions particulières en | Prévision LFI |  | 122 242 472 | 122 242 472 |  | 122 226 668 | 122 226 668 |
-| + | direction de la jeunesse | Consommation |  | 123 961 789 | 123 961 789 |  | 122 524 384 | 122 524 384 |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 01 | Développement de la vie associative (libellé modifié) | Prévision LFI |  | 14 080 900 | 14 080 900 |  | 14 080 900 | 14 080 900 |
+| + |  | Consommation |  | 12 779 370 | 12 779 370 |  | 12 838 285 | 12 838 285 |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire (libellé modifié) | Prévision LFI |  | 77 191 700 | 77 531 700 |  | 77 191 700 | 77 531 700 |
+| + |  | Consommation |  | 77 665 397 | 77 665 397 |  | 78 008 546 | 78 008 546 |
+| 04 | Actions particulières en direction de la jeunesse (nouveau) | Prévision LFI |  | 122 242 472 | 122 242 472 |  | 122 226 668 | 122 226 668 |
+| + |  | Consommation |  | 123 961 789 | 123 961 789 |  | 122 524 384 | 122 524 384 |
 | Total des crédits prévus en LFI |  |  |  | 213 515 072 | 213 855 072 |  | 213 499 268 | 213 839 268 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+2 099 899 | \+2 099 899 | 0 | \+1 836 899 | \+1 836 899 |
 | Total des crédits ouverts |  |  | 0 | 215 614 971 | 215 614 971 | 0 | 215 336 167 | 215 336 167 |

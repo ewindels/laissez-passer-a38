@@ -184,9 +184,9 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 | 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 2027 |  | 26 180 665 | 26 180 665 |  |
 | + | 2028 |  | 26 180 665 | 26 180 665 |  |
 | + | 2029 |  | 26 180 665 | 26 180 665 |  |
-| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la | 2027 |  | 836 914 974 | 836 914 974 |  |
+| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 2027 |  | 836 914 974 | 836 914 974 |  |
 | + | 2028 |  | 873 252 615 | 873 252 615 |  |
-| + sécurité et de la circulation routières | 2029 |  | 904 820 865 | 904 820 865 |  |
+| + | 2029 |  | 904 820 865 | 904 820 865 |  |
 | 755 - Désendettement de l'État | 2027 |  | 778 207 619 | 778 207 619 |  |
 | + | 2028 |  | 810 431 565 | 810 431 565 |  |
 | + | 2029 |  | 838 426 051 | 838 426 051 |  |
@@ -241,12 +241,10 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 | + | PLF 2027 | 26 180 665 |  |  | 26 180 665 |  |  |
 | 01 – Déploiement du procès-verbal électronique | LFI 2026 | 26 180 665 |  |  | 26 180 665 |  |  |
 | + | PLF 2027 | 26 180 665 |  |  | 26 180 665 |  |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
 | + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| + commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
 | + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| + commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |  |
 | 755 – Désendettement de l'État | LFI 2026 | 751 444 288 |  |  | 751 444 288 |  |  |
 | + | PLF 2027 | 778 207 619 | \+3,56 % |  | 778 207 619 | \+3,56 % |  |
 | 01 – Désendettement de l'État | LFI 2026 | 751 444 288 |  |  | 751 444 288 |  |  |
@@ -287,9 +285,9 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 | + | PLF 2027 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | Prévision indicative 2028 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | Prévision indicative 2029 | 1 000 000 |  |  | 1 000 000 |  |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
 | + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |
-| + commun, de la sécurité et de la circulation routières | Prévision indicative 2028 | 873 252 615 | \+4,34 % |  | 873 252 615 | \+4,34 % |  |
+| + | Prévision indicative 2028 | 873 252 615 | \+4,34 % |  | 873 252 615 | \+4,34 % |  |
 | + | Prévision indicative 2029 | 904 820 865 | \+3,62 % |  | 904 820 865 | \+3,62 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2026 | 806 735 047 |  |  | 806 735 047 |  |  |
 | + | PLF 2027 | 836 914 974 | \+3,74 % |  | 836 914 974 | \+3,74 % |  |

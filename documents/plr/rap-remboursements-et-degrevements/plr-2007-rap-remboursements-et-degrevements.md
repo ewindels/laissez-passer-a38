@@ -638,12 +638,10 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 | + | Consommation |  | 460 234 910 | 460 234 910 |  | 460 234 910 | 460 234 910 |
 | 05-25 Remises et annulations | Prévision LFI |  | 650 000 000 | 650 000 000 |  | 650 000 000 | 650 000 000 |
 | + | Consommation |  | 546 628 865 | 546 628 865 |  | 546 628 865 | 546 628 865 |
-| 05-26 Autres impôts directs (dont majorations et pénalités sur l’impôt | Prévision LFI |  | 1 714 000 000 | 1 714 000 000 |  | 1 714 000 000 | 1 714 000 000 |
+| 05-26 Autres impôts directs (dont majorations et pénalités sur l’impôt sur le revenu) | Prévision LFI |  | 1 714 000 000 | 1 714 000 000 |  | 1 714 000 000 | 1 714 000 000 |
 | + | Consommation |  | 1 499 395 892 | 1 499 395 892 |  | 1 499 395 892 | 1 499 395 892 |
-| + sur le revenu) |  |  |  |  |  |  |  |
-| 05-27 Admissions en non valeur non individualisées comptablement | Prévision LFI |  | 1 600 000 000 | 1 600 000 000 |  | 1 600 000 000 | 1 600 000 000 |
+| 05-27 Admissions en non valeur non individualisées comptablement impôts d’Etat | Prévision LFI |  | 1 600 000 000 | 1 600 000 000 |  | 1 600 000 000 | 1 600 000 000 |
 | + | Consommation |  | 1 423 793 742 | 1 423 793 742 |  | 1 423 793 742 | 1 423 793 742 |
-| + impôts d’Etat |  |  |  |  |  |  |  |
 | 05-28 Enregistrement, domaine, timbre et contributions indirectes | Prévision LFI |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
 | + | Consommation |  | 229 752 381 | 229 752 381 |  | 229 752 381 | 229 752 381 |
 | 05-29 Produits et remboursements divers |  |  | 140 000 000 | 140 000 000 |  | 140 000 000 | 140 000 000 |

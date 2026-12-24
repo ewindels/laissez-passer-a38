@@ -11822,9 +11822,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2016 (1) | 468 | 4 | 4 | 0 | 0 | 0 | 0 | 472 | 472 |
 | Développer des activités générant une contrepartie financière | Budget initial 2016 | 633 | 2 900 | 2 851 |  |  |  |  | 3 533 | 3 484 |
 | + | Compte de résultat 2016 (1) | 977 | 2 666 | 2 705 | 0 | 0 | 0 | 0 | 3 643 | 3 682 |
-| Elaborer des supports d'information et d'orientation, communiquer auprès des | Budget initial 2016 | 12 437 | 5 663 | 5 645 |  |  | 1 658 | 1 788 | 19 758 | 19 870 |
+| Elaborer des supports d'information et d'orientation, communiquer auprès des utilisateurs et les mettre à disposition | Budget initial 2016 | 12 437 | 5 663 | 5 645 |  |  | 1 658 | 1 788 | 19 758 | 19 870 |
 | + | Compte de résultat 2016 (1) | 13 252 | 4 781 | 4 277 | 0 | 0 | 1 449 | 1 398 | 19 482 | 18 927 |
-| + utilisateurs et les mettre à disposition |  |  |  |  |  |  |  |  |  |  |
 | Fonctions support | Budget initial 2016 | 10 499 | 2 900 | 2 811 |  |  | 1 478 | 1 557 | 14 877 | 14 867 |
 | + | Compte de résultat 2016 (1) | 8 655 | 2 348 | 2 170 | 0 | 0 | 1 633 | 1 513 | 12 636 | 12 338 |
 | Budget initial 2016 |  | 27 300 | 12 029 | 11 874 |  |  | 3 355 | 3 587 | 42 684 | 42 761 |
@@ -12398,16 +12397,16 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2016 | 680 377 503 |  | 37 049 494 | 125 521 | 717 552 518 | 717 552 518 |
-| + dans les établissements publics | Consommation 2016 | 674 859 235 | 1 827 104 | 35 774 076 | 1 583 461 | 714 043 876 |  |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2016 | 227 917 193 |  | 346 339 809 |  | 574 257 002 | 574 257 002 |
-| + dans les établissements privés | Consommation 2016 | 205 044 497 | 726 822 | 362 754 783 |  | 568 526 102 |  |
-| 03 – Aide sociale aux élèves | Prévision LFI 2016 |  |  | 84 173 050 |  | 84 173 050 | 84 173 050 |
-| + (enseignement public et privé) | Consommation 2016 |  | 290 069 | 78 771 339 |  | 79 061 408 |  |
-| 04 – Évolution des compétences et | Prévision LFI 2016 |  |  | 3 204 301 |  | 3 204 301 | 3 204 301 |
-| + dynamique territoriale | Consommation 2016 |  | 1 299 002 | 2 217 029 |  | 3 516 031 |  |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2016 |  | 5 337 276 |  |  | 5 337 276 | 5 337 276 |
-| + technique agricole, public et privé | Consommation 2016 |  | 4 911 872 | 133 897 |  | 5 045 769 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2016 | 680 377 503 |  | 37 049 494 | 125 521 | 717 552 518 | 717 552 518 |
+| + | Consommation 2016 | 674 859 235 | 1 827 104 | 35 774 076 | 1 583 461 | 714 043 876 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2016 | 227 917 193 |  | 346 339 809 |  | 574 257 002 | 574 257 002 |
+| + | Consommation 2016 | 205 044 497 | 726 822 | 362 754 783 |  | 568 526 102 |  |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2016 |  |  | 84 173 050 |  | 84 173 050 | 84 173 050 |
+| + | Consommation 2016 |  | 290 069 | 78 771 339 |  | 79 061 408 |  |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2016 |  |  | 3 204 301 |  | 3 204 301 | 3 204 301 |
+| + | Consommation 2016 |  | 1 299 002 | 2 217 029 |  | 3 516 031 |  |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2016 |  | 5 337 276 |  |  | 5 337 276 | 5 337 276 |
+| + | Consommation 2016 |  | 4 911 872 | 133 897 |  | 5 045 769 |  |
 | Total des AE prévues en LFI |  | 908 294 696 | 5 337 276 | 470 766 654 | 125 521 | 1 384 524 147 | 1 384 524 147 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -6 126 535 | -3 873 333 |  |  | -9 999 868 |  |
@@ -12422,16 +12421,16 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2016 | 680 377 503 |  | 37 049 494 | 125 521 | 717 552 518 | 717 552 518 |
-| + dans les établissements publics | Consommation 2016 | 674 859 235 | 1 844 753 | 35 796 117 | 1 583 461 | 714 083 566 |  |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2016 | 227 917 193 |  | 346 339 809 |  | 574 257 002 | 574 257 002 |
-| + dans les établissements privés | Consommation 2016 | 205 044 497 | 726 903 | 362 764 178 |  | 568 535 578 |  |
-| 03 – Aide sociale aux élèves | Prévision LFI 2016 |  |  | 84 173 050 |  | 84 173 050 | 84 173 050 |
-| + (enseignement public et privé) | Consommation 2016 |  | 290 069 | 78 769 969 |  | 79 060 038 |  |
-| 04 – Évolution des compétences et | Prévision LFI 2016 |  |  | 3 204 301 |  | 3 204 301 | 3 204 301 |
-| + dynamique territoriale | Consommation 2016 |  | 1 297 870 | 2 224 679 |  | 3 522 549 |  |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2016 |  | 5 337 276 |  |  | 5 337 276 | 5 337 276 |
-| + technique agricole, public et privé | Consommation 2016 |  | 4 928 668 | 133 897 |  | 5 062 565 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2016 | 680 377 503 |  | 37 049 494 | 125 521 | 717 552 518 | 717 552 518 |
+| + | Consommation 2016 | 674 859 235 | 1 844 753 | 35 796 117 | 1 583 461 | 714 083 566 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2016 | 227 917 193 |  | 346 339 809 |  | 574 257 002 | 574 257 002 |
+| + | Consommation 2016 | 205 044 497 | 726 903 | 362 764 178 |  | 568 535 578 |  |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2016 |  |  | 84 173 050 |  | 84 173 050 | 84 173 050 |
+| + | Consommation 2016 |  | 290 069 | 78 769 969 |  | 79 060 038 |  |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2016 |  |  | 3 204 301 |  | 3 204 301 | 3 204 301 |
+| + | Consommation 2016 |  | 1 297 870 | 2 224 679 |  | 3 522 549 |  |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2016 |  | 5 337 276 |  |  | 5 337 276 | 5 337 276 |
+| + | Consommation 2016 |  | 4 928 668 | 133 897 |  | 5 062 565 |  |
 | Total des CP prévus en LFI |  | 908 294 696 | 5 337 276 | 470 766 654 | 125 521 | 1 384 524 147 | 1 384 524 147 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -6 126 535 | -3 747 825 |  |  | -9 874 360 |  |
@@ -12451,16 +12450,16 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2015 | 665 777 343 | 0 | 38 107 317 |  | 703 884 660 | 703 884 660 |
-| + dans les établissements publics | Consommation 2015 | 662 467 696 | 2 018 956 | 35 864 902 | 326 879 |  | 700 678 433 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2015 | 232 382 773 |  | 346 373 818 |  | 578 756 591 | 578 756 591 |
-| + dans les établissements privés | Consommation 2015 | 200 945 782 | 661 532 | 362 808 861 |  |  | 564 416 175 |
-| 03 – Aide sociale aux élèves (enseignement | Prévision LFI 2015 |  |  | 85 323 555 |  | 85 323 555 | 85 323 555 |
-| + public et privé) | Consommation 2015 |  | 467 882 | 82 007 393 |  |  | 82 475 275 |
-| 04 – Évolution des compétences et | Prévision LFI 2015 |  |  | 3 951 301 |  | 3 951 301 | 3 951 301 |
-| + dynamique territoriale | Consommation 2015 |  | 1 351 572 | 2 792 907 |  |  | 4 144 479 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2015 |  | 5 407 276 |  |  | 5 407 276 | 5 407 276 |
-| + technique agricole, public et privé | Consommation 2015 | -56 432 | 5 362 832 | 99 463 | 216 |  | 5 406 079 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2015 | 665 777 343 | 0 | 38 107 317 |  | 703 884 660 | 703 884 660 |
+| + | Consommation 2015 | 662 467 696 | 2 018 956 | 35 864 902 | 326 879 |  | 700 678 433 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2015 | 232 382 773 |  | 346 373 818 |  | 578 756 591 | 578 756 591 |
+| + | Consommation 2015 | 200 945 782 | 661 532 | 362 808 861 |  |  | 564 416 175 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2015 |  |  | 85 323 555 |  | 85 323 555 | 85 323 555 |
+| + | Consommation 2015 |  | 467 882 | 82 007 393 |  |  | 82 475 275 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2015 |  |  | 3 951 301 |  | 3 951 301 | 3 951 301 |
+| + | Consommation 2015 |  | 1 351 572 | 2 792 907 |  |  | 4 144 479 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2015 |  | 5 407 276 |  |  | 5 407 276 | 5 407 276 |
+| + | Consommation 2015 | -56 432 | 5 362 832 | 99 463 | 216 |  | 5 406 079 |
 | Total des AE prévues en LFI |  | 898 160 116 | 5 407 276 | 473 755 991 |  | 1 377 323 383 | 1 377 323 383 |
 | Total des AE consommées |  | 863 357 046 | 9 862 774 | 483 573 526 | 327 095 |  | 1 357 120 441 |
 <!-- /tableau -->
@@ -12472,16 +12471,16 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2015 | 665 777 343 | 0 | 38 107 317 |  | 703 884 660 | 703 884 660 |
-| + dans les établissements publics | Consommation 2015 | 662 467 696 | 2 000 334 | 35 842 860 | 326 879 |  | 700 637 769 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2015 | 232 382 773 |  | 346 373 818 |  | 578 756 591 | 578 756 591 |
-| + dans les établissements privés | Consommation 2015 | 200 945 782 | 662 211 | 363 419 113 |  |  | 565 027 106 |
-| 03 – Aide sociale aux élèves (enseignement | Prévision LFI 2015 |  |  | 85 323 555 |  | 85 323 555 | 85 323 555 |
-| + public et privé) | Consommation 2015 |  | 467 858 | 82 043 945 |  |  | 82 511 803 |
-| 04 – Évolution des compétences et | Prévision LFI 2015 |  |  | 3 951 301 |  | 3 951 301 | 3 951 301 |
-| + dynamique territoriale | Consommation 2015 |  | 1 352 504 | 2 780 607 |  |  | 4 133 111 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2015 |  | 5 407 276 |  |  | 5 407 276 | 5 407 276 |
-| + technique agricole, public et privé | Consommation 2015 | -56 432 | 5 350 837 | 99 463 | 216 |  | 5 394 084 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2015 | 665 777 343 | 0 | 38 107 317 |  | 703 884 660 | 703 884 660 |
+| + | Consommation 2015 | 662 467 696 | 2 000 334 | 35 842 860 | 326 879 |  | 700 637 769 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2015 | 232 382 773 |  | 346 373 818 |  | 578 756 591 | 578 756 591 |
+| + | Consommation 2015 | 200 945 782 | 662 211 | 363 419 113 |  |  | 565 027 106 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2015 |  |  | 85 323 555 |  | 85 323 555 | 85 323 555 |
+| + | Consommation 2015 |  | 467 858 | 82 043 945 |  |  | 82 511 803 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2015 |  |  | 3 951 301 |  | 3 951 301 | 3 951 301 |
+| + | Consommation 2015 |  | 1 352 504 | 2 780 607 |  |  | 4 133 111 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2015 |  | 5 407 276 |  |  | 5 407 276 | 5 407 276 |
+| + | Consommation 2015 | -56 432 | 5 350 837 | 99 463 | 216 |  | 5 394 084 |
 | Total des CP prévus en LFI |  | 898 160 116 | 5 407 276 | 473 755 991 |  | 1 377 323 383 | 1 377 323 383 |
 | Total des CP consommés |  | 863 357 046 | 9 833 744 | 484 185 988 | 327 095 |  | 1 357 703 873 |
 <!-- /tableau -->
@@ -12627,16 +12626,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI | 680 377 503 | 37 175 015 | 717 552 518 | 680 377 503 | 37 175 015 | 717 552 518 |
-| + dans les établissements publics | Consommation | 674 859 235 | 39 184 641 | 714 043 876 | 674 859 235 | 39 224 331 | 714 083 566 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI | 227 917 193 | 346 339 809 | 574 257 002 | 227 917 193 | 346 339 809 | 574 257 002 |
-| + dans les établissements privés | Consommation | 205 044 497 | 363 481 605 | 568 526 102 | 205 044 497 | 363 491 081 | 568 535 578 |
-| 03 – Aide sociale aux élèves | Prévision LFI |  | 84 173 050 | 84 173 050 |  | 84 173 050 | 84 173 050 |
-| + (enseignement public et privé) | Consommation |  | 79 061 408 | 79 061 408 |  | 79 060 038 | 79 060 038 |
-| 04 – Évolution des compétences et | Prévision LFI |  | 3 204 301 | 3 204 301 |  | 3 204 301 | 3 204 301 |
-| + dynamique territoriale | Consommation |  | 3 516 031 | 3 516 031 |  | 3 522 549 | 3 522 549 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI |  | 5 337 276 | 5 337 276 |  | 5 337 276 | 5 337 276 |
-| + technique agricole, public et privé | Consommation |  | 5 045 769 | 5 045 769 |  | 5 062 565 | 5 062 565 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI | 680 377 503 | 37 175 015 | 717 552 518 | 680 377 503 | 37 175 015 | 717 552 518 |
+| + | Consommation | 674 859 235 | 39 184 641 | 714 043 876 | 674 859 235 | 39 224 331 | 714 083 566 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI | 227 917 193 | 346 339 809 | 574 257 002 | 227 917 193 | 346 339 809 | 574 257 002 |
+| + | Consommation | 205 044 497 | 363 481 605 | 568 526 102 | 205 044 497 | 363 491 081 | 568 535 578 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI |  | 84 173 050 | 84 173 050 |  | 84 173 050 | 84 173 050 |
+| + | Consommation |  | 79 061 408 | 79 061 408 |  | 79 060 038 | 79 060 038 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI |  | 3 204 301 | 3 204 301 |  | 3 204 301 | 3 204 301 |
+| + | Consommation |  | 3 516 031 | 3 516 031 |  | 3 522 549 | 3 522 549 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI |  | 5 337 276 | 5 337 276 |  | 5 337 276 | 5 337 276 |
+| + | Consommation |  | 5 045 769 | 5 045 769 |  | 5 062 565 | 5 062 565 |
 | Total des crédits prévus en LFI |  | 908 294 696 | 476 229 451 | 1 384 524 147 | 908 294 696 | 476 229 451 | 1 384 524 147 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -6 126 535 | -3 873 333 | -9 999 868 | -6 126 535 | -3 747 825 | -9 874 360 |
 | Total des crédits ouverts |  | 902 168 161 | 472 356 118 | 1 374 524 279 | 902 168 161 | 472 481 626 | 1 374 649 787 |

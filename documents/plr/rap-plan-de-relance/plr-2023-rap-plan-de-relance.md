@@ -338,8 +338,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 262 316 317 | 0 | 536 935 952 | 158 405 324 |
 | 03 – Plan de soutien à l'export | Prévision LFI y.c. FdC et AdP | 0 | 0 | 14 800 000 | 8 000 000 |
 | + | Consommation | -39 132 | 6 415 957 | 11 211 793 | 9 561 818 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises | Prévision LFI y.c. FdC et AdP | 407 230 000 | 0 | 1 224 948 750 | 30 000 000 |
-| + – modernisation des administrations régaliennes | Consommation | 430 144 987 | 15 500 717 | 668 452 538 | 354 109 686 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI y.c. FdC et AdP | 407 230 000 | 0 | 1 224 948 750 | 30 000 000 |
+| + | Consommation | 430 144 987 | 15 500 717 | 668 452 538 | 354 109 686 |
 | 05 – Culture | Prévision LFI y.c. FdC et AdP | 0 | 0 | 463 400 000 | 42 000 000 |
 | + | Consommation | 334 869 939 | 377 114 | 436 038 312 | 50 379 996 |
 | 06 – Commandes militaires | Prévision LFI y.c. FdC et AdP | 0 | 0 | 41 600 000 | 36 500 000 |
@@ -2303,9 +2303,8 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 | + | Consommation 2023 |  |  |  | 0 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 | 6 373 957 | 2 000 | 40 000 | 6 415 957 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 | 8 939 213 | 13 389 822 | -6 828 318 | 15 500 717 |  |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 | 26 817 | 418 074 | -67 776 | 377 114 |  |
 | 06 – Commandes militaires | Prévision LFI 2023 |  |  |  | 0 | 0 |
@@ -2330,9 +2329,8 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 | + | Consommation 2023 | 330 711 | 3 488 316 | 154 586 296 | 158 405 324 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2023 |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2023 | 5 276 703 | 2 000 | 4 283 115 | 9 561 818 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2023 | 30 000 000 |  |  | 30 000 000 | 30 000 000 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2023 | 30 000 000 |  |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2023 | 108 557 560 | 29 048 032 | 216 504 093 | 354 109 686 |  |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2023 | 17 000 000 | 10 000 000 | 15 000 000 | 42 000 000 | 42 000 000 |
 | + | Consommation 2023 | 4 390 548 | 20 823 292 | 25 166 156 | 50 379 996 |  |
 | 06 – Commandes militaires | Prévision LFI 2023 |  | 36 500 000 |  | 36 500 000 | 36 500 000 |
@@ -2362,9 +2360,8 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 | + | Consommation 2022 | 56 925 519 | 4 000 000 | 118 300 003 | 83 090 795 |  | 262 316 317 |
 | 03 – Plan de soutien à l'export | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  | 1 024 | -40 156 |  |  | -39 132 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI 2022 | 118 504 999 | 268 825 001 | 19 900 000 |  | 407 230 000 | 407 230 000 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2022 | 118 504 999 | 268 825 001 | 19 900 000 |  | 407 230 000 | 407 230 000 |
 | + | Consommation 2022 | 222 747 081 | 50 575 394 | 154 849 513 | 1 973 000 |  | 430 144 987 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
 | + | Consommation 2022 | 91 155 443 | 28 394 444 | 125 535 617 | 89 784 434 |  | 334 869 939 |
 | 06 – Commandes militaires | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
@@ -2386,9 +2383,8 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 | + | Consommation 2022 | 62 571 514 |  | 391 273 643 | 83 090 795 |  | 536 935 952 |
 | 03 – Plan de soutien à l'export | Prévision LFI 2022 | 6 800 000 |  | 8 000 000 |  | 14 800 000 | 14 800 000 |
 | + | Consommation 2022 | 6 800 000 | 24 546 | 4 387 247 |  |  | 11 211 793 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI 2022 | 433 060 303 | 345 638 447 | 446 250 000 |  | 1 224 948 750 | 1 224 948 750 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2022 | 433 060 303 | 345 638 447 | 446 250 000 |  | 1 224 948 750 | 1 224 948 750 |
 | + | Consommation 2022 | 173 625 464 | 58 926 025 | 433 928 049 | 1 973 000 |  | 668 452 538 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2022 | 146 400 000 | 130 000 000 | 187 000 000 |  | 463 400 000 | 463 400 000 |
 | + | Consommation 2022 | 88 095 665 | 39 642 777 | 141 971 436 | 166 328 434 |  | 436 038 312 |
 | 06 – Commandes militaires | Prévision LFI 2022 |  | 41 600 000 |  |  | 41 600 000 | 41 600 000 |
@@ -2495,9 +2491,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  |  | 0 |  | 158 405 324 | 158 405 324 |
 | 03 – Plan de soutien à l'export | Prévision LFI |  |  | 0 |  | 8 000 000 | 8 000 000 |
 | + | Consommation |  | 6 415 957 | 6 415 957 |  | 9 561 818 | 9 561 818 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI |  |  | 0 |  | 30 000 000 | 30 000 000 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI |  |  | 0 |  | 30 000 000 | 30 000 000 |
 | + | Consommation |  | 15 500 717 | 15 500 717 |  | 354 109 686 | 354 109 686 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI |  |  | 0 |  | 42 000 000 | 42 000 000 |
 | + | Consommation |  | 377 114 | 377 114 |  | 50 379 996 | 50 379 996 |
 | 06 – Commandes militaires | Prévision LFI |  |  | 0 |  | 36 500 000 | 36 500 000 |

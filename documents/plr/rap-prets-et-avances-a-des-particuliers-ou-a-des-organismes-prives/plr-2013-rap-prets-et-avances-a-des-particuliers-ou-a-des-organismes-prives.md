@@ -324,10 +324,10 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2013 | 30 000 | 30 000 |
-| + | l’amélioration de l’habitat | Consommation 2013 | 12 487 |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2013 | 300 000 | 300 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2013 | 312 808 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2013 | 30 000 | 30 000 |
+| + |  | Consommation 2013 | 12 487 |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2013 | 300 000 | 300 000 |
+| + |  | Consommation 2013 | 312 808 |  |
 | Total des AE prévues en LFI |  |  | 330 000 | 330 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+8 477 |  |
@@ -342,10 +342,10 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2013 | 30 000 | 30 000 |
-| + | l’amélioration de l’habitat | Consommation 2013 | 16 329 |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2013 | 300 000 | 300 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2013 | 312 808 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2013 | 30 000 | 30 000 |
+| + |  | Consommation 2013 | 16 329 |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2013 | 300 000 | 300 000 |
+| + |  | Consommation 2013 | 312 808 |  |
 | Total des CP prévus en LFI |  |  | 330 000 | 330 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+8 977 |  |
@@ -365,10 +365,10 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2012 | 50 000 | 50 000 |
-| + | l’amélioration de l’habitat | Consommation 2012 | 20 122 | 20 122 |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2012 | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2012 | 471 400 | 471 400 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2012 | 50 000 | 50 000 |
+| + |  | Consommation 2012 | 20 122 | 20 122 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2012 | 450 000 | 450 000 |
+| + |  | Consommation 2012 | 471 400 | 471 400 |
 | Total des AE prévues en LFI |  |  | 500 000 | 500 000 |
 | Total des AE consommées |  |  | 491 522 | 491 522 |
 <!-- /tableau -->
@@ -380,10 +380,10 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2012 | 50 000 | 50 000 |
-| + | l’amélioration de l’habitat | Consommation 2012 | 19 622 | 19 622 |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2012 | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2012 | 471 400 | 471 400 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2012 | 50 000 | 50 000 |
+| + |  | Consommation 2012 | 19 622 | 19 622 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2012 | 450 000 | 450 000 |
+| + |  | Consommation 2012 | 471 400 | 471 400 |
 | Total des CP prévus en LFI |  |  | 500 000 | 500 000 |
 | Total des CP consommés |  |  | 491 022 | 491 022 |
 <!-- /tableau -->
@@ -444,10 +444,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État | Prévision LFI |  | 30 000 | 30 000 |  | 30 000 | 30 000 |
-| + | pour l’amélioration de l’habitat | Consommation |  | 12 487 | 12 487 |  | 16 329 | 16 329 |
-| 04 | Avances aux agents de l’État à | Prévision LFI |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation |  | 312 808 | 312 808 |  | 312 808 | 312 808 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 30 000 | 30 000 |  | 30 000 | 30 000 |
+| + |  | Consommation |  | 12 487 | 12 487 |  | 16 329 | 16 329 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
+| + |  | Consommation |  | 312 808 | 312 808 |  | 312 808 | 312 808 |
 | Total des crédits prévus en LFI |  |  |  | 330 000 | 330 000 |  | 330 000 | 330 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+8 477 | \+8 477 | 0 | \+8 977 | \+8 977 |
 | Total des crédits ouverts |  |  | 0 | 338 477 | 338 477 | 0 | 338 977 | 338 977 |

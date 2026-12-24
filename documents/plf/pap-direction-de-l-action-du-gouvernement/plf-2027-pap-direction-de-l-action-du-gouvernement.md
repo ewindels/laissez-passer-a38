@@ -335,9 +335,8 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 | + | PLF 2027 |  | -100,00 % | 5 000 000 |  | -100,00 % | 5 000 000 |
 | › 16-05 – Appui ministères et actions diverses | LFI 2026 | 26 692 840 |  |  | 26 691 129 |  |  |
 | + | PLF 2027 | 22 778 245 | -14,67 % |  | 22 779 315 | -14,66 % |  |
-| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur | LFI 2026 | 47 493 383 |  |  | 47 493 383 |  |  |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État | LFI 2026 | 47 493 383 |  |  | 47 493 383 |  |  |
 | + | PLF 2027 | 47 327 009 | -0,35 % |  | 47 327 009 | -0,35 % |  |
-| + et dirigeant de l’État |  |  |  |  |  |  |  |
 | 308 – Protection des droits et libertés | LFI 2026 | 138 723 333 |  |  | 140 164 227 |  |  |
 | + | PLF 2027 | 138 446 803 | -0,20 % |  | 139 887 697 | -0,20 % |  |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2026 | 30 939 807 |  |  | 30 939 807 |  |  |
@@ -1243,9 +1242,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 12 496 460 | 2 694 562 | 0 | 2 960 000 | 18 151 022 | 0 |
 | 13 – Ordre de la Légion d'honneur | LFI 2026 | 0 | 28 167 024 | 2 716 038 | 0 | 30 883 062 | 0 |
 | + | PLF 2027 | 0 | 28 167 024 | 2 491 038 | 0 | 30 658 062 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | LFI 2026 | 3 032 195 | 3 099 749 | 0 | 9 082 529 | 15 214 473 | 51 000 000 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2026 | 3 032 195 | 3 099 749 | 0 | 9 082 529 | 15 214 473 | 51 000 000 |
 | + | PLF 2027 | 2 752 114 | 2 417 471 | 0 | 9 082 529 | 14 252 114 | 52 000 000 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | LFI 2026 | 24 386 658 | 56 218 810 | 0 | 300 000 | 80 905 468 | 20 560 000 |
 | + | PLF 2027 | 19 956 746 | 48 898 810 | 0 | 100 000 | 68 955 556 | 21 800 000 |
 | › 16.01 – Produits interministériels | LFI 2026 | 0 | 44 845 933 | 0 | 0 | 44 845 933 | 15 000 000 |
@@ -1258,9 +1256,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 5 000 000 |
 | › 16.05 – Appui ministères et actions diverses | LFI 2026 | 24 386 658 | 2 256 182 | 0 | 50 000 | 26 692 840 | 0 |
 | + | PLF 2027 | 19 956 746 | 2 821 499 | 0 | 0 | 22 778 245 | 0 |
-| 17 – Coordination de la politique des ressources humaines en matière | LFI 2026 | 3 853 758 | 43 639 625 | 0 | 0 | 47 493 383 | 0 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État | LFI 2026 | 3 853 758 | 43 639 625 | 0 | 0 | 47 493 383 | 0 |
 | + | PLF 2027 | 3 768 075 | 43 558 934 | 0 | 0 | 47 327 009 | 0 |
-| + d’encadrement supérieur et dirigeant de l’État |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 316 889 793 | 364 833 371 | 149 067 281 | 51 249 563 | 882 040 008 | 72 046 828 |
 | + | PLF 2027 | 309 288 438 | 419 152 699 | 34 950 196 | 50 865 428 | 814 256 761 | 73 800 000 |
 <!-- /tableau -->
@@ -1272,21 +1269,20 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail | LFI 2026 | 74 971 385 | 14 790 995 | 0 | 19 832 364 | 109 594 744 | 0 |
-| + gouvernemental | PLF 2027 | 71 810 900 | 14 020 073 | 0 | 21 324 894 | 107 155 867 | 0 |
-| 02 – Coordination de la sécurité et de la | LFI 2026 | 123 572 395 | 165 571 462 | 133 452 508 | 4 485 226 | 427 081 591 | 381 807 |
-| + défense | PLF 2027 | 127 099 090 | 205 951 311 | 25 609 181 | 4 697 000 | 363 356 582 | 0 |
-| 03 – Coordination de la politique | LFI 2026 | 15 625 167 | 3 004 658 | 0 | 600 000 | 19 229 825 | 0 |
-| + européenne | PLF 2027 | 17 549 971 | 3 049 658 | 0 | 600 000 | 21 199 629 | 0 |
+| 01 – Coordination du travail gouvernemental | LFI 2026 | 74 971 385 | 14 790 995 | 0 | 19 832 364 | 109 594 744 | 0 |
+| + | PLF 2027 | 71 810 900 | 14 020 073 | 0 | 21 324 894 | 107 155 867 | 0 |
+| 02 – Coordination de la sécurité et de la défense | LFI 2026 | 123 572 395 | 165 571 462 | 133 452 508 | 4 485 226 | 427 081 591 | 381 807 |
+| + | PLF 2027 | 127 099 090 | 205 951 311 | 25 609 181 | 4 697 000 | 363 356 582 | 0 |
+| 03 – Coordination de la politique européenne | LFI 2026 | 15 625 167 | 3 004 658 | 0 | 600 000 | 19 229 825 | 0 |
+| + | PLF 2027 | 17 549 971 | 3 049 658 | 0 | 600 000 | 21 199 629 | 0 |
 | 10 – Soutien | LFI 2026 | 55 404 758 | 82 829 510 | 5 879 424 | 14 103 613 | 158 217 305 | 55 021 |
 | + | PLF 2027 | 53 855 082 | 82 991 097 | 5 879 424 | 12 182 005 | 154 907 608 | 0 |
 | 11 – Stratégie et prospective | LFI 2026 | 16 043 477 | 4 206 562 | 0 | 2 848 000 | 23 098 039 | 50 000 |
 | + | PLF 2027 | 12 496 460 | 2 694 562 | 0 | 2 960 000 | 18 151 022 | 0 |
 | 13 – Ordre de la Légion d'honneur | LFI 2026 | 0 | 28 167 024 | 2 716 038 | 0 | 30 883 062 | 0 |
 | + | PLF 2027 | 0 | 28 167 024 | 2 491 038 | 0 | 30 658 062 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | LFI 2026 | 3 032 195 | 3 099 749 | 0 | 9 082 529 | 15 214 473 | 51 000 000 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2026 | 3 032 195 | 3 099 749 | 0 | 9 082 529 | 15 214 473 | 51 000 000 |
 | + | PLF 2027 | 2 752 114 | 2 417 471 | 0 | 9 082 529 | 14 252 114 | 52 000 000 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | LFI 2026 | 24 386 658 | 56 812 033 | 0 | 300 000 | 81 498 691 | 20 560 000 |
 | + | PLF 2027 | 19 956 746 | 49 492 033 | 0 | 100 000 | 69 548 779 | 21 800 000 |
 | › 16.01 – Produits interministériels | LFI 2026 | 0 | 45 423 160 | 0 | 0 | 45 423 160 | 15 000 000 |
@@ -1299,9 +1295,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 5 000 000 |
 | › 16.05 – Appui ministères et actions diverses | LFI 2026 | 24 386 658 | 2 254 471 | 0 | 50 000 | 26 691 129 | 0 |
 | + | PLF 2027 | 19 956 746 | 2 822 569 | 0 | 0 | 22 779 315 | 0 |
-| 17 – Coordination de la politique des ressources humaines en matière | LFI 2026 | 3 853 758 | 43 639 625 | 0 | 0 | 47 493 383 | 0 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État | LFI 2026 | 3 853 758 | 43 639 625 | 0 | 0 | 47 493 383 | 0 |
 | + | PLF 2027 | 3 768 075 | 43 558 934 | 0 | 0 | 47 327 009 | 0 |
-| + d’encadrement supérieur et dirigeant de l’État |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 316 889 793 | 402 121 618 | 142 047 970 | 51 251 732 | 912 311 113 | 72 046 828 |
 | + | PLF 2027 | 309 288 438 | 432 342 163 | 33 979 643 | 50 946 428 | 826 556 672 | 73 800 000 |
 <!-- /tableau -->
@@ -4526,9 +4521,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2026 | 26 824 046 | 4 081 361 | 20 000 | 14 400 | 30 939 807 | 0 |
 | + | PLF 2027 | 27 507 145 | 4 080 761 | 20 000 | 15 000 | 31 622 906 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2026 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2026 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | LFI 2026 | 4 973 463 | 677 120 | 0 | 0 | 5 650 583 | 0 |
 | + | PLF 2027 | 5 175 705 | 677 120 | 0 | 0 | 5 852 825 | 0 |
 | 06 – Commission d'accès aux documents administratifs | LFI 2026 | 4 337 089 | 1 882 579 | 0 | 70 000 | 6 289 668 | 0 |
@@ -4545,8 +4539,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 7 566 673 | 2 929 883 | 0 | 0 | 10 496 556 | 0 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2026 | 3 383 994 | 384 357 | 0 | 0 | 3 768 351 | 0 |
 | + | PLF 2027 | 3 757 458 | 384 357 | 0 | 0 | 4 141 815 | 0 |
-| 13 – Commission du secret de la | LFI 2026 | 739 493 | 65 428 | 0 | 0 | 804 921 | 0 |
-| + Défense nationale | PLF 2027 | 737 863 | 65 428 | 0 | 0 | 803 291 | 0 |
+| 13 – Commission du secret de la Défense nationale | LFI 2026 | 739 493 | 65 428 | 0 | 0 | 804 921 | 0 |
+| + | PLF 2027 | 737 863 | 65 428 | 0 | 0 | 803 291 | 0 |
 | 14 – Comité consultatif national d'éthique | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 759 806 | 685 235 | 0 | 0 | 1 445 041 | 0 |
 | 15 – Commission nationale consultative des Droits de l'Homme | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -4564,12 +4558,12 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de | LFI 2026 | 26 824 046 | 4 081 361 | 20 000 | 14 400 | 30 939 807 | 0 |
-| + l'informatique et des libertés | PLF 2027 | 27 507 145 | 4 080 761 | 20 000 | 15 000 | 31 622 906 | 0 |
-| 03 – Autorité de régulation de la | LFI 2026 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
-| + communication audiovisuelle et numérique | PLF 2027 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
-| 05 – Contrôleur général des lieux de | LFI 2026 | 4 973 463 | 1 118 014 | 0 | 0 | 6 091 477 | 0 |
-| + privation de liberté | PLF 2027 | 5 175 705 | 1 118 014 | 0 | 0 | 6 293 719 | 0 |
+| 02 – Commission nationale de l'informatique et des libertés | LFI 2026 | 26 824 046 | 4 081 361 | 20 000 | 14 400 | 30 939 807 | 0 |
+| + | PLF 2027 | 27 507 145 | 4 080 761 | 20 000 | 15 000 | 31 622 906 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2026 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 49 981 570 | 49 981 570 | 0 |
+| 05 – Contrôleur général des lieux de privation de liberté | LFI 2026 | 4 973 463 | 1 118 014 | 0 | 0 | 6 091 477 | 0 |
+| + | PLF 2027 | 5 175 705 | 1 118 014 | 0 | 0 | 6 293 719 | 0 |
 | 06 – Commission d'accès aux documents administratifs | LFI 2026 | 4 337 089 | 1 882 579 | 0 | 70 000 | 6 289 668 | 0 |
 | + | PLF 2027 | 1 945 326 | 295 284 | 0 | 0 | 2 240 610 | 0 |
 | 06.01 – Commission d'accès aux documents administratifs | LFI 2026 | 1 894 274 | 295 284 | 0 | 0 | 2 189 558 | 0 |
@@ -4584,8 +4578,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 7 566 673 | 3 929 883 | 0 | 0 | 11 496 556 | 0 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2026 | 3 383 994 | 384 357 | 0 | 0 | 3 768 351 | 0 |
 | + | PLF 2027 | 3 757 458 | 384 357 | 0 | 0 | 4 141 815 | 0 |
-| 13 – Commission du secret de la | LFI 2026 | 739 493 | 65 428 | 0 | 0 | 804 921 | 0 |
-| + Défense nationale | PLF 2027 | 737 863 | 65 428 | 0 | 0 | 803 291 | 0 |
+| 13 – Commission du secret de la Défense nationale | LFI 2026 | 739 493 | 65 428 | 0 | 0 | 804 921 | 0 |
+| + | PLF 2027 | 737 863 | 65 428 | 0 | 0 | 803 291 | 0 |
 | 14 – Comité consultatif national d'éthique | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 759 806 | 685 235 | 0 | 0 | 1 445 041 | 0 |
 | 15 – Commission nationale consultative des Droits de l'Homme | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |

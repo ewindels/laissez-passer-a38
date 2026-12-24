@@ -404,9 +404,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 4 300 000 | 0 | 4 300 000 |
 | 01 – Carte vitale biométrique | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 4 300 000 | 0 | 4 300 000 |
-| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 1 358 457 945 | 0 | 1 358 457 945 |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |
 | 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 1 358 457 945 | 0 | 1 358 457 945 |
 <!-- /tableau -->
@@ -443,9 +442,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 4 300 000 | 0 | 4 300 000 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 4 300 000 | 0 | 4 300 000 |
-| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 1 358 457 945 | 0 | 1 358 457 945 |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 1 358 457 945 | 0 | 1 358 457 945 |
 | Total | Prévision LFI y.c. FdC et AdP | 1 315 182 751 | 1 296 427 535 | 1 320 482 751 | 1 299 727 535 |
@@ -861,17 +859,14 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 | + | Consommation 2021 |  | 67 273 481 |  | 48 421 077 |  |  | 115 694 559 |
 | 12 – Santé des populations | Prévision LFI 2021 |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
 | + | Consommation 2021 |  | 125 000 |  | 936 758 |  |  | 1 061 758 |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2021 |  | 41 257 959 |  | 9 501 000 |  | 50 758 959 | 50 758 959 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2021 |  | 41 257 959 |  | 9 501 000 |  | 50 758 959 | 50 758 959 |
 | + | Consommation 2021 |  | 39 477 351 |  | 11 163 612 |  |  | 50 640 963 |
-| + malades |  |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
 | + | Consommation 2021 |  | 24 031 594 |  | 3 175 465 |  |  | 27 207 059 |
-| + l'alimentation |  |  |  |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire | Prévision LFI 2021 |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
 | + | Consommation 2021 |  | 211 201 602 | -61 667 | 1 201 543 |  |  | 212 341 478 |
-| 17 – Politique des produits de santé et de la qualité des | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
 | + | Consommation 2021 |  | 5 000 000 |  | 4 383 452 |  |  | 9 383 452 |
-| + pratiques et des soins |  |  |  |  |  |  |  |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 14 650 000 |  |  | 14 650 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2021 | 1 442 239 | 5 551 565 |  | 92 000 000 |  | 98 993 804 | 98 993 804 |
@@ -894,17 +889,14 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 | + | Consommation 2021 |  | 54 582 132 |  | 50 293 917 |  |  | 104 876 050 |
 | 12 – Santé des populations | Prévision LFI 2021 |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
 | + | Consommation 2021 |  | 125 000 |  | 936 758 |  |  | 1 061 758 |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2021 |  | 41 257 959 |  | 11 501 000 |  | 52 758 959 | 52 758 959 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2021 |  | 41 257 959 |  | 11 501 000 |  | 52 758 959 | 52 758 959 |
 | + | Consommation 2021 |  | 39 548 061 |  | 13 047 581 |  |  | 52 595 642 |
-| + malades |  |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
 | + | Consommation 2021 |  | 23 957 988 |  | 2 479 587 |  |  | 26 437 575 |
-| + l'alimentation |  |  |  |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire | Prévision LFI 2021 |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
 | + | Consommation 2021 |  | 226 524 230 | 1 949 533 | 1 201 543 |  |  | 229 675 306 |
-| 17 – Politique des produits de santé et de la qualité des | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
 | + | Consommation 2021 |  |  |  | 4 393 452 |  |  | 4 393 452 |
-| + pratiques et des soins |  |  |  |  |  |  |  |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 10 000 000 |  |  | 10 000 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2021 | 1 442 239 | 5 551 565 |  | 93 300 000 |  | 100 293 804 | 100 293 804 |
@@ -2366,22 +2358,18 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Observation et évaluation en santé | Budget initial | 1 509 | 3 017 | 2 053 | 12 819 | 6 845 | 10 | 10 | 17 355 | 10 418 |
+| 01- Observation et évaluation en santé publique | Budget initial | 1 509 | 3 017 | 2 053 | 12 819 | 6 845 | 10 | 10 | 17 355 | 10 418 |
 | + | Compte financier * | 1 492 | 2 456 | 1 103 | 12 092 | 6 074 | 654 | 181 | 16 694 | 8 851 |
-| + publique |  |  |  |  |  |  |  |  |  |  |
-| 02- | Budget initial | 1 718 | 1 632 | 1 918 | 5 170 | 3 331 | 0 | 0 | 8 520 | 6 968 |
-| + Prévention/Dépistage | Compte financier * | 1 515 | 764 | 971 | 6 315 | 3 761 | 0 | 0 | 8 595 | 6 247 |
-| 03- Organisation et qualité des soins 04- | Budget initial | 2 139 | 3 106 | 2 897 | 3 645 | 2 499 | 0 | 0 | 8 889 | 7 535 |
+| 02-Prévention/Dépistage | Budget initial | 1 718 | 1 632 | 1 918 | 5 170 | 3 331 | 0 | 0 | 8 520 | 6 968 |
+| + | Compte financier * | 1 515 | 764 | 971 | 6 315 | 3 761 | 0 | 0 | 8 595 | 6 247 |
+| 03- Organisation et qualité des soins 04-Innovations thérapeutiques | Budget initial | 2 139 | 3 106 | 2 897 | 3 645 | 2 499 | 0 | 0 | 8 889 | 7 535 |
 | + | Compte financier * | 1 551 | 1 881 | 1 962 | 2 326 | 1 884 | 0 | 0 | 5 758 | 5 398 |
-| + Innovations thérapeutiques |  |  |  |  |  |  |  |  |  |  |
 | 04- Innovations thérapeutiques | Budget initial | 1 202 | 37 | 102 | 4 320 | 4 223 | 0 | 0 | 5 559 | 5 527 |
 | + | Compte financier * | 958 | 5 | 3 | 4 315 | 3 990 | 0 | 0 | 5 277 | 4 951 |
-| 05- Recherche translationnelle et | Budget initial | 855 | 296 | 330 | 13 300 | 12 785 | 0 | 0 | 14 452 | 13 971 |
+| 05- Recherche translationnelle et clinique | Budget initial | 855 | 296 | 330 | 13 300 | 12 785 | 0 | 0 | 14 452 | 13 971 |
 | + | Compte financier * | 885 | 318 | 164 | 13 639 | 12 728 | 0 | 0 | 14 841 | 13 777 |
-| + clinique |  |  |  |  |  |  |  |  |  |  |
-| 06- Recherche en sciences humaines et | Budget initial | 571 | 677 | 504 | 17 658 | 12 683 | 0 | 0 | 18 905 | 13 757 |
+| 06- Recherche en sciences humaines et sociale, épidémiologie et santé publique | Budget initial | 571 | 677 | 504 | 17 658 | 12 683 | 0 | 0 | 18 905 | 13 757 |
 | + | Compte financier * | 555 | 596 | 487 | 15 757 | 11 583 | 0 | 0 | 16 908 | 12 624 |
-| + sociale, épidémiologie et santé publique |  |  |  |  |  |  |  |  |  |  |
 | 07- Recherche intégrée | Budget initial | 502 | 391 | 284 | 12 700 | 18 487 | 0 | 0 | 13 593 | 19 273 |
 | + | Compte financier * | 509 | 285 | 341 | 11 666 | 16 487 | 0 | 0 | 12 460 | 17 337 |
 | 08- Recherche fondamentale | Budget initial | 0 | 55 | 55 | 30 000 | 24 306 | 0 | 0 | 30 055 | 24 361 |
@@ -3741,9 +3729,8 @@ Justification au premier euro Programme n° 379
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays | Prévision LFI |  |  | 0 |  |  | 0 |
+| 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 1 358 457 945 | 1 358 457 945 |  | 1 358 457 945 | 1 358 457 945 |
-| + tiers |  |  |  |  |  |  |  |
 | 02 – Ségur investissement du PNRR | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 0 | 0 |

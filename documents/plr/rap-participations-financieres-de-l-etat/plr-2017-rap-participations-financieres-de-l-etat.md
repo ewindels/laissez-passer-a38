@@ -572,14 +572,14 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2017 |  | 6 390 000 000 | 6 390 000 000 | 6 390 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2017 |  | 7 969 866 345 | 7 969 866 345 |  |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2017 |  | 0 | 0 | 0 |
-| + parts ou droits de société | Consommation 2017 |  | 566 643 854 | 566 643 854 |  |
-| 04 – Autres investissements financiers de | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2017 |  | 900 000 | 900 000 |  |
-| 05 – Prestations de services : | Prévision LFI 2017 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2017 | 25 471 681 |  | 25 471 681 |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2017 |  | 6 390 000 000 | 6 390 000 000 | 6 390 000 000 |
+| + | Consommation 2017 |  | 7 969 866 345 | 7 969 866 345 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2017 |  | 0 | 0 | 0 |
+| + | Consommation 2017 |  | 566 643 854 | 566 643 854 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2017 |  | 900 000 | 900 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2017 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2017 | 25 471 681 |  | 25 471 681 |  |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  | 100 000 000 | 6 400 000 000 | 6 500 000 000 | 6 500 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
@@ -595,14 +595,14 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2017 |  | 6 390 000 000 | 6 390 000 000 | 6 390 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2017 |  | 7 969 866 345 | 7 969 866 345 |  |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2017 |  | 0 | 0 | 0 |
-| + parts ou droits de société | Consommation 2017 |  | 566 643 854 | 566 643 854 |  |
-| 04 – Autres investissements financiers de | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2017 |  | 900 000 | 900 000 |  |
-| 05 – Prestations de services : | Prévision LFI 2017 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2017 | 25 471 681 |  | 25 471 681 |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2017 |  | 6 390 000 000 | 6 390 000 000 | 6 390 000 000 |
+| + | Consommation 2017 |  | 7 969 866 345 | 7 969 866 345 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2017 |  | 0 | 0 | 0 |
+| + | Consommation 2017 |  | 566 643 854 | 566 643 854 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2017 |  | 900 000 | 900 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2017 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2017 | 25 471 681 |  | 25 471 681 |  |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  | 100 000 000 | 6 400 000 000 | 6 500 000 000 | 6 500 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
@@ -623,14 +623,14 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2016 |  | 2 248 000 000 | 2 248 000 000 | 2 248 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2016 |  | 3 606 743 608 |  | 3 606 743 608 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2016 |  | 321 000 000 | 321 000 000 | 321 000 000 |
-| + parts ou droits de société | Consommation 2016 |  | 245 643 500 |  | 245 643 500 |
-| 04 – Autres investissements financiers de | Prévision LFI 2016 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2016 |  | 150 000 000 |  | 150 000 000 |
-| 05 – Prestations de services : | Prévision LFI 2016 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2016 | 2 499 239 |  |  | 2 499 239 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2016 |  | 2 248 000 000 | 2 248 000 000 | 2 248 000 000 |
+| + | Consommation 2016 |  | 3 606 743 608 |  | 3 606 743 608 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2016 |  | 321 000 000 | 321 000 000 | 321 000 000 |
+| + | Consommation 2016 |  | 245 643 500 |  | 245 643 500 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2016 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2016 |  | 150 000 000 |  | 150 000 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2016 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2016 | 2 499 239 |  |  | 2 499 239 |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  | 0 |  | 0 | 0 |
 | Total des AE prévues en LFI |  | 100 000 000 | 2 579 000 000 | 2 679 000 000 | 2 679 000 000 |
 | Total des AE consommées |  | 2 499 239 | 4 002 387 108 |  | 4 004 886 347 |
@@ -643,14 +643,14 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2016 |  | 2 248 000 000 | 2 248 000 000 | 2 248 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2016 |  | 3 606 743 608 |  | 3 606 743 608 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2016 |  | 321 000 000 | 321 000 000 | 321 000 000 |
-| + parts ou droits de société | Consommation 2016 |  | 245 643 500 |  | 245 643 500 |
-| 04 – Autres investissements financiers de | Prévision LFI 2016 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2016 |  | 150 000 000 |  | 150 000 000 |
-| 05 – Prestations de services : | Prévision LFI 2016 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2016 | 2 499 239 |  |  | 2 499 239 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2016 |  | 2 248 000 000 | 2 248 000 000 | 2 248 000 000 |
+| + | Consommation 2016 |  | 3 606 743 608 |  | 3 606 743 608 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2016 |  | 321 000 000 | 321 000 000 | 321 000 000 |
+| + | Consommation 2016 |  | 245 643 500 |  | 245 643 500 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2016 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2016 |  | 150 000 000 |  | 150 000 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2016 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2016 | 2 499 239 |  |  | 2 499 239 |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  | 0 |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 100 000 000 | 2 579 000 000 | 2 679 000 000 | 2 679 000 000 |
 | Total des CP consommés |  | 2 499 239 | 4 002 387 108 |  | 4 004 886 347 |
@@ -726,14 +726,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, | Prévision LFI |  | 6 390 000 000 | 6 390 000 000 |  | 6 390 000 000 | 6 390 000 000 |
-| + dotations en fonds propres, avances d'actionnaire et prêts assimilés | Consommation |  | 7 969 866 345 | 7 969 866 345 |  | 7 969 866 345 | 7 969 866 345 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
-| + parts ou droits de société | Consommation |  | 566 643 854 | 566 643 854 |  | 566 643 854 | 566 643 854 |
-| 04 – Autres investissements financiers | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + de nature patrimoniale | Consommation |  | 900 000 | 900 000 |  | 900 000 | 900 000 |
-| 05 – Prestations de services : | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation |  | 25 471 681 | 25 471 681 |  | 25 471 681 | 25 471 681 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI |  | 6 390 000 000 | 6 390 000 000 |  | 6 390 000 000 | 6 390 000 000 |
+| + | Consommation |  | 7 969 866 345 | 7 969 866 345 |  | 7 969 866 345 | 7 969 866 345 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| + | Consommation |  | 566 643 854 | 566 643 854 |  | 566 643 854 | 566 643 854 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + | Consommation |  | 900 000 | 900 000 |  | 900 000 | 900 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  | 25 471 681 | 25 471 681 |  | 25 471 681 | 25 471 681 |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 6 500 000 000 | 6 500 000 000 |  | 6 500 000 000 | 6 500 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+6 275 104 274 | \+6 275 104 274 | 0 | \+6 275 104 274 | \+6 275 104 274 |

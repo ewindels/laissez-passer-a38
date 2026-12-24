@@ -179,14 +179,14 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 41 244 017 | 45 735 416 | 41 492 232 | 45 890 738 |
 | › 13 Prévention des risques infectieux et des risques liés aux soins (nouveau) | Prévision LFI y.c. FDC et ADP | 92 198 200 | 90 677 741 | 92 198 200 | 90 021 382 |
 | + | Consommation | 72 132 130 | 80 583 816 | 71 029 960 | 78 544 335 |
-| › 14 Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI y.c. FDC et ADP | 120 199 425 | 121 673 840 | 120 199 425 | 117 856 091 |
-| + (nouveau) | Consommation | 96 688 793 | 98 439 422 | 96 032 084 | 97 536 535 |
+| › 14 Prévention des maladies chroniques et qualité de vie des malades (nouveau) | Prévision LFI y.c. FDC et ADP | 120 199 425 | 121 673 840 | 120 199 425 | 117 856 091 |
+| + | Consommation | 96 688 793 | 98 439 422 | 96 032 084 | 97 536 535 |
 | › 15 Prévention des risques liés à l’environnement, au travail et à l’alimentation (nouveau) | Prévision LFI y.c. FDC et ADP | 35 307 780 | 36 763 259 | 35 307 780 | 36 616 393 |
 | + | Consommation | 29 817 559 | 33 467 617 | 33 863 648 | 32 674 740 |
 | › 16 Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Prévision LFI y.c. FDC et ADP | 77 357 283 | 46 895 964 | 57 357 283 | 75 894 785 |
 | + | Consommation | 66 949 498 | 399 697 843 | 44 202 798 | 510 345 547 |
-| › 17 Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI y.c. FDC et ADP | 19 579 895 | 22 509 705 | 19 579 895 | 22 529 281 |
-| + (nouveau) | Consommation | 19 854 054 | 21 800 517 | 19 876 140 | 21 630 157 |
+| › 17 Qualité, sécurité et gestion des produits de santé et du corps humain (nouveau) | Prévision LFI y.c. FDC et ADP | 19 579 895 | 22 509 705 | 19 579 895 | 22 529 281 |
+| + | Consommation | 19 854 054 | 21 800 517 | 19 876 140 | 21 630 157 |
 | 171 Offre de soins et qualité du système de soins | Prévision LFI y.c. FDC et ADP | 114 095 978 | 124 790 353 | 112 260 978 | 124 790 353 |
 | + | Consommation | 110 451 926 | 122 864 955 | 110 316 981 | 121 258 282 |
 | › 01 Niveau et qualité de l’offre de soins | Prévision LFI y.c. FDC et ADP | 72 004 058 | 90 965 083 | 71 990 429 | 90 965 083 |
@@ -195,8 +195,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 32 569 938 | 34 467 296 | 31 499 247 | 34 306 766 |
 | 136 Drogue et toxicomanie (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 27 376 508 |  | 26 580 426 |  |
-| 01 Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
-| + (ancien) | Consommation | 25 043 066 |  | 23 989 023 |  |
+| 01 Coordination interministérielle des volets préventif, sanitaire et répressif (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| + | Consommation | 25 043 066 |  | 23 989 023 |  |
 | 02 Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi (ancien) |  | 1 469 271 |  | 1 469 289 |  |
 | 03 Coopération internationale (ancien) |  | 864 171 |  | 1 122 114 |  |
 | 183 Protection maladie | Prévision LFI y.c. FDC et ADP | 513 000 000 | 540 000 000 | 513 000 000 | 540 000 000 |
@@ -366,21 +366,20 @@ En ce qui concerne le Plan pour préserver l’efficacité des antibiotiques, le
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2009 | 70 323 125 |  | 30 470 505 | 100 793 630 | 100 793 630 |
-| + | publique (nouveau) | Consommation 2009 | 82 910 963 | 45 402 | 44 121 383 | 127 077 748 |  |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2009 | 31 503 249 |  | 15 469 033 | 46 972 282 | 46 972 282 |
-| + | santé (nouveau) | Consommation 2009 | 32 768 026 |  | 12 967 390 | 45 735 416 |  |
-| 13 | Prévention des risques infectieux | Prévision LFI 2009 | 453 911 |  | 90 223 830 | 90 677 741 | 90 677 741 |
-| + | et des risques liés aux soins | Consommation 2009 | 5 172 692 | 251 076 | 75 160 048 | 80 583 816 |  |
-| + | (nouveau) |  |  |  |  |  |  |
-| 14 | Prévention des maladies | Prévision LFI 2009 | 45 789 289 |  | 75 884 551 | 121 673 840 | 121 673 840 |
-| + | chroniques et qualité de vie des malades (nouveau) | Consommation 2009 | 42 653 267 |  | 55 786 155 | 98 439 422 |  |
-| 15 | Prévention des risques liés à | Prévision LFI 2009 | 20 823 553 |  | 13 439 706 | 34 263 259 | 36 763 259 |
-| + | l’environnement, au travail et à l’alimentation (nouveau) | Consommation 2009 | 20 715 935 | 168 236 | 12 583 446 | 33 467 617 |  |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2009 | 46 895 964 |  |  | 46 895 964 | 46 895 964 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Consommation 2009 | 366 142 345 |  | 33 555 498 | 399 697 843 |  |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2009 | 22 307 220 |  | 202 485 | 22 509 705 | 22 509 705 |
-| + | produits de santé et du corps humain (nouveau) | Consommation 2009 | 21 714 017 |  | 86 500 | 21 800 517 |  |
+| 11 | Pilotage de la politique de santé publique (nouveau) | Prévision LFI 2009 | 70 323 125 |  | 30 470 505 | 100 793 630 | 100 793 630 |
+| + |  | Consommation 2009 | 82 910 963 | 45 402 | 44 121 383 | 127 077 748 |  |
+| 12 | Accès à la santé et éducation à la santé (nouveau) | Prévision LFI 2009 | 31 503 249 |  | 15 469 033 | 46 972 282 | 46 972 282 |
+| + |  | Consommation 2009 | 32 768 026 |  | 12 967 390 | 45 735 416 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins (nouveau) | Prévision LFI 2009 | 453 911 |  | 90 223 830 | 90 677 741 | 90 677 741 |
+| + |  | Consommation 2009 | 5 172 692 | 251 076 | 75 160 048 | 80 583 816 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades (nouveau) | Prévision LFI 2009 | 45 789 289 |  | 75 884 551 | 121 673 840 | 121 673 840 |
+| + |  | Consommation 2009 | 42 653 267 |  | 55 786 155 | 98 439 422 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation (nouveau) | Prévision LFI 2009 | 20 823 553 |  | 13 439 706 | 34 263 259 | 36 763 259 |
+| + |  | Consommation 2009 | 20 715 935 | 168 236 | 12 583 446 | 33 467 617 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Prévision LFI 2009 | 46 895 964 |  |  | 46 895 964 | 46 895 964 |
+| + |  | Consommation 2009 | 366 142 345 |  | 33 555 498 | 399 697 843 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain (nouveau) | Prévision LFI 2009 | 22 307 220 |  | 202 485 | 22 509 705 | 22 509 705 |
+| + |  | Consommation 2009 | 21 714 017 |  | 86 500 | 21 800 517 |  |
 | Total des AE prévues en LFI |  |  | 238 096 311 |  | 225 690 110 | 463 786 421 | 466 286 421 |
 | Ouvertures par voie de FDC et ADP |  |  |  | \+1 755 831 |  | \+1 755 831 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  |  | \+446 136 147 |  | \+446 136 147 |  |
@@ -398,21 +397,20 @@ En ce qui concerne le Plan pour préserver l’efficacité des antibiotiques, le
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2009 | 70 440 518 |  | 28 310 430 | 98 750 948 | 98 750 948 |
-| + | publique (nouveau) | Consommation 2009 | 82 814 102 | 45 402 | 45 608 766 | 128 468 270 |  |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2009 | 31 503 055 |  | 15 216 486 | 46 719 541 | 46 719 541 |
-| + | santé (nouveau) | Consommation 2009 | 32 831 680 |  | 13 059 058 | 45 890 738 |  |
-| 13 | Prévention des risques infectieux | Prévision LFI 2009 | 453 736 |  | 89 567 646 | 90 021 382 | 90 021 382 |
-| + | et des risques liés aux soins | Consommation 2009 | 4 567 498 | 467 536 | 73 509 301 | 78 544 335 |  |
-| + | (nouveau) |  |  |  |  |  |  |
-| 14 | Prévention des maladies | Prévision LFI 2009 | 45 788 407 |  | 72 067 684 | 117 856 091 | 117 856 091 |
-| + | chroniques et qualité de vie des malades (nouveau) | Consommation 2009 | 42 585 434 |  | 54 951 101 | 97 536 535 |  |
-| 15 | Prévention des risques liés à | Prévision LFI 2009 | 20 425 407 |  | 13 690 986 | 34 116 393 | 36 616 393 |
-| + | l’environnement, au travail et à l’alimentation (nouveau) | Consommation 2009 | 19 633 365 | 210 705 | 12 830 670 | 32 674 740 |  |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2009 | 75 894 785 |  |  | 75 894 785 | 75 894 785 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Consommation 2009 | 456 824 846 |  | 53 520 701 | 510 345 547 |  |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2009 | 22 208 502 |  | 320 779 | 22 529 281 | 22 529 281 |
-| + | produits de santé et du corps humain (nouveau) | Consommation 2009 | 21 443 696 |  | 186 461 | 21 630 157 |  |
+| 11 | Pilotage de la politique de santé publique (nouveau) | Prévision LFI 2009 | 70 440 518 |  | 28 310 430 | 98 750 948 | 98 750 948 |
+| + |  | Consommation 2009 | 82 814 102 | 45 402 | 45 608 766 | 128 468 270 |  |
+| 12 | Accès à la santé et éducation à la santé (nouveau) | Prévision LFI 2009 | 31 503 055 |  | 15 216 486 | 46 719 541 | 46 719 541 |
+| + |  | Consommation 2009 | 32 831 680 |  | 13 059 058 | 45 890 738 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins (nouveau) | Prévision LFI 2009 | 453 736 |  | 89 567 646 | 90 021 382 | 90 021 382 |
+| + |  | Consommation 2009 | 4 567 498 | 467 536 | 73 509 301 | 78 544 335 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades (nouveau) | Prévision LFI 2009 | 45 788 407 |  | 72 067 684 | 117 856 091 | 117 856 091 |
+| + |  | Consommation 2009 | 42 585 434 |  | 54 951 101 | 97 536 535 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation (nouveau) | Prévision LFI 2009 | 20 425 407 |  | 13 690 986 | 34 116 393 | 36 616 393 |
+| + |  | Consommation 2009 | 19 633 365 | 210 705 | 12 830 670 | 32 674 740 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Prévision LFI 2009 | 75 894 785 |  |  | 75 894 785 | 75 894 785 |
+| + |  | Consommation 2009 | 456 824 846 |  | 53 520 701 | 510 345 547 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain (nouveau) | Prévision LFI 2009 | 22 208 502 |  | 320 779 | 22 529 281 | 22 529 281 |
+| + |  | Consommation 2009 | 21 443 696 |  | 186 461 | 21 630 157 |  |
 | Total des CP prévus en LFI |  |  | 266 714 410 |  | 219 174 011 | 485 888 421 | 488 388 421 |
 | Ouvertures par voie de FDC et ADP |  |  |  | \+1 755 831 |  | \+1 755 831 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  |  | \+530 296 777 |  | \+530 296 777 |  |
@@ -436,21 +434,20 @@ En ce qui concerne le Plan pour préserver l’efficacité des antibiotiques, le
 | 02 | Déterminants de santé |  |  |  |  |  |  |
 | 03 | Pathologies à forte morbidité/mortalité |  |  |  |  |  |  |
 | 04 | Qualité de la vie et handicaps |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2008 | 68 638 625 |  | 29 493 420 | 98 132 045 | 98 132 045 |
-| + | publique (nouveau) | Consommation 2008 | 67 811 862 |  | 54 036 188 |  | 121 848 050 |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2008 | 24 101 478 |  | 18 400 000 | 42 501 478 | 42 501 478 |
-| + | santé (nouveau) | Consommation 2008 | 30 442 409 |  | 10 801 608 |  | 41 244 017 |
-| 13 | Prévention des risques infectieux | Prévision LFI 2008 | 1 714 119 |  | 90 484 081 | 92 198 200 | 92 198 200 |
-| + | et des risques liés aux soins | Consommation 2008 | 7 369 629 |  | 64 762 501 |  | 72 132 130 |
-| + | (nouveau) |  |  |  |  |  |  |
-| 14 | Prévention des maladies | Prévision LFI 2008 | 52 845 532 |  | 67 353 893 | 120 199 425 | 120 199 425 |
-| + | chroniques et qualité de vie des malades (nouveau) | Consommation 2008 | 47 733 131 |  | 48 955 662 |  | 96 688 793 |
-| 15 | Prévention des risques liés à | Prévision LFI 2008 | 14 152 592 |  | 18 655 188 | 32 807 780 | 35 307 780 |
-| + | l’environnement, au travail et à l’alimentation (nouveau) | Consommation 2008 | 15 518 161 | 208 147 | 14 091 251 |  | 29 817 559 |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2008 | 76 857 283 |  | 500 000 | 77 357 283 | 77 357 283 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Consommation 2008 | 63 934 145 | 573 117 | 2 442 236 |  | 66 949 498 |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2008 | 19 350 000 |  | 229 895 | 19 579 895 | 19 579 895 |
-| + | produits de santé et du corps humain (nouveau) | Consommation 2008 | 19 817 622 |  | 36 432 |  | 19 854 054 |
+| 11 | Pilotage de la politique de santé publique (nouveau) | Prévision LFI 2008 | 68 638 625 |  | 29 493 420 | 98 132 045 | 98 132 045 |
+| + |  | Consommation 2008 | 67 811 862 |  | 54 036 188 |  | 121 848 050 |
+| 12 | Accès à la santé et éducation à la santé (nouveau) | Prévision LFI 2008 | 24 101 478 |  | 18 400 000 | 42 501 478 | 42 501 478 |
+| + |  | Consommation 2008 | 30 442 409 |  | 10 801 608 |  | 41 244 017 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins (nouveau) | Prévision LFI 2008 | 1 714 119 |  | 90 484 081 | 92 198 200 | 92 198 200 |
+| + |  | Consommation 2008 | 7 369 629 |  | 64 762 501 |  | 72 132 130 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades (nouveau) | Prévision LFI 2008 | 52 845 532 |  | 67 353 893 | 120 199 425 | 120 199 425 |
+| + |  | Consommation 2008 | 47 733 131 |  | 48 955 662 |  | 96 688 793 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation (nouveau) | Prévision LFI 2008 | 14 152 592 |  | 18 655 188 | 32 807 780 | 35 307 780 |
+| + |  | Consommation 2008 | 15 518 161 | 208 147 | 14 091 251 |  | 29 817 559 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Prévision LFI 2008 | 76 857 283 |  | 500 000 | 77 357 283 | 77 357 283 |
+| + |  | Consommation 2008 | 63 934 145 | 573 117 | 2 442 236 |  | 66 949 498 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain (nouveau) | Prévision LFI 2008 | 19 350 000 |  | 229 895 | 19 579 895 | 19 579 895 |
+| + |  | Consommation 2008 | 19 817 622 |  | 36 432 |  | 19 854 054 |
 | Total des AE prévues en LFI |  |  | 257 659 629 |  | 225 116 477 | 482 776 106 | 485 276 106 |
 | Total des AE consommées |  |  | 252 626 959 | 781 264 | 195 125 878 |  | 448 534 101 |
 <!-- /tableau -->
@@ -469,21 +466,20 @@ En ce qui concerne le Plan pour préserver l’efficacité des antibiotiques, le
 | 02 | Déterminants de santé |  |  |  |  |  |  |
 | 03 | Pathologies à forte morbidité/mortalité |  |  |  |  |  |  |
 | 04 | Qualité de la vie et handicaps |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2008 | 68 638 625 |  | 29 493 420 | 98 132 045 | 98 132 045 |
-| + | publique (nouveau) | Consommation 2008 | 67 306 111 |  | 54 079 483 |  | 121 385 594 |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2008 | 24 101 478 |  | 18 400 000 | 42 501 478 | 42 501 478 |
-| + | santé (nouveau) | Consommation 2008 | 30 382 392 | 39 232 | 11 070 608 |  | 41 492 232 |
-| 13 | Prévention des risques infectieux | Prévision LFI 2008 | 1 714 119 |  | 90 484 081 | 92 198 200 | 92 198 200 |
-| + | et des risques liés aux soins | Consommation 2008 | 7 606 190 |  | 63 423 770 |  | 71 029 960 |
-| + | (nouveau) |  |  |  |  |  |  |
-| 14 | Prévention des maladies | Prévision LFI 2008 | 52 845 532 |  | 67 353 893 | 120 199 425 | 120 199 425 |
-| + | chroniques et qualité de vie des malades (nouveau) | Consommation 2008 | 47 640 160 |  | 48 391 924 |  | 96 032 084 |
-| 15 | Prévention des risques liés à | Prévision LFI 2008 | 14 152 592 |  | 18 655 188 | 32 807 780 | 35 307 780 |
-| + | l’environnement, au travail et à l’alimentation (nouveau) | Consommation 2008 | 16 999 192 | 311 279 | 16 553 177 |  | 33 863 648 |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2008 | 56 857 283 |  | 500 000 | 57 357 283 | 57 357 283 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Consommation 2008 | 40 171 360 | 693 189 | 3 338 249 |  | 44 202 798 |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2008 | 19 350 000 |  | 229 895 | 19 579 895 | 19 579 895 |
-| + | produits de santé et du corps humain (nouveau) | Consommation 2008 | 19 802 208 |  | 73 932 |  | 19 876 140 |
+| 11 | Pilotage de la politique de santé publique (nouveau) | Prévision LFI 2008 | 68 638 625 |  | 29 493 420 | 98 132 045 | 98 132 045 |
+| + |  | Consommation 2008 | 67 306 111 |  | 54 079 483 |  | 121 385 594 |
+| 12 | Accès à la santé et éducation à la santé (nouveau) | Prévision LFI 2008 | 24 101 478 |  | 18 400 000 | 42 501 478 | 42 501 478 |
+| + |  | Consommation 2008 | 30 382 392 | 39 232 | 11 070 608 |  | 41 492 232 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins (nouveau) | Prévision LFI 2008 | 1 714 119 |  | 90 484 081 | 92 198 200 | 92 198 200 |
+| + |  | Consommation 2008 | 7 606 190 |  | 63 423 770 |  | 71 029 960 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades (nouveau) | Prévision LFI 2008 | 52 845 532 |  | 67 353 893 | 120 199 425 | 120 199 425 |
+| + |  | Consommation 2008 | 47 640 160 |  | 48 391 924 |  | 96 032 084 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation (nouveau) | Prévision LFI 2008 | 14 152 592 |  | 18 655 188 | 32 807 780 | 35 307 780 |
+| + |  | Consommation 2008 | 16 999 192 | 311 279 | 16 553 177 |  | 33 863 648 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Prévision LFI 2008 | 56 857 283 |  | 500 000 | 57 357 283 | 57 357 283 |
+| + |  | Consommation 2008 | 40 171 360 | 693 189 | 3 338 249 |  | 44 202 798 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain (nouveau) | Prévision LFI 2008 | 19 350 000 |  | 229 895 | 19 579 895 | 19 579 895 |
+| + |  | Consommation 2008 | 19 802 208 |  | 73 932 |  | 19 876 140 |
 | Total des CP prévus en LFI |  |  | 237 659 629 |  | 225 116 477 | 462 776 106 | 465 276 106 |
 | Total des CP consommés |  |  | 229 907 613 | 1 043 700 | 196 931 143 |  | 427 882 456 |
 <!-- /tableau -->
@@ -1347,20 +1343,20 @@ Le délai moyen des AMM nationales s’améliore année après année : après u
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI |  | 100 793 630 | 100 793 630 |  | 98 750 948 | 98 750 948 |
-| + | publique (nouveau) | Consommation |  | 127 077 748 | 127 077 748 |  | 128 468 270 | 128 468 270 |
-| 12 | Accès à la santé et éducation à | Prévision LFI |  | 46 972 282 | 46 972 282 |  | 46 719 541 | 46 719 541 |
-| + | la santé (nouveau) | Consommation |  | 45 735 416 | 45 735 416 |  | 45 890 738 | 45 890 738 |
-| 13 | Prévention des risques | Prévision LFI |  | 90 677 741 | 90 677 741 |  | 90 021 382 | 90 021 382 |
-| + | infectieux et des risques liés aux soins (nouveau) | Consommation |  | 80 583 816 | 80 583 816 |  | 78 544 335 | 78 544 335 |
-| 14 | Prévention des maladies | Prévision LFI |  | 121 673 840 | 121 673 840 |  | 117 856 091 | 117 856 091 |
-| + | chroniques et qualité de vie des malades (nouveau) | Consommation |  | 98 439 422 | 98 439 422 |  | 97 536 535 | 97 536 535 |
-| 15 | Prévention des risques liés à | Prévision LFI |  | 34 263 259 | 36 763 259 |  | 34 116 393 | 36 616 393 |
-| + | l’environnement, au travail et à l’alimentation (nouveau) | Consommation |  | 33 467 617 | 33 467 617 |  | 32 674 740 | 32 674 740 |
-| 16 | Réponse aux alertes et gestion | Prévision LFI |  | 46 895 964 | 46 895 964 |  | 75 894 785 | 75 894 785 |
-| + | des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Consommation |  | 399 697 843 | 399 697 843 |  | 510 345 547 | 510 345 547 |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI |  | 22 509 705 | 22 509 705 |  | 22 529 281 | 22 529 281 |
-| + | produits de santé et du corps humain (nouveau) | Consommation |  | 21 800 517 | 21 800 517 |  | 21 630 157 | 21 630 157 |
+| 11 | Pilotage de la politique de santé publique (nouveau) | Prévision LFI |  | 100 793 630 | 100 793 630 |  | 98 750 948 | 98 750 948 |
+| + |  | Consommation |  | 127 077 748 | 127 077 748 |  | 128 468 270 | 128 468 270 |
+| 12 | Accès à la santé et éducation à la santé (nouveau) | Prévision LFI |  | 46 972 282 | 46 972 282 |  | 46 719 541 | 46 719 541 |
+| + |  | Consommation |  | 45 735 416 | 45 735 416 |  | 45 890 738 | 45 890 738 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins (nouveau) | Prévision LFI |  | 90 677 741 | 90 677 741 |  | 90 021 382 | 90 021 382 |
+| + |  | Consommation |  | 80 583 816 | 80 583 816 |  | 78 544 335 | 78 544 335 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades (nouveau) | Prévision LFI |  | 121 673 840 | 121 673 840 |  | 117 856 091 | 117 856 091 |
+| + |  | Consommation |  | 98 439 422 | 98 439 422 |  | 97 536 535 | 97 536 535 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation (nouveau) | Prévision LFI |  | 34 263 259 | 36 763 259 |  | 34 116 393 | 36 616 393 |
+| + |  | Consommation |  | 33 467 617 | 33 467 617 |  | 32 674 740 | 32 674 740 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires (nouveau) | Prévision LFI |  | 46 895 964 | 46 895 964 |  | 75 894 785 | 75 894 785 |
+| + |  | Consommation |  | 399 697 843 | 399 697 843 |  | 510 345 547 | 510 345 547 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain (nouveau) | Prévision LFI |  | 22 509 705 | 22 509 705 |  | 22 529 281 | 22 529 281 |
+| + |  | Consommation |  | 21 800 517 | 21 800 517 |  | 21 630 157 | 21 630 157 |
 | Total des crédits prévus en LFI |  |  |  | 463 786 421 | 466 286 421 |  | 485 888 421 | 488 388 421 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+447 891 978 | \+447 891 978 | 0 | \+532 052 608 | \+532 052 608 |
 | Total des crédits ouverts |  |  | 0 | 911 678 399 | 911 678 399 | 0 | 1 017 941 029 | 1 017 941 029 |
@@ -3815,10 +3811,10 @@ Plusieurs mesures sont prises pour corriger cette valeur non atteinte de l’obj
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Niveau et qualité de l’offre de | Prévision LFI |  | 90 965 083 | 90 965 083 |  | 90 965 083 | 90 965 083 |
-| + | soins | Consommation |  | 88 397 659 | 88 397 659 |  | 86 951 516 | 86 951 516 |
-| 03 | Modernisation du système de | Prévision LFI |  | 33 825 270 | 33 825 270 |  | 33 825 270 | 33 825 270 |
-| + | soins | Consommation |  | 34 467 296 | 34 467 296 |  | 34 306 766 | 34 306 766 |
+| 01 | Niveau et qualité de l’offre de soins | Prévision LFI |  | 90 965 083 | 90 965 083 |  | 90 965 083 | 90 965 083 |
+| + |  | Consommation |  | 88 397 659 | 88 397 659 |  | 86 951 516 | 86 951 516 |
+| 03 | Modernisation du système de soins | Prévision LFI |  | 33 825 270 | 33 825 270 |  | 33 825 270 | 33 825 270 |
+| + |  | Consommation |  | 34 467 296 | 34 467 296 |  | 34 306 766 | 34 306 766 |
 | Total des crédits prévus en LFI |  |  |  | 124 790 353 | 124 790 353 |  | 124 790 353 | 124 790 353 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -465 715 | -465 715 | 0 | -465 011 | -465 011 |
 | Total des crédits ouverts |  |  | 0 | 124 324 638 | 124 324 638 | 0 | 124 325 342 | 124 325 342 |

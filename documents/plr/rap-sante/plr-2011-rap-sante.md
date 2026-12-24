@@ -394,24 +394,24 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2011 | 76 964 595 |  | 9 117 000 | 86 081 595 | 86 081 595 |
-| + | publique | Consommation 2011 | 74 365 911 |  | 6 989 063 | 81 354 974 |  |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2011 | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
-| + | santé | Consommation 2011 | 26 408 216 |  | 1 401 743 | 27 809 959 |  |
-| 13 | Prévention des risques infectieux | Prévision LFI 2011 | 1 520 000 |  | 7 768 000 | 9 288 000 | 9 288 000 |
-| + | et des risques liés aux soins | Consommation 2011 | 429 268 |  | 6 896 874 | 7 326 142 |  |
-| 14 | Prévention des maladies | Prévision LFI 2011 | 61 720 000 |  | 7 803 771 | 69 523 771 | 69 523 771 |
-| + | chroniques et qualité de vie des malades | Consommation 2011 | 57 966 716 |  | 6 499 539 | 64 466 255 |  |
-| 15 | Prévention des risques liés à | Prévision LFI 2011 | 18 350 000 |  | 1 240 000 | 19 590 000 | 19 590 000 |
-| + | l’environnement, au travail et à l’alimentation | Consommation 2011 | 15 314 045 |  | 2 662 004 | 17 976 049 |  |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires | Consommation 2011 | 17 701 271 |  | 7 181 723 | 24 882 994 |  |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2011 | 13 170 000 |  | 158 500 | 13 328 500 | 13 328 500 |
-| + | produits de santé et du corps humain | Consommation 2011 | 12 274 191 |  | 119 875 | 12 394 066 |  |
-| 18 | Projets régionaux de santé (libellé | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
-| + | modifié) | Consommation 2011 | 182 235 443 |  |  | 182 235 443 |  |
-| 19 | Modernisation de l’offre de soins | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
-| + | (nouveau) | Consommation 2011 | 7 700 240 |  | 117 810 474 | 125 510 714 |  |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2011 | 76 964 595 |  | 9 117 000 | 86 081 595 | 86 081 595 |
+| + |  | Consommation 2011 | 74 365 911 |  | 6 989 063 | 81 354 974 |  |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2011 | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
+| + |  | Consommation 2011 | 26 408 216 |  | 1 401 743 | 27 809 959 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2011 | 1 520 000 |  | 7 768 000 | 9 288 000 | 9 288 000 |
+| + |  | Consommation 2011 | 429 268 |  | 6 896 874 | 7 326 142 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2011 | 61 720 000 |  | 7 803 771 | 69 523 771 | 69 523 771 |
+| + |  | Consommation 2011 | 57 966 716 |  | 6 499 539 | 64 466 255 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2011 | 18 350 000 |  | 1 240 000 | 19 590 000 | 19 590 000 |
+| + |  | Consommation 2011 | 15 314 045 |  | 2 662 004 | 17 976 049 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
+| + |  | Consommation 2011 | 17 701 271 |  | 7 181 723 | 24 882 994 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2011 | 13 170 000 |  | 158 500 | 13 328 500 | 13 328 500 |
+| + |  | Consommation 2011 | 12 274 191 |  | 119 875 | 12 394 066 |  |
+| 18 | Projets régionaux de santé (libellé modifié) | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
+| + |  | Consommation 2011 | 182 235 443 |  |  | 182 235 443 |  |
+| 19 | Modernisation de l’offre de soins (nouveau) | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
+| + |  | Consommation 2011 | 7 700 240 |  | 117 810 474 | 125 510 714 |  |
 | Total des AE prévues en LFI |  |  | 425 435 819 |  | 158 185 871 | 583 621 690 | 583 621 690 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  |  | -34 208 260 |  | -34 208 260 |  |
@@ -429,24 +429,24 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2011 | 77 274 595 |  | 8 827 000 | 86 101 595 | 86 101 595 |
-| + | publique | Consommation 2011 | 74 393 882 |  | 7 069 063 | 81 462 945 |  |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2011 | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
-| + | santé | Consommation 2011 | 26 309 410 |  | 1 401 743 | 27 711 153 |  |
-| 13 | Prévention des risques infectieux | Prévision LFI 2011 | 1 330 000 |  | 7 958 000 | 9 288 000 | 9 288 000 |
-| + | et des risques liés aux soins | Consommation 2011 | 714 372 |  | 7 660 747 | 8 375 119 |  |
-| 14 | Prévention des maladies | Prévision LFI 2011 | 61 590 000 |  | 7 970 360 | 69 560 360 | 69 560 360 |
-| + | chroniques et qualité de vie des malades | Consommation 2011 | 58 029 770 |  | 6 978 799 | 65 008 569 |  |
-| 15 | Prévention des risques liés à | Prévision LFI 2011 | 18 150 000 |  | 1 240 000 | 19 390 000 | 19 390 000 |
-| + | l’environnement, au travail et à l’alimentation | Consommation 2011 | 15 425 885 | 23 575 | 2 718 504 | 18 167 964 |  |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires | Consommation 2011 | 18 590 917 |  | 7 181 723 | 25 772 640 |  |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2011 | 13 270 000 |  | 158 500 | 13 428 500 | 13 428 500 |
-| + | produits de santé et du corps humain | Consommation 2011 | 12 780 992 |  | 139 875 | 12 920 867 |  |
-| 18 | Projets régionaux de santé (libellé | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
-| + | modifié) | Consommation 2011 | 182 235 443 |  |  | 182 235 443 |  |
-| 19 | Modernisation de l’offre de soins | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
-| + | (nouveau) | Consommation 2011 | 7 792 385 |  | 117 880 474 | 125 672 859 |  |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2011 | 77 274 595 |  | 8 827 000 | 86 101 595 | 86 101 595 |
+| + |  | Consommation 2011 | 74 393 882 |  | 7 069 063 | 81 462 945 |  |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2011 | 30 260 000 |  | 1 397 500 | 31 657 500 | 31 657 500 |
+| + |  | Consommation 2011 | 26 309 410 |  | 1 401 743 | 27 711 153 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2011 | 1 330 000 |  | 7 958 000 | 9 288 000 | 9 288 000 |
+| + |  | Consommation 2011 | 714 372 |  | 7 660 747 | 8 375 119 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2011 | 61 590 000 |  | 7 970 360 | 69 560 360 | 69 560 360 |
+| + |  | Consommation 2011 | 58 029 770 |  | 6 978 799 | 65 008 569 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2011 | 18 150 000 |  | 1 240 000 | 19 390 000 | 19 390 000 |
+| + |  | Consommation 2011 | 15 425 885 | 23 575 | 2 718 504 | 18 167 964 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
+| + |  | Consommation 2011 | 18 590 917 |  | 7 181 723 | 25 772 640 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2011 | 13 270 000 |  | 158 500 | 13 428 500 | 13 428 500 |
+| + |  | Consommation 2011 | 12 780 992 |  | 139 875 | 12 920 867 |  |
+| 18 | Projets régionaux de santé (libellé modifié) | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
+| + |  | Consommation 2011 | 182 235 443 |  |  | 182 235 443 |  |
+| 19 | Modernisation de l’offre de soins (nouveau) | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
+| + |  | Consommation 2011 | 7 792 385 |  | 117 880 474 | 125 672 859 |  |
 | Total des CP prévus en LFI |  |  | 425 325 819 |  | 158 252 460 | 583 578 279 | 583 578 279 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  |  | -31 437 446 |  | -31 437 446 |  |
@@ -466,24 +466,24 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2010 | 78 983 638 |  | 8 943 649 | 87 927 287 | 87 927 287 |
-| + | publique | Consommation 2010 | 78 833 589 |  | 10 844 954 |  | 89 678 543 |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2010 | 34 421 023 |  | 1 278 192 | 35 699 215 | 35 699 215 |
-| + | santé | Consommation 2010 | 33 367 618 |  | 2 095 357 |  | 35 462 975 |
-| 13 | Prévention des risques infectieux | Prévision LFI 2010 | 1 249 773 |  | 10 083 616 | 11 333 389 | 11 333 389 |
-| + | et des risques liés aux soins | Consommation 2010 | 1 120 146 |  | 10 799 474 |  | 11 919 620 |
-| 14 | Prévention des maladies | Prévision LFI 2010 | 44 197 601 |  | 10 751 356 | 54 948 957 | 54 948 957 |
-| + | chroniques et qualité de vie des malades | Consommation 2010 | 41 417 344 |  | 12 435 598 |  | 53 852 942 |
-| 15 | Prévention des risques liés à | Prévision LFI 2010 | 21 374 192 |  | 1 715 958 | 23 090 150 | 23 090 150 |
-| + | l’environnement, au travail et à l’alimentation | Consommation 2010 | 17 044 854 | -1 | 4 616 314 |  | 21 661 167 |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2010 | 47 016 847 |  |  | 47 016 847 | 47 016 847 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires | Consommation 2010 | -4 233 824 | 0 | -29 676 768 |  | -33 910 592 |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2010 | 23 787 165 |  | 104 013 | 23 891 178 | 23 891 178 |
-| + | produits de santé et du corps humain | Consommation 2010 | 22 728 515 |  | 86 461 |  | 22 814 976 |
-| 18 | Projets régionaux de santé (libellé | Prévision LFI 2010 | 43 356 966 |  | 143 367 322 | 186 724 288 | 189 224 288 |
-| + | modifié) | Consommation 2010 | 34 573 685 |  | 143 367 321 |  | 177 941 006 |
-| 19 | Modernisation de l’offre de soins | Prévision LFI 2010 | 13 819 319 |  | 107 460 160 | 121 279 479 | 121 279 479 |
-| + | (nouveau) | Consommation 2010 | 9 394 598 |  | 109 290 577 |  | 118 685 175 |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2010 | 78 983 638 |  | 8 943 649 | 87 927 287 | 87 927 287 |
+| + |  | Consommation 2010 | 78 833 589 |  | 10 844 954 |  | 89 678 543 |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2010 | 34 421 023 |  | 1 278 192 | 35 699 215 | 35 699 215 |
+| + |  | Consommation 2010 | 33 367 618 |  | 2 095 357 |  | 35 462 975 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2010 | 1 249 773 |  | 10 083 616 | 11 333 389 | 11 333 389 |
+| + |  | Consommation 2010 | 1 120 146 |  | 10 799 474 |  | 11 919 620 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2010 | 44 197 601 |  | 10 751 356 | 54 948 957 | 54 948 957 |
+| + |  | Consommation 2010 | 41 417 344 |  | 12 435 598 |  | 53 852 942 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2010 | 21 374 192 |  | 1 715 958 | 23 090 150 | 23 090 150 |
+| + |  | Consommation 2010 | 17 044 854 | -1 | 4 616 314 |  | 21 661 167 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2010 | 47 016 847 |  |  | 47 016 847 | 47 016 847 |
+| + |  | Consommation 2010 | -4 233 824 | 0 | -29 676 768 |  | -33 910 592 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2010 | 23 787 165 |  | 104 013 | 23 891 178 | 23 891 178 |
+| + |  | Consommation 2010 | 22 728 515 |  | 86 461 |  | 22 814 976 |
+| 18 | Projets régionaux de santé (libellé modifié) | Prévision LFI 2010 | 43 356 966 |  | 143 367 322 | 186 724 288 | 189 224 288 |
+| + |  | Consommation 2010 | 34 573 685 |  | 143 367 321 |  | 177 941 006 |
+| 19 | Modernisation de l’offre de soins (nouveau) | Prévision LFI 2010 | 13 819 319 |  | 107 460 160 | 121 279 479 | 121 279 479 |
+| + |  | Consommation 2010 | 9 394 598 |  | 109 290 577 |  | 118 685 175 |
 | Total des AE prévues en LFI |  |  | 308 206 524 |  | 283 704 266 | 591 910 790 | 594 410 790 |
 | Total des AE consommées |  |  | 234 246 525 | -1 | 263 859 288 |  | 498 105 812 |
 <!-- /tableau -->
@@ -498,24 +498,24 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI 2010 | 79 404 795 |  | 8 393 374 | 87 798 169 | 87 798 169 |
-| + | publique | Consommation 2010 | 80 377 216 |  | 11 083 882 |  | 91 461 098 |
-| 12 | Accès à la santé et éducation à la | Prévision LFI 2010 | 34 510 776 |  | 1 280 468 | 35 791 244 | 35 791 244 |
-| + | santé | Consommation 2010 | 33 558 581 |  | 2 095 357 |  | 35 653 938 |
-| 13 | Prévention des risques infectieux | Prévision LFI 2010 | 1 430 893 |  | 10 578 775 | 12 009 668 | 12 009 668 |
-| + | et des risques liés aux soins | Consommation 2010 | 1 335 058 |  | 11 706 805 |  | 13 041 863 |
-| 14 | Prévention des maladies | Prévision LFI 2010 | 44 710 686 |  | 11 505 480 | 56 216 166 | 56 216 166 |
-| + | chroniques et qualité de vie des malades | Consommation 2010 | 41 186 791 |  | 13 142 873 |  | 54 329 664 |
-| 15 | Prévention des risques liés à | Prévision LFI 2010 | 22 282 747 |  | 1 868 111 | 24 150 858 | 24 150 858 |
-| + | l’environnement, au travail et à l’alimentation | Consommation 2010 | 17 137 152 | 0 | 4 864 171 |  | 22 001 323 |
-| 16 | Réponse aux alertes et gestion des | Prévision LFI 2010 | 63 002 302 |  |  | 63 002 302 | 63 002 302 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires | Consommation 2010 | 1 242 812 | 2 100 | -29 659 285 |  | -28 414 373 |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI 2010 | 23 966 404 |  | 104 121 | 24 070 525 | 24 070 525 |
-| + | produits de santé et du corps humain | Consommation 2010 | 23 284 295 |  | 89 000 |  | 23 373 295 |
-| 18 | Projets régionaux de santé (libellé | Prévision LFI 2010 | 43 356 966 |  | 144 316 875 | 187 673 841 | 190 173 841 |
-| + | modifié) | Consommation 2010 | 34 573 685 |  | 143 367 321 |  | 177 941 006 |
-| 19 | Modernisation de l’offre de soins | Prévision LFI 2010 | 14 015 340 |  | 107 460 160 | 121 475 500 | 121 475 500 |
-| + | (nouveau) | Consommation 2010 | 9 130 572 |  | 110 767 633 |  | 119 898 205 |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2010 | 79 404 795 |  | 8 393 374 | 87 798 169 | 87 798 169 |
+| + |  | Consommation 2010 | 80 377 216 |  | 11 083 882 |  | 91 461 098 |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2010 | 34 510 776 |  | 1 280 468 | 35 791 244 | 35 791 244 |
+| + |  | Consommation 2010 | 33 558 581 |  | 2 095 357 |  | 35 653 938 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2010 | 1 430 893 |  | 10 578 775 | 12 009 668 | 12 009 668 |
+| + |  | Consommation 2010 | 1 335 058 |  | 11 706 805 |  | 13 041 863 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2010 | 44 710 686 |  | 11 505 480 | 56 216 166 | 56 216 166 |
+| + |  | Consommation 2010 | 41 186 791 |  | 13 142 873 |  | 54 329 664 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2010 | 22 282 747 |  | 1 868 111 | 24 150 858 | 24 150 858 |
+| + |  | Consommation 2010 | 17 137 152 | 0 | 4 864 171 |  | 22 001 323 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2010 | 63 002 302 |  |  | 63 002 302 | 63 002 302 |
+| + |  | Consommation 2010 | 1 242 812 | 2 100 | -29 659 285 |  | -28 414 373 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2010 | 23 966 404 |  | 104 121 | 24 070 525 | 24 070 525 |
+| + |  | Consommation 2010 | 23 284 295 |  | 89 000 |  | 23 373 295 |
+| 18 | Projets régionaux de santé (libellé modifié) | Prévision LFI 2010 | 43 356 966 |  | 144 316 875 | 187 673 841 | 190 173 841 |
+| + |  | Consommation 2010 | 34 573 685 |  | 143 367 321 |  | 177 941 006 |
+| 19 | Modernisation de l’offre de soins (nouveau) | Prévision LFI 2010 | 14 015 340 |  | 107 460 160 | 121 475 500 | 121 475 500 |
+| + |  | Consommation 2010 | 9 130 572 |  | 110 767 633 |  | 119 898 205 |
 | Total des CP prévus en LFI |  |  | 326 680 909 |  | 285 507 364 | 612 188 273 | 614 688 273 |
 | Total des CP consommés |  |  | 241 826 162 | 2 100 | 267 457 757 |  | 509 286 019 |
 <!-- /tableau -->
@@ -1140,24 +1140,24 @@ L’écart entre la prévision et la réalisation s’explique principalement pa
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Pilotage de la politique de santé | Prévision LFI |  | 86 081 595 | 86 081 595 |  | 86 101 595 | 86 101 595 |
-| + | publique | Consommation |  | 81 354 974 | 81 354 974 |  | 81 462 945 | 81 462 945 |
-| 12 | Accès à la santé et éducation à | Prévision LFI |  | 31 657 500 | 31 657 500 |  | 31 657 500 | 31 657 500 |
-| + | la santé | Consommation |  | 27 809 959 | 27 809 959 |  | 27 711 153 | 27 711 153 |
-| 13 | Prévention des risques | Prévision LFI |  | 9 288 000 | 9 288 000 |  | 9 288 000 | 9 288 000 |
-| + | infectieux et des risques liés aux soins | Consommation |  | 7 326 142 | 7 326 142 |  | 8 375 119 | 8 375 119 |
-| 14 | Prévention des maladies | Prévision LFI |  | 69 523 771 | 69 523 771 |  | 69 560 360 | 69 560 360 |
-| + | chroniques et qualité de vie des malades | Consommation |  | 64 466 255 | 64 466 255 |  | 65 008 569 | 65 008 569 |
-| 15 | Prévention des risques liés à | Prévision LFI |  | 19 590 000 | 19 590 000 |  | 19 390 000 | 19 390 000 |
-| + | l’environnement, au travail et à l’alimentation | Consommation |  | 17 976 049 | 17 976 049 |  | 18 167 964 | 18 167 964 |
-| 16 | Réponse aux alertes et gestion | Prévision LFI |  | 21 300 000 | 21 300 000 |  | 21 300 000 | 21 300 000 |
-| + | des urgences, des situations exceptionnelles et des crises sanitaires | Consommation |  | 24 882 994 | 24 882 994 |  | 25 772 640 | 25 772 640 |
-| 17 | Qualité, sécurité et gestion des | Prévision LFI |  | 13 328 500 | 13 328 500 |  | 13 428 500 | 13 428 500 |
-| + | produits de santé et du corps humain | Consommation |  | 12 394 066 | 12 394 066 |  | 12 920 867 | 12 920 867 |
-| 18 | Projets régionaux de santé | Prévision LFI |  | 189 359 000 | 189 359 000 |  | 189 359 000 | 189 359 000 |
-| + | (libellé modifié) | Consommation |  | 182 235 443 | 182 235 443 |  | 182 235 443 | 182 235 443 |
-| 19 | Modernisation de l’offre de | Prévision LFI |  | 143 493 324 | 143 493 324 |  | 143 493 324 | 143 493 324 |
-| + | soins (nouveau) | Consommation |  | 125 510 714 | 125 510 714 |  | 125 672 859 | 125 672 859 |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI |  | 86 081 595 | 86 081 595 |  | 86 101 595 | 86 101 595 |
+| + |  | Consommation |  | 81 354 974 | 81 354 974 |  | 81 462 945 | 81 462 945 |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI |  | 31 657 500 | 31 657 500 |  | 31 657 500 | 31 657 500 |
+| + |  | Consommation |  | 27 809 959 | 27 809 959 |  | 27 711 153 | 27 711 153 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI |  | 9 288 000 | 9 288 000 |  | 9 288 000 | 9 288 000 |
+| + |  | Consommation |  | 7 326 142 | 7 326 142 |  | 8 375 119 | 8 375 119 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI |  | 69 523 771 | 69 523 771 |  | 69 560 360 | 69 560 360 |
+| + |  | Consommation |  | 64 466 255 | 64 466 255 |  | 65 008 569 | 65 008 569 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI |  | 19 590 000 | 19 590 000 |  | 19 390 000 | 19 390 000 |
+| + |  | Consommation |  | 17 976 049 | 17 976 049 |  | 18 167 964 | 18 167 964 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI |  | 21 300 000 | 21 300 000 |  | 21 300 000 | 21 300 000 |
+| + |  | Consommation |  | 24 882 994 | 24 882 994 |  | 25 772 640 | 25 772 640 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI |  | 13 328 500 | 13 328 500 |  | 13 428 500 | 13 428 500 |
+| + |  | Consommation |  | 12 394 066 | 12 394 066 |  | 12 920 867 | 12 920 867 |
+| 18 | Projets régionaux de santé (libellé modifié) | Prévision LFI |  | 189 359 000 | 189 359 000 |  | 189 359 000 | 189 359 000 |
+| + |  | Consommation |  | 182 235 443 | 182 235 443 |  | 182 235 443 | 182 235 443 |
+| 19 | Modernisation de l’offre de soins (nouveau) | Prévision LFI |  | 143 493 324 | 143 493 324 |  | 143 493 324 | 143 493 324 |
+| + |  | Consommation |  | 125 510 714 | 125 510 714 |  | 125 672 859 | 125 672 859 |
 | Total des crédits prévus en LFI |  |  |  | 583 621 690 | 583 621 690 |  | 583 578 279 | 583 578 279 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -34 208 260 | -34 208 260 | 0 | -31 437 446 | -31 437 446 |
 | Total des crédits ouverts |  |  | 0 | 549 413 430 | 549 413 430 | 0 | 552 140 833 | 552 140 833 |

@@ -507,9 +507,8 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 202
 | + | PLF 2024 | 15 012 909 | \+40,58 % |  | 11 186 509 | \+16,65 % |  |
 | 03 – Dépenses de personnel | LFI 2023 | 65 315 475 |  |  | 65 315 475 |  |  |
 | + | PLF 2024 | 66 271 937 | \+1,46 % |  | 66 271 937 | \+1,46 % |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux | LFI 2023 | 30 800 000 |  |  | 30 800 000 |  |  |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | LFI 2023 | 30 800 000 |  |  | 30 800 000 |  |  |
 | + | PLF 2024 | 30 000 000 | -2,60 % |  | 30 000 000 | -2,60 % |  |
-| + officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 152 668 748 |  |  | 152 596 351 |  |  |
 | + | PLF 2024 | 159 167 436 | \+4,26 % |  | 151 629 490 | -0,63 % |  |
 <!-- /tableau -->

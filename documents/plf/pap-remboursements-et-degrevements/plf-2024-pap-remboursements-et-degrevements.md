@@ -187,30 +187,26 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 | + | PLF 2024 | 2 300 000 000 | -4,17 % |  | 2 300 000 000 | -4,17 % |  |
 | › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 1 518 557 205 |  |  | 1 518 557 205 |  |  |
 | + | PLF 2024 | 1 524 423 588 | \+0,39 % |  | 1 524 423 588 | \+0,39 % |  |
-| › 13-03 – Autres impôts directs et taxes assimilées - | LFI 2023 | 1 865 000 000 |  |  | 1 865 000 000 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2024 | 2 982 719 649 | \+59,93 % |  | 2 982 719 649 | \+59,93 % |  |
-| › 13-04 – Taxe sur la valeur ajoutée - | LFI 2023 | 2 423 478 967 |  |  | 2 423 478 967 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2024 | 4 126 229 999 | \+70,26 % |  | 4 126 229 999 | \+70,26 % |  |
-| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2023 | 679 000 000 |  |  | 679 000 000 |  |  |
+| › 13-03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 1 865 000 000 |  |  | 1 865 000 000 |  |  |
+| + | PLF 2024 | 2 982 719 649 | \+59,93 % |  | 2 982 719 649 | \+59,93 % |  |
+| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 2 423 478 967 |  |  | 2 423 478 967 |  |  |
+| + | PLF 2024 | 4 126 229 999 | \+70,26 % |  | 4 126 229 999 | \+70,26 % |  |
+| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 679 000 000 |  |  | 679 000 000 |  |  |
 | + | PLF 2024 | 680 000 000 | \+0,15 % |  | 680 000 000 | \+0,15 % |  |
-| + Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
 | › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2023 | 760 000 000 |  |  | 760 000 000 |  |  |
 | + | PLF 2024 | 715 757 000 | -5,82 % |  | 715 757 000 | -5,82 % |  |
-| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - | LFI 2023 | 2 840 000 000 |  |  | 2 840 000 000 |  |  |
+| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2023 | 2 840 000 000 |  |  | 2 840 000 000 |  |  |
 | + | PLF 2024 | 1 968 042 369 | -30,70 % |  | 1 968 042 369 | -30,70 % |  |
-| + Admissions en non valeur - Créances liées aux impôts |  |  |  |  |  |  |  |
-| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations | LFI 2023 | 659 000 000 |  |  | 659 000 000 |  |  |
+| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2023 | 659 000 000 |  |  | 659 000 000 |  |  |
 | + | PLF 2024 | 630 000 000 | -4,40 % |  | 630 000 000 | -4,40 % |  |
-| + en paiement, intérêts moratoires, remises de débets |  |  |  |  |  |  |  |
-| › 13-09 – Prélèvement à la source (PAS) : | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
-| + dégrèvements et restitutions | PLF 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
+| › 13-09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
 | 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2023 | 4 586 985 108 |  |  | 4 586 985 108 |  |  |
 | + | PLF 2024 | 4 291 000 000 | -6,45 % |  | 4 291 000 000 | -6,45 % |  |
 | 01 – Contribution économique territoriale et autres impôts économiques | LFI 2023 | 1 992 000 000 |  |  | 1 992 000 000 |  |  |
 | + | PLF 2024 | 1 612 000 000 | -19,08 % |  | 1 612 000 000 | -19,08 % |  |
-| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | LFI 2023 | 1 992 000 000 |  |  | 1 992 000 000 |  |  |
+| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2023 | 1 992 000 000 |  |  | 1 992 000 000 |  |  |
 | + | PLF 2024 | 1 612 000 000 | -19,08 % |  | 1 612 000 000 | -19,08 % |  |
-| + économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
 | 02 – Taxes foncières | LFI 2023 | 1 868 000 000 |  |  | 1 868 000 000 |  |  |
 | + | PLF 2024 | 1 925 000 000 | \+3,05 % |  | 1 925 000 000 | \+3,05 % |  |
 | › 02-01 – Taxes foncières | LFI 2023 | 1 868 000 000 |  |  | 1 868 000 000 |  |  |
@@ -518,15 +514,14 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 2 982 719 649 | 2 982 719 649 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 0 | 2 423 478 967 | 2 423 478 967 | 0 |
 | + | PLF 2024 | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
+| + | PLF 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2023 | 760 000 000 | 0 | 760 000 000 | 0 |
 | + | PLF 2024 | 715 757 000 | 0 | 715 757 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2023 | 2 840 000 000 | 0 | 2 840 000 000 | 0 |
 | + | PLF 2024 | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2023 | 659 000 000 | 0 | 659 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2023 | 659 000 000 | 0 | 659 000 000 | 0 |
 | + | PLF 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
-| + débets |  |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2023 | 0 | 100 000 000 | 100 000 000 | 0 |
 | + | PLF 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
 | Totaux | LFI 2023 | 4 259 000 000 | 122 796 014 673 | 127 055 014 673 | 0 |
@@ -583,15 +578,14 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 2 982 719 649 | 2 982 719 649 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 0 | 2 423 478 967 | 2 423 478 967 | 0 |
 | + | PLF 2024 | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
+| + | PLF 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2023 | 760 000 000 | 0 | 760 000 000 | 0 |
 | + | PLF 2024 | 715 757 000 | 0 | 715 757 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2023 | 2 840 000 000 | 0 | 2 840 000 000 | 0 |
 | + | PLF 2024 | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2023 | 659 000 000 | 0 | 659 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2023 | 659 000 000 | 0 | 659 000 000 | 0 |
 | + | PLF 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
-| + débets |  |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2023 | 0 | 100 000 000 | 100 000 000 | 0 |
 | + | PLF 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
 | Totaux | LFI 2023 | 4 259 000 000 | 122 796 014 673 | 127 055 014 673 | 0 |

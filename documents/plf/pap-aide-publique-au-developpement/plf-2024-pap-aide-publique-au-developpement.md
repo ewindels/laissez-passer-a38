@@ -237,9 +237,8 @@ Cet indicateur fera l’objet d’une réévaluation dans le cadre de la négoci
 | + | PLF 2024 | 703 639 279 | -48,00 % |  | 796 097 862 | -3,55 % |  |
 | 07 – Coopération communautaire | LFI 2023 | 374 066 490 |  |  | 374 066 490 |  |  |
 | + | PLF 2024 | 285 003 004 | -23,81 % |  | 285 003 004 | -23,81 % |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en | LFI 2023 | 161 428 965 |  |  | 161 428 965 |  |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2023 | 161 428 965 |  |  | 161 428 965 |  |  |
 | + | PLF 2024 | 169 447 597 | \+4,97 % |  | 169 447 597 | \+4,97 % |  |
-| + développement" |  |  |  |  |  |  |  |
 | 370 – Restitution des "biens mal acquis" | PLF 2024 | 6 100 806 |  |  | 6 100 806 |  |  |
 | 01 – BMA_Coopération bilatérale | PLF 2024 | 6 100 806 |  |  | 6 100 806 |  |  |
 | Totaux | LFI 2023 | 8 041 706 700 |  |  | 5 923 925 612 |  |  |
@@ -2390,8 +2389,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 550 000 | 703 089 279 | 703 639 279 | 0 |
 | 07 – Coopération communautaire | LFI 2023 | 0 | 0 | 374 066 490 | 374 066 490 | 0 |
 | + | PLF 2024 | 0 | 0 | 285 003 004 | 285 003 004 | 0 |
-| 08 – Dépenses de personnels concourant au programme | LFI 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
-| + "Solidarité à l'égard des pays en développement" | PLF 2024 | 169 447 597 | 0 | 0 | 169 447 597 | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
+| + | PLF 2024 | 169 447 597 | 0 | 0 | 169 447 597 | 0 |
 | Totaux | LFI 2023 | 161 428 965 | 717 133 | 3 892 665 470 | 4 054 811 568 | 0 |
 | + | PLF 2024 | 169 447 597 | 767 133 | 3 239 170 414 | 3 409 385 144 | 0 |
 <!-- /tableau -->
@@ -2409,8 +2408,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 6 465 602 | 789 632 260 | 796 097 862 | 0 |
 | 07 – Coopération communautaire | LFI 2023 | 0 | 0 | 374 066 490 | 374 066 490 | 0 |
 | + | PLF 2024 | 0 | 0 | 285 003 004 | 285 003 004 | 0 |
-| 08 – Dépenses de personnels concourant au programme | LFI 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
-| + "Solidarité à l'égard des pays en développement" | PLF 2024 | 169 447 597 | 0 | 0 | 169 447 597 | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2023 | 161 428 965 | 0 | 0 | 161 428 965 | 0 |
+| + | PLF 2024 | 169 447 597 | 0 | 0 | 169 447 597 | 0 |
 | Totaux | LFI 2023 | 161 428 965 | 6 416 176 | 3 268 170 236 | 3 436 015 377 | 0 |
 | + | PLF 2024 | 169 447 597 | 6 682 735 | 3 258 780 642 | 3 434 910 974 | 0 |
 <!-- /tableau -->

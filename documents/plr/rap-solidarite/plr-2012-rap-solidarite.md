@@ -301,10 +301,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 909 135 |  | 875 449 |  |
 | › 11 Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Prévision LFI y.c. FDC et ADP |  | 5 089 500 |  | 5 089 500 |
 | + | Consommation |  | 4 335 945 |  | 4 354 198 |
-| › 12 Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI y.c. FDC et ADP |  | 14 517 503 |  | 14 517 503 |
-| + (nouveau) | Consommation |  | 14 620 165 |  | 14 650 769 |
-| 13 Soutien du programme égalité entre les hommes et les femmes | Prévision LFI y.c. FDC et ADP |  | 657 378 |  | 657 378 |
-| + (nouveau) | Consommation |  | 585 935 |  | 719 876 |
+| › 12 Promotion des droits, prévention et lutte contre les violences sexistes (nouveau) | Prévision LFI y.c. FDC et ADP |  | 14 517 503 |  | 14 517 503 |
+| + | Consommation |  | 14 620 165 |  | 14 650 769 |
+| 13 Soutien du programme égalité entre les hommes et les femmes (nouveau) | Prévision LFI y.c. FDC et ADP |  | 657 378 |  | 657 378 |
+| + | Consommation |  | 585 935 |  | 719 876 |
 | 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 1 529 629 323 | 1 512 888 081 | 1 526 792 371 | 1 481 361 626 |
 | + | Consommation | 1 508 766 756 | 1 496 629 086 | 1 504 884 555 | 1 480 804 524 |
 | › 01 Fonctions de pilotage et de contrôle | Prévision LFI y.c. FDC et ADP | 64 924 103 | 92 824 652 | 64 924 103 | 92 824 652 |
@@ -614,9 +614,8 @@ Le troisième indicateur confirme cette tendance : seuls 3,9 % des allocataires 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI 2012 |  | 421 972 187 | 421 972 187 | 421 972 187 |
 | + |  | Consommation 2012 |  | 233 368 000 | 233 368 000 |  |
-| 02 | Expérimentation sociale et autres expériences en matière sociale et | Prévision LFI 2012 | 160 000 | 6 049 300 | 6 209 300 | 6 209 300 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI 2012 | 160 000 | 6 049 300 | 6 209 300 | 6 209 300 |
 | + |  | Consommation 2012 | 431 456 | 4 916 856 | 5 348 312 |  |
-| + | d’économie sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 160 000 | 428 021 487 | 428 181 487 | 428 181 487 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -189 440 271 |  | -189 440 271 |  |
@@ -633,9 +632,8 @@ Le troisième indicateur confirme cette tendance : seuls 3,9 % des allocataires 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI 2012 |  | 446 972 187 | 446 972 187 | 446 972 187 |
 | + |  | Consommation 2012 |  | 233 368 000 | 233 368 000 |  |
-| 02 | Expérimentation sociale et autres expériences en matière sociale et | Prévision LFI 2012 | 160 000 | 6 049 300 | 6 209 300 | 6 209 300 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI 2012 | 160 000 | 6 049 300 | 6 209 300 | 6 209 300 |
 | + |  | Consommation 2012 | 328 670 | 5 150 253 | 5 478 923 |  |
-| + | d’économie sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 160 000 | 453 021 487 | 453 181 487 | 453 181 487 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -214 037 271 |  | -214 037 271 |  |
@@ -657,9 +655,8 @@ Le troisième indicateur confirme cette tendance : seuls 3,9 % des allocataires 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI 2011 |  | 686 930 664 | 686 930 664 | 686 930 664 |
 | + |  | Consommation 2011 |  | 511 111 890 |  | 511 111 890 |
-| 02 | Expérimentation sociale et autres expériences en matière sociale et | Prévision LFI 2011 | 230 000 | 4 811 500 | 5 041 500 | 5 041 500 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI 2011 | 230 000 | 4 811 500 | 5 041 500 | 5 041 500 |
 | + |  | Consommation 2011 | 827 375 | 7 678 808 |  | 8 506 183 |
-| + | d’économie sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 230 000 | 691 742 164 | 691 972 164 | 691 972 164 |
 | Total des AE consommées |  |  | 827 375 | 518 790 698 |  | 519 618 073 |
 <!-- /tableau -->
@@ -673,9 +670,8 @@ Le troisième indicateur confirme cette tendance : seuls 3,9 % des allocataires 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI 2011 |  | 686 878 204 | 686 878 204 | 686 878 204 |
 | + |  | Consommation 2011 |  | 511 111 890 |  | 511 111 890 |
-| 02 | Expérimentation sociale et autres expériences en matière sociale et | Prévision LFI 2011 | 230 000 | 4 811 500 | 5 041 500 | 5 041 500 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI 2011 | 230 000 | 4 811 500 | 5 041 500 | 5 041 500 |
 | + |  | Consommation 2011 | 1 739 729 | 6 054 947 |  | 7 794 676 |
-| + | d’économie sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 230 000 | 691 689 704 | 691 919 704 | 691 919 704 |
 | Total des CP consommés |  |  | 1 739 729 | 517 166 837 |  | 518 906 566 |
 <!-- /tableau -->
@@ -819,9 +815,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI |  | 421 972 187 | 421 972 187 |  | 446 972 187 | 446 972 187 |
 | + |  | Consommation |  | 233 368 000 | 233 368 000 |  | 233 368 000 | 233 368 000 |
-| 02 | Expérimentation sociale et autres expériences en matière | Prévision LFI |  | 6 209 300 | 6 209 300 |  | 6 209 300 | 6 209 300 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI |  | 6 209 300 | 6 209 300 |  | 6 209 300 | 6 209 300 |
 | + |  | Consommation |  | 5 348 312 | 5 348 312 |  | 5 478 923 | 5 478 923 |
-| + | sociale et d’économie sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  |  | 428 181 487 | 428 181 487 |  | 453 181 487 | 453 181 487 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -189 440 271 | -189 440 271 | 0 | -214 037 271 | -214 037 271 |
 | Total des crédits ouverts |  |  | 0 | 238 741 216 | 238 741 216 | 0 | 239 144 216 | 239 144 216 |
@@ -1753,12 +1748,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
-| + | dans leur rôle de parents | Consommation 2012 | 327 082 | 10 659 099 | 10 986 181 |  |
-| 02 | Soutien en faveur des familles | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
-| + | monoparentales | Consommation 2012 |  | 7 700 | 7 700 |  |
-| 03 | Protection des enfants et des | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
-| + | familles | Consommation 2012 | 4 604 298 | 220 003 502 | 224 607 800 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
+| + |  | Consommation 2012 | 327 082 | 10 659 099 | 10 986 181 |  |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
+| + |  | Consommation 2012 |  | 7 700 | 7 700 |  |
+| 03 | Protection des enfants et des familles | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
+| + |  | Consommation 2012 | 4 604 298 | 220 003 502 | 224 607 800 |  |
 | Total des AE prévues en LFI |  |  | 2 789 609 | 231 097 183 | 233 886 792 | 233 886 792 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 881 105 |  | \+1 881 105 |  |
@@ -1773,12 +1768,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
-| + | dans leur rôle de parents | Consommation 2012 | 328 482 | 10 691 098 | 11 019 580 |  |
-| 02 | Soutien en faveur des familles | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
-| + | monoparentales | Consommation 2012 |  | 7 700 | 7 700 |  |
-| 03 | Protection des enfants et des | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
-| + | familles | Consommation 2012 | 4 606 724 | 220 040 329 | 224 647 053 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
+| + |  | Consommation 2012 | 328 482 | 10 691 098 | 11 019 580 |  |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
+| + |  | Consommation 2012 |  | 7 700 | 7 700 |  |
+| 03 | Protection des enfants et des familles | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
+| + |  | Consommation 2012 | 4 606 724 | 220 040 329 | 224 647 053 |  |
 | Total des CP prévus en LFI |  |  | 2 789 609 | 231 097 183 | 233 886 792 | 233 886 792 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 971 383 |  | \+1 971 383 |  |
@@ -1798,12 +1793,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2011 |  | 12 799 900 | 12 799 900 | 12 799 900 |
-| + | dans leur rôle de parents | Consommation 2011 | 478 691 | 10 603 116 |  | 11 081 807 |
-| 02 | Soutien en faveur des familles | Prévision LFI 2011 |  | 2 000 | 2 000 | 2 000 |
-| + | monoparentales | Consommation 2011 |  | 1 674 572 |  | 1 674 572 |
-| 03 | Protection des enfants et des | Prévision LFI 2011 | 3 354 002 | 226 433 975 | 229 787 977 | 229 787 977 |
-| + | familles | Consommation 2011 | 12 643 991 | 215 828 739 |  | 228 472 730 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2011 |  | 12 799 900 | 12 799 900 | 12 799 900 |
+| + |  | Consommation 2011 | 478 691 | 10 603 116 |  | 11 081 807 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2011 |  | 2 000 | 2 000 | 2 000 |
+| + |  | Consommation 2011 |  | 1 674 572 |  | 1 674 572 |
+| 03 | Protection des enfants et des familles | Prévision LFI 2011 | 3 354 002 | 226 433 975 | 229 787 977 | 229 787 977 |
+| + |  | Consommation 2011 | 12 643 991 | 215 828 739 |  | 228 472 730 |
 | Total des AE prévues en LFI |  |  | 3 354 002 | 239 235 875 | 242 589 877 | 242 589 877 |
 | Total des AE consommées |  |  | 13 122 682 | 228 106 427 |  | 241 229 109 |
 <!-- /tableau -->
@@ -1815,12 +1810,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2011 |  | 12 799 900 | 12 799 900 | 12 799 900 |
-| + | dans leur rôle de parents | Consommation 2011 | 477 291 | 13 940 039 |  | 14 417 330 |
-| 02 | Soutien en faveur des familles | Prévision LFI 2011 |  | 2 000 | 2 000 | 2 000 |
-| + | monoparentales | Consommation 2011 |  | 1 674 572 |  | 1 674 572 |
-| 03 | Protection des enfants et des | Prévision LFI 2011 | 3 354 002 | 226 416 723 | 229 770 725 | 229 770 725 |
-| + | familles | Consommation 2011 | 12 979 001 | 212 689 359 |  | 225 668 360 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2011 |  | 12 799 900 | 12 799 900 | 12 799 900 |
+| + |  | Consommation 2011 | 477 291 | 13 940 039 |  | 14 417 330 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2011 |  | 2 000 | 2 000 | 2 000 |
+| + |  | Consommation 2011 |  | 1 674 572 |  | 1 674 572 |
+| 03 | Protection des enfants et des familles | Prévision LFI 2011 | 3 354 002 | 226 416 723 | 229 770 725 | 229 770 725 |
+| + |  | Consommation 2011 | 12 979 001 | 212 689 359 |  | 225 668 360 |
 | Total des CP prévus en LFI |  |  | 3 354 002 | 239 218 623 | 242 572 625 | 242 572 625 |
 | Total des CP consommés |  |  | 13 456 292 | 228 303 970 |  | 241 760 262 |
 <!-- /tableau -->
@@ -2055,12 +2050,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI |  | 10 838 250 | 10 838 250 |  | 10 838 250 | 10 838 250 |
-| + | dans leur rôle de parents | Consommation |  | 10 986 181 | 10 986 181 |  | 11 019 580 | 11 019 580 |
-| 02 | Soutien en faveur des familles | Prévision LFI |  | 7 700 | 7 700 |  | 7 700 | 7 700 |
-| + | monoparentales | Consommation |  | 7 700 | 7 700 |  | 7 700 | 7 700 |
-| 03 | Protection des enfants et des | Prévision LFI |  | 223 040 842 | 223 040 842 |  | 223 040 842 | 223 040 842 |
-| + | familles | Consommation |  | 224 607 800 | 224 607 800 |  | 224 647 053 | 224 647 053 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI |  | 10 838 250 | 10 838 250 |  | 10 838 250 | 10 838 250 |
+| + |  | Consommation |  | 10 986 181 | 10 986 181 |  | 11 019 580 | 11 019 580 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI |  | 7 700 | 7 700 |  | 7 700 | 7 700 |
+| + |  | Consommation |  | 7 700 | 7 700 |  | 7 700 | 7 700 |
+| 03 | Protection des enfants et des familles | Prévision LFI |  | 223 040 842 | 223 040 842 |  | 223 040 842 | 223 040 842 |
+| + |  | Consommation |  | 224 607 800 | 224 607 800 |  | 224 647 053 | 224 647 053 |
 | Total des crédits prévus en LFI |  |  |  | 233 886 792 | 233 886 792 |  | 233 886 792 | 233 886 792 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+1 881 105 | \+1 881 105 | 0 | \+1 971 383 | \+1 971 383 |
 | Total des crédits ouverts |  |  | 0 | 235 767 897 | 235 767 897 | 0 | 235 858 175 | 235 858 175 |
@@ -2931,9 +2926,8 @@ Si le ratio reste tout à fait positif, grâce à une qualité de service reconn
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2012 |  | 107 928 969 | 107 928 969 | 107 928 969 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2012 |  | 107 928 969 | 107 928 969 | 107 928 969 |
 | + |  | Consommation 2012 | 1 862 394 | 59 822 105 | 61 684 499 |  |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2012 |  | 2 631 201 500 | 2 631 201 500 | 2 631 201 500 |
 | + |  | Consommation 2012 | 1 095 000 | 2 625 446 500 | 2 626 541 500 |  |
 | 03 | Ressources d’existence | Prévision LFI 2012 |  | 7 770 100 000 | 7 770 100 000 | 7 770 100 000 |
@@ -2958,9 +2952,8 @@ Si le ratio reste tout à fait positif, grâce à une qualité de service reconn
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2012 |  | 82 928 969 | 82 928 969 | 82 928 969 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2012 |  | 82 928 969 | 82 928 969 | 82 928 969 |
 | + |  | Consommation 2012 | 1 853 088 | 61 041 045 | 62 894 133 |  |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2012 |  | 2 629 501 500 | 2 629 501 500 | 2 629 501 500 |
 | + |  | Consommation 2012 | 1 095 000 | 2 625 529 108 | 2 626 624 108 |  |
 | 03 | Ressources d’existence | Prévision LFI 2012 |  | 7 770 100 000 | 7 770 100 000 | 7 770 100 000 |
@@ -2990,9 +2983,8 @@ Si le ratio reste tout à fait positif, grâce à une qualité de service reconn
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2011 |  | 47 953 169 | 47 953 169 | 47 953 169 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2011 |  | 47 953 169 | 47 953 169 | 47 953 169 |
 | + |  | Consommation 2011 | 4 696 826 | 75 716 590 |  | 80 413 416 |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2011 |  | 2 609 204 000 | 2 609 204 000 | 2 609 204 000 |
 | + |  | Consommation 2011 | 1 495 000 | 2 534 778 025 |  | 2 536 273 025 |
 | 03 | Ressources d’existence | Prévision LFI 2011 |  | 7 208 200 000 | 7 208 200 000 | 7 208 200 000 |
@@ -3014,9 +3006,8 @@ Si le ratio reste tout à fait positif, grâce à une qualité de service reconn
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2011 |  | 47 953 169 | 47 953 169 | 47 953 169 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2011 |  | 47 953 169 | 47 953 169 | 47 953 169 |
 | + |  | Consommation 2011 | 4 696 826 | 75 053 160 |  | 79 749 986 |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2011 |  | 2 606 204 000 | 2 606 204 000 | 2 606 204 000 |
 | + |  | Consommation 2011 | 1 095 000 | 2 535 344 311 |  | 2 536 439 311 |
 | 03 | Ressources d’existence | Prévision LFI 2011 |  | 7 208 200 000 | 7 208 200 000 | 7 208 200 000 |
@@ -3372,9 +3363,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (8)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI |  | 107 928 969 | 107 928 969 |  | 82 928 969 | 82 928 969 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI |  | 107 928 969 | 107 928 969 |  | 82 928 969 | 82 928 969 |
 | + |  | Consommation |  | 61 684 499 | 61 684 499 |  | 62 894 133 | 62 894 133 |
-| + | handicapées |  |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI |  | 2 631 201 500 | 2 631 201 500 |  | 2 629 501 500 | 2 629 501 500 |
 | + |  | Consommation |  | 2 626 541 500 | 2 626 541 500 |  | 2 626 624 108 | 2 626 624 108 |
 | 03 | Ressources d’existence | Prévision LFI |  | 7 770 100 000 | 7 770 100 000 |  | 7 770 100 000 | 7 770 100 000 |
@@ -4504,14 +4494,12 @@ En 2012, le taux de réponse de la FNSF s’élève à 56,05 % soit une diminuti
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Consommation 2012 | 619 576 | 3 716 369 | 4 335 945 |  |
-| 12 | Promotion des droits, prévention et | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
-| + | lutte contre les violences sexistes | Consommation 2012 | 1 880 129 | 12 740 036 | 14 620 165 |  |
-| + | (nouveau) |  |  |  |  |  |
-| 13 | Soutien du programme égalité | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
-| + | entre les hommes et les femmes | Consommation 2012 | 557 331 | 28 604 | 585 935 |  |
-| + | (nouveau) |  |  |  |  |  |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
+| + |  | Consommation 2012 | 619 576 | 3 716 369 | 4 335 945 |  |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes (nouveau) | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
+| + |  | Consommation 2012 | 1 880 129 | 12 740 036 | 14 620 165 |  |
+| 13 | Soutien du programme égalité entre les hommes et les femmes (nouveau) | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
+| + |  | Consommation 2012 | 557 331 | 28 604 | 585 935 |  |
 | Total des AE prévues en LFI |  |  | 657 378 | 19 607 003 | 20 264 381 | 20 264 381 |
 | Ouvertures par voie de FDC et ADP |  |  | \+73 205 |  | \+73 205 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -351 054 |  | -351 054 |  |
@@ -4526,14 +4514,12 @@ En 2012, le taux de réponse de la FNSF s’élève à 56,05 % soit une diminuti
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Consommation 2012 | 635 526 | 3 718 672 | 4 354 198 |  |
-| 12 | Promotion des droits, prévention et | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
-| + | lutte contre les violences sexistes | Consommation 2012 | 1 915 229 | 12 735 540 | 14 650 769 |  |
-| + | (nouveau) |  |  |  |  |  |
-| 13 | Soutien du programme égalité | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
-| + | entre les hommes et les femmes | Consommation 2012 | 691 345 | 28 531 | 719 876 |  |
-| + | (nouveau) |  |  |  |  |  |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
+| + |  | Consommation 2012 | 635 526 | 3 718 672 | 4 354 198 |  |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes (nouveau) | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
+| + |  | Consommation 2012 | 1 915 229 | 12 735 540 | 14 650 769 |  |
+| 13 | Soutien du programme égalité entre les hommes et les femmes (nouveau) | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
+| + |  | Consommation 2012 | 691 345 | 28 531 | 719 876 |  |
 | Total des CP prévus en LFI |  |  | 657 378 | 19 607 003 | 20 264 381 | 20 264 381 |
 | Ouvertures par voie de FDC et ADP |  |  | \+73 205 |  | \+73 205 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -228 995 |  | -228 995 |  |
@@ -4553,9 +4539,8 @@ En 2012, le taux de réponse de la FNSF s’élève à 56,05 % soit une diminuti
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI 2011 |  | 511 701 | 511 701 | 511 701 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI 2011 |  | 511 701 | 511 701 | 511 701 |
 | + |  | Consommation 2011 | 43 469 | 252 335 |  | 295 804 |
-| + | décision |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI 2011 |  | 5 069 744 | 5 069 744 | 5 069 744 |
 | + |  | Consommation 2011 | 795 848 | 4 157 964 |  | 4 953 812 |
 | 03 | Égalité en droit et en dignité | Prévision LFI 2011 |  | 14 648 999 | 14 648 999 | 14 648 999 |
@@ -4575,9 +4560,8 @@ En 2012, le taux de réponse de la FNSF s’élève à 56,05 % soit une diminuti
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI 2011 |  | 511 701 | 511 701 | 511 701 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI 2011 |  | 511 701 | 511 701 | 511 701 |
 | + |  | Consommation 2011 | 43 469 | 252 335 |  | 295 804 |
-| + | décision |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI 2011 |  | 5 069 744 | 5 069 744 | 5 069 744 |
 | + |  | Consommation 2011 | 779 898 | 4 154 158 |  | 4 934 056 |
 | 03 | Égalité en droit et en dignité | Prévision LFI 2011 |  | 14 647 612 | 14 647 612 | 14 647 612 |
@@ -4775,13 +4759,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI |  | 5 089 500 | 5 089 500 |  | 5 089 500 | 5 089 500 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Consommation |  | 4 335 945 | 4 335 945 |  | 4 354 198 | 4 354 198 |
-| 12 | Promotion des droits, | Prévision LFI |  | 14 517 503 | 14 517 503 |  | 14 517 503 | 14 517 503 |
-| + | prévention et lutte contre les violences sexistes (nouveau) | Consommation |  | 14 620 165 | 14 620 165 |  | 14 650 769 | 14 650 769 |
-| 13 | Soutien du programme égalité | Prévision LFI |  | 657 378 | 657 378 |  | 657 378 | 657 378 |
-| + | entre les hommes et les femmes | Consommation |  | 585 935 | 585 935 |  | 719 876 | 719 876 |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale (nouveau) | Prévision LFI |  | 5 089 500 | 5 089 500 |  | 5 089 500 | 5 089 500 |
+| + |  | Consommation |  | 4 335 945 | 4 335 945 |  | 4 354 198 | 4 354 198 |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes (nouveau) | Prévision LFI |  | 14 517 503 | 14 517 503 |  | 14 517 503 | 14 517 503 |
+| + |  | Consommation |  | 14 620 165 | 14 620 165 |  | 14 650 769 | 14 650 769 |
+| 13 | Soutien du programme égalité entre les hommes et les femmes (nouveau) | Prévision LFI |  | 657 378 | 657 378 |  | 657 378 | 657 378 |
+| + |  | Consommation |  | 585 935 | 585 935 |  | 719 876 | 719 876 |
 | Total des crédits prévus en LFI |  |  |  | 20 264 381 | 20 264 381 |  | 20 264 381 | 20 264 381 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -277 849 | -277 849 | 0 | -155 790 | -155 790 |
 | Total des crédits ouverts |  |  | 0 | 19 986 532 | 19 986 532 | 0 | 20 108 591 | 20 108 591 |

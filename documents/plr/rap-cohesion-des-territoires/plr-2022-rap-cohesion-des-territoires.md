@@ -777,8 +777,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 91 363 114 | 133 491 941 | 86 042 209 | 124 460 952 |
 | 13 – Soutien aux Opérateurs | Prévision LFI y.c. FdC et AdP | 65 344 907 | 65 329 442 | 65 344 907 | 65 329 442 |
 | + | Consommation | 68 601 450 | 71 168 575 | 68 929 789 | 71 423 703 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte | Prévision LFI y.c. FdC et AdP | 0 | 0 | 22 500 000 | 18 892 107 |
-| + Etat-métropoles | Consommation | -2 342 915 | -18 132 699 | 21 778 083 | 16 261 278 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI y.c. FdC et AdP | 0 | 0 | 22 500 000 | 18 892 107 |
+| + | Consommation | -2 342 915 | -18 132 699 | 21 778 083 | 16 261 278 |
 | 147 – Politique de la ville | Prévision LFI y.c. FdC et AdP | 513 245 065 | 558 330 516 | 513 245 065 | 558 330 516 |
 | + | Consommation | 523 312 931 | 551 494 064 | 523 853 436 | 551 844 722 |
 | 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI y.c. FdC et AdP | 443 371 675 | 490 734 402 | 443 371 675 | 490 734 402 |
@@ -1337,9 +1337,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 | + | Consommation |  | 49 883 806 | 49 883 806 |  | 49 502 995 | 49 502 995 |
 | 12 – Hébergement et logement adapté | Prévision LFI |  | 2 744 885 444 | 2 744 885 444 |  | 2 636 585 444 | 2 636 585 444 |
 | + | Consommation |  | 2 903 876 110 | 2 903 876 110 |  | 2 811 583 118 | 2 811 583 118 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI |  | 9 132 000 | 9 132 000 |  | 9 132 000 | 9 132 000 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI |  | 9 132 000 | 9 132 000 |  | 9 132 000 | 9 132 000 |
 | + | Consommation |  | 22 639 318 | 22 639 318 |  | 24 276 076 | 24 276 076 |
-| + sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 2 785 788 444 | 2 785 788 444 | 0 | 2 677 488 444 | 2 677 488 444 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+252 484 997 | \+252 484 997 |  | \+262 026 144 | \+262 026 144 |
 | Total des crédits ouverts |  | 0 | 3 038 273 441 | 3 038 273 441 | 0 | 2 939 514 588 | 2 939 514 588 |
@@ -2271,9 +2270,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI |  | 13 070 000 000 | 13 070 000 000 |  | 13 070 000 000 | 13 070 000 000 |
 | + | Consommation |  | 13 069 675 218 | 13 069 675 218 |  | 13 070 568 129 | 13 070 568 129 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 9 400 000 | 9 400 000 |  | 9 400 000 | 9 400 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 9 400 000 | 9 400 000 |  | 9 400 000 | 9 400 000 |
 | + | Consommation |  | 8 807 499 | 8 807 499 |  | 8 807 499 | 8 807 499 |
-| + difficulté |  |  |  |  |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 13 079 400 000 | 13 079 400 000 | 0 | 13 079 400 000 | 13 079 400 000 |
@@ -5619,24 +5617,20 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions annexes | Budget initial | 0 | 0 | 0 | 6 000 | 6 000 | 0 | 0 | 6 000 | 6 000 |
 | + | Compte financier * | 0 | 0 | 0 | 6 000 | 6 000 | 0 | 0 | 6 000 | 6 000 |
-| Aides à la pierre (hors enveloppe : actions | Budget initial | 0 | 0 | 0 | 436 709 | 436 709 | 0 | 0 | 436 709 | 436 709 |
+| Aides à la pierre (hors enveloppe : actions annexes, études préalables à la préemption, bonus acquisition) | Budget initial | 0 | 0 | 0 | 436 709 | 436 709 | 0 | 0 | 436 709 | 436 709 |
 | + | Compte financier * | 0 | 0 | 0 | 436 709 | 436 709 | 0 | 0 | 436 709 | 436 709 |
-| + annexes, études préalables à la préemption, bonus acquisition) |  |  |  |  |  |  |  |  |  |  |
 | Aléas contentieux sur recettes | Budget initial | 0 | 0 | 0 | 1 000 | 1 000 | 0 | 0 | 1 000 | 1 000 |
 | + | Compte financier * | 0 | 0 | 0 | 165 | 0 | 0 | 0 | 165 | 0 |
 | Bonus acquisition-amélioration | Budget initial | 0 | 0 | 0 | 23 292 | 23 292 | 0 | 0 | 23 292 | 23 292 |
 | + | Compte financier * | 0 | 0 | 0 | 23 292 | 23 292 | 0 | 0 | 23 292 | 23 292 |
-| Droit de préemption urbain du préfet pour | Budget initial | 0 | 0 | 0 | 15 000 | 15 000 | 0 | 0 | 15 000 | 15 000 |
+| Droit de préemption urbain du préfet pour des opérations en communes carencées (DPU) | Budget initial | 0 | 0 | 0 | 15 000 | 15 000 | 0 | 0 | 15 000 | 15 000 |
 | + | Compte financier * | 0 | 0 | 0 | 15 000 | 15 000 | 0 | 0 | 15 000 | 15 000 |
-| + des opérations en communes carencées |  |  |  |  |  |  |  |  |  |  |
-| + (DPU) |  |  |  |  |  |  |  |  |  |  |
-| Etudes préalables à l'exercice de | Budget initial | 0 | 0 | 0 | 500 | 500 | 0 | 0 | 500 | 500 |
+| Etudes préalables à l'exercice de préemption préfectorale | Budget initial | 0 | 0 | 0 | 500 | 500 | 0 | 0 | 500 | 500 |
 | + | Compte financier * | 0 | 0 | 0 | 500 | 500 | 0 | 0 | 500 | 500 |
-| + préemption préfectorale |  |  |  |  |  |  |  |  |  |  |
 | Financement logements très sociaux + IML | Budget initial | 0 | 0 | 0 | 50 295 | 50 295 | 0 | 0 | 50 295 | 50 295 |
 | + | Compte financier * | 0 | 0 | 0 | 50 296 | 50 296 | 0 | 0 | 50 296 | 50 296 |
-| Reversement à l'Etat | Budget initial | 0 | 0 | 0 | 4 961 | 4 961 | 0 | 0 | 4 961 | 4 961 |
-| + (crédits relance non consommés) | Compte financier * | 0 | 0 | 0 | 4 961 | 4 961 | 0 | 0 | 4 961 | 4 961 |
+| Reversement à l'Etat (crédits relance non consommés) | Budget initial | 0 | 0 | 0 | 4 961 | 4 961 | 0 | 0 | 4 961 | 4 961 |
+| + | Compte financier * | 0 | 0 | 0 | 4 961 | 4 961 | 0 | 0 | 4 961 | 4 961 |
 | Support | Budget initial | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
 | + | Compte financier * | 0 | 5 | 4 | 0 | 0 | 0 | 0 | 5 | 4 |
 | Total | Budget initial | 0 | 10 | 10 | 537 757 | 537 757 | 0 | 0 | 537 767 | 537 767 |
@@ -6282,9 +6276,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation |  | 133 491 941 | 133 491 941 |  | 124 460 952 | 124 460 952 |
 | 13 – Soutien aux Opérateurs | Prévision LFI |  | 65 329 442 | 65 329 442 |  | 65 329 442 | 65 329 442 |
 | + | Consommation |  | 71 168 575 | 71 168 575 |  | 71 423 703 | 71 423 703 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | Prévision LFI |  |  | 0 |  | 18 892 107 | 18 892 107 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | Prévision LFI |  |  | 0 |  | 18 892 107 | 18 892 107 |
 | + | Consommation |  | -18 132 699 | -18 132 699 |  | 16 261 278 | 16 261 278 |
-| + métropoles |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 244 235 164 | 244 235 164 | 0 | 246 990 195 | 246 990 195 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+229 569 230 | \+229 569 230 |  | \+191 866 731 | \+191 866 731 |
 | Total des crédits ouverts |  | 0 | 473 804 394 | 473 804 394 | 0 | 438 856 926 | 438 856 926 |
@@ -9181,8 +9174,8 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 | + | Consommation 2021 | 1 839 029 | 78 534 | 3 062 369 |  | 4 979 931 |
 | 09 – Plan littoral 21 | Prévision LFI 2021 | 150 000 |  | 5 767 372 | 5 917 372 | 5 917 372 |
 | + | Consommation 2021 |  |  | 5 569 206 |  | 5 569 206 |
-| 10 – Fonds interministériel pour la transformation de la | Prévision LFI 2021 |  | 2 099 363 | 9 815 967 | 11 915 330 | 110 115 330 |
-| + Guyane | Consommation 2021 | 805 257 | 24 878 006 | 24 163 548 |  | 49 846 810 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2021 |  | 2 099 363 | 9 815 967 | 11 915 330 | 110 115 330 |
+| + | Consommation 2021 | 805 257 | 24 878 006 | 24 163 548 |  | 49 846 810 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2021 |  |  | 59 491 | 59 491 | 59 491 |
 | + | Consommation 2021 |  |  | 57 111 |  | 57 111 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2021 |  |  | 1 270 091 | 1 270 091 | 1 270 091 |
@@ -9206,8 +9199,8 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 | + | Consommation 2021 | 1 437 219 | 78 534 | 2 248 980 |  | 3 764 733 |
 | 09 – Plan littoral 21 | Prévision LFI 2021 | 100 000 |  | 4 327 454 | 4 427 454 | 4 427 454 |
 | + | Consommation 2021 | 12 966 |  | 4 207 422 |  | 4 220 388 |
-| 10 – Fonds interministériel pour la transformation de la | Prévision LFI 2021 |  | 1 473 137 | 9 840 580 | 11 313 717 | 23 713 717 |
-| + Guyane | Consommation 2021 | 290 783 | 2 700 758 | 11 823 801 |  | 14 815 343 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2021 |  | 1 473 137 | 9 840 580 | 11 313 717 | 23 713 717 |
+| + | Consommation 2021 | 290 783 | 2 700 758 | 11 823 801 |  | 14 815 343 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2021 |  |  | 693 403 | 693 403 | 693 403 |
 | + | Consommation 2021 |  |  | 665 667 |  | 665 667 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2021 |  |  | 1 270 025 | 1 270 025 | 1 270 025 |

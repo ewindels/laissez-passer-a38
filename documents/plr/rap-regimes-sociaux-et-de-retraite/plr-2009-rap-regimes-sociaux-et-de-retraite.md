@@ -180,8 +180,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 5 125 000 | 4 564 000 | 5 125 000 | 4 564 000 |
 | › 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 800 000 | 800 000 | 800 000 | 800 000 |
 | + | Consommation | 624 233 | 603 240 | 628 130 | 603 240 |
-| › 09 Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI y.c. FDC et ADP | 145 500 000 | 21 800 000 | 145 500 000 | 21 800 000 |
-| + "Pensions" | Consommation | 144 772 500 |  | 144 772 500 |  |
+| › 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI y.c. FDC et ADP | 145 500 000 | 21 800 000 | 145 500 000 | 21 800 000 |
+| + | Consommation | 144 772 500 |  | 144 772 500 |  |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -1922,9 +1922,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | + |  | Consommation 2008 |  | 800 000 000 |  | 800 000 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI 2008 |  | 122 000 000 | 122 000 000 | 122 000 000 |
 | + |  | Consommation 2008 |  | 119 000 000 |  | 119 000 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2008 |  | 50 000 | 50 000 | 50 000 |
@@ -1933,9 +1932,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 |  | 5 125 000 |  | 5 125 000 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2008 |  | 800 000 | 800 000 | 800 000 |
 | + |  | Consommation 2008 |  | 624 233 |  | 624 233 |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI 2008 | 145 500 000 |  | 145 500 000 | 145 500 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI 2008 | 145 500 000 |  | 145 500 000 | 145 500 000 |
 | + |  | Consommation 2008 | 144 772 500 |  |  | 144 772 500 |
-| + | "Pensions" |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 145 500 000 | 928 050 000 | 1 073 550 000 | 1 073 550 000 |
 | Total des AE consommées |  |  | 144 772 500 | 924 815 233 |  | 1 069 587 733 |
 <!-- /tableau -->
@@ -1947,9 +1945,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | + |  | Consommation 2008 |  | 800 000 000 |  | 800 000 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI 2008 |  | 122 000 000 | 122 000 000 | 122 000 000 |
 | + |  | Consommation 2008 |  | 119 000 000 |  | 119 000 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2008 |  | 50 000 | 50 000 | 50 000 |
@@ -1958,9 +1955,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 |  | 5 125 000 |  | 5 125 000 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2008 |  | 800 000 | 800 000 | 800 000 |
 | + |  | Consommation 2008 |  | 628 130 |  | 628 130 |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI 2008 | 145 500 000 |  | 145 500 000 | 145 500 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI 2008 | 145 500 000 |  | 145 500 000 | 145 500 000 |
 | + |  | Consommation 2008 | 144 772 500 |  |  | 144 772 500 |
-| + | "Pensions" |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 145 500 000 | 928 050 000 | 1 073 550 000 | 1 073 550 000 |
 | Total des CP consommés |  |  | 144 772 500 | 924 819 130 |  | 1 069 591 630 |
 <!-- /tableau -->
@@ -2260,9 +2256,8 @@ Pour ce qui concerne l’indicateur de coût unitaire d’une primo-liquidation,
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 587 500 000 | 587 500 000 |  | 587 500 000 | 587 500 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 587 500 000 | 587 500 000 |  | 587 500 000 | 587 500 000 |
 | + |  | Consommation |  | 587 500 000 | 587 500 000 |  | 587 500 000 | 587 500 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 121 000 000 | 121 000 000 |  | 121 000 000 | 121 000 000 |
 | + |  | Consommation |  | 121 636 000 | 121 636 000 |  | 121 636 000 | 121 636 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |

@@ -387,8 +387,8 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 | + | PLF 2027 |  | -100,00 % |  | 655 000 000 | -52,34 % |  |
 | 01 – Financements de l'écosystème ESRI et valorisation | LFI 2026 | 450 000 000 |  |  | 642 172 197 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 370 000 000 | -42,38 % |  |
-| 02 – Aides à l'innovation « bottom-up » | LFI 2026 |  |  |  | 647 267 400 |  |  |
-| + (subventions et prêts) | PLF 2027 |  |  |  | 285 000 000 | -55,97 % |  |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2026 |  |  |  | 647 267 400 |  |  |
+| + | PLF 2027 |  |  |  | 285 000 000 | -55,97 % |  |
 | 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2026 |  |  |  | 85 000 000 |  |  |
 | + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | Totaux | LFI 2026 | 450 000 000 |  |  | 4 397 829 332 |  |  |

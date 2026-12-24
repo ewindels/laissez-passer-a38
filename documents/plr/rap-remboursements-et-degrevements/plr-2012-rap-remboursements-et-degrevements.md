@@ -142,9 +142,8 @@ La mission « Remboursements et dégrèvements » comporte deux programmes dont 
 | + | Consommation | 6 205 371 983 | 9 727 196 520 | 6 205 371 983 | 9 701 163 293 |
 | 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 11 128 000 000 | 10 284 500 000 | 11 128 000 000 | 10 284 500 000 |
 | + | Consommation | 11 480 378 256 | 11 474 389 268 | 11 480 378 256 | 11 466 018 019 |
-| › 01 Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la | Prévision LFI y.c. FDC et ADP | 6 458 000 000 | 5 610 000 000 | 6 458 000 000 | 5 610 000 000 |
+| › 01 Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI y.c. FDC et ADP | 6 458 000 000 | 5 610 000 000 | 6 458 000 000 | 5 610 000 000 |
 | + | Consommation | 6 743 364 219 | 6 828 502 306 | 6 743 364 219 | 6 829 144 917 |
-| + taxe professionnelle (libellé modifié) |  |  |  |  |  |
 | › 02 Taxes foncières | Prévision LFI y.c. FDC et ADP | 750 000 000 | 798 500 000 | 750 000 000 | 798 500 000 |
 | + | Consommation | 857 674 465 | 846 448 722 | 857 674 465 | 838 432 361 |
 | › 03 Taxe d’habitation | Prévision LFI y.c. FDC et ADP | 3 400 000 000 | 3 476 000 000 | 3 400 000 000 | 3 476 000 000 |
@@ -980,9 +979,8 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 828 502 306 |  |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2012 | 798 500 000 | 798 500 000 |
 | + |  | Consommation 2012 | 846 448 722 |  |
 | 03 | Taxe d’habitation | Prévision LFI 2012 | 3 476 000 000 | 3 476 000 000 |
@@ -1003,9 +1001,8 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 829 144 917 |  |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2012 | 798 500 000 | 798 500 000 |
 | + |  | Consommation 2012 | 838 432 361 |  |
 | 03 | Taxe d’habitation | Prévision LFI 2012 | 3 476 000 000 | 3 476 000 000 |
@@ -1031,9 +1028,8 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2011 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI 2011 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
 | + |  | Consommation 2011 | 6 122 455 566 | 620 908 653 |  | 6 743 364 219 |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) |  |  |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2011 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + |  | Consommation 2011 | 857 674 465 |  |  | 857 674 465 |
 | 03 | Taxe d’habitation | Prévision LFI 2011 | 3 400 000 000 |  | 3 400 000 000 | 3 400 000 000 |
@@ -1106,9 +1102,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI |  | 5 610 000 000 | 5 610 000 000 |  | 5 610 000 000 | 5 610 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI |  | 5 610 000 000 | 5 610 000 000 |  | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation |  | 6 828 502 306 | 6 828 502 306 |  | 6 829 144 917 | 6 829 144 917 |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) |  |  |  |  |  |  |  |
 | 02 | Taxes foncières | Prévision LFI |  | 798 500 000 | 798 500 000 |  | 798 500 000 | 798 500 000 |
 | + |  | Consommation |  | 846 448 722 | 846 448 722 |  | 838 432 361 | 838 432 361 |
 | 03 | Taxe d’habitation | Prévision LFI |  | 3 476 000 000 | 3 476 000 000 |  | 3 476 000 000 | 3 476 000 000 |

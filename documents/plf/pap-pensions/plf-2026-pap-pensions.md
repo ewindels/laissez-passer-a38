@@ -564,9 +564,8 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 | + | PLF 2026 | 643 061 | \+381,12 % |  | 643 061 | \+381,12 % |  |
 | 04 – Gestion du régime | LFI 2025 | 6 726 036 |  |  | 6 726 036 |  |  |
 | + | PLF 2026 | 6 512 260 | -3,18 % |  | 6 512 260 | -3,18 % |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | LFI 2025 | 56 678 391 |  |  | 56 678 391 |  |  |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | LFI 2025 | 56 678 391 |  |  | 56 678 391 |  |  |
 | + | PLF 2026 | 53 334 345 | -5,90 % |  | 53 334 345 | -5,90 % |  |
-| + (RATOCEM) |  |  |  |  |  |  |  |
 | 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | LFI 2025 | 1 249 961 691 |  |  | 1 249 961 691 |  |  |
 | + | PLF 2026 | 1 170 423 721 | -6,36 % |  | 1 170 423 721 | -6,36 % |  |
 | 01 – Reconnaissance de la Nation | LFI 2025 | 505 813 499 |  |  | 505 813 499 |  |  |
@@ -579,9 +578,8 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 | + | PLF 2026 | 58 719 010 | \+11,23 % |  | 58 719 010 | \+11,23 % |  |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | LFI 2025 | 27 206 |  |  | 27 206 |  |  |
 | + | PLF 2026 | 15 641 | -42,51 % |  | 15 641 | -42,51 % |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes | LFI 2025 | 12 188 694 |  |  | 12 188 694 |  |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | LFI 2025 | 12 188 694 |  |  | 12 188 694 |  |  |
 | + | PLF 2026 | 11 813 897 | -3,07 % |  | 11 813 897 | -3,07 % |  |
-| + d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | LFI 2025 | 62 000 |  |  | 62 000 |  |  |
 | + | PLF 2026 | 58 000 | -6,45 % |  | 58 000 | -6,45 % |  |
 | Totaux | LFI 2025 | 69 339 815 744 |  |  | 69 339 815 744 |  |  |

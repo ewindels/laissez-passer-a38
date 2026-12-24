@@ -747,9 +747,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 0 | 0 |  | 10 000 000 | 10 000 000 |
 | 05 – Constitution d'écoles universitaires de recherche | Prévision LFI |  | 0 | 0 |  | 20 000 000 | 20 000 000 |
 | + | Consommation |  | 0 | 0 |  | 20 000 000 | 20 000 000 |
-| 06 – Créations expérimentales de sociétés universitaires et | Prévision LFI |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
+| 06 – Créations expérimentales de sociétés universitaires et scientifiques | Prévision LFI |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
 | + | Consommation |  | 400 000 000 | 400 000 000 |  | 50 000 000 | 50 000 000 |
-| + scientifiques |  |  |  |  |  |  |  |
 | 07 – Territoires d'innovation pédagogique | Prévision LFI |  | 0 | 0 |  | 30 000 000 | 30 000 000 |
 | + | Consommation |  | 250 000 000 | 250 000 000 |  | 30 000 000 | 30 000 000 |
 | Total des crédits prévus en LFI |  |  | 0 | 0 |  | 142 500 000 | 142 500 000 |
@@ -1330,8 +1329,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI 2018 | 0 | 0 |  | 0 | 0 |
 | + | Consommation 2018 | 100 000 000 | 50 000 000 |  | 150 000 000 |  |
-| 02 – Fonds national post-maturation | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
-| + "Frontier venture" | Consommation 2018 | 500 000 000 |  |  | 500 000 000 |  |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
+| + | Consommation 2018 | 500 000 000 |  |  | 500 000 000 |  |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI 2018 | 0 | 0 | 0 | 0 | 0 |
 | + | Consommation 2018 | 700 000 000 | 400 000 000 | -100 000 000 | 1 000 000 000 |  |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI 2018 |  | 0 |  | 0 | 0 |
@@ -1354,8 +1353,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI 2018 | 0 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation 2018 | 0 | 10 000 000 |  | 10 000 000 |  |
-| 02 – Fonds national post-maturation | Prévision LFI 2018 | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
-| + "Frontier venture" | Consommation 2018 | 100 000 000 |  |  | 100 000 000 |  |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2018 | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2018 | 100 000 000 |  |  | 100 000 000 |  |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI 2018 | 50 000 000 | 20 000 000 | 0 | 70 000 000 | 70 000 000 |
 | + | Consommation 2018 | 50 000 000 | 20 000 000 | 0 | 70 000 000 |  |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI 2018 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
@@ -1487,16 +1486,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Intégration des SATT, incubateurs | Prévision LFI |  | 0 | 0 |  | 10 000 000 | 10 000 000 |
-| + et accélérateurs | Consommation |  | 150 000 000 | 150 000 000 |  | 10 000 000 | 10 000 000 |
-| 02 – Fonds national post-maturation | Prévision LFI |  | 0 | 0 |  | 100 000 000 | 100 000 000 |
-| + "Frontier venture" | Consommation |  | 500 000 000 | 500 000 000 |  | 100 000 000 | 100 000 000 |
-| 03 – Démonstrateurs et territoires | Prévision LFI |  | 0 | 0 |  | 70 000 000 | 70 000 000 |
-| + d'innovation de grande ambition | Consommation |  | 1 000 000 000 | 1 000 000 000 |  | 70 000 000 | 70 000 000 |
-| 04 – Nouveaux écosystèmes | Prévision LFI |  | 0 | 0 |  | 10 000 000 | 10 000 000 |
-| + d'innovation | Consommation |  | -105 000 000 | -105 000 000 |  | 6 000 000 | 6 000 000 |
-| 05 – Accélération du développement des | Prévision LFI |  | 0 | 0 |  | 37 000 000 | 37 000 000 |
-| + écosystèmes d'innovation performants | Consommation |  | 825 000 000 | 825 000 000 |  | 41 000 000 | 41 000 000 |
+| 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI |  | 0 | 0 |  | 10 000 000 | 10 000 000 |
+| + | Consommation |  | 150 000 000 | 150 000 000 |  | 10 000 000 | 10 000 000 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI |  | 0 | 0 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  | 500 000 000 | 500 000 000 |  | 100 000 000 | 100 000 000 |
+| 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI |  | 0 | 0 |  | 70 000 000 | 70 000 000 |
+| + | Consommation |  | 1 000 000 000 | 1 000 000 000 |  | 70 000 000 | 70 000 000 |
+| 04 – Nouveaux écosystèmes d'innovation | Prévision LFI |  | 0 | 0 |  | 10 000 000 | 10 000 000 |
+| + | Consommation |  | -105 000 000 | -105 000 000 |  | 6 000 000 | 6 000 000 |
+| 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI |  | 0 | 0 |  | 37 000 000 | 37 000 000 |
+| + | Consommation |  | 825 000 000 | 825 000 000 |  | 41 000 000 | 41 000 000 |
 | Total des crédits prévus en LFI |  |  | 0 | 0 |  | 227 000 000 | 227 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 370 000 000 | \+2 370 000 000 | 0 | 0 | 0 |
 | Total des crédits ouverts |  | 0 | 2 370 000 000 | 2 370 000 000 | 0 | 227 000 000 | 227 000 000 |

@@ -341,9 +341,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 014 339 887 | 1 145 986 045 | 1 014 339 828 | 1 145 986 104 |
 | 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI y.c. FdC et AdP | 8 000 000 | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation | 7 680 000 | 7 520 000 | 7 680 000 | 7 520 000 |
-| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | Prévision LFI y.c. FdC et AdP | 0 | 1 930 400 000 | 0 | 1 930 400 000 |
+| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 0 | 1 930 400 000 | 0 | 1 930 400 000 |
 | + | Consommation | 1 358 457 945 | 2 120 400 000 | 1 358 457 945 | 2 120 400 000 |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |
 | 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 1 358 457 945 | 190 000 000 | 1 358 457 945 | 190 000 000 |
 | 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP | 0 | 1 930 400 000 | 0 | 1 930 400 000 |
@@ -376,9 +375,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 319 698 | -13 955 | 319 638 | -13 896 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 086 950 000 | 1 220 300 000 | 1 086 950 000 | 1 220 300 000 |
 | + | Consommation | 1 021 700 190 | 1 153 520 000 | 1 021 700 190 | 1 153 520 000 |
-| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | Prévision LFI y.c. FdC et AdP | 0 | 1 930 400 000 | 0 | 1 930 400 000 |
+| 379 – Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 0 | 1 930 400 000 | 0 | 1 930 400 000 |
 | + | Consommation | 1 358 457 945 | 2 120 400 000 | 1 358 457 945 | 2 120 400 000 |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 1 930 400 000 | 0 | 1 930 400 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -3150,9 +3148,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays | Prévision LFI |  |  | 0 |  |  | 0 |
+| 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
-| + tiers |  |  |  |  |  |  |  |
 | 02 – Ségur investissement du PNRR | Prévision LFI |  | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 1 930 400 000 |
 | + | Consommation |  | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 1 930 400 000 |
 | Total des crédits prévus en LFI * |  | 0 | 1 930 400 000 | 1 930 400 000 | 0 | 1 930 400 000 | 1 930 400 000 |

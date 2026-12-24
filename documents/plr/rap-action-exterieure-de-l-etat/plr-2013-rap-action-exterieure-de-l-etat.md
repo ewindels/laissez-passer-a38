@@ -3647,9 +3647,8 @@ France expertise internationale (FEI) L’objectif principal du contrat d’obje
 | + |  | Consommation 2013 |  | 12 433 166 |  | 62 931 859 | 75 365 025 |  |
 | 05 | Agence pour l’enseignement français à l’étranger | Prévision LFI 2013 |  | 425 000 000 |  | 320 497 | 425 320 497 | 425 320 497 |
 | + |  | Consommation 2013 |  | 420 444 486 |  | 874 547 | 421 319 033 |  |
-| 06 | Dépenses de personnel concourant au programme "Diplomatie | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
+| 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
 | + |  | Consommation 2013 | 80 873 139 |  |  |  | 80 873 139 |  |
-| + | culturelle et d’influence" |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 82 172 206 | 525 296 800 |  | 142 000 219 | 749 469 225 | 749 469 225 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 431 855 |  |  | \+2 431 855 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -163 953 | -32 746 627 |  |  | -32 910 580 |  |
@@ -3674,9 +3673,8 @@ France expertise internationale (FEI) L’objectif principal du contrat d’obje
 | + |  | Consommation 2013 |  | 12 448 231 |  | 62 981 298 | 75 429 529 |  |
 | 05 | Agence pour l’enseignement français à l’étranger | Prévision LFI 2013 |  | 425 000 000 |  | 320 497 | 425 320 497 | 425 320 497 |
 | + |  | Consommation 2013 |  | 420 444 486 |  | 874 547 | 421 319 033 |  |
-| 06 | Dépenses de personnel concourant au programme "Diplomatie | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
+| 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
 | + |  | Consommation 2013 | 80 873 139 |  |  |  | 80 873 139 |  |
-| + | culturelle et d’influence" |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 82 172 206 | 525 296 800 |  | 142 000 219 | 749 469 225 | 749 469 225 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 431 855 |  |  | \+2 431 855 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -163 953 | -32 325 398 |  |  | -32 489 351 |  |
@@ -3706,9 +3704,8 @@ France expertise internationale (FEI) L’objectif principal du contrat d’obje
 | + |  | Consommation 2012 |  | 11 050 353 |  | 80 562 786 | 236 |  | 91 613 375 |
 | 05 | Agence pour l’enseignement français à l’étranger | Prévision LFI 2012 |  | 419 508 564 |  | 629 000 |  | 420 137 564 | 420 137 564 |
 | + |  | Consommation 2012 |  | 414 785 547 |  | 416 440 | 4 000 000 |  | 419 201 987 |
-| 06 | Dépenses de personnel concourant au programme | Prévision LFI 2012 | 83 971 135 |  |  |  |  | 83 971 135 | 83 971 135 |
+| 06 | Dépenses de personnel concourant au programme "Diplomatieculturelleet d’influence" | Prévision LFI 2012 | 83 971 135 |  |  |  |  | 83 971 135 | 83 971 135 |
 | + |  | Consommation 2012 | 85 045 091 | 447 |  |  |  |  | 85 045 538 |
-| + | "Diplomatieculturelleet d’influence" |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 83 971 135 | 523 510 386 |  | 144 209 008 |  | 751 690 529 | 751 690 529 |
 | Total des AE consommées |  |  | 85 045 091 | 527 508 218 | 45 795 | 122 807 972 | 4 000 236 |  | 739 407 312 |
 <!-- /tableau -->
@@ -3730,9 +3727,8 @@ France expertise internationale (FEI) L’objectif principal du contrat d’obje
 | + |  | Consommation 2012 |  | 11 031 046 |  | 80 606 325 | 236 |  | 91 637 607 |
 | 05 | Agence pour l’enseignement français à l’étranger | Prévision LFI 2012 |  | 419 508 564 |  | 629 000 |  | 420 137 564 | 420 137 564 |
 | + |  | Consommation 2012 |  | 414 785 547 |  | 416 440 | 4 000 000 |  | 419 201 987 |
-| 06 | Dépenses de personnel concourant au programme | Prévision LFI 2012 | 83 971 135 |  |  |  |  | 83 971 135 | 83 971 135 |
+| 06 | Dépenses de personnel concourant au programme "Diplomatieculturelleet d’influence" | Prévision LFI 2012 | 83 971 135 |  |  |  |  | 83 971 135 | 83 971 135 |
 | + |  | Consommation 2012 | 85 045 091 | 447 |  |  |  |  | 85 045 538 |
-| + | "Diplomatieculturelleet d’influence" |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 83 971 135 | 523 510 386 |  | 144 209 008 |  | 751 690 529 | 751 690 529 |
 | Total des CP consommés |  |  | 85 045 091 | 527 338 953 | 49 981 | 123 748 534 | 4 000 236 |  | 740 182 795 |
 <!-- /tableau -->
@@ -3939,9 +3935,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | Consommation |  | 75 365 025 | 75 365 025 |  | 75 429 529 | 75 429 529 |
 | 05 | Agence pour l’enseignement français à l’étranger | Prévision LFI |  | 425 320 497 | 425 320 497 |  | 425 320 497 | 425 320 497 |
 | + |  | Consommation |  | 421 319 033 | 421 319 033 |  | 421 319 033 | 421 319 033 |
-| 06 | Dépenses de personnel concourant au programme | Prévision LFI | 82 172 206 | 0 | 82 172 206 | 82 172 206 | 0 | 82 172 206 |
+| 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" | Prévision LFI | 82 172 206 | 0 | 82 172 206 | 82 172 206 | 0 | 82 172 206 |
 | + |  | Consommation | 80 873 139 | 0 | 80 873 139 | 80 873 139 | 0 | 80 873 139 |
-| + | "Diplomatie culturelle et d’influence" |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 82 172 206 | 667 297 019 | 749 469 225 | 82 172 206 | 667 297 019 | 749 469 225 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -163 953 | -30 314 772 | -30 478 725 | -163 953 | -29 893 543 | -30 057 496 |
 | Total des crédits ouverts |  |  | 82 008 253 | 636 982 247 | 718 990 500 | 82 008 253 | 637 403 476 | 719 411 729 |
@@ -6217,12 +6212,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de | Prévision LFI | 167 115 109 | 34 401 230 | 201 550 239 | 167 115 109 | 34 401 230 | 201 550 239 |
-| + | qualité aux Français à l’étranger | Consommation | 160 533 934 | 30 420 796 | 190 954 730 | 160 533 934 | 30 884 445 | 191 418 379 |
-| 02 | Accès des élèves français au | Prévision LFI |  | 110 300 000 | 110 300 000 |  | 110 300 000 | 110 300 000 |
-| + | réseau AEFE | Consommation |  | 103 520 404 | 103 520 404 |  | 103 520 404 | 103 520 404 |
-| 03 | Instruction des demandes de | Prévision LFI | 45 379 858 | 0 | 46 115 858 | 45 379 858 | 0 | 46 115 858 |
-| + | visa | Consommation | 54 020 275 | 739 780 | 54 760 055 | 54 020 275 | 431 023 | 54 451 298 |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 167 115 109 | 34 401 230 | 201 550 239 | 167 115 109 | 34 401 230 | 201 550 239 |
+| + |  | Consommation | 160 533 934 | 30 420 796 | 190 954 730 | 160 533 934 | 30 884 445 | 191 418 379 |
+| 02 | Accès des élèves français au réseau AEFE | Prévision LFI |  | 110 300 000 | 110 300 000 |  | 110 300 000 | 110 300 000 |
+| + |  | Consommation |  | 103 520 404 | 103 520 404 |  | 103 520 404 | 103 520 404 |
+| 03 | Instruction des demandes de visa | Prévision LFI | 45 379 858 | 0 | 46 115 858 | 45 379 858 | 0 | 46 115 858 |
+| + |  | Consommation | 54 020 275 | 739 780 | 54 760 055 | 54 020 275 | 431 023 | 54 451 298 |
 | Total des crédits prévus en LFI |  |  | 212 494 967 | 144 701 230 | 357 966 097 | 212 494 967 | 144 701 230 | 357 966 097 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+3 206 575 | -7 668 553 | -4 461 978 | \+3 206 575 | -7 544 529 | -4 337 954 |
 | Total des crédits ouverts |  |  | 215 701 542 | 137 032 677 | 352 734 219 | 215 701 542 | 137 156 701 | 352 858 243 |

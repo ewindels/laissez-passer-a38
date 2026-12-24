@@ -1421,8 +1421,7 @@ La prévision actualisée pour 2020 du PAP 2021 intègre un changement de périm
 | 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |  |
 | Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  |  |  | 0 |  |
 | Total des AE consommées |  | 0 | 0 | 0 | 0 |  |
 <!-- /tableau -->
@@ -1445,8 +1444,7 @@ La prévision actualisée pour 2020 du PAP 2021 intègre un changement de périm
 | 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI 2020 |  | 97 325 000 | 10 000 000 | 107 325 000 | 107 325 000 |
 | + | Consommation 2020 |  | 97 325 000 | 10 000 000 | 107 325 000 |  |
 | Total des CP prévus en LFI |  | 280 000 000 | 297 325 000 | 43 000 000 | 620 325 000 | 620 325 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des CP ouverts 620 325 000 (hors titre 2) |  |  |  |  | 620 325 000 |  |
 | Total des CP consommés |  | 280 000 000 | 297 325 000 | 43 000 000 | 620 325 000 |  |
 <!-- /tableau -->

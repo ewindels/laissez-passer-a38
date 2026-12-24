@@ -424,9 +424,8 @@ Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
 | + | PLF 2025 | 132 538 146 | \+1,13 % |  | 132 538 146 | \+1,13 % |  |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2024 | 62 432 810 |  |  | 62 432 810 |  |  |
 | + | PLF 2025 | 62 412 890 | -0,03 % |  | 62 412 890 | -0,03 % |  |
-| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de | LFI 2024 | 24 966 969 |  |  | 24 966 969 |  |  |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | LFI 2024 | 24 966 969 |  |  | 24 966 969 |  |  |
 | + | PLF 2025 | 31 956 059 | \+27,99 % |  | 31 956 059 | \+27,99 % |  |
-| + l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 5 595 601 895 |  | 51 889 543 | 4 657 119 598 |  | 51 889 543 |
 | + | PLF 2025 | 4 709 255 596 | -15,84 % | 61 909 416 | 4 960 943 626 | \+6,52 % | 61 909 416 |
 <!-- /tableau -->
@@ -1487,9 +1486,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2024 | 187 828 776 | 0 | 0 | 0 | 187 828 776 | 0 |
 | + | PLF 2025 | 198 584 490 | 0 | 0 | 0 | 198 584 490 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2024 | 457 582 313 | 3 795 509 | 0 | 0 | 461 377 822 | 26 500 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2024 | 457 582 313 | 3 795 509 | 0 | 0 | 461 377 822 | 26 500 000 |
 | + | PLF 2025 | 470 444 600 | 3 795 509 | 0 | 0 | 474 240 109 | 30 500 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2024 | 143 356 257 | 0 | 0 | 0 | 143 356 257 | 0 |
 | + | PLF 2025 | 146 835 203 | 0 | 0 | 0 | 146 835 203 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2024 | 794 188 284 | 0 | 0 | 0 | 794 188 284 | 0 |
@@ -1511,9 +1509,8 @@ CREDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2024 | 187 828 776 | 0 | 0 | 0 | 187 828 776 | 0 |
 | + | PLF 2025 | 198 584 490 | 0 | 0 | 0 | 198 584 490 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2024 | 457 582 313 | 3 795 509 | 0 | 0 | 461 377 822 | 26 500 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2024 | 457 582 313 | 3 795 509 | 0 | 0 | 461 377 822 | 26 500 000 |
 | + | PLF 2025 | 470 444 600 | 3 795 509 | 0 | 0 | 474 240 109 | 30 500 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2024 | 143 356 257 | 0 | 0 | 0 | 143 356 257 | 0 |
 | + | PLF 2025 | 146 835 203 | 0 | 0 | 0 | 146 835 203 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2024 | 794 188 284 | 0 | 0 | 0 | 794 188 284 | 0 |
@@ -2943,9 +2940,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 0 | 68 670 672 | 68 670 672 | 0 |
 | 02 – Organisation des élections | LFI 2024 | 18 524 604 | 154 883 372 | 0 | 8 385 000 | 181 792 976 | 0 |
 | + | PLF 2025 | 243 296 | 21 637 586 | 0 | 450 000 | 22 330 882 | 0 |
-| 03 – Commission nationale des comptes de campagne et des financements | LFI 2024 | 5 320 000 | 1 750 336 | 191 268 | 0 | 7 261 604 | 0 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | LFI 2024 | 5 320 000 | 1 750 336 | 191 268 | 0 | 7 261 604 | 0 |
 | + | PLF 2025 | 5 120 000 | 2 221 298 | 0 | 0 | 7 341 298 | 0 |
-| + politiques |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 23 844 604 | 156 633 708 | 191 268 | 77 055 672 | 257 725 252 | 0 |
 | + | PLF 2025 | 5 363 296 | 23 858 884 | 0 | 69 120 672 | 98 342 852 | 0 |
 <!-- /tableau -->
@@ -2961,9 +2957,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 0 | 0 | 68 670 672 | 68 670 672 | 0 |
 | 02 – Organisation des élections | LFI 2024 | 18 524 604 | 153 315 518 | 0 | 8 385 000 | 180 225 122 | 0 |
 | + | PLF 2025 | 243 296 | 22 381 958 | 0 | 450 000 | 23 075 254 | 0 |
-| 03 – Commission nationale des comptes de campagne et des financements | LFI 2024 | 5 320 000 | 3 094 778 | 311 177 | 0 | 8 725 955 | 0 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | LFI 2024 | 5 320 000 | 3 094 778 | 311 177 | 0 | 8 725 955 | 0 |
 | + | PLF 2025 | 5 120 000 | 3 396 618 | 0 | 0 | 8 516 618 | 0 |
-| + politiques |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 23 844 604 | 156 410 296 | 311 177 | 77 055 672 | 257 621 749 | 0 |
 | + | PLF 2025 | 5 363 296 | 25 778 576 | 0 | 69 120 672 | 100 262 544 | 0 |
 <!-- /tableau -->
@@ -3894,9 +3889,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 132 538 146 | 0 | 0 | 0 | 132 538 146 | 0 |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2024 | 0 | 270 000 | 0 | 62 162 810 | 62 432 810 | 0 |
 | + | PLF 2025 | 0 | 350 080 | 0 | 62 062 810 | 62 412 890 | 0 |
-| 11 – Equipements de vidéo-protection et de surveillance électronique du | LFI 2024 | 0 | 0 | 0 | 24 966 969 | 24 966 969 | 0 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | LFI 2024 | 0 | 0 | 0 | 24 966 969 | 24 966 969 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 31 956 059 | 31 956 059 | 0 |
-| + ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 861 202 618 | 503 502 656 | 1 250 688 608 | 89 239 627 | 2 704 633 509 | 12 849 543 |
 | + | PLF 2025 | 880 967 454 | 572 657 495 | 314 932 964 | 96 128 717 | 1 864 686 630 | 18 869 416 |
 <!-- /tableau -->
@@ -3926,9 +3920,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 132 538 146 | 0 | 0 | 0 | 132 538 146 | 0 |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2024 | 0 | 270 000 | 0 | 62 162 810 | 62 432 810 | 0 |
 | + | PLF 2025 | 0 | 350 080 | 0 | 62 062 810 | 62 412 890 | 0 |
-| 11 – Equipements de vidéo-protection et de surveillance électronique du | LFI 2024 | 0 | 0 | 0 | 24 966 969 | 24 966 969 | 0 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | LFI 2024 | 0 | 0 | 0 | 24 966 969 | 24 966 969 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 31 956 059 | 31 956 059 | 0 |
-| + ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 861 202 618 | 538 720 509 | 327 165 469 | 89 239 627 | 1 816 328 223 | 12 849 543 |
 | + | PLF 2025 | 880 967 454 | 523 083 482 | 694 848 823 | 96 128 717 | 2 195 028 476 | 18 869 416 |
 <!-- /tableau -->

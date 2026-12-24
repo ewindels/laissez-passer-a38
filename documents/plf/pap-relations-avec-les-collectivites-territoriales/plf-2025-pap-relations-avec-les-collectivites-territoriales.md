@@ -1064,12 +1064,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | PLF 2025 | 600 751 | 210 000 | 599 751 | 210 000 |
 | + | Prévision indicative 2026 | 600 751 | 210 000 | 599 751 | 210 000 |
 | + | Prévision indicative 2027 | 600 751 | 210 000 | 599 751 | 210 000 |
-| 5 - Dépenses d’investissement | LFI 2024 | 7 699 710 |  | 8 110 162 |  |
+| 5 - Dépenses d’investissement LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | LFI 2024 | 7 699 710 |  | 8 110 162 |  |
 | + | PLF 2025 | 10 138 423 |  | 10 544 673 |  |
-| + LFI 2024 |  |  |  |  |  |
-| + PLF 2025 |  |  |  |  |  |
-| + Prévision indicative 2026 |  |  |  |  |  |
-| + Prévision indicative 2027 |  |  |  |  |  |
 | + | Prévision indicative 2026 | 9 463 912 |  | 9 874 364 |  |
 | + | Prévision indicative 2027 | 7 699 710 |  | 8 110 162 |  |
 | 6 - Dépenses d’intervention | LFI 2024 | 289 240 939 |  | 240 891 242 |  |

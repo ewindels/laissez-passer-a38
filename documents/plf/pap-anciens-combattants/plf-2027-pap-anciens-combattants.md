@@ -170,9 +170,8 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 <!-- tableau id=p012-t193 pages=12-13 lignes="LFI 2026|PLF 2027" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2026 | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2026 | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
 | + | PLF 2027 | 1 528 492 345 | -7,15 % | 23 775 000 | 1 528 492 345 | -7,56 % | 23 775 000 |
-| + Nation |  |  |  |  |  |  |  |
 | 02 – PMI, droits et soutien aux invalides | LFI 2026 | 707 521 654 |  | 50 000 | 714 902 154 |  | 50 000 |
 | + | PLF 2027 | 676 995 455 | -4,31 % | 50 000 | 676 995 455 | -5,30 % | 50 000 |
 | › 02-21 – Droits dérivés liés à l'invalidité | LFI 2026 | 43 215 238 |  | 50 000 | 43 215 238 |  | 50 000 |
@@ -183,8 +182,8 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 | + | PLF 2027 | 27 813 515 | -6,98 % |  | 27 813 515 | -6,98 % |  |
 | › 02-24 – PMI et allocations rattachées | LFI 2026 | 617 275 506 |  |  | 617 275 506 |  |  |
 | + | PLF 2027 | 588 544 824 | -4,65 % |  | 588 544 824 | -4,65 % |  |
-| › 02-25 – Institution nationale des invalides : | LFI 2026 | 14 296 693 |  |  | 21 677 193 |  |  |
-| + subventions | PLF 2027 | 14 437 807 | \+0,99 % |  | 14 437 807 | -33,40 % |  |
+| › 02-25 – Institution nationale des invalides : subventions | LFI 2026 | 14 296 693 |  |  | 21 677 193 |  |  |
+| + | PLF 2027 | 14 437 807 | \+0,99 % |  | 14 437 807 | -33,40 % |  |
 | 03 – Reconnaissance envers le monde combattant | LFI 2026 | 757 902 869 |  |  | 757 902 869 |  |  |
 | + | PLF 2027 | 703 833 627 | -7,13 % |  | 703 833 627 | -7,13 % |  |
 | › 03-31 – Majoration des rentes mutualistes des combattants et victimes de guerre | LFI 2026 | 204 073 226 |  |  | 204 073 226 |  |  |
@@ -193,11 +192,10 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 | + | PLF 2027 | 368 000 |  |  | 368 000 |  |  |
 | › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2026 | 50 000 |  |  | 50 000 |  |  |
 | + | PLF 2027 | 50 000 |  |  | 50 000 |  |  |
-| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants | LFI 2026 | 24 000 000 |  |  | 24 000 000 |  |  |
+| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC-VG) | LFI 2026 | 24 000 000 |  |  | 24 000 000 |  |  |
 | + | PLF 2027 | 22 650 000 | -5,62 % |  | 22 650 000 | -5,62 % |  |
-| + (ONaC-VG) |  |  |  |  |  |  |  |
-| › 03-35 – Office national des combattants (ONaC- | LFI 2026 | 61 086 169 |  |  | 61 086 169 |  |  |
-| + VG) : subventions | PLF 2027 | 58 951 209 | -3,49 % |  | 58 951 209 | -3,49 % |  |
+| › 03-35 – Office national des combattants (ONaC-VG) : subventions | LFI 2026 | 61 086 169 |  |  | 61 086 169 |  |  |
+| + | PLF 2027 | 58 951 209 | -3,49 % |  | 58 951 209 | -3,49 % |  |
 | › 03-38 – Allocation de reconnaissance du combattant | LFI 2026 | 462 245 474 |  |  | 462 245 474 |  |  |
 | + | PLF 2027 | 422 134 311 | -8,68 % |  | 422 134 311 | -8,68 % |  |
 | › 03-39 – Maisons ATHOS | LFI 2026 | 6 080 000 |  |  | 6 080 000 |  |  |
@@ -210,15 +208,12 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 | + | PLF 2027 | 19 995 712 | -22,47 % | 105 000 | 19 995 712 | -22,47 % | 105 000 |
 | › 09-01 – Mémoire & patrimoine mémoriel | LFI 2026 | 24 065 320 |  | 85 000 | 24 065 320 |  | 85 000 |
 | + | PLF 2027 | 18 256 346 | -24,14 % | 105 000 | 18 256 346 | -24,14 % | 105 000 |
-| › 09-02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - | LFI 2026 | 1 727 022 |  |  | 1 727 022 |  |  |
+| › 09-02 – Ordre de la Libération (Conseil national des communes "Compagnon de la Libération") - Subventions | LFI 2026 | 1 727 022 |  |  | 1 727 022 |  |  |
 | + | PLF 2027 | 1 739 366 | \+0,71 % |  | 1 739 366 | \+0,71 % |  |
-| + Subventions |  |  |  |  |  |  |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | LFI 2026 | 76 423 848 |  |  | 76 423 848 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2026 | 76 423 848 |  |  | 76 423 848 |  |  |
 | + | PLF 2027 | 74 044 710 | -3,11 % |  | 74 044 710 | -3,11 % |  |
-| + barbarie pendant la seconde guerre mondiale |  |  |  |  |  |  |  |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des | LFI 2026 | 32 573 652 |  |  | 32 573 652 |  |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2026 | 32 573 652 |  |  | 32 573 652 |  |  |
 | + | PLF 2027 | 31 734 920 | -2,57 % |  | 31 734 920 | -2,57 % |  |
-| + législations antisémites en vigueur pendant l'Occupation |  |  |  |  |  |  |  |
 | 01-01 – Indemnisation des victimes de spoliations | LFI 2026 | 7 862 802 |  |  | 7 862 802 |  |  |
 | + | PLF 2027 | 7 948 288 | \+1,09 % |  | 7 948 288 | \+1,09 % |  |
 | 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2026 | 24 710 850 |  |  | 24 710 850 |  |  |
@@ -240,9 +235,9 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2026 | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2026 | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
 | + | PLF 2027 | 1 528 492 345 | -7,15 % | 23 775 000 | 1 528 492 345 | -7,56 % | 23 775 000 |
-| + Nation | Prévision indicative 2028 | 1 420 121 967 | -7,09 % | 23 783 000 | 1 420 121 967 | -7,09 % | 23 783 000 |
+| + | Prévision indicative 2028 | 1 420 121 967 | -7,09 % | 23 783 000 | 1 420 121 967 | -7,09 % | 23 783 000 |
 | + | Prévision indicative 2029 | 1 346 976 529 | -5,15 % | 23 790 000 | 1 346 976 529 | -5,15 % | 23 790 000 |
 | Titre 3 – Dépenses de fonctionnement | LFI 2026 | 133 103 696 |  | 12 300 000 | 133 103 696 |  | 12 300 000 |
 | + | PLF 2027 | 133 827 194 | \+0,54 % | 23 645 000 | 133 827 194 | \+0,54 % | 23 645 000 |
@@ -256,9 +251,9 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 | + | PLF 2027 | 1 387 535 151 | -8,19 % | 130 000 | 1 387 535 151 | -8,19 % | 130 000 |
 | + | Prévision indicative 2028 | 1 280 481 440 | -7,72 % | 23 783 000 | 1 280 481 440 | -7,72 % | 23 783 000 |
 | + | Prévision indicative 2029 | 1 208 591 927 | -5,61 % | 23 790 000 | 1 208 591 927 | -5,61 % | 23 790 000 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | LFI 2026 | 76 423 848 |  |  | 76 423 848 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2026 | 76 423 848 |  |  | 76 423 848 |  |  |
 | + | PLF 2027 | 74 044 710 | -3,11 % |  | 74 044 710 | -3,11 % |  |
-| + barbarie pendant la seconde guerre mondiale | Prévision indicative 2028 | 72 925 912 | -1,51 % |  | 72 925 912 | -1,51 % |  |
+| + | Prévision indicative 2028 | 72 925 912 | -1,51 % |  | 72 925 912 | -1,51 % |  |
 | + | Prévision indicative 2029 | 71 829 170 | -1,50 % |  | 71 829 170 | -1,50 % |  |
 | › Titre 2 – Dépenses de personnel | LFI 2026 | 1 508 987 |  |  | 1 508 987 |  |  |
 | + | PLF 2027 | 1 594 473 | \+5,67 % |  | 1 594 473 | \+5,67 % |  |
@@ -828,10 +823,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 368 000 | 0 | 368 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2026 | 0 | 50 000 | 0 | 50 000 | 0 |
 | + | PLF 2027 | 0 | 50 000 | 0 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2026 | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
-| + Office national des combattants (ONaC-VG) | PLF 2027 | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
-| › 03.35 – Office national des combattants (ONaC-VG) : | LFI 2026 | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
-| + subventions | PLF 2027 | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC-VG) | LFI 2026 | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
+| + | PLF 2027 | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
+| › 03.35 – Office national des combattants (ONaC-VG) : subventions | LFI 2026 | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
+| + | PLF 2027 | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
 | › 03.38 – Allocation de reconnaissance du combattant | LFI 2026 | 0 | 462 245 474 | 0 | 462 245 474 | 0 |
 | + | PLF 2027 | 0 | 422 134 311 | 0 | 422 134 311 | 0 |
 | › 03.39 – Maisons ATHOS | LFI 2026 | 6 080 000 | 0 | 0 | 6 080 000 | 0 |
@@ -880,10 +875,10 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 368 000 | 0 | 368 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2026 | 0 | 50 000 | 0 | 50 000 | 0 |
 | + | PLF 2027 | 0 | 50 000 | 0 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2026 | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
-| + Office national des combattants (ONaC-VG) | PLF 2027 | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
-| › 03.35 – Office national des combattants (ONaC-VG) : | LFI 2026 | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
-| + subventions | PLF 2027 | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC-VG) | LFI 2026 | 0 | 24 000 000 | 0 | 24 000 000 | 0 |
+| + | PLF 2027 | 0 | 22 650 000 | 0 | 22 650 000 | 0 |
+| › 03.35 – Office national des combattants (ONaC-VG) : subventions | LFI 2026 | 59 636 169 | 0 | 1 450 000 | 61 086 169 | 0 |
+| + | PLF 2027 | 58 951 209 | 0 | 0 | 58 951 209 | 0 |
 | › 03.38 – Allocation de reconnaissance du combattant | LFI 2026 | 0 | 462 245 474 | 0 | 462 245 474 | 0 |
 | + | PLF 2027 | 0 | 422 134 311 | 0 | 422 134 311 | 0 |
 | › 03.39 – Maisons ATHOS | LFI 2026 | 6 080 000 | 0 | 0 | 6 080 000 | 0 |

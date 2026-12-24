@@ -326,16 +326,14 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 | + | PLF 2023 | 184 878 959 | \+36,28 % |  | 184 878 959 | \+36,28 % |  |
 | 08 – Expertise, conseil et inspection | LFI 2022 | 16 651 455 |  |  | 16 651 455 |  |  |
 | + | PLF 2023 | 16 275 320 | -2,26 % |  | 16 275 320 | -2,26 % |  |
-| 13 – Régulation des communications électroniques, des postes et de la distribution de | LFI 2022 | 21 864 198 |  |  | 23 901 751 |  |  |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2022 | 21 864 198 |  |  | 23 901 751 |  |  |
 | + | PLF 2023 | 22 198 685 | \+1,53 % |  | 24 236 238 | \+1,40 % |  |
-| + la presse (ARCEP) |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence | LFI 2022 | 22 859 834 |  |  | 24 159 834 |  |  |
-| + (Autorité de la concurrence) | PLF 2023 | 22 985 014 | \+0,55 % | 5 000 | 24 385 014 | \+0,93 % | 5 000 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2022 | 22 859 834 |  |  | 24 159 834 |  |  |
+| + | PLF 2023 | 22 985 014 | \+0,55 % | 5 000 | 24 385 014 | \+0,93 % | 5 000 |
 | 23 – Industrie et services | LFI 2022 | 637 447 598 |  |  | 639 718 799 |  |  |
 | + | PLF 2023 | 1 041 689 121 | \+63,42 % |  | 1 043 729 121 | \+63,15 % |  |
-| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du | LFI 2022 | 240 763 517 |  |  | 239 425 664 |  |  |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2022 | 240 763 517 |  |  | 239 425 664 |  |  |
 | + | PLF 2023 | 246 836 402 | \+2,52 % | 72 548 | 246 882 791 | \+3,11 % | 72 548 |
-| + consommateur |  |  |  |  |  |  |  |
 | 343 – Plan France Très haut débit | LFI 2022 | 21 801 144 |  |  | 621 801 144 |  |  |
 | + | PLF 2023 | 74 113 790 | \+239,95 % |  | 437 733 772 | -29,60 % |  |
 | 01 – Réseaux d'initiative publique | LFI 2022 |  |  |  | 600 000 000 |  |  |
@@ -354,19 +352,16 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 | + | PLF 2023 | 143 132 791 | \+7,26 % | 4 800 000 | 142 450 669 | \+4,31 % | 4 800 000 |
 | 305 – Stratégies économiques | LFI 2022 | 416 727 562 |  | 1 500 000 | 417 346 126 |  | 1 500 000 |
 | + | PLF 2023 | 714 516 859 | \+71,46 % | 1 500 000 | 715 866 859 | \+71,53 % | 1 500 000 |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le | LFI 2022 | 332 704 863 |  | 1 500 000 | 333 279 863 |  | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2022 | 332 704 863 |  | 1 500 000 | 333 279 863 |  | 1 500 000 |
 | + | PLF 2023 | 624 490 545 | \+87,70 % | 1 500 000 | 625 070 545 | \+87,55 % | 1 500 000 |
-| + cadre national, international et européen |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2022 | 64 820 519 |  |  | 64 820 519 |  |  |
 | + | PLF 2023 | 70 806 314 | \+9,23 % |  | 70 106 314 | \+8,15 % |  |
 | 04 – Économie sociale, solidaire et responsable | LFI 2022 | 19 202 180 |  |  | 19 245 744 |  |  |
 | + | PLF 2023 | 19 220 000 | \+0,09 % |  | 20 690 000 | \+7,50 % |  |
-| 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
+| 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| + Participations financières de l'État » |  |  |  |  |  |  |  |
-| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
+| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2023 | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| + patrimoniales prévues en 2023 |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 3 409 389 315 |  | 9 300 000 | 4 017 609 144 |  | 9 300 000 |
 | + | PLF 2023 | 3 521 026 759 | \+3,27 % | 8 377 548 | 3 887 438 562 | -3,24 % | 8 377 548 |
 <!-- /tableau -->
@@ -446,9 +441,8 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 | + | PLF 2023 | 20 350 000 | \+1,23 % |  | 22 400 000 | \+8,10 % |  |
 | + | Prévision indicative 2024 | 20 250 000 | -0,49 % |  | 24 130 000 | \+7,72 % |  |
 | + | Prévision indicative 2025 | 20 250 000 |  |  | 24 490 000 | \+1,49 % |  |
-| 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
+| 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| + Participations financières de l'État » |  |  |  |  |  |  |  |
 | › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 748 000 000 | -100,00 % |  | 748 000 000 | -100,00 % |  |
 | Totaux | LFI 2022 | 3 409 389 315 |  | 9 300 000 | 4 017 609 144 |  | 9 300 000 |
 | + | PLF 2023 | 3 521 026 759 | \+3,27 % | 8 377 548 | 3 887 438 562 | -3,24 % | 8 377 548 |
@@ -1001,25 +995,20 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | LFI 2022 | 0 | 43 573 000 | 0 | 667 882 509 | 3 700 000 | 715 155 509 | 0 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2022 | 0 | 43 573 000 | 0 | 667 882 509 | 3 700 000 | 715 155 509 | 0 |
 | + | PLF 2023 | 0 | 45 073 000 | 3 700 000 | 689 845 594 | 0 | 738 618 594 | 0 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | LFI 2022 | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2022 | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
 | + | PLF 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | LFI 2022 | 16 562 046 | 89 409 | 0 | 0 | 0 | 16 651 455 | 0 |
 | + | PLF 2023 | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
-| 13 – Régulation des communications électroniques, | LFI 2022 | 16 360 684 | 5 293 514 | 200 000 | 0 | 10 000 | 21 864 198 | 0 |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2022 | 16 360 684 | 5 293 514 | 200 000 | 0 | 10 000 | 21 864 198 | 0 |
 | + | PLF 2023 | 16 618 171 | 5 360 514 | 200 000 | 0 | 20 000 | 22 198 685 | 0 |
-| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2022 | 18 769 764 | 3 660 070 | 430 000 | 0 | 0 | 22 859 834 | 0 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2022 | 18 769 764 | 3 660 070 | 430 000 | 0 | 0 | 22 859 834 | 0 |
 | + | PLF 2023 | 18 885 014 | 3 475 000 | 625 000 | 0 | 0 | 22 985 014 | 5 000 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 23 – Industrie et services | LFI 2022 | 110 567 040 | 6 279 265 | 0 | 520 601 293 | 0 | 637 447 598 | 0 |
 | + | PLF 2023 | 114 763 361 | 36 541 176 | 0 | 890 384 584 | 0 | 1 041 689 121 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2022 | 223 994 444 | 10 883 704 | 0 | 5 885 369 | 0 | 240 763 517 | 0 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2022 | 223 994 444 | 10 883 704 | 0 | 5 885 369 | 0 | 240 763 517 | 0 |
 | + | PLF 2023 | 231 236 387 | 9 714 646 | 0 | 5 885 369 | 0 | 246 836 402 | 72 548 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 386 253 978 | 205 436 430 | 630 000 | 1 194 369 171 | 3 710 000 | 1 790 399 579 | 0 |
 | + | PLF 2023 | 397 688 844 | 279 758 704 | 4 525 000 | 1 591 489 547 | 20 000 | 2 273 482 095 | 77 548 |
 <!-- /tableau -->
@@ -1031,25 +1020,20 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | LFI 2022 | 0 | 44 033 370 | 0 | 667 882 509 | 3 700 000 | 715 615 879 | 0 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2022 | 0 | 44 033 370 | 0 | 667 882 509 | 3 700 000 | 715 615 879 | 0 |
 | + | PLF 2023 | 0 | 45 073 000 | 3 700 000 | 689 845 594 | 0 | 738 618 594 | 0 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | LFI 2022 | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2022 | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
 | + | PLF 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | LFI 2022 | 16 562 046 | 89 409 | 0 | 0 | 0 | 16 651 455 | 0 |
 | + | PLF 2023 | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
-| 13 – Régulation des communications électroniques, | LFI 2022 | 16 360 684 | 7 381 067 | 150 000 | 0 | 10 000 | 23 901 751 | 0 |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2022 | 16 360 684 | 7 381 067 | 150 000 | 0 | 10 000 | 23 901 751 | 0 |
 | + | PLF 2023 | 16 618 171 | 7 398 067 | 200 000 | 0 | 20 000 | 24 236 238 | 0 |
-| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2022 | 18 769 764 | 4 960 070 | 430 000 | 0 | 0 | 24 159 834 | 0 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2022 | 18 769 764 | 4 960 070 | 430 000 | 0 | 0 | 24 159 834 | 0 |
 | + | PLF 2023 | 18 885 014 | 4 845 000 | 655 000 | 0 | 0 | 24 385 014 | 5 000 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 23 – Industrie et services | LFI 2022 | 110 567 040 | 7 050 466 | 0 | 522 101 293 | 0 | 639 718 799 | 0 |
 | + | PLF 2023 | 114 763 361 | 36 541 176 | 0 | 892 424 584 | 0 | 1 043 729 121 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2022 | 223 994 444 | 9 545 851 | 0 | 5 885 369 | 0 | 239 425 664 | 0 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2022 | 223 994 444 | 9 545 851 | 0 | 5 885 369 | 0 | 239 425 664 | 0 |
 | + | PLF 2023 | 231 236 387 | 9 761 035 | 0 | 5 885 369 | 0 | 246 882 791 | 72 548 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 386 253 978 | 208 717 701 | 580 000 | 1 195 869 171 | 3 710 000 | 1 795 130 850 | 0 |
 | + | PLF 2023 | 397 688 844 | 283 212 646 | 4 555 000 | 1 593 529 547 | 20 000 | 2 279 006 037 | 77 548 |
 <!-- /tableau -->
@@ -4953,9 +4937,8 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2022 | 70 004 863 | 261 600 000 | 1 100 000 | 332 704 863 | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2022 | 70 004 863 | 261 600 000 | 1 100 000 | 332 704 863 | 1 500 000 |
 | + | PLF 2023 | 78 670 545 | 544 600 000 | 1 220 000 | 624 490 545 | 1 500 000 |
-| + international et européen |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2022 | 59 720 519 | 5 100 000 | 0 | 64 820 519 | 0 |
 | + | PLF 2023 | 64 786 314 | 6 020 000 | 0 | 70 806 314 | 0 |
 | 04 – Économie sociale, solidaire et responsable | LFI 2022 | 0 | 200 000 | 19 002 180 | 19 202 180 | 0 |
@@ -4971,9 +4954,8 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2022 | 70 004 863 | 261 600 000 | 1 675 000 | 333 279 863 | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2022 | 70 004 863 | 261 600 000 | 1 675 000 | 333 279 863 | 1 500 000 |
 | + | PLF 2023 | 78 670 545 | 544 600 000 | 1 800 000 | 625 070 545 | 1 500 000 |
-| + international et européen |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2022 | 59 720 519 | 5 100 000 | 0 | 64 820 519 | 0 |
 | + | PLF 2023 | 64 786 314 | 5 320 000 | 0 | 70 106 314 | 0 |
 | 04 – Économie sociale, solidaire et responsable | LFI 2022 | 0 | 200 000 | 19 045 744 | 19 245 744 | 0 |

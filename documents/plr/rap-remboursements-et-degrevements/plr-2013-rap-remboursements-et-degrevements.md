@@ -163,9 +163,8 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 | + | Consommation | 9 727 196 520 | 10 164 814 722 | 9 701 163 293 | 10 187 669 444 |
 | 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
 | + | Consommation | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
-| › 01 Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la | Prévision LFI y.c. FDC et ADP | 5 610 000 000 | 5 979 000 000 | 5 610 000 000 | 5 979 000 000 |
+| › 01 Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI y.c. FDC et ADP | 5 610 000 000 | 5 979 000 000 | 5 610 000 000 | 5 979 000 000 |
 | + | Consommation | 6 828 502 306 | 6 868 738 857 | 6 829 144 917 | 6 868 385 435 |
-| + taxe professionnelle |  |  |  |  |  |
 | › 02 Taxes foncières | Prévision LFI y.c. FDC et ADP | 798 500 000 | 856 900 000 | 798 500 000 | 856 900 000 |
 | + | Consommation | 846 448 722 | 835 560 664 | 838 432 361 | 843 588 880 |
 | › 03 Taxe d’habitation | Prévision LFI y.c. FDC et ADP | 3 476 000 000 | 3 697 000 000 | 3 476 000 000 | 3 697 000 000 |
@@ -752,10 +751,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p029-t113 pages=29 lignes="Prévision LFI|Consommation" -->
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 13-07 Autres remboursements et | Prévision LFI |  | 1 885 000 000 | 1 885 000 000 |  | 1 885 000 000 | 1 885 000 000 |
-| + dégrèvements liés à la gestion des produits de l’Etat - Admissions en non valeur - Créances liées aux impôts | Consommation |  | 2 155 751 503 | 2 155 751 503 |  | 2 152 751 279 | 2 152 751 279 |
-| 13-08 Autres remboursements et | Prévision LFI |  | 996 051 000 | 996 051 000 |  | 996 051 000 | 996 051 000 |
-| + dégrèvements liés à la gestion des produits de l’Etat - Dations en paiement, intérêts moratoires, remises de débets | Consommation |  | 405 415 959 | 405 415 959 |  | 406 724 999 | 406 724 999 |
+| 13-07 Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat - Admissions en non valeur - Créances liées aux impôts | Prévision LFI |  | 1 885 000 000 | 1 885 000 000 |  | 1 885 000 000 | 1 885 000 000 |
+| + | Consommation |  | 2 155 751 503 | 2 155 751 503 |  | 2 152 751 279 | 2 152 751 279 |
+| 13-08 Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI |  | 996 051 000 | 996 051 000 |  | 996 051 000 | 996 051 000 |
+| + | Consommation |  | 405 415 959 | 405 415 959 |  | 406 724 999 | 406 724 999 |
 | Total des crédits prévus en LFI |  |  | 85 240 591 000 | 85 240 591 000 |  | 85 240 591 000 | 85 240 591 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -9 176 066 000 | -9 176 066 000 |  | -9 176 066 000 | -9 176 066 000 |
 | Total des crédits ouverts |  |  | 76 064 525 000 | 76 064 525 000 |  | 76 064 525 000 | 76 064 525 000 |
@@ -1154,9 +1153,8 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
 | + |  | Consommation 2013 | 6 868 738 857 |  |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2013 | 856 900 000 | 856 900 000 |
 | + |  | Consommation 2013 | 835 560 664 |  |
 | 03 | Taxe d’habitation | Prévision LFI 2013 | 3 697 000 000 | 3 697 000 000 |
@@ -1177,9 +1175,8 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
 | + |  | Consommation 2013 | 6 868 385 435 |  |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2013 | 856 900 000 | 856 900 000 |
 | + |  | Consommation 2013 | 843 588 880 |  |
 | 03 | Taxe d’habitation | Prévision LFI 2013 | 3 697 000 000 | 3 697 000 000 |
@@ -1205,9 +1202,8 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 828 502 306 | 6 828 502 306 |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2012 | 798 500 000 | 798 500 000 |
 | + |  | Consommation 2012 | 846 448 722 | 846 448 722 |
 | 03 | Taxe d’habitation | Prévision LFI 2012 | 3 476 000 000 | 3 476 000 000 |
@@ -1225,9 +1221,8 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 829 144 917 | 6 829 144 917 |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2012 | 798 500 000 | 798 500 000 |
 | + |  | Consommation 2012 | 838 432 361 | 838 432 361 |
 | 03 | Taxe d’habitation | Prévision LFI 2012 | 3 476 000 000 | 3 476 000 000 |
@@ -1296,9 +1291,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI |  | 5 979 000 000 | 5 979 000 000 |  | 5 979 000 000 | 5 979 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI |  | 5 979 000 000 | 5 979 000 000 |  | 5 979 000 000 | 5 979 000 000 |
 | + |  | Consommation |  | 6 868 738 857 | 6 868 738 857 |  | 6 868 385 435 | 6 868 385 435 |
-| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
 | 02 | Taxes foncières | Prévision LFI |  | 856 900 000 | 856 900 000 |  | 856 900 000 | 856 900 000 |
 | + |  | Consommation |  | 835 560 664 | 835 560 664 |  | 843 588 880 | 843 588 880 |
 | 03 | Taxe d’habitation | Prévision LFI |  | 3 697 000 000 | 3 697 000 000 |  | 3 697 000 000 | 3 697 000 000 |

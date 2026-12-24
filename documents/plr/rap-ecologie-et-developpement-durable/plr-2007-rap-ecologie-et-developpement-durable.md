@@ -954,9 +954,8 @@ Concernant la pollution par les nitrates, les résultats de 2007 reprennent les 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des risques technologiques et des | Prévision LFI |  | 61 048 927 | 61 048 927 |  | 63 048 927 | 63 048 927 |
+| 01 | Prévention des risques technologiques et des pollutions | Prévision LFI |  | 61 048 927 | 61 048 927 |  | 63 048 927 | 63 048 927 |
 | + |  | Consommation |  | 17 335 681 | 17 335 681 |  | 54 527 967 | 54 527 967 |
-| + | pollutions |  |  |  |  |  |  |  |
 | 02 | Prévention des risques naturels | Prévision LFI |  | 11 027 453 | 11 027 453 |  | 9 357 453 | 29 357 453 |
 | + |  | Consommation |  | 16 435 455 | 16 435 455 |  | 20 496 386 | 20 496 386 |
 | 03 | Gestion des crues | Prévision LFI |  | 49 164 189 | 51 512 689 |  | 43 067 324 | 70 415 824 |
@@ -2253,14 +2252,14 @@ Enfin, les agences de l’eau et l’ONEMA apporteront leur soutien financier au
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | Prévision LFI 2007 | 39 562 672 | 490 000 | 1 777 100 | 41 829 772 | 43 331 272 |
-| + | écologique de l’eau et des milieux aquatiques | Consommation 2007 | 36 524 085 | 161 341 | 2 549 717 | 39 235 143 |  |
-| 02 | Gouvernance dans le domaine de | Prévision LFI 2007 | 4 887 759 | 170 000 | 1 769 000 | 6 826 759 | 6 826 759 |
-| + | l’eau | Consommation 2007 | 4 774 149 | 1 338 816 | 2 053 863 | 8 166 828 |  |
-| 03 | Développement du réseau des | Prévision LFI 2007 | 50 067 000 |  | 15 163 379 | 65 230 379 | 65 230 379 |
-| + | espaces réglementés au titre de la nature et des paysages | Consommation 2007 | 54 967 734 | 493 644 | 12 365 670 | 67 827 048 |  |
-| 04 | Incitation à la gestion durable du | Prévision LFI 2007 | 37 415 000 |  | 48 264 448 | 85 679 448 | 85 679 448 |
-| + | patrimoine naturel | Consommation 2007 | 31 684 649 | 1 181 565 | 41 186 841 | 74 053 055 |  |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | Prévision LFI 2007 | 39 562 672 | 490 000 | 1 777 100 | 41 829 772 | 43 331 272 |
+| + |  | Consommation 2007 | 36 524 085 | 161 341 | 2 549 717 | 39 235 143 |  |
+| 02 | Gouvernance dans le domaine de l’eau | Prévision LFI 2007 | 4 887 759 | 170 000 | 1 769 000 | 6 826 759 | 6 826 759 |
+| + |  | Consommation 2007 | 4 774 149 | 1 338 816 | 2 053 863 | 8 166 828 |  |
+| 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | Prévision LFI 2007 | 50 067 000 |  | 15 163 379 | 65 230 379 | 65 230 379 |
+| + |  | Consommation 2007 | 54 967 734 | 493 644 | 12 365 670 | 67 827 048 |  |
+| 04 | Incitation à la gestion durable du patrimoine naturel | Prévision LFI 2007 | 37 415 000 |  | 48 264 448 | 85 679 448 | 85 679 448 |
+| + |  | Consommation 2007 | 31 684 649 | 1 181 565 | 41 186 841 | 74 053 055 |  |
 | Totaux des AE prévues en LFI |  |  | 131 932 431 | 660 000 | 66 973 927 | 199 566 358 | 201 067 858 |
 | Ouvertures par voie de FDC et ADP |  |  | \+988 199 |  |  | \+988 199 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 467 265 |  |  | -7 467 265 |  |
@@ -2275,14 +2274,14 @@ Enfin, les agences de l’eau et l’ONEMA apporteront leur soutien financier au
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | Prévision LFI 2007 | 31 957 672 | 430 000 | 4 132 900 | 36 520 572 | 38 022 072 |
-| + | écologique de l’eau et des milieux aquatiques | Consommation 2007 | 27 794 917 | 299 866 | 7 440 464 | 35 535 247 |  |
-| 02 | Gouvernance dans le domaine de | Prévision LFI 2007 | 5 327 759 | 170 000 | 1 269 000 | 6 766 759 | 6 766 759 |
-| + | l’eau | Consommation 2007 | 4 864 724 | 882 802 | 2 325 474 | 8 073 000 |  |
-| 03 | Développement du réseau des | Prévision LFI 2007 | 48 067 000 |  | 15 792 809 | 63 859 809 | 63 859 809 |
-| + | espaces réglementés au titre de la nature et des paysages | Consommation 2007 | 57 140 562 | 151 000 | 11 232 586 | 68 524 148 |  |
-| 04 | Incitation à la gestion durable du | Prévision LFI 2007 | 35 935 500 |  | 44 584 518 | 80 520 018 | 80 520 018 |
-| + | patrimoine naturel | Consommation 2007 | 30 296 305 | 711 388 | 37 797 801 | 68 805 494 |  |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | Prévision LFI 2007 | 31 957 672 | 430 000 | 4 132 900 | 36 520 572 | 38 022 072 |
+| + |  | Consommation 2007 | 27 794 917 | 299 866 | 7 440 464 | 35 535 247 |  |
+| 02 | Gouvernance dans le domaine de l’eau | Prévision LFI 2007 | 5 327 759 | 170 000 | 1 269 000 | 6 766 759 | 6 766 759 |
+| + |  | Consommation 2007 | 4 864 724 | 882 802 | 2 325 474 | 8 073 000 |  |
+| 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | Prévision LFI 2007 | 48 067 000 |  | 15 792 809 | 63 859 809 | 63 859 809 |
+| + |  | Consommation 2007 | 57 140 562 | 151 000 | 11 232 586 | 68 524 148 |  |
+| 04 | Incitation à la gestion durable du patrimoine naturel | Prévision LFI 2007 | 35 935 500 |  | 44 584 518 | 80 520 018 | 80 520 018 |
+| + |  | Consommation 2007 | 30 296 305 | 711 388 | 37 797 801 | 68 805 494 |  |
 | Totaux des CP prévus en LFI |  |  | 121 287 931 | 600 000 | 65 779 227 | 187 667 158 | 189 168 658 |
 | Ouvertures par voie de FDC et ADP |  |  | \+988 199 |  |  | \+988 199 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -5 290 521 |  |  | -5 290 521 |  |
@@ -2302,14 +2301,14 @@ Enfin, les agences de l’eau et l’ONEMA apporteront leur soutien financier au
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | Prévision LFI 2006 | 29 903 230 | 1 957 000 | 1 358 000 | 33 218 230 | 34 778 230 |
-| + | écologique de l’eau et des milieux aquatiques | Consommation 2006 | 27 866 095 | 1 240 310 | 4 165 725 |  | 33 272 130 |
-| 02 | Gouvernance dans le domaine de | Prévision LFI 2006 | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
-| + | l’eau | Consommation 2006 | 6 470 774 | 48 438 | 2 058 216 |  | 8 577 428 |
-| 03 | Développement du réseau des | Prévision LFI 2006 | 32 128 778 | 500 000 | 13 010 500 | 45 639 278 | 45 639 278 |
-| + | espaces réglementés au titre de la nature et des paysages | Consommation 2006 | 37 727 385 | 391 563 | 11 224 086 |  | 49 343 034 |
-| 04 | Incitation à la gestion durable du | Prévision LFI 2006 | 36 678 723 |  | 44 638 481 | 81 317 204 | 81 317 204 |
-| + | patrimoine naturel | Consommation 2006 | 31 398 023 | 922 006 | 35 077 012 |  | 67 397 041 |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | Prévision LFI 2006 | 29 903 230 | 1 957 000 | 1 358 000 | 33 218 230 | 34 778 230 |
+| + |  | Consommation 2006 | 27 866 095 | 1 240 310 | 4 165 725 |  | 33 272 130 |
+| 02 | Gouvernance dans le domaine de l’eau | Prévision LFI 2006 | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
+| + |  | Consommation 2006 | 6 470 774 | 48 438 | 2 058 216 |  | 8 577 428 |
+| 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | Prévision LFI 2006 | 32 128 778 | 500 000 | 13 010 500 | 45 639 278 | 45 639 278 |
+| + |  | Consommation 2006 | 37 727 385 | 391 563 | 11 224 086 |  | 49 343 034 |
+| 04 | Incitation à la gestion durable du patrimoine naturel | Prévision LFI 2006 | 36 678 723 |  | 44 638 481 | 81 317 204 | 81 317 204 |
+| + |  | Consommation 2006 | 31 398 023 | 922 006 | 35 077 012 |  | 67 397 041 |
 | Totaux des AE prévues en LFI |  |  | 104 142 453 | 2 457 000 | 60 803 981 | 167 403 434 | 168 963 434 |
 | Totaux des AE consommées |  |  | 103 462 277 | 2 602 317 | 52 525 039 |  | 158 589 633 |
 <!-- /tableau -->
@@ -2321,14 +2320,14 @@ Enfin, les agences de l’eau et l’ONEMA apporteront leur soutien financier au
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | Prévision LFI 2006 | 29 307 230 | 3 257 000 | 3 912 383 | 36 476 613 | 38 036 613 |
-| + | écologique de l’eau et des milieux aquatiques | Consommation 2006 | 27 262 682 | 2 249 108 | 6 404 906 |  | 35 916 696 |
-| 02 | Gouvernance dans le domaine de | Prévision LFI 2006 | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
-| + | l’eau | Consommation 2006 | 4 813 209 |  | 1 762 944 |  | 6 576 153 |
-| 03 | Développement du réseau des | Prévision LFI 2006 | 30 915 525 | 500 000 | 12 639 930 | 44 055 455 | 44 055 455 |
-| + | espaces réglementés au titre de la nature et des paysages | Consommation 2006 | 33 547 533 | 87 544 | 13 168 822 |  | 46 803 899 |
-| 04 | Incitation à la gestion durable du | Prévision LFI 2006 | 34 548 723 |  | 31 882 400 | 66 431 123 | 66 431 123 |
-| + | patrimoine naturel | Consommation 2006 | 31 242 092 | 370 039 | 32 895 851 |  | 64 507 982 |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | Prévision LFI 2006 | 29 307 230 | 3 257 000 | 3 912 383 | 36 476 613 | 38 036 613 |
+| + |  | Consommation 2006 | 27 262 682 | 2 249 108 | 6 404 906 |  | 35 916 696 |
+| 02 | Gouvernance dans le domaine de l’eau | Prévision LFI 2006 | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
+| + |  | Consommation 2006 | 4 813 209 |  | 1 762 944 |  | 6 576 153 |
+| 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | Prévision LFI 2006 | 30 915 525 | 500 000 | 12 639 930 | 44 055 455 | 44 055 455 |
+| + |  | Consommation 2006 | 33 547 533 | 87 544 | 13 168 822 |  | 46 803 899 |
+| 04 | Incitation à la gestion durable du patrimoine naturel | Prévision LFI 2006 | 34 548 723 |  | 31 882 400 | 66 431 123 | 66 431 123 |
+| + |  | Consommation 2006 | 31 242 092 | 370 039 | 32 895 851 |  | 64 507 982 |
 | Totaux des CP prévus en LFI |  |  | 100 203 200 | 3 757 000 | 50 231 713 | 154 191 913 | 155 751 913 |
 | Totaux des CP consommés |  |  | 96 865 516 | 2 706 691 | 54 232 523 |  | 153 804 730 |
 <!-- /tableau -->
@@ -2735,14 +2734,14 @@ Le sous-indicateur 2 vise à mesurer l’efficience des mesures contractuelles N
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | Prévision LFI |  | 41 829 772 | 43 331 272 |  | 36 520 572 | 38 022 072 |
-| + | écologique de l’eau et des milieux aquatiques | Consommation |  | 39 235 143 | 39 235 143 |  | 35 535 247 | 35 535 247 |
-| 02 | Gouvernance dans le domaine | Prévision LFI |  | 6 826 759 | 6 826 759 |  | 6 766 759 | 6 766 759 |
-| + | de l’eau | Consommation |  | 8 166 828 | 8 166 828 |  | 8 073 000 | 8 073 000 |
-| 03 | Développement du réseau des | Prévision LFI |  | 65 230 379 | 65 230 379 |  | 63 859 809 | 63 859 809 |
-| + | espaces réglementés au titre de la nature et des paysages | Consommation |  | 67 827 048 | 67 827 048 |  | 68 524 148 | 68 524 148 |
-| 04 | Incitation à la gestion durable | Prévision LFI |  | 85 679 448 | 85 679 448 |  | 80 520 018 | 80 520 018 |
-| + | du patrimoine naturel | Consommation |  | 74 053 055 | 74 053 055 |  | 68 805 494 | 68 805 494 |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | Prévision LFI |  | 41 829 772 | 43 331 272 |  | 36 520 572 | 38 022 072 |
+| + |  | Consommation |  | 39 235 143 | 39 235 143 |  | 35 535 247 | 35 535 247 |
+| 02 | Gouvernance dans le domaine de l’eau | Prévision LFI |  | 6 826 759 | 6 826 759 |  | 6 766 759 | 6 766 759 |
+| + |  | Consommation |  | 8 166 828 | 8 166 828 |  | 8 073 000 | 8 073 000 |
+| 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | Prévision LFI |  | 65 230 379 | 65 230 379 |  | 63 859 809 | 63 859 809 |
+| + |  | Consommation |  | 67 827 048 | 67 827 048 |  | 68 524 148 | 68 524 148 |
+| 04 | Incitation à la gestion durable du patrimoine naturel | Prévision LFI |  | 85 679 448 | 85 679 448 |  | 80 520 018 | 80 520 018 |
+| + |  | Consommation |  | 74 053 055 | 74 053 055 |  | 68 805 494 | 68 805 494 |
 | Totaux des crédits prévus en LFI |  |  |  | 199 566 358 | 201 067 858 |  | 187 667 158 | 189 168 658 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -6 479 066 | -6 479 066 | 0 | -4 302 322 | -4 302 322 |
 | Totaux des crédits ouverts |  |  | 0 | 193 087 292 | 193 087 292 | 0 | 183 364 836 | 183 364 836 |
@@ -4360,9 +4359,8 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 | + |  | Consommation 2007 |  | 2 287 784 |  | 466 945 | 2 754 729 |  |
 | 03 | Action internationale | Prévision LFI 2007 |  | 715 069 |  | 1 727 543 | 2 442 612 | 2 442 612 |
 | + |  | Consommation 2007 |  | 231 464 |  | 2 205 127 | 2 436 591 |  |
-| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2007 |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement | Prévision LFI 2007 |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
 | + |  | Consommation 2007 |  | 60 991 |  |  | 60 991 |  |
-| + | l’environnement |  |  |  |  |  |  |  |
 | 05 | Management et soutien | Prévision LFI 2007 | 225 912 943 | 88 997 518 | 6 845 801 |  | 321 756 262 | 322 206 262 |
 | + |  | Consommation 2007 | 8 576 692 | 44 705 850 | 3 175 641 | 6 000 | 56 464 183 |  |
 | 06 | Information et communication | Prévision LFI 2007 |  | 2 048 624 |  | 62 500 | 2 111 124 | 3 174 124 |
@@ -4394,9 +4392,8 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 | + |  | Consommation 2007 |  | 1 651 981 |  | 466 548 | 2 118 529 |  |
 | 03 | Action internationale | Prévision LFI 2007 |  | 715 069 |  | 1 818 651 | 2 533 720 | 2 533 720 |
 | + |  | Consommation 2007 |  | 92 442 |  | 2 044 509 | 2 136 951 |  |
-| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2007 |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement | Prévision LFI 2007 |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
 | + |  | Consommation 2007 |  | 77 486 |  |  | 77 486 |  |
-| + | l’environnement |  |  |  |  |  |  |  |
 | 05 | Management et soutien | Prévision LFI 2007 | 225 912 943 | 48 574 211 | 5 679 534 |  | 280 166 688 | 280 616 688 |
 | + |  | Consommation 2007 | 8 576 692 | 40 340 553 | 4 695 434 | 6 000 | 53 618 679 |  |
 | 06 | Information et communication | Prévision LFI 2007 |  | 2 048 624 |  | 62 500 | 2 111 124 | 3 174 124 |
@@ -4430,9 +4427,8 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 | + |  | Consommation 2006 |  | 2 237 722 | 11 027 | 415 000 |  | 2 663 749 |
 | 03 | Action internationale | Prévision LFI 2006 |  | 716 510 |  | 1 737 042 | 2 453 552 | 2 453 552 |
 | + |  | Consommation 2006 |  | 1 171 971 | 11 302 | 2 135 188 |  | 3 318 461 |
-| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2006 |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement | Prévision LFI 2006 |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
 | + |  | Consommation 2006 |  | 1 647 046 |  |  |  | 1 647 046 |
-| + | l’environnement |  |  |  |  |  |  |  |
 | 05 | Management et soutien | Prévision LFI 2006 | 223 558 359 | 34 931 876 | 4 633 625 |  | 263 123 860 | 263 737 225 |
 | + |  | Consommation 2006 | 7 187 642 | 34 193 775 | 6 803 311 | 6 000 |  | 48 190 728 |
 | 06 | Information et communication | Prévision LFI 2006 |  | 2 057 799 |  | 112 500 | 2 170 299 | 2 214 299 |
@@ -4461,9 +4457,8 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 | + |  | Consommation 2006 |  | 1 766 991 | 11 027 | 394 250 |  | 2 172 268 |
 | 03 | Action internationale | Prévision LFI 2006 |  | 716 510 |  | 1 828 292 | 2 544 802 | 2 544 802 |
 | + |  | Consommation 2006 |  | 70 891 |  | 2 000 188 |  | 2 071 079 |
-| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2006 |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement | Prévision LFI 2006 |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
 | + |  | Consommation 2006 |  | 1 618 174 |  |  |  | 1 618 174 |
-| + | l’environnement |  |  |  |  |  |  |  |
 | 05 | Management et soutien | Prévision LFI 2006 | 223 558 359 | 34 931 876 | 5 500 500 |  | 263 990 735 | 264 604 100 |
 | + |  | Consommation 2006 | 7 187 642 | 31 134 072 | 6 023 331 |  |  | 44 345 045 |
 | 06 | Information et communication | Prévision LFI 2006 |  | 2 057 799 |  | 112 500 | 2 170 299 | 2 214 299 |
@@ -4958,9 +4953,8 @@ Compte tenu de la réalisation de l’indicateur en 2006, il apparaît que le co
 | + |  | Consommation |  | 2 754 729 | 2 754 729 |  | 2 118 529 | 2 118 529 |
 | 03 | Action internationale | Prévision LFI |  | 2 442 612 | 2 442 612 |  | 2 533 720 | 2 533 720 |
 | + |  | Consommation |  | 2 436 591 | 2 436 591 |  | 2 136 951 | 2 136 951 |
-| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI |  | 1 843 418 | 1 843 418 |  | 1 843 418 | 1 843 418 |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement | Prévision LFI |  | 1 843 418 | 1 843 418 |  | 1 843 418 | 1 843 418 |
 | + |  | Consommation |  | 60 991 | 60 991 |  | 77 486 | 77 486 |
-| + | l’environnement |  |  |  |  |  |  |  |
 | 05 | Management et soutien | Prévision LFI | 225 912 943 | 95 843 319 | 322 206 262 | 225 912 943 | 54 253 745 | 280 616 688 |
 | + |  | Consommation | 8 576 692 | 47 887 491 | 56 464 183 | 8 576 692 | 45 041 987 | 53 618 679 |
 | 06 | Information et communication | Prévision LFI |  | 2 111 124 | 3 174 124 |  | 2 111 124 | 3 174 124 |

@@ -186,8 +186,8 @@ un paragraphe n'a pas d'identifiant.
 | Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
 | 144 – Environnement et prospective de la politique de défense | 1 531 865 350 | 1 443 246 886 | 1 336 042 806 | 1 395 781 759 |
 | + | 1 429 203 446 | 1 435 018 485 | 1 370 203 609 | 1 394 974 330 |
-| › 03 – Recherche et exploitation du renseignement intéressant la sécurité de la | 324 157 024 | 320 457 661 | 257 457 024 | 309 698 117 |
-| + France | 329 538 819 | 375 403 432 | 322 697 040 | 364 985 663 |
+| › 03 – Recherche et exploitation du renseignement intéressant la sécurité de la France | 324 157 024 | 320 457 661 | 257 457 024 | 309 698 117 |
+| + | 329 538 819 | 375 403 432 | 322 697 040 | 364 985 663 |
 | Total | 11 352 120 900 | … | … | … |
 
 (*) Hors fonds de concours.
@@ -233,13 +233,17 @@ guillemet).
 
 ### 5.5 Les rangées
 
-- **Une ligne imprimée = une rangée Markdown.** Chaque ligne garde son texte, même quand un libellé continue sur
-  la ligne suivante : la jonction est dérivée, pas écrite.
+- **Une ligne de montants = une ligne Markdown.** Une rangée que la source imprime sur plusieurs lignes de
+  montants a autant de lignes Markdown.
+- **Le libellé s'écrit entier, sur la première ligne de la rangée.** Un libellé que la largeur de la cellule
+  coupe sur plusieurs lignes imprimées se joint : cette coupure est de la mise en page, pas du contenu. Un
+  retour à la ligne voulu par la source s'écrit `<br>` dans la cellule (section 5.6).
 - **Niveau** : un `›` par niveau sous le premier, en tête de la première cellule, suivi d'une espace
   (`› 03 – …`, `›› 03-31 – …`). Un niveau ne saute pas : une rangée est au plus un niveau sous celle du dessus.
   C'est ce que la source dit par le retrait, le gras ou le code.
-- **Ligne suivante d'une même rangée** : `+` en tête de la première cellule, suivi d'une espace s'il y a du
-  texte (`+ France`). C'est la forme des PAP et RAP qui impriment deux lignes de montants par action.
+- **Ligne suivante d'une même rangée** : `+`, seul dans la première cellule. Elle ne porte pas de libellé :
+  seulement ses montants, et son terme (ci-dessous). C'est la forme des PAP et RAP qui impriment deux lignes de
+  montants par action.
 - **Terme de chaque ligne** : quand la source imprime plusieurs lignes de montants par rangée et dit leur sens
   une fois, par une légende, chaque ligne écrit son terme dans une colonne à elle, la **colonne des termes**.
   Le tableau donne la légende dans son attribut `lignes`. La colonne des termes a un en-tête vide : c'est la
@@ -250,7 +254,6 @@ guillemet).
     laisse les montants en blanc garde le sien.
   - Une rangée d'une seule ligne peut n'avoir aucun terme : son libellé dit seul ce qu'elle mesure (« Total des
     AE consommées »), ou l'import n'a pas su laquelle des lignes la source imprimait.
-  - Une ligne qui ne porte que la suite d'un libellé est un `+` sans terme et sans montant.
   - Dans une rangée, les termes suivent l'ordre de `lignes`, chacun une fois au plus. Une rangée a moins de
     lignes que de termes quand la source n'imprime pas les autres : le terme écrit dit laquelle est là.
   - La légende ne s'écrit nulle part ailleurs : ni en rangées de texte, ni dans l'en-tête de la colonne des
@@ -258,13 +261,13 @@ guillemet).
 
   ```markdown
   <!-- tableau id=p010-t225 pages=10 lignes="2026|2027|2028" -->
-  | Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+  | Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
   | --- | --- | --- | --- | --- | --- |
-  | Section : Prêts à des États étrangers pour consolidation de | 2026 | 42 805 044 | 211 793 211 | 211 793 211 | -168 988 167 |
-  | + dettes envers la France | 2027 | 38 556 184 | 11 018 639 | 11 018 639 | \+27 537 545 |
+  | Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2026 | 42 805 044 | 211 793 211 | 211 793 211 | -168 988 167 |
+  | + | 2027 | 38 556 184 | 11 018 639 | 11 018 639 | \+27 537 545 |
   | + | 2028 | 33 072 390 | 0 | 0 | \+33 072 390 |
-  | › 852 - Prêts à des États étrangers pour consolidation de dettes | 2026 |  | 211 793 211 | 211 793 211 |  |
-  | + envers la France | 2027 |  | 11 018 639 | 11 018 639 |  |
+  | › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2026 |  | 211 793 211 | 211 793 211 |  |
+  | + | 2027 |  | 11 018 639 | 11 018 639 |  |
   | + | 2028 |  | 0 | 0 |  |
   <!-- /tableau -->
   ```

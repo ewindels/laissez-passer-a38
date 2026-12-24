@@ -3588,17 +3588,15 @@ En 2013, l’ARJEL a été saisie de 15 demandes d’avis portant sur les contra
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
 | + |  | Consommation 2013 | 33 416 126 | 1 197 022 | 0 |  | 34 613 148 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 | Information financière de l’Etat | Prévision LFI 2013 | 14 706 062 | 42 411 049 | 27 697 041 |  | 84 814 152 | 84 814 152 |
 | + |  | Consommation 2013 | 14 305 964 | 42 854 340 | 18 714 449 |  | 75 874 753 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2013 | 16 392 819 | 840 358 | 45 483 731 |  | 62 716 908 | 62 716 908 |
 | + |  | Consommation 2013 | 15 321 482 | 23 503 727 | 8 474 340 |  | 47 299 549 |  |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2013 | 12 767 002 | 150 191 |  |  | 12 917 193 | 12 917 193 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2013 | 12 767 002 | 150 191 |  |  | 12 917 193 | 12 917 193 |
 | + |  | Consommation 2013 | 12 736 243 | 131 889 |  |  | 12 868 132 |  |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux (libellé modifié) | Prévision LFI 2013 | 6 125 330 | 3 646 963 |  |  | 9 772 293 | 9 772 293 |
 | + |  | Consommation 2013 | 6 199 235 | 1 534 593 | 16 703 | 10 000 | 7 760 531 |  |
 | Total des AE prévues en LFI |  |  | 84 854 262 | 49 122 586 | 73 180 772 | 0 | 207 157 620 | 207 157 620 |
@@ -3615,17 +3613,15 @@ En 2013, l’ARJEL a été saisie de 15 demandes d’avis portant sur les contra
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
 | + |  | Consommation 2013 | 33 416 126 | 1 334 357 | 119 600 |  | 34 870 083 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 | Information financière de l’Etat | Prévision LFI 2013 | 14 706 062 | 45 411 049 | 20 986 690 |  | 81 103 801 | 81 103 801 |
 | + |  | Consommation 2013 | 14 305 964 | 53 384 822 | 21 488 085 |  | 89 178 871 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2013 | 16 392 819 | 739 966 | 50 823 886 |  | 67 956 671 | 67 956 671 |
 | + |  | Consommation 2013 | 15 321 482 | 20 977 314 | 19 622 533 |  | 55 921 329 |  |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2013 | 12 767 002 | 150 191 |  |  | 12 917 193 | 12 917 193 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2013 | 12 767 002 | 150 191 |  |  | 12 917 193 | 12 917 193 |
 | + |  | Consommation 2013 | 12 736 243 | 127 011 |  |  | 12 863 254 |  |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux (libellé modifié) | Prévision LFI 2013 | 6 125 330 | 4 346 963 |  |  | 10 472 293 | 10 472 293 |
 | + |  | Consommation 2013 | 6 199 235 | 2 331 189 | 11 960 | 10 000 | 8 552 384 |  |
 | Total des CP prévus en LFI |  |  | 84 854 262 | 52 722 194 | 71 810 576 | 0 | 209 387 032 | 209 387 032 |
@@ -3647,18 +3643,16 @@ En 2013, l’ARJEL a été saisie de 15 demandes d’avis portant sur les contra
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2012 | 35 327 007 | 1 984 580 |  |  | 37 311 587 | 37 311 587 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2012 | 35 327 007 | 1 984 580 |  |  | 37 311 587 | 37 311 587 |
 | + |  | Consommation 2012 | 32 903 334 | 1 572 066 | 233 038 |  |  | 34 708 438 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2012 | 11 283 096 | 33 570 668 | 5 980 766 | 150 000 | 50 984 530 | 50 984 530 |
 | + |  | Consommation 2012 | 11 013 604 | 30 429 389 | 1 963 056 | 25 000 |  | 43 431 049 |
 | 05 | Information financière de l’Etat | Prévision LFI 2012 | 16 218 214 | 532 639 | 63 086 392 |  | 79 837 245 | 79 837 245 |
 | + |  | Consommation 2012 | 14 492 674 | 50 213 376 | 34 057 272 |  |  | 98 763 322 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2012 | 14 609 511 | 843 720 | 36 317 492 |  | 51 770 723 | 51 770 723 |
 | + |  | Consommation 2012 | 13 103 363 | 29 672 869 | 18 194 266 |  |  | 60 970 498 |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
 | + |  | Consommation 2012 | 12 238 950 | 118 396 |  |  |  | 12 357 346 |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux (libellé modifié) | Prévision LFI 2012 | 6 715 293 | 4 142 020 |  |  | 10 857 313 | 10 857 313 |
 | + |  | Consommation 2012 | 5 613 771 | 1 751 005 | 181 773 | -10 525 |  | 7 536 024 |
 | Total des AE prévues en LFI |  |  | 96 901 929 | 41 235 856 | 105 384 650 | 150 000 | 243 672 435 | 243 672 435 |
@@ -3672,18 +3666,16 @@ En 2013, l’ARJEL a été saisie de 15 demandes d’avis portant sur les contra
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2012 | 35 327 007 | 2 234 580 |  |  | 37 561 587 | 37 561 587 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2012 | 35 327 007 | 2 234 580 |  |  | 37 561 587 | 37 561 587 |
 | + |  | Consommation 2012 | 32 903 334 | 1 872 450 | 113 438 |  |  | 34 889 222 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2012 | 11 283 096 | 34 070 668 | 5 980 766 | 150 000 | 51 484 530 | 51 484 530 |
 | + |  | Consommation 2012 | 11 013 604 | 28 208 339 | 3 566 673 | 95 000 |  | 42 883 616 |
 | 05 | Information financière de l’Etat | Prévision LFI 2012 | 16 218 214 | 807 639 | 85 571 058 |  | 102 596 911 | 102 596 911 |
 | + |  | Consommation 2012 | 14 492 674 | 61 727 326 | 24 602 187 |  |  | 100 822 187 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2012 | 14 609 511 | 843 720 | 47 301 583 |  | 62 754 814 | 62 754 814 |
 | + |  | Consommation 2012 | 13 103 363 | 28 464 488 | 44 575 728 |  |  | 86 143 579 |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
 | + |  | Consommation 2012 | 12 238 950 | 137 291 |  |  |  | 12 376 241 |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux (libellé modifié) | Prévision LFI 2012 | 6 715 293 | 4 700 640 |  |  | 11 415 933 | 11 415 933 |
 | + |  | Consommation 2012 | 5 613 771 | 2 664 874 | 181 773 | 0 |  | 8 460 418 |
 | Total des CP prévus en LFI |  |  | 96 901 929 | 42 819 476 | 138 853 407 | 150 000 | 278 724 812 | 278 724 812 |
@@ -3800,17 +3792,15 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance | Prévision LFI | 34 863 049 | 2 074 025 | 36 937 074 | 34 863 049 | 2 074 025 | 36 937 074 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI | 34 863 049 | 2 074 025 | 36 937 074 | 34 863 049 | 2 074 025 | 36 937 074 |
 | + |  | Consommation | 33 416 126 | 1 197 022 | 34 613 148 | 33 416 126 | 1 453 957 | 34 870 083 |
-| + | des politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 | Information financière de l’Etat | Prévision LFI | 14 706 062 | 70 108 090 | 84 814 152 | 14 706 062 | 66 397 739 | 81 103 801 |
 | + |  | Consommation | 14 305 964 | 61 568 789 | 75 874 753 | 14 305 964 | 74 872 907 | 89 178 871 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI | 16 392 819 | 46 324 089 | 62 716 908 | 16 392 819 | 51 563 852 | 67 956 671 |
 | + |  | Consommation | 15 321 482 | 31 978 067 | 47 299 549 | 15 321 482 | 40 599 847 | 55 921 329 |
-| 07 | Politique de la fonction publique et modernisation de la gestion | Prévision LFI | 12 767 002 | 150 191 | 12 917 193 | 12 767 002 | 150 191 | 12 917 193 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI | 12 767 002 | 150 191 | 12 917 193 | 12 767 002 | 150 191 | 12 917 193 |
 | + |  | Consommation | 12 736 243 | 131 889 | 12 868 132 | 12 736 243 | 127 011 | 12 863 254 |
-| + | des ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux (libellé modifié) | Prévision LFI | 6 125 330 | 3 646 963 | 9 772 293 | 6 125 330 | 4 346 963 | 10 472 293 |
 | + |  | Consommation | 6 199 235 | 1 561 296 | 7 760 531 | 6 199 235 | 2 353 149 | 8 552 384 |
 | Total des crédits prévus en LFI |  |  | 84 854 262 | 122 303 358 | 207 157 620 | 84 854 262 | 124 532 770 | 209 387 032 |
@@ -7372,15 +7362,12 @@ Afin de mieux retranscrire ses efforts visant à conforter le civisme fiscal et 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2013 | 409 396 603 | 34 797 230 | 6 300 000 |  | 450 493 833 | 450 839 833 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2013 | 409 396 603 | 34 797 230 | 6 300 000 |  | 450 493 833 | 450 839 833 |
 | + |  | Consommation 2013 | 444 834 361 | 14 180 298 | 3 154 729 | 5 768 | 462 175 156 |  |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2013 | 129 528 589 | 24 380 254 | 41 360 000 |  | 195 268 843 | 200 298 843 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2013 | 129 528 589 | 24 380 254 | 41 360 000 |  | 195 268 843 | 200 298 843 |
 | + |  | Consommation 2013 | 98 256 970 | 25 932 508 | 39 048 018 |  | 163 237 496 |  |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2013 | 222 914 757 | 20 753 650 | 2 830 000 |  | 246 498 407 | 249 576 407 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2013 | 222 914 757 | 20 753 650 | 2 830 000 |  | 246 498 407 | 249 576 407 |
 | + |  | Consommation 2013 | 209 775 646 | 886 727 | 98 365 |  | 210 760 738 |  |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2013 | 145 695 082 | 10 041 458 | 1 550 000 | 263 580 000 | 420 866 540 | 420 866 540 |
 | + |  | Consommation 2013 | 143 482 112 | 979 779 | 73 535 | 250 731 564 | 395 266 990 |  |
 | 06 | Soutien des services opérationnels | Prévision LFI 2013 | 223 938 814 | 55 856 878 | 7 960 000 | 1 600 000 | 289 355 692 | 289 955 692 |
@@ -7399,15 +7386,12 @@ Afin de mieux retranscrire ses efforts visant à conforter le civisme fiscal et 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2013 | 409 396 603 | 34 797 230 | 8 300 000 |  | 452 493 833 | 452 839 833 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2013 | 409 396 603 | 34 797 230 | 8 300 000 |  | 452 493 833 | 452 839 833 |
 | + |  | Consommation 2013 | 444 834 361 | 14 852 642 | 3 238 371 | 5 768 | 462 931 142 |  |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2013 | 129 528 589 | 24 380 254 | 33 095 172 |  | 187 004 015 | 192 034 015 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2013 | 129 528 589 | 24 380 254 | 33 095 172 |  | 187 004 015 | 192 034 015 |
 | + |  | Consommation 2013 | 98 256 970 | 25 315 971 | 24 204 726 |  | 147 777 667 |  |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2013 | 222 914 757 | 20 753 650 | 2 830 000 |  | 246 498 407 | 249 576 407 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2013 | 222 914 757 | 20 753 650 | 2 830 000 |  | 246 498 407 | 249 576 407 |
 | + |  | Consommation 2013 | 209 775 646 | 1 087 456 | 101 452 |  | 210 964 554 |  |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2013 | 145 695 082 | 10 041 458 | 1 550 000 | 263 580 000 | 420 866 540 | 420 866 540 |
 | + |  | Consommation 2013 | 143 482 112 | 882 971 | 19 759 | 251 252 864 | 395 637 706 |  |
 | 06 | Soutien des services opérationnels | Prévision LFI 2013 | 223 938 814 | 55 856 878 | 8 824 828 | 1 600 000 | 290 220 520 | 290 820 520 |
@@ -7431,15 +7415,12 @@ Afin de mieux retranscrire ses efforts visant à conforter le civisme fiscal et 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 10 800 000 |  | 446 318 685 | 446 664 685 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 10 800 000 |  | 446 318 685 | 446 664 685 |
 | + |  | Consommation 2012 | 440 149 333 | 11 793 557 | 2 905 092 |  |  | 454 847 982 |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 17 700 000 |  | 165 946 927 | 166 016 927 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 17 700 000 |  | 165 946 927 | 166 016 927 |
 | + |  | Consommation 2012 | 96 584 320 | 20 282 662 | 11 932 757 |  |  | 128 799 739 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
 | + |  | Consommation 2012 | 211 329 725 | 1 219 589 | 217 799 |  |  | 212 767 113 |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2012 | 88 999 396 | 8 149 146 | 700 000 | 294 721 338 | 392 569 880 | 392 569 880 |
 | + |  | Consommation 2012 | 85 467 852 | 398 864 |  | 269 830 256 |  | 355 696 972 |
 | 06 | Soutien des services opérationnels | Prévision LFI 2012 | 215 202 999 | 47 586 432 | 14 950 000 | 700 000 | 278 439 431 | 279 039 431 |
@@ -7457,15 +7438,12 @@ Afin de mieux retranscrire ses efforts visant à conforter le civisme fiscal et 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 12 305 000 |  | 447 823 685 | 448 169 685 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 12 305 000 |  | 447 823 685 | 448 169 685 |
 | + |  | Consommation 2012 | 440 149 333 | 10 702 064 | 2 820 216 |  |  | 453 671 613 |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 25 111 006 |  | 173 357 933 | 173 427 933 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 25 111 006 |  | 173 357 933 | 173 427 933 |
 | + |  | Consommation 2012 | 96 584 320 | 19 570 914 | 15 949 826 |  |  | 132 105 060 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
 | + |  | Consommation 2012 | 211 329 725 | 1 329 009 | 272 131 |  |  | 212 930 865 |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2012 | 88 999 396 | 8 149 146 | 700 000 | 294 721 338 | 392 569 880 | 392 569 880 |
 | + |  | Consommation 2012 | 85 467 852 | 400 667 |  | 268 984 571 |  | 354 853 090 |
 | 06 | Soutien des services opérationnels | Prévision LFI 2012 | 215 202 999 | 49 586 432 | 16 720 000 | 700 000 | 282 209 431 | 282 809 431 |
@@ -7670,16 +7648,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux | Prévision LFI | 409 396 603 | 41 097 230 | 450 839 833 | 409 396 603 | 43 097 230 | 452 839 833 |
-| + | de personnes et de marchandises et lutte contre la grande fraude douanière. | Consommation | 444 834 361 | 17 340 795 | 462 175 156 | 444 834 361 | 18 096 781 | 462 931 142 |
-| 03 | Préservation de la sécurité et de | Prévision LFI | 129 528 589 | 65 740 254 | 200 298 843 | 129 528 589 | 57 475 426 | 192 034 015 |
-| + | la sûreté de l’espace national et européen | Consommation | 98 256 970 | 64 980 526 | 163 237 496 | 98 256 970 | 49 520 697 | 147 777 667 |
-| 04 | Promotion des échanges | Prévision LFI | 222 914 757 | 23 583 650 | 249 576 407 | 222 914 757 | 23 583 650 | 249 576 407 |
-| + | internationaux et qualité du dédouanement | Consommation | 209 775 646 | 985 092 | 210 760 738 | 209 775 646 | 1 188 908 | 210 964 554 |
-| 05 | Fiscalité douanière, énergétique | Prévision LFI | 145 695 082 | 275 171 458 | 420 866 540 | 145 695 082 | 275 171 458 | 420 866 540 |
-| + | et environnementale | Consommation | 143 482 112 | 251 784 878 | 395 266 990 | 143 482 112 | 252 155 594 | 395 637 706 |
-| 06 | Soutien des services | Prévision LFI | 223 938 814 | 65 416 878 | 289 955 692 | 223 938 814 | 66 281 706 | 290 820 520 |
-| + | opérationnels | Consommation | 238 171 927 | 137 279 670 | 375 451 597 | 238 171 927 | 142 060 933 | 380 232 860 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI | 409 396 603 | 41 097 230 | 450 839 833 | 409 396 603 | 43 097 230 | 452 839 833 |
+| + |  | Consommation | 444 834 361 | 17 340 795 | 462 175 156 | 444 834 361 | 18 096 781 | 462 931 142 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI | 129 528 589 | 65 740 254 | 200 298 843 | 129 528 589 | 57 475 426 | 192 034 015 |
+| + |  | Consommation | 98 256 970 | 64 980 526 | 163 237 496 | 98 256 970 | 49 520 697 | 147 777 667 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI | 222 914 757 | 23 583 650 | 249 576 407 | 222 914 757 | 23 583 650 | 249 576 407 |
+| + |  | Consommation | 209 775 646 | 985 092 | 210 760 738 | 209 775 646 | 1 188 908 | 210 964 554 |
+| 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI | 145 695 082 | 275 171 458 | 420 866 540 | 145 695 082 | 275 171 458 | 420 866 540 |
+| + |  | Consommation | 143 482 112 | 251 784 878 | 395 266 990 | 143 482 112 | 252 155 594 | 395 637 706 |
+| 06 | Soutien des services opérationnels | Prévision LFI | 223 938 814 | 65 416 878 | 289 955 692 | 223 938 814 | 66 281 706 | 290 820 520 |
+| + |  | Consommation | 238 171 927 | 137 279 670 | 375 451 597 | 238 171 927 | 142 060 933 | 380 232 860 |
 | Total des crédits prévus en LFI |  |  | 1 131 473 845 | 471 009 470 | 1 611 537 315 | 1 131 473 845 | 465 609 470 | 1 606 137 315 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+5 668 978 | \+16 131 727 | \+21 800 705 | \+5 668 978 | \+10 184 126 | \+15 853 104 |
 | Total des crédits ouverts |  |  | 1 137 142 823 | 487 141 197 | 1 624 284 020 | 1 137 142 823 | 475 793 596 | 1 612 936 419 |

@@ -2351,9 +2351,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 1 518 333 | 1 518 333 |  | 1 344 989 | 1 344 989 |
 | 15 – Accompagnement des réfugiés | Prévision LFI |  | 114 694 825 | 142 766 003 |  | 114 694 825 | 142 766 003 |
 | + | Consommation |  | 140 054 321 | 140 054 321 |  | 139 949 476 | 139 949 476 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI |  | 8 138 000 | 8 138 000 |  | 8 138 000 | 8 138 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI |  | 8 138 000 | 8 138 000 |  | 8 138 000 | 8 138 000 |
 | + | Consommation |  | 7 431 098 | 7 431 098 |  | 7 431 100 | 7 431 100 |
-| + migrants |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 0 | 430 899 578 | 430 899 578 | 0 | 430 960 909 | 430 960 909 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+20 757 328 | \+20 757 328 |  | \+21 657 293 | \+21 657 293 |
 | Total des crédits ouverts |  | 0 | 451 656 906 | 451 656 906 | 0 | 452 618 202 | 452 618 202 |

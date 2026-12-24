@@ -3068,12 +3068,12 @@ Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2013 | 300 000 | 13 033 690 | 13 333 690 | 13 333 690 |
-| + | associative | Consommation 2013 | 313 905 | 11 841 690 | 12 155 595 |  |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2013 | 4 311 800 | 69 251 560 | 73 563 360 | 73 563 360 |
-| + | de l’éducation populaire | Consommation 2013 | 4 056 835 | 68 235 968 | 72 292 803 |  |
-| 04 | Actions particulières en direction | Prévision LFI 2013 | 115 580 000 | 29 374 100 | 144 954 100 | 159 954 100 |
-| + | de la jeunesse | Consommation 2013 | 135 381 822 | 24 658 600 | 160 040 422 |  |
+| 01 | Développement de la vie associative | Prévision LFI 2013 | 300 000 | 13 033 690 | 13 333 690 | 13 333 690 |
+| + |  | Consommation 2013 | 313 905 | 11 841 690 | 12 155 595 |  |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire | Prévision LFI 2013 | 4 311 800 | 69 251 560 | 73 563 360 | 73 563 360 |
+| + |  | Consommation 2013 | 4 056 835 | 68 235 968 | 72 292 803 |  |
+| 04 | Actions particulières en direction de la jeunesse | Prévision LFI 2013 | 115 580 000 | 29 374 100 | 144 954 100 | 159 954 100 |
+| + |  | Consommation 2013 | 135 381 822 | 24 658 600 | 160 040 422 |  |
 | Total des AE prévues en LFI |  |  | 120 191 800 | 111 659 350 | 231 851 150 | 246 851 150 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+16 055 895 |  | \+16 055 895 |  |
@@ -3088,12 +3088,12 @@ Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2013 | 300 000 | 13 033 690 | 13 333 690 | 13 333 690 |
-| + | associative | Consommation 2013 | 314 655 | 11 791 690 | 12 106 345 |  |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2013 | 4 311 800 | 69 251 560 | 73 563 360 | 73 563 360 |
-| + | de l’éducation populaire | Consommation 2013 | 4 018 957 | 68 188 866 | 72 207 823 |  |
-| 04 | Actions particulières en direction | Prévision LFI 2013 | 115 580 000 | 29 374 100 | 144 954 100 | 159 954 100 |
-| + | de la jeunesse | Consommation 2013 | 135 581 108 | 24 656 600 | 160 237 708 |  |
+| 01 | Développement de la vie associative | Prévision LFI 2013 | 300 000 | 13 033 690 | 13 333 690 | 13 333 690 |
+| + |  | Consommation 2013 | 314 655 | 11 791 690 | 12 106 345 |  |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire | Prévision LFI 2013 | 4 311 800 | 69 251 560 | 73 563 360 | 73 563 360 |
+| + |  | Consommation 2013 | 4 018 957 | 68 188 866 | 72 207 823 |  |
+| 04 | Actions particulières en direction de la jeunesse | Prévision LFI 2013 | 115 580 000 | 29 374 100 | 144 954 100 | 159 954 100 |
+| + |  | Consommation 2013 | 135 581 108 | 24 656 600 | 160 237 708 |  |
 | Total des CP prévus en LFI |  |  | 120 191 800 | 111 659 350 | 231 851 150 | 246 851 150 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+16 699 843 |  | \+16 699 843 |  |
@@ -3113,12 +3113,12 @@ Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2012 | 300 000 | 12 950 100 | 13 250 100 | 13 250 100 |
-| + | associative | Consommation 2012 | 277 811 | 11 555 970 |  | 11 833 781 |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2012 | 4 408 540 | 73 662 960 | 78 071 500 | 78 071 500 |
-| + | de l’éducation populaire | Consommation 2012 | 4 200 302 | 72 113 853 |  | 76 314 155 |
-| 04 | Actions particulières en direction | Prévision LFI 2012 | 107 617 879 | 31 031 500 | 138 649 379 | 138 649 379 |
-| + | de la jeunesse | Consommation 2012 | 103 633 989 | 6 273 558 |  | 109 907 547 |
+| 01 | Développement de la vie associative | Prévision LFI 2012 | 300 000 | 12 950 100 | 13 250 100 | 13 250 100 |
+| + |  | Consommation 2012 | 277 811 | 11 555 970 |  | 11 833 781 |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire | Prévision LFI 2012 | 4 408 540 | 73 662 960 | 78 071 500 | 78 071 500 |
+| + |  | Consommation 2012 | 4 200 302 | 72 113 853 |  | 76 314 155 |
+| 04 | Actions particulières en direction de la jeunesse | Prévision LFI 2012 | 107 617 879 | 31 031 500 | 138 649 379 | 138 649 379 |
+| + |  | Consommation 2012 | 103 633 989 | 6 273 558 |  | 109 907 547 |
 | Total des AE prévues en LFI |  |  | 112 326 419 | 117 644 560 | 229 970 979 | 229 970 979 |
 | Total des AE consommées |  |  | 108 112 102 | 89 943 381 |  | 198 055 483 |
 <!-- /tableau -->
@@ -3130,12 +3130,12 @@ Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI 2012 | 300 000 | 12 950 100 | 13 250 100 | 13 250 100 |
-| + | associative | Consommation 2012 | 276 953 | 11 555 858 |  | 11 832 811 |
-| 02 | Actions en faveur de la jeunesse et | Prévision LFI 2012 | 4 408 540 | 73 662 960 | 78 071 500 | 78 071 500 |
-| + | de l’éducation populaire | Consommation 2012 | 4 227 340 | 72 091 028 |  | 76 318 368 |
-| 04 | Actions particulières en direction | Prévision LFI 2012 | 107 617 879 | 31 031 500 | 138 649 379 | 138 649 379 |
-| + | de la jeunesse | Consommation 2012 | 104 579 994 | 6 273 558 |  | 110 853 552 |
+| 01 | Développement de la vie associative | Prévision LFI 2012 | 300 000 | 12 950 100 | 13 250 100 | 13 250 100 |
+| + |  | Consommation 2012 | 276 953 | 11 555 858 |  | 11 832 811 |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire | Prévision LFI 2012 | 4 408 540 | 73 662 960 | 78 071 500 | 78 071 500 |
+| + |  | Consommation 2012 | 4 227 340 | 72 091 028 |  | 76 318 368 |
+| 04 | Actions particulières en direction de la jeunesse | Prévision LFI 2012 | 107 617 879 | 31 031 500 | 138 649 379 | 138 649 379 |
+| + |  | Consommation 2012 | 104 579 994 | 6 273 558 |  | 110 853 552 |
 | Total des CP prévus en LFI |  |  | 112 326 419 | 117 644 560 | 229 970 979 | 229 970 979 |
 | Total des CP consommés |  |  | 109 084 287 | 89 920 444 |  | 199 004 731 |
 <!-- /tableau -->
@@ -3372,12 +3372,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la vie | Prévision LFI |  | 13 333 690 | 13 333 690 |  | 13 333 690 | 13 333 690 |
-| + | associative | Consommation |  | 12 155 595 | 12 155 595 |  | 12 106 345 | 12 106 345 |
-| 02 | Actions en faveur de la jeunesse | Prévision LFI |  | 73 563 360 | 73 563 360 |  | 73 563 360 | 73 563 360 |
-| + | et de l’éducation populaire | Consommation |  | 72 292 803 | 72 292 803 |  | 72 207 823 | 72 207 823 |
-| 04 | Actions particulières en | Prévision LFI |  | 144 954 100 | 159 954 100 |  | 144 954 100 | 159 954 100 |
-| + | direction de la jeunesse | Consommation |  | 160 040 422 | 160 040 422 |  | 160 237 708 | 160 237 708 |
+| 01 | Développement de la vie associative | Prévision LFI |  | 13 333 690 | 13 333 690 |  | 13 333 690 | 13 333 690 |
+| + |  | Consommation |  | 12 155 595 | 12 155 595 |  | 12 106 345 | 12 106 345 |
+| 02 | Actions en faveur de la jeunesse et de l’éducation populaire | Prévision LFI |  | 73 563 360 | 73 563 360 |  | 73 563 360 | 73 563 360 |
+| + |  | Consommation |  | 72 292 803 | 72 292 803 |  | 72 207 823 | 72 207 823 |
+| 04 | Actions particulières en direction de la jeunesse | Prévision LFI |  | 144 954 100 | 159 954 100 |  | 144 954 100 | 159 954 100 |
+| + |  | Consommation |  | 160 040 422 | 160 040 422 |  | 160 237 708 | 160 237 708 |
 | Total des crédits prévus en LFI |  |  |  | 231 851 150 | 246 851 150 |  | 231 851 150 | 246 851 150 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+16 055 895 | \+16 055 895 | 0 | \+16 699 843 | \+16 699 843 |
 | Total des crédits ouverts |  |  | 0 | 247 907 045 | 247 907 045 | 0 | 248 550 993 | 248 550 993 |

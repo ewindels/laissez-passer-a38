@@ -128,10 +128,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | › 05 Autres produits directs indirects et divers (ancien) |  |  |  |  |  |
 | › 11 Remboursements et restitutions liés à la mécanique de l’impôt (nouveau) | Prévision LFI y.c. FDC et ADP | 64 218 564 195 | 59 162 705 000 | 64 218 564 195 | 59 162 705 000 |
 | + | Consommation | 67 282 822 528 | 54 684 783 970 | 67 282 822 528 | 54 684 783 970 |
-| › 12 Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI y.c. FDC et ADP | 13 250 838 976 | 10 340 194 000 | 13 250 838 976 | 10 340 194 000 |
-| + (nouveau) | Consommation | 18 437 276 184 | 12 276 483 481 | 18 437 276 184 | 12 276 483 481 |
-| › 13 Remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI y.c. FDC et ADP | 7 170 596 829 | 8 764 651 000 | 7 170 596 829 | 8 764 651 000 |
-| + (nouveau) | Consommation | 8 148 782 322 | 6 775 728 042 | 8 148 782 322 | 6 775 728 042 |
+| › 12 Remboursements et dégrèvements liées à des politiques publiques (nouveau) | Prévision LFI y.c. FDC et ADP | 13 250 838 976 | 10 340 194 000 | 13 250 838 976 | 10 340 194 000 |
+| + | Consommation | 18 437 276 184 | 12 276 483 481 | 18 437 276 184 | 12 276 483 481 |
+| › 13 Remboursements et dégrèvements liés à la gestion des produits de l’Etat (nouveau) | Prévision LFI y.c. FDC et ADP | 7 170 596 829 | 8 764 651 000 | 7 170 596 829 | 8 764 651 000 |
+| + | Consommation | 8 148 782 322 | 6 775 728 042 | 8 148 782 322 | 6 775 728 042 |
 | 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 17 325 000 000 | 15 940 300 000 | 17 325 000 000 | 15 940 300 000 |
 | + | Consommation | 17 799 908 979 | 16 148 486 911 | 17 799 908 979 | 16 148 486 911 |
 | › 01 Taxe professionnelle et contribution économique territoriale | Prévision LFI y.c. FDC et ADP | 12 768 000 000 | 11 549 000 000 | 12 768 000 000 | 11 549 000 000 |
@@ -915,9 +915,8 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2010 | 11 549 000 000 | 11 549 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI 2010 | 11 549 000 000 | 11 549 000 000 |
 | + |  | Consommation 2010 | 11 651 159 920 |  |
-| + | territoriale |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2010 | 611 300 000 | 611 300 000 |
 | + |  | Consommation 2010 | 678 072 382 |  |
 | 03 | Taxe d’habitation | Prévision LFI 2010 | 3 260 000 000 | 3 260 000 000 |
@@ -943,9 +942,8 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2009 | 12 768 000 000 | 12 768 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI 2009 | 12 768 000 000 | 12 768 000 000 |
 | + |  | Consommation 2009 | 13 471 993 706 | 13 471 993 706 |
-| + | territoriale |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2009 | 717 000 000 | 717 000 000 |
 | + |  | Consommation 2009 | 663 435 641 | 663 435 641 |
 | 03 | Taxe d’habitation | Prévision LFI 2009 | 3 320 000 000 | 3 320 000 000 |
@@ -1099,9 +1097,8 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI |  | 11 549 000 000 | 11 549 000 000 |  | 11 549 000 000 | 11 549 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI |  | 11 549 000 000 | 11 549 000 000 |  | 11 549 000 000 | 11 549 000 000 |
 | + |  | Consommation |  | 11 651 159 920 | 11 651 159 920 |  | 11 651 159 920 | 11 651 159 920 |
-| + | territoriale |  |  |  |  |  |  |  |
 | 02 | Taxes foncières | Prévision LFI |  | 611 300 000 | 611 300 000 |  | 611 300 000 | 611 300 000 |
 | + |  | Consommation |  | 678 072 382 | 678 072 382 |  | 678 072 382 | 678 072 382 |
 | 03 | Taxe d’habitation | Prévision LFI |  | 3 260 000 000 | 3 260 000 000 |  | 3 260 000 000 | 3 260 000 000 |

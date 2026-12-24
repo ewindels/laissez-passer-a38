@@ -386,9 +386,8 @@ Calculé par l’application Delphes (outil de valorisation des données comptab
 | + | PLF 2026 | 185 578 596 | \+1,30 % | 500 000 | 185 432 451 | \+1,30 % | 500 000 |
 | 302 – Facilitation et sécurisation des échanges | LFI 2025 | 1 789 526 189 |  | 8 648 749 | 1 757 526 191 |  | 8 648 749 |
 | + | PLF 2026 | 1 839 606 057 | \+2,80 % | 7 548 748 | 1 820 892 617 | \+3,61 % | 7 548 748 |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande | LFI 2025 | 597 453 190 |  | 190 000 | 596 802 471 |  | 190 000 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | LFI 2025 | 597 453 190 |  | 190 000 | 596 802 471 |  | 190 000 |
 | + | PLF 2026 | 629 213 285 | \+5,32 % | 190 000 | 629 531 928 | \+5,48 % | 190 000 |
-| + fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | LFI 2025 | 166 949 600 |  | 5 858 749 | 176 356 180 |  | 5 858 749 |
 | + | PLF 2026 | 169 543 235 | \+1,55 % | 5 058 748 | 185 773 984 | \+5,34 % | 5 058 748 |
 | 04 – Promotion des échanges internationaux et qualité du dédouanement | LFI 2025 | 258 190 866 |  |  | 258 203 625 |  |  |
@@ -3674,9 +3673,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 175 498 554 | 25 977 503 | 7 229 800 | 0 | 0 | 208 705 857 | 2 289 872 |
 | 05 – Prestations d'appui et support | LFI 2025 | 222 400 431 | 200 044 722 | 1 770 000 | 350 000 | 0 | 424 565 153 | 2 386 000 |
 | + | PLF 2026 | 226 357 425 | 226 710 963 | 1 435 000 | 350 000 | 0 | 454 853 388 | 2 476 000 |
-| 07 – Pilotage des finances publiques et projets | LFI 2025 | 68 592 997 | 70 966 214 | 29 307 651 | 0 | 0 | 168 866 862 | 0 |
+| 07 – Pilotage des finances publiques et projets interministériels | LFI 2025 | 68 592 997 | 70 966 214 | 29 307 651 | 0 | 0 | 168 866 862 | 0 |
 | + | PLF 2026 | 70 493 191 | 91 821 694 | 32 335 269 | 0 | 0 | 194 650 154 | 0 |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | LFI 2025 | 2 602 698 | 760 128 | 0 | 0 | 0 | 3 362 826 | 0 |
 | + | PLF 2026 | 2 678 511 | 780 128 | 0 | 0 | 0 | 3 458 639 | 0 |
 | 09 – Action sociale ministérielle | LFI 2025 | 63 115 278 | 118 542 324 | 1 090 272 | 0 | 448 287 | 183 196 161 | 500 000 |
@@ -3696,9 +3694,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 175 498 554 | 25 625 142 | 7 229 800 | 0 | 0 | 208 353 496 | 2 289 872 |
 | 05 – Prestations d'appui et support | LFI 2025 | 222 400 431 | 171 142 770 | 1 270 000 | 350 000 | 0 | 395 163 201 | 2 386 000 |
 | + | PLF 2026 | 226 357 425 | 182 776 378 | 1 635 000 | 350 000 | 0 | 411 118 803 | 2 476 000 |
-| 07 – Pilotage des finances publiques et projets | LFI 2025 | 68 592 997 | 75 838 327 | 31 556 813 | 0 | 0 | 175 988 137 | 0 |
+| 07 – Pilotage des finances publiques et projets interministériels | LFI 2025 | 68 592 997 | 75 838 327 | 31 556 813 | 0 | 0 | 175 988 137 | 0 |
 | + | PLF 2026 | 70 493 191 | 84 795 677 | 34 559 391 | 0 | 0 | 189 848 259 | 0 |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | LFI 2025 | 2 602 698 | 490 823 | 7 936 623 | 0 | 0 | 11 030 144 | 0 |
 | + | PLF 2026 | 2 678 511 | 801 171 | 628 000 | 0 | 0 | 4 107 682 | 0 |
 | 09 – Action sociale ministérielle | LFI 2025 | 63 115 278 | 118 396 180 | 1 090 272 | 0 | 448 287 | 183 050 017 | 500 000 |
@@ -5453,15 +5450,12 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | LFI 2025 | 569 552 205 | 21 725 824 | 6 175 161 | 0 | 597 453 190 | 190 000 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | LFI 2025 | 569 552 205 | 21 725 824 | 6 175 161 | 0 | 597 453 190 | 190 000 |
 | + | PLF 2026 | 576 841 911 | 28 726 815 | 23 644 559 | 0 | 629 213 285 | 190 000 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | LFI 2025 | 125 253 035 | 23 642 547 | 18 054 018 | 0 | 166 949 600 | 5 858 749 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | LFI 2025 | 125 253 035 | 23 642 547 | 18 054 018 | 0 | 166 949 600 | 5 858 749 |
 | + | PLF 2026 | 126 856 150 | 29 420 418 | 13 266 667 | 0 | 169 543 235 | 5 058 748 |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | LFI 2025 | 245 970 520 | 4 065 000 | 8 155 346 | 0 | 258 190 866 | 0 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | LFI 2025 | 245 970 520 | 4 065 000 | 8 155 346 | 0 | 258 190 866 | 0 |
 | + | PLF 2026 | 249 118 699 | 5 950 000 | 5 768 487 | 0 | 260 837 186 | 0 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | LFI 2025 | 127 092 451 | 2 830 000 | 2 924 816 | 4 000 000 | 136 847 267 | 0 |
 | + | PLF 2026 | 127 013 772 | 1 700 000 | 2 000 000 | 3 385 886 | 134 099 658 | 0 |
 | 06 – Soutien des services opérationnels | LFI 2025 | 294 016 231 | 200 453 961 | 53 146 274 | 1 725 312 | 549 341 778 | 2 600 000 |
@@ -5482,15 +5476,12 @@ CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | LFI 2025 | 569 552 205 | 21 717 972 | 5 532 294 | 0 | 596 802 471 | 190 000 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | LFI 2025 | 569 552 205 | 21 717 972 | 5 532 294 | 0 | 596 802 471 | 190 000 |
 | + | PLF 2026 | 576 841 911 | 28 460 459 | 24 229 558 | 0 | 629 531 928 | 190 000 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | LFI 2025 | 125 253 035 | 42 781 725 | 8 321 420 | 0 | 176 356 180 | 5 858 749 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | LFI 2025 | 125 253 035 | 42 781 725 | 8 321 420 | 0 | 176 356 180 | 5 858 749 |
 | + | PLF 2026 | 126 856 150 | 46 521 167 | 12 396 667 | 0 | 185 773 984 | 5 058 748 |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | LFI 2025 | 245 970 520 | 5 065 000 | 7 168 105 | 0 | 258 203 625 | 0 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | LFI 2025 | 245 970 520 | 5 065 000 | 7 168 105 | 0 | 258 203 625 | 0 |
 | + | PLF 2026 | 249 118 699 | 5 950 000 | 4 750 000 | 0 | 259 818 699 | 0 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | LFI 2025 | 127 092 451 | 2 500 000 | 2 723 763 | 4 000 000 | 136 316 214 | 0 |
 | + | PLF 2026 | 127 013 772 | 1 700 000 | 1 800 000 | 3 380 748 | 133 894 520 | 0 |
 | 06 – Soutien des services opérationnels | LFI 2025 | 294 016 231 | 166 952 837 | 49 069 832 | 1 725 313 | 511 764 213 | 2 600 000 |

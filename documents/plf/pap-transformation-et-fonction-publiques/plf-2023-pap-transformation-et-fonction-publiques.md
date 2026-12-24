@@ -1331,8 +1331,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 4 600 000 | 125 946 250 | 71 970 000 | 38 983 750 | 241 500 000 | 0 |
 | 02 – Accompagnement du changement de l'action publique | LFI 2022 | 0 | 11 925 000 | 3 000 000 | 275 000 | 15 200 000 | 0 |
 | + | PLF 2023 | 0 | 12 640 000 | 2 000 000 | 410 000 | 15 050 000 | 0 |
-| 03 – Conseillers numériques France | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + Services | PLF 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
+| 03 – Conseillers numériques France Services | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
 | 04 – Renouveau démocratique | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 100 000 | 0 | 0 | 100 000 | 0 |
 | Totaux | LFI 2022 | 3 500 000 | 57 825 000 | 29 775 000 | 4 100 000 | 95 200 000 | 0 |
@@ -1350,8 +1350,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 4 600 000 | 110 220 000 | 45 288 000 | 30 192 000 | 190 300 000 | 0 |
 | 02 – Accompagnement du changement de l'action publique | LFI 2022 | 0 | 11 925 000 | 3 000 000 | 275 000 | 15 200 000 | 0 |
 | + | PLF 2023 | 0 | 12 640 000 | 2 000 000 | 410 000 | 15 050 000 | 0 |
-| 03 – Conseillers numériques France | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + Services | PLF 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
+| 03 – Conseillers numériques France Services | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
 | 04 – Renouveau démocratique | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 100 000 | 0 | 0 | 100 000 | 0 |
 | Totaux | LFI 2022 | 3 500 000 | 111 071 214 | 60 835 291 | 8 537 184 | 183 943 689 | 0 |
@@ -2789,8 +2789,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 125 294 196 | 13 901 557 | 4 773 765 | 143 969 518 | 6 035 000 |
 | 03 – Appui et innovation des ressources humaines | LFI 2022 | 0 | 26 808 184 | 800 947 | 0 | 27 609 131 | 0 |
 | + | PLF 2023 | 0 | 27 411 836 | 2 218 029 | 0 | 29 629 865 | 0 |
-| 04 – Accompagnement interministériel | LFI 2022 | 12 000 000 | 8 000 000 | 0 | 0 | 20 000 000 | 0 |
-| + Ressources humaines | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Accompagnement interministériel Ressources humaines | LFI 2022 | 12 000 000 | 8 000 000 | 0 | 0 | 20 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Totaux | LFI 2022 | 12 290 000 | 234 621 792 | 30 632 098 | 25 707 968 | 303 251 858 | 6 035 000 |
 | + | PLF 2023 | 290 000 | 236 591 336 | 16 119 586 | 27 519 140 | 280 520 062 | 6 035 000 |
 <!-- /tableau -->
@@ -2808,8 +2808,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 125 059 149 | 19 370 430 | 4 773 680 | 149 203 259 | 6 035 000 |
 | 03 – Appui et innovation des ressources humaines | LFI 2022 | 0 | 26 921 166 | 909 406 | 0 | 27 830 572 | 0 |
 | + | PLF 2023 | 0 | 27 613 530 | 2 237 776 | 0 | 29 851 306 | 0 |
-| 04 – Accompagnement interministériel | LFI 2022 | 12 000 000 | 8 000 000 | 0 | 0 | 20 000 000 | 0 |
-| + Ressources humaines | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Accompagnement interministériel Ressources humaines | LFI 2022 | 12 000 000 | 8 000 000 | 0 | 0 | 20 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Totaux | LFI 2022 | 12 290 000 | 234 500 418 | 24 279 004 | 22 933 185 | 294 002 607 | 6 035 000 |
 | + | PLF 2023 | 290 000 | 236 556 626 | 21 608 206 | 27 519 010 | 285 973 842 | 6 035 000 |
 <!-- /tableau -->

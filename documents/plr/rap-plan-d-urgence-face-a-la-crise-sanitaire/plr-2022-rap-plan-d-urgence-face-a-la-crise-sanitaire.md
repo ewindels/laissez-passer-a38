@@ -225,9 +225,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p010-t250 pages=10 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
 | --- | --- | --- | --- | --- | --- |
-| 356 – Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 356 – Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 2 606 573 071 | 95 417 476 | 2 601 087 109 | 100 903 437 |
-| + sanitaire |  |  |  |  |  |
 | 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 1 057 862 096 | 93 469 395 | 1 057 862 096 | 93 469 395 |
 | 02 – Indemnisation des congés payés | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -242,9 +241,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 671 821 978 | 128 068 142 | 671 821 978 | 128 068 142 |
 | 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 671 821 978 | 128 068 142 | 671 821 978 | 128 068 142 |
-| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 4 000 000 000 | 1 250 000 000 | 4 000 000 000 | 1 250 000 000 |
-| + sanitaire |  |  |  |  |  |
 | 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 4 000 000 000 | 1 250 000 000 | 4 000 000 000 | 1 250 000 000 |
 | 366 – Matériels sanitaires pour faire face à la crise de la covid-19 | Prévision LFI y.c. FdC et AdP | 430 000 000 | 200 000 000 | 430 000 000 | 200 000 000 |

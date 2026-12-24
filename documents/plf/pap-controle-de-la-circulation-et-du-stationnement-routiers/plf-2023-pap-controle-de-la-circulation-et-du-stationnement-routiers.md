@@ -295,12 +295,10 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 | + | PLF 2023 | 26 200 000 |  |  | 26 200 000 |  |  |
 | 01 – Déploiement du procès-verbal électronique | LFI 2022 | 26 200 000 |  |  | 26 200 000 |  |  |
 | + | PLF 2023 | 26 200 000 |  |  | 26 200 000 |  |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
 | + | PLF 2023 | 656 441 463 | \+9,32 % |  | 656 441 463 | \+9,32 % |  |
-| + commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
 | + | PLF 2023 | 656 441 463 | \+9,32 % |  | 656 441 463 | \+9,32 % |  |
-| + commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |  |
 | 755 – Désendettement de l'État | LFI 2022 | 568 523 343 |  |  | 568 523 343 |  |  |
 | + | PLF 2023 | 618 165 071 | \+8,73 % |  | 618 165 071 | \+8,73 % |  |
 | 01 – Désendettement de l'État | LFI 2022 | 568 523 343 |  |  | 568 523 343 |  |  |
@@ -342,9 +340,9 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | PLF 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | Prévision indicative 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
 | + | PLF 2023 | 656 441 463 | \+9,32 % |  | 656 441 463 | \+9,32 % |  |
-| + commun, de la sécurité et de la circulation routières | Prévision indicative 2024 | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
+| + | Prévision indicative 2024 | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
 | + | Prévision indicative 2025 | 666 844 266 |  |  | 666 844 266 |  |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2022 | 600 462 493 |  |  | 600 462 493 |  |  |
 | + | PLF 2023 | 656 441 463 | \+9,32 % |  | 656 441 463 | \+9,32 % |  |

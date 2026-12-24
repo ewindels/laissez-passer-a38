@@ -1775,9 +1775,8 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
 | + | Consommation 2016 | 1 263 710 000 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 |  |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
@@ -1804,9 +1803,8 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
 | + | Consommation 2016 | 1 263 710 000 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 |  |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
@@ -1835,9 +1833,8 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2015 | 1 356 725 807 | 1 356 725 807 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2015 | 1 356 725 807 | 1 356 725 807 |
 | + | Consommation 2015 | 1 342 949 004 | 1 342 949 004 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2015 | 165 334 790 | 165 334 790 |
 | + | Consommation 2015 | 163 754 277 | 163 754 277 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
@@ -1856,9 +1853,8 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2015 | 1 356 725 807 | 1 356 725 807 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2015 | 1 356 725 807 | 1 356 725 807 |
 | + | Consommation 2015 | 1 342 949 004 | 1 342 949 004 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2015 | 165 334 790 | 165 334 790 |
 | + | Consommation 2015 | 163 754 277 | 163 754 277 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
@@ -1928,9 +1924,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 293 463 659 | 1 293 463 659 |  | 1 293 463 659 | 1 293 463 659 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 293 463 659 | 1 293 463 659 |  | 1 293 463 659 | 1 293 463 659 |
 | + | Consommation |  | 1 263 710 000 | 1 263 710 000 |  | 1 263 710 000 | 1 263 710 000 |
-| + nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 160 620 000 | 160 620 000 |  | 160 620 000 | 160 620 000 |
 | + | Consommation |  | 163 000 000 | 163 000 000 |  | 163 000 000 | 163 000 000 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  |  | 0 | 0 |  | 0 | 0 |

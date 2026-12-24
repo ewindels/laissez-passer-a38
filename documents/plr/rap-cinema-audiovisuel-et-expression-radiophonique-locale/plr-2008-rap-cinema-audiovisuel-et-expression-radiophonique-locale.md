@@ -1428,9 +1428,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2008 |  | 228 990 000 | 228 990 000 | 228 990 000 |
 | + |  | Consommation 2008 |  | 291 392 385 | 291 392 385 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2008 |  | 4 740 000 | 4 740 000 | 4 740 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2008 |  | 4 740 000 | 4 740 000 | 4 740 000 |
 | + |  | Consommation 2008 |  | 4 500 934 | 4 500 934 |  |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2008 |  | 2 100 000 | 2 100 000 | 2 100 000 |
 | + |  | Consommation 2008 |  | 1 750 000 | 1 750 000 |  |
 | 04 | Fonction support | Prévision LFI 2008 | 11 891 000 |  | 11 891 000 | 11 891 000 |
@@ -1451,9 +1450,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2008 |  | 228 990 000 | 228 990 000 | 228 990 000 |
 | + |  | Consommation 2008 |  | 291 392 385 | 291 392 385 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2008 |  | 4 740 000 | 4 740 000 | 4 740 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2008 |  | 4 740 000 | 4 740 000 | 4 740 000 |
 | + |  | Consommation 2008 |  | 4 500 934 | 4 500 934 |  |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2008 |  | 2 100 000 | 2 100 000 | 2 100 000 |
 | + |  | Consommation 2008 |  | 1 750 000 | 1 750 000 |  |
 | 04 | Fonction support | Prévision LFI 2008 | 11 891 000 |  | 11 891 000 | 11 891 000 |
@@ -1479,9 +1477,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2007 |  | 218 507 000 | 218 507 000 | 218 507 000 |
 | + |  | Consommation 2007 |  | 227 800 000 |  | 227 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
 | + |  | Consommation 2007 |  | 4 230 000 |  | 4 230 000 |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2007 |  | 1 700 000 | 1 700 000 | 1 700 000 |
 | + |  | Consommation 2007 |  | 1 700 000 |  | 1 700 000 |
 | 04 | Fonction support | Prévision LFI 2007 | 11 316 000 |  | 11 316 000 | 11 316 000 |
@@ -1499,9 +1496,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2007 |  | 218 507 000 | 218 507 000 | 218 507 000 |
 | + |  | Consommation 2007 |  | 227 800 000 |  | 227 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
 | + |  | Consommation 2007 |  | 4 230 000 |  | 4 230 000 |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2007 |  | 1 700 000 | 1 700 000 | 1 700 000 |
 | + |  | Consommation 2007 |  | 1 700 000 |  | 1 700 000 |
 | 04 | Fonction support | Prévision LFI 2007 | 11 316 000 |  | 11 316 000 | 11 316 000 |
@@ -1854,9 +1850,8 @@ Pour le secteur audiovisuel, la part du nombre de jours de tournage de fictions 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI |  | 228 990 000 | 228 990 000 |  | 228 990 000 | 228 990 000 |
 | + |  | Consommation |  | 291 392 385 | 291 392 385 |  | 291 392 385 | 291 392 385 |
-| 02 | Promotion et vente de programmes audiovisuels en | Prévision LFI |  | 4 740 000 | 4 740 000 |  | 4 740 000 | 4 740 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI |  | 4 740 000 | 4 740 000 |  | 4 740 000 | 4 740 000 |
 | + |  | Consommation |  | 4 500 934 | 4 500 934 |  | 4 500 934 | 4 500 934 |
-| + | France et sur les marchés étrangers |  |  |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI |  | 2 100 000 | 2 100 000 |  | 2 100 000 | 2 100 000 |
 | + |  | Consommation |  | 1 750 000 | 1 750 000 |  | 1 750 000 | 1 750 000 |
 | 04 | Fonction support | Prévision LFI |  | 11 891 000 | 11 891 000 |  | 11 891 000 | 11 891 000 |

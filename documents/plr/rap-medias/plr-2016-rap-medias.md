@@ -1802,8 +1802,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 | + | Consommation 2016 | 184 104 602 | 500 000 | 30 716 714 | 22 258 266 | 237 579 582 |  |
 | 02 – Industries culturelles | Prévision LFI 2016 |  |  | 15 966 551 |  | 15 966 551 | 15 966 551 |
 | + | Consommation 2016 | 1 086 813 |  | 13 983 194 |  | 15 070 007 |  |
-| 03 – Soutien aux médias de proximité | Prévision LFI 2016 |  |  | 1 566 000 |  | 1 566 000 | 1 566 000 |
-| + (nouveau) | Consommation 2016 |  |  | 1 548 098 |  | 1 548 098 |  |
+| 03 – Soutien aux médias de proximité (nouveau) | Prévision LFI 2016 |  |  | 1 566 000 |  | 1 566 000 | 1 566 000 |
+| + | Consommation 2016 |  |  | 1 548 098 |  | 1 548 098 |  |
 | 04 – Compagnie internationale de radio et télévision (CIRT) (nouveau) | Prévision LFI 2016 |  |  | 1 650 000 |  | 1 650 000 | 1 650 000 |
 | + | Consommation 2016 |  |  | 1 650 000 |  | 1 650 000 |  |
 | Total des AE prévues en LFI |  | 190 740 290 | 500 000 | 51 051 159 | 23 810 595 | 266 102 044 | 266 102 044 |
@@ -1824,8 +1824,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 | + | Consommation 2016 | 184 087 227 | 9 900 000 | 30 669 644 | 23 258 266 | 247 915 137 |  |
 | 02 – Industries culturelles | Prévision LFI 2016 |  |  | 15 966 551 |  | 15 966 551 | 15 966 551 |
 | + | Consommation 2016 | 1 049 412 |  | 13 325 438 |  | 14 374 850 |  |
-| 03 – Soutien aux médias de proximité | Prévision LFI 2016 |  |  | 1 566 000 |  | 1 566 000 | 1 566 000 |
-| + (nouveau) | Consommation 2016 |  |  | 1 547 098 |  | 1 547 098 |  |
+| 03 – Soutien aux médias de proximité (nouveau) | Prévision LFI 2016 |  |  | 1 566 000 |  | 1 566 000 | 1 566 000 |
+| + | Consommation 2016 |  |  | 1 547 098 |  | 1 547 098 |  |
 | 04 – Compagnie internationale de radio et télévision (CIRT) (nouveau) | Prévision LFI 2016 |  |  | 1 650 000 |  | 1 650 000 | 1 650 000 |
 | + | Consommation 2016 |  |  | 1 650 000 |  | 1 650 000 |  |
 | Total des CP prévus en LFI |  | 190 740 290 | 9 900 000 | 51 051 159 | 24 810 595 | 276 502 044 | 276 502 044 |
