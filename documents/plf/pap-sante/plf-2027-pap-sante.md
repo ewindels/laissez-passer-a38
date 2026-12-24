@@ -341,49 +341,45 @@ La trajectoire retenue traduit ainsi l’objectif de poursuivre, à moyen terme,
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p016-t169 pages=16 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 426 503 278 |  |  | 429 833 258 |  |  |
-| + | 309 333 278 | -27,47 % |  | 310 733 258 | -27,71 % |  |
-| + | 204 833 278 | -33,78 % |  | 206 233 258 | -33,63 % |  |
-| + | 213 633 278 | \+4,30 % |  | 215 033 258 | \+4,27 % |  |
-| › Titre 2 – Dépenses de personnel | 700 000 |  |  | 700 000 |  |  |
-| + | 1 300 000 | \+85,71 % |  | 1 300 000 | \+85,71 % |  |
-| + | 1 300 000 |  |  | 1 300 000 |  |  |
-| + | 1 300 000 |  |  | 1 300 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 91 357 914 |  |  | 91 387 894 |  |  |
-| + | 90 113 370 | -1,36 % |  | 90 143 019 | -1,36 % |  |
-| + | 89 313 370 | -0,89 % |  | 89 343 019 | -0,89 % |  |
-| + | 95 413 370 | \+6,83 % |  | 95 443 019 | \+6,83 % |  |
-| › Titre 6 – Dépenses d’intervention | 334 445 364 |  |  | 337 745 364 |  |  |
-| + | 217 919 908 | -34,84 % |  | 219 290 239 | -35,07 % |  |
-| + | 114 219 908 | -47,59 % |  | 115 590 239 | -47,29 % |  |
-| + | 116 919 908 | \+2,36 % |  | 118 290 239 | \+2,34 % |  |
-| 183 – Protection maladie | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| + | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | 242 000 000 |  |  | 242 000 000 |  |  |
-| + | 242 000 000 |  |  | 242 000 000 |  |  |
-| Résilience (FRR) européenne au titre du volet « | 242 000 000 |  |  | 242 000 000 |  |  |
-| Ségur investissement » du plan national de relance et de résilience (PNRR) |  | -100,00 % |  |  | -100,00 % |  |
-| Titre 3 – Dépenses de fonctionnement | 242 000 000 |  |  | 242 000 000 |  |  |
-| + | 242 000 000 |  |  | 242 000 000 |  |  |
-| + | 242 000 000 |  |  | 242 000 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| Totaux | 1 884 803 278 |  |  | 1 888 133 258 |  |  |
-| + | 1 767 633 278 | -6,22 % |  | 1 769 033 258 | -6,31 % |  |
-| + | 1 663 133 278 | -5,91 % |  | 1 664 533 258 | -5,91 % |  |
-| + | 1 429 933 278 | -14,02 % |  | 1 431 333 258 | -14,01 % |  |
+<!-- tableau id=p016-t169 pages=16 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | LFI 2026 | 426 503 278 |  |  | 429 833 258 |  |  |
+| + | PLF 2027 | 309 333 278 | -27,47 % |  | 310 733 258 | -27,71 % |  |
+| + | Prévision indicative 2028 | 204 833 278 | -33,78 % |  | 206 233 258 | -33,63 % |  |
+| + | Prévision indicative 2029 | 213 633 278 | \+4,30 % |  | 215 033 258 | \+4,27 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2026 | 700 000 |  |  | 700 000 |  |  |
+| + | PLF 2027 | 1 300 000 | \+85,71 % |  | 1 300 000 | \+85,71 % |  |
+| + | Prévision indicative 2028 | 1 300 000 |  |  | 1 300 000 |  |  |
+| + | Prévision indicative 2029 | 1 300 000 |  |  | 1 300 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 91 357 914 |  |  | 91 387 894 |  |  |
+| + | PLF 2027 | 90 113 370 | -1,36 % |  | 90 143 019 | -1,36 % |  |
+| + | Prévision indicative 2028 | 89 313 370 | -0,89 % |  | 89 343 019 | -0,89 % |  |
+| + | Prévision indicative 2029 | 95 413 370 | \+6,83 % |  | 95 443 019 | \+6,83 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 334 445 364 |  |  | 337 745 364 |  |  |
+| + | PLF 2027 | 217 919 908 | -34,84 % |  | 219 290 239 | -35,07 % |  |
+| + | Prévision indicative 2028 | 114 219 908 | -47,59 % |  | 115 590 239 | -47,29 % |  |
+| + | Prévision indicative 2029 | 116 919 908 | \+2,36 % |  | 118 290 239 | \+2,34 % |  |
+| 183 – Protection maladie | LFI 2026 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | PLF 2027 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | Prévision indicative 2028 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | Prévision indicative 2029 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | PLF 2027 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | Prévision indicative 2028 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| + | Prévision indicative 2029 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2026 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + | PLF 2027 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + Résilience (FRR) européenne au titre du volet « | Prévision indicative 2028 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision indicative 2029 |  | -100,00 % |  |  | -100,00 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2026 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + | PLF 2027 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + | Prévision indicative 2028 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + | Prévision indicative 2029 |  | -100,00 % |  |  | -100,00 % |  |
+| Totaux | LFI 2026 | 1 884 803 278 |  |  | 1 888 133 258 |  |  |
+| + | PLF 2027 | 1 767 633 278 | -6,22 % |  | 1 769 033 258 | -6,31 % |  |
+| + | Prévision indicative 2028 | 1 663 133 278 | -5,91 % |  | 1 664 533 258 | -5,91 % |  |
+| + | Prévision indicative 2029 | 1 429 933 278 | -14,02 % |  | 1 431 333 258 | -14,01 % |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -2724,21 +2720,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p101-t236 pages=101 -->
+<!-- tableau id=p101-t236 pages=101 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| Totaux | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
-| + | 242 000 000 |  | 242 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 242 000 000 |  | 242 000 000 |  |
+| + | PLF 2027 | 242 000 000 |  | 242 000 000 |  |
+| + | Prévision indicative 2028 | 242 000 000 |  | 242 000 000 |  |
+| Totaux | LFI 2026 | 242 000 000 |  | 242 000 000 |  |
+| + | PLF 2027 | 242 000 000 |  | 242 000 000 |  |
+| + | Prévision indicative 2028 | 242 000 000 |  | 242 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027

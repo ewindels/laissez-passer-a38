@@ -12248,26 +12248,22 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p365-t222 pages=365 -->
+<!-- tableau id=p365-t222 pages=365 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 72 656 092 |  | 72 656 092 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| 5 - Dépenses d’investissement | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| Totaux | 72 656 092 |  | 72 656 092 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 72 656 092 |  | 72 656 092 |  |
+| + | PLF 2026 | 137 249 053 |  | 137 249 053 |  |
+| + | Prévision indicative 2027 | 137 249 053 |  | 137 249 053 |  |
+| + | Prévision indicative 2028 | 137 249 053 |  | 137 249 053 |  |
+| 5 - Dépenses d’investissement | PLF 2026 | 12 770 114 |  | 12 770 114 |  |
+| + | Prévision indicative 2027 | 12 770 114 |  | 12 770 114 |  |
+| + | Prévision indicative 2028 | 12 770 114 |  | 12 770 114 |  |
+| Totaux | LFI 2025 | 72 656 092 |  | 72 656 092 |  |
+| + | PLF 2026 | 150 019 167 |  | 150 019 167 |  |
+| + | Prévision indicative 2027 | 150 019 167 |  | 150 019 167 |  |
+| + | Prévision indicative 2028 | 150 019 167 |  | 150 019 167 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026

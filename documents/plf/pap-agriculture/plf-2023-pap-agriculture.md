@@ -369,80 +369,80 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p015-t239 pages=15-16 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 1 726 979 703 |  |  | 1 716 567 154 |  |  |
-| + | 2 093 395 099 | \+21,22 % |  | 2 085 708 055 | \+21,50 % |  |
-| + | 1 996 751 066 | -4,62 % |  | 2 059 929 897 | -1,24 % |  |
-| + | 2 016 591 621 | \+0,99 % |  | 2 057 726 393 | -0,11 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 670 105 168 |  |  | 670 105 168 |  |  |
-| + | 616 641 052 | -7,98 % |  | 616 661 052 | -7,98 % |  |
-| + | 614 122 357 | -0,41 % |  | 615 012 357 | -0,27 % |  |
-| + | 616 767 582 | \+0,43 % |  | 617 657 582 | \+0,43 % |  |
-| › Titre 5 – Dépenses d’investissement | 8 873 282 |  |  | 9 980 419 |  |  |
-| + | 49 162 555 | \+454,05 % |  | 50 245 555 | \+403,44 % |  |
-| + | 52 053 669 | \+5,88 % |  | 53 087 669 | \+5,66 % |  |
-| + | 48 424 562 | -6,97 % |  | 48 903 231 | -7,88 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 007 966 176 |  |  | 996 446 490 |  |  |
-| + | 1 427 591 492 | \+41,63 % |  | 1 418 801 448 | \+42,39 % |  |
-| + | 1 330 575 040 | -6,80 % |  | 1 391 829 871 | -1,90 % |  |
-| + | 1 351 399 477 | \+1,57 % |  | 1 391 165 580 | -0,05 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 40 035 077 | -100,00 % |  | 40 035 077 | -100,00 % |  |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 614 173 282 |  | 6 030 600 | 611 297 332 |  | 6 030 600 |
-| + | 657 543 796 | \+7,06 % | 8 243 188 | 654 616 346 | \+7,09 % | 8 243 188 |
-| + | 673 377 198 | \+2,41 % | 8 000 000 | 669 449 748 | \+2,27 % | 8 000 000 |
-| + | 677 429 994 | \+0,60 % | 8 000 000 | 674 912 544 | \+0,82 % | 8 000 000 |
-| › Titre 2 – Dépenses de personnel | 343 157 504 |  |  | 343 157 504 |  |  |
-| + | 361 164 725 | \+5,25 % |  | 361 164 725 | \+5,25 % |  |
-| + | 368 677 958 | \+2,08 % |  | 368 677 958 | \+2,08 % |  |
-| + | 375 674 042 | \+1,90 % |  | 375 674 042 | \+1,90 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 166 178 180 |  | 6 030 600 | 165 838 613 |  | 6 030 600 |
-| + | 187 719 360 | \+12,96 % | 8 243 188 | 187 249 578 | \+12,91 % | 8 243 188 |
-| + | 196 515 333 | \+4,69 % | 8 000 000 | 195 478 799 | \+4,39 % | 8 000 000 |
-| + | 195 651 852 | -0,44 % | 8 000 000 | 195 921 338 | \+0,23 % | 8 000 000 |
-| › Titre 5 – Dépenses d’investissement | 3 940 000 |  |  | 3 341 000 |  |  |
-| + | 9 300 000 | \+136,04 % |  | 8 900 000 | \+166,39 % |  |
-| + | 8 799 196 | -5,38 % |  | 7 965 948 | -10,49 % |  |
-| + | 8 319 389 | -5,45 % |  | 7 590 121 | -4,72 % |  |
-| › Titre 6 – Dépenses d’intervention | 98 525 598 |  |  | 96 588 215 |  |  |
-| + | 99 159 711 | \+0,64 % |  | 96 172 043 | -0,43 % |  |
-| + | 99 184 711 | \+0,03 % |  | 96 197 043 | \+0,03 % |  |
-| + | 97 584 711 | -1,61 % |  | 94 597 043 | -1,66 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 2 372 000 |  |  | 2 372 000 |  |  |
-| + | 200 000 | -91,57 % |  | 1 130 000 | -52,36 % |  |
-| + | 200 000 |  |  | 1 130 000 |  |  |
-| + | 200 000 |  |  | 1 130 000 |  |  |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 641 105 156 |  | 6 980 613 | 630 402 610 |  | 6 980 613 |
-| + | 689 050 138 | \+7,48 % | 5 386 112 | 674 999 660 | \+7,07 % | 5 386 112 |
-| + | 744 002 261 | \+7,98 % | 5 386 112 | 682 068 584 | \+1,05 % | 5 386 112 |
-| + | 674 626 985 | -9,32 % | 5 386 112 | 737 402 276 | \+8,11 % | 5 386 112 |
-| › Titre 2 – Dépenses de personnel | 554 321 253 |  |  | 554 321 253 |  |  |
-| + | 591 409 953 | \+6,69 % |  | 591 409 953 | \+6,69 % |  |
-| + | 585 183 800 | -1,05 % |  | 585 183 800 | -1,05 % |  |
-| + | 590 926 530 | \+0,98 % |  | 590 926 530 | \+0,98 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 58 614 466 |  | 6 980 613 | 50 679 344 |  | 6 980 613 |
-| + | 52 995 971 | -9,59 % | 5 386 112 | 54 561 650 | \+7,66 % | 5 386 112 |
-| + | 65 086 423 | \+22,81 % | 5 386 112 | 55 861 094 | \+2,38 % | 5 386 112 |
-| + | 53 786 851 | -17,36 % | 5 386 112 | 62 519 762 | \+11,92 % | 5 386 112 |
-| › Titre 5 – Dépenses d’investissement | 26 369 437 |  |  | 23 002 013 |  |  |
-| + | 44 054 214 | \+67,07 % |  | 28 438 057 | \+23,63 % |  |
-| + | 93 142 038 | \+111,43 % |  | 40 433 690 | \+42,18 % |  |
-| + | 29 323 604 | -68,52 % |  | 83 365 984 | \+106,18 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 800 000 |  |  | 2 400 000 |  |  |
-| + | 590 000 | -67,22 % |  | 590 000 | -75,42 % |  |
-| + | 590 000 |  |  | 590 000 |  |  |
-| + | 590 000 |  |  | 590 000 |  |  |
-| 381 – Allègements du coût du travail en agriculture (TODE-AG) | 427 000 000 |  |  | 427 000 000 |  |  |
-| + | 427 000 000 |  |  | 427 000 000 |  |  |
-| + | 427 000 000 |  |  | 427 000 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 427 000 000 |  |  | 427 000 000 |  |  |
-| + | 427 000 000 |  |  | 427 000 000 |  |  |
-| + | 427 000 000 |  |  | 427 000 000 |  |  |
-| Totaux | 2 982 258 141 |  | 13 011 213 | 2 958 267 096 |  | 13 011 213 |
-| + | 3 866 989 033 | \+29,67 % | 13 629 300 | 3 842 324 061 | \+29,88 % | 13 629 300 |
-| + | 3 841 130 525 | -0,67 % | 13 386 112 | 3 838 448 229 | -0,10 % | 13 386 112 |
-| + | 3 795 648 600 | -1,18 % | 13 386 112 | 3 897 041 213 | \+1,53 % | 13 386 112 |
+<!-- tableau id=p015-t239 pages=15-16 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | LFI 2022 | 1 726 979 703 |  |  | 1 716 567 154 |  |  |
+| + | PLF 2023 | 2 093 395 099 | \+21,22 % |  | 2 085 708 055 | \+21,50 % |  |
+| + | Prévision indicative 2024 | 1 996 751 066 | -4,62 % |  | 2 059 929 897 | -1,24 % |  |
+| + | Prévision indicative 2025 | 2 016 591 621 | \+0,99 % |  | 2 057 726 393 | -0,11 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 670 105 168 |  |  | 670 105 168 |  |  |
+| + | PLF 2023 | 616 641 052 | -7,98 % |  | 616 661 052 | -7,98 % |  |
+| + | Prévision indicative 2024 | 614 122 357 | -0,41 % |  | 615 012 357 | -0,27 % |  |
+| + | Prévision indicative 2025 | 616 767 582 | \+0,43 % |  | 617 657 582 | \+0,43 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 8 873 282 |  |  | 9 980 419 |  |  |
+| + | PLF 2023 | 49 162 555 | \+454,05 % |  | 50 245 555 | \+403,44 % |  |
+| + | Prévision indicative 2024 | 52 053 669 | \+5,88 % |  | 53 087 669 | \+5,66 % |  |
+| + | Prévision indicative 2025 | 48 424 562 | -6,97 % |  | 48 903 231 | -7,88 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 1 007 966 176 |  |  | 996 446 490 |  |  |
+| + | PLF 2023 | 1 427 591 492 | \+41,63 % |  | 1 418 801 448 | \+42,39 % |  |
+| + | Prévision indicative 2024 | 1 330 575 040 | -6,80 % |  | 1 391 829 871 | -1,90 % |  |
+| + | Prévision indicative 2025 | 1 351 399 477 | \+1,57 % |  | 1 391 165 580 | -0,05 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 40 035 077 | -100,00 % |  | 40 035 077 | -100,00 % |  |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | LFI 2022 | 614 173 282 |  | 6 030 600 | 611 297 332 |  | 6 030 600 |
+| + | PLF 2023 | 657 543 796 | \+7,06 % | 8 243 188 | 654 616 346 | \+7,09 % | 8 243 188 |
+| + | Prévision indicative 2024 | 673 377 198 | \+2,41 % | 8 000 000 | 669 449 748 | \+2,27 % | 8 000 000 |
+| + | Prévision indicative 2025 | 677 429 994 | \+0,60 % | 8 000 000 | 674 912 544 | \+0,82 % | 8 000 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 343 157 504 |  |  | 343 157 504 |  |  |
+| + | PLF 2023 | 361 164 725 | \+5,25 % |  | 361 164 725 | \+5,25 % |  |
+| + | Prévision indicative 2024 | 368 677 958 | \+2,08 % |  | 368 677 958 | \+2,08 % |  |
+| + | Prévision indicative 2025 | 375 674 042 | \+1,90 % |  | 375 674 042 | \+1,90 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 166 178 180 |  | 6 030 600 | 165 838 613 |  | 6 030 600 |
+| + | PLF 2023 | 187 719 360 | \+12,96 % | 8 243 188 | 187 249 578 | \+12,91 % | 8 243 188 |
+| + | Prévision indicative 2024 | 196 515 333 | \+4,69 % | 8 000 000 | 195 478 799 | \+4,39 % | 8 000 000 |
+| + | Prévision indicative 2025 | 195 651 852 | -0,44 % | 8 000 000 | 195 921 338 | \+0,23 % | 8 000 000 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 3 940 000 |  |  | 3 341 000 |  |  |
+| + | PLF 2023 | 9 300 000 | \+136,04 % |  | 8 900 000 | \+166,39 % |  |
+| + | Prévision indicative 2024 | 8 799 196 | -5,38 % |  | 7 965 948 | -10,49 % |  |
+| + | Prévision indicative 2025 | 8 319 389 | -5,45 % |  | 7 590 121 | -4,72 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 98 525 598 |  |  | 96 588 215 |  |  |
+| + | PLF 2023 | 99 159 711 | \+0,64 % |  | 96 172 043 | -0,43 % |  |
+| + | Prévision indicative 2024 | 99 184 711 | \+0,03 % |  | 96 197 043 | \+0,03 % |  |
+| + | Prévision indicative 2025 | 97 584 711 | -1,61 % |  | 94 597 043 | -1,66 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 2 372 000 |  |  | 2 372 000 |  |  |
+| + | PLF 2023 | 200 000 | -91,57 % |  | 1 130 000 | -52,36 % |  |
+| + | Prévision indicative 2024 | 200 000 |  |  | 1 130 000 |  |  |
+| + | Prévision indicative 2025 | 200 000 |  |  | 1 130 000 |  |  |
+| 215 – Conduite et pilotage des politiques de l'agriculture | LFI 2022 | 641 105 156 |  | 6 980 613 | 630 402 610 |  | 6 980 613 |
+| + | PLF 2023 | 689 050 138 | \+7,48 % | 5 386 112 | 674 999 660 | \+7,07 % | 5 386 112 |
+| + | Prévision indicative 2024 | 744 002 261 | \+7,98 % | 5 386 112 | 682 068 584 | \+1,05 % | 5 386 112 |
+| + | Prévision indicative 2025 | 674 626 985 | -9,32 % | 5 386 112 | 737 402 276 | \+8,11 % | 5 386 112 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 554 321 253 |  |  | 554 321 253 |  |  |
+| + | PLF 2023 | 591 409 953 | \+6,69 % |  | 591 409 953 | \+6,69 % |  |
+| + | Prévision indicative 2024 | 585 183 800 | -1,05 % |  | 585 183 800 | -1,05 % |  |
+| + | Prévision indicative 2025 | 590 926 530 | \+0,98 % |  | 590 926 530 | \+0,98 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 58 614 466 |  | 6 980 613 | 50 679 344 |  | 6 980 613 |
+| + | PLF 2023 | 52 995 971 | -9,59 % | 5 386 112 | 54 561 650 | \+7,66 % | 5 386 112 |
+| + | Prévision indicative 2024 | 65 086 423 | \+22,81 % | 5 386 112 | 55 861 094 | \+2,38 % | 5 386 112 |
+| + | Prévision indicative 2025 | 53 786 851 | -17,36 % | 5 386 112 | 62 519 762 | \+11,92 % | 5 386 112 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 26 369 437 |  |  | 23 002 013 |  |  |
+| + | PLF 2023 | 44 054 214 | \+67,07 % |  | 28 438 057 | \+23,63 % |  |
+| + | Prévision indicative 2024 | 93 142 038 | \+111,43 % |  | 40 433 690 | \+42,18 % |  |
+| + | Prévision indicative 2025 | 29 323 604 | -68,52 % |  | 83 365 984 | \+106,18 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 1 800 000 |  |  | 2 400 000 |  |  |
+| + | PLF 2023 | 590 000 | -67,22 % |  | 590 000 | -75,42 % |  |
+| + | Prévision indicative 2024 | 590 000 |  |  | 590 000 |  |  |
+| + | Prévision indicative 2025 | 590 000 |  |  | 590 000 |  |  |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | PLF 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
+| + | Prévision indicative 2024 | 427 000 000 |  |  | 427 000 000 |  |  |
+| + | Prévision indicative 2025 | 427 000 000 |  |  | 427 000 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | PLF 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
+| + | Prévision indicative 2024 | 427 000 000 |  |  | 427 000 000 |  |  |
+| + | Prévision indicative 2025 | 427 000 000 |  |  | 427 000 000 |  |  |
+| Totaux | LFI 2022 | 2 982 258 141 |  | 13 011 213 | 2 958 267 096 |  | 13 011 213 |
+| + | PLF 2023 | 3 866 989 033 | \+29,67 % | 13 629 300 | 3 842 324 061 | \+29,88 % | 13 629 300 |
+| + | Prévision indicative 2024 | 3 841 130 525 | -0,67 % | 13 386 112 | 3 838 448 229 | -0,10 % | 13 386 112 |
+| + | Prévision indicative 2025 | 3 795 648 600 | -1,18 % | 13 386 112 | 3 897 041 213 | \+1,53 % | 13 386 112 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -7470,17 +7470,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p202-t226 pages=202 -->
+<!-- tableau id=p202-t226 pages=202 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 - Dépenses d’intervention | 427 000 000 |  | 427 000 000 |  |
-| + | 427 000 000 |  | 427 000 000 |  |
-| + | 427 000 000 |  | 427 000 000 |  |
-| Totaux | 427 000 000 |  | 427 000 000 |  |
-| + | 427 000 000 |  | 427 000 000 |  |
-| + | 427 000 000 |  | 427 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | PLF 2023 | 427 000 000 |  | 427 000 000 |  |
+| + | Prévision indicative 2024 | 427 000 000 |  | 427 000 000 |  |
+| + | Prévision indicative 2025 | 427 000 000 |  | 427 000 000 |  |
+| Totaux | PLF 2023 | 427 000 000 |  | 427 000 000 |  |
+| + | Prévision indicative 2024 | 427 000 000 |  | 427 000 000 |  |
+| + | Prévision indicative 2025 | 427 000 000 |  | 427 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023

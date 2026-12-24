@@ -1323,27 +1323,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p037-t226 pages=37 -->
+<!-- tableau id=p037-t226 pages=37 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 1 259 287 771 |  | 1 259 287 771 |  |
-| + | 1 400 067 771 |  | 1 400 067 771 |  |
-| + | 1 243 983 685 |  | 1 243 983 685 |  |
-| + | 1 095 527 685 |  | 1 095 527 685 |  |
-| 5 - Dépenses d’investissement | 19 051 322 |  | 28 789 322 |  |
-| + | 19 173 889 |  | 34 173 889 |  |
-| + | 11 037 391 |  | 11 037 391 |  |
-| 6 - Dépenses d’intervention | 6 836 082 456 |  | 6 536 362 640 |  |
-| + | 6 211 287 877 |  | 6 004 219 094 |  |
-| + | 6 414 549 494 |  | 6 296 756 054 |  |
-| + | 6 527 229 887 |  | 6 441 837 995 |  |
-| 7 - Dépenses d’opérations financières | 14 000 000 |  | 14 000 000 |  |
-| Totaux | 8 109 370 227 |  | 7 809 650 411 |  |
-| + | 7 630 406 970 |  | 7 433 076 187 |  |
-| + | 7 677 707 068 |  | 7 574 913 628 |  |
-| + | 7 633 794 963 |  | 7 548 403 071 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 1 259 287 771 |  | 1 259 287 771 |  |
+| + | PLF 2023 | 1 400 067 771 |  | 1 400 067 771 |  |
+| + | Prévision indicative 2024 | 1 243 983 685 |  | 1 243 983 685 |  |
+| + | Prévision indicative 2025 | 1 095 527 685 |  | 1 095 527 685 |  |
+| 5 - Dépenses d’investissement | PLF 2023 | 19 051 322 |  | 28 789 322 |  |
+| + | Prévision indicative 2024 | 19 173 889 |  | 34 173 889 |  |
+| + | Prévision indicative 2025 | 11 037 391 |  | 11 037 391 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 6 836 082 456 |  | 6 536 362 640 |  |
+| + | PLF 2023 | 6 211 287 877 |  | 6 004 219 094 |  |
+| + | Prévision indicative 2024 | 6 414 549 494 |  | 6 296 756 054 |  |
+| + | Prévision indicative 2025 | 6 527 229 887 |  | 6 441 837 995 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 14 000 000 |  | 14 000 000 |  |
+| Totaux | LFI 2022 | 8 109 370 227 |  | 7 809 650 411 |  |
+| + | PLF 2023 | 7 630 406 970 |  | 7 433 076 187 |  |
+| + | Prévision indicative 2024 | 7 677 707 068 |  | 7 574 913 628 |  |
+| + | Prévision indicative 2025 | 7 633 794 963 |  | 7 548 403 071 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -6951,30 +6951,30 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p194-t226 pages=194 -->
+<!-- tableau id=p194-t226 pages=194 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 570 166 311 | 2 785 000 | 570 166 311 | 2 785 000 |
-| + | 582 957 628 | 3 320 000 | 582 957 628 | 3 320 000 |
-| + | 579 109 184 |  | 579 109 184 |  |
-| + | 575 156 431 |  | 575 156 431 |  |
-| 3 - Dépenses de fonctionnement | 91 312 951 | 8 000 000 | 85 776 765 | 8 000 000 |
-| + | 102 209 812 | 8 000 000 | 96 819 693 | 8 000 000 |
-| + | 102 163 444 |  | 96 773 325 |  |
-| + | 102 163 444 |  | 96 773 325 |  |
-| 5 - Dépenses d’investissement | 1 249 507 |  | 1 103 440 |  |
-| + | 1 249 507 |  | 1 103 440 |  |
-| + | 1 249 507 |  | 1 103 440 |  |
-| 6 - Dépenses d’intervention | 193 306 |  | 193 280 |  |
-| + | 193 306 |  | 193 280 |  |
-| + | 193 306 |  | 193 280 |  |
-| + | 193 306 |  | 193 280 |  |
-| Totaux | 661 672 568 | 10 785 000 | 656 136 356 | 10 785 000 |
-| + | 686 610 253 | 11 320 000 | 681 074 041 | 11 320 000 |
-| + | 682 715 441 |  | 677 179 229 |  |
-| + | 678 762 688 |  | 673 226 476 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 570 166 311 | 2 785 000 | 570 166 311 | 2 785 000 |
+| + | PLF 2023 | 582 957 628 | 3 320 000 | 582 957 628 | 3 320 000 |
+| + | Prévision indicative 2024 | 579 109 184 |  | 579 109 184 |  |
+| + | Prévision indicative 2025 | 575 156 431 |  | 575 156 431 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 91 312 951 | 8 000 000 | 85 776 765 | 8 000 000 |
+| + | PLF 2023 | 102 209 812 | 8 000 000 | 96 819 693 | 8 000 000 |
+| + | Prévision indicative 2024 | 102 163 444 |  | 96 773 325 |  |
+| + | Prévision indicative 2025 | 102 163 444 |  | 96 773 325 |  |
+| 5 - Dépenses d’investissement | PLF 2023 | 1 249 507 |  | 1 103 440 |  |
+| + | Prévision indicative 2024 | 1 249 507 |  | 1 103 440 |  |
+| + | Prévision indicative 2025 | 1 249 507 |  | 1 103 440 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 193 306 |  | 193 280 |  |
+| + | PLF 2023 | 193 306 |  | 193 280 |  |
+| + | Prévision indicative 2024 | 193 306 |  | 193 280 |  |
+| + | Prévision indicative 2025 | 193 306 |  | 193 280 |  |
+| Totaux | LFI 2022 | 661 672 568 | 10 785 000 | 656 136 356 | 10 785 000 |
+| + | PLF 2023 | 686 610 253 | 11 320 000 | 681 074 041 | 11 320 000 |
+| + | Prévision indicative 2024 | 682 715 441 |  | 677 179 229 |  |
+| + | Prévision indicative 2025 | 678 762 688 |  | 673 226 476 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023

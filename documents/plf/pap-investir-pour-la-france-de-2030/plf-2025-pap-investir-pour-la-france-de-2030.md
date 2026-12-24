@@ -2930,29 +2930,25 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p099-t700 pages=99-100 -->
+<!-- tableau id=p099-t700 pages=99-100 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| › 3 - Dépenses de fonctionnement |  |  | 705 000 000 |  |
-| + |  |  | 195 000 000 |  |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| › 6 - Dépenses d’intervention |  |  | 947 500 000 |  |
-| + |  |  | 583 634 101 |  |
-| + |  |  | 551 228 391 |  |
-| + |  |  | 157 738 478 |  |
-| Totaux |  |  | 1 652 500 000 |  |
-| + |  |  | 778 634 101 |  |
-| + |  |  | 551 228 391 |  |
-| + |  |  | 157 738 478 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 |  |  | 705 000 000 |  |
+| + | PLF 2025 |  |  | 195 000 000 |  |
+| + LFI 2024 |  |  |  |  |  |
+| + PLF 2025 |  |  |  |  |  |
+| + Prévision indicative 2026 |  |  |  |  |  |
+| Prévision indicative 2027 |  |  |  |  |  |
+| › 6 - Dépenses d’intervention | LFI 2024 |  |  | 947 500 000 |  |
+| + | PLF 2025 |  |  | 583 634 101 |  |
+| + | Prévision indicative 2026 |  |  | 551 228 391 |  |
+| + | Prévision indicative 2027 |  |  | 157 738 478 |  |
+| Totaux | LFI 2024 |  |  | 1 652 500 000 |  |
+| + | PLF 2025 |  |  | 778 634 101 |  |
+| + | Prévision indicative 2026 |  |  | 551 228 391 |  |
+| + | Prévision indicative 2027 |  |  | 157 738 478 |  |
 <!-- /tableau -->
 
 <!-- p. 100 -->

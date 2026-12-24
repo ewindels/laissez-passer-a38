@@ -7051,31 +7051,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p221-t236 pages=221 -->
+<!-- tableau id=p221-t236 pages=221 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 647 368 812 | 30 000 | 647 368 812 | 30 000 |
-| + | 622 134 448 |  | 622 134 448 |  |
-| + | 601 665 720 |  | 601 665 720 |  |
-| + | 627 665 720 |  | 627 665 720 |  |
-| 5 - Dépenses d’investissement | 14 766 084 |  | 14 766 084 |  |
-| 6 - Dépenses d’intervention | 6 066 646 |  | 6 066 646 |  |
-| + | 5 951 010 |  | 5 951 010 |  |
-| + | 5 719 738 |  | 5 719 738 |  |
-| + | 5 719 738 |  | 5 719 738 |  |
-| 7 - Dépenses d’opérations financières | 13 766 084 |  | 13 766 084 |  |
-| + | 13 766 084 |  | 13 766 084 |  |
-| + | 13 766 084 |  | 13 766 084 |  |
-| Totaux | 668 201 542 | 30 000 | 668 201 542 | 30 000 |
-| + | 641 851 542 |  | 641 851 542 |  |
-| + | 621 151 542 |  | 621 151 542 |  |
-| + | 647 151 542 |  | 647 151 542 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 647 368 812 | 30 000 | 647 368 812 | 30 000 |
+| + | PLF 2027 | 622 134 448 |  | 622 134 448 |  |
+| + | Prévision indicative 2028 | 601 665 720 |  | 601 665 720 |  |
+| + | Prévision indicative 2029 | 627 665 720 |  | 627 665 720 |  |
+| 5 - Dépenses d’investissement | LFI 2026 | 14 766 084 |  | 14 766 084 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 6 066 646 |  | 6 066 646 |  |
+| + | PLF 2027 | 5 951 010 |  | 5 951 010 |  |
+| + | Prévision indicative 2028 | 5 719 738 |  | 5 719 738 |  |
+| + | Prévision indicative 2029 | 5 719 738 |  | 5 719 738 |  |
+| 7 - Dépenses d’opérations financières | PLF 2027 | 13 766 084 |  | 13 766 084 |  |
+| + | Prévision indicative 2028 | 13 766 084 |  | 13 766 084 |  |
+| + | Prévision indicative 2029 | 13 766 084 |  | 13 766 084 |  |
+| Totaux | LFI 2026 | 668 201 542 | 30 000 | 668 201 542 | 30 000 |
+| + | PLF 2027 | 641 851 542 |  | 641 851 542 |  |
+| + | Prévision indicative 2028 | 621 151 542 |  | 621 151 542 |  |
+| + | Prévision indicative 2029 | 647 151 542 |  | 647 151 542 |  |
 <!-- /tableau -->
 
 <!-- p. 222 -->
@@ -14508,30 +14504,26 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p456-t236 pages=456 -->
+<!-- tableau id=p456-t236 pages=456 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 2 000 000 |  | 2 000 000 |  |
-| + | 2 000 000 |  | 2 000 000 |  |
-| + | 2 000 000 |  | 2 000 000 |  |
-| + | 2 000 000 |  | 2 000 000 |  |
-| 5 - Dépenses d’investissement | 200 000 000 |  | 20 000 000 |  |
-| + |  |  | 30 000 000 |  |
-| + |  |  | 80 000 000 |  |
-| 6 - Dépenses d’intervention | 835 487 500 |  | 1 067 932 447 |  |
-| + | 782 600 000 |  | 959 383 852 |  |
-| + | 998 000 000 |  | 902 498 089 |  |
-| + | 998 000 000 |  | 850 872 083 |  |
-| Totaux | 837 487 500 |  | 1 069 932 447 |  |
-| + | 984 600 000 |  | 981 383 852 |  |
-| + | 1 000 000 000 |  | 934 498 089 |  |
-| + | 1 000 000 000 |  | 932 872 083 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 2 000 000 |  | 2 000 000 |  |
+| + | PLF 2027 | 2 000 000 |  | 2 000 000 |  |
+| + | Prévision indicative 2028 | 2 000 000 |  | 2 000 000 |  |
+| + | Prévision indicative 2029 | 2 000 000 |  | 2 000 000 |  |
+| 5 - Dépenses d’investissement | PLF 2027 | 200 000 000 |  | 20 000 000 |  |
+| + | Prévision indicative 2028 |  |  | 30 000 000 |  |
+| + | Prévision indicative 2029 |  |  | 80 000 000 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 835 487 500 |  | 1 067 932 447 |  |
+| + | PLF 2027 | 782 600 000 |  | 959 383 852 |  |
+| + | Prévision indicative 2028 | 998 000 000 |  | 902 498 089 |  |
+| + | Prévision indicative 2029 | 998 000 000 |  | 850 872 083 |  |
+| Totaux | LFI 2026 | 837 487 500 |  | 1 069 932 447 |  |
+| + | PLF 2027 | 984 600 000 |  | 981 383 852 |  |
+| + | Prévision indicative 2028 | 1 000 000 000 |  | 934 498 089 |  |
+| + | Prévision indicative 2029 | 1 000 000 000 |  | 932 872 083 |  |
 <!-- /tableau -->
 
 <!-- p. 457 -->
@@ -16696,28 +16688,24 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p531-t236 pages=531 -->
+<!-- tableau id=p531-t236 pages=531 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 197 374 651 |  | 197 374 651 |  |
-| + | 197 374 651 |  | 197 374 651 |  |
-| + | 197 374 651 |  | 197 374 651 |  |
-| 5 - Dépenses d’investissement | 7 200 000 |  | 8 283 000 |  |
-| + | 7 200 000 |  | 8 283 000 |  |
-| + | 7 200 000 |  | 8 283 000 |  |
-| 6 - Dépenses d’intervention | 212 469 143 |  | 199 474 331 |  |
-| + | 186 142 159 |  | 209 105 826 |  |
-| + | 186 142 159 |  | 195 272 049 |  |
-| Totaux |  |  |  |  |
-|  | 417 043 794 |  | 405 131 982 |  |
-|  | 390 716 810 |  | 414 763 477 |  |
-|  | 390 716 810 |  | 400 929 700 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | PLF 2027 | 197 374 651 |  | 197 374 651 |  |
+| + | Prévision indicative 2028 | 197 374 651 |  | 197 374 651 |  |
+| + | Prévision indicative 2029 | 197 374 651 |  | 197 374 651 |  |
+| 5 - Dépenses d’investissement | PLF 2027 | 7 200 000 |  | 8 283 000 |  |
+| + | Prévision indicative 2028 | 7 200 000 |  | 8 283 000 |  |
+| + | Prévision indicative 2029 | 7 200 000 |  | 8 283 000 |  |
+| 6 - Dépenses d’intervention | PLF 2027 | 212 469 143 |  | 199 474 331 |  |
+| + | Prévision indicative 2028 | 186 142 159 |  | 209 105 826 |  |
+| + | Prévision indicative 2029 | 186 142 159 |  | 195 272 049 |  |
+| Totaux |  |  |  |  |  |
+| + | PLF 2027 | 417 043 794 |  | 405 131 982 |  |
+| + | Prévision indicative 2028 | 390 716 810 |  | 414 763 477 |  |
+| + | Prévision indicative 2029 | 390 716 810 |  | 400 929 700 |  |
 <!-- /tableau -->
 
 <!-- p. 532 -->

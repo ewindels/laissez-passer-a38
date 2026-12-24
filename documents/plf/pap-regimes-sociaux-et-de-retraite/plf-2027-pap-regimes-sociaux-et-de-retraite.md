@@ -223,53 +223,49 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p013-t169 pages=13 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 185 882 889 |  |  | 4 185 882 889 |  |  |
-| + | 3 856 323 110 | -7,87 % |  | 3 856 323 110 | -7,87 % |  |
-| + | 3 879 826 469 | \+0,61 % |  | 3 879 826 469 | \+0,61 % |  |
-| + | 3 899 148 066 | \+0,50 % |  | 3 899 148 066 | \+0,50 % |  |
-| › Titre 6 – Dépenses d’intervention | 4 185 882 889 |  |  | 4 185 882 889 |  |  |
-| + | 3 856 323 110 | -7,87 % |  | 3 856 323 110 | -7,87 % |  |
-| + | 3 879 826 469 | \+0,61 % |  | 3 879 826 469 | \+0,61 % |  |
-| + | 3 899 148 066 | \+0,50 % |  | 3 899 148 066 | \+0,50 % |  |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 811 267 991 |  |  | 811 267 991 |  |  |
-| + | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
-| + | 790 587 255 | \+0,47 % |  | 790 587 255 | \+0,47 % |  |
-| + | 792 299 891 | \+0,22 % |  | 792 299 891 | \+0,22 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 11 394 716 |  |  | 11 394 716 |  |  |
-| + | 11 166 850 | -2,00 % |  | 11 166 850 | -2,00 % |  |
-| + | 11 166 850 |  |  | 11 166 850 |  |  |
-| + | 11 166 850 |  |  | 11 166 850 |  |  |
-| › Titre 6 – Dépenses d’intervention | 799 873 275 |  |  | 799 873 275 |  |  |
-| + | 775 745 120 | -3,02 % |  | 775 745 120 | -3,02 % |  |
-| + | 779 420 405 | \+0,47 % |  | 779 420 405 | \+0,47 % |  |
-| + | 781 133 041 | \+0,22 % |  | 781 133 041 | \+0,22 % |  |
-| 195 – Régimes de retraite des mines, de la SEITA, et divers | 1 070 727 204 |  |  | 1 070 727 204 |  |  |
-| + | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
-| + | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
-| + | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 51 064 | -100,00 % |  | 51 064 | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 070 676 140 |  |  | 1 070 676 140 |  |  |
-| + | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
-| + | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
-| + | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
-| 196 – Compensation des exonérations relatives au |  |  |  |  |  |  |
-| › taux de contribution employeur du CAS | 630 877 815 |  |  | 630 877 815 |  |  |
-| + « Pensions » | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
-| + | 526 955 864 | -7,88 % |  | 526 955 864 | -7,88 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 630 877 815 |  |  | 630 877 815 |  |  |
-| + | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
-| + | 526 955 864 | -7,88 % |  | 526 955 864 | -7,88 % |  |
-| Totaux | 6 067 878 084 |  |  | 6 067 878 084 |  |  |
-| + | 6 273 093 863 | \+3,38 % |  | 6 273 093 863 | \+3,38 % |  |
-| + | 6 209 180 448 | -1,02 % |  | 6 209 180 448 | -1,02 % |  |
-| + | 6 151 037 631 | -0,94 % |  | 6 151 037 631 | -0,94 % |  |
+<!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | LFI 2026 | 4 185 882 889 |  |  | 4 185 882 889 |  |  |
+| + | PLF 2027 | 3 856 323 110 | -7,87 % |  | 3 856 323 110 | -7,87 % |  |
+| + | Prévision indicative 2028 | 3 879 826 469 | \+0,61 % |  | 3 879 826 469 | \+0,61 % |  |
+| + | Prévision indicative 2029 | 3 899 148 066 | \+0,50 % |  | 3 899 148 066 | \+0,50 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 4 185 882 889 |  |  | 4 185 882 889 |  |  |
+| + | PLF 2027 | 3 856 323 110 | -7,87 % |  | 3 856 323 110 | -7,87 % |  |
+| + | Prévision indicative 2028 | 3 879 826 469 | \+0,61 % |  | 3 879 826 469 | \+0,61 % |  |
+| + | Prévision indicative 2029 | 3 899 148 066 | \+0,50 % |  | 3 899 148 066 | \+0,50 % |  |
+| 197 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 811 267 991 |  |  | 811 267 991 |  |  |
+| + | PLF 2027 | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
+| + | Prévision indicative 2028 | 790 587 255 | \+0,47 % |  | 790 587 255 | \+0,47 % |  |
+| + | Prévision indicative 2029 | 792 299 891 | \+0,22 % |  | 792 299 891 | \+0,22 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 11 394 716 |  |  | 11 394 716 |  |  |
+| + | PLF 2027 | 11 166 850 | -2,00 % |  | 11 166 850 | -2,00 % |  |
+| + | Prévision indicative 2028 | 11 166 850 |  |  | 11 166 850 |  |  |
+| + | Prévision indicative 2029 | 11 166 850 |  |  | 11 166 850 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 799 873 275 |  |  | 799 873 275 |  |  |
+| + | PLF 2027 | 775 745 120 | -3,02 % |  | 775 745 120 | -3,02 % |  |
+| + | Prévision indicative 2028 | 779 420 405 | \+0,47 % |  | 779 420 405 | \+0,47 % |  |
+| + | Prévision indicative 2029 | 781 133 041 | \+0,22 % |  | 781 133 041 | \+0,22 % |  |
+| 195 – Régimes de retraite des mines, de la SEITA, et divers | LFI 2026 | 1 070 727 204 |  |  | 1 070 727 204 |  |  |
+| + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
+| + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
+| + | Prévision indicative 2029 | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 51 064 | -100,00 % |  | 51 064 | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 1 070 676 140 |  |  | 1 070 676 140 |  |  |
+| + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
+| + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
+| + | Prévision indicative 2029 | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
+| 196 – Compensation des exonérations relatives au |  |  |  |  |  |  |  |
+| + taux de contribution employeur du CAS | PLF 2027 | 630 877 815 |  |  | 630 877 815 |  |  |
+| + « Pensions » | Prévision indicative 2028 | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
+| + | Prévision indicative 2029 | 526 955 864 | -7,88 % |  | 526 955 864 | -7,88 % |  |
+| › Titre 3 – Dépenses de fonctionnement | PLF 2027 | 630 877 815 |  |  | 630 877 815 |  |  |
+| + | Prévision indicative 2028 | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
+| + | Prévision indicative 2029 | 526 955 864 | -7,88 % |  | 526 955 864 | -7,88 % |  |
+| Totaux | LFI 2026 | 6 067 878 084 |  |  | 6 067 878 084 |  |  |
+| + | PLF 2027 | 6 273 093 863 | \+3,38 % |  | 6 273 093 863 | \+3,38 % |  |
+| + | Prévision indicative 2028 | 6 209 180 448 | -1,02 % |  | 6 209 180 448 | -1,02 % |  |
+| + | Prévision indicative 2029 | 6 151 037 631 | -0,94 % |  | 6 151 037 631 | -0,94 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->

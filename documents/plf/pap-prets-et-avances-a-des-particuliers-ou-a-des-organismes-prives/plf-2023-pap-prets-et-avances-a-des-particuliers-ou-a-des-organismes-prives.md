@@ -329,48 +329,48 @@ La quatrième section comporte une unique action : « Avances remboursables et
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| 862 – Prêts pour le développement économique et social | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| 878 – Soutien à la filière nickel en Nouvelle | 220 000 000 |  |  | 220 000 000 |  |  |
-| › Calédonie |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 220 000 000 | -100,00 % |  | 220 000 000 | -100,00 % |  |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  |  |  | 32 000 000 |  |  |
-| + |  |  |  | 31 000 000 | -3,12 % |  |
-| + |  |  |  | 11 000 000 | -64,52 % |  |
-|  |  |  |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières |  |  |  | 32 000 000 |  |  |
-| + |  |  |  | 31 000 000 | -3,12 % |  |
-| + |  |  |  | 11 000 000 | -64,52 % |  |
-| › |  |  |  |  | -100,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- |  |  |  | 383 000 000 |  |  |
-| + | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
-| Charles de Gaulle |  | -100,00 % |  | 146 800 000 | -62,20 % |  |
-| + |  |  |  | 236 450 000 | \+61,07 % |  |
-| Titre 7 – Dépenses d’opérations financières |  |  |  | 383 000 000 |  |  |
-| + | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
-| + |  | -100,00 % |  | 146 800 000 | -62,20 % |  |
-| + |  |  |  | 236 450 000 | \+61,07 % |  |
-| Totaux | 295 050 000 |  |  | 710 050 000 |  |  |
-| + | 275 050 000 | -6,78 % |  | 494 450 000 | -30,36 % |  |
-| + | 75 050 000 | -72,71 % |  | 232 850 000 | -52,91 % |  |
-| + | 75 050 000 |  |  | 311 500 000 | \+33,78 % |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | LFI 2022 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2023 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2024 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2025 | 50 000 |  |  | 50 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2023 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2024 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2025 | 50 000 |  |  | 50 000 |  |  |
+| 862 – Prêts pour le développement économique et social | LFI 2022 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2024 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2024 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
+| 878 – Soutien à la filière nickel en Nouvelle | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + Calédonie | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 220 000 000 | -100,00 % |  | 220 000 000 | -100,00 % |  |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
+| + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
+| + | Prévision indicative 2024 |  |  |  | 11 000 000 | -64,52 % |  |
+| + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 |  |  |  | 32 000 000 |  |  |
+| + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
+| + | Prévision indicative 2024 |  |  |  | 11 000 000 | -64,52 % |  |
+| + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2022 |  |  |  | 383 000 000 |  |  |
+| + | PLF 2023 | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
+| + Charles de Gaulle | Prévision indicative 2024 |  | -100,00 % |  | 146 800 000 | -62,20 % |  |
+| + | Prévision indicative 2025 |  |  |  | 236 450 000 | \+61,07 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 |  |  |  | 383 000 000 |  |  |
+| + | PLF 2023 | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
+| + | Prévision indicative 2024 |  | -100,00 % |  | 146 800 000 | -62,20 % |  |
+| + | Prévision indicative 2025 |  |  |  | 236 450 000 | \+61,07 % |  |
+| Totaux | LFI 2022 | 295 050 000 |  |  | 710 050 000 |  |  |
+| + | PLF 2023 | 275 050 000 | -6,78 % |  | 494 450 000 | -30,36 % |  |
+| + | Prévision indicative 2024 | 75 050 000 | -72,71 % |  | 232 850 000 | -52,91 % |  |
+| + | Prévision indicative 2025 | 75 050 000 |  |  | 311 500 000 | \+33,78 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -1309,17 +1309,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p054-t226 pages=54 -->
+<!-- tableau id=p054-t226 pages=54 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières |  |  | 32 000 000 |  |
-| + |  |  | 31 000 000 |  |
-| + |  |  | 11 000 000 |  |
-| Totaux |  |  | 32 000 000 |  |
-| + |  |  | 31 000 000 |  |
-| + |  |  | 11 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 |  |  | 32 000 000 |  |
+| + | PLF 2023 |  |  | 31 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 11 000 000 |  |
+| Totaux | LFI 2022 |  |  | 32 000 000 |  |
+| + | PLF 2023 |  |  | 31 000 000 |  |
+| + | Prévision indicative 2024 |  |  | 11 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
