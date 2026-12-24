@@ -4,10 +4,10 @@ import unittest
 
 from outils import format as fmt
 
-META = {"id": "x", "titre": "Titre : « deux points »", "millesime": 2025, "serie": "c-serie",
+META = {"id": "x-2025", "titre": "Titre : « deux points »", "millesime": 2025, "serie": "c-serie",
         "identifiants": {"nor": "ECOX2500001L"}, "relations": [{"partie-de": "y"}], "source": {"sha256": "ab"},
         "errata": [{"page": 12, "imprime": "dépences", "correct": "dépenses", "motif": "coquille"}]}
-ENTETE = "---\nid: x\ntitre: T\nmillesime: 2025\nsource:\n  sha256: ab\n"
+ENTETE = "---\nid: x-2025\ntitre: T\nmillesime: 2025\nsource:\n  sha256: ab\n"
 
 TABLEAU = {
     "id": "p012-t243",
@@ -115,11 +115,12 @@ class TestFormatMarkdown(unittest.TestCase):
         )
         self.refus("", "en-tête YAML", entete="")
         self.refus("", "clé d'en-tête inconnue : forme", entete=ENTETE + "forme: x\n---\n")
-        self.refus("", "obligatoire absente : millesime", entete="---\nid: x\ntitre: T\nsource: {sha256: ab}\n---\n")
-        self.refus("", "sha256", entete="---\nid: x\ntitre: T\nmillesime: 2025\nsource: {url: u}\n---\n")
-        self.refus("", "id : minuscules", entete=ENTETE.replace("id: x", "id: X_1") + "---\n")
+        self.refus("", "obligatoire absente : millesime", entete="---\nid: x-2025\ntitre: T\nsource: {sha256: ab}\n---\n")
+        self.refus("", "sha256", entete="---\nid: x-2025\ntitre: T\nmillesime: 2025\nsource: {url: u}\n---\n")
+        self.refus("", "id : minuscules", entete=ENTETE.replace("id: x-2025", "id: X_1") + "---\n")
         self.refus("", "relations", entete=ENTETE + "relations:\n  - {annexe-de: y}\n---\n")
-        self.refus("", "relations", entete=ENTETE + "relations:\n  - {partie-de: x}\n---\n")
+        self.refus("", "relations", entete=ENTETE + "relations:\n  - {partie-de: x-2025}\n---\n")
+        self.refus("", "son année (2024) est le millésime (2025)", entete=ENTETE.replace("id: x-2025", "id: x-2024-cpf") + "---\n")
         self.refus("", "identifiants", entete=ENTETE + "identifiants: {isbn: '1'}\n---\n")
         self.refus(
             "", "erratum 1 : motif manquant",
