@@ -189,19 +189,19 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi 
 | › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2026 |  | 600 000 000 | 828 640 452 |  |
 | + | 2027 |  | 600 000 000 | 978 641 600 |  |
 | + développement du commerce extérieur de la France | 2028 |  | 600 000 000 | 765 943 995 |  |
-| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2026 | 42 805 044 | 211 793 211 | 211 793 211 | -168 988 167 |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2026 | 42 805 044 | 211 793 211 | 211 793 211 | -168 988 167 |
 | + | 2027 | 38 556 184 | 11 018 639 | 11 018 639 | \+27 537 545 |
 | + | 2028 | 33 072 390 | 0 | 0 | \+33 072 390 |
 | › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2026 |  | 211 793 211 | 211 793 211 |  |
 | + | 2027 |  | 11 018 639 | 11 018 639 |  |
 | + | 2028 |  | 0 | 0 |  |
-| › Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2026 | 121 500 000 | 0 | 100 000 000 | \+21 500 000 |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2026 | 121 500 000 | 0 | 100 000 000 | \+21 500 000 |
 | + | 2027 | 121 500 000 | 0 | 100 000 000 | \+21 500 000 |
 | + des États étrangers | 2028 | 111 500 000 | 0 | 90 000 000 | \+21 500 000 |
 | › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | 2026 |  | 0 | 100 000 000 |  |
 | + | 2027 |  | 0 | 100 000 000 |  |
 | + États étrangers | 2028 |  | 0 | 90 000 000 |  |
-| ›› Section : Prêts aux États membres de la zone euro | 2026 |  | 0 | 0 |  |
+| Section : Prêts aux États membres de la zone euro | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + | 2028 |  | 0 | 0 |  |
 | › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2026 |  | 0 | 0 |  |

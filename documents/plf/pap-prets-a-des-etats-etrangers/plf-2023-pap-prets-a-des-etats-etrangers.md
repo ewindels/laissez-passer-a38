@@ -175,30 +175,36 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t250 pages=9 -->
-| Section / Programme 2023 2024 2025 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 304 070 173 292 746 481 266 926 922 | 1 000 000 000 1 000 000 000 1 000 000 000 | 647 512 269 762 002 804 815 580 617 | -343 442 096 -469 256 323 -548 653 695 |
-| 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France |  | 1 000 000 000 647 512 269 1 000 000 000 762 002 804 1 000 000 000 815 580 617 |  |  |
-| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 69 037 045 | 217 111 952 | 217 111 952 | -148 074 907 |
-| + | 56 134 928 | 58 506 091 | 58 506 091 | -2 371 163 |
-| + | 33 764 921 | 40 329 174 | 40 329 174 | -6 564 253 |
-| 852 - Prêts à des États étrangers pour consolidation de dettes envers la |  | 217 111 952 | 217 111 952 |  |
-| France |  | 58 506 091 | 58 506 091 |  |
-| + |  | 40 329 174 | 40 329 174 |  |
-| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 171 500 000 131 500 000 121 500 000 | 0 0 0 | 150 000 000 110 000 000 100 000 000 | \+21 500 000 +21 500 000 +21 500 000 |
-| 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 0 | 150 000 000 |  |
-| + |  | 0 | 110 000 000 |  |
-| + |  | 0 | 100 000 000 |  |
-| › Section : Prêts aux États membres de la zone euro |  | 0 | 0 | \+570 242 247 |
-| + | 570 242 247 | 0 | 0 | \+570 242 247 |
-| + | 570 242 247 | 0 | 0 |  |
-| 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Total | 544 607 218 | 1 217 111 952 | 1 014 624 221 | -470 017 003 |
-| + | 1 050 623 656 | 1 058 506 091 | 930 508 895 | \+120 114 761 |
-| + | 992 434 090 | 1 040 329 174 | 955 909 791 | \+36 524 299 |
+<!-- tableau id=p009-t250 pages=9 lignes=2023|2024|2025 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 2023 | 304 070 173 | 1 000 000 000 | 647 512 269 | -343 442 096 |
+| + | 2024 | 292 746 481 | 1 000 000 000 | 762 002 804 | -469 256 323 |
+| + | 2025 | 266 926 922 | 1 000 000 000 | 815 580 617 | -548 653 695 |
+| › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 2023 |  | 1 000 000 000 | 647 512 269 |  |
+| + | 2024 |  | 1 000 000 000 | 762 002 804 |  |
+| + | 2025 |  | 1 000 000 000 | 815 580 617 |  |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2023 | 69 037 045 | 217 111 952 | 217 111 952 | -148 074 907 |
+| + | 2024 | 56 134 928 | 58 506 091 | 58 506 091 | -2 371 163 |
+| + | 2025 | 33 764 921 | 40 329 174 | 40 329 174 | -6 564 253 |
+| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la | 2023 |  | 217 111 952 | 217 111 952 |  |
+| + France | 2024 |  | 58 506 091 | 58 506 091 |  |
+| + | 2025 |  | 40 329 174 | 40 329 174 |  |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 2023 | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
+| + | 2024 | 131 500 000 | 0 | 110 000 000 | \+21 500 000 |
+| + | 2025 | 121 500 000 | 0 | 100 000 000 | \+21 500 000 |
+| › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 2023 |  | 0 | 150 000 000 |  |
+| + | 2024 |  | 0 | 110 000 000 |  |
+| + | 2025 |  | 0 | 100 000 000 |  |
+| Section : Prêts aux États membres de la zone euro | 2023 |  | 0 | 0 | \+570 242 247 |
+| + | 2024 | 570 242 247 | 0 | 0 | \+570 242 247 |
+| + | 2025 | 570 242 247 | 0 | 0 |  |
+| › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2023 |  | 0 | 0 |  |
+| + | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| Total | 2023 | 544 607 218 | 1 217 111 952 | 1 014 624 221 | -470 017 003 |
+| + | 2024 | 1 050 623 656 | 1 058 506 091 | 930 508 895 | \+120 114 761 |
+| + | 2025 | 992 434 090 | 1 040 329 174 | 955 909 791 | \+36 524 299 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)

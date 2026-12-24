@@ -188,13 +188,13 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 | › 832 - Avances aux collectivités et établissements publics, à la | 2026 |  | 206 000 000 | 206 000 000 |  |
 | + Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | 2027 |  | 106 000 000 | 106 000 000 |  |
 | + | 2028 |  | 56 000 000 | 56 000 000 |  |
-| › Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2026 | 135 206 566 623 | 135 395 446 995 | 135 395 446 995 | -188 880 372 |
+| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2026 | 135 206 566 623 | 135 395 446 995 | 135 395 446 995 | -188 880 372 |
 | + | 2027 | 135 206 566 623 | 135 395 446 995 | 135 395 446 995 | -188 880 372 |
 | + divers organismes | 2028 | 135 206 566 623 | 135 395 446 995 | 135 395 446 995 | -188 880 372 |
 | › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2026 |  | 135 395 446 995 | 135 395 446 995 |  |
 | + | 2027 |  | 135 395 446 995 | 135 395 446 995 |  |
 | + divers organismes | 2028 |  | 135 395 446 995 | 135 395 446 995 |  |
-| › Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres | 2026 |  | 0 | 0 |  |
+| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 2028 |  | 0 | 0 |  |
 | › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres | 2026 |  | 0 | 0 |  |

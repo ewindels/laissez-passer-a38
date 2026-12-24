@@ -189,19 +189,19 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi 
 | › 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 2025 |  | 1 000 000 000 | 758 302 551 |  |
 | + | 2026 |  | 1 000 000 000 | 828 640 452 |  |
 | + développement du commerce extérieur de la France | 2027 |  | 1 000 000 000 | 978 641 600 |  |
-| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2025 | 51 587 962 | 64 884 785 | 64 884 785 | -13 296 823 |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2025 | 51 587 962 | 64 884 785 | 64 884 785 | -13 296 823 |
 | + | 2026 | 42 881 739 | 39 067 339 | 39 067 339 | \+3 814 400 |
 | + | 2027 | 38 633 608 | 34 374 126 | 34 374 126 | \+4 259 482 |
 | › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2025 |  | 64 884 785 | 64 884 785 |  |
 | + | 2026 |  | 39 067 339 | 39 067 339 |  |
 | + | 2027 |  | 34 374 126 | 34 374 126 |  |
-| › Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2025 | 166 500 000 | 0 | 145 000 000 | \+21 500 000 |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | 2025 | 166 500 000 | 0 | 145 000 000 | \+21 500 000 |
 | + | 2026 | 146 500 000 | 0 | 125 000 000 | \+21 500 000 |
 | + des États étrangers | 2027 | 106 500 000 | 0 | 85 000 000 | \+21 500 000 |
 | › 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | 2025 |  | 0 | 145 000 000 |  |
 | + | 2026 |  | 0 | 125 000 000 |  |
 | + États étrangers | 2027 |  | 0 | 85 000 000 |  |
-| ›› Section : Prêts aux États membres de la zone euro | 2025 |  | 0 | 0 |  |
+| Section : Prêts aux États membres de la zone euro | 2025 |  | 0 | 0 |  |
 | + | 2026 | 570 242 247 | 0 | 0 | \+570 242 247 |
 | + | 2027 | 570 242 247 | 0 | 0 | \+570 242 247 |
 | › 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 2025 |  | 0 | 0 |  |
