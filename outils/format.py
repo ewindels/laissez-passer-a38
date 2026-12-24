@@ -24,7 +24,7 @@ _LISTE = re.compile(r"^- (.*)$")
 _CHAMP = re.compile(r"^- \*\*(.+?)\*\*(?: (.*))?$")
 _ENTREE = re.compile(r"^( *)- (.*?)(?: — p\. (\d+))?$")
 ATTRIBUTS = {
-    "tableau": {"id", "pages", "feuille", "plage", "unite", "titre"},
+    "tableau": {"id", "pages", "feuille", "plage", "unite", "titre", "lignes"},
     "champs": set(),
     "sommaire": set(),
 }
@@ -89,8 +89,9 @@ def _pages(pages):
 
 def ecrire_tableau(t, legende=None, niveaux=None):
     """La région Markdown d'un tableau. `t` : `id`, `pages`, `unite`, `titre`, `en_tetes` (chemins de
-    colonnes), `lignes`, `notes` ; `legende` : le texte imprimé juste au-dessus ; `niveaux` : pour chaque
-    rangée, (niveau, suite) — niveau 1 au premier rang, suite vraie pour la 2e ligne d'une même rangée."""
+    colonnes), `lignes`, `notes`, `termes` (la légende des lignes d'une rangée, section 5.5) ; `legende` : le
+    texte imprimé juste au-dessus ; `niveaux` : pour chaque rangée, (niveau, suite) — niveau 1 au premier rang,
+    suite vraie pour la 2e ligne d'une même rangée."""
     chemins, lignes = t.get("chemins") or [], t.get("lignes") or []
     largeur = max([len(chemins)] + [len(r) for r in lignes] + [1])
     tete = [
@@ -98,7 +99,7 @@ def ecrire_tableau(t, legende=None, niveaux=None):
         for j in range(largeur)
     ]
     out = [
-        f"<!-- tableau{_attrs({'id': t['id'], 'pages': None if t.get('feuille') else _pages(t.get('pages')), 'feuille': t.get('feuille'), 'plage': t.get('plage'), 'unite': t.get('unite'), 'titre': t.get('titre')})} -->"
+        f"<!-- tableau{_attrs({'id': t['id'], 'pages': None if t.get('feuille') else _pages(t.get('pages')), 'feuille': t.get('feuille'), 'plage': t.get('plage'), 'unite': t.get('unite'), 'titre': t.get('titre'), 'lignes': '|'.join(t.get('termes') or [])})} -->"
     ]
     for lg in [legende] if isinstance(legende, str) else legende or ():
         out += [_texte(lg), ""]
@@ -232,6 +233,44 @@ def _paragraphe(lignes):
     return "\n".join(l[1:] if l.startswith("\\") else l for l in lignes)
 
 
+def _termes(attrs, chemins, lignes, rangees, grille):
+    """Avec `lignes` : les termes, la colonne qui les porte, et le terme de chaque rangée (section 5.5)."""
+    if "lignes" not in attrs:
+        return None, None
+    n0 = grille[0][0] - 2 if grille else 0
+    termes = attrs["lignes"].split("|")
+    if len(termes) < 2 or len(set(termes)) != len(termes) or not all(termes):
+        raise ErreurFormat(n0, f"lignes={attrs['lignes']} : deux termes au moins, chacun une fois")
+    rang = {t: k for k, t in enumerate(termes)}
+    colonne = next(
+        (
+            j
+            for j in range(1, len(chemins))
+            if not chemins[j]
+            and any(r[j] for r in lignes)
+            and all(not r[j] or r[j] in rang for r in lignes)
+        ),
+        None,
+    )
+    if colonne is None:
+        raise ErreurFormat(
+            n0, f"lignes={attrs['lignes']} : aucune colonne à en-tête vide ne porte ces termes"
+        )
+    vus = None
+    for (n, _), r, rg in zip(grille, lignes, rangees):
+        terme = r[colonne] or None
+        if terme is None and any(r[colonne + 1 :]):
+            raise ErreurFormat(n, "une ligne qui a des montants a son terme (attribut lignes)")
+        if "tete" not in rg:
+            vus = -1
+        if terme is not None:
+            if rang[terme] <= vus:
+                raise ErreurFormat(n, f"terme « {terme} » hors d'ordre ou répété dans la rangée")
+            vus = rang[terme]
+        rg["terme"] = terme
+    return termes, colonne
+
+
 def _lire_tableau(attrs, contenu, n0):
     """La région d'un tableau : légende (paragraphes avant la grille), grille, notes (après)."""
     avant, grille, apres, etat, para = [], [], [], 0, []
@@ -315,6 +354,7 @@ def _lire_tableau(attrs, contenu, n0):
             parent = rangs[-2] if len(rangs) > 1 else None
             rangees.append({"niveau": niveau, "chemin": list(pile), "parent": parent})
         lignes.append(cells)
+    termes, colonne = _termes(attrs, chemins, lignes, rangees, grille[2:])
     if attrs.get("pages") and attrs.get("feuille"):
         raise ErreurFormat(n0 - 1, "pages ou feuille, pas les deux")
     if attrs.get("plage") and not attrs.get("feuille"):
@@ -334,6 +374,8 @@ def _lire_tableau(attrs, contenu, n0):
         "plage": attrs.get("plage"),
         "chemins": chemins,
         "lignes": lignes,
+        "termes": termes,
+        "colonne_termes": colonne,
         "rangees": rangees,
         "legende": avant,
         "notes": apres,
