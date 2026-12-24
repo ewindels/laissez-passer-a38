@@ -120,7 +120,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action de la France en Europe et dans le monde | Ministre des affaires étrangères |  | 1.462.475.096 |  | 1.421.444.599 |  | 8.812 |  |
 |  | Rayonnement culturel et scientifique |  | Ministre des affaires étrangères |  | 335.092.728 |  | 334.062.728 |  | 1.371 |
@@ -138,7 +138,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le |  |  |  |  |  |  |
 |  |  | 1.343.365.085 | 1.462.475.096 | 12.465.000 | 1.343.365.085 | 1.421.444.599 | 12.465.000 |
@@ -170,7 +170,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le |  |  |  |  |  |  |
 | › |  | 1.343.365.085 | 1.462.475.096 | 12.465.000 | 1.343.365.085 | 1.421.444.599 | 12.465.000 |
@@ -222,7 +222,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265.662.599 | 145.988.523 | 1.090.000 | 3.063.437 | 415.804.559 | 2.307.500 |
 | 02 | Action européenne | 12.698.913 | 11.262.393 |  | 47.862.407 | 71.823.713 |  |
@@ -238,7 +238,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t418 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265.662.599 | 145.603.523 | 1.090.000 | 3.063.437 | 415.419.559 | 2.307.500 |
 | 02 | Action européenne | 12.698.913 | 11.262.393 |  | 47.862.407 | 71.823.713 |  |
@@ -738,7 +738,7 @@ La présence française dans les instances de décision des grandes enceintes mu
 <!-- tableau id=p020-t506 pages=20 -->
 Indicateur n° 1 : Nombre de consultations des sites internet du Département et des postes.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 33 850 000 |  | 27 873 602 | 30 900 000 | 34 750 000 | 38 500 000 |
 | Nombre | 2 369 916 |  | 3 582 272 | 4 607126 | 5 000 000 | 5 900 000 |
@@ -759,7 +759,7 @@ NB : pour des raisons techniques, le nombre de visites en valeur absolue pourrai
 <!-- tableau id=p021-t107 pages=21 -->
 Indicateur n° 2 : Présence des Français et usage du français dans les organisations internationales et l’Union européennne.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  | 4 | 4 | 4 | 4 | - |
 | Nombre |  | 2 | 2 | 2 | 2 | - |
@@ -964,7 +964,7 @@ Cet effort se traduit également par une action dynamique et soucieuse d’effic
 <!-- tableau id=p025-t461 pages=25 -->
 Indicateur n° 1 : Coefficient de gestion.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 5 | 5 | 4,5 | 4,5 |
 <!-- /tableau -->
@@ -982,7 +982,7 @@ Coût de fonctionnement du ministère des Affaires étrangères (titres II et II
 <!-- tableau id=p025-t662 pages=25 -->
 Indicateur n° 2 : Dispersion immobilière.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  |  | 337 | 335 | 333 | 329 |
 | Nombre |  |  |  |  |  |  |
@@ -1891,7 +1891,7 @@ Les crédits de titre 5 portant sur les dépenses d’équipement automobile con
 <!-- tableau id=p046-t374 pages=46 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.462.475.096 |  | 1.402.494.559 |  | 59.980.537 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 18.950.040 |  | 18.950.040 |  | 0 |
@@ -1957,7 +1957,7 @@ SOLIDARITÉ À L’ÉGARD DES PAYS EN DÉVELOPPEMENT
 <!-- tableau id=p048-t130 pages=48 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coordination de l’action diplomatique |  |  | 415.419.559 | -1.982.136 | -235.724.390 |  | 177.713.033 |
 | Action européenne |  |  | 71.823.713 | \+8.235.183 |  |  | 80.058.896 |
@@ -2058,7 +2058,7 @@ A contrario, avec 7%, l’action « Régulation de la mondialisation » reçoit 
 <!-- tableau id=p052-t244 pages=52 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16.274.041 | 2.672.000 |  | 1.000.000 | 19.946.041 |  |
 | 02 | Langue et culture française, diversité |  |  |  |  |  |  |
@@ -2074,7 +2074,7 @@ Autorisations d’engagement
 <!-- tableau id=p052-t416 pages=52 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16.274.041 | 2.672.000 |  | 1.000.000 | 19.946.041 |  |
 | 02 | Langue et culture française, diversité |  |  |  |  |  |  |
@@ -3246,7 +3246,7 @@ L’ensemble des moyens détaillés ci-dessous est programmé majoritairement pa
 <!-- tableau id=p078-t495 pages=78 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 335.092.728 |  | 327.019.104 |  | 8.073.624 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 18.478.378 |  | 7.043.624 |  | 11.434.754 |
@@ -3268,7 +3268,7 @@ L’ensemble des moyens détaillés ci-dessous est programmé majoritairement pa
 <!-- tableau id=p079-t241 pages=79 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 8.890.000 | 8.890.000 | 9.280.000 | 9.280.000 |
 | Transferts ou dotations |  |  |  |  | 25.350.900 |  |  |
@@ -3493,7 +3493,7 @@ Renforcement des échanges techniques, scientifiques et universitaires
 <!-- tableau id=p083-t546 pages=83 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Animation du réseau |  |  | 19.946.041 | -19.946.041 |  |  | 0 |
 | Langue et culture française, diversité linguistique et culturelle |  |  | 109.125.936 | \+6.929.369 | \+45.173.934 |  | 161.229.239 |
@@ -3594,7 +3594,7 @@ L’action « Audiovisuel extérieur », bien que percevant la plus importante c
 <!-- tableau id=p088-t244 pages=88 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux |  |  |  |  |  |
 |  | français à l’étranger | 144.948.470 | 12.269.374 | 22.430.626 | 179.648.470 | 165.000 |
@@ -3610,7 +3610,7 @@ Autorisations d’engagement
 <!-- tableau id=p088-t408 pages=88 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux |  |  |  |  |  |
 |  | français à l’étranger | 144.948.470 | 12.269.374 | 22.430.626 | 179.648.470 | 165.000 |
@@ -3916,7 +3916,7 @@ Il convient également de maintenir une capacité opérationnelle suffisante en 
 <!-- tableau id=p096-t097 pages=96 -->
 Indicateur n° 1 : Evolution de la consultation du site "Conseils aux voyageurs"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Milliers | 3 161 |  | 3 769 | 4 400 | 4 500 | 4 600 |
 <!-- /tableau -->
@@ -3942,7 +3942,7 @@ La qualité de l'instruction des dossiers pourra être appréciée à travers le
 <!-- tableau id=p096-t448 pages=96 -->
 Indicateur n° 1 : Délai de délivrance des passeports, des cartes nationales d’identité et des actes d’état civil ; délai de traitement d’une demande de visa.
 
-| Unités › Jours | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation › Non significatif * › Non significatif ** | 2005 › Prévision | 2006 › Prévision | 2007 › cible › <1mois › <2 mois |
+| Unités › Jours | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation › Non significatif * › Non significatif ** | 2005 › Prévision | 2006 › Prévision | 2007 cible › <1mois › <2 mois |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jours |  |  |  |  |  |  |
 | › % |  |  | 80 *** |  |  | 80 |
@@ -4197,7 +4197,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p102-t478 pages=102 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale |  |  | 731 | 719 |  | -12 | 34.135.271 |
 | Titulaires et CDI dans le réseau |  |  | 987 | 973 |  | -14 | 129.918.954 |
@@ -4591,7 +4591,7 @@ cinquantaine de personnes d’origine marocaine et tunisienne résidant en Franc
 <!-- tableau id=p111-t383 pages=111 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 603.620.658 |  | 603.620.658 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -4613,7 +4613,7 @@ cinquantaine de personnes d’origine marocaine et tunisienne résidant en Franc
 <!-- tableau id=p112-t241 pages=112 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 371.420.730 | 371.420.730 | 372.000.000 | 372.000.000 |
 | Transferts ou dotations |  |  |  | 0 | 0 | 0 | 0 |
@@ -4809,7 +4809,7 @@ Garantie de l’exercice du droit d’asile
 <!-- tableau id=p116-t546 pages=116 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux français à l’étranger |  |  | 179.648.470 |  | \+104.572.108 |  | 284.220.578 |
 | Service public d’enseignement à l’étranger |  |  | 323.000.000 |  | \+22.313.149 |  | 345.313.149 |

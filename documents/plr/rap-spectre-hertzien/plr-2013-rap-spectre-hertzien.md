@@ -139,7 +139,7 @@ d)  Les versements au profit du budget général pour un montant qui ne peut êt
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Prévision LFI |  |  |  |  |
 | › Exécution |  |  |  |  |
@@ -440,7 +440,7 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2012 | 299 092 482 | 327 305 614 | 626 398 096 | 626 398 096 |
 | + |  | Consommation 2012 | 690 528 756 | 556 637 201 |  | 1 247 165 957 |
@@ -455,7 +455,7 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- tableau id=p024-t418 pages=24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2012 | 299 092 482 | 327 305 614 | 626 398 096 | 626 398 096 |
 | + |  | Consommation 2012 | 541 055 396 | 360 028 978 |  | 901 084 374 |
@@ -826,7 +826,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p035-t254 pages=35 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |  |  |
 | Consommation 2013 |  |  |  |  |  |
@@ -846,7 +846,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p035-t511 pages=35 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |  |  |
 | Consommation 2013 |  |  |  |  |  |

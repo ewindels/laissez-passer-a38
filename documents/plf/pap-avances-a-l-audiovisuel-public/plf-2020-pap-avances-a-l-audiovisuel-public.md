@@ -2266,7 +2266,7 @@ Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique
 Indicateur de suivi 2-2-2 : audiences numériques
 
 <!-- tableau id=p071-t432 pages=71 -->
-| Fréquentation des environnements nouveaux médias | Unité › visite/mois | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision actualisée | 2020 Prévision |
+| Fréquentation des environnements nouveaux médias | Unité visite/mois | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision actualisée | 2020 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | millions/ mois | 16,5 | 16,5 | 15,5** | En hausse | nd. |
 | RFI | millions/ mois | 13,7 | 14,6 | 16,4 | En hausse | nd. |

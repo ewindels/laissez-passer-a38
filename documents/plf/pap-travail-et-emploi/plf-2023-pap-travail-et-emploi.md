@@ -2084,7 +2084,7 @@ PLF 2023 - montant des aides au poste
 <!-- tableau id=p057-t180 pages=57 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x [(2) x (1+ (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x [(2) x (1+ (3)] |
 | --- | --- | --- | --- |
 | 19 609 | 1 549 € | 5 % | 31,9 M€ |
 <!-- /tableau -->
@@ -2100,7 +2100,7 @@ Les ACI sont des dispositifs sans personnalité morale créés et portés par un
 <!-- tableau id=p057-t391 pages=57 -->
 ACI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 37 073 | 22 891 € | 5 % | 891,08 M€ |
 <!-- /tableau -->
@@ -2116,7 +2116,7 @@ Les entreprises d’insertion sont des associations ou entreprises du secteur ma
 <!-- tableau id=p057-t583 pages=57 -->
 EI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 17 780 | 11 923 € | 5 % | 222,59 M€ |
 <!-- /tableau -->
@@ -2132,7 +2132,7 @@ Les entreprises de travail temporaire d’insertion sont soumises à la régleme
 <!-- tableau id=p057-t762 pages=57 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 19 131 | 4 574 € | 5 % | 91,88 M€ |
 <!-- /tableau -->
@@ -2151,7 +2151,7 @@ La loi n° 2018-771du 5 septembre 2018 pour la liberté de choisir son avenir p
 <!-- tableau id=p058-t250 pages=58 -->
 EITI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 189 | 6 287 € | 5 % | 7,85 M€ |
 <!-- /tableau -->
@@ -2167,7 +2167,7 @@ Le Pacte d’ambition pour l’IAE prévoit également des innovations permettan
 Cette aide financière est destinée à l’accompagnement des créateurs d’entreprise. Elle consiste à financer 50 % du coût annuel de l’accompagnement par des réseaux spécialisés dans l’accompagnement à l’entrepreneuriat et à la création d’activité des demandeurs d’emplois et de jeunes travailleurs indépendants.
 
 <!-- tableau id=p058-t507 pages=58 -->
-| Effectifs › (1) | Montant de l’aide › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant de l’aide (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 25 000 | 1 000 € | 0,00 % | 25,0 M€ |
 <!-- /tableau -->
@@ -2316,7 +2316,7 @@ La trajectoire budgétaire permet de financer des aides au poste pour un objecti
 <!-- tableau id=p062-t312 pages=62 -->
 Aide au poste classique
 
-| Effectifs › (1) | Montant pondéré de l’aide au poste après écrêtement › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant pondéré de l’aide au poste après écrêtement (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 26 526 | 17 397 € | 461,47 M€ |
 <!-- /tableau -->
@@ -2328,7 +2328,7 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 <!-- tableau id=p062-t531 pages=62 -->
 Mises à disposition (MAD)
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 400 | 4 645 € | 1,86 M€ |
 <!-- /tableau -->
@@ -2340,7 +2340,7 @@ Mises à disposition (MAD)
 <!-- tableau id=p062-t717 pages=62 -->
 CDD Tremplins
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 2 250 | 11 917 € | 26,81 M€ |
 <!-- /tableau -->
@@ -2355,7 +2355,7 @@ CDD Tremplins
 <!-- tableau id=p063-t194 pages=63 -->
 EA TT
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 800 | 5 066 € | 4,05 M€ |
 <!-- /tableau -->
@@ -2367,7 +2367,7 @@ EA TT
 <!-- tableau id=p063-t381 pages=63 -->
 EA pénitentiaires
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 150 | 17 397 € | 2,61 M€ |
 <!-- /tableau -->

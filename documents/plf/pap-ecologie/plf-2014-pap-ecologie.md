@@ -685,7 +685,7 @@ Précisions méthodologiques
 Champ : opérations de développement  ferroviaires, fluviales et portuaires Source des données : maîtres d'ouvrage des opérations (RFF, VNF, grands ports maritimes…) Les opérations prises en compte dans le calcul du sous-indicateur sont celles mises en services au cours de l’année considérée. Les comparaisons sont réalisées aux conditions économiques de février 2008 (index de référence TP01). Les opérations prises en compte sont celles mobilisant des financements de l’Etat et dont le coût est supérieur à 23 M€. La valeur de l’indicateur correspond à la moyenne des écarts pondérés par le montant des investissements. Lorsqu’il existe un avant-projet détaillé modificatif, l’estimation de ce dernier est utilisée dans le calcul de l’indicateur. Les coûts pris en compte dans le calcul de l’indicateur sont ceux constatés à la mise en service, intégrant une estimation des dépenses ultérieures. Le coût exact, issu des clôtures comptables ultérieures, n’est pas pris en compte dans le calcul de l’indicateur.
 
 <!-- tableau id=p025-t407 pages=25 -->
-| Année de › mise en › service | Opérations | Estimation de l'avant-projet › détaillé › en M€ valeur fév. 2008 | Coût final › (réel ou prévisionnel) › en M€ valeur fév. 2008 | Écart |
+| Année de mise en service | Opérations | Estimation de l'avant-projet détaillé en M€ valeur fév. 2008 | Coût final (réel ou prévisionnel) en M€ valeur fév. 2008 | Écart |
 | --- | --- | --- | --- | --- |
 |  | Massy Gare - Pôle multimodal | 37,5 | 48,7 | 30,0 % |
 |  | Ouest Lyonnais branche Brignais St Bel St Paul | 145,8 | 141,8 | -2,7 % |
@@ -1226,7 +1226,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p039-t254 pages=39 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 597 500 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 2 886 232 825 | 2 886 232 825 | 395 000 000 |
@@ -1243,7 +1243,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p039-t511 pages=39 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 1 109 271 204 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 2 886 232 825 | 2 886 232 825 | 429 557 435 |
@@ -1265,7 +1265,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p040-t255 pages=40 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  | 1 000 | 1 000 | 427 500 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 225 131 962 | 3 225 131 962 | 321 000 000 |
@@ -1282,7 +1282,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p040-t512 pages=40 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  | 1 000 | 1 000 | 730 752 818 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 225 131 962 | 3 225 131 962 | 419 924 187 |
@@ -1473,7 +1473,7 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 L’atteinte des performances par le futur titulaire s’appréciera par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
 <!-- tableau id=p045-t428 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 216 | 0 | 0 | 216 |
 | + | 30 | 6 | 180 | 216 |
@@ -1534,7 +1534,7 @@ Conformément aux dispositions prévues par la loi, l’AFITF sera bénéficiair
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 47 -->
 
 <!-- tableau id=p047-t113 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 823 | 0 | -46 | 777 |
 | + | 16 | 67 | 694 | 777 |
@@ -2767,7 +2767,7 @@ Les crédits du programme destinés aux opérateurs en 2014 correspondent :
 <!-- tableau id=p079-t573 pages=79 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | AFITF - Agence de financement des infrastructures de transport de |  | 1 | 0 | 0 |  | 1 | 0 | 0 |  | 0 | 0 | 0 |
@@ -3234,7 +3234,7 @@ déconcentrées
 <!-- tableau id=p091-t178 pages=91 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Développement des infrastructures routières | 1 109 271 | \+1 254 | \+216 490 | 1 327 015 | \+19,6 % |
 | 10 - Infrastructures de transports collectifs et ferroviaires | 3 315 790 | \+6 480 | \+16 852 | 3 339 122 | \+0,7 % |
@@ -3909,7 +3909,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p110-t311 pages=110 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 85 744 066 | 37 133 473 | 25 974 407 | 22 633 364 | 2 822 |
 |  | 0 |  |  |  |
@@ -3925,7 +3925,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p110-t533 pages=110 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 81,9 % | 9,3 % | 5,5 % | 3,4 % |
 <!-- /tableau -->
@@ -5304,7 +5304,7 @@ Les crédits de transferts en titre 6 en provenance du programme 205 « Sécurit
 <!-- tableau id=p145-t184 pages=145 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | ENSM - Ecole nationale supérieure |  | 224 | 2 | 2 |  | 259 | 31 | 6 |  | 254 | 31 | 6 |
@@ -5503,7 +5503,7 @@ P134 Développement des enveloppes et du tourisme
 <!-- tableau id=p149-t730 pages=149-150 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Sécurité et sûreté maritimes | 29 187 | \+2 841 | \+116 638 | 148 666 | \+409,4 % |
 | 02 - Gens de mer et enseignement maritime | 30 286 | \+2 688 | \+110 281 | 143 255 | \+373 % |
@@ -5967,7 +5967,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p168-t311 pages=168 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -5983,7 +5983,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p168-t533 pages=168 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -6123,7 +6123,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p173-t423 pages=173 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | Météo-France |  | 3 345 | 38 |  |  | 3 310 | 60 |  |  | 3 221 | 60 |  |
@@ -7703,7 +7703,7 @@ Les subventions pour charge de service public sont destinées aux opérateurs ra
 <!-- tableau id=p228-t533 pages=228-229 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | Agence des aires marines protégées |  | 120 | 20 | 8 |  | 121 | 16 | 13 |  | 150 | 16 | 13 |
@@ -7737,7 +7737,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p229-t269 pages=229 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | Etablissement public du domaine de Chambord / 175 Patrimoines |  | 108 | 4 |  |  | 102 | 1 |  |  | 114 | 4 |  |
@@ -8863,7 +8863,7 @@ déconcentrées
 <!-- tableau id=p257-t180 pages=257 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Sites, paysages, publicité | 6 176 |  | \+34 084 | 40 260 | \+551,9 % |
 | 02 - logistique, formation et contentieux | 6 215 | -975 | \+75 413 | 80 653 | \+1 197,8 % |
@@ -9394,7 +9394,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p274-t311 pages=274 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -9410,7 +9410,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p274-t533 pages=274 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -9589,7 +9589,7 @@ En PLF 2014, les subventions pour charges de service public sont destinées à l
 <!-- tableau id=p281-t471 pages=281 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | IGN - Institut national de |  | 1 709 | 14 | 1 |  | 1 707 | 37 | 2 |  | 1 632 | 42 | 3 |
@@ -10392,7 +10392,7 @@ Le sous indicateur 5.2 est en œuvre depuis mai 2006 sur 36 installations. Il co
 <!-- tableau id=p307-t254 pages=307 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 66 573 043 | 200 000 | 185 400 000 | 252 173 043 |  |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 40 676 477 | 11 830 000 | 100 000 | 1 550 000 | 54 156 477 | 200 000 |
@@ -10406,7 +10406,7 @@ Le sous indicateur 5.2 est en œuvre depuis mai 2006 sur 36 installations. Il co
 <!-- tableau id=p307-t458 pages=307 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 67 273 043 | 200 000 | 46 900 000 | 114 373 043 |  |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 40 676 477 | 16 645 272 | 300 000 | 1 550 000 | 59 171 749 | 200 000 |
@@ -10425,7 +10425,7 @@ Le sous indicateur 5.2 est en œuvre depuis mai 2006 sur 36 installations. Il co
 <!-- tableau id=p308-t255 pages=308 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 102 424 500 | 400 000 | 128 896 000 | 231 720 500 |  |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 39 782 850 | 11 780 000 | 500 000 | 1 208 000 | 53 270 850 | 250 000 |
@@ -10439,7 +10439,7 @@ Le sous indicateur 5.2 est en œuvre depuis mai 2006 sur 36 installations. Il co
 <!-- tableau id=p308-t458 pages=308 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 103 224 500 | 400 000 | 38 816 565 | 142 441 065 |  |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 39 782 850 | 16 795 272 | 500 000 | 1 208 000 | 58 286 122 | 250 000 |
@@ -10569,7 +10569,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p312-t445 pages=312 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A | 291 | 0 | 0 | 0 | 0 | 291 | 28 115 112 |
@@ -10832,7 +10832,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p318-t311 pages=318 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 199 138 774 | 51 856 000 | 59 438 774 | 38 000 000 | 46 900 000 |
 |  | 2 944 000 |  |  |  |
@@ -11758,7 +11758,7 @@ Les crédits versés en titre 3-2 sont destinés à 10 opérateurs (ADEME, INERI
 <!-- tableau id=p347-t474 pages=347 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | ADEME - Agence de l’environnement et de la maîtrise de |  | 955 | 228 | 2 |  | 952 | 287 | 23 |  | 937 | 284 | 23 |
@@ -11783,7 +11783,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p348-t150 pages=348 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | ANDRA - Agence nationale pour la gestion des déchets radioactifs / |  | 304 | 280 | 0 |  | 320 | 321 | 0 |  | 333 | 325 |  |
@@ -12582,7 +12582,7 @@ déconcentrées
 <!-- tableau id=p366-t629 pages=366 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Prévention des risques technologiques et des pollutions | 114 373 |  | \+259 308 | 373 681 | \+226,7 % |
 | 09 - Contrôle de la sûreté nucléaire et de la radioprotection | 59 372 |  | \+13 565 | 72 937 | \+22,8 % |
@@ -13850,7 +13850,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p405-t405 pages=405 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | ANDRA - Agence nationale pour la gestion des déchets radioactifs |  | 304 | 280 | 0 |  | 320 316 | 321 312 | 0 |  | 333 329 | 325 323 |  |
@@ -14227,7 +14227,7 @@ déconcentrées
 <!-- tableau id=p414-t657 pages=414 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Politique de l’énergie | 6 220 | \+615 | \+32 717 | 39 553 | \+535,9 % |
 | 04 - Gestion économique et sociale de l’après-mines | 554 417 | \+14 | \+742 | 555 173 | \+0,1 % |
@@ -14910,7 +14910,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p431-t254 pages=431-432 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 232 163 420 | 950 400 | 8 312 609 | 241 426 429 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 892 798 |  |  | 2 892 798 |  |
@@ -14951,7 +14951,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p433-t254 pages=433-434 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 232 163 420 | 950 400 | 8 312 609 | 241 426 429 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 892 798 |  |  | 2 892 798 |  |
@@ -14994,7 +14994,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p435-t255 pages=435-436 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 42 882 860 | 7 345 420 | 8 949 677 | 59 177 957 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 953 537 |  |  | 2 953 537 | 20 000 |
@@ -15035,7 +15035,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p437-t254 pages=437-438 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 42 882 860 | 7 345 420 | 8 949 677 | 59 177 957 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 953 537 |  |  | 2 953 537 | 20 000 |
@@ -15182,7 +15182,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p442-t260 pages=442 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A | 10 255 | -6 | -1 011 | -16 | -74 | 9 148 | 712 497 629 |
@@ -16762,7 +16762,7 @@ L’écart entre la dotation votée en LFI 2013 et celle demandée pour 2014 est
 <!-- tableau id=p486-t430 pages=486 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | CEREMA - Centre d’études et d’expertise sur les risques, |  |  |  |  |  |  |  |  |  | 3 000 |  |  |
@@ -17281,7 +17281,7 @@ P207 Sécurité et éducation routière
 <!-- tableau id=p500-t157 pages=500 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Stratégie, expertise et études en matière de développement durable | 242 426 | -937 | -241 489 | 0 | -100 % |
 | 02 - Fonction juridique | 2 893 | -3 | -2 889 | 0 | -100 % |
@@ -17633,7 +17633,7 @@ L’action Transports de demain a vocation à s’inscrire dans le système glob
 <!-- tableau id=p511-t254 pages=511 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Démonstrateurs de la transition écologique et énergétique | 150 000 000 | 100 000 000 | 550 000 000 | 800 000 000 |  |
 |  | (nouveau) |  |  |  |  |  |
@@ -17646,7 +17646,7 @@ L’action Transports de demain a vocation à s’inscrire dans le système glob
 <!-- tableau id=p511-t407 pages=511 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Démonstrateurs de la transition écologique et énergétique | 150 000 000 | 100 000 000 | 550 000 000 | 800 000 000 |  |
 |  | (nouveau) |  |  |  |  |  |
@@ -18298,7 +18298,7 @@ L’objectif de la France est de porter la consommation d’énergie produite à
 <!-- tableau id=p534-t254 pages=534 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Projets territoriaux intégrés pour la transition énergétique (nouveau) |  | 35 000 000 | 35 000 000 |  |
 | 02 | Ville durable et solidaire, excellence environnementale du renouvellement urbain (nouveau) | 250 000 000 | 85 000 000 | 335 000 000 |  |
@@ -18310,7 +18310,7 @@ L’objectif de la France est de porter la consommation d’énergie produite à
 <!-- tableau id=p534-t408 pages=534 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Projets territoriaux intégrés pour la transition énergétique (nouveau) |  | 35 000 000 | 35 000 000 |  |
 | 02 | Ville durable et solidaire, excellence environnementale du renouvellement urbain (nouveau) | 250 000 000 | 85 000 000 | 335 000 000 |  |
@@ -18403,7 +18403,7 @@ Les crédits de l’action « Ville durable et solidaire, excellence environneme
 <!-- tableau id=p538-t230 pages=538 -->
 TYPE DE VERSEMENT DE L’ÉTAT
 
-| Opérateurs | Dotations › consommables | Dotations non › consommables | Prêts | Avances › remboursables | Prises de › participation | Total › pour 2014 |
+| Opérateurs | Dotations consommables | Dotations non consommables | Prêts | Avances remboursables | Prises de participation | Total pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANRU | 85 000 000 |  |  |  | 250 000 000 | 335 000 000 |
 | Caisse des dépôts et consignations | 35 000 000 |  |  |  |  | 35 000 000 |

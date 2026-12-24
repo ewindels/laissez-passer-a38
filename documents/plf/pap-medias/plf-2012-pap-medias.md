@@ -837,7 +837,7 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 437 333 518 |  |  | 422 634 941 |  |
 |  | 437 333 518 |  |  | 422 634 941 |  |
@@ -1277,7 +1277,7 @@ TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 <!-- tableau id=p049-t607 pages=49 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Abonnement de l’État à l’AFP | 117 505 908 |  | \+407 850 | 117 913 758 | 116 229 331 |
 | Aides à la presse | 272 807 784 |  | \+1 051 381 | 273 859 165 | 306 603 663 |
@@ -1772,7 +1772,7 @@ FCM et Syndicat National de l’Edition Phonographique (SNEP)
 <!-- tableau id=p070-t173 pages=70 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 284 612 952 |  |  | 289 612 952 |  |
 |  | 284 612 952 |  |  | 289 612 952 |  |
@@ -2167,7 +2167,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p079-t423 pages=79 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -2774,7 +2774,7 @@ TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 <!-- tableau id=p091-t629 pages=91 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Livre et lecture | 273 280 850 |  | \+22 010 850 | 295 291 700 | 278 464 964 |
 | Industries culturelles | 11 681 000 |  | \+1 753 125 | 13 434 125 | 53 272 975 |
@@ -3233,7 +3233,7 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 <!-- tableau id=p111-t173 pages=111 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 492 276 970 |  |  | 492 241 738 |  |
 |  | 492 276 970 |  |  | 492 241 738 |  |
@@ -3457,7 +3457,7 @@ L’ETAT
 <!-- tableau id=p116-t608 pages=116 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | France Télévisions | 443 888 891 |  | \+689 901 | 444 578 792 | 391 942 050 |
 | Passage à la télévision tout numérique | 0 |  |  | 0 | 105 850 029 |
@@ -4141,7 +4141,7 @@ Précisions méthodologiques
 <!-- tableau id=p142-t173 pages=142 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 206 519 846 |  |  | 206 504 467 |  |
 |  | 206 519 846 |  |  | 206 504 467 |  |

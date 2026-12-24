@@ -850,7 +850,7 @@ cotée depuis le 8 juin 2023). Il prend en compte la performance des cours de bo
 <!-- tableau id=p030-t390 pages=30 -->
 Figure  4. Taille du portefeuille coté et performance globale au 30 juin 2023
 
-|  |  | 30 juin 2023 % › de détention par l’État | 30 juin 2023 % des droits de vote › théoriques détenus par l’État | 30 juin 2023 Valeur de › participa-tion (M€) | juin 2022 - juin 2023 › Variation du titre en % | juin 2022 - juin 2023 Variation en % › du benchmark sectoriel européen | 2023 Variation › du titre en % | 2022 Variation en % du › benchmark sectoriel européen*** |
+|  |  | 30 juin 2023 % de détention par l’État | 30 juin 2023 % des droits de vote théoriques détenus par l’État | 30 juin 2023 Valeur de participa-tion (M€) | juin 2022 - juin 2023 › Variation du titre en % | juin 2022 - juin 2023 Variation en % du benchmark sectoriel européen | 2023 Variation du titre en % | 2022 Variation en % du benchmark sectoriel européen*** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CAC 40 | - |  |  |  | \+24,94% | - | (9,50%) | - |
 | SBF 120 | - |  |  |  | \+22,99% | - | (10,32%) | - |
@@ -3586,7 +3586,7 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 ## Annexe 3 Rémunérations 2022 des dirigeants des entreprises cotées
 
 <!-- tableau id=p115-t260 pages=115 -->
-| Entreprise | Rémunéra- › tion fixe › annuelle › au titre de › l'exercice 2022 | Rémunération variable au titre › de l'exercice › Montant maximal | Rémunération variable au titre › de l'exercice › Montant attribué | Rémunération variable au titre › 2022 › Critères d'attribution | Rémunéra- › tion excep- › tionnelle › au titre de › 2022 | Indem- › nité de › départ | Clause de › non con- › currence | Régime de › retraite › supplé- › mentaire | Montant › attribué › d'actions › de perfor- › mance au cours de l'exercice 2022 | Rémunéra- › tions › Adminis- › trateurs › au titre de l'exercice 2022 |
+| Entreprise | Rémunéra-tion fixe annuelle au titre de l'exercice 2022 | Rémunération variable au titre › de l'exercice › Montant maximal | Rémunération variable au titre › de l'exercice › Montant attribué | Rémunération variable au titre › 2022 › Critères d'attribution | Rémunéra-tion excep-tionnelle au titre de 2022 | Indem-nité de départ | Clause de non con-currence | Régime de retraite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2022 | Rémunéra-tions › Adminis-trateurs au titre de l'exercice 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AÉROPORTS DE PARIS | (ADP) |  |  |  |  |  |  |  |  |  |
 | Augustin de Romanet, président-directeur général | 350 000 | 100 000 | 100 000 | Objectifs quantitatifs (50 %) et qualitatifs (50 %) | Non | Non | Non | Non | Non | Non |
@@ -3611,7 +3611,7 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- entete-page: 116 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- tableau id=p116-t125 pages=116-117 -->
-| Entreprise | Rémunéra- › tion fixe › annuelle › au titre de › l'exercice 2022 | Rémunération variable au titre › de l'exercice 2022 › Montant maximal | Rémunération variable au titre › de l'exercice 2022 › Montant Critères attribué d'attribution | Rémunéra- › tion excep- › tionnelle › au titre de › 2022 | Indem- › nité de › départ | Clause de › non con- › currence | Régime de › retraite › supplé- › mentaire | Montant › attribué › d'actions › de perfor- › mance au cours de l'exercice 2022 | Rémunéra- › tions › Adminis- › trateurs › au titre de l'exercice 2022 |
+| Entreprise | Rémunéra-tion fixe annuelle au titre de l'exercice 2022 | Rémunération variable au titre de l'exercice 2022 › Montant maximal | Rémunération variable au titre de l'exercice 2022 › Montant Critères attribué d'attribution | Rémunéra-tion excep-tionnelle au titre de 2022 | Indem-nité de départ | Clause de non con-currence | Régime de retraite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2022 | Rémunéra-tions › Adminis-trateurs au titre de l'exercice 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catherine MacGregor, directrice générale | 1 000 000 | 1 400 000 | Objectifs quantitatifs 1 136 000 (65 %) et qualitatifs (35 %) | Non | Indemnité prévue par la rémunéra-tion. Non versée en 2022 | Oui | 534 000 € attribués au titre de 2022 | 120 000 actions de performance attribuées le 20 février 2022 valorisées 1 054 800 € (valorisées 8,79 € par ac-tion à la date d’attribution) | Non |
 | ERAMET |  |  |  |  |  |  |  |  |  |

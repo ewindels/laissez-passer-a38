@@ -1084,7 +1084,7 @@ Le tableau ci-dessous présente le nombre d’individus et de ménages bénéfic
 <!-- tableau id=p051-t258 pages=51 -->
 ADA - montants versés et bénéficiaires depuis 2015
 
-|  | 2015 (2 › mois) | 2016 | 2017 | 2018 | 2019 |
+|  | 2015 (2 mois) | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | ADA versées par l’OFII (en M€) | 29 | 307 | 350 | 417 | 494 … |
 | Ménages bénéficiaires /mois | n.d. | 68 638 | 80 836 | 91 936 | 105 464 |

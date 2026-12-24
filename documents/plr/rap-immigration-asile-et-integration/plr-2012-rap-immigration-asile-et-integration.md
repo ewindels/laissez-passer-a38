@@ -584,7 +584,7 @@ Axe d'action majeur dans la lutte contre l'immigration irrégulière, les recond
 <!-- tableau id=p023-t255 pages=23 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | Prévision LFI 2011 |  | 1 550 000 | 1 000 000 |  | 2 550 000 | 2 550 000 |
 | + |  | Consommation 2011 | 23 240 | 1 767 487 |  |  |  | 1 790 727 |
@@ -603,7 +603,7 @@ Axe d'action majeur dans la lutte contre l'immigration irrégulière, les recond
 <!-- tableau id=p023-t464 pages=23 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | Prévision LFI 2011 |  | 1 550 000 | 1 000 000 |  | 2 550 000 | 2 550 000 |
 | + |  | Consommation 2011 | 23 240 | 1 727 930 |  |  |  | 1 751 170 |
@@ -837,7 +837,7 @@ Le changement de comptable assignataire des dépenses de la mission « Immigrati
 <!-- entete-page: 30 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
-| Numéro et intitulé de l’action › / sous-action › PrévisionLFI › Consommation | Numéro et intitulé de l’action › / sous-action › PrévisionLFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › PrévisionLFI › Consommation | Numéro et intitulé de l’action › / sous-action › PrévisionLFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 2 554 000 | 2 554 000 |  | 2 554 000 | 2 554 000 |
 | + |  |  | 1 802 106 | 1 802 106 |  | 1 817 599 | 1 817 599 |
@@ -863,7 +863,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p030-t395 pages=30 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -945,7 +945,7 @@ Plusieurs facteurs expliquent le niveau élevé des entrées réalisées en 2012
 <!-- tableau id=p032-t162 pages=32 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 538 | 519 | 515 |
 | Services régionaux |  |  |  |
@@ -1004,7 +1004,7 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 <!-- tableau id=p033-t163 pages=33 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2011 retraitée | 27,2 |
 | › | Exécution 2011 hors CAS Pensions | 27,2 |
@@ -1793,7 +1793,7 @@ En 2012, le montant de la subvention pour charges de service public versés à l
 <!-- tableau id=p052-t615 pages=52 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -1811,7 +1811,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p053-t150 pages=53 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-|  | 2011 (*) › Emplois sous › plafond › au 31 décembre › en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des transferts externes | Corrections techniques | Solde net des › créations ou › suppressions › d'emplois | 2012 › Emplois sous › plafond › au 31 décembre › en ETP |
+|  | 2011 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | 2012 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision | 452 |  |  |  |  | 3 | 455 |
 | Réalisation | 440 |  |  |  |  | 3 | 443 |
@@ -2013,7 +2013,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p058-t471 pages=58 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Circulation des étrangers et politique des visas | 1 822 | \+21 332 | 23 154 | \+11 498 | \+3 574 |
 | 02 - Garantie de l’exercice du droit d’asile | 521 698 | \+7 432 | 529 130 | \+110 537 | -5 939 |
@@ -2046,7 +2046,7 @@ La ventilation prévisionnelle par action des crédits de la LFI 2012 ci-dessus 
 <!-- tableau id=p059-t338 pages=59 -->
 Elle permet d'obtenir le tableau suivant sur les dépenses exécutées après ventilation interne :
 
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après ventilation › interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Circulation des étrangers et politique des visas | 1 822 | \+21 332 | 23 154 | -1 627 | \+3 574 |
 | 02 - Garantie de l’exercice du droit d’asile | 521 698 | \+7 432 | 529 130 | \+105 195 | -5 939 |
@@ -2058,7 +2058,7 @@ Elle permet d'obtenir le tableau suivant sur les dépenses exécutées après ve
 L'écart par rapport à l'exécution 2011 après ventilation interne (+ 9 M€) souligne la sous consommation de l'action 02 "Garantie de l'exercice du droit d'asile" (-7 M€) et la surconsommation de l'action 3 « lutte contre l'immigration irrégulière »" (+10 M€) en 2012 par rapport à 2011. Par ailleurs, cet écart prend en compte un déversement supérieur de l'action "soutien" (+6 M€) en 2012 sur le programme 303 notamment lié à la hausse des dépenses informatiques de 5 M€ qui y ont été affectées. L'écart par rapport à la prévision 2012 après ventilation interne (+79 M€) s'explique par une consommation de crédits de l'action "Garantie du droit d'asile" (+105 M€) supérieure à celle envisagée, une sous-consommation des actions 1 « circulation des étrangers et politique des visas » (-2 M€) et 3 « lutte contre l'immigration irrégulière » (-18 M€) ainsi qu'un moindre déversement que prévu de l'action "soutien" sur les programmes 104 "Intégration et accès à la nationalité" et 301 "Développement solidaire et migrations" (-7 M€). DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p059-t664 pages=59 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Circulation des étrangers et politique des visas | 23 154 | \+8 724 | 31 878 | -4 341 | \+3 177 |
 | 02 - Garantie de l’exercice du droit d’asile | 529 130 | \+3 839 | 532 969 | \+103 394 | -9 281 |
@@ -2093,7 +2093,7 @@ Le programme 303 déverse sur les programmes "Intégration et accès à la natio
 <!-- tableau id=p060-t479 pages=60 -->
 Après déversement externe, les dépenses exécutées sont les suivantes :
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Circulation des étrangers et politique des visas | 23 154 | \+8 724 | 31 878 | -4 341 | \+3 177 |
 | 02 - Garantie de l’exercice du droit d’asile | 529 130 | \+3 839 | 532 969 | \+103 394 | -9 281 |
@@ -2373,7 +2373,7 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 <!-- tableau id=p071-t255 pages=71 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI 2011 | 14 400 715 |  | 1 000 | 14 401 715 | 18 252 429 |
 | + |  | Consommation 2011 | 13 896 316 |  | 4 412 883 |  | 18 309 199 |
@@ -2392,7 +2392,7 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 <!-- tableau id=p071-t470 pages=71 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI 2011 | 14 400 715 |  | 1 000 | 14 401 715 | 18 252 429 |
 | + |  | Consommation 2011 | 13 896 316 |  | 4 412 883 |  | 18 309 199 |
@@ -2542,7 +2542,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p076-t342 pages=76 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120208 | Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -3206,7 +3206,7 @@ Ces crédits sont alloués à 2 opérateurs rattachés au programme : l'Office f
 <!-- tableau id=p093-t184 pages=93 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -3221,7 +3221,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p093-t356 pages=93 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -3236,7 +3236,7 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 <!-- tableau id=p093-t553 pages=93 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-|  | 2011 (*) › Emplois sous › plafond › au 31 décembre › en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des transferts externes | Corrections techniques | Solde net des › créations ou › suppressions › d'emplois | 2012 › Emplois sous › plafond › au 31 décembre › en ETP |
+|  | 2011 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | 2012 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision | 835 |  |  |  |  | -15 | 820 |
 | Réalisation | 850 |  |  |  |  | -36 | 814 |
@@ -3546,7 +3546,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p101-t480 pages=101 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart à l’exécution 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 15 805 |  | 15 805 | -1 442 | -2 504 |
 | 12 - Actions d’intégration des étrangers en situation régulière | 43 058 |  | 43 058 | -3 341 | \+3 415 |
@@ -3560,7 +3560,7 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- tableau id=p101-t654 pages=101 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 15 805 | \+1 665 | 17 470 | -4 825 | -3 076 |
 | 12 - Actions d’intégration des étrangers en situation régulière | 43 058 | \+3 795 | 46 853 | -3 902 | \+3 677 |

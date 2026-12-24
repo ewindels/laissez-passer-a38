@@ -222,7 +222,7 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p011-t169 pages=11 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 – Régimes sociaux et de retraite des transports terrestres | LFI 2025 | 4 132 828 913 |  |  | 4 132 828 913 |  |  |
 | + | PLF 2026 | 4 122 679 786 | -0,25 % |  | 4 122 679 786 | -0,25 % |  |
@@ -287,7 +287,7 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p012-t519 pages=12 -->
-| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le › programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le › programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 – Régimes sociaux et de retraite des transports terrestres |  |  |  |  |  |  |  |  |  |  |
 | 197 – Régimes de retraite et de sécurité sociale des marins |  |  | 286 | 7 | 293 |  |  | 283 | 7 | 290 |
@@ -523,7 +523,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p020-t209 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2025 | 4 132 828 913 |  | 4 132 828 913 |  |
 | + | PLF 2026 | 4 122 679 786 |  | 4 122 679 786 |  |
@@ -1007,7 +1007,7 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 <!-- tableau id=p035-t267 pages=35 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Régimes de retraite et de sécurité sociale des marins | 12 925 888 | 759 219 127 | 772 145 015 | 0 |
@@ -1021,7 +1021,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p035-t398 pages=35 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Régimes de retraite et de sécurité sociale des marins | 12 925 888 | 759 219 127 | 772 145 015 | 0 |
@@ -1035,7 +1035,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p035-t586 pages=35 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 12 925 888 |  | 12 925 888 |  |
 | + | PLF 2026 | 11 394 716 |  | 11 394 716 |  |
@@ -1234,7 +1234,7 @@ Le budget de l’action sanitaire et sociale de l’Énim s’élèvera à 2,15 
 <!-- tableau id=p042-t199 pages=42 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ENIM - Etablissement national des invalides de la marine (P197) | 772 145 015 | 772 145 015 | 801 946 399 | 801 946 399 |
 | › Subvention pour charges de service public | 12 925 888 | 12 925 888 | 11 394 716 | 11 394 716 |
@@ -1253,7 +1253,7 @@ Les crédits perçus par l’ÉNIM via le programme 197 d’un montant de 802 M�
 <!-- tableau id=p042-t522 pages=42 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENIM - Etablissement national des invalides de la marine |  |  | 286 | 7 |  | 3 |  |  | 283 | 7 |  | 3 |
 | Total ETPT |  |  | 286 | 7 |  | 3 |  |  | 283 | 7 |  | 3 |
@@ -1318,7 +1318,7 @@ Participation de l’opérateur au plan de relance Sans objet
 <!-- tableau id=p045-t219 pages=45 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P205 Affaires maritimes, pêche et aquaculture | 3 400 | 3 400 | 3 500 | 3 500 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -1646,7 +1646,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p054-t209 pages=54 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 4 861 613 |  | 4 861 613 |  |
 | + | PLF 2026 | 4 772 091 |  | 4 772 091 |  |

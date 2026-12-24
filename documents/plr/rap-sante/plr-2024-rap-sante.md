@@ -849,7 +849,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p030-t407 pages=30 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 150 066 563 |  | 150 066 563 |  |  |  |  |
 | 04/2024 |  | 3 848 532 |  | 3 848 532 |  |  |  |  |
@@ -899,7 +899,7 @@ DECRETS D'ANNULATION
 <!-- tableau id=p031-t264 pages=31 -->
 DECRETS D'ANNULATION DE FDC OU DE ADP
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/07/2024 |  |  |  |  |  | 23 845 039 |  | 23 845 039 |
 | 04/12/2024 |  |  |  |  |  | 25 417 |  | 25 417 |
@@ -911,7 +911,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p031-t407 pages=31 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  |  |  |  |  | 247 200 |  | 176 170 |
 | 05/07/2024 |  |  |  |  |  | 1 300 000 |  | 1 300 000 |
@@ -990,7 +990,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 <!-- tableau id=p034-t254 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Pilotage de la politique de santé publique | Prévision LFI |  | 70 488 090 | 70 488 090 |  | 72 488 090 | 72 488 090 |
 | + | Consommation |  | 61 948 887 | 61 948 887 |  | 66 179 054 | 66 179 054 |
@@ -1893,7 +1893,7 @@ Il s’agit notamment de la Fédération Nationale des Centres de Santé (FNCS),
 <!-- tableau id=p061-t199 pages=61 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (P206) | 25 528 514 | 25 817 838 | 25 003 046 | 25 003 046 | 26 945 118 | 26 945 118 |
 | › Subventions pour charges de service public | 25 528 514 | 25 817 838 | 25 003 046 | 25 003 046 | 26 945 118 | 26 945 118 |
@@ -1944,7 +1944,7 @@ Pour l’Inca, la baisse de la SCSP en 2024 est liée aux mesures d’économies
 <!-- tableau id=p062-t296 pages=62 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | INCa - Institut National du Cancer | 0 | 124 | 24 | 0 | 0 | 0 |
 | + | 0 | 131 | 30 | 0 | 0 | 0 |

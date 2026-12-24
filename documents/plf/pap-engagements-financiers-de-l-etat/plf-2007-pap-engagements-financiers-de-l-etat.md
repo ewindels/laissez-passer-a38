@@ -95,7 +95,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement |  | Crédits › de paiement |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Charge de la dette et trésorerie de l’État |  | Ministre de l’économie, des finances et de | 39 191 000 000 |  | 39 191 000 000 |  |
 |  | (crédits évaluatifs) |  | l’industrie |  |  |  |  |
@@ -112,7 +112,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie ’ de lÉtat (crédits évaluatifs) | 39 028 600 000 | 39 191 000 000 |  | 39 028 600 000 | 39 191 000 000 |  |
 | › 01 | Dette négociable | 38 977 600 000 | 39 185 000 000 |  | 38 977 600 000 | 39 185 000 000 |  |
@@ -846,7 +846,7 @@ INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et
 <!-- tableau id=p043-t221 pages=43 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’acti › / sous-action | Autorisations d’engagement › on Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’acti › / sous-action | Autorisations d’engagement › on Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 Dette négociable |  | 39 185 000 000 | 39 185 000 000 |  | 39 185 000 000 | 39 185 000 000 |
 | 02 Dette non négociable |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
@@ -1377,7 +1377,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p054-t171 pages=54 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dette négociable | 39 185 000 000 |  |  |  | \+3 131 091 |  | \+39 188 131 091 |  | \+38 980 376 537 |  |
 | Dette non négociable | 6 000 000 |  |  |  |  |  | \+6 000 000 |  | \+30 000 000 |  |
@@ -2115,7 +2115,7 @@ DEVELOPPEMENT DES ENTREPRISES
 <!-- tableau id=p081-t171 pages=81 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agriculture et environnement | 5 500 000 |  |  |  |  |  | \+5 500 000 |  | \+600 000 |  |
 | Soutien au domaine social, logement, santé | 24 000 000 |  |  |  |  |  | \+24 000 000 |  | \+5 300 000 |  |
@@ -2579,7 +2579,7 @@ Précisions méthodologiques : Source des données : Rapport annuel de la CDC. M
 <!-- tableau id=p101-t221 pages=101 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 1 143 231 000 | 1 143 231 000 |  | 1 143 231 000 | 1 143 231 000 |
 | 02 | Instruments de financement du logement |  | 5 769 000 | 5 769 000 |  | 5 769 000 | 5 769 000 |
@@ -2800,7 +2800,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p107-t184 pages=107 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Épargne logement | 1 143 231 000 |  |  |  | \+1 465 765 |  | \+1 144 696 765 |  | \+1 191 060 000 |  |
 | Instruments de financement du logement | 5 769 000 |  |  |  |  |  | \+5 769 000 |  | \+8 940 000 |  |
@@ -2994,7 +2994,7 @@ Caisse Nationale de Prévoyance (CNP) et 80 % pour les contrats souscrits auprè
 <!-- tableau id=p119-t221 pages=119 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères |  | 230 000 000 | 230 000 000 |  | 230 000 000 | 230 000 000 |
 | Totaux |  |  | 230 000 000 | 230 000 000 |  | 230 000 000 | 230 000 000 |

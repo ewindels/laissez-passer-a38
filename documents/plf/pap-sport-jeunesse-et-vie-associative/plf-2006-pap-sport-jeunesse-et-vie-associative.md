@@ -121,7 +121,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé |  |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé |  |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sport |  |  | Ministre de la jeunesse, des sports et de la vie associative | 264.960.500 |  | 192.400.108 |  |  |  |
 | › Jeunesse et vie associative |  |  | Ministre de la jeunesse, des sports et de la vie associative | 121.976.651 |  | 125.192.151 |  |  |  |
@@ -138,7 +138,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Sport | 85.106.163 | 264.960.500 | 1.310.000 | 87.216.163 | 192.400.108 | 1.310.000 |
 | › 01 | Promotion du sport pour le plus grand nombre | 31.342.449 | 48.278.698 | 1.310.000 | 33.452.449 | 48.539.196 | 1.310.000 |
@@ -170,7 +170,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Sport | 85.106.163 | 264.960.500 | 1.310.000 | 87.216.163 | 192.400.108 | 1.310.000 |
 | › | Titre 3. Dépenses de fonctionnement | 17.712.156 | 18.587.355 | 10.000 | 17.712.156 | 18.587.355 | 10.000 |
@@ -216,7 +216,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand |  |  |  |  |  |
 |  | nombre | 1.821.197 |  | 46.457.501 | 48.278.698 | 1.310.000 |
@@ -233,7 +233,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t416 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand |  |  |  |  |  |
 |  | nombre | 1.821.197 |  | 46.717.999 | 48.539.196 | 1.310.000 |
@@ -606,7 +606,7 @@ Deux indicateurs d’efficience sont associés à cet objectif :
 <!-- tableau id=p021-t658 pages=21 -->
 Indicateur n° 1 : Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 7 |  | 9 | 9 | 8 | 7 |
 | nombre | 9 |  | 7 | 6 | 6 | 5 |
@@ -677,7 +677,7 @@ Un indicateur mesurant la part des montants affectés à des actions en directio
 <!-- tableau id=p023-t097 pages=23 -->
 Indicateur n° 1 : Nombre de licences féminines / Nombre total de licences délivrées par les fédérations sportives.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 33,9 | 34,1 | 34,2 | 34,4 | 34,6 | 34,8 |
 <!-- /tableau -->
@@ -691,7 +691,7 @@ Pour le chiffre indiqué en 2004 - Réalisation : il s’agit d’une estimation
 <!-- tableau id=p023-t348 pages=23 -->
 Indicateur n° 2 : Montants affectés par le MJSVA à des actions en direction des « publics cibles » rapportés au montant total des aides attribuées par le ministère.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 1,57 |  | 3,45 | 3,49 | 3,54 | 3,6 |
 | % | 1,93 |  | 2,96 | 3,00 | 3,04 | 3,1 |
@@ -809,7 +809,7 @@ Un indicateur de résultat est associé à cet objectif concernant l’évolutio
 <!-- tableau id=p026-t228 pages=26 -->
 Indicateur n° 1 : Rang sportif de la France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 6 | 6 | 6 | 6 |
 |  | 7 |  | 7 | 6 | 6 | 6 |
@@ -828,7 +828,7 @@ Le désir d’obtenir des résultats sportifs au plus haut niveau peut parfois c
 <!-- tableau id=p026-t591 pages=26 -->
 Indicateur n° 1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 42 |  | 53 | 77 | 90 | 100 |
 | % |  |  | 35 | 70 | 78 | 100 |
@@ -869,7 +869,7 @@ Les pourcentages fournis doivent être interprétés au regard de la mise en œu
 <!-- tableau id=p027-t555 pages=27 -->
 Indicateur n° 1 : Nombre de sportif(ve)s déclaré(e)s positif(ve)s aux contrôles antidopage / nombre de sportif(ve)s contrôlé(e)s
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 7,3 |  | 6,3 | 5,3 | 4,3 | 3,0 |
 | % | 1,3 |  | 0,5 | 0,8 | 1,0 | 1,5 |
@@ -893,7 +893,7 @@ Le projet de loi présenté au Parlement en 2005 relatif à la lutte contre le d
 <!-- tableau id=p028-t097 pages=28 -->
 Indicateur n° 2 : Contrôle des établissements d’activités physiques et sportives (EAPS)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 12,73 |  | 12,93 | 15 | 18 | 25 |
 | % | 47,87 |  | 52,85 | 50 | 50 | 50 |
@@ -946,7 +946,7 @@ En ce qui concerne la fixation de la cible (90%), il est souligné que la valeur
 <!-- tableau id=p029-t097 pages=29 -->
 Indicateur n° 2 : Qualification et insertion professionnelle des sportif(ve)s de haut niveau
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 83,3 | 87 | 82,9 | 83,4 | 84 | 85 |
 | % | 81,2 |  | 86,7 | 89 | 90 | 90 |
@@ -1402,7 +1402,7 @@ Le secteur associatif du champ du sport constitue une réserve potentielle d’e
 <!-- tableau id=p040-t284 pages=40 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 264.960.500 |  | 168.490.108 |  | 96.470.392 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 90.000.000 |  | 23.910.000 |  | 66.090.000 |
@@ -1426,7 +1426,7 @@ Les autorisations de programme engagées avant 2006 et ayant une incidence à pa
 <!-- tableau id=p041-t241 pages=41 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 12.467.542 | 12.467.542 | 12.842.741 | 12.842.741 |
 | Transferts ou dotations |  |  |  | 955.995 | 955.995 | 959.258 | 959.258 |
@@ -1470,7 +1470,7 @@ L’INSEP doit ainsi être modernisé à l’échéance des Jeux olympiques de P
 <!-- tableau id=p042-t342 pages=42 -->
 Financements de l’État
 
-|  | Programme ou action intéressé / › nature de la dépense | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Programme ou action intéressé / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Programme 219 Sport |  | 2 011 385 | 2 011 385 | 1 993 998 | 1 993 998 |
 | Action 01 : Promotion du sport pour le plus grand nombre transferts |  | 178 000 | 178 000 | 178 000 | 178 000 |
@@ -1552,7 +1552,7 @@ Financements de l’État
 <!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t078 pages=44 -->
-|  | Action intéressée / nature de la › dépense | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public |  | 4 364 671 | 4 364 671 | 4 617 257 | 4 617 257 |
 |  | Total | 4 364 671 | 4 364 671 | 4 617 257 | 4 617 257 |
@@ -1615,7 +1615,7 @@ L'école nationale de voile (ENV) a pour mission l'élaboration d'une doctrine e
 <!-- tableau id=p045-t344 pages=45 -->
 Financements de l’État
 
-|  | Programme ou action intéressé / › nature de la dépense | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Programme ou action intéressé / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Programme 219 Sport |  | 6 142 683 | 6 142 683 | 6 285 946 | 6 285 946 |
 | Action 01 : Promotion du sport pour le plus grand nombre |  | 36 000 | 36 000 | 36 000 | 36 000 |
@@ -1737,7 +1737,7 @@ Promotion des métiers du sport
 <!-- tableau id=p048-t536 pages=48 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Promotion du sport pour le plus grand nombre |  |  | 48.539.196 |  | \+111.261.620 |  | 159.800.816 |
 | Développement du sport de haut niveau |  |  | 112.295.280 |  | \+79.472.586 |  | 191.767.866 |
@@ -1838,7 +1838,7 @@ Action Promotion du sport pour le plus grand nombre : 35 %
 <!-- tableau id=p052-t244 pages=52 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 1.978.000 | 10.962.500 | 12.940.500 |  |
 | › 02 | Promotion des actions en faveur de la |  |  |  |  |
@@ -1856,7 +1856,7 @@ Autorisations d’engagement
 <!-- tableau id=p052-t429 pages=52 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 1.978.000 | 10.700.000 | 12.678.000 |  |
 | › 02 | Promotion des actions en faveur de la |  |  |  |  |
@@ -2233,7 +2233,7 @@ Le développement de la vie associative et des autres formes de l’économie so
 <!-- tableau id=p062-t364 pages=62 -->
 Indicateur n° 1 : qualité de service rendu.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  | 60 | 85 |
 | % |  |  |  |  | 60 | 85 |
@@ -2332,7 +2332,7 @@ Il s’agit aussi de mesurer l’impact réel de l’intervention de l’Etat su
 <!-- tableau id=p064-t389 pages=64 -->
 Indicateur n° 1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine (DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale (à enveloppe budgétaire constante).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 47,4 |  | 50 | 60 | 70 | 100 |
 <!-- /tableau -->
@@ -2346,7 +2346,7 @@ L’enveloppe budgétaire totale à laquelle il est fait référence dans l’in
 <!-- tableau id=p064-t559 pages=64 -->
 Indicateur n° 2 : Nombre de jeunes (11-17 ans) pratiquant au moins une activité régulière dans les territoires éligibles à la DSU et/ou à la DSR-1 par rapport au nombre de jeunes de la même tranche d’âge habitant ces mêmes territoires.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 41,3 |  | 45 | 50 | 55 | 75 |
 <!-- /tableau -->
@@ -2404,7 +2404,7 @@ L’objectif est de rechercher une répartition plus équilibrée des postes sur
 <!-- tableau id=p065-t688 pages=65 -->
 Indicateur n° 1 : Nombre de départements ayant une dotation en postes FONJEP comprise entre 80% et 120% d’une dotation théorique de postes FONJEP calculée en fonction de critères démographiques corrigés par les critères d’attribution de la DSR et de la DSU.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 45 |  | 45 | 51 | 56 | 75 |
 <!-- /tableau -->
@@ -2444,7 +2444,7 @@ L’indicateur n°2 évalue la qualité des accueils de mineurs contrôlés par 
 <!-- tableau id=p066-t472 pages=66 -->
 Indicateur n° 1 : Nombre de contrôles / nombre d’accueils déclarés.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 20,5 | 21 | 22 | 25 |
 | % |  |  | 17,4 | 18 | 19 | 20 |
@@ -3121,7 +3121,7 @@ Une mesure de 240 000 € pour la formation des animateurs  qui  se décompose d
 <!-- tableau id=p080-t439 pages=80 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 121.976.651 |  | 120.384.151 |  | 1.592.500 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 9.077.000 |  | 4.808.000 |  | 4.269.000 |
@@ -3159,7 +3159,7 @@ Sur la base de ce même échéancier, 4,808 M€ de crédits de paiement doivent
 <!-- tableau id=p082-t241 pages=82 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 4.178.841 | 4.178.841 | 4.311.913 | 4.311.913 |
 | Transferts ou dotations |  |  |  | 5.009.680 | 5.009.680 | 824.680 | 824.680 |
@@ -3207,7 +3207,7 @@ En troisième lieu, en application de la convention conclue entre le ministère 
 #### Financements de l’État
 
 <!-- tableau id=p083-t491 pages=83 -->
-|  | Programme ou action intéressé / › nature de la dépense | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Programme ou action intéressé / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Action n° 02 : |  | 6 911 969 | 6 911 969 | 2 828 241 | 2 828 241 |
 | › Subventions pour charges de service public |  | 2 184 693 | 2 184 693 | 2 285 965 | 2 285 965 |
@@ -3329,7 +3329,7 @@ Promotion de l’animation et de l’encadrement associatif
 <!-- tableau id=p086-t136 pages=86 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement de la vie associative |  |  | 12.678.000 |  | \+8.320.695 |  | 20.998.695 |
 | Promotion des actions en faveur de la jeunesse |  |  | 52.908.140 |  | \+36.403.040 |  | 89.311.180 |
@@ -3447,7 +3447,7 @@ La clé de répartition s’établit alors ainsi :
 <!-- tableau id=p090-t244 pages=90 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188.466.586 |  |  | 188.466.586 |  |
 | › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
@@ -3466,7 +3466,7 @@ Autorisations d’engagement
 <!-- tableau id=p090-t462 pages=90 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188.466.586 |  |  | 188.466.586 |  |
 | › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
@@ -3491,7 +3491,7 @@ Crédits de paiement
 <!-- tableau id=p091-t174 pages=91 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 141.631.036 |  |  | 141.631.036 |  |
 | › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
@@ -3510,7 +3510,7 @@ Autorisations d’engagement
 <!-- tableau id=p091-t392 pages=91 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 141.631.036 |  |  | 141.631.036 |  |
 | › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
@@ -3817,7 +3817,7 @@ L’indicateur permettra de mesurer ce recentrage sur le cœur de métier des ce
 <!-- tableau id=p098-t245 pages=98 -->
 Indicateur n° 1 : Nombre de CREPS certifiés ISO 9001 / nombre de CREPS.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 0 | 4,17 | 0 | 21 | 42 | 100 |
 |  | 0 | 1 | 0 | 3 | 6 | 24 |
@@ -3836,7 +3836,7 @@ La certification ISO est la procédure par laquelle une tierce partie donne une 
 <!-- tableau id=p098-t493 pages=98 -->
 Indicateur n° 2 : Pourcentage de CREPS pour lesquels le taux de ressources propres est supérieur ou égal à 50 %.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 72,7 | 81,8 | 86,3 | 86,3 | 90,9 | 100 |
 |  | 16 | 18 | 19 | 19 | 20 | 22 |
@@ -3948,7 +3948,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p100-t531 pages=100 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels d’encadrement et d’inspection |  |  | 856 | 856 |  | 0 |  | 56.910.949 |
 | Personnels techniques et pédagogiques |  |  | 3.724 | 3.720 |  | -4 |  | 206.615.115 |
@@ -4401,7 +4401,7 @@ Le ministère envisage donc de regrouper l’ensemble des services de la DRDJS e
 <!-- tableau id=p109-t528 pages=109 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 422.613.028 |  | 416.238.028 |  | 6.375.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.287.000 |  | 5.661.000 |  | 4.626.000 |
@@ -4423,7 +4423,7 @@ Le ministère envisage donc de regrouper l’ensemble des services de la DRDJS e
 <!-- tableau id=p110-t241 pages=110 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 2.304.247 | 2.304.247 | 3.569.704 | 3.569.704 |
 | Transferts ou dotations |  |  |  | 6.866.190 | 6.866.190 | 6.866.190 | 6.866.190 |
@@ -4564,7 +4564,7 @@ Logistique, investissements et moyens généraux de l’administration centrale,
 <!-- tableau id=p113-t136 pages=113 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels du programme "Sport" |  |  | 188.466.586 |  | -188.466.586 |  | 0 |
 | Personnels du programme "Jeunesse et vie associative" |  |  | 37.335.841 |  | -37.335.841 |  | 0 |

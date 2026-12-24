@@ -510,7 +510,7 @@ Cette répartition des ETPT du plafond d’emplois s’est appuyée sur la répa
 <!-- tableau id=p020-t163 pages=20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 102 - Accès et retour à l'emploi | 8 480 419 |  | \+159 750 | 8 640 169 | \+1,9 | 7 804 694 | \+10,7 |
 | › 102_01 - Amélioration de l’efficacité du service public de l’emploi | 3 613 929 |  | \+43 133 | 3 657 062 | \+1,2 | 3 466 893 | \+5,5 |
@@ -1688,7 +1688,7 @@ L’évolution de ce dispositif est fonction de l’évolution de l’ASS. Comme
 <!-- tableau id=p051-t534 pages=51 -->
 ● (F) L’allocation fonds intermittents
 
-| Allocation fonds intermittents › dont allocations de professionnalisation et de solidarité (APS) : | LFI 2015 | Réalisé 2015 |
+| Allocation fonds intermittents dont allocations de professionnalisation et de solidarité (APS) : | LFI 2015 | Réalisé 2015 |
 | --- | --- | --- |
 | Effectifs (1) | 71 | 72 |
 | Taux journalier moyen 2015 (2) | 38 € | 33,6 € |

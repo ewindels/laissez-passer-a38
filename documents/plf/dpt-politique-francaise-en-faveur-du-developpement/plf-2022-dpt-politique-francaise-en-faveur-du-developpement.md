@@ -3181,7 +3181,7 @@ S’agissant de la ventilation géographique des engagements de l’AFD (octrois
 <!-- /tableau -->
 
 <!-- tableau id=p109-t495 pages=109 -->
-| Programme d’activité 2021 (8) | Dons projet (Subv 209) | FEXTE | ABG | Conv. de dettes (dont C2D) | Prêts conces. | Prêts non conces. et garan. › (6) | Autres mandats spécifiques (5) | ONG | Participation | Total | % | Coût État des prêts (9) | % | Effort fin. Total (7) | % |
+| Programme d’activité 2021 (8) | Dons projet (Subv 209) | FEXTE | ABG | Conv. de dettes (dont C2D) | Prêts conces. | Prêts non conces. et garan. (6) | Autres mandats spécifiques (5) | ONG | Participation | Total | % | Coût État des prêts (9) | % | Effort fin. Total (7) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique | 542 | 11 | 52 | 201 | 2128 | 758 | 8 | 62 |  | 3 700 | 40% | 502 | 64% | 1 316 | 68% |
 | Dont pays pauvres prioritaires (1) | 0 | 0 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |  | 0 |  |
@@ -3836,7 +3836,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 <!-- entete-page: 128 Politique française en faveur du développement DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p128-t120 pages=128 -->
-| PRITI : APD nette | en millions d'euros |  | 2015 | 2016 | 2016 | 2017 | 2018 › (ED) | 2019 › (ED) | 2020 (ED) |
+| PRITI : APD nette | en millions d'euros |  | 2015 | 2016 | 2016 | 2017 | 2018 (ED) | 2019 (ED) | 2020 (ED) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Total | 702 |  | 729 | 760 | 958 | 920 | 776 |
 | › | Dons hors annulation de dette | Dont subvention nets | 66 |  | 51 | 62 | 124 | 121 | ND |

@@ -553,7 +553,7 @@ Dans le cadre d’un avenant au CPER des Pays de la Loire consacré spécifiquem
 <!-- tableau id=p029-t173 pages=29 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 815 268 674 |  |  | 776 651 340 |  |
 |  | 815 268 674 |  |  | 776 651 340 |  |
@@ -893,7 +893,7 @@ Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires 
 <!-- tableau id=p046-t173 pages=46 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 497 546 139 |  |  | 495 333 001 |  |
 |  | 497 546 139 |  |  | 495 333 001 |  |
@@ -1156,7 +1156,7 @@ Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires 
 <!-- tableau id=p060-t173 pages=60 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 902 807 896 |  |  | 902 807 896 |  |
 |  | 902 807 896 |  |  | 902 807 896 |  |
@@ -1705,7 +1705,7 @@ Le décret n° 2006-1247 du 11 octobre 2006 a tiré les conséquences réglement
 <!-- tableau id=p080-t173 pages=80 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 544 134 899 |  |  | 515 109 187 |  |
 |  | 544 134 899 |  |  | 515 109 187 |  |
@@ -2002,7 +2002,7 @@ L’INTÉRIEUR
 <!-- tableau id=p089-t586 pages=89 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales | 25 024 000 |  |  | 25 024 000 | 145 472 400 |
 | Administration des relations avec les collectivités territoriales | 2 594 316 |  | \+10 866 146 | 13 460 462 | 11 655 662 |

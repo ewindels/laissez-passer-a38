@@ -709,7 +709,7 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 <!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI 2011 | 24 268 815 |  |  |  | 24 268 815 | 24 291 682 |
 | + |  | Consommation 2011 | 23 079 123 | 154 357 |  |  |  | 23 233 480 |
@@ -734,7 +734,7 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 <!-- tableau id=p028-t524 pages=28 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI 2011 | 24 268 815 |  |  |  | 24 268 815 | 24 291 682 |
 | + |  | Consommation 2011 | 23 079 123 | 153 399 |  |  |  | 23 232 522 |
@@ -1001,7 +1001,7 @@ Des mouvements réglementaires de crédits ont eu lieu en cours de gestion, pour
 Le programme « Conseil d’État et autres juridictions administratives »a bénéficié de modalités budgétaires particulières et n’a pas été affecté par le mécanisme de mise en réserve de crédits. Le Conseil d’État a utilisé la globalisation des crédits et la fongibilité entre les titres 3 et 5, ce qui explique certains écarts entre prévision et réalisation. En revanche, il n’a pas eu recours à la fongibilité asymétrique en cours de gestion 2012. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p034-t633 pages=34 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1133,7 +1133,7 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 <!-- tableau id=p037-t137 pages=37 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2011 retraitée | 205,7 |
 | › | Exécution 2011 hors CAS Pensions | 204,1 |
@@ -1919,7 +1919,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p056-t481 pages=56 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Fonction juridictionnelle : Conseil d’État | 25 729 | \+7 215 | 32 944 | -5 968 | -974 |
 | 02 - Fonction juridictionnelle : Cours administratives d’appel | 51 015 | \+12 027 | 63 042 | \+2 117 | \+2 483 |
@@ -1959,7 +1959,7 @@ Après ventilation des crédits, les évolutions constatées s’expliquent, pou
 <!-- tableau id=p057-t388 pages=57 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Fonction juridictionnelle : Conseil d’État | 32 944 |  | 32 944 | -5 968 | -974 |
 | 02 - Fonction juridictionnelle : Cours administratives d’appel | 63 042 |  | 63 042 | \+1 893 | \+2 463 |
@@ -2387,7 +2387,7 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 <!-- tableau id=p067-t255 pages=67 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales |  | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2011 | 5 600 161 | 3 105 000 | 1 050 000 |  | 9 755 161 | 9 755 161 |
@@ -2403,7 +2403,7 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 <!-- tableau id=p067-t441 pages=67 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Représentation des activités économiques et sociales |  | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2011 | 5 600 161 | 3 105 000 | 1 050 000 |  | 9 755 161 | 9 755 161 |
@@ -2551,7 +2551,7 @@ Le programme ne comprend qu’un seul budget opérationnel de programme, piloté
 - en dépenses, le montant des opérations décidées par le président, sur les titres 2, 3 et 5 ; les opérations d’investissement pour l’essentiel financées grâce aux recettes de valorisation doivent pouvoir être définies et gérées dans le cadre pluriannuel. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p071-t512 pages=71 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -2606,7 +2606,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p072-t453 pages=72 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 162 | 138 | 138 |
 | Services régionaux |  |  |  |
@@ -3223,7 +3223,7 @@ Le poids de la masse salariale de la fonction soutien s’élève pour 2012 à 1
 <!-- tableau id=p087-t255 pages=87 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2011 | 45 351 457 | 1 400 000 |  |  | 46 751 457 | 46 751 457 |
 | + |  | Consommation 2011 | 39 198 351 | 934 135 |  |  |  | 40 132 486 |
@@ -3242,7 +3242,7 @@ Le poids de la masse salariale de la fonction soutien s’élève pour 2012 à 1
 <!-- tableau id=p087-t470 pages=87 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2011 | 45 351 457 | 1 400 000 |  |  | 46 751 457 | 46 751 457 |
 | + |  | Consommation 2011 | 39 198 351 | 430 831 |  |  |  | 39 629 182 |
@@ -3506,7 +3506,7 @@ Ainsi, peut donner lieu à rémunération pour services rendus la fourniture par
 <!-- tableau id=p094-t420 pages=94 -->
 La réserve de précaution du programme 164 a été intégralement levée au mois de janvier 2012. Par ailleurs, il n’a pas été recouru à la fongibilité asymétrique. DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -3612,7 +3612,7 @@ Le nombre total des entrées effectives se monte à 177 pour 169 initialement pr
 <!-- tableau id=p097-t622 pages=97 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 695 | 730 | 748 |
 | Services régionaux | 1 145 | 1 053 | 1 038 |
@@ -3712,7 +3712,7 @@ CFA) (2)
 <!-- tableau id=p100-t243 pages=100 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2011 retraitée | 130,2 |
 | › | Exécution 2011 hors CAS Pensions | 130,5 |
@@ -4204,7 +4204,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p113-t466 pages=113 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Contrôle externe et indépendant des comptes publics | 47 328 | \+17 816 | 65 144 | \+1 813 | \+8 342 |
 | 02 - Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 93 137 | \+31 597 | 124 734 | -12 420 | -5 343 |
@@ -4247,7 +4247,7 @@ Après ventilation interne, la dépense complète réalisée par action est de :
 Par rapport à l’exécution 2011, la progression des dépenses exécutées en 2012 (+4,7 M€) s’explique pour l’essentiel par l’augmentation de la contribution employeur au CAS pensions (dont les taux réglementaires sont en effet passés de 65,72 % pour les civils et 114,14 % pour les militaires en 2011 à respectivement 68,92 % et 121,55 % en 2012) ainsi que par le coût conjoncturel de la réforme des CRTC (regroupement de sept d’entre elles) qui représente 1,5 M€ sur le titre 2 en 2012. Cette somme a été consacrée au financement du dispositif indemnitaire d’accompagnement à la mobilité professionnelle et familiale des personnels concernés par les mesures de restructuration et de réorganisation. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p114-t566 pages=114 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Contrôle externe et indépendant des comptes publics | 65 144 | \+493 | 65 636 | \+2 305 | \+8 629 |
 | 02 - Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 124 734 | \+874 | 125 607 | -11 547 | -4 835 |

@@ -11881,7 +11881,7 @@ Avec ces conditions d’éligibilité, le nouveau dispositif accentue le soutien
 <!-- tableau id=p273-t457 pages=273 -->
 Le tableau ci-après récapitule les dispositifs concernés :
 
-| Régime | Critères géographiques › 1/ Densité de › population › inférieure ou égale | Zones couvertes | Articles du CGI › 44 quindecies | Impôts › IR/IS | Durée › Taux plein › 5 ans › Sur | Durée › Dégressif › 3 ans › (75 %, 50 %, 25 %) | Compensation | Fin du fait générateur › 30 juin › 2024 |
+| Régime | Critères géographiques › 1/ Densité de population inférieure ou égale | Zones couvertes | Articles du CGI › 44 quindecies | Impôts › IR/IS | Durée › Taux plein › 5 ans › Sur | Durée › Dégressif › 3 ans (75 %, 50 %, 25 %) | Compensation | Fin du fait générateur › 30 juin › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | à la densité |  |  |  |  |  |  |  |
 |  |  |  |  |  | délibération |  |  |  |
@@ -11923,7 +11923,7 @@ Le tableau ci-après récapitule les dispositifs concernés :
 <!-- entete-page: 274 Projet de loi de finances -->
 
 <!-- tableau id=p274-t113 pages=274 -->
-| Régime | Critères géographiques › 3/ Revenu fiscal › par unité de › consommation › médian inférieur | Zones couvertes | Articles du CGI | Impôts | Durée | Durée | Compensation | Fin du fait générateur |
+| Régime | Critères géographiques › 3/ Revenu fiscal par unité de consommation médian inférieur | Zones couvertes | Articles du CGI | Impôts | Durée | Durée | Compensation | Fin du fait générateur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | ou égal à la médiane des revenus médians par EPCI à fiscalité propre métropolitain |  |  |  |  |  |  |  |
 |  | 1/ Classement FRR |  | 44 |  |  | 3 ans |  |  |

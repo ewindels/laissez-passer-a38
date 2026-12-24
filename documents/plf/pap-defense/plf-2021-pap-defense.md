@@ -3831,7 +3831,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 <!-- /tableau -->
 
 <!-- tableau id=p108-t381 pages=108 -->
-| ÉCHÉANCIER DES › AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP À OUVRIR | CP À OUVRIR › CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
+| ÉCHÉANCIER DES AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP À OUVRIR | CP À OUVRIR › CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
 | --- | --- | --- | --- | --- | --- |
 | 19 539 417 385 |  | 0 | 3 391 054 979 | 2 696 704 665 | 13 451 657 741 |
 |  |  | 0 |  |  |  |
@@ -5046,7 +5046,7 @@ L’année 2021 sera marquée par :
 - la poursuite de la modernisation du MCO avec un effort particulier sur l’innovation et la simplification.
 
 <!-- tableau id=p133-t548 pages=133 -->
-| Description | Prévision de crédits 2021 › AE HTF | Prévision de crédits 2021 › Total AE | Prévision de crédits 2021 › CP | Unité › d'œuvre | Volume |
+| Description | Prévision de crédits 2021 › AE HTF | Prévision de crédits 2021 › Total AE | Prévision de crédits 2021 › CP | Unité d'œuvre | Volume |
 | --- | --- | --- | --- | --- | --- |
 | Démantèlement milieu terrestre | 1 800 000 | 1 800 000 | 1 800 000 | - | - |
 | EPM matériel terrestre* | 400 844 961 | 400 844 961 | 431 872 691 | Matériels majeurs | 24 000 |
@@ -10418,7 +10418,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 <!-- /tableau -->
 
 <!-- tableau id=p259-t279 pages=259 -->
-| ÉCHÉANCIER DES › AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP À OUVRIR › CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
+| ÉCHÉANCIER DES AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP À OUVRIR › CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
 | --- | --- | --- | --- | --- |
 | 1 853 096 721 | 511 985 234 | 226 343 723 | 140 469 544 | 974 298 220 |
 |  | 0 |  |  |  |
@@ -14359,7 +14359,7 @@ Les travaux liés aux infrastructures sont confiés au service d’infrastructur
 <!-- tableau id=p352-t318 pages=352 -->
 III - CALENDRIER - DATES CLÉS
 
-| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration | Références initiales › avril 2013 › août 2012 › décembre 2014 | Actuelles › avril 2013 › août 2012 › août 2015 |
+| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration | Références initiales avril 2013 août 2012 décembre 2014 | Actuelles avril 2013 août 2012 août 2015 |
 | --- | --- | --- | --- |
 |  | Lancement du stade de réalisation | - | décembre 2018 |
 | › TRANSAERO | Lancement du stade d’orientation | août 2014 | août 2015 |
@@ -18822,7 +18822,7 @@ Un ensemble n° 3 est en préparation pour couvrir les besoins liés à l’accu
 <!-- tableau id=p432-t632 pages=432 -->
 II – CIBLE
 
-| Matériels | Initiale | Actuelle | Raison de la modification › acquisition de trois avions A330 qui |
+| Matériels | Initiale | Actuelle | Raison de la modification acquisition de trois avions A330 qui |
 | --- | --- | --- | --- |
 | MRTT | 12 | 15 | seront transformés postérieurement à la LPM en MRTT |
 <!-- /tableau -->

@@ -216,7 +216,7 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | LFI 2026 | 141 174 362 742 |  |  | 141 174 362 742 |  |  |
 | + | PLF 2027 | 140 193 417 535 | -0,69 % |  | 140 193 417 535 | -0,69 % |  |
@@ -574,7 +574,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p024-t236 pages=24 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 4 152 000 000 |  | 4 152 000 000 |  |
 | + | PLF 2027 | 4 498 977 827 |  | 4 498 977 827 |  |
@@ -1210,7 +1210,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p045-t236 pages=45 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 | 4 426 000 000 |  | 4 426 000 000 |  |
 | + | PLF 2027 | 4 312 420 666 |  | 4 312 420 666 |  |

@@ -137,7 +137,7 @@ personnalisée au logement).
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
 <!-- tableau id=p009-t206 pages=9 -->
-| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables › administratifs › portant les › politiques à › titre principal | Page |
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables administratifs portant les politiques à titre principal | Page |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |  |  |
 | › | 1-1 - Niveau de vie initial des ménages avant et après impôt sur le revenu, prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale. | réduction des écarts de niveau de vie | DREES | DSS |  | 44 |
@@ -806,7 +806,7 @@ Objectif n°1 : Contribuer à la compensation financière des charges de famille
 Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la configuration familiale ainsi que l’importance de la compensation financière des coûts liés à la présence d’enfants dans le ménage induite par le quotient familial, les prestations familiales, les aides au logement et les minima sociaux. Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2007 comme suit :
 
 <!-- tableau id=p044-t264 pages=44 -->
-|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation › avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémentaire du quotient familial |  | Impact de l’impôt sur le revenu et de la taxe d’habitation › impact supplémen-taire de la PPE et de la TH | Niveau › de vie de référence médian après impôt | Impact des prestations › impact des prestations familiales | Impact des prestations › impact supplémentaire des aides au logement et des minima sociaux | Niveau de vie final médian | Objectif |
+|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation › avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémentaire du quotient familial |  | Impact de l’impôt sur le revenu et de la taxe d’habitation impact supplémen-taire de la PPE et de la TH | Niveau de vie de référence médian après impôt | Impact des prestations › impact des prestations familiales | Impact des prestations › impact supplémentaire des aides au logement et des minima sociaux | Niveau de vie final médian | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Couples |  |  |  |  |  |  |  |  |  |  |
 | › sans enfant | 100 |  |  |  |  | 94,5 |  |  | 94,5 |  |
@@ -868,7 +868,7 @@ Finalité : Cet indicateur vise à mesurer l’impact du quotient familial, des 
 <!-- tableau id=p049-t097 pages=49 -->
 Rapport inter-déciles des distributions de niveaux de vie avant et après transferts
 
-|  | avec 1 enfant | couples › avec 2 enfants | avec 3 enfants ou plus | parent isolé › avec 1 enfant | parent isolé › avec 2 enfants ou plus | Objectif |
+|  | avec 1 enfant | couples avec 2 enfants | avec 3 enfants ou plus | parent isolé › avec 1 enfant | parent isolé › avec 2 enfants ou plus | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de vie de référence | 3,5 | 3,9 | 6,3 | 16,2 | 14,6 |  |
 | Niveau de vie après IR sans quotient familial | 3,2 | 3,5 | 5,6 | 14,7 | 13,6 | Réduction |
@@ -949,7 +949,7 @@ Objectif n°2 : Aider les familles vulnérables. Indicateur n°2-4 : Taux d’ef
 Finalité : évaluer dans quelle mesure les allocations logement compensent les écarts d’effort financier pour le logement créés par les différences de structures familiales. Résultats : le taux d’effort médian des ménages après prise en compte de l’allocation logement, ainsi que la réduction du taux d’effort permise par cette prestation, sont fournis dans le tableau ci-dessous.
 
 <!-- tableau id=p054-t252 pages=54 -->
-|  | 2003 | Taux › 2004 | d'effort net médian › 2005 | d'effort net médian › 2006 | 2007 | Impact des AL › sur le taux d’effort (2007) | Objectif |
+|  | 2003 | Taux › 2004 | d'effort net médian › 2005 | d'effort net médian › 2006 | 2007 | Impact des AL sur le taux d’effort (2007) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Isolés (sans enfant) | 33,7% | 33,9% | 35,5% | 36,3% | 36,0% | -47% |  |
 | Familles monoparentales |  |  |  |  |  |  |  |
@@ -991,7 +991,7 @@ Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-
 Finalité : l’indicateur cherche à mesurer l’offre en modes de garde « formelle » pour les enfants âgés de moins de six ans. L’un des objectifs européens des lignes directrices intégrées pour la croissance et l’emploi est de permettre à davantage de femmes de rejoindre le marché du travail. Afin de permettre cette conciliation entre vie familiale et vie professionnelle, un objectif en matière de garde d’enfants est proposé dans le chapitre emploi. Il est prévu de rendre les structures de garde disponibles pour au moins 90 % des enfants âgés de trois à six ans à l’âge de la scolarité obligatoire, et pour au moins un tiers des enfants de moins de trois ans. Résultats : les indicateurs sont présentés pour des enfants âgés de moins de 3 ans et pour des enfants âgés de 3 à 6 ans (âge de la scolarisation obligatoire en France).
 
 <!-- tableau id=p056-t339 pages=56 -->
-|  |  | 2002 | 2003 | 2004 | 2005 | 2006 | Objectif 2010 › (Union › européenne) * | Objectif 2011 › (France) |
+|  |  | 2002 | 2003 | 2004 | 2005 | 2006 | Objectif 2010 (Union européenne) * | Objectif 2011 (France) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de places d'accueil pour 100 enfants | de moins de 3 ans (hors jardins d'enfants) | 40,8 | 40,7 | 42,1 | 43,7 |  |  |  |
 | › |  |  |  |  |  | 44,8 | 33 | 50 |
@@ -1131,7 +1131,7 @@ Source : Calculs CNAF-DSS La mise en place de la PAJE en 2004, accompagnée nota
 <!-- pied-page: 65 -->
 
 <!-- tableau id=p065-t539 pages=65 -->
-| garde effectuée en… › législation fiscale › Garde à l'extérieur du domicile | garde effectuée en… › législation fiscale › type d'avantage fiscal | 2004 › 2005 › Réduction d'impôt | 2005 › 2006 › Crédit d'impôt | 2006 › 2007 › Crédit d'impôt | 2007 › 2008 › Crédit d'impôt | 2008 › 2009 › Crédit d'impôt |
+| garde effectuée en… législation fiscale › Garde à l'extérieur du domicile | garde effectuée en… législation fiscale › type d'avantage fiscal | 2004 › 2005 › Réduction d'impôt | 2005 › 2006 › Crédit d'impôt | 2006 › 2007 › Crédit d'impôt | 2007 › 2008 › Crédit d'impôt | 2008 › 2009 › Crédit d'impôt |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | taux accordé | 25% |  | 50% |  |  |
 | › Garde à domicile | type d'avantage fiscal | Réduction d'impôt |  |  | Réduction d'impôt ou Crédit d’impôt en cas d’utilisation du CESU (couple biactif) |  |

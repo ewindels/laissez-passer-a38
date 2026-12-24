@@ -368,7 +368,7 @@ Enfin, on notera que le déversement des crédits indirects permet de valoriser 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p018-t579 pages=18-19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P102 – Accès et retour à l'emploi | 7 515 009 |  | \+160 491 | 7 675 500 | \+2,1 % |
 | › P102_01 – Amélioration de l’efficacité du service public de l’emploi | 3 308 464 |  | \+43 332 | 3 351 796 | \+1,3 % |
@@ -1181,7 +1181,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 <!-- tableau id=p042-t345 pages=42 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 › sur AE antérieures à 2016 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
 | 2 361 287 699 | 1 730 289 750 | 506 419 731 | 124 578 217 | 0 |
 | AE nouvelles pour 2016 | CP demandés sur AE nouvelles en 2016 | Estimation des CP 2017 sur AE nouvelles en 2016 | Estimation des CP 2018 sur AE nouvelles en 2016 | Estimation des CP au-delà de 2018 |
@@ -1820,7 +1820,7 @@ Le calcul du coût des nouveaux flux d’entrées en 2016 repose sur des hypoth�
 <!-- tableau id=p059-t521 pages=59 -->
 CUI - CAE : coût en 2016 des entrées 2016 - AE ≠CP
 
-| Entrées prévisionnelles 2016 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) - (2) | Durée moyenne › (5) | Taux de rupture › (6) | Autorisations d’engagement prévues en PLF 2016 › (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2016 › (8) = (1') x (4) x (100% - (6)) x 12 |
+| Entrées prévisionnelles 2016 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Durée moyenne (5) | Taux de rupture (6) | Autorisations d’engagement prévues en PLF 2016 (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2016 (8) = (1') x (4) x (100% - (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 000 | 80 325 | 642,4 € | 92,9€ | 549,5 € | 10,6 | 8,5% | 1 164,9 M€ | 484,6 M€ |
 <!-- /tableau -->
@@ -3573,7 +3573,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 <!-- tableau id=p106-t345 pages=106 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 › sur AE antérieures à 2016 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
 | 366 194 330 | 335 337 725 | 30 856 605 | 0 | 0 |
 | › AE nouvelles pour 2016 | CP demandés sur AE nouvelles en 2016 | Estimation des CP 2017 sur AE nouvelles en 2016 | Estimation des CP 2018 sur AE nouvelles en 2016 | Estimation des CP au-delà de 2018 |
@@ -3809,7 +3809,7 @@ La justification des crédits prévus au titre de ce dispositif est la suivante 
 <!-- tableau id=p111-t377 pages=111 -->
 ASFNE
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) › (4) | Coût brut des ASFNE › (5) = (3) + (4) |
+| Effectifs (1) | Taux journalier moyen (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 708 | 51,1€ | 13,20 M€ | 0,131 M€ | 13,35 M€ |
 <!-- /tableau -->
@@ -3817,7 +3817,7 @@ ASFNE
 - Financement de la mesure :
 
 <!-- tableau id=p111-t480 pages=111 -->
-| Contribution totale des tiers › (6) | Participation de l’État en 2016 › (7) = (5) - (6) | dont frais de gestion versé par l’État à Pôle emploi (8) = (7) x 1 % › (8) = (7) x 1 % |
+| Contribution totale des tiers (6) | Participation de l’État en 2016 (7) = (5) - (6) | dont frais de gestion versé par l’État à Pôle emploi (8) = (7) x 1 % (8) = (7) x 1 % |
 | --- | --- | --- |
 | 0,15 M€ | 13,20 M€ | 0,131 M€ |
 <!-- /tableau -->
@@ -3840,7 +3840,7 @@ La justification des crédits 2016 prévus au titre de ce dispositif, soit 6,1 M
 <!-- tableau id=p112-t178 pages=112 -->
 CATS
 
-| Effectifs › (1) | Taux moyen journalier › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire › (4) = 3,05 % x (3) | Crédits prévus en PLF 2016 › (5) = (3) + (4) | Dont frais de gestion versé par l’État à Pôle emploi › (6) = (5) x 1 % |
+| Effectifs (1) | Taux moyen journalier (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (3) | Crédits prévus en PLF 2016 (5) = (3) + (4) | Dont frais de gestion versé par l’État à Pôle emploi (6) = (5) x 1 % |
 | --- | --- | --- | --- | --- | --- |
 | 438 | 37 € | 5,92 M€ | 0,18 M€ | 6,1 M€ | 0,061 M€ |
 <!-- /tableau -->
@@ -3899,7 +3899,7 @@ La dotation prévue en PLF 2016 est de 240 M€ en autorisations d’engagement 
 <!-- tableau id=p113-t666 pages=113 -->
 Coût en 2016 des entrées 2013
 
-| Entrées 2013 › (1) | Effectif moyen trimestriel › (1') | Coût unitaire trimestriel › (2) | Crédits de paiement 2016 › (3) = (1') x (2) x 4 |
+| Entrées 2013 (1) | Effectif moyen trimestriel (1') | Coût unitaire trimestriel (2) | Crédits de paiement 2016 (3) = (1') x (2) x 4 |
 | --- | --- | --- | --- |
 | 14 825 | 3 929 | 1 000 € | 15,72 M€ |
 | Coût en 2016 des entrées 2014 |  |  |  |
@@ -3914,7 +3914,7 @@ Coût en 2016 des entrées 2013
 <!-- tableau id=p114-t127 pages=114 -->
 Coût en 2016 des entrées 2015
 
-| Entrées prévisionnelles 2015 › (1) | Effectif moyen trimestriel › (1') | Coût unitaire trimestriel › (2) | Crédits de paiement 2016 › (3) = (1') x (2) x 4 |
+| Entrées prévisionnelles 2015 (1) | Effectif moyen trimestriel (1') | Coût unitaire trimestriel (2) | Crédits de paiement 2016 (3) = (1') x (2) x 4 |
 | --- | --- | --- | --- |
 | 20 000 | 15 135 | 1 000 € | 60,54 M€ |
 <!-- /tableau -->
@@ -3922,7 +3922,7 @@ Coût en 2016 des entrées 2015
 <!-- tableau id=p114-t215 pages=114 -->
 Coût en 2016 des entrées 2016
 
-| Entrées prévisionnelles 2016 › (1) | Effectif moyen trimestriel › (1') | Coût unitaire trimestriel › (2) | Autorisations d’engagement 2016 › (3) = (1) x (2) x 4 x 3 | Crédits de paiement 2016 › (4) = (1') x (2) x 4 |
+| Entrées prévisionnelles 2016 (1) | Effectif moyen trimestriel (1') | Coût unitaire trimestriel (2) | Autorisations d’engagement 2016 (3) = (1) x (2) x 4 x 3 | Crédits de paiement 2016 (4) = (1') x (2) x 4 |
 | --- | --- | --- | --- | --- |
 | 20 000 | 11 479 | 1 000 € | 240 M€ | 45,92 M€ |
 <!-- /tableau -->
@@ -3983,7 +3983,7 @@ L’État rembourse à Pôle emploi le montant de la rémunération forfaitaire 
 <!-- tableau id=p115-t530 pages=115 -->
 Cellule d’appui à la sécurisation professionnelle
 
-| Nombre moyen de bénéficiaires › (1) | Montant forfaitaire de la rémunération › (2) | Crédits prévus en PLF 2016 › (1) x (2) |
+| Nombre moyen de bénéficiaires (1) | Montant forfaitaire de la rémunération (2) | Crédits prévus en PLF 2016 (1) x (2) |
 | --- | --- | --- |
 | 13 000 | 500 € | 6,5 M€ |
 <!-- /tableau -->
@@ -4004,7 +4004,7 @@ L’allocation temporaire dégressive favorise le reclassement extérieur d’un
 <!-- tableau id=p116-t127 pages=116 -->
 Allocation temporaire dégressive
 
-| Nombre moyen de bénéficiaires › (1) | Coût moyen annuel par adhérent › (2) | Coût brut des allocations › (3) = (1) x (2) | Participation des entreprises (fonds de concours) › (4) | Crédits prévus en PLF 2016 › (5) = (3) – (4) |
+| Nombre moyen de bénéficiaires (1) | Coût moyen annuel par adhérent (2) | Coût brut des allocations (3) = (1) x (2) | Participation des entreprises (fonds de concours) (4) | Crédits prévus en PLF 2016 (5) = (3) – (4) |
 | --- | --- | --- | --- | --- |
 | 2 333 | 3 000€ | 7 M€ | 1 M€ | 6 M€ |
 <!-- /tableau -->
@@ -4032,7 +4032,7 @@ Le coût pour l’État se décompose de la manière suivante :
 <!-- tableau id=p116-t664 pages=116 -->
 CSP : volet allocation
 
-| Effectif moyen mensuel › (1) | Coût unitaire moyen mensuel État › (2) | Coût total de l’allocation › (3) = (1) x (2) x 12 |
+| Effectif moyen mensuel (1) | Coût unitaire moyen mensuel État (2) | Coût total de l’allocation (3) = (1) x (2) x 12 |
 | --- | --- | --- |
 | 13 235 | 68,83 € | 10,9 M€ |
 <!-- /tableau -->
@@ -4045,7 +4045,7 @@ L’État prend en charge le surcoût d’allocation par rapport à l'ARE au-del
 <!-- tableau id=p117-t127 pages=117 -->
 CSP : volet accompagnement
 
-| Entrées 2016 › (4) | Coût forfaitaire accompagnement › (5) | Coût total de l’accompagnement › (7) = (4) x (5) |
+| Entrées 2016 (4) | Coût forfaitaire accompagnement (5) | Coût total de l’accompagnement (7) = (4) x (5) |
 | --- | --- | --- |
 | 100 000 | 779 € | 77,9 M€ |
 <!-- /tableau -->
@@ -6139,7 +6139,7 @@ Le service des achats de l’État (SAE) a fixé, pour les ministères sociaux, 
 <!-- tableau id=p175-t171 pages=175 -->
 (du point de vue du contribuable)
 
-| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2013 Réalisation › s.o. | 2014 Réalisation › s.o. | 2015 Prévision PAP 2015 | 2015 Prévision actualisée › s.o. | 2016 Prévision › s.o. | 2017 Cible › s.o. |
+| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2013 Réalisation s.o. | 2014 Réalisation s.o. | 2015 Prévision PAP 2015 | 2015 Prévision actualisée s.o. | 2016 Prévision s.o. | 2017 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart calendaire agrégé (projets informatiques) | % | n.d. | n.d. |  | 34 | 20 | 10 |
 | Taux d'écart budgétaire agrégé (projets informatiques) | % | n.d. | n.d. |  | 13 | 10 | 5 |

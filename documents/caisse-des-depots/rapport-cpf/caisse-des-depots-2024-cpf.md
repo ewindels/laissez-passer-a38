@@ -813,7 +813,7 @@ L’année 2024 a été marquée par la signature ou le renouvellement de nombre
 Les abondements des Régions françaises Au 31 décembre 2024, quatre conseils régionaux ont des conventions actives avec la Caisse des Dépôts. Les conseils régionaux Pays de la Loire et Hauts-de-France ont renouvelé leurs conventions dès le début de l’année 2024. Les conventions avec la Bourgogne-Franche-Comté et la Guadeloupe se poursuivent pour leur part. Evolution (2023-2024) des abondements annuels nets des régions
 
 <!-- tableau id=p032-t174 pages=32 -->
-| Année de › validation | Raison Sociale Financeur | Nombre de › dossiers | Dont nombre de › dossiers avec › abondements FT | Coût › prévisionnel › TTC | Coût prévisionnel › TTC moy. | Montant › abondement › engagé | Montant Aa › Prev moy. |
+| Année de validation | Raison Sociale Financeur | Nombre de dossiers | Dont nombre de dossiers avec abondements FT | Coût prévisionnel › TTC | Coût prévisionnel › TTC moy. | Montant abondement engagé | Montant Aa › Prev moy. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAYS DE LA LOIRE | 1 908 | 687 | 10 538 719 € | 5 523 | 6 366 256 € | 3 337 € |
 |  | HAUTS-DE-FRANCE | 1 788 | 132 | 9 555 362 € | 5 344 | 6 079 836 € | 3 400 € |
@@ -840,7 +840,7 @@ Le budget annuel pour 2024 est le suivant :
 <!-- tableau id=p033-t112 pages=33 -->
 Abondements prévisionnels nets des annulations des OPCO
 
-|  | Raison Sociale Financeur | Raison Sociale Financeur | Nombre de dossiers | Nombre de dossiers |  | Dont nombre › de dossiers | Coût Prévisionnel TTC | Coût Prévisionnel TTC | Cout prévisionnel TTC moy. | Cout prévisionnel TTC moy. | Montant abondement engagé | Montant abondement engagé | Montant Aa prév. moy. | Montant Aa prév. moy. |
+|  | Raison Sociale Financeur | Raison Sociale Financeur | Nombre de dossiers | Nombre de dossiers |  | Dont nombre de dossiers | Coût Prévisionnel TTC | Coût Prévisionnel TTC | Cout prévisionnel TTC moy. | Cout prévisionnel TTC moy. | Montant abondement engagé | Montant abondement engagé | Montant Aa prév. moy. | Montant Aa prév. moy. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Année de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | avec |  |  |  |  |  |  |  |  |

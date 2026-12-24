@@ -113,7 +113,7 @@ Analyse des coûts du programme et des actions 231
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Justice judiciaire |  | Garde des sceaux, ministre de la justice |  | 2 721 720 108 |  | 2 605 867 321 |  | 30 301 |
 |  | Administration pénitentiaire |  | Garde des sceaux, ministre de la justice |  | 2 869 257 498 |  | 2 246 007 498 |  | 31 297 |
@@ -129,7 +129,7 @@ Analyse des coûts du programme et des actions 231
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-12 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2 701 009 329 | 2 721 720 108 | 2 810 000 | 2 505 769 329 | 2 605 867 321 | 2 810 000 |
 | › 01 | Traitement et jugement des contentieux civils | 706 972 545 | 738 913 064 |  | 706 972 545 | 735 325 617 |  |
@@ -176,7 +176,7 @@ Analyse des coûts du programme et des actions 231
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p013-t170 pages=13 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 166 / Justice judiciaire | 2 701 009 329 | 2 721 720 108 | 2 810 000 | 2 505 769 329 | 2 605 867 321 | 2 810 000 |
 | Titre 2. Dépenses de personnel | 1 687 383 717 | 1 772 980 309 |  | 1 687 383 717 | 1 772 980 309 |  |
@@ -903,7 +903,7 @@ Précisions méthodologiques : Cet indicateur mesure les progrès accomplis par 
 <!-- tableau id=p037-t221 pages=37 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 687 612 588 | 51 300 476 | 738 913 064 | 687 612 588 | 47 713 029 | 735 325 617 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 659 410 993 | 300 542 856 | 959 953 849 | 659 410 993 | 279 018 173 | 938 429 166 |
@@ -921,7 +921,7 @@ Précisions méthodologiques : Cet indicateur mesure les progrès accomplis par 
 <!-- tableau id=p037-t486 pages=37 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire |  | 7 600 | 7 714 | \+114 | 814 383 942 |
 | Personnels d’encadrement |  | 1 992 | 2 038 | \+46 | 123 987 640 |
@@ -1645,7 +1645,7 @@ Support à l’accès au droit et à la justice
 <!-- tableau id=p061-t184 pages=61 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Traitement et jugement des contentieux civils | 735 325 617 |  | \+383 423 041 |  | \+39 183 812 |  | \+1 157 932 470 |  | \+1 084 905 320 |  |
 | Conduite de la politique pénale et jugement des affaires pénales | 938 429 166 |  | \+451 942 696 |  | \+50 515 902 |  | \+1 440 887 764 |  | \+1 464 542 016 |  |
@@ -2259,7 +2259,7 @@ Précisions méthodologiques : Définition : La première mesure de l’indicate
 <!-- tableau id=p085-t221 pages=85 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 996 539 047 | 881 736 29 | 3 1 878 275 340 | 996 539 047 | 291 336 293 | 1 287 875 340 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice (libellé modifié) | 335 303 824 | 336 292 00 | 9 671 595 833 | 335 303 824 | 336 292 009 | 671 595 833 |
@@ -2272,7 +2272,7 @@ Précisions méthodologiques : Définition : La première mesure de l’indicate
 <!-- tableau id=p085-t423 pages=85 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire |  | 17 | 17 | 0 | 1 697 390 |
 | Personnels d’encadrement |  | 1 301 | 1 315 | \+14 | 79 353 004 |
@@ -2897,7 +2897,7 @@ Soutien et formation
 <!-- tableau id=p102-t184 pages=102 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Garde et contrôle des personnes placées sous main de justice | 1 287 875 340 |  | \+210 713 145 |  | \+63 561 132 |  | \+1 562 149 617 |  | \+1 412 139 930 |  |
 | Accueil et accompagnement des personnes placées sous main de justice (libellé modifié) | 672 009 833 |  | \+75 823 180 |  | \+22 871 887 |  | \+770 704 900 |  | \+540 323 260 |  |
@@ -4174,7 +4174,7 @@ Formation (CNFE)
 <!-- tableau id=p145-t184 pages=145 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 390 757 649 |  | \+85 471 459 |  | \+14 481 841 |  | \+490 710 949 |  | \+429 988 580 |  |
 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 265 450 356 |  | \+58 062 661 |  | \+9 837 837 |  | \+333 350 854 |  | \+332 009 645 |  |
@@ -4986,7 +4986,7 @@ Médiation familiale et lieux neutres de rencontre JUSTICE JUDICIAIRE
 <!-- tableau id=p181-t171 pages=181 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aide juridictionnelle | 323 023 714 |  |  |  | \+20 287 589 |  | \+343 311 303 |  | \+322 580 687 |  |
 | Développement de l’accès au droit et du réseau judiciaire de proximité | 3 693 863 |  |  |  | \+9 299 156 |  | \+12 993 019 |  | \+12 843 932 |  |
@@ -6721,7 +6721,7 @@ Ordre de la Libération
 <!-- tableau id=p232-t184 pages=232 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État major (libellé modifié) | 12 601 598 |  | \+7 147 277 |  |  |  | \+19 748 875 |  | 0 |  |
 | Activité normative | 20 874 145 |  | \+15 709 836 |  | -36 583 981 |  | 0 |  | 0 |  |

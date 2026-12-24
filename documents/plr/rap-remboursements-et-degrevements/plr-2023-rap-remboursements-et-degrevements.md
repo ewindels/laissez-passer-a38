@@ -733,7 +733,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p025-t254 pages=25-26 -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Remboursements et restitutions liés à la mécanique de l'impôt |  | 95 089 998 493 | 95 089 998 493 |  | 95 089 998 493 | 95 089 998 493 |
 | + |  | 105 200 738 243 | 105 200 738 243 |  | 105 200 732 019 | 105 200 732 019 |
@@ -899,7 +899,7 @@ ACTION 11 – Remboursements et restitutions liés à la mécanique de l'impôt
 <!-- tableau id=p028-t504 pages=28 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 95 089 998 493 | 105 200 738 243 | 95 089 998 493 | 105 200 732 019 |
 | Transferts aux ménages | 11 877 918 778 | 12 877 671 029 | 11 877 918 778 | 12 877 671 029 |
@@ -999,7 +999,7 @@ ACTION 12 – Remboursements et dégrèvements liées à des politiques publique
 <!-- tableau id=p031-t306 pages=31 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement |  | 2 |  | 2 |
 | Dépenses de fonctionnement autres que celles de personnel |  | 2 |  | 2 |
@@ -1294,7 +1294,7 @@ Cette sous-action retrace les dégrèvements de prélèvement à la source faisa
 <!-- tableau id=p039-t199 pages=39 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | IFCE - Institut français du cheval et de l'équitation (P149) |  |  |  |  |  | 4 831 |
 | › Transferts |  |  |  |  |  | 4 831 |
@@ -1715,7 +1715,7 @@ ACTION 02 – Taxes foncières
 <!-- tableau id=p052-t444 pages=52 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 1 868 000 000 | 2 068 968 792 | 1 868 000 000 | 2 068 962 830 |
 | Transferts aux collectivités territoriales | 1 868 000 000 | 2 068 968 792 | 1 868 000 000 | 2 068 962 830 |
@@ -1750,7 +1750,7 @@ ACTION 03 – Taxe d'habitation
 <!-- tableau id=p053-t354 pages=53 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 231 000 000 | 696 406 473 | 231 000 000 | 695 644 769 |
 | Transferts aux collectivités territoriales | 231 000 000 | 696 406 473 | 231 000 000 | 695 644 769 |
@@ -1787,7 +1787,7 @@ ACTION 04 – Admission en non-valeur d'impôts locaux
 <!-- tableau id=p054-t354 pages=54 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 495 985 108 | 466 823 516 | 495 985 108 | 466 824 648 |
 | Transferts aux collectivités territoriales | 495 985 108 | 466 823 516 | 495 985 108 | 466 824 648 |

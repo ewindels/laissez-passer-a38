@@ -1071,7 +1071,7 @@ Enfin, les contrats aidés étant exonérés de taxe sur les salaires, les rému
 <!-- tableau id=p032-t230 pages=32 -->
 supprimant les dispositifs spécifiques d’exonération de cotisations sociales applicables aux ACI et aux AI :
 
-| Cotisations patronales exonérées (hors TA, TS et PEEC) Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | AI (dans la limite d'une activité inférieure ou égale à 750h par salarié et par an) exonérée › exonérée › non exonérée | ACI (dans la limite d'une rémunération égale au SMIC) exonérée › exonérée › non exonérée | Alignement sur les AG 2019 exonérée › exonérée › en partie exonérée › exonérée |
+| Cotisations patronales exonérées (hors TA, TS et PEEC) Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | AI (dans la limite d'une activité inférieure ou égale à 750h par salarié et par an) exonérée exonérée non exonérée | ACI (dans la limite d'une rémunération égale au SMIC) exonérée exonérée non exonérée | Alignement sur les AG 2019 exonérée exonérée en partie exonérée exonérée |
 | --- | --- | --- | --- |
 | FNAL (0,1% ou 0,5%) | exonérée | non exonérée | exonérée |
 | › VT (taux moyen 1,65%) | exonérée | non exonérée | non exonérée |
@@ -1103,7 +1103,7 @@ Les cotisations exonérées dans le cadre de l’exonération spécifique d’un
 <!-- pied-page: 34 • PLFSS 2019 - Annexe 9 -->
 
 <!-- tableau id=p034-t050 pages=34 -->
-| Cotisations patronales exonérées (hors TA, TS et PEEC) Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | CUI-CAE 2018 exonérée › exonérée › non exonérée | AG 2019 exonérée › exonérée › en partie exonérée › exonérée |
+| Cotisations patronales exonérées (hors TA, TS et PEEC) Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | CUI-CAE 2018 exonérée exonérée non exonérée | AG 2019 exonérée exonérée en partie exonérée exonérée |
 | --- | --- | --- |
 | FNAL (0,1% ou 0,5%) | non exonérée | exonérée |
 | › VT (taux moyen 1,65%) | non exonérée | non exonérée |
@@ -1201,7 +1201,7 @@ En second lieu, les entreprises, qu’elles soient dans le champ de l’exonéra
 <!-- tableau id=p036-t602 pages=36 -->
  Aligner les taux d’exonération et les règles de calcul sur ceux des allègements généraux
 
-| Cotisations patronales exonérées Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | LODEOM 2018 exonérée › exonérée › non exonérée | LODEOM 2019 exonérée › exonérée › en partie exonérée › exonérée |
+| Cotisations patronales exonérées Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | LODEOM 2018 exonérée exonérée non exonérée | LODEOM 2019 exonérée exonérée en partie exonérée exonérée |
 | --- | --- | --- |
 | FNAL (0,1% ou 0,5%) | non exonérée | exonérée |
 | › Chômage (4,05%) | non exonérée | exonérée |
@@ -1343,7 +1343,7 @@ Il est ainsi proposé une exonération totale de cotisations sociales jusqu’à
 Le niveau de ces exonérations au niveau du SMIC serait ainsi augmenté pour passer de 28,7 % aujourd’hui à 40 % (pour un employeur de moins de 20 salariés) ou 40,4 % (dans les autres cas) et portera, comme les allègements généraux de cotisations sociales, sur l’ensemble des cotisations et contributions dues par tous les employeurs : les cotisations dues au titre de la part mutualisée du risque AT-MP (0,84 %), les cotisations d’assurance vieillesse complémentaire (6,01 %) la contribution d’assurance chômage (4,05 %), la contribution au fonds national d’action pour le logement (0,1% sur les salaires plafonnés pour les employeurs de moins de 20 salariés et 0,5% dans les autres cas) et la contribution de solidarité pour l’autonomie (0,3 %). Il s’agit d’une hausse de 11,3 ou 11,7 points du niveau d’exonération au SMIC.
 
 <!-- tableau id=p040-t585 pages=40 -->
-| Cotisations patronales › Maladie (13%) › Famille (5,25%) › Vieillesse (8,55% + 1,90%) › AT-MP (0,84%) | SAP 2018 › exonérée › non exonérée | SAP 2019 › exonérée |
+| Cotisations patronales › Maladie (13%) › Famille (5,25%) › Vieillesse (8,55% + 1,90%) › AT-MP (0,84%) | SAP 2018 exonérée non exonérée | SAP 2019 exonérée |
 | --- | --- | --- |
 | CSA (0,3%) | non exonérée | exonérée |
 | › FNAL (0,1% ou 0,5%) | non exonérée | exonérée |
@@ -1594,7 +1594,7 @@ Il n’existe pas de règlements ou de jurisprudences s’appliquant spécifique
 La mise en œuvre en deux temps de l’élargissement du champ des allègements généraux en 2019 permet une économie brute pour les finances publiques d’environ 2,5 Md€ (hors effets sur les dispositifs d’exonérations spécifiques, cf. ci-dessous), par rapport à une mise en œuvre dès le 1er janvier 2019. Après prise en compte de la part du moindre montant d’impôt sur les sociétés imputée sur 2019, estimé à environ 0,2 Mds€ (en supposant que les entreprises ne modifient pas leurs décisions en termes de rémunérations versées et d’investissement), le gain net s’élève à environ 2,3 Md€.  Il est à noter que le tableau ci-dessous inclut les effets liés aux mesures votées dans les lois financières prises pour 2018 ainsi que les mesures qui seront prises par voie réglementaire, en cohérence avec le présent article.
 
 <!-- tableau id=p046-t677 pages=46-47 -->
-| Organismes impactés › (régime, branche, fonds) | Impact financier en droit constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2019 | Impact financier en droit constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2020 |
+| Organismes impactés (régime, branche, fonds) | Impact financier en droit constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2019 | Impact financier en droit constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2020 |
 | --- | --- | --- |
 | Elargissement des allégements généraux | 2 339 |  |
 | dont effet ASSO | 2 539 |  |
@@ -12494,7 +12494,7 @@ Actuellement, le barème applicable au CMG1 est le suivant :
 <!-- tableau id=p382-t082 pages=382 -->
 Barème du CMG applicable au titre d’un enfant né ou adopté à compter du 1er avril 2018
 
-|  | Nombre d’enfant › à charge | Revenus (R) › Inférieurs à | Revenus (R) › Ne dépassant pas | Revenus (R) › Supérieurs à |
+|  | Nombre d’enfant à charge | Revenus (R) › Inférieurs à | Revenus (R) › Ne dépassant pas | Revenus (R) › Supérieurs à |
 | --- | --- | --- | --- | --- |
 |  | 1 enfant | 20 550 € | 45 666 € | 45 666 € |
 | › | 2 enfants | 23 467 € | 52 148 € | 52 148 € |
@@ -12549,7 +12549,7 @@ Barème du CMG applicable à une famille bénéficiaire de l’AEEH au titre d�
 <!-- tableau id=p383-t120 pages=383 -->
 novembre 2019
 
-|  | Nombre d’enfant › à charge | Revenus (R) › Inférieurs à | Revenus (R) › Ne dépassant pas | Revenus (R) › Supérieurs à |
+|  | Nombre d’enfant à charge | Revenus (R) › Inférieurs à | Revenus (R) › Ne dépassant pas | Revenus (R) › Supérieurs à |
 | --- | --- | --- | --- | --- |
 |  | 1 enfant | 20 550 € | 45 666 € | 45 666 € |
 | › | 2 enfants | 23 467 € | 52 148 € | 52 148 € |
@@ -12908,7 +12908,7 @@ Actuellement, le barème applicable au CMG1 est le suivant :
 <!-- tableau id=p392-t570 pages=392 -->
 Barème du CMG applicable au titre d’un enfant né ou adopté à compter du 1er avril 2018
 
-|  | Nombre d’enfant › à charge | Revenus (R) › Inférieurs à | Revenus (R) › Ne dépassant pas | Revenus (R) › Supérieurs à |
+|  | Nombre d’enfant à charge | Revenus (R) › Inférieurs à | Revenus (R) › Ne dépassant pas | Revenus (R) › Supérieurs à |
 | --- | --- | --- | --- | --- |
 |  | 1 enfant | 20 550 € | 45 666 € | 45 666 € |
 |  | 2 enfants | 23 467 € | 52 148 € | 52 148 € |
@@ -12929,7 +12929,7 @@ Barème du CMG applicable au titre d’un enfant né ou adopté à compter du 1e
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 393 -->
 
 <!-- tableau id=p393-t051 pages=393 -->
-| Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant › une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant › une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant › une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant › une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant › une garde à domicile ou en cas de recours à une micro-crèche |
+| Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche |
 | --- | --- | --- | --- | --- |
 |  | Enfant de moins de 3 ans | 854,69 € | 736,77 € | 618,89 € |
 |  | Enfant de 3 à 6 ans | 427,35 € | 368,39 € | 309,45 € |

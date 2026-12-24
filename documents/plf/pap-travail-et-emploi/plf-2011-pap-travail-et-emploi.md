@@ -1270,7 +1270,7 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 5 871 351 472 |  |  | 5 906 044 372 |  |
 |  | 5 871 351 472 |  |  | 5 906 044 372 |  |
@@ -2448,7 +2448,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p069-t423 pages=69 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2467,7 +2467,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p069-t619 pages=69 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › contrats |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2900,7 +2900,7 @@ ECONOMIQUE ET FINANCIERE
 <!-- tableau id=p078-t671 pages=78 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Amélioration de l’efficacité du service public de l’emploi | 3 121 726 146 |  | \+54 127 725 | 3 175 853 871 | 3 194 924 492 |
 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 3 096 426 406 |  | \+146 345 329 | 3 242 771 735 | 2 912 448 753 |
@@ -3775,7 +3775,7 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p112-t173 pages=112 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 761 923 211 |  |  | 4 808 338 638 |  |
 |  | 4 761 923 211 |  |  | 4 808 338 638 |  |
@@ -4757,7 +4757,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p138-t423 pages=138 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -4934,7 +4934,7 @@ ECONOMIQUE ET FINANCIERE
 <!-- tableau id=p141-t659 pages=141 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 546 008 297 |  | \+45 325 150 | 591 333 447 | 427 111 805 |
 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences | 3 268 804 108 |  | \+31 727 604 | 3 300 531 712 | 3 136 843 470 |
@@ -5722,7 +5722,7 @@ Nombre de PV pour travail illégal rapporté au nombre de contrôles pour travai
 <!-- tableau id=p168-t173 pages=168 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 60 840 028 |  |  | 78 660 804 |  |
 |  | 60 790 028 |  |  | 78 610 804 |  |
@@ -5980,7 +5980,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p175-t423 pages=175 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -5997,7 +5997,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p175-t602 pages=175 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › contrats |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -6254,7 +6254,7 @@ JEUNESSE ET DE LA VIE ASSOCIATIVE
 <!-- tableau id=p180-t593 pages=180 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Santé et sécurité au travail | 28 400 000 |  | \+152 006 474 | 180 406 474 | 185 143 168 |
 | Qualité et effectivité du droit | 11 000 000 |  | \+175 757 486 | 186 757 486 | 189 873 967 |
@@ -6371,7 +6371,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p186-t254 pages=186 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi » (libellé modifié) | 103 392 486 |  |  |  | 103 392 486 |  |
 | 03 | Gestion des effectifs des services déconcentrés du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 75 417 609 |  |  |  | 75 417 609 |  |
@@ -6388,7 +6388,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p186-t531 pages=186 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi » (libellé modifié) | 103 392 486 |  |  |  | 103 392 486 |  |
 | 03 | Gestion des effectifs des services déconcentrés du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 75 417 609 |  |  |  | 75 417 609 |  |
@@ -6410,7 +6410,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p187-t255 pages=187 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 103 201 768 |  |  | 3 500 | 103 205 268 |  |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 75 335 723 |  |  |  | 75 335 723 |  |
@@ -6427,7 +6427,7 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- tableau id=p187-t499 pages=187 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 103 201 768 |  |  | 3 500 | 103 205 268 |  |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 75 335 723 |  |  |  | 75 335 723 |  |
@@ -6841,7 +6841,7 @@ L’indicateur mesure la notoriété des travaux d'études, statistiques et de r
 <!-- tableau id=p199-t526 pages=199 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Emplois fonctionnels | 153 | 149 | -4 | 18 029 327 |
 | A administratifs | 1 389 | 1 410 | \+21 | 99 525 762 |
@@ -6869,7 +6869,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p200-t147 pages=200 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties › prévues | dont départs en retraite | dont autres › départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emplois fonctionnels | 2 |  | 9 | 5 | 4 | -7 |
 | A administratifs | 62 | 52 | 65 | 35 | 30 | -3 |
@@ -7216,7 +7216,7 @@ Les principaux bénéfices du projet SINTRA sont un gain de qualité pour la col
 <!-- tableau id=p208-t173 pages=208 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 851 719 886 |  |  | 843 566 535 |  |
 |  | 256 227 915 |  |  | 248 074 564 |  |
@@ -7686,7 +7686,7 @@ Ce programme finance le Centre d’études de l’emploi (CEE), l’Institut nat
 <!-- tableau id=p220-t448 pages=220 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -7704,7 +7704,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p220-t640 pages=220 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › contrats |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -8073,7 +8073,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p227-t147 pages=227 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi » (libellé modifié) | 103 392 486 | \+83 582 535 | -186 975 021 | 0 | 0 |
 | Gestion des effectifs des services déconcentrés du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 75 417 609 | \+58 400 042 | -133 817 651 | 0 | 0 |

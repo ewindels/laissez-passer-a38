@@ -989,7 +989,7 @@ Dans le prolongement de l’année 2020, la forte baisse des restes à payer con
 <!-- tableau id=p047-t304 pages=47 -->
 Tableau n° 8 : LFI 2022
 
-| En › M€ | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP |
+| En M€ | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 109 | 12038 | 12039 | 13893 | 13893 | 12439 | 12439 | 12438 | 12437 | 13079 | 13079 |
 | 112 | 208 | 244 | 225 | 267 | 175 | 230 | 301 | 282 | 244 | 247 |
@@ -1185,7 +1185,7 @@ Enfin, le budget du Fnal est sensible aux éléments suivants :
 <!-- tableau id=p057-t378 pages=57 -->
 2020-2023
 
-| En M€ | En M€ |  | 2021 › (Exécution) | 2022 | 2023 |
+| En M€ | En M€ |  | 2021 (Exécution) | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Prévisions sur les prestations | APL | 6892 |  | 6925 | 7116 |
 | › | ALS | 5166 |  | 5121 | 5183 |
@@ -2996,7 +2996,7 @@ Le Fnal a pour objet une gestion partenariale des aides au logement avec les org
 <!-- tableau id=p138-t296 pages=138 -->
 Tableau n° 37 : Répartition des financeurs du FNAL 2018-2021
 
-| Financement des différentes › aides | 2018 › M€ | 2018 › % | 2019 › M€ | 2019 › % | 2020 › M€ | 2020 › % | 2021 › M€ | 2021 › % |
+| Financement des différentes aides | 2018 › M€ | 2018 › % | 2019 › M€ | 2019 › % | 2020 › M€ | 2020 › % | 2021 › M€ | 2021 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total de la part État | 14333 | 83,09 | 14059 | 82,75 | 13880 | 881,57 | 112427 | 76,97 |
 | Total de la part Employeurs (hors PEEC) | 2757 | 15,98 | 2772 | 16,32 | 2477 | 114,56 | 2610 | 16,16 |

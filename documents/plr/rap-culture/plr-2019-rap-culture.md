@@ -7091,7 +7091,7 @@ N2 = Nombre total d’expositions réalisées par les FRAC (dans et hors les mur
 <!-- tableau id=p176-t597 pages=176 -->
 Intensité de représentation et de diffusion des spectacles (du point de vue du contribuable)
 
-| Nombre moyen de représentations des créations au siège et en tournée sur trois saisons | Unité › ratio | 2017 Réalisation › Non déterminé | 2018 Réalisation › Non déterminé | 2019 Prévision PAP 2019 › Non déterminé | 2019 Prévision actualisée | 2019 Réalisation › Non déterminé | 2020 Cible PAP 2019 › Non déterminé |
+| Nombre moyen de représentations des créations au siège et en tournée sur trois saisons | Unité ratio | 2017 Réalisation › Non déterminé | 2018 Réalisation › Non déterminé | 2019 Prévision PAP 2019 › Non déterminé | 2019 Prévision actualisée | 2019 Réalisation › Non déterminé | 2020 Cible PAP 2019 › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de représentations au siège par spectacle et sur une saison | ratio | 3,04 | 3,57 | >3,30 | >3,30 | 2,9 | >3,30 |
 <!-- /tableau -->

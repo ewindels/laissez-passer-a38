@@ -317,7 +317,7 @@ L’exercice 2011 constitue la deuxième année de pleine application de la norm
 ##### PRINCIPAUX ENGAGEMENTS HORS BILAN 2011
 
 <!-- tableau id=p014-t644 pages=14 unite="(En millions €)" -->
-|  | 2011 | 2010 › retraité | 2009 › retraité |
+|  | 2011 | 2010 retraité | 2009 retraité |
 | --- | --- | --- | --- |
 | Engagements de retraite des fonctionnaires de l'État et des militaires | 1 192 000 | 1 200 000 | 1 143 000 |
 | Garanties de protection des épargnants | 339 417 | 313 693 | 307 019 |
@@ -729,7 +729,7 @@ réforme de la taxe professionnelle, sont largement négatifs en 2011 (- 15,1 mi
 <!-- tableau id=p025-t143 pages=25 -->
 1.2 Les recettes fiscales, hors R&D, s'établissent à 255 milliards € contre 253,6 milliards € en 2010 (+ 0,5 %).
 
-|  | Total des › prévisions › au › 31/12/2011 | Exécution › au 31 décembre | Exécution › au 31 décembre | Variations en % | Variations en % |
+|  | Total des prévisions au 31/12/2011 | Exécution au 31 décembre | Exécution au 31 décembre | Variations en % | Variations en % |
 | --- | --- | --- | --- | --- | --- |
 | en milliards € |  |  |  |  |  |
 |  |  |  |  | Exécution | Exécution |
@@ -1454,7 +1454,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- tableau id=p051-t224 pages=51-55 -->
 2
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations › d'engagement › complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État |  | 2 955 845 865,21 |  |  | 21 038 269,79 |
 | › | - Action de la France en Europe et dans le monde | 1 795 665 629,99 |  |  | 9 532 606,01 |
@@ -1686,7 +1686,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- entete-page: 58 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p058-t103 pages=58-59 -->
-| Désignation des missions et des programmes |  | Dépenses (en euros) |  | Ajustements de la loi de règlement › Ouvertures de crédits › complémentaires › (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| Désignation des missions et des programmes |  | Dépenses (en euros) |  | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires › (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- | --- |
 |  | Médias, livre et industries culturelles | 1 350 386 657,74 |  |  | 1,26 |
 |  | - Presse | 413 560 760,40 |  |  | 0,60 |
@@ -1781,7 +1781,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 <!-- tableau id=p061-t224 pages=61 -->
 1
 
-|  | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) › d'autorisations ' › dengagement non |
+|  | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) › d'autorisations ' dengagement non |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contrôle et exploitation aériens |  | 2 061 015 678,38 |  |  |  | 22 496 551,62 |
 |  | 1 338 881 943,43 563 490 982,08 61 372 951,87 97 269 801,00 |  |  |  | 13 595 141,57 4 100 591,92 1 868 993,13 2 931 825,00 |  |
@@ -1840,7 +1840,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 2
 
 <!-- tableau id=p063-t254 pages=63-64 -->
-| Désignation des comptes spéciaux | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations › d'autorisations › d'engagement non › engagées et non |
+| Désignation des comptes spéciaux | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non |
 | --- | --- | --- | --- |
 |  |  |  | reportées |
 |  |  |  | (en euros) |
@@ -1924,7 +1924,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- tableau id=p065-t163 pages=65-66 -->
 3
 
-| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de › crédits non › consommés et non › reportés |
+| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | (en euros) |
 | Comptes d'affectation spéciale |  |  |  |  |
@@ -2005,7 +2005,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 67 -->
 
 <!-- tableau id=p067-t103 pages=67 -->
-|  | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi › de règlement › Majorationsdu › découvert › (en euros) |
+|  | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorationsdu découvert › (en euros) |
 | --- | --- | --- | --- |
 | Comptes de commerce |  |  |  |
 | - Approvisionnement des armées en produits pétroliers | 753 086 424,89 | 729 719 066,36 |  |

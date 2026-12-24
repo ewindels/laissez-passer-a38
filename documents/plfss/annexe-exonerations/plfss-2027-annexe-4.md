@@ -1478,7 +1478,7 @@ Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026et d
 <!-- tableau id=p051-t116 pages=51 -->
 \2. Évolution spontanée pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
 
-| Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux › exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › Dispositifs En M€, en droits constatés | Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux › exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › 2025 | et des › 2026 (P) | 2027 (P) |
+| Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › Dispositifs En M€, en droits constatés | Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › 2025 | et des 2026 (P) | 2027 (P) |
 | --- | --- | --- | --- |
 | ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 12587 | 18413 | 18140 |
 | Réduction générale des cotisations patronales de sécurité sociale / AG | 12587 | 18413 | 18140 |
@@ -1615,7 +1615,7 @@ Les tableaux suivants ne prennent pas en compte les dispositifs exceptionnels d�
 <!-- tableau id=p055-t090 pages=55 -->
 Tableau 24 ● Évolution avant et après-mesures du coût des allègements généraux, des exonérations ciblées compensées et non compensées pour 2027 – champ ROBSS*
 
-| Coût total › En M€, en droits constatés | 2027 avant › mesures | 2027 après › mesures | Évolution › (%) |
+| Coût total › En M€, en droits constatés | 2027 avant mesures | 2027 après mesures | Évolution (%) |
 | --- | --- | --- | --- |
 | ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 55 207 | 51 971 | -6% |
 | Réduction du taux de cotisations d'assurance maladie pour les salariés dont la rémunération annuelle n'excède pas 2,5 SMIC | 942 | 826 | -12% |

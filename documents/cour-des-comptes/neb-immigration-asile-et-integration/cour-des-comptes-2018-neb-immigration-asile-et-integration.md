@@ -400,7 +400,7 @@ En 2018, le montant des fonds de concours programmés a augmenté significativem
 <!-- tableau id=p023-t190 pages=23 -->
 Tableau n° 4 : Évolution de la ressource issue des fonds de concours
 
-| En M€ | Programmation initiale17 | Programmation initiale17 | Programmation initiale revue18 | Programmation initiale revue18 | Exécution19 | Exécution19 › FDC › rattachés au › cours de › l'exercice | Exécution19 › FDC › rattachés au › cours de › l'exercice | Exécution19 › FDC exécutés au cours de l'exercice | Exécution19 › FDC exécutés au cours de l'exercice |
+| En M€ | Programmation initiale17 | Programmation initiale17 | Programmation initiale revue18 | Programmation initiale revue18 | Exécution19 | Exécution19 › FDC rattachés au cours de l'exercice | Exécution19 › FDC rattachés au cours de l'exercice | Exécution19 › FDC exécutés au cours de l'exercice | Exécution19 › FDC exécutés au cours de l'exercice |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | CP | AE | CP | AE |  | CP | AE | CP |
 | Programme 104 | 41,1 | 41,1 | 89,3 | 89,5 |  | 54,6 | 54,8 | 34,1 | 33,9 |
@@ -517,7 +517,7 @@ La sous-exécution de l’action 01 (titre 3) résulte de l’absence de signatu
 <!-- tableau id=p028-t221 pages=28 -->
 Tableau n° 8 :  Action 02 - LFI et Exécution 2018 (en M€)
 
-| En M€ › Action 2 | En M€ › Garantie de › l'exercice du droit | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
+| En M€ › Action 2 | En M€ › Garantie de l'exercice du droit | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | d'asile | 973,6 | 1 011,4 | 1 076,9 | 1 109,5 | 103,3 | 98,2 | 11% | 10% |
 | Action 2 (HFDC) | Garantie de l'exercice du droit d'asile | 951,7 | 984,1 | 1 055,1 | 1 086,0 | 103,4 | 101,9 | 11% | 10% |
@@ -658,7 +658,7 @@ Le programme 104 est sous-exécuté à hauteur de 12,8 M€ en AE et 12,6 M€ e
 <!-- tableau id=p033-t271 pages=33 -->
 Tableau n° 13 :  Action 11 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP |  | AE | Exécution 2018 › Écart en › euro › AE | Exécution 2018 › Écart en › euro › CP | Exécution 2018 › Écart en % › AE |  | Exécution 2018 › Écart en % › CP |  |
+| En M€ | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP |  | AE | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE |  | Exécution 2018 › Écart en % › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 11 | Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique | 197,8 | 197,8 | 190,7 | 190,7 |  | - 7,2 |  | - 7,2 | -4% |  | -4% |  |
 | Action 11 (HFDC) | Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique | 190,5 | 190,5 | 184,1 | 184,1 |  | - 6,4 |  | - 6,4 | -3% |  | -3% |  |
@@ -682,7 +682,7 @@ Cette action finance la subvention pour charges de service public de l’OFII (1
 <!-- tableau id=p034-t222 pages=34 -->
 Tableau n° 14 :  Action 15 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | En M€ | En M€ › Action d'intégration | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en › euro › AE | Exécution 2018 › Écart en › euro | Exécution 2018 › Écart en › euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
+| En M€ | En M€ | En M€ | En M€ › Action d'intégration | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action 15 |  | des réfugiés | 77,0 |  | 77,1 | 57,8 |  | 57,8 |  | - 19,1 |  | - 19,3 |  | -25% |  | -25% |
 |  | Action 15 |  | Action d'intégration des réfugiés | 43,2 | 43,2 |  | 40,2 | 40,2 |  | - 3,0 |  | - 3,0 |  | -7% |  | -7% |  |
@@ -712,7 +712,7 @@ L’action 15 a également le niveau le plus important de sous-exécution des re
 <!-- tableau id=p035-t222 pages=35 -->
 Tableau n° 15 :  Action 12, 14 et 16 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en › euro › AE | Exécution 2018 › Écart en › euro | Exécution 2018 › Écart en › euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
+| En M€ | En M€ | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 12 | Action d'intégration des étrangers en situation régulière | 51,8 | 51,8 |  | 45,6 | 45,7 |  | - 6,2 |  | - 6,1 |  | -12% |  | -12% |  |
 | Action 12 (HFDC) | Action d'intégration des étrangers en situation régulière | 38,4 | 38,4 |  | 35,7 | 35,9 |  | - 2,7 |  | - 2,5 |  | -7% |  | -7% |  |

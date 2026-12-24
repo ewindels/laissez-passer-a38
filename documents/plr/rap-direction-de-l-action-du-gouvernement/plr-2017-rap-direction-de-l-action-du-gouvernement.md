@@ -412,7 +412,7 @@ La mission présente un écart par rapport aux crédits complets LFI de - 13,2 %
 <!-- tableau id=p017-t357 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 – Coordination du travail gouvernemental | 619 386 | 0 | -33 437 | 585 949 | -5,4 % | 692 594 | -15,4 % |
 | › 129_01 – Coordination du travail gouvernemental | 75 846 | \+74 571 |  | 150 417 | \+98,3 % | 159 428 | -5,7 % |

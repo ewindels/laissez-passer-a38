@@ -815,7 +815,7 @@ Sont également poursuivies les politiques d'investissement territoriales, en fa
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE). Le bâtiment du CCR du MuCEM sera livré en septembre 2012. Le versement des loyers a démarré en 2012 et durera 26 ans. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,32 M€ en AE et 29,96 M€ en CP), des frais financiers (22 M€) et du fonctionnement pendant 26 années du contrat (34,60 M€), soit un coût total de 90,92 M€ à l'issue de celui-ci en 2037. Pour mémoire, le projet du MuCEM est inscrit sur l’action 01 “ Patrimoine monumental ” pour la restauration des bâtiments classés, principalement le Fort Saint-Jean, et il est inscrit sur  l’action 03 “ Patrimoine des musées de France ” pour le reste, y compris le centre de conservation et de ressources.
 
 <!-- tableau id=p035-t574 pages=35 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Crédits de paiement |  |  |  |  |
 | › Investissement | 34 |  |  | 34 |
@@ -2211,7 +2211,7 @@ A partir de 2013, les subventions d'investissements auparavant versées sous for
 <!-- tableau id=p073-t486 pages=73-74 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -2273,7 +2273,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p075-t150 pages=75 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-| LFI 2012* › Emplois sous › plafond › en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des › transferts externes | Corrections techniques | Solde net des › créations ou › suppressions › d'emplois | PLF 2013 › Emplois sous › plafond › en ETP |
+| LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des › transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 678 | \+3 |  |  | -9 | -22 | 8 650 |
 
@@ -3802,7 +3802,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p112-t171 pages=112 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Patrimoine monumental | 330 291 023 | \+413 625 | \+143 545 682 | 474 250 330 | 526 330 035 |
 | 02 - Architecture | 27 993 438 | 0 | \+66 396 423 | 94 389 861 | 95 857 227 |
@@ -4225,7 +4225,7 @@ Les réseaux de diffusion considérés sont les suivants : centres dramatiques, 
 <!-- tableau id=p130-t254 pages=130 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 270 114 470 | 3 630 000 | 395 466 918 | 9 770 003 | 678 981 391 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 11 056 536 | 1 585 868 | 54 406 728 | 5 408 273 | 72 457 405 | 350 000 |
@@ -4237,7 +4237,7 @@ Les réseaux de diffusion considérés sont les suivants : centres dramatiques, 
 <!-- tableau id=p130-t423 pages=130 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 270 114 470 | 7 413 894 | 422 697 504 | 12 290 003 | 712 515 871 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 11 056 536 | 1 542 468 | 44 375 624 | 5 408 273 | 62 382 901 | 350 000 |
@@ -4254,7 +4254,7 @@ Les réseaux de diffusion considérés sont les suivants : centres dramatiques, 
 <!-- tableau id=p131-t255 pages=131 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 288 588 245 | 5 300 000 | 371 344 756 | 665 233 001 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 17 774 427 | 7 850 000 | 44 807 158 | 70 431 585 | 350 000 |
@@ -4266,7 +4266,7 @@ Les réseaux de diffusion considérés sont les suivants : centres dramatiques, 
 <!-- tableau id=p131-t417 pages=131 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 289 718 245 | 11 500 000 | 417 674 756 | 718 893 001 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 17 774 427 | 7 550 000 | 43 677 158 | 69 001 585 | 350 000 |
@@ -5314,7 +5314,7 @@ A partir de 2013, les subventions d'investissements, auparavant versées sous fo
 <!-- tableau id=p163-t497 pages=163-164 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -6380,7 +6380,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p188-t162 pages=188 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou › au sein du programme | Ventilation des crédits de pilotage, › de polyvalence › entre programmes | PLF 2013 › après ventilation › (y.c. FDC et ADP) | LFI 2012 › après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou au sein du programme | Ventilation des crédits de pilotage, › de polyvalence entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien à la création, à la production et à la diffusion du spectacle vivant | 712 515 871 | 0 | \+29 728 230 | 742 244 101 | 749 109 209 |
 | 02 - Soutien à la création, à la production et à la diffusion des arts plastiques | 62 732 901 | 0 | \+47 989 001 | 110 721 902 | 116 866 240 |
@@ -6793,7 +6793,7 @@ Source des données : SAE et mission achats du ministère
 <!-- tableau id=p204-t254 pages=204 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 131 297 827 | 3 840 000 | 75 354 287 | 7 670 544 | 218 162 658 | 0 |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 1 933 365 |  | 73 538 000 |  | 75 471 365 |  |
@@ -6809,7 +6809,7 @@ Source des données : SAE et mission achats du ministère
 <!-- tableau id=p204-t463 pages=204 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  | 131 297 827 | 18 500 000 | 74 754 129 | 7 670 544 | 232 222 500 | 3 300 000 |
 | 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 1 933 365 |  | 73 538 000 |  | 75 471 365 |  |
@@ -6972,7 +6972,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p209-t449 pages=209 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -7000,7 +7000,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p210-t137 pages=210 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative | 337 | 111 | 7 | 322 | 178 | 0 | 7 | -15 |
 | Filière technique et d’enseignement | 167 | 72 | 7 | 167 | 135 | 0 | 7 | 0 |
@@ -8233,7 +8233,7 @@ A partir de 2013, les subventions d'investissements auparavant versées sous for
 <!-- tableau id=p249-t474 pages=249-250 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -9048,7 +9048,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 <!-- tableau id=p268-t218 pages=268 -->
 CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
-| En tant que bénéficiaire final › Montant cumulé de crédits reçus › au 31/12/ 2011 (1) | Consommation réalisée cumulée › au 31/12/ 2011 |  | (en milliers d’eur |
+| En tant que bénéficiaire final › Montant cumulé de crédits reçus au 31/12/ 2011 (1) | Consommation réalisée cumulée au 31/12/ 2011 |  | (en milliers d’eur |
 | --- | --- | --- | --- |
 | 570 | 570 |  |  |
 | › Prévision de crédits au titre | Prévision de consommation | Prévision de crédits au titre | Prévision de consommation |
@@ -9565,7 +9565,7 @@ déconcentrés
 <!-- tableau id=p279-t171 pages=279 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 235 522 500 | \+148 066 113 | \+155 022 | 383 743 635 | 374 305 404 |
 | 02 - Soutien à la démocratisation et à l’éducation artistique et culturelle (libellé modifié) | 75 471 365 | \+19 240 899 | \+16 390 | 94 728 654 | 38 290 444 |

@@ -533,7 +533,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p022-t274 pages=22 -->
 ARRÊTÉ DE REPORT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2007 |  | 7 005 244 |  | 3 389 345 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -543,7 +543,7 @@ ARRÊTÉ DE REPORT
 <!-- tableau id=p022-t377 pages=22 -->
 PROJET LOI DE FINANCES RECTIFICATIVE
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  | 6 190 971 |  |  |  |  |  |  |
 <!-- /tableau -->
@@ -568,7 +568,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 60 427 055 | 60 807 133 | 60 807 133 |  |  |
 | 02 | Diffusion des données | 48 931 168 | 45 434 549 | 45 434 549 |  |  |
@@ -873,7 +873,7 @@ L'exécution du titre 3 en 2007 par rapport à celle de 2006 a marqué une hauss
 <!-- tableau id=p033-t173 pages=33 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 155 212 919 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -1049,7 +1049,7 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- tableau id=p041-t259 pages=41 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action |  | Opérations › courantes | Opérations › courantes |  | Opérations › en capital | Opérations › en capital |  | Total |  | Prévisions › FDC et ADP |
+| Numéro et intitulé de l’action |  | Opérations courantes | Opérations courantes |  | Opérations en capital | Opérations en capital |  | Total |  | Prévisions › FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Edition, diffusion, documentation (nouveau) |  | 31 | 039 200 |  | 1 200 000 |  |  |  | 32 239 200 |  |
 | 02 Renseignement administratif (nouveau) |  | 12 | 241 000 |  |  |  |  |  | 12 241 000 |  |
@@ -1159,7 +1159,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p044-t274 pages=44 -->
 ARRÊTÉ DE REPORT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2007 |  | 1 174 739 |  | 411 275 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -1184,7 +1184,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p045-t236 pages=45 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 32 271 054 | 26 160 159 | 26 160 159 |  |  |
 | 02 | Renseignement administratif (nouveau) | 9 859 963 | 6 813 300 | 6 813 300 |  |  |
@@ -1329,7 +1329,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p050-t264 pages=50 -->
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 4 |  | 3 | -1 | 663 567 |
 | Catégorie A |  | 111 |  | 104 | -7 | 7 210 801 |

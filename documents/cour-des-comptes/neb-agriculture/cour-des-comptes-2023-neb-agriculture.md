@@ -669,7 +669,7 @@ Toutefois, le montant des crédits non consommés s’élève en fin d’exercic
 <!-- tableau id=p024-t177 pages=24 -->
 Tableau n° 5 :  évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
 
-| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits › consommés › AE | Crédits › consommés › CP |
+| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 – Santé, qualité et protection des végétaux | 34,28 | 34,05 | 38,12 | 37,89 | 30,98 | 30,83 |
 | Action 2 – Santé et protection des animaux | 134,99 | 132,85 | 441,85 | 446,79 | 276,88 | 272,24 |
@@ -703,7 +703,7 @@ Alors qu’ils ont été augmentés en gestion, les crédits n’ont pas été c
 <!-- tableau id=p025-t302 pages=25 -->
 Tableau n° 6 :  évolution des crédits disponibles. et consommés du programme 215 par action, hors titre 2
 
-| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits › consommés › AE | Crédits › consommés › CP |
+| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 – Moyens de l’administration centrale | 20,55 | 25,08 | 25,27 | 28,94 | 24,93 | 28,38 |
 | Action 2 – Évaluation de l'impact des politiques publiques et information économique | 3,55 | 3,55 | 7,63 | 7,85 | 5,74 | 5,27 |

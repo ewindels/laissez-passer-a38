@@ -396,7 +396,7 @@ En fin d’exercice, il ne restait quasiment plus aucun crédit de titre 2 en r�
 <!-- tableau id=p016-t185 pages=16 -->
 Emploi des crédits de la réserve de précaution en 2012
 
-| En € | En € | Réserve en fin › d’année › Titre 2 | Réserve en fin › d’année › Hors titre 2 | Emplois | Emplois › Titre 2 | Emplois › Hors titre 2 |
+| En € | En € | Réserve en fin d’année › Titre 2 | Réserve en fin d’année › Hors titre 2 | Emplois | Emplois › Titre 2 | Emplois › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Police nationale | AE | 65 348 | 7 008 906 |  | 99,84% | 89,77% |
 | › | CP | 65 348 | 14 108 906 |  | 99,84% | 78,16% |

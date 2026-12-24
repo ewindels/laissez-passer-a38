@@ -722,7 +722,7 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- tableau id=p038-t173 pages=38 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 601 952 393 |  |  | 1 611 617 816 |  |
 |  | 1 601 952 393 |  |  | 1 611 617 816 |  |
@@ -904,7 +904,7 @@ Expérimentation sociale et autres expériences en matière sociale et d'économ
 <!-- tableau id=p043-t591 pages=43 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Revenu de solidarité active | 700 000 000 |  | 0 | 700 000 000 | 1 597 541 874 |
 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | 5 000 000 |  | \+956 154 | 5 956 154 | 12 394 056 |
@@ -1473,7 +1473,7 @@ Les dépenses de personnel figurent dans le programme 124 « conduite et soutien
 <!-- tableau id=p067-t173 pages=67 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 416 287 614 |  |  | 416 420 804 |  |
 |  | 416 287 614 |  |  | 416 420 804 |  |
@@ -1639,7 +1639,7 @@ Ces crédits correspondent à la subvention versée à l’agence française de 
 <!-- tableau id=p072-t575 pages=72 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -1720,7 +1720,7 @@ Protection des enfants et des familles
 <!-- tableau id=p074-t593 pages=74 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Accompagnement des familles dans leur rôle de parents | 12 520 000 |  | \+17 066 931 | 29 586 931 | 32 357 539 |
 | Soutien en faveur des familles monoparentales | 0 |  | \+1 643 157 | 1 643 157 | 165 916 003 |
@@ -2540,7 +2540,7 @@ Le besoin de crédits de paiement pour honorer les opérations ayant déjà fait
 <!-- tableau id=p105-t173 pages=105 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 9 105 080 952 |  |  | 9 111 977 809 |  |
 |  | 9 105 080 952 |  |  | 9 111 977 809 |  |
@@ -2857,7 +2857,7 @@ Ces crédits correspondent aux subventions versées aux instituts nationaux pour
 <!-- tableau id=p115-t610 pages=115-116 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -3240,7 +3240,7 @@ Pilotage du programme
 <!-- tableau id=p123-t614 pages=123 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Évaluation et orientation personnalisée des personnes handicapées | 47 220 769 |  | \+79 426 005 | 126 646 774 | 100 103 063 |
 | Incitation à l’activité professionnelle | 2 606 200 000 |  | \+2 594 365 | 2 608 794 365 | 2 535 556 297 |
@@ -3832,7 +3832,7 @@ Les effectifs et les dépenses de personnel relevant du service des droits des f
 <!-- tableau id=p149-t173 pages=149 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 18 249 393 |  |  | 18 291 288 |  |
 |  | 18 249 393 |  |  | 18 291 288 |  |
@@ -4140,7 +4140,7 @@ DÉCONCENTRÉES
 <!-- tableau id=p156-t664 pages=156 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Accès des femmes aux responsabilités et à la prise de décision | 491 201 | \+97 262 | \+1 377 895 | 1 966 358 | 2 193 276 |
 | Égalité professionnelle | 5 067 744 | \+507 153 | \+6 303 353 | 11 878 250 | 13 163 905 |
@@ -4983,7 +4983,7 @@ Plans d’action : 30% Plans d’action : 35%
 <!-- tableau id=p185-t156 pages=185 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés › pour 2011 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Emplois fonctionnels | 349 | 182 | -167 | 21 096 674 |
 | A administratifs | 3 688 | 3 089 | -599 | 178 959 497 |
@@ -5280,7 +5280,7 @@ Les contrats de projets État régions de ce programme concernent l’observatio
 <!-- tableau id=p193-t173 pages=193 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 566 312 535 |  |  | 1 590 710 020 |  |
 |  | 761 212 104 |  |  | 785 609 589 |  |
@@ -5736,7 +5736,7 @@ Les crédits alloués aux opérateurs comprennent :
 <!-- tableau id=p207-t512 pages=207 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -6100,7 +6100,7 @@ DÉCONCENTRÉES
 <!-- tableau id=p213-t169 pages=213 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Fonctions de pilotage et de contrôle (libellé modifié) | 64 924 103 | \+15 265 649 | -8 118 782 | 72 070 970 | 70 964 850 |
 | Statistiques, études et recherche | 29 153 048 | \+6 456 244 | -35 609 292 | 0 | 0 |

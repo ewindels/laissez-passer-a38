@@ -305,7 +305,7 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- tableau id=p017-t254 pages=17 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 200 000 000 |  |
 | Total |  | 7 200 000 000 |  |
@@ -316,7 +316,7 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- tableau id=p017-t395 pages=17 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 200 000 000 |  |
 | Total |  | 7 200 000 000 |  |
@@ -332,7 +332,7 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- tableau id=p018-t255 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 200 000 000 |  |
 | Total |  | 7 200 000 000 |  |
@@ -343,7 +343,7 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- tableau id=p018-t395 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 200 000 000 |  |
 | Total |  | 7 200 000 000 |  |
@@ -636,7 +636,7 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- tableau id=p028-t254 pages=28 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 59 500 000 |  |
 | Total |  | 59 500 000 |  |
@@ -647,7 +647,7 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- tableau id=p028-t395 pages=28 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 59 500 000 |  |
 | Total |  | 59 500 000 |  |
@@ -663,7 +663,7 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- tableau id=p029-t255 pages=29 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 500 000 |  |
 | Total |  | 62 500 000 |  |
@@ -674,7 +674,7 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- tableau id=p029-t395 pages=29 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 500 000 |  |
 | Total |  | 62 500 000 |  |
@@ -729,7 +729,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t311 pages=32 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2014 | CP demandés sur AE nouvelles en 2014 | Estimation des CP 2015 sur AE nouvelles en 2014 | Estimation des CP 2016 sur AE nouvelles en 2014 | Estimation des CP au-delà de 2016 |
@@ -743,7 +743,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t533 pages=32 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -944,7 +944,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p040-t254 pages=40 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 267 680 093 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -956,7 +956,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p040-t387 pages=40 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 267 680 093 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -973,7 +973,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p041-t255 pages=41 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 247 949 304 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -985,7 +985,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p041-t387 pages=41 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 247 949 304 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1041,7 +1041,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p044-t311 pages=44 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 |  | 1 872 257 |  |  |  |
 | AE nouvelles pour 2014 | CP demandés sur AE nouvelles en 2014 | Estimation des CP 2015 sur AE nouvelles en 2014 | Estimation des CP 2016 sur AE nouvelles en 2014 | Estimation des CP au-delà de 2016 |
@@ -1055,7 +1055,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p044-t533 pages=44 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 99,3 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -1208,7 +1208,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p051-t254 pages=51 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1220,7 +1220,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p051-t395 pages=51 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1237,7 +1237,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p052-t255 pages=52 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1249,7 +1249,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p052-t395 pages=52 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |

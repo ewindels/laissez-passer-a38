@@ -415,7 +415,7 @@ Conformément aux engagements de la lettre de mission de la ministre, le program
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | Prévision LFI 2006 | 17 709 290 | 29 735 821 | 113 358 904 | 123 525 176 | 284 329 191 | 320 838 891 |
 | + |  | Consommation 2006 | 17 990 203 | 14 764 754 | 157 572 034 | 108 453 639 |  | 298 780 630 |
@@ -445,7 +445,7 @@ Conformément aux engagements de la lettre de mission de la ministre, le program
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | Prévision LFI 2006 | 17 709 290 | 29 681 921 | 88 065 749 | 124 206 187 | 259 663 147 | 283 872 847 |
 | + |  | Consommation 2006 | 17 990 203 | 42 763 239 | 153 525 978 | 94 095 903 |  | 308 375 323 |
@@ -707,7 +707,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 
 <!-- tableau id=p027-t336 pages=27-28 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques | 10 | 10 | 10 |
 |  | Impôt sur le revenu |  |  |  |
@@ -787,7 +787,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 383 038 452 | 394 445 716 | 480 801 672 | 347 050 235 | 422 210 037 |
 | 02 | Architecture | 25 379 503 | 24 346 262 | 65 020 086 | 26 439 581 | 65 433 789 |
@@ -2053,7 +2053,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p066-t538 pages=66-67 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | BNF - Bibliothèque nationale de France | 1 659 | 776 |  |  | 7 | 2 475 |  |  | 7 | 2 392 |  |  |
@@ -2605,7 +2605,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p082-t490 pages=82 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Patrimoine monumental et archéologique | 394 445 716 | \+5 078 216 | 399 523 932 | -25 066 384 | \+90 083 468 |
 | Architecture | 24 346 262 |  | 24 346 262 | -1 532 413 | \+4 180 241 |
@@ -2628,7 +2628,7 @@ Les dépenses relatives à l’action 175.8 ont été entièrement re-ventilées
 La majorité des déversements internes à partir de l’action “ Acquisition et enrichissement des collections publiques ” bénéficie aux actions “ Patrimoine des musées de France” et “ Patrimoine monumental et archéologique ”. La première reçoit 59% de l’action “ Acquisition et enrichissement des collections publiques ” ; et la seconde 33%. L’action relative au patrimoine écrit et documentaire reçoit 6% des crédits d’acquisition, l’action “Patrimoine archivistique et célébrations nationales “ en reçoit 2%. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p083-t249 pages=83 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Patrimoine monumental et archéologique | 399 523 932 | \+81 277 740 | 480 801 672 | -13 758 204 | \+88 990 687 |
 | Architecture | 24 346 262 | \+40 673 824 | 65 020 086 | \+11 227 963 | \+12 105 095 |
@@ -2809,7 +2809,7 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 <!-- tableau id=p094-t254 pages=94 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2007 | 9 014 443 | 285 265 844 | 8 900 000 | 337 876 997 | 641 057 284 | 641 057 284 |
 | + |  | Consommation 2007 | 8 285 956 | 287 213 323 | 4 717 611 | 338 733 211 | 638 950 101 |  |
@@ -2831,7 +2831,7 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 <!-- tableau id=p094-t518 pages=94 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2007 | 9 014 443 | 285 691 188 | 7 999 300 | 346 046 997 | 648 751 928 | 648 751 928 |
 | + |  | Consommation 2007 | 8 285 956 | 284 816 616 | 6 604 875 | 343 692 922 | 643 400 369 |  |
@@ -2858,7 +2858,7 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 <!-- tableau id=p095-t255 pages=95 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2006 | 7 182 795 | 279 174 463 | 8 608 000 | 300 733 012 | 595 698 270 | 595 698 270 |
 | + |  | Consommation 2006 | 7 694 242 | 279 372 947 | 13 232 254 | 341 510 785 |  | 641 810 228 |
@@ -2877,7 +2877,7 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 <!-- tableau id=p095-t481 pages=95 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2006 | 7 182 795 | 280 851 963 | 6 158 146 | 310 830 045 | 605 022 949 | 605 022 949 |
 | + |  | Consommation 2006 | 7 694 242 | 285 125 982 | 3 426 014 | 342 208 804 |  | 638 455 042 |
@@ -3078,7 +3078,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
 <!-- tableau id=p100-t336 pages=100-101 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110307 | Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale | nc | nc | nc |
 | › | Impôt sur le revenu |  |  |  |
@@ -3138,7 +3138,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p101-t439 pages=101 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100106 | Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d’oeuvres cinématographiques ou audiovisuelles | 20 | 20 | - |
 |  | Impôt sur le revenu |  |  |  |
@@ -3171,7 +3171,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p103-t236 pages=103 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 638 950 101 | 643 400 369 | 663 655 425 | 699 970 707 | 720 713 315 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 79 523 530 | 78 282 536 | 101 359 286 | 82 699 638 | 107 173 475 |
@@ -3484,7 +3484,7 @@ En cours de gestion 2007, deux décrets d’avance pour le financement de dépen
 -par la levée décidée fin 2007 de crédits mis en réserve et reportés vers la gestion 2008 (1,96 M€ en AE et 4,26 M€ en CP), destinés pour partie à la l’auditorium de la Cité de la Musique (Philharmonie de Paris), - par des crédits bloqués pour des raisons techniques dans les outils comptables (0,79 M€ en CP), reportés vers la gestion 2008, - par des rattachements tardifs de fonds de concours sur le budget du ministère (0,6 M€ en AE=CP) également reportés vers 2008. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p116-t432 pages=116 -->
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative | 381 | 428 |  | 432 | \+4 | 22 471 123 |
 | Filière technique et d’enseignement | 372 | 381 |  | 370 | -11 | 16 744 785 |
@@ -4300,7 +4300,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p134-t538 pages=134-135 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Opéra national de Paris - Opéra national de Paris |  | 1 775 |  |  |  | 1 800 |  |  |  | 1 809 |  |  |
@@ -4814,7 +4814,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p149-t501 pages=149 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 643 400 369 |  | 643 400 369 | -5 351 559 | \+4 945 327 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques | 78 282 536 |  | 78 282 536 | -2 155 004 | \+2 914 907 |
@@ -4831,7 +4831,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p150-t143 pages=150 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 643 400 369 | \+20 255 056 | 663 655 425 | -10 184 593 | \+5 170 425 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques | 78 282 536 | \+23 076 750 | 101 359 286 | -6 513 887 | \+7 084 107 |
@@ -5081,7 +5081,7 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- tableau id=p164-t255 pages=164 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2006 | 121 912 705 | 129 079 320 | 13 697 265 | 67 153 103 | 331 842 393 | 331 842 393 |
 | + |  | Consommation 2006 | 100 489 785 | 132 132 793 | 41 674 070 | 71 246 809 |  | 345 543 457 |
@@ -5109,7 +5109,7 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- tableau id=p165-t254 pages=165 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2006 | 121 912 705 | 130 543 264 | 19 439 995 | 66 789 223 | 338 685 187 | 339 447 432 |
 | + |  | Consommation 2006 | 100 489 785 | 130 873 262 | 20 988 355 | 66 681 839 |  | 319 033 241 |
@@ -5324,7 +5324,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p170-t236 pages=170 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 312 714 542 | 321 429 181 | 393 674 053 | 313 220 089 | 391 344 304 |
 | 02 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 32 076 690 | 32 168 745 | 34 648 857 | 32 284 681 | 34 614 909 |
@@ -5571,7 +5571,7 @@ La crédits allouées au  programme « Transmission des savoirs et démocratisat
 451,94 M€ en AE et 474,12 M€ en CP ont été dépensés sur le programme « Transmission des savoirs et démocratisation culturelle » dont le taux d’exécution s’élève à 96,61 % en AE et 98,45 % en CP par rapport à la LFI et à 97,53 % en AE et 99,39 % en CP par rapport aux crédits réellement ouverts. Ainsi,  le volume de crédits non consommés s’est élevé à 17,61 M€ en AE et 2,88 M€ en CP. Cet écart s’explique principalement par des dossiers non validés dans ACCORD pour des raisons techniques (0,47 M€ en CP), dont les crédits sont reportés en 2008, par des fonds de concours tardifs (0,76 M€ en AE=CP) qui n’ont pu être consommés avant la fin de la gestion et qui sont reportés en 2008, ainsi que par des charges à payer (1,63 M€) correspondant à des factures arrivées tardivement empêchant la consommation des crédits prévus pour ces dépenses. Le niveau exécuté des fonds de concours diffère de la prévision établie en projet de loi de finances. Les fonds de concours correspondant au financement des écoles d’architecture par les collectivités locales ont été inférieurs à la prévision tandis que les recettes liées aux opérations de communication ont dépassé la prévision. La fongibilité entre titres a principalement été utilisée pour abonder les crédits d’intervention des actions 1, 2 et 3 à partir des crédits de fonctionnement et d’investissement notamment de l’action 5 et 7. Les reliquats de crédits en fin d’année ont permis de réduire le niveau des charges à payer ainsi que les restes à payer dans les services déconcentrés, sur des crédits d’intervention d’investissement, tout particulièrement sur l’action 3. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p182-t386 pages=182 -->
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative | 3 372 | 3 639 | -283 | 3 517 | \+161 | 146 019 903 |
 | Filière technique et d’enseignement | 1 773 | 1 522 | -51 | 1 670 | \+199 | 96 311 463 |
@@ -6539,7 +6539,7 @@ Précisions méthodologiques : L'écart au niveau des emplois rémunérés par l
 <!-- tableau id=p208-t594 pages=208-209 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Conservatoires nationaux supérieurs de musique, de danse et d’art dramatique | 133 | 587 |  |  | 133 | 592 |  |  | 126 | 584 |  |  |
@@ -7096,7 +7096,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p222-t530 pages=222 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 321 429 181 | \+62 738 179 | 384 167 360 | -30 956 770 | \+15 027 038 |
 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 32 168 745 | \+2 480 112 | 34 648 857 | \+2 074 857 | \+2 964 060 |
@@ -7124,7 +7124,7 @@ NB : les modalités de déversement choisies ne diffèrent pas d’un programme 
 - Les frais de justice et de réparations civiles, les crédits d'études et les crédits de numérisation, contenus dans l’action “ Fonctions de soutien du ministère ” ont été ventilés au prorata de la dépense directe par action hors personnel. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p223-t526 pages=223 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 384 167 360 | \+9 506 693 | 393 674 053 | -21 450 077 | \+14 622 876 |
 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 34 648 857 |  | 34 648 857 | \+2 074 857 | \+2 964 060 |

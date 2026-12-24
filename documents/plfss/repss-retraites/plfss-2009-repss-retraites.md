@@ -1729,7 +1729,7 @@ Proportion d’assurés ayant validé des trimestres durant l’année précéda
 <!-- tableau id=p088-t335 pages=88 -->
 selon l’année et le type de validation
 
-| Validation au › titre de … | Hommes › 2004 | Hommes › 2005 | Hommes › 2006 | Femmes › 2004 | Femmes › 2005 | Femmes › 2006 | Ensemble › 2004 | Ensemble › 2005 | Ensemble › 2006 | Objectif |
+| Validation au titre de … | Hommes › 2004 | Hommes › 2005 | Hommes › 2006 | Femmes › 2004 | Femmes › 2005 | Femmes › 2006 | Ensemble › 2004 | Ensemble › 2005 | Ensemble › 2006 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chômage | 23,0% | 23,0% | 23,5% | 18,2% | 19,8% | 20,7% | 21,0% | 22,2% | 22,2% |  |
 | › Maladie | 5,4% | 4,9% | 4,0% | 3,6% | 3,8% | 3,5% | 4,7% | 4,4% | 3,8% |  |

@@ -8496,7 +8496,7 @@ Missions constituées de dotations
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 217 -->
 
 <!-- tableau id=p217-t119 pages=217 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Cohésion des territoires | 17 295 366 092 | 17 942 817 099 | 17 183 684 711 | 17 854 038 694 |
 | › Hébergement, parcours vers le logement et insertion des personnes vulnérables | 2 785 788 444 | 2 755 658 231 | 2 677 488 444 | 2 780 411 675 |
@@ -8538,7 +8538,7 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- entete-page: 218 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p218-t119 pages=218-222 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Matériels sanitaires pour faire face à la crise de la Covid-19 (ancien) | 200 000 000 |  | 200 000 000 |  |
 | Recherche et enseignement supérieur | 29 247 943 082 | 31 212 650 565 | 29 237 843 107 | 30 806 185 909 |
@@ -8678,7 +8678,7 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- tableau id=p222-t384 pages=222 unite="(en euros)" -->
 \2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
 
-| Titre 1. Dotations des pouvoirs › Mission / Programme Autorisations d’engagement › LFI 2022 | publics › Mission / Programme Autorisations d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 1. Dotations des pouvoirs › Mission / Programme Autorisations d’engagement › LFI 2022 | publics › Mission / Programme Autorisations d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |
 | Pouvoirs publics 1 047 610 762 | 1 076 534 706 | 1 047 610 762 | 1 076 534 706 |
@@ -8697,7 +8697,7 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 223 -->
 
 <!-- tableau id=p223-t148 pages=223-224 unite="(en euros)" -->
-| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations › LFI 2022 | Titre 2. Dépenses de personnel › d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations › LFI 2022 | Titre 2. Dépenses de personnel › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 423 667 000 | 80 000 000 | 423 667 000 | 80 000 000 |
@@ -8771,7 +8771,7 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 225 -->
 
 <!-- tableau id=p225-t119 pages=225 unite="(en euros)" -->
-| Titre 2. Dépenses de personnel › Mission / Programme Autorisations › LFI 2022 | Titre 2. Dépenses de personnel › d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 2. Dépenses de personnel › Mission / Programme Autorisations › LFI 2022 | Titre 2. Dépenses de personnel › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Économie 884 593 162 | 924 264 541 | 884 593 162 | 924 264 541 |
 | › Développement des entreprises et régulations 386 253 978 | 397 688 844 | 386 253 978 | 397 688 844 |
@@ -8805,7 +8805,7 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- entete-page: 226 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p226-t148 pages=226-230 unite="(en euros)" -->
-| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2022 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2022 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 424 000 000 | 2 074 000 000 | 124 000 000 | 1 774 000 000 |
@@ -9075,7 +9075,7 @@ Missions ministérielles
 <!-- entete-page: 234 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p234-t119 pages=234 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2022 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2022 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Gestion des finances publiques | 181 527 565 | 329 608 802 | 176 846 812 | 243 262 255 |
 | › Gestion fiscale et financière de l'État et du secteur public local | 43 330 631 | 124 430 756 | 60 580 323 | 136 480 110 |
@@ -9160,7 +9160,7 @@ Missions interministérielles
 <!-- entete-page: 236 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p236-t119 pages=236-238 unite="(en euros)" -->
-| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2022 | Titre 6. Dépenses d’intervention › Autorisations | Titre 6. Dépenses d’intervention › d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2022 | Titre 6. Dépenses d’intervention › Autorisations | Titre 6. Dépenses d’intervention › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Vie de l'élève | 3 869 083 | 968 | 3 694 178 030 | 3 869 083 968 | 3 694 178 030 |
 | Enseignement privé du premier et du second degrés | 818 021 | 367 | 828 095 112 | 818 021 367 | 828 095 112 |
@@ -9267,7 +9267,7 @@ Missions interministérielles
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 239 -->
 
 <!-- tableau id=p239-t134 pages=239 unite="(en euros)" -->
-| Titre 6. Dépenses d’intervention › Mission / Programme Autorisations › LFI 2022 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 6. Dépenses d’intervention › Mission / Programme Autorisations › LFI 2022 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Relations avec les collectivités territoriales 4 914 385 647 | 4 276 148 718 | 4 346 763 046 | 4 364 725 751 |
 | › Concours financiers aux collectivités territoriales et à leurs 4 657 399 513 groupements | 4 029 138 260 | 4 113 334 621 | 4 073 306 730 |
@@ -9346,7 +9346,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 241 -->
 
 <!-- tableau id=p241-t119 pages=241 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2022 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2022 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Culture | 125 048 962 | 0 | 120 502 710 | 0 |
 | › Patrimoines | 96 078 191 | 0 | 91 531 939 | 0 |
@@ -9387,7 +9387,7 @@ Missions ministérielles
 <!-- tableau id=p242-t207 pages=242 unite="(en euros)" -->
 \3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2023 à ceux votés pour 2022 (budget général ; hors fonds de concours)
 
-| Titre / Catégorie | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Titre / Catégorie | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 1 047 610 762 | 1 076 534 706 | 1 047 610 762 | 1 076 534 706 |
 | Titre. 2. Dépenses de personnel | 138 102 333 042 | 145 945 859 466 | 138 102 333 042 | 145 945 859 466 |
@@ -9541,7 +9541,7 @@ Missions interministérielles
 <!-- entete-page: 246 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p246-t119 pages=246 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire | 10 858 000 | 21 647 000 | 10 858 000 | 21 647 000 |
 | › Enseignement scolaire public du premier degré | 120 000 | 2 540 000 | 120 000 | 2 540 000 |
@@ -9588,7 +9588,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 247 -->
 
 <!-- tableau id=p247-t119 pages=247 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Culture | 3 130 000 | 2 730 000 | 4 130 000 | 3 730 000 |
 | › Création | 400 000 |  | 400 000 |  |
@@ -9628,7 +9628,7 @@ Missions ministérielles
 <!-- entete-page: 248 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p248-t119 pages=248 unite="(en euros)" -->
-| Mission / Programme | Autorisations d’engagement › LFI 2022 PLF 2023 | Crédits de › LFI 2022 | paiement › PLF 2023 |
+| Mission / Programme | Autorisations d’engagement › LFI 2022 PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Conditions de vie outre-mer | 431 500 431 500 | 431 500 | 431 500 |
 | Relations avec les collectivités territoriales | 76 936 76 936 | 76 936 | 76 936 |

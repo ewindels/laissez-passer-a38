@@ -804,7 +804,7 @@ La valeur du stock de la Réserve Nationale au 31/12/2012 s’élevait à 12 535
 <!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts | Prévision LFI 2012 | 10 059 506 | 43 827 339 | 40 000 | 53 926 845 | 53 926 845 |
 | + |  | Consommation 2012 | 10 774 475 | 52 537 790 |  |  | 63 312 265 |
@@ -825,7 +825,7 @@ La valeur du stock de la Réserve Nationale au 31/12/2012 s’élevait à 12 535
 <!-- tableau id=p028-t488 pages=28 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts | Prévision LFI 2012 | 10 059 506 | 43 827 339 | 40 000 | 53 926 845 | 53 926 845 |
 | + |  | Consommation 2012 | 10 774 475 | 47 390 057 |  |  | 58 164 532 |
@@ -1029,7 +1029,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p033-t342 pages=33 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 520116 | Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours | ε | ε | ε |
 | › | Droits d’enregistrement et de timbre |  |  |  |
@@ -1102,7 +1102,7 @@ Sur le hors titre 2, la réserve de précaution s’élevait en début de gestio
 <!-- tableau id=p036-t143 pages=36 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1182,7 +1182,7 @@ La répartition des départs à la retraite par rapport aux prévisions est la s
 <!-- tableau id=p038-t162 pages=38 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 247 | 242 | 219 |
 | Services régionaux |  |  |  |
@@ -1220,7 +1220,7 @@ L’action 1 « participation de l’Etat à la lutte contre les feux de forêts
 <!-- tableau id=p039-t137 pages=39 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2012 retraitée | 115,8 |
 | › | Exécution 2012 hors CAS Pensions | 117,3 |
@@ -1805,7 +1805,7 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- tableau id=p057-t157 pages=57 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Participation de l’Etat à la lutte aérienne contre les feux de forêts | 64 451 | \+2 337 | \+2 106 | 68 894 | \+6,9 % |
 | 02 - Interventions spécialisées des moyens nationaux terrestres | 92 203 | \+2 337 | \+10 779 | 105 320 | \+14,2 % |
@@ -1822,7 +1822,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p057-t448 pages=57 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Participation de l’Etat à la lutte aérienne contre les feux de forêts | 59 925 | \+4 175 | \+1 190 | 65 291 | \+9 % |
 | 02 - Interventions spécialisées des moyens nationaux terrestres | 93 990 | \+4 175 | \+5 393 | 103 558 | \+10,2 % |
@@ -1855,7 +1855,7 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- tableau id=p058-t143 pages=58 unite="(en milliers d’euros)" -->
 TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -1893,7 +1893,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p059-t257 pages=59 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Participation de l’Etat à la lutte aérienne contre les feux de forêts | 99 854 | \+4 157 | \+1 473 | 105 484 | \+5,6 % | 78 577 | \+26 907 | \+34,2 % |
@@ -2236,7 +2236,7 @@ Le volume des formations initiales et d’adaptation à l’emploi est constant 
 <!-- tableau id=p069-t255 pages=69 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | Prévision LFI 2012 | 0 | 1 675 638 | 2 045 000 | 4 789 857 |  | 8 510 495 | 8 510 495 |
 | + |  | Consommation 2012 |  | -22 705 705 | 5 908 734 | 5 169 152 | 168 |  | -11 627 651 |
@@ -2255,7 +2255,7 @@ Consommations sur le titre 4 : 4 665
 <!-- tableau id=p069-t454 pages=69 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | Prévision LFI 2012 | 0 | 1 675 638 | 9 390 000 | 4 789 857 |  | 15 855 495 | 15 855 495 |
 | + |  | Consommation 2012 |  | 4 872 838 | 1 034 282 | 5 605 266 | 168 |  | 11 512 554 |
@@ -2439,7 +2439,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p074-t342 pages=74 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires | 50 | 45 | 50 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2955,7 +2955,7 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- tableau id=p088-t675 pages=88 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Préparation et gestion des crises | 18 845 | \+5 247 | \+4 051 | 28 143 | \+49,3 % |
 | 02 - Coordination des acteurs de la sécurité civile | 128 478 | \+2 309 | \+4 189 | 134 976 | \+5,1 % |
@@ -2973,7 +2973,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p089-t239 pages=89 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Préparation et gestion des crises | 13 310 | \+5 466 | \+651 | 19 427 | \+46 % |
 | 02 - Coordination des acteurs de la sécurité civile | 133 350 | \+2 411 | \+20 | 135 782 | \+1,8 % |
@@ -3032,7 +3032,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p090-t503 pages=90 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Préparation et gestion des crises | 7 580 | \+4 520 | \+643 | 12 743 | \+68,1 % | 18 109 | -5 366 | -29,6 % |

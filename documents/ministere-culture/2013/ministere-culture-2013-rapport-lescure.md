@@ -3206,7 +3206,7 @@ Les fonds concernés pourraient faire l’objet de cofinancement par d’autres 
 <!-- tableau id=p147-t109 pages=147 -->
 Tableau 3 : Evaluation des besoins de l’IFCIC en moyens d’intervention supplémentaires
 
-| Bénéficiaires › Editeurs de jeux vidéo | Mode d’intervention › Prêts participatifs | Besoin estimé › en M€ › 15 à 20 | Cofinancements envisageables* › CAS transition numérique |
+| Bénéficiaires › Editeurs de jeux vidéo | Mode d’intervention › Prêts participatifs | Besoin estimé en M€ › 15 à 20 | Cofinancements envisageables* › CAS transition numérique |
 | --- | --- | --- | --- |
 |  |  |  | CNC |
 | Exportateurs de films | Avances remboursables | 10 |  |

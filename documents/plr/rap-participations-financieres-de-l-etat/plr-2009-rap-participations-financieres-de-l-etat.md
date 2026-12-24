@@ -129,7 +129,7 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t444 pages=8 -->
-| Programme - Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Programme - Ministre intéressé | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Opérations en capital intéressant les participations financières de l’État |  | 1 796 844 063 |  |
 | Ministre de l’économie, de l’industrie et de l’emploi |  | 1 797 815 323 |  |
@@ -349,7 +349,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p019-t254 pages=19 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
@@ -373,7 +373,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p019-t544 pages=19 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
@@ -402,7 +402,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p020-t255 pages=20 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |
@@ -423,7 +423,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p020-t507 pages=20 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |
@@ -506,7 +506,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | 1 683 034 714 | 1 683 034 714 | 1 683 034 714 |  |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société | 110 628 934 | 110 628 934 | 110 628 934 |  |  |
@@ -739,7 +739,7 @@ Pour les indicateurs 2.1 et 2.2, les opérations qui rentrent dans la constructi
 <!-- tableau id=p031-t184 pages=31 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 7 838 207 265 |  |  |  |  |  |  |
 |  | 7 838 207 265 |  |  |  |  |  |  |
@@ -1003,7 +1003,7 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- tableau id=p040-t255 pages=40 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -1018,7 +1018,7 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- tableau id=p040-t402 pages=40 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -1092,7 +1092,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p043-t236 pages=43 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État |  |  |  |  |  |
 | Total |  |  |  |  |  |  |
@@ -1180,7 +1180,7 @@ Explications sur la construction de l’indicateur : l’indicateur donne l’im
 <!-- tableau id=p047-t184 pages=47 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 162 688 297 |  |  |  |  |  |  |
 |  | 162 688 297 |  |  |  |  |  |  |

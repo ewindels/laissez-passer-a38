@@ -1645,7 +1645,7 @@ L’évolution de ce dispositif est fonction de l’évolution de l’ASS. Comme
 <!-- tableau id=p049-t433 pages=49 -->
 ● (F) L’allocation fonds intermittents
 
-| Allocation fonds intermittents › dont allocations de professionnalisation et de solidarité (APS) : | LFI 2014 | Réalisé 2014 |
+| Allocation fonds intermittents dont allocations de professionnalisation et de solidarité (APS) : | LFI 2014 | Réalisé 2014 |
 | --- | --- | --- |
 | Effectifs (1) | 81 | 83 |
 | Taux journalier moyen 2014 (2) | 37 € | 34 € |
@@ -2908,7 +2908,7 @@ l’emploi et du travail
 <!-- tableau id=p082-t186 pages=82 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Amélioration de l’efficacité du service public de l’emploi | 2 972 605 |  | \+43 456 | 3 016 061 | \+1,5 % |
 | 02 - Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 4 300 848 |  | \+117 526 | 4 418 373 | \+2,7 % |
@@ -2922,7 +2922,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p082-t432 pages=82 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Amélioration de l’efficacité du service public de l’emploi | 3 151 061 |  | \+43 545 | 3 194 605 | \+1,4 % |
 | 02 - Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 4 042 733 |  | \+144 667 | 4 187 400 | \+3,6 % |
@@ -5183,7 +5183,7 @@ P333 Moyens mutualisés des administrations déconcentrées
 <!-- tableau id=p143-t186 pages=143 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | 835 786 |  | \+48 390 | 884 176 | \+5,8 % |
 | 02 - Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | 1 802 650 |  | \+33 823 | 1 836 472 | \+1,9 % |
@@ -5198,7 +5198,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p143-t453 pages=143 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | 604 924 |  | \+50 282 | 655 207 | \+8,3 % |
 | 02 - Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | 1 701 969 |  | \+36 442 | 1 738 411 | \+2,1 % |
@@ -6442,7 +6442,7 @@ politiques de l’emploi et du travail
 <!-- tableau id=p181-t186 pages=181 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Santé et sécurité au travail | 25 907 |  | \+159 090 | 184 997 | \+614,1 % |
 | 02 - Qualité et effectivité du droit | 14 477 |  | \+183 918 | 198 395 | \+1 270,4 % |
@@ -6459,7 +6459,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p181-t446 pages=181 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Santé et sécurité au travail | 25 385 |  | \+150 344 | 175 729 | \+592,3 % |
 | 02 - Qualité et effectivité du droit | 7 152 |  | \+173 802 | 180 955 | \+2 430 % |
@@ -8380,7 +8380,7 @@ P303 Immigration et asile
 <!-- tableau id=p229-t173 pages=229 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Gestion des effectifs du programme « accès et retour à l’emploi » | 98 477 |  | -98 477 | 0 | -100 % |
 | 03 - Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » | 94 709 |  | -94 709 | 0 | -100 % |
@@ -8398,7 +8398,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p229-t472 pages=229 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Gestion des effectifs du programme « accès et retour à l’emploi » | 97 489 |  | -97 489 | 0 | -100 % |
 | 03 - Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » | 97 982 |  | -97 982 | 0 | -100 % |

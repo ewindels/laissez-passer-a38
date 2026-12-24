@@ -306,7 +306,7 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 <!-- tableau id=p015-t255 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI 2007 |  |  |  | 841 208 518 | 841 208 518 | 841 208 518 |
 | + |  | Consommation 2007 |  | 121 690 |  | 800 083 910 |  | 800 205 600 |
@@ -321,7 +321,7 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 <!-- tableau id=p015-t424 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI 2007 |  |  |  | 834 928 518 | 834 928 518 | 834 928 518 |
 | + |  | Consommation 2007 |  | 109 521 |  | 792 971 903 |  | 793 081 424 |
@@ -484,7 +484,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p020-t342 pages=20-21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 710104 | Régime particulier des départements d’outre-mer. Déductibilité de la TVA afférente à certains produits exonérés | 200 | 200 | 225 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -537,7 +537,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abaissement du coût du travail (libellé modifié) | 1 074 009 000 | 1 074 031 668 | 1 075 810 100 | 1 074 026 407 | 1 076 180 269 |
 | 02 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | 148 896 084 | 160 456 587 | 162 479 662 | 154 627 360 | 157 077 506 |
@@ -683,7 +683,7 @@ Cette maîtrise du taux d’attrition est la conséquence de l’amélioration :
 <!-- tableau id=p028-t487 pages=28 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 0 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -712,7 +712,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p029-t137 pages=29 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Personnels administratifs | 3 | 0 | 2 | 0 |
 | Personnels techniques | 1 | 0 | 0 | 0 |
@@ -1186,7 +1186,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p044-t712 pages=44-45 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | ANT - Agence nationale pour l’insertion et la promotion des travailleurs d’outre-mer |  | 129 |  |  |  | 129 |  | 129 |  | 128 |  | 128 |
@@ -1277,7 +1277,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p048-t259 pages=48 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Abaissement du coût du travail (libellé modifié) | 1 074 031 668 |  | 1 074 031 668 | \+217 227 030 | \+280 950 244 |
 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | 160 456 587 |  | 160 456 587 | \+10 024 686 | -155 732 841 |
@@ -1289,7 +1289,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p048-t458 pages=48 -->
 Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Abaissement du coût du travail (libellé modifié) | 1 074 031 668 | \+1 778 432 | 1 075 810 100 | \+217 188 385 | \+281 122 694 |
 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | 160 456 587 | \+2 023 075 | 162 479 662 | \+9 980 722 | -155 536 674 |
@@ -1319,7 +1319,7 @@ Avertissement
 La construction de coûts complets assis exclusivement sur des données de comptabilité générale (charges) a pour but de compléter l’information du Parlement en donnant une image plus fidèle de la consommation de l’ensemble des ressources, imputable à l’exercice, permettant l’atteinte des objectifs des politiques publiques. Il s’agit là d’un objectif à terme. En effet, la présentation des coûts complets revêt encore un aspect lacunaire, tant dans leur teneur que dans leur interprétation. La palette des données comptables à analyser est certes large en théorie : charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), rattachement de charges à l’exercice et charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). Toutefois, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. La non exhaustivité du bilan de l’État et les difficultés inhérentes à l’appropriation progressive de la comptabilité générale limitent encore de fait la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p049-t350 pages=49 -->
-| Intitulé de l’action | Exécution 2008 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | Exécution 2008 › Coûts complets | Écart à l’exécution 2007 › Coûts complets |
+| Intitulé de l’action | Exécution 2008 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | Exécution 2008 › Coûts complets | Écart à l’exécution 2007 › Coûts complets |
 | --- | --- | --- | --- | --- |
 | Abaissement du coût du travail (libellé modifié) | 1 074 026 407 | \+2 153 862 | 1 076 180 269 | \+661 907 831 |
 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | 154 627 360 | \+2 450 146 | 157 077 506 | -160 271 987 |
@@ -1443,7 +1443,7 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 <!-- tableau id=p055-t571 pages=55 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2008 |  |  | 200 000 000 | 200 000 000 | 200 000 000 |
 | + |  | Consommation 2008 | 156 606 | 0 | 183 673 611 | 183 830 217 |  |
@@ -1465,7 +1465,7 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 <!-- entete-page: 56 Conditions de vie outre-mer Programme n° 123 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p056-t113 pages=56 -->
-| Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |
@@ -1486,7 +1486,7 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 <!-- tableau id=p057-t255 pages=57 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2007 |  |  | 210 750 000 | 210 750 000 | 210 750 000 |
 | + |  | Consommation 2007 | 41 800 | -3 659 | 259 789 549 |  | 259 827 690 |
@@ -1511,7 +1511,7 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 <!-- tableau id=p057-t534 pages=57 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Prévision LFI 2007 |  |  | 175 750 000 | 175 750 000 | 175 750 000 |
 | + |  | Consommation 2007 | 41 800 |  | 197 230 122 |  | 197 271 922 |
@@ -1690,7 +1690,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p062-t342 pages=62-63 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion ; fixation des taux | 1 100 | 1 070 | 1 150 |
 |  | de TVA à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit |  |  |  |
@@ -1762,7 +1762,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 <!-- tableau id=p063-t573 pages=63 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 050107 | Abattement en faveur des immeubles anti-sismiques DOM | 0 | ε | 0 |
 | › | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -1832,7 +1832,7 @@ S’agissant d’une mesure visant à accroître directement le pouvoir d’acha
 <!-- tableau id=p066-t236 pages=66 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 211 900 862 | 183 830 217 | 185 832 266 | 217 028 366 | 219 453 051 |
 | 02 | Aménagement du territoire | 158 932 800 | 171 401 332 | 174 333 869 | 463 966 125 | 467 517 726 |
@@ -2242,7 +2242,7 @@ Consommation 2008 (synthèse)
 <!-- tableau id=p080-t174 pages=80 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2008 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 780 095 707 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2008 |  |  |  |  |  |
@@ -3043,7 +3043,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p108-t272 pages=108 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Logement | 183 830 217 |  | 183 830 217 | -16 169 783 | -13 441 705 |
 | Aménagement du territoire | 171 401 332 |  | 171 401 332 | \+61 251 332 | \+55 934 195 |
@@ -3060,7 +3060,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p108-t526 pages=108 -->
 Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Logement | 183 830 217 | \+2 002 049 | 185 832 266 | -16 213 287 | -13 247 572 |
 | Aménagement du territoire | 171 401 332 | \+2 932 537 | 174 333 869 | \+61 187 609 | \+56 218 555 |

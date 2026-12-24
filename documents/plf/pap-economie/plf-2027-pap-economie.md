@@ -325,7 +325,7 @@ Les cibles proposées de 2026 à 2029 correspondent au maintien d’un différen
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p015-t169 pages=15-16 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 – Développement des entreprises et régulations | LFI 2026 | 2 490 703 252 |  | 56 939 | 2 080 478 519 |  | 56 939 |
 | + | PLF 2027 | 2 321 923 611 | -6,78 % | 45 265 | 2 157 968 666 | \+3,72 % | 45 265 |
@@ -2053,7 +2053,7 @@ Ces crédits sont provisionnés afin de s’acquitter des condamnations pécunia
 <!-- tableau id=p069-t199 pages=69 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Atout-France (P134) | 22 992 810 | 22 992 810 | 22 362 810 | 22 362 810 |
 | › Subvention pour charges de service public | 22 992 810 | 22 992 810 | 22 362 810 | 22 362 810 |
@@ -2072,7 +2072,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p069-t471 pages=69 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANFr - Agence nationale des fréquences | 1 |  | 287 | 5 |  | 5 | 1 |  | 285 | 5 |  | 5 |
 | Atout-France |  | 16 | 215 | 15 |  |  |  | 9 | 188 | 17 |  |  |
@@ -2185,7 +2185,7 @@ En lien avec la DGE et l’ANSSI, l’ANFR explicitera sa stratégie pour prépa
 <!-- tableau id=p073-t420 pages=73 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P134 Développement des entreprises et régulations | 39 209 | 39 209 | 38 987 | 38 987 |
 | Subvention pour charges de service public | 39 209 | 39 209 | 38 987 | 38 987 |
@@ -2261,7 +2261,7 @@ Cette nouvelle étape vise ainsi à lui permettre de se mettre en capacité opé
 <!-- tableau id=p076-t280 pages=76 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P134 Développement des entreprises et régulations | 22 993 | 22 993 | 22 363 | 22 363 |
 | Subvention pour charges de service public | 22 993 | 22 993 | 22 363 | 22 363 |
@@ -2333,7 +2333,7 @@ Pour 2027, il est prévu de rehausser le montant de SCSP au niveau de la LFI 202
 <!-- tableau id=p078-t151 pages=78 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P149 Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | 2 417 | 2 417 | 3 437 | 3 437 |
 | Subvention pour charges de service public | 2 417 | 2 417 | 2 942 | 2 942 |
@@ -2427,7 +2427,7 @@ Participation de l’opérateur au plan de relance Sans objet
 <!-- tableau id=p080-t151 pages=80 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P134 Développement des entreprises et régulations | 0 | 0 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2578,7 +2578,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p086-t236 pages=86 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 | 15 906 709 |  | 282 279 410 |  |
 | + | PLF 2027 | 3 135 000 |  | 192 013 496 |  |
@@ -3008,7 +3008,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p102-t236 pages=102 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 411 473 058 | 800 000 | 411 473 058 | 800 000 |
 | + | PLF 2027 | 411 576 630 | 800 000 | 411 576 630 | 800 000 |
@@ -3864,7 +3864,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p127-t236 pages=127 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 149 139 453 |  | 149 139 453 |  |
 | + | PLF 2027 | 152 572 129 |  | 152 572 129 |  |
@@ -4120,7 +4120,7 @@ Toutes catégories confondues, 321 entrées sont prévues, dont 169 primo-recrut
 <!-- tableau id=p133-t730 pages=133-134 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2027 | dont extension › en année pleine › du schéma › d'emplois › 2026 sur 2027 | dont impact › du schéma › d'emplois › 2027 sur 2027 |
+| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois › 2026 sur 2027 | dont impact du schéma d'emplois › 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 755,00 | 745,00 | -1,00 | 0,00 | 3,72 | -13,70 | -5,00 | -8,70 |
 | Services régionaux | 6,00 | 6,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -4204,7 +4204,7 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 - des volontaires internationaux en administration (VIA) et les agents de droit local (ADL), affectés dans les réseaux régional et international de la DG Trésor, y compris pour ceux de l’EPIC Business France.
 
 <!-- tableau id=p135-t464 pages=135 -->
-| Effectifs inclus dans le plafond › d’emploi › Intégralement gérés | Effectifs inclus dans le plafond › d’emploi › Partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › Partiellement gérés (agents en détachement sortant et en MAD entrante) | TOTAL |
+| Effectifs inclus dans le plafond d’emploi › Intégralement gérés | Effectifs inclus dans le plafond d’emploi › Partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › Partiellement gérés (agents en détachement sortant et en MAD entrante) | TOTAL |
 | --- | --- | --- | --- | --- |
 | 363 | 143 | 7 | 100 | 613 |
 | 59,22 % | 23,33 % | 1,14 % | 16,31 % | 100,00 % |

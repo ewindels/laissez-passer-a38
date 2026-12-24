@@ -603,7 +603,7 @@ Compte tenu des bons résultats obtenus au cours des dernières années, il a é
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p020-t538 pages=20 -->
-| Programme | LFI 2024 › ETPT | LFI 2024 › dont ETPT opérateurs rémunérés par le › programme | LFI 2024 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › Total | PLF 2025 › ETPT | PLF 2025 › dont ETPT opérateurs rémunérés par le › programme | PLF 2025 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2024 › ETPT | LFI 2024 › dont ETPT opérateurs rémunérés par le programme | LFI 2024 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › Total | PLF 2025 › ETPT | PLF 2025 › dont ETPT opérateurs rémunérés par le programme | PLF 2025 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 – Gestion fiscale et financière de l'État et du secteur public local | 92 822 |  |  |  |  | 92 562 |  |  |  |  |
 | 218 – Conduite et pilotage des politiques économiques et financières | 4 996 |  |  |  |  | 5 040 |  |  |  |  |
@@ -1328,7 +1328,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p040-t306 pages=40 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 6 903 431 646 |  | 6 903 431 646 |  |
 | + | PLF 2025 | 6 971 364 631 |  | 6 971 364 631 |  |
@@ -1655,7 +1655,7 @@ Les dates moyennes d’entrée sont estimées en mai pour les agents de la caté
 <!-- tableau id=p047-t729 pages=47-48 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 2 312,00 | 2 403,30 | -4,00 | 0,00 | 0,00 | \+95,00 | \+70,00 | \+25,00 |
 | Services à l'étranger | 11,00 | 12,00 | 0,00 | 0,00 | 1,00 | 0,00 | 0,00 | 0,00 |
@@ -2379,7 +2379,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p064-t314 pages=64 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 › sur AE antérieures à 2025 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2024 |  |  |  |  |  |
 | › 971 022 213 | 479 058 036 |  | 207 094 177 | 71 950 000 | 212 920 000 |
@@ -5647,7 +5647,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p150-t209 pages=150 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 1 329 379 114 |  | 1 329 379 114 |  |
 | + | PLF 2025 | 1 375 492 598 |  | 1 375 492 598 |  |

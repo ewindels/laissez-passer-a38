@@ -1048,7 +1048,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p035-t236 pages=35 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 583 886 042 |  | 571 712 890 |  |
 | + | PLF 2027 | 578 021 688 |  | 579 906 435 |  |
@@ -1303,7 +1303,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- tableau id=p043-t314 pages=43 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 983 324 466 | 400 373 659 |  | 204 172 592 | 102 123 363 | 276 654 852 |
@@ -2049,7 +2049,7 @@ Ces crédits permettent également à la sous-direction de l’archéologie de s
 <!-- tableau id=p068-t199 pages=68-69 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome (P131) | 823 813 | 821 975 | 823 813 | 821 975 |
 | › Subvention pour charges d'investissement | 823 813 | 821 975 | 823 813 | 821 975 |
@@ -2121,7 +2121,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p069-t504 pages=69-70 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CAPA - Cité de l'architecture et du patrimoine | 7 |  | 135 |  |  |  | 5 |  | 137 |  |  |  |
 | CMN - Centre des monuments nationaux |  |  | 1 517 | 36 | 32 |  |  |  | 1 517 |  |  |  |
@@ -2219,7 +2219,7 @@ L’année 2027 devrait par ailleurs être marquée par la mise en œuvre de la 
 <!-- tableau id=p072-t641 pages=72-73 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 19 526 | 19 525 | 24 381 | 20 576 |
 | Subvention pour charges de service public | 18 546 | 18 546 | 18 546 | 18 546 |
@@ -2293,7 +2293,7 @@ En 2027, des opérations de grande ampleur vont être poursuivies et lancées, n
 <!-- tableau id=p075-t151 pages=75 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 65 421 | 71 247 | 77 295 | 67 748 |
 | Subvention pour charges de service public | 42 027 | 42 027 | 43 136 | 43 136 |
@@ -2383,7 +2383,7 @@ Parallèlement, les travaux du projet du nouveau pôle d’accueil des réserves
 <!-- tableau id=p077-t616 pages=77 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 87 006 | 113 020 | 85 488 | 129 845 |
 | Subvention pour charges de service public | 78 216 | 78 216 | 78 698 | 78 698 |
@@ -2452,7 +2452,7 @@ Enfin, dans la continuité de la restitution à la République du Bénin fin 202
 <!-- tableau id=p080-t151 pages=80 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 23 856 | 23 855 | 23 968 | 23 967 |
 | Subvention pour charges de service public | 23 056 | 23 056 | 23 168 | 23 168 |
@@ -2515,7 +2515,7 @@ En lien avec une des recommandations de la Cour des Comptes, le Premier ministre
 <!-- tableau id=p082-t204 pages=82 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 0 | 0 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2587,7 +2587,7 @@ Un audit patrimonial et un plan pluriannuel d’investissement (PPI) ont été p
 <!-- tableau id=p084-t331 pages=84 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 5 745 | 7 984 | 10 489 | 8 270 |
 | Subvention pour charges de service public | 5 119 | 5 119 | 5 156 | 5 156 |
@@ -2674,7 +2674,7 @@ Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (notamment 
 <!-- tableau id=p087-t178 pages=87 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 2 500 | 2 500 | 2 507 | 2 507 |
 | Subvention pour charges de service public | 2 500 | 2 500 | 2 507 | 2 507 |
@@ -2762,7 +2762,7 @@ Le schéma directeur de rénovation du château de Versailles, entré en novembr
 <!-- tableau id=p090-t151 pages=90 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 50 466 | 45 651 | 55 080 | 55 080 |
 | Subvention pour charges de service public | 36 976 | 36 976 | 33 916 | 33 916 |
@@ -2830,7 +2830,7 @@ Le château de Fontainebleau déploiera en 2027 une programmation culturelle ric
 <!-- tableau id=p092-t151 pages=92 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 6 472 | 11 451 | 6 475 | 5 670 |
 | Subvention pour charges de service public | 3 445 | 3 445 | 3 447 | 3 447 |
@@ -2901,7 +2901,7 @@ Les enjeux de l’année 2027 s’articuleront en particulier autour des enjeux 
 <!-- tableau id=p094-t151 pages=94 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 97 294 | 97 093 | 97 294 | 97 093 |
 | Subvention pour charges de service public | 95 634 | 95 634 | 95 634 | 95 634 |
@@ -2974,7 +2974,7 @@ Le musée présentera en 2026-2027 notamment les expositions « Manger les image
 <!-- tableau id=p096-t229 pages=96 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 19 518 | 19 517 | 19 553 | 19 552 |
 | Subvention pour charges de service public | 19 122 | 19 122 | 19 157 | 19 157 |
@@ -3045,7 +3045,7 @@ L’EPMO-VGE continuera en outre de se montrer proactif en matière de responsab
 <!-- tableau id=p098-t256 pages=98 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 37 585 | 37 581 | 36 658 | 36 658 |
 | Subvention pour charges de service public | 36 083 | 36 083 | 36 658 | 36 658 |
@@ -3120,7 +3120,7 @@ Enfin, l’association maintiendra sa démarche de renforcement des ressources p
 <!-- tableau id=p100-t256 pages=100 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 16 178 | 16 176 | 16 178 | 16 176 |
 | Subvention pour charges de service public | 14 980 | 14 980 | 14 980 | 14 980 |
@@ -3180,7 +3180,7 @@ Le musée du Louvre poursuivra les actions engagées pour renforcer la sûreté 
 <!-- tableau id=p102-t151 pages=102 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 100 426 | 100 426 | 98 383 | 88 383 |
 | Subvention pour charges de service public | 90 426 | 90 426 | 88 383 | 88 383 |
@@ -3244,7 +3244,7 @@ En termes d’investissement, l’année 2027 sera marquée par la poursuite des
 <!-- tableau id=p104-t217 pages=104 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 8 735 | 8 726 | 5 869 | 5 866 |
 | Subvention pour charges de service public | 4 585 | 4 585 | 4 610 | 4 610 |
@@ -3303,7 +3303,7 @@ Enfin, le renforcement du pilotage de l’établissement et de ses fonctions sup
 <!-- tableau id=p105-t727 pages=105-106 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 1 091 | 1 090 | 1 102 | 1 101 |
 | Subvention pour charges de service public | 1 039 | 1 039 | 1 050 | 1 050 |
@@ -3375,7 +3375,7 @@ La programmation culturelle envisagée pour 2027 poursuit le travail de récepti
 <!-- tableau id=p108-t151 pages=108 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 5 145 | 5 144 | 5 376 | 5 376 |
 | Subvention pour charges de service public | 4 772 | 4 772 | 5 004 | 5 004 |
@@ -3474,7 +3474,7 @@ Le GPRmn poursuivra par ailleurs la programmation d’expositions au musée du L
 <!-- tableau id=p110-t477 pages=110 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 23 237 | 29 237 | 22 917 | 22 917 |
 | Subvention pour charges de service public | 23 237 | 23 237 | 22 917 | 22 917 |
@@ -3860,7 +3860,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p123-t236 pages=123 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 342 333 444 |  | 342 333 444 |  |
 | + | PLF 2027 | 344 137 862 |  | 344 137 862 |  |
@@ -4810,7 +4810,7 @@ Cette prise en charge constitue une réponse pérenne du ministère de la Cultur
 <!-- tableau id=p151-t199 pages=151-152 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome (P131) | 5 536 109 | 5 536 109 | 5 667 773 | 5 667 773 |
 | › Subvention pour charges de service public | 5 008 328 | 5 008 328 | 4 967 773 | 4 967 773 |
@@ -4868,7 +4868,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p152-t305 pages=152 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome |  |  | 47 |  |  |  |  |  | 47 |  |  |
 | Chaillot – Théâtre national de la Danse |  |  | 136 |  |  |  |  |  | 135 |  |  |
@@ -4936,7 +4936,7 @@ Marie-Cécile Zinsou a quant à elle été renouvelée en tant que présidente d
 <!-- tableau id=p154-t627 pages=154-155 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 824 | 822 | 824 | 822 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -4997,7 +4997,7 @@ Une nouvelle lettre de mission est en cours de rédaction pour accompagner ce se
 <!-- tableau id=p156-t516 pages=156 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 14 970 | 14 970 | 14 780 | 14 780 |
 | Subvention pour charges de service public | 14 245 | 14 245 | 14 122 | 14 122 |
@@ -5053,7 +5053,7 @@ Le conseil d’administration du Cnap a été renouvelé par arrêté du ministr
 <!-- tableau id=p158-t151 pages=158 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 11 064 | 11 064 | 10 783 | 10 783 |
 | Subvention pour charges de service public | 8 714 | 8 714 | 8 650 | 8 650 |
@@ -5118,7 +5118,7 @@ Depuis le 27 juin 2024, l’établissement est placé sous la présidence d’An
 <!-- tableau id=p159-t532 pages=159 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 10 230 | 10 230 | 10 381 | 10 381 |
 | Subvention pour charges de service public | 9 700 | 9 700 | 9 900 | 9 900 |
@@ -5172,7 +5172,7 @@ Clément Hervieu-Léger, sociétaire de la Comédie-Française depuis 2018, est 
 <!-- tableau id=p161-t178 pages=161 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 26 410 | 26 410 | 28 345 | 28 345 |
 | Subvention pour charges de service public | 25 704 | 25 704 | 27 704 | 27 704 |
@@ -5229,7 +5229,7 @@ Patrick Hahn a été nommé directeur général de l’EIC en mars 2025. Au 31 d
 <!-- tableau id=p162-t483 pages=162 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 4 370 | 4 370 | 0 | 0 |
 | Subvention pour charges de service public | 4 370 | 4 370 | 0 | 0 |
@@ -5277,7 +5277,7 @@ Par décret du président de la République en date du 27 octobre 2021, Olivier 
 <!-- tableau id=p164-t151 pages=164 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 46 219 | 46 219 | 50 032 | 50 032 |
 | Subvention pour charges de service public | 44 769 | 44 769 | 48 716 | 48 716 |
@@ -5330,7 +5330,7 @@ Le 20 janvier 2026, le conseil d’administration de l’EPPGHV a désigné Clai
 <!-- tableau id=p165-t476 pages=165 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 26 698 | 26 698 | 26 582 | 26 582 |
 | Subvention pour charges de service public | 22 198 | 22 198 | 22 498 | 22 498 |
@@ -5399,7 +5399,7 @@ L’établissement est placé sous la présidence d’Hervé Lemoine, nommé à 
 <!-- tableau id=p167-t218 pages=167 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 56 840 | 56 840 | 57 736 | 57 736 |
 | Subvention pour charges de service public | 52 563 | 52 563 | 53 854 | 53 854 |
@@ -5466,7 +5466,7 @@ Stéphane Richard a, quant à lui, été nommé président de l’établissement
 <!-- tableau id=p168-t572 pages=168 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 13 680 | 13 680 | 13 521 | 13 521 |
 | Subvention pour charges de service public | 13 180 | 13 180 | 13 067 | 13 067 |
@@ -5526,7 +5526,7 @@ Le conseil d’administration est présidé par Jean-Pierre Clamadieu depuis 201
 <!-- tableau id=p170-t192 pages=170 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 111 552 | 111 552 | 110 169 | 110 169 |
 | Subvention pour charges de service public | 106 552 | 106 552 | 105 633 | 105 633 |
@@ -5581,7 +5581,7 @@ Le théâtre dispose d’un contrat d’objectifs et de performance qui couvre l
 <!-- tableau id=p171-t492 pages=171 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 11 140 | 11 140 | 10 998 | 10 998 |
 | Subvention pour charges de service public | 10 580 | 10 580 | 10 489 | 10 489 |
@@ -5633,7 +5633,7 @@ Par un décret du 27 juin 2024, Julien Gosselin a été nommé directeur du thé
 <!-- tableau id=p173-t151 pages=173 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 14 385 | 14 385 | 14 216 | 14 216 |
 | Subvention pour charges de service public | 13 840 | 13 840 | 13 721 | 13 721 |
@@ -5684,7 +5684,7 @@ Caroline Guiela Nguyen est directrice du théâtre depuis le 1er septembre 2023.
 <!-- tableau id=p174-t517 pages=174 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P131 Création | 11 410 | 11 410 | 11 270 | 11 270 |
 | Subvention pour charges de service public | 10 910 | 10 910 | 10 816 | 10 816 |
@@ -6078,7 +6078,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p188-t236 pages=188 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 268 429 134 | 100 000 | 267 867 156 | 100 000 |
 | + | PLF 2027 | 303 453 972 |  | 302 891 994 |  |
@@ -6297,7 +6297,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- tableau id=p194-t314 pages=194 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |
 | › 70 719 571 | 15 237 209 | 21 194 534 | 19 715 501 | 14 572 327 |
@@ -7043,7 +7043,7 @@ Ces crédits permettront de soutenir, d’une part, des projets transversaux s�
 <!-- tableau id=p222-t199 pages=222-223 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | INRAP - Institut national de recherches archéologiques préventives (P175) | 491 980 | 491 980 | 491 980 | 491 980 |
 | › Subvention pour charges de service public | 491 980 | 491 980 | 491 980 | 491 980 |
@@ -7110,7 +7110,7 @@ La part de SCSP inscrite au programme et non ventilée à ce stade vers des opé
 <!-- tableau id=p223-t483 pages=223-224 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAC - Centre national des arts du cirque |  |  | 37 |  |  |  |  |  | 37 |  |  |  |
 | CNSAD - Conservatoire national supérieur d'art dramatique | 18 |  | 41 |  |  |  | 18 |  | 41 |  |  |  |
@@ -7179,7 +7179,7 @@ Après avoir célébré ses 40 ans en 2026, le CNAC travaillera à l’élaborat
 <!-- tableau id=p225-t576 pages=225 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 3 554 | 3 554 | 3 447 | 3 447 |
 | Subvention pour charges de service public | 3 426 | 3 426 | 3 427 | 3 427 |
@@ -7231,7 +7231,7 @@ Après l’ouverture en 2026 d’un site complémentaire à Romainville, le CNSA
 <!-- tableau id=p227-t280 pages=227 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 5 351 | 5 351 | 5 237 | 5 237 |
 | Subvention pour charges de service public | 5 193 | 5 193 | 5 212 | 5 212 |
@@ -7295,7 +7295,7 @@ Par ailleurs, le CNSMDL contribue avec le CNSMDP aux travaux d’élaboration du
 <!-- tableau id=p229-t229 pages=229 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 15 452 | 15 452 | 16 111 | 16 111 |
 | Subvention pour charges de service public | 14 616 | 14 616 | 15 211 | 15 211 |
@@ -7354,7 +7354,7 @@ Par ailleurs, le CNSMDP contribue avec le CNSMDL aux travaux d’élaboration du
 <!-- tableau id=p230-t645 pages=230-231 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 29 392 | 29 392 | 28 710 | 28 710 |
 | Subvention pour charges de service public | 27 490 | 27 490 | 28 630 | 28 630 |
@@ -7432,7 +7432,7 @@ L’année 2027 sera également consacrée au déploiement d’un nouvel outil i
 <!-- tableau id=p233-t243 pages=233 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 2 153 | 2 153 | 2 040 | 2 040 |
 | Subvention pour charges de service public | 1 908 | 1 908 | 1 923 | 1 923 |
@@ -7528,7 +7528,7 @@ S’agissant de la politique immobilière, les principaux projets en cours conce
 <!-- tableau id=p236-t151 pages=236 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 60 847 | 60 847 | 62 056 | 62 056 |
 | Subvention pour charges de service public | 56 897 | 56 897 | 59 486 | 59 486 |
@@ -7623,7 +7623,7 @@ A la suite de la cession du bâtiment à l’État, l’ENSAD Nancy va engager u
 <!-- tableau id=p238-t586 pages=238 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 14 858 | 14 858 | 13 169 | 13 169 |
 | Subvention pour charges de service public | 11 653 | 11 653 | 12 718 | 12 718 |
@@ -7692,7 +7692,7 @@ L’extension immobilière « Vissol », construite dans l’espace libre de l�
 <!-- tableau id=p240-t245 pages=240 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 12 902 | 12 902 | 13 063 | 13 063 |
 | Subvention pour charges de service public | 12 383 | 12 383 | 12 463 | 12 463 |
@@ -7758,7 +7758,7 @@ La première phase des travaux dans les cours devrait débuter à l’été 2027
 <!-- tableau id=p241-t634 pages=241-242 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 10 497 | 10 497 | 10 458 | 10 458 |
 | Subvention pour charges de service public | 9 605 | 9 605 | 9 658 | 9 658 |
@@ -7825,7 +7825,7 @@ L’ENSCI déploiera le programme « Design et conception pour les transitions �
 <!-- tableau id=p243-t363 pages=243 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 4 649 | 4 649 | 4 411 | 4 411 |
 | Subvention pour charges de service public | 4 352 | 4 352 | 4 361 | 4 361 |
@@ -7901,7 +7901,7 @@ Enfin, la gouvernance et la gestion poursuivront leur modernisation afin de cons
 <!-- tableau id=p246-t151 pages=246 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 0 | 0 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -7963,7 +7963,7 @@ En matière de recherche, l’Inp s’appuiera en particulier sur ses partenaire
 <!-- tableau id=p248-t371 pages=248 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 7 962 | 7 962 | 7 944 | 7 944 |
 | Subvention pour charges de service public | 7 864 | 7 864 | 7 898 | 7 898 |
@@ -8033,7 +8033,7 @@ Le pass Culture poursuit ses objectifs de soutien à la découverte et la divers
 <!-- tableau id=p250-t530 pages=250 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 157 500 | 157 500 | 137 500 | 137 500 |
 | Subvention pour charges de service public | 0 | 0 | 26 379 | 26 379 |
@@ -8109,7 +8109,7 @@ Après la contre-expertise rendue par les services du secrétariat général pou
 <!-- tableau id=p253-t204 pages=253 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 109 713 | 109 713 | 119 160 | 116 841 |
 | Subvention pour charges de service public | 104 064 | 104 064 | 103 811 | 103 811 |
@@ -8408,7 +8408,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p263-t236 pages=263 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 763 632 585 |  | 763 632 585 |  |
 | + | PLF 2027 | 755 501 772 |  | 755 501 772 |  |
@@ -9102,7 +9102,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p282-t428 pages=282 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture |  |  | 136 |  |  |  |  |  | 135 |  |  |
 | Total ETPT |  |  | 136 |  |  |  |  |  | 135 |  |  |
@@ -9181,7 +9181,7 @@ Enfin, l’OPPIC établira son nouveau SPSI intégrant les effets de son install
 <!-- tableau id=p284-t567 pages=284 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P224 Soutien aux politiques du ministère de la culture | 12 537 | 12 537 | 12 537 | 12 537 |
 | Subvention pour charges de service public | 12 537 | 12 537 | 12 537 | 12 537 |

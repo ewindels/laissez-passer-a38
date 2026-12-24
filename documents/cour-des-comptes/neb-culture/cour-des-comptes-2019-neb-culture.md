@@ -487,7 +487,7 @@ Pour les organismes et opérateurs de l’État, la circulaire du ministre charg
 <!-- tableau id=p030-t339 pages=30 -->
 Tableau n° 1 : Evolution de la réserve de précaution (en M€)
 
-| Mouvements sur crédits › gelés | P 224 HT2 › AE | P 224 HT2 › AE | P 224 HT2 › CP | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › AE | P 224 T2 › CP | P 224 T2 › CP | P 131 › AE | P 131 › AE | P 131 › CP | P 131 › CP | P175 › AE | P175 › AE | P175 › CP | P175 › CP | AE | Total › Mission Culture › AE | Total › Mission Culture › CP |
+| Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › AE | P 224 HT2 › CP | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › AE | P 224 T2 › CP | P 224 T2 › CP | P 131 › AE | P 131 › AE | P 131 › CP | P 131 › CP | P175 › AE | P175 › AE | P175 › CP | P175 › CP | AE | Total › Mission Culture › AE | Total › Mission Culture › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en réserve initiale |  | 14,54 |  | 13,69 |  | 3,52 |  | 3,52 |  | 19,25 |  | 19,21 |  | 25,41 |  | 21,30 |  | 62,72 | 57,71 |
 | Dégel anticipé (tamponné du 03/07/2019) |  |  |  |  |  |  |  |  |  | -13,4 |  | -13,4 |  |  |  |  |  | -13,40 | -13,4 |
@@ -1285,7 +1285,7 @@ Il n’apparaît pas réaliste que les différents chantiers puissent être ache
 <!-- tableau id=p062-t199 pages=62 -->
 Tableau n° 16 : Programmation des grands travaux (>20M€) (HT)
 
-|  | Prog. | début | fin | Coût global en M€ |  | Coût MC (hors EP) | Exécuté avant 2019 | Exécuté avant 2019 | Exécuté avant 2019 | Exécuté 2019 | Exécuté 2019 | Exécuté 2019 | Exécuté 2019 | Crédits restant › à mobiliser | Crédits restant › à mobiliser | Crédits restant › à mobiliser |
+|  | Prog. | début | fin | Coût global en M€ |  | Coût MC (hors EP) | Exécuté avant 2019 | Exécuté avant 2019 | Exécuté avant 2019 | Exécuté 2019 | Exécuté 2019 | Exécuté 2019 | Exécuté 2019 | Crédits restant à mobiliser | Crédits restant à mobiliser | Crédits restant à mobiliser |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opérations |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | après 2019 |  |  |

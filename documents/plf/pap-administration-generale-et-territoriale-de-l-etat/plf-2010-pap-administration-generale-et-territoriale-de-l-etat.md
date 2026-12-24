@@ -379,7 +379,7 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 <!-- tableau id=p018-t254 pages=18 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 225 299 577 | 31 504 943 |  | 256 804 520 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 576 383 657 | 93 659 191 |  | 670 042 848 | 26 538 000 |
@@ -394,7 +394,7 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 <!-- tableau id=p018-t486 pages=18 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 225 299 577 | 31 504 943 |  | 256 804 520 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 576 383 657 | 93 659 191 |  | 670 042 848 | 26 538 000 |
@@ -414,7 +414,7 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 <!-- tableau id=p019-t255 pages=19 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 219 758 447 | 30 046 508 |  |  | 249 804 955 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 575 438 713 | 141 087 872 |  |  | 716 526 585 | 26 538 000 |
@@ -429,7 +429,7 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 <!-- tableau id=p019-t487 pages=19 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 219 758 447 | 30 046 508 |  |  | 249 804 955 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 575 438 713 | 141 087 872 |  |  | 716 526 585 | 26 538 000 |
@@ -1244,7 +1244,7 @@ Le programme « Administration territoriale » regroupe les dépenses de fonctio
 <!-- tableau id=p039-t173 pages=39 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 774 647 369 |  |  | 1 774 657 063 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1521,7 +1521,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p046-t637 pages=46 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -1708,7 +1708,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’INTÉRIEUR
 <!-- tableau id=p052-t184 pages=52 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de la sécurité des personnes et des biens | 256 804 520 | \+20 565 245 | \+89 241 489 | \+366 611 254 | \+363 013 569 |
 | Garantie de l’identité et de la nationalité, délivrance de titres | 696 580 848 | \+52 539 672 | \+66 612 017 | \+815 732 537 | \+862 327 289 |
@@ -2132,7 +2132,7 @@ Commentaires : La progression sensible de 2006, 57% des demandes traitées en mo
 <!-- tableau id=p067-t417 pages=67 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Hauts fonctionnaires | 1 | 1 | 0 | 151 453 |
 | Personnels administratifs | 40 | 40 | 0 | 2 696 082 |
@@ -2251,7 +2251,7 @@ Pour la commission nationale des comptes de campagne et des financements politiq
 <!-- tableau id=p070-t173 pages=70 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 245 713 738 |  |  | 237 908 895 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2572,7 +2572,7 @@ L’INTÉRIEUR
 <!-- tableau id=p078-t171 pages=78 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Financement des partis | 76 000 000 |  |  | \+76 000 000 | \+76 001 500 |
 | Organisation des élections | 186 780 000 | \+40 000 | \+1 421 779 | \+188 241 779 | \+156 286 964 |
@@ -3035,7 +3035,7 @@ CPPI. Les dépenses d’investissement immobilier de titre 5 du programme CPPI s
 <!-- tableau id=p095-t454 pages=95 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Hauts fonctionnaires | 434 | 423 | -11 | 61 770 226 |
 | Personnels administratifs | 1 863 | 1 860 | -3 | 95 490 398 |
@@ -3330,7 +3330,7 @@ Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- tableau id=p099-t443 pages=99 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 |  | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 |  | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  | 936 677 |  | 936 677 |
 | › | Avancement de grade (modification du taux promus-promouvables pour les personnels administratifs) | 01 |  | 172 426 | 172 426 |  |
@@ -3444,7 +3444,7 @@ Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du mi
 <!-- tableau id=p102-t173 pages=102 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 625 321 068 |  |  | 617 189 938 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -4010,7 +4010,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p115-t171 pages=115 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | État-major | 32 411 913 | \+12 813 532 | \+1 040 276 | \+46 265 721 | \+47 554 022 |
 | Expertise, audit, prévision, études | 12 665 117 |  |  | \+12 665 117 | \+13 037 077 |

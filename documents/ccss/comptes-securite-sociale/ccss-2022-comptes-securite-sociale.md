@@ -1713,7 +1713,7 @@ Si la majeure partie des cotisations repose sur les salaires du secteur privé (
 <!-- tableau id=p047-t078 pages=47 -->
 Tableau 2 ● Décomposition de la croissance des cotisations sur les salaires du secteur privé
 
-| en points |  |  |  | 2020 | 2020 |  |  |  | Bouclage sur › 2021 |  | produits bruts | produits bruts | produits bruts › 2022 (p) | produits bruts › 2022 (p) |  |  | en points | 2023 (p) | 2023 (p) | en points › 2023 (p) | en points | en points | en points |  |  |
+| en points |  |  |  | 2020 | 2020 |  |  |  | Bouclage sur 2021 |  | produits bruts | produits bruts | produits bruts › 2022 (p) | produits bruts › 2022 (p) |  |  | en points | 2023 (p) | 2023 (p) | en points › 2023 (p) | en points | en points | en points |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance des cotisations du secteur privé | (1) |  |  | -5,4 |  |  |  |  | 8,7 |  |  |  |  | 7,8 |  |  |  |  | 4,6 |  |  |  |  |  |  |
 | Croissance de la masse salariale du secteur privé | (2) |  |  | -5,7 |  |  |  |  | 8,9 |  |  |  |  | 8,4 |  |  |  |  | 4,8 |  |  |  |  |  |  |
@@ -5680,7 +5680,7 @@ Les montants des prestations peuvent également être majorés lorsqu’elles so
 <!-- tableau id=p138-t085 pages=138 -->
 Tableau 4  Prise en compte du statut de famille nombreuse dans les plafonds de ressources conditionnant l’accès aux prestations sociales (barèmes 2022)
 
-| Plafond applicable au foyer selon le nombre Plafond de base d'enfants à charge (PB) foyer 1 enfant 2 enfants 3 enfants 4 enfants | Plafond applicable au foyer selon le nombre Plafond de base d'enfants à charge (PB) foyer 1 enfant 2 enfants 3 enfants 4 enfants | Suppléments par enfants › rang 2 rang 3 rang 4 | Suppléments par enfants › rang 2 rang 3 rang 4 | Suppléments par enfants › rang 2 rang 3 rang 4 |
+| Plafond applicable au foyer selon le nombre Plafond de base d'enfants à charge (PB) foyer 1 enfant 2 enfants 3 enfants 4 enfants | Plafond applicable au foyer selon le nombre Plafond de base d'enfants à charge (PB) foyer 1 enfant 2 enfants 3 enfants 4 enfants | Suppléments par enfants rang 2 rang 3 rang 4 | Suppléments par enfants rang 2 rang 3 rang 4 | Suppléments par enfants rang 2 rang 3 rang 4 |
 | --- | --- | --- | --- | --- |
 | RSA | € 599 € 898 € 1 077 € 1 317 € 1 556 € | 180 € | 239 € | 239 € |
 |  | équivalent PB 1,00 1,50 1,80 2,20 2,60 | 0,30 | 0,40 | 0,40 |
@@ -9808,7 +9808,7 @@ exhaustif des flux financiers entre régimes de base, régimes complémentaires 
 <!-- tableau id=p229-t079 pages=229 -->
 en milliards d'euros
 
-| Transferts | Régimes de base de sécurité sociale › versés reçus | Régimes de base de sécurité sociale › versés reçus | Régimes complémentaires › versés reçus | Fonds de solidarité vieillesse › versés reçus | CNSA › versés reçus |
+| Transferts | Régimes de base de sécurité sociale versés reçus | Régimes de base de sécurité sociale versés reçus | Régimes complémentaires versés reçus | Fonds de solidarité vieillesse versés reçus | CNSA versés reçus |
 | --- | --- | --- | --- | --- | --- |
 | Prise en charge de prestations | 5,6 | 10,6 | 1,2 0,0 | 4,0 |  |
 | Prise en charge de cotisations | 9,9 | 23,8 | 0,1 6,7 | 14,9 |  |
@@ -10978,7 +10978,7 @@ L’ensemble des comptes des régimes de base en 2021 sont certifiés sans rése
 <!-- tableau id=p263-t311 pages=263 -->
 Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 
-| 2009 › 2010 › 2011 | Régime général › RECOUVREMENT › certification avec réserves (5 réserves) › certification avec réserves (9 réserves) › certification avec réserves (8 réserves) | Régime général › MALADIE › certification avec réserves (6 réserves) › certification avec réserves (5 réserves) | Régime général › AT › certification avec réserves (3 réserves) › refus de certification | Régime général › RETRAITE › refus de certification › certification avec réserves (7 réserves) › certification avec réserves (6 réserves) | Régime général › FAMILLE › certification avec réserves (7 réserves) › certification avec réserves (5 réserves) › refus de certification (limites du contrôle | Régime général › AUTONOMIE | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve › autres régimes et FSV |
+| 2009 › 2010 › 2011 | Régime général › RECOUVREMENT certification avec réserves (5 réserves) certification avec réserves (9 réserves) certification avec réserves (8 réserves) | Régime général › MALADIE certification avec réserves (6 réserves) certification avec réserves (5 réserves) | Régime général › AT certification avec réserves (3 réserves) refus de certification | Régime général › RETRAITE refus de certification certification avec réserves (7 réserves) certification avec réserves (6 réserves) | Régime général › FAMILLE certification avec réserves (7 réserves) certification avec réserves (5 réserves) refus de certification (limites du contrôle | Régime général › AUTONOMIE | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve autres régimes et FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2012 | certification avec réserves (6 réserves) | certification avec réserves (4 réserves) | impossibilité de certifier | certfication avec réserves (6 réserves) | certification avec réserves (4 réserves) |  | MSA, ENIM, CNAVPL | RSI, CANSSM | autres régimes et FSV |
 | 2013 | certification avec réserves (4 réserves) | certification avec réserves (4 réserves) | certification avec réserves (5 réserves) | certification avec réserves (4 réserves) | certification avec réserves (6 réserves) |  | MSA, ENIM, CNAVPL, CANSSM | RSI | autres régimes et FSV |
@@ -12929,7 +12929,7 @@ M. Jean-Pierre LABOUREIX Conseiller-maître à la Cour des comptes
 <!-- tableau id=p311-t088 pages=311 -->
 ADMINISTRATIONS INVITÉES
 
-| M. Gilles de MARGERIE › M. Philippe BOUYOUX › Mme Mélanie JODER | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › la | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique |
+| M. Gilles de MARGERIE › M. Philippe BOUYOUX › Mme Mélanie JODER | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › la | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique |
 | --- | --- | --- | --- | --- |
 | Mme Fabienne LEBON | Experte en droit social à la direction générale des entreprises – |  |  |  |
 |  | SCIDE – Directrice du Budget – Ministère de l'Économie, des |  |  |  |

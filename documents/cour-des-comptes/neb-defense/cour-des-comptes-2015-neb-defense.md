@@ -1603,7 +1603,7 @@ Source : Cour des comptes, d’après ministère de la défense et documentation
 <!-- tableau id=p066-t194 pages=66 -->
 Tableau n° 17 :  PPP de la mission Défense
 
-| CP en M€ courants | Montant › total | Période | Annuité › 2014 | Annuité › 2015 |
+| CP en M€ courants | Montant total | Période | Annuité › 2014 | Annuité › 2015 |
 | --- | --- | --- | --- | --- |
 | Balard | 5512 | 2011-2041 | 58,38 | 201,65 |
 | Hélicoptères pour l’EALAT (Dax) | 552 | 2009-2030 | 25,79 | 26,13 |

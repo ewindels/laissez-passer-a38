@@ -556,7 +556,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p026-t313 pages=26 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 34 675 565 | 32 738 401 | 357 168 | 1 579 996 | 0 |
 |  | 0 |  |  |  |
@@ -572,7 +572,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p026-t535 pages=26 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 96,3 % | 3,7 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -978,7 +978,7 @@ Crédits de paiement
 <!-- tableau id=p041-t428 pages=41 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | OFPRA - Office français de protection des réfugiés et apatrides |  | 458 458 |  | 0 |  | 475 470 |  | 0 |  |  |  |  |
@@ -1193,7 +1193,7 @@ En effet, l’activité du programme 216 « conduite et pilotage des politiques 
 <!-- tableau id=p047-t157 pages=47 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Circulation des étrangers et politique des visas | 1 420 | \+10 993 | \+23 341 | 35 753 | \+2 417,8 % |
 | 02 - Garantie de l’exercice du droit d’asile | 515 231 | \+4 580 | \+13 251 | 533 063 | \+3,5 % |
@@ -1573,7 +1573,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p062-t313 pages=62 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 3 894 750 | 563 000 | 563 500 | 563 500 | 2 204 750 |
 |  | 0 |  |  |  |
@@ -1589,7 +1589,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p062-t535 pages=62 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -1787,7 +1787,7 @@ Les crédits de subventions pour charges de service public correspondent à la d
 <!-- tableau id=p070-t538 pages=70 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | OFII - Office français de l’immigration et de l’intégration |  | 797 807 | 0 0 | 0 0 |  | 790 801 | 0 0 | 0 0 |  |  |  |  |
@@ -2017,7 +2017,7 @@ Les déversements externes (impliquant deux programmes différents au sein du mi
 <!-- tableau id=p077-t157 pages=77 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Accueil des étrangers primo arrivants (libellé modifié) | 15 312 |  | \+1 826 | 17 137 | \+11,9 % |
 | 12 - Accompagnement des étrangers primo-arrivants (libellé modifié) | 36 862 |  | \+4 666 | 41 528 | \+12,7 % |

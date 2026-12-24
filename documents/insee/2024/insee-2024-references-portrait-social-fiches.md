@@ -475,7 +475,7 @@ Lecture : En 2021, 65,2 % des femmes de 50 ans vivent en couple. Champ : Franc
 <!-- tableau id=p011-t445 pages=11 -->
 Figure 2 – Ménages et population des ménages
 
-| Répa Type de ménage (en 1990 19 | Ménages › rtition Nombre %) (en milliers) › 99 2021 2021 | Population › Répartition (en %) › 1990 19 | Population › Répartition (en %) › 99 2021 | Population › Nombre (en milliers) › 2021 |
+| Répa Type de ménage (en 1990 19 | Ménages rtition Nombre %) (en milliers) › 99 2021 2021 | Population › Répartition (en %) › 1990 19 | Population › Répartition (en %) › 99 2021 | Population › Nombre (en milliers) › 2021 |
 | --- | --- | --- | --- | --- |
 | Ménage composé uniquement |  |  |  |  |
 | › D’un homme seul 10,1 1 | 2,4 16,7 5 126 | 3,9 | 5,1 7,7 | 5 126 |
@@ -3194,7 +3194,7 @@ Lecture : En 2023, les 20 % des personnes situées entre les 2e et 3e quintiles
 <!-- pied-page: 73 -->
 
 <!-- tableau id=p073-t054 pages=73 -->
-| Caractéristiques | Part dans le niveau de vie (en %) › (A) | Progressivité1 › (B) | Contribution à la réduction des inégalités1 (en %) › (C) |
+| Caractéristiques | Part dans le niveau de vie (en %) (A) | Progressivité1 (B) | Contribution à la réduction des inégalités1 (en %) (C) |
 | --- | --- | --- | --- |
 | Prélèvements | -16,0 | 2,2 | 39,2 |
 | Financement de la protection sociale | -9,6 | 0,6 | 7,0 |

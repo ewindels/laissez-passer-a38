@@ -3254,7 +3254,7 @@ déconcentrées
 <!-- tableau id=p082-t186 pages=82 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Adaptation des filières à l'évolution des marchés | 298 429 |  | \+89 944 | 388 374 | \+30,1 % |
 | 12 - Gestion des crises et des aléas de la production | 28 540 |  | \+13 788 | 42 328 | \+48,3 % |
@@ -3271,7 +3271,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p082-t478 pages=82 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Adaptation des filières à l'évolution des marchés | 427 355 |  | \+35 198 | 462 553 | \+8,2 % |
 | 12 - Gestion des crises et des aléas de la production | 22 411 |  | \+12 336 | 34 747 | \+55 % |
@@ -4738,7 +4738,7 @@ Entretien des bâtiments de l’Etat
 <!-- tableau id=p119-t159 pages=119 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Gestion des forêts publiques et protection de la forêt | 244 065 |  | \+16 578 | 260 643 | \+6,8 % |
 | 12 - Développement économique de la filière et gestion durable | 68 655 |  | \+30 678 | 99 333 | \+44,7 % |
@@ -4753,7 +4753,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p119-t418 pages=119 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Gestion des forêts publiques et protection de la forêt | 227 670 |  | \+16 178 | 243 848 | \+7,1 % |
 | 12 - Développement économique de la filière et gestion durable | 57 883 |  | \+28 272 | 86 156 | \+48,8 % |
@@ -7308,7 +7308,7 @@ Entretien des bâtiments de l’Etat
 <!-- tableau id=p176-t172 pages=176 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Prévention et gestion des risques inhérents à la production végétale | 22 912 | \+30 973 | \+19 660 | 73 545 | \+221 % |
 | 02 - Lutte contre les maladies animales et protection des animaux | 111 801 | \+56 807 | \+20 506 | 189 115 | \+69,2 % |
@@ -7327,7 +7327,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p176-t513 pages=176 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Prévention et gestion des risques inhérents à la production végétale | 20 256 | \+30 929 | \+19 425 | 70 610 | \+248,6 % |
 | 02 - Lutte contre les maladies animales et protection des animaux | 100 493 | \+58 911 | \+20 330 | 179 734 | \+78,9 % |
@@ -9285,7 +9285,7 @@ déconcentrées
 <!-- tableau id=p223-t173 pages=223 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Moyens de l'administration centrale | 211 679 | -9 243 | -159 799 | 42 637 | -79,9 % |
 | 02 - Évaluation de l'impact des politiques publiques et information économique | 20 463 | \+66 064 | \+2 222 | 88 750 | \+333,7 % |
@@ -9301,7 +9301,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p223-t460 pages=223 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Moyens de l'administration centrale | 206 354 | -9 288 | -157 453 | 39 614 | -80,8 % |
 | 02 - Évaluation de l'impact des politiques publiques et information économique | 18 843 | \+67 826 | \+2 495 | 89 164 | \+373,2 % |

@@ -364,7 +364,7 @@ Les reports d’AE13, déjà significatifs à l’issue de l’exercice 2011, po
 <!-- tableau id=p014-t324 pages=14 -->
 Evolution des reports d’AE (en M€)
 
-|  | De 2010 sur 2011 › montants | De 2011 sur 2012 › montants | De 2011 sur 2012 › évolution | AE disponibles fin2012 › montants | AE disponibles fin2012 › évolution |
+|  | De 2010 sur 2011 montants | De 2011 sur 2012 › montants | De 2011 sur 2012 › évolution | AE disponibles fin2012 › montants | AE disponibles fin2012 › évolution |
 | --- | --- | --- | --- | --- | --- |
 | Programme 128 | 10,37 | 38,3 | \+ 269 % | 49,38 | \+ 29 % |
 | Programme 161 | 53,90 | 27,84 | - 48 % | 17,86 | - 36 % |

@@ -458,7 +458,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF (nouveau) | 2 969 379 211 | 2 969 379 211 | 2 969 379 211 |  |  |
 | 04 | Régime de retraite du personnel de la RATP (nouveau) | 501 000 000 | 501 000 000 | 501 000 000 |  |  |
@@ -1119,7 +1119,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p042-t236 pages=42 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 739 999 228 | 739 999 228 | 740 506 402 | 785 099 288 | 785 606 462 |
 | 03 | Action sanitaire et sociale des marins |  |  |  |  |  |
@@ -1517,7 +1517,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p052-t640 pages=52 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -1736,7 +1736,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p057-t259 pages=57 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Pensions de retraite des marins | 739 999 228 |  | 739 999 228 | \+1 412 228 | -16 200 772 |
 | Action sanitaire et sociale des marins |  |  |  | -8 813 000 |  |
@@ -1748,7 +1748,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p057-t393 pages=57 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action |  | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pensions de retraite des marins |  | 739 999 228 | \+507 174 | 740 506 402 | \+1 412 281 | -23 771 415 |
 | Action sanitaire et sociale des marins |  |  |  |  | -8 813 000 |  |
@@ -1775,7 +1775,7 @@ Avertissement
 La construction de coûts complets assis exclusivement sur des données de comptabilité générale (charges) a pour but de compléter l’information du Parlement en donnant à terme une image la plus fidèle possible de la consommation de l’ensemble des ressources, imputable à l’exercice, permettant l’atteinte des objectifs des politiques publiques. Compte tenu de l'ampleur des données comptables à prendre en compte (charges ayant donné lieu à opérations budgétaires : personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités - rattachement de charges à l’exercice et charges n’ayant donné lieu à aucun décaissement : variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…), la présentation des coûts complets revêt un aspect encore limité malgré un périmètre des actifs intégrés au bilan de l’État en évolution au fil des exercices. Par ailleurs les difficultés inhérentes à l’appropriation progressive de la comptabilité générale limitent encore de fait la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p058-t313 pages=58 -->
-| Intitulé de l’action | Exécution 2009 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | Exécution 2009 › Coûts complets | Écart à l’exécution 2008 › Coûts complets |
+| Intitulé de l’action | Exécution 2009 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | Exécution 2009 › Coûts complets | Écart à l’exécution 2008 › Coûts complets |
 | --- | --- | --- | --- | --- |
 | Pensions de retraite des marins | 785 099 288 | \+507 174 | 785 606 462 | \+21 175 707 |
 | Action sanitaire et sociale des marins |  |  |  |  |
@@ -1854,7 +1854,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p064-t254 pages=64 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
@@ -1886,7 +1886,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p065-t254 pages=65 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
@@ -1920,7 +1920,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p066-t255 pages=66 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | + |  | Consommation 2008 |  | 800 000 000 |  | 800 000 000 |
@@ -1943,7 +1943,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p066-t530 pages=66 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | + |  | Consommation 2008 |  | 800 000 000 |  | 800 000 000 |
@@ -2031,7 +2031,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p069-t236 pages=69 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 587 500 000 | 587 500 000 | 587 500 000 |  |  |
 | 02 | Régime de retraite de la SEITA | 121 636 000 | 121 636 000 | 121 636 000 |  |  |

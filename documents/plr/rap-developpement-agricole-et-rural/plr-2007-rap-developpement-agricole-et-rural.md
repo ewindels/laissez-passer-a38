@@ -127,7 +127,7 @@ Objet : Ce compte d’affectation spéciale retrace :
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t444 pages=8 -->
-| Programme - Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Programme - Ministre intéressé | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Développement agricole et rural pluriannuel |  | 96 229 574 |  |
 | Ministre de l’agriculture et de la pêche |  | 94 734 862 |  |
@@ -427,7 +427,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel (libellé modifié) | 96 021 134 | 94 537 456 | 94 537 456 |  |  |
 | 02 | Fonction support | 208 440 | 197 406 | 197 406 |  |  |
@@ -838,7 +838,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p037-t236 pages=37 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat (nouveau) | 11 223 160 | 6 485 859 | 6 485 859 |  |  |
 | 02 | Fonction support (nouveau) | 124 203 | 124 203 | 124 203 |  |  |

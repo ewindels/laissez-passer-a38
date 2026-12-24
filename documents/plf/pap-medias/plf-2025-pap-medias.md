@@ -268,7 +268,7 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 180 – Presse et médias | LFI 2024 | 377 705 399 |  |  | 376 665 279 |  |  |
 | + | PLF 2025 | 366 704 756 | -2,91 % |  | 365 664 636 | -2,92 % |  |
@@ -697,7 +697,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p028-t157 pages=28 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 22 865 143 |  | 22 865 143 |  |
 | + | PLF 2025 | 23 092 525 |  | 23 092 525 |  |
@@ -1539,7 +1539,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p054-t642 pages=54-55 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 286 596 251 |  | 286 596 251 |  |
 | + | PLF 2025 | 290 501 013 |  | 290 501 013 |  |
@@ -1725,7 +1725,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p060-t314 pages=60 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 › sur AE antérieures à 2025 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2024 |  |  |  |  |  |
 | › 45 404 000 | 4 770 000 |  | 9 142 947 | 10 684 219 | 20 806 834 |
@@ -2021,7 +2021,7 @@ Tableau non publié dans le PAP, visant à assurer la cohérence entre le Lot Cr
 <!-- /tableau -->
 
 <!-- tableau id=p070-t350 pages=70 -->
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | BnF - Bibliothèque nationale de France (P334) | 242 864 969 | 246 864 969 | 247 604 969 | 251 604 969 |
 | › Subvention pour charges de service public | 211 529 903 | 211 529 903 | 216 269 903 | 216 269 903 |
@@ -2049,7 +2049,7 @@ Tableau non publié dans le PAP, visant à assurer la cohérence entre le Lot Cr
 <!-- tableau id=p071-t175 pages=71 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2025 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2025 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF - Bibliothèque nationale de France |  |  | 2 212 | 3 |  | 3 |  |  | 2 202 | 13 |  | 13 |
 | BPI - Bibliothèque publique d'information | 206 |  | 60 | 1 |  | 1 | 206 |  | 60 | 1 |  | 1 |
@@ -2113,7 +2113,7 @@ Enfin, en 2025, la BnF débutera la mise en œuvre progressive du dépôt légal
 <!-- tableau id=p073-t512 pages=73 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P334 Livre et industries culturelles | 242 865 | 246 865 | 247 605 | 251 605 |
 | Subvention pour charges de service public | 211 530 | 211 530 | 216 270 | 216 270 |
@@ -2181,7 +2181,7 @@ Afin de préparer son déménagement, l’établissement fermera pendant 6 mois 
 <!-- tableau id=p075-t398 pages=75 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P334 Livre et industries culturelles | 8 478 | 10 131 | 8 478 | 8 478 |
 | Subvention pour charges de service public | 7 666 | 7 666 | 7 666 | 7 666 |
@@ -2269,7 +2269,7 @@ Le projet d’installation d’une antenne à Marseille dans le cadre du plan «
 <!-- tableau id=p078-t151 pages=78 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Total | 0 | 0 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2326,7 +2326,7 @@ Enfin, le quatrième axe consiste à inscrire, encore et toujours, le CNC lui-m�
 <!-- tableau id=p080-t151 pages=80 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Total | 0 | 0 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2388,7 +2388,7 @@ Dans le cadre de la politique d’éducation artistique et culturelle, le CNL po
 <!-- tableau id=p081-t652 pages=81-82 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P334 Livre et industries culturelles | 28 893 | 28 893 | 28 453 | 28 453 |
 | Subvention pour charges de service public | 28 810 | 28 810 | 28 370 | 28 370 |
@@ -2484,7 +2484,7 @@ Les concertations menées en 2023 sur le financement de la filière musicale ont
 <!-- tableau id=p084-t396 pages=84 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P334 Livre et industries culturelles | 28 285 | 28 285 | 26 950 | 26 950 |
 | Subvention pour charges de service public | 28 285 | 28 285 | 26 950 | 26 950 |

@@ -402,7 +402,7 @@ Dans le CIR la notion d’entreprise indépendante est entendue en référence �
 <!-- tableau id=p026-t097 pages=26 -->
 Tableau 2. Distribution des bénéficiaires, des dépenses déclarées et du CIR par taille d’entreprise, 2011
 
-| Effectif | Entreprises bénéficiaires1 › Nombre | Entreprises bénéficiaires1 › Part › % | Indépendantes2 Montant › % | Indépendantes2 Montant › Millions € | Dépenses déclarées › Indépendantes2 Montant › Millions € | Dépenses déclarées › Part Indépendantes2 › % % | Part Indépendantes2 › % % | Montant › Millions € | Part | Part › % | CIR › Indépendantes2 › % | CIR/ › dépenses déclarées % |
+| Effectif | Entreprises bénéficiaires1 › Nombre | Entreprises bénéficiaires1 › Part › % | Indépendantes2 Montant › % | Indépendantes2 Montant › Millions € | Dépenses déclarées › Indépendantes2 Montant › Millions € | Dépenses déclarées › Part Indépendantes2 › % % | Part Indépendantes2 › % % | Montant › Millions € | Part | Part › % | CIR › Indépendantes2 › % | CIR/ dépenses déclarées % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moins de 10 | 5 415 | 36,4 |  | 35,4 | 957 | 5,2 | 5,0 | 308 |  | 6,0 | 5,7 | 32,1 |
 | 10 à moins de 50 | 5 181 | 34,8 |  | 30,0 2 | 023 | 11,0 | 9,9 | 621 |  | 12,0 | 10,7 | 30,7 |
@@ -437,7 +437,7 @@ De plus, une part non négligeable des déposants déclarent des dépenses de fa
 <!-- tableau id=p027-t188 pages=27 -->
 Tableau 4. Distribution des montants de CIR en 2011
 
-|  | Montant de CIR › en € | Nombre de › déclarants1 |
+|  | Montant de CIR en € | Nombre de déclarants1 |
 | --- | --- | --- |
 | 1er décile | 9 302 | 1 816 |
 | 1er quartile | 22 041 | 4 539 |
@@ -523,7 +523,7 @@ Tableau 5. Distribution des financements publics à la R&D par taille d’entrep
 <!-- tableau id=p028-t522 pages=28 -->
 milliards €, 2010
 
-|  | PME | ETI | ETI |  | Grandes › entreprises | Ensemble | Ensemble |
+|  | PME | ETI | ETI |  | Grandes entreprises | Ensemble | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Financements direct | 0,5 | 0,3 |  | 1,6 |  | 2,5 |  |
 | (subventions, contrats) |  |  |  |  |  |  |  |
@@ -743,7 +743,7 @@ Tableau 12. Evolution des dépenses externalisées déclarées au CIR, instituti
 <!-- tableau id=p036-t286 pages=36 -->
 entreprises sans lien de dépendance, 2005 - 2011
 
-| Effectifs des entreprises | Montant de dépenses › externalisées à : › institution publique | Montant de dépenses › externalisées à : › entreprises | Montant › externalisé à : › institution publique | moyen de › externalisé à : › entreprises | Nombre d’entreprises › qui externalisent à : › institution publique | Nombre d’entreprises › qui externalisent à : › entreprises |
+| Effectifs des entreprises | Montant de dépenses externalisées à : › institution publique | Montant de dépenses externalisées à : › entreprises | Montant externalisé à : institution publique | moyen de externalisé à : entreprises | Nombre d’entreprises qui externalisent à : › institution publique | Nombre d’entreprises qui externalisent à : › entreprises |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 à 249 | 537% | 325% | 81% | -3% | 253% | 340% |
 | › Indépendantes 1 à 249 | 523% | 321% | 92% | 1% | 224% | 315% |
@@ -760,7 +760,7 @@ Tableau 13. Distribution par taille des entreprises déclarant des dépenses ext
 <!-- tableau id=p037-t154 pages=37 -->
 dans leur assiette CIR, institutions et entreprises sans lien de dépendance
 
-| Effectif des › déclarants | Contractants | Nombre › 2005 | Nombre › 2011 | Evolution |
+| Effectif des déclarants | Contractants | Nombre › 2005 | Nombre › 2011 | Evolution |
 | --- | --- | --- | --- | --- |
 | 1 à 249 | publics | 568 | 2 004 | 253% |
 |  | privés | 680 | 2 989 | 340% |
@@ -1069,7 +1069,7 @@ Le tableau 14 décompose l’écart d’intensité en R&D privée de 2002 à 201
 <!-- tableau id=p043-t523 pages=43 -->
 Tableau 14. Décomposition de l’écart d’intensité en R&D privée par rapport à 2001
 
-|  | Ecart observé | Effet d’intensité (1) | Effet de structure (2) | Effet de › structure dynamique, dont › (3) | secteurs dont la › part dans la valeur ajoutée augmente › (3.1) | secteurs dont la › part dans la valeur ajoutée diminue › (3.2) |
+|  | Ecart observé | Effet d’intensité (1) | Effet de structure (2) | Effet de structure dynamique, dont (3) | secteurs dont la › part dans la valeur ajoutée augmente (3.1) | secteurs dont la › part dans la valeur ajoutée diminue (3.2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2002 | 0,027% | 0,086% | -0,041% | -0,017% | -0,006% | -0,011% |
 | 2003 | -0,031% | 0,104% | -0,111% | -0,024% | -0,007% | -0,017% |
@@ -1175,7 +1175,7 @@ Tableau 16. Nombre d’entreprises ayant une activité de R&D en France et monta
 <!-- tableau id=p051-t233 pages=51 -->
 DIRD par nationalité d’origine, 2010
 
-|  | Nombre d'entreprises › ayant une activité de R&D * | Nombre d'entreprises › ayant une activité de R&D * | Dépenses intérieures › de R&D (en Md€) | Dépenses intérieures › de R&D (en Md€) |
+|  | Nombre d'entreprises ayant une activité de R&D * | Nombre d'entreprises ayant une activité de R&D * | Dépenses intérieures de R&D (en Md€) | Dépenses intérieures de R&D (en Md€) |
 | --- | --- | --- | --- | --- |
 | Entreprises françaises | 11 900 | 89 % | 21,9 | 80 % |
 | Entreprises étrangères | 1 400 | 11 % | 5,5 | 20% |
@@ -1332,7 +1332,7 @@ Source : Base GECIR mars 2014, MESR-DGRI-C1 Les entreprises bénéficiant du sta
 <!-- tableau id=p059-t472 pages=59 -->
 Tableau 19. Les JEI et le CIR
 
-|  | Nombre de déclarants JEI1 | CIR des JEI, M € |  | Taux de CIR › (CIR/dépenses › éligibles) |  | JEI agréées2 comme sous- › traitant et ne déclarant pas › de CIR |
+|  | Nombre de déclarants JEI1 | CIR des JEI, M € |  | Taux de CIR (CIR/dépenses éligibles) |  | JEI agréées2 comme sous-traitant et ne déclarant pas de CIR |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2008 | 1 385 | 174,3 | 33,2% |  | n.d |  |
 | 2009 | 1 564 | 209,0 | 35,7% |  | n.d |  |

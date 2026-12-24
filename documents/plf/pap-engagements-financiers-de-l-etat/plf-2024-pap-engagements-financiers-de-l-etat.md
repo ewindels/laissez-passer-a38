@@ -2602,7 +2602,7 @@ SGFGAS - DG Trésor - Banque de France - Caisse des dépôts et consignations - 
 <!-- tableau id=p084-t420 pages=84 -->
 \2. Évolution de la répartition de l’épargne des ménages
 
-|  | Unité | 2019 › définitif | 2019 › définitif | 2020 › semi-définitif | 2020 › semi-définitif | 2021 › semi-définitif | 2021 › semi-définitif | 2022 › provisoire | 2022 › provisoire |
+|  | Unité | 2019 définitif | 2019 définitif | 2020 semi-définitif | 2020 semi-définitif | 2021 semi-définitif | 2021 semi-définitif | 2022 provisoire | 2022 provisoire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Liquidités et épargne contractuelle | Md€ (%) | 1 653,2 | 30 % | 1 818,0 | 32 % | 1 936,9 | 32 % | 2 024,9 | 35 % |
 | Obligations | Md€ (%) | 41,4 | 1 % | 37,6 | 1 % | 36,3 | 1 % | 37,6 | 1 % |

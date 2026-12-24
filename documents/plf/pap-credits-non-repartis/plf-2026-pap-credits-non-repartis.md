@@ -96,7 +96,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p008-t483 pages=8 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 551 – Provision relative aux rémunérations publiques | LFI 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2026 | 350 000 000 | \+250,00 % |  | 350 000 000 | \+250,00 % |  |
@@ -154,7 +154,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- tableau id=p012-t268 pages=12 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP › attendus |
+| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -169,7 +169,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p012-t399 pages=12 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP › attendus |
+| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -187,7 +187,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p013-t236 pages=13 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 100 000 000 |  | 100 000 000 |  |
 | + | PLF 2026 | 350 000 000 |  | 350 000 000 |  |
@@ -290,7 +290,7 @@ Total 350 000 000 350 000 000 0 0
 <!-- tableau id=p018-t266 pages=18 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP › attendus |
+| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -305,7 +305,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p018-t398 pages=18 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP › attendus |
+| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -323,7 +323,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p019-t236 pages=19 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 425 000 000 |  | 125 000 000 |  |
 | + | PLF 2026 | 425 000 000 |  | 125 000 000 |  |

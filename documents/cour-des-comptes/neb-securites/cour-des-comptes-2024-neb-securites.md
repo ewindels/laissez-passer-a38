@@ -1999,7 +1999,7 @@ La Cour formule la recommandation suivante :
 <!-- tableau id=p076-t161 pages=76 -->
 Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
-| N ° |  | Recommandation formulée au › titre de la note d’exécution › budgétaire 2023 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour |  |  | Appréciation par la › Cour du degré de mise › en œuvre |
+| N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour |  |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | (DGPN, DB) : Maintenir l’effort de réduction du stock d’heures supplémentaires. (recommandation réitérée) |  | La DGPN indique que l’effort consacré à la réduction du stock d’heures supplémentaires s’est poursuivi en 2024 sur le programme police nationale. La campagne classique d’indemnisation a ainsi permis l’indemnisation de près de 2,3 M d’heures pour un montant de 31,9M€. S’y rajoute l’indemnisation de 5,1 millions d’heures supplémentaires au titre des JOP, pour un montant 78,4 M€. |  |  | Le montant d’indemnisation a fortement augmenté en | Appréciation difficile, en l’absence de données à fin 2024 sur le stock d’heures supplémentaires |  |
 | › |  |  |  |  |  | 2024 en raison des JOP, mais la trajectoire de réduction du stock en a été freinée. |  |  |
@@ -2033,7 +2033,7 @@ ANNEXES
 77
 
 <!-- tableau id=p077-t114 pages=77 -->
-| N ° |  | Recommandation formulée au › titre de la note d’exécution › budgétaire 2023 | Réponse de l’administration | Réponse de l’administration › l’artificialisation des sols), les 80% › restant sont inscrites en neutre ; | Analyse de la Cour |  | Appréciation par la › Cour du degré de mise › en œuvre |
+| N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration › l’artificialisation des sols), les 80% restant sont inscrites en neutre ; | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |
 |  |  |  |  | • les dépenses liées au carburant sont cotées défavorablement |  |  |  |
@@ -2062,7 +2062,7 @@ ANNEXES
 79
 
 <!-- tableau id=p079-t114 pages=79 -->
-| N ° |  | Recommandation formulée au › titre de la note d’exécution › budgétaire 2023 | Réponse de l’administration | Réponse de l’administration › l’ensemble des missions et avec les › différents responsables de | Analyse de la Cour |  | Appréciation par la › Cour du degré de mise › en œuvre |
+| N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration › l’ensemble des missions et avec les différents responsables de | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | programmes. |  |  |  |
 | 5 | (DGPN, DGGN) : Etablir et publier en 2024 une programmation pluriannuelle des investissements de la police et de la gendarmerie nationales (Recommandation nouvelle). |  |  | La DGPN indique que les documents de programmation pluriannuelle des investissements numériques et immobiliers de la police nationale sont établis et présentés annuellement aux instances de gouvernance ministérielle compétentes (comité stratégique du numérique et conseil d'administration de l'immobilier). Ils suivent le format arrêté par le RFFiM. | Si ces documents sont établis, la Cour n’en a pas eu connaissance. | Recommandation non mise en œuvre. |  |

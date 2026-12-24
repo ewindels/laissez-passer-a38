@@ -127,7 +127,7 @@ Le compte retrace :
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t461 pages=8 -->
-| Programme - Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Programme - Ministre intéressé | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres |  | 694 192 191 |  |
 | Ministre du budget, des comptes publics et de la fonction publique |  | 721 701 376 |  |
@@ -323,7 +323,7 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 <!-- tableau id=p019-t255 pages=19 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -338,7 +338,7 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 <!-- tableau id=p019-t408 pages=19 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -403,7 +403,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | 694 192 191 | 721 701 376 | 721 701 376 |  |  |
 | Total |  | 694 192 191 | 721 701 376 | 721 701 376 |  |  |
@@ -506,7 +506,7 @@ On constate que le dispositif a été fortement incitatif et permis une augmenta
 <!-- tableau id=p026-t184 pages=26 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 723 000 000 |  |  |  |  |  |  |
 |  | 723 000 000 |  |  |  |  |  |  |
@@ -644,7 +644,7 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- tableau id=p032-t254 pages=32 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -662,7 +662,7 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- tableau id=p032-t461 pages=32 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -685,7 +685,7 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- tableau id=p033-t255 pages=33 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -700,7 +700,7 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- tableau id=p033-t424 pages=33 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -740,7 +740,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p035-t236 pages=35 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | -13 254 594 | 2 863 352 | 2 863 352 |  |  |
 | Total |  | -13 254 594 | 2 863 352 | 2 863 352 |  |  |
@@ -819,7 +819,7 @@ En 2009, les seuls « superbonus » versés correspondent à des achats de l’a
 <!-- tableau id=p039-t184 pages=39 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 5 000 000 |  |  |  |  |  |  |
 |  | 5 000 000 |  |  |  |  |  |  |

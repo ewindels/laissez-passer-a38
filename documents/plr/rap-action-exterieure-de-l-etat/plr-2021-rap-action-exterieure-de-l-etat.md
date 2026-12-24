@@ -6485,7 +6485,7 @@ D’autres subventions de volume moindre, supérieures à 100 K€, ont égaleme
 <!-- tableau id=p172-t189 pages=172 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger | Réalisation 2020 | 0 | 5 541 | 4 872 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 5 605 | 5 094 | 0 | 0 | 0 |

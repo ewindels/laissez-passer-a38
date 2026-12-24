@@ -836,7 +836,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p034-t254 pages=34 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 78 836 289 | 7 063 451 | 85 899 740 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 280 000 | 1 429 538 | 25 709 538 |  |
@@ -858,7 +858,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p035-t254 pages=35 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 78 836 289 | 7 063 451 | 85 899 740 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 170 000 | 1 539 538 | 25 709 538 |  |
@@ -882,7 +882,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p036-t255 pages=36 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 76 033 893 | 8 982 000 | 85 015 893 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 470 000 | 1 698 200 | 26 168 200 |  |
@@ -904,7 +904,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p037-t254 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 75 998 893 | 9 002 000 | 85 000 893 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 420 000 | 1 918 200 | 26 338 200 |  |
@@ -1045,7 +1045,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p042-t311 pages=42 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 1 387 484 | 1 372 484 | 15 000 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -1061,7 +1061,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p042-t533 pages=42 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 99,8 % | 0,2 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -2137,7 +2137,7 @@ Les crédits inscrits sur la ligne « transferts » (titre 6) dans le tableau ci
 <!-- tableau id=p070-t461 pages=70 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ABM - Agence de biomédecine |  | 265 | 12 | 0 |  | 262 | 14 | 0 |  | 256 | 15 | 0 |
@@ -2162,7 +2162,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 71 -->
 
 <!-- tableau id=p071-t113 pages=71 -->
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | Total ETP Total ETPT |  | 2 600 | 89 | 2 |  | 2 631 | 78 | 4 |  | 2 579 | 113 | 10 |
@@ -2176,7 +2176,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p071-t269 pages=71 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | ANSéS - Agence nationale de |  | 1 279 | 56 |  |  | 1 262 | 70 |  |  | 1 255 | 70 |  |
@@ -3670,7 +3670,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p104-t629 pages=104-105 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Pilotage de la politique de santé publique | 85 900 |  | \+9 840 | 95 739 | \+11,5 % |
 | 12 - Accès à la santé et éducation à la santé | 25 710 |  | \+8 357 | 34 066 | \+32,5 % |
@@ -4385,7 +4385,7 @@ déconcentrées
 <!-- tableau id=p126-t614 pages=126 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Aide médicale de l’Etat | 605 000 |  | \+1 446 | 606 446 | \+0,2 % |
 | 03 - Fonds d’indemnisation des victimes de l’amiante | 0 |  |  | 0 | non dotée en crédits directs |

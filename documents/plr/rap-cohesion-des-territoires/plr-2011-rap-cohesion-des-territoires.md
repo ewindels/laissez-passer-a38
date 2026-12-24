@@ -504,7 +504,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion | Prévision LFI 2010 |  | 50 015 500 | 50 015 500 | 50 015 500 |
 | + |  | Consommation 2010 |  | 52 633 694 |  | 52 633 694 |
@@ -523,7 +523,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p022-t464 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion | Prévision LFI 2010 |  | 50 015 500 | 50 015 500 | 50 015 500 |
 | + |  | Consommation 2010 |  | 52 602 983 |  | 52 602 983 |
@@ -666,7 +666,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p026-t342 pages=26 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 120203 | Exonération des allocations, indemnités et prestations d’assistance et d’assurance | 20 | 30 | 25 |
 |  | Impôt sur le revenu |  |  |  |
@@ -680,7 +680,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p026-t518 pages=26 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 070202 | Dégrèvement d’office en faveur des bénéficiaires du RMI | 26 | 23 | 26 |
 |  | Taxe d’habitation |  |  |  |
@@ -700,7 +700,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p027-t137 pages=27-28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 1 000 | 1 000 | 1 080 |
 |  | Impôt sur le revenu |  |  |  |
@@ -772,7 +772,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention de l’exclusion (nouveau) | 69 455 498 | 70 654 653 | 91 411 313 | 63 226 485 | 85 531 714 |
 | 12 | Hébergement et logement adapté (nouveau) | 1 126 316 638 | 1 124 852 853 | 1 178 167 656 | 1 126 525 993 | 1 183 818 393 |
@@ -1555,7 +1555,7 @@ Le montant inscrit en titre 3-2 est majoré de plus de 55 M€ en raison des err
 <!-- tableau id=p055-t497 pages=55 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -1757,7 +1757,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p060-t259 pages=60 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Prévention de l’exclusion (ancien) |  |  |  |  | -52 602 983 |
 | Actions en faveur des plus vulnérables (ancien) |  |  |  |  | -1 166 703 156 |
@@ -1776,7 +1776,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p060-t510 pages=60 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Prévention de l’exclusion (ancien) |  |  |  |  | -74 899 184 |
 | Actions en faveur des plus vulnérables (ancien) |  |  |  |  | -1 224 061 140 |
@@ -1831,7 +1831,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p062-t297 pages=62 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Prévention de l’exclusion (ancien) |  |  |  |  | -67 012 827 |
 | Actions en faveur des plus vulnérables (ancien) |  |  |  |  | -1 169 991 257 |
@@ -1967,7 +1967,7 @@ Enfin, dans le champ de l’information du public pour l’accès au logement, l
 <!-- tableau id=p069-t255 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2010 | 5 361 009 000 | 5 361 009 000 |
 | + |  | Consommation 2010 | 5 552 700 000 | 5 552 700 000 |
@@ -1982,7 +1982,7 @@ Enfin, dans le champ de l’information du public pour l’accès au logement, l
 <!-- tableau id=p069-t424 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2010 | 5 361 009 000 | 5 361 009 000 |
 | + |  | Consommation 2010 | 5 552 700 000 | 5 552 700 000 |
@@ -2082,7 +2082,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p073-t372 pages=73 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 120201 | Exonération de l’allocation logement et de l’aide personnalisée au logement | 45 | 40 | 45 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2107,7 +2107,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p074-t137 pages=74 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 070203 | Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d’un projet conventionné au titre du programme ANRU | 25 | 25 | 27 |
 |  | Taxe d’habitation |  |  |  |
@@ -2127,7 +2127,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p075-t236 pages=75 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 535 417 729 | 5 535 417 729 | 5 536 693 645 | 5 534 958 307 | 5 536 103 376 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | 7 979 705 | 8 534 659 | 55 106 380 | 8 534 659 | 51 949 934 |
@@ -2522,7 +2522,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p087-t420 pages=87 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Aides personnelles | 5 535 417 729 |  | 5 535 417 729 | \+258 410 729 | -17 282 271 |
 | Information relative au logement et accompagnement des publics en difficulté | 8 534 659 |  | 8 534 659 | \+152 074 | \+256 833 |
@@ -2535,7 +2535,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p087-t575 pages=87 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Aides personnelles | 5 535 417 729 | \+1 275 916 | 5 536 693 645 | \+257 714 454 | -17 591 239 |
 | Information relative au logement et accompagnement des publics en difficulté | 8 534 659 | \+46 571 721 | 55 106 380 | -12 356 650 | -717 956 |
@@ -2573,7 +2573,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p088-t504 pages=88 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution › 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution › 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Aides personnelles | 5 534 958 307 |  | \+1 145 069 | 5 536 103 376 | -18 132 068 |
 | Information relative au logement et accompagnement des publics en difficulté | 8 534 659 |  | \+43 415 275 | 51 949 934 | \+4 834 827 |
@@ -2732,7 +2732,7 @@ Consommations sur le titre 1 : 8
 <!-- tableau id=p096-t255 pages=96 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | Prévision LFI 2010 | 4 215 300 |  | 481 290 953 | 485 506 253 | 485 506 253 |
 | + |  | Consommation 2010 | 545 472 |  | -437 677 775 |  | -437 132 303 |
@@ -2753,7 +2753,7 @@ Consommations sur le titre 1 : 8
 <!-- tableau id=p096-t493 pages=96 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | Prévision LFI 2010 | 4 215 300 |  | 600 109 720 | 604 325 020 | 604 325 020 |
 | + |  | Consommation 2010 | 376 669 |  | 593 629 929 |  | 594 006 598 |
@@ -2921,7 +2921,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p101-t342 pages=101-106 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730213 | Taux de 5,5 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur des logements achevés depuis plus de deux ans | 5 200 | 5 050 | 5 200 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -3141,7 +3141,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
 <!-- tableau id=p106-t520 pages=106 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 070201 | Dégrèvement d’office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées | 24 | 21 | 26 |
 |  | Taxe d’habitation |  |  |  |
@@ -3166,7 +3166,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p107-t150 pages=107 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 2 625 | 1 950 | 2 000 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3202,7 +3202,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p108-t236 pages=108 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 463 731 276 | 510 700 221 | 680 305 969 | 665 158 477 | 821 968 224 |
 | 02 | Soutien à l’accession à la propriété | -55 816 641 | 14 014 574 | 20 024 988 | 13 775 189 | 19 296 373 |
@@ -4231,7 +4231,7 @@ Les montants mentionnés dans le tableau ci-dessus ne reflètent pas la réalit�
 <!-- tableau id=p138-t471 pages=138 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -4598,7 +4598,7 @@ Les crédits de soutien, identifiés dans l’action 5 du programme 135 « Déve
 <!-- tableau id=p148-t143 pages=148 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Construction locative et amélioration du parc | 515 193 229 | \+165 112 740 | 680 305 969 | \+1 707 484 | -4 738 869 |
 | Soutien à l’accession à la propriété | 14 766 596 | \+5 258 392 | 20 024 988 | \+9 631 679 | -8 807 016 |
@@ -4796,7 +4796,7 @@ L’amélioration de la qualité de l’habitat pour les habitants des quartiers
 <!-- tableau id=p155-t255 pages=155 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville (libellé modifié) | Prévision LFI 2010 | 0 |  | 366 082 800 | 366 082 800 | 366 082 800 |
 | + |  | Consommation 2010 |  | -107 301 | 318 489 767 |  | 318 382 466 |
@@ -4815,7 +4815,7 @@ L’amélioration de la qualité de l’habitat pour les habitants des quartiers
 <!-- tableau id=p155-t470 pages=155 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville (libellé modifié) | Prévision LFI 2010 |  |  | 371 696 800 | 371 696 800 | 371 696 800 |
 | + |  | Consommation 2010 |  | 0 | 325 346 412 |  | 325 346 412 |
@@ -4976,7 +4976,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p160-t342 pages=160 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730216 | Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine | 110 | 100 | 110 |
 | › | Taxe sur la valeur ajoutée |  |  |  |
@@ -5020,7 +5020,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p161-t221 pages=161-163 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (16)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 050106 | Abattement en faveur des immeubles en ZUS | 78 | nc | 113 |
 |  | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -5121,7 +5121,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p164-t236 pages=164 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville (libellé modifié) | 358 911 097 | 358 230 712 | 394 780 851 | 472 311 892 | 509 388 656 |
 | 02 | Revitalisation économique et emploi | 175 427 472 | 175 427 472 | 177 123 323 | 198 424 115 | 200 154 574 |
@@ -6018,7 +6018,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p189-t423 pages=189 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -6807,7 +6807,7 @@ Les différentes fonctions de soutien au programme « Politique de la ville et G
 Après ventilation interne des dépenses, la répartition des crédits entre les actions du programme est légèrement modifiée.  L’action 03 « Stratégie, ressources et évaluation » ne représente plus que 1,3 % des crédits du programme contre 4,2 % avant la ventilation interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p207-t225 pages=207 -->
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville (libellé modifié) | 372 989 349 | \+21 791 502 | 394 780 851 | -15 751 611 | \+31 988 485 |
 | Revitalisation économique et emploi | 176 381 198 | \+742 125 | 177 123 323 | -46 443 564 | -76 717 215 |
@@ -6864,7 +6864,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p208-t323 pages=208 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville (libellé modifié) | 472 311 892 | \+14 758 637 | \+22 318 127 | 509 388 656 | \+189 227 588 |
 | Revitalisation économique et emploi | 198 424 115 | \+953 726 | \+776 733 | 200 154 574 | -53 929 163 |

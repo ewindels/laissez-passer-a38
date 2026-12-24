@@ -121,7 +121,7 @@ b) Les frais liés à la gestion de ces aides.
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Électrification rurale | Prévision LFI |  | 369 000 000 | 369 000 000 |  |
 | + | Exécution |  | 696 562 637 | 238 844 922 |  |
@@ -530,7 +530,7 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 <!-- tableau id=p028-t254 pages=28 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -549,7 +549,7 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 <!-- tableau id=p028-t493 pages=28 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |

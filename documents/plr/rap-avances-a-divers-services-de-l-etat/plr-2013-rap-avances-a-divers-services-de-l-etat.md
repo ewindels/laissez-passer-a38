@@ -135,7 +135,7 @@ Il est débité du montant des avances accordées et crédité des remboursement
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 7 200 000 000 | 7 200 000 000 |  |
 | + | Exécution |  | 6 579 417 588 | 6 579 417 588 |  |
@@ -383,7 +383,7 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 <!-- tableau id=p020-t255 pages=20 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -398,7 +398,7 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 <!-- tableau id=p020-t408 pages=20 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -796,7 +796,7 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- tableau id=p032-t255 pages=32 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -811,7 +811,7 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- tableau id=p032-t408 pages=32 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -1225,7 +1225,7 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- tableau id=p044-t255 pages=44 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -1240,7 +1240,7 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- tableau id=p044-t402 pages=44 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |

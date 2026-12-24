@@ -3156,7 +3156,7 @@ Finalité : depuis quelques années, des réflexions sont menées sur l’intér
 <!-- tableau id=p096-t176 pages=96 -->
 Résultats :
 
-| Dispositifs | contribution | Mesures › soumises à › contribution | Montants de la perte d’assiette (en Md€) › 2012 | Montants de la perte d’assiette (en Md€) › 2013 | Montants de la perte d’assiette (en Md€) › 2014(p) | Montants de la perte d’assiette (en Md€) › 2015(p) | Montants rapportés à la masse salariale › 2013 | Montants rapportés à la masse salariale › 2015(p) | Objectif |  |
+| Dispositifs | contribution | Mesures soumises à contribution | Montants de la perte d’assiette (en Md€) › 2012 | Montants de la perte d’assiette (en Md€) › 2013 | Montants de la perte d’assiette (en Md€) › 2014(p) | Montants de la perte d’assiette (en Md€) › 2015(p) | Montants rapportés à la masse salariale › 2013 | Montants rapportés à la masse salariale › 2015(p) | Objectif |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | I. Participation financière et actionnariat salarié Participation Intéressement Plan d’épargne en entreprise (PEE) Stock options | CSG / CRDS / FS CSG / CRDS / FS CSG / CRDS / FS C spé. |  | 17,1 6,8 7,2 1,5 1,7 | 16,5 6,4 7,5 1,5 1,2 | 16,3 6,4 7,5 1,5 1,0 | 16,3 6,4 7,5 1,5 1,0 | 3,2% 1,2% 1,4% 0,3% 0,2% | 3,0% 1,2% 1,4% 0,3% 0,2% |  |  |
 | II. Protection sociale complémentaire en entreprise Prévoyance complémentaire* Retraite supplémentaire Plan d’épargne retraite collective | CSG / CRDS / FS dérog. CSG / CRDS / C spé. et FS CSG / CRDS / FS |  | 17,9 14,3 3,2 0,4 | 18,5 14,9 3,0 0,5 | 18,9 15,2 3,2 0,5 | 19,7 16,0 3,2 0,5 | 3,6% 2,9% 0,6% 0,1% | 3,7% 3,0% 0,6% 0,1% |  |  |
@@ -3229,7 +3229,7 @@ Résultats : les valeurs de l’indicateur sont présentées ci-dessous.
 <!-- /tableau -->
 
 <!-- tableau id=p099-t421 pages=99 -->
-| Taux de prélèvement effectif global dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF | Au niveau du plafond, en % du salaire brut › (pour les entreprises de plus de 20 salariés) › Taux de prélèvement effectif global dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF | 46,86 30,63 16,23 4,00 5,70 | 2013 › 46,86 30,63 16,23 4,00 5,70 | 46,99 30,68 16,31 4,00 5,78 | 2014 › 46,99 30,68 16,31 4,00 5,78 | Objectif › Limitation |
+| Taux de prélèvement effectif global dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF | Au niveau du plafond, en % du salaire brut (pour les entreprises de plus de 20 salariés) › Taux de prélèvement effectif global dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF | 46,86 30,63 16,23 4,00 5,70 | 2013 › 46,86 30,63 16,23 4,00 5,70 | 46,99 30,68 16,31 4,00 5,78 | 2014 › 46,99 30,68 16,31 4,00 5,78 | Objectif › Limitation |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part du régime général de la sécurité sociale dans les prélèvements sociaux (en % du niveau des prélèvements sociaux) |  |  | 65,4% |  | 65,3% |  |
 <!-- /tableau -->
@@ -3427,7 +3427,7 @@ Source : PLEIADE – fichiers BRC (hors périodes 62, hors annulation de BRC) �
 <!-- pied-page: Programme "Financement" • 105 -->
 
 <!-- tableau id=p105-t054 pages=105 -->
-| Tranche › d’effectifs de l’entreprise | Nombre de codes-types/BCR › 2008 | Nombre de codes-types/BCR › 2009 | Nombre de codes-types/BCR › 2010 | Nombre de codes-types/BCR › 2011 | Nombre de codes-types/BCR › 2012 | Nombre de codes-types/BCR › 2013 | Nombre de codes-types exo/BCR avec exo › 2008 | Nombre de codes-types exo/BCR avec exo › 2009 | Nombre de codes-types exo/BCR avec exo › 2010 | Nombre de codes-types exo/BCR avec exo › 2011 | Nombre de codes-types exo/BCR avec exo › 2012 | Nombre de codes-types exo/BCR avec exo › 2013 |
+| Tranche d’effectifs de l’entreprise | Nombre de codes-types/BCR › 2008 | Nombre de codes-types/BCR › 2009 | Nombre de codes-types/BCR › 2010 | Nombre de codes-types/BCR › 2011 | Nombre de codes-types/BCR › 2012 | Nombre de codes-types/BCR › 2013 | Nombre de codes-types exo/BCR avec exo › 2008 | Nombre de codes-types exo/BCR avec exo › 2009 | Nombre de codes-types exo/BCR avec exo › 2010 | Nombre de codes-types exo/BCR avec exo › 2011 | Nombre de codes-types exo/BCR avec exo › 2012 | Nombre de codes-types exo/BCR avec exo › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | < 10 salariés | 4,12 | 4,27 | 4,37 | 5,93 | 6,96 | 7,06 | 1,95 | 1,95 | 1,95 | 2,00 | 2,09 | 1,65 |
 | 10 à 249 salariés | 6,37 | 6,46 | 6,53 | 8,58 | 8,81 | 8,86 | 2,61 | 2,55 | 2,56 | 2,60 | 2,52 | 1,85 |

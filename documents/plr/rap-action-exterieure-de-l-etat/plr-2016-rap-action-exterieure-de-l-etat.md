@@ -508,7 +508,7 @@ ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 <!-- /tableau -->
 
 <!-- tableau id=p020-t260 pages=20 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 - Action de la France en Europe et dans le monde | 2 053 856 | 0 | -338 194 | 1 715 663 | -16,5 | 1 684 392 | \+1,9 |
 | › 105_01 - Coordination de l'action diplomatique | 85 230 | \+55 767 | \+281 | 141 278 | \+65,8 | 159 477 | -11,4 |
@@ -1138,7 +1138,7 @@ Les incertitudes liées au rythme des cessions et la mise en place depuis fin 20
 <!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p038-t117 pages=38 -->
-| Pays Projet | Initialisation | Durée initiale (année) | Durée révisée › (année) | Ecart durée (année) | Coût initial du projet › ( M€) | Coût révisé du projet › ( M€) | Dépassement de coût ( M€) |
+| Pays Projet | Initialisation | Durée initiale (année) | Durée révisée (année) | Ecart durée (année) | Coût initial du projet ( M€) | Coût révisé du projet ( M€) | Dépassement de coût ( M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opérations en travaux |  |  |  |  |  |  |  |
 | › Construction de l’ambassade franco-Bangladesh allemande | 2009 | 5 | 7 | \+2 | 3 | 5,1 | \+2,1 |
@@ -5630,7 +5630,7 @@ Les dépenses apparaissant sur cette ligne correspondent en totalité à de la s
 <!-- tableau id=p143-t228 pages=143 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
-| Nature de la dépense |  | Réalisation 2015 › d’engagement | Réalisation 2015 › Autorisations › d’engagement | Réalisation 2015 › Autorisations › d’engagement | (RAP) | Crédits › de paiement | Crédits › de paiement |  | LFI 2016 › Autorisations › d’engagement | LFI 2016 › Autorisations › d’engagement |  | de | Crédits › paiement |  | Réalisation 2016 › Autorisations › d’engagement | Réalisation 2016 › Autorisations › d’engagement | (en milliers d’euros) › Crédits › de paiement | (en milliers d’euros) › Crédits › de paiement |
+| Nature de la dépense |  | Réalisation 2015 › d’engagement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Autorisations d’engagement | (RAP) | Crédits de paiement | Crédits de paiement |  | LFI 2016 › Autorisations d’engagement | LFI 2016 › Autorisations d’engagement |  | de | Crédits paiement |  | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Autorisations d’engagement | (en milliers d’euros) › Crédits de paiement | (en milliers d’euros) › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service | public |  | 463 905 |  |  |  | 463 | 905 |  | 461 142 |  |  | 461 142 |  |  | 450 453 |  | 450 453 |
 | Dotations en fonds propres |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | 0 |

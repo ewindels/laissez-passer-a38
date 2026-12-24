@@ -292,7 +292,7 @@ La sur-exécution de l’action « mécanique de l’impôt » s’explique par 
 <!-- tableau id=p015-t520 pages=15 -->
 Tableau n° 4 : Remboursements et dégrèvements liés à la mécanique de l’impôt (en Md€)
 
-| Sous-action | Intitulé | LFI 2019 | LFR 2019 | Exéc. 2019 | Écart à la LFI › (en › Md€) | Écart à la LFI › (en › %) |
+| Sous-action | Intitulé | LFI 2019 | LFR 2019 | Exéc. 2019 | Écart à la LFI (en › Md€) | Écart à la LFI (en › %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11-01 | IS | 16,5 | 18,1 | 17,3 | 0,9 | 5,3% |
 | 11-02 | TVA | 53,5 | 56,9 | 57,1 | 3,5 | 6,6% |

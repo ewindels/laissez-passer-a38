@@ -422,7 +422,7 @@ Le tableau suivant compare les prévisions de recettes, de dépenses et de solde
 <!-- tableau id=p020-t098 pages=20 unite="(en milliards d’euros)" -->
 COMPARAISON DES PRÉVISIONS DU PLFSS 2025 AVEC CELLES DE LA LFSS 2024
 
-|  | Prévisions 2024 › (LFSS 2024) › Recettes | Prévisions 2024 › (LFSS 2024) › Dépenses | Prévisions 2024 › (LFSS 2024) › Solde | Rectification 2024 › (PLFSS 2024) › Recettes | Rectification 2024 › (PLFSS 2024) › Dépenses | Rectification 2024 › (PLFSS 2024) › Solde | É › cart à la prévision › Recettes | É › cart à la prévision › Dépenses | É › cart à la prévision › Solde |
+|  | Prévisions 2024 (LFSS 2024) › Recettes | Prévisions 2024 (LFSS 2024) › Dépenses | Prévisions 2024 (LFSS 2024) › Solde | Rectification 2024 (PLFSS 2024) › Recettes | Rectification 2024 (PLFSS 2024) › Dépenses | Rectification 2024 (PLFSS 2024) › Solde | É cart à la prévision › Recettes | É cart à la prévision › Dépenses | É cart à la prévision › Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maladie | 243,4 | 251,9 | -8,5 | 239 | 253,6 | -14,6 | -4,4 | 1,7 | -6,1 |
 | Accidents du travail et | 17,1 | 16 |  | 16,7 | 16 |  |  |  |  |
@@ -3364,7 +3364,7 @@ CHARGES ET PRODUITS NETS DES RÉGIMES DE BASE, PAR BRANCHE, DU FSV ET DE
 <!-- tableau id=p149-t101 pages=149 unite="(en milliards d’euros)" -->
 L’ENSEMBLE CONSOLIDÉ RÉGIMES DE BASE ET FSV EN 2025
 
-|  | Maladie | Vieillesse | Famille | AT- MP | Autonomie | Régimes de › base | % | FSV | ROBSS › \+ FSV | % |
+|  | Maladie | Vieillesse | Famille | AT- MP | Autonomie | Régimes de base | % | FSV | ROBSS › \+ FSV | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 260,8 | 300,2 | 59,7 | 17,0 | 42,4 | 661,1 | 2,80% | 21,3 | 661,5 | 2,80 % |
 | Prestations sociales |  |  |  |  | 35,2 |  |  | 0 |  |  |
@@ -7491,7 +7491,7 @@ Les années 2026 à 2028 enregistreraient un déficit de 0,5 milliard d’euros 
 <!-- tableau id=p322-t102 pages=322 unite="(en milliards d’euros)" -->
 DE LA BRANCHE AT-MP DES ROBSS DE 2019 À 2028 (P)
 
-|  |  | Placss 2023 | 2019 › Placss 2023 | Placss 2023 | 2020 › Placss 2023 | Placss 2023 | 2021 › Placss 2023 | Placss 2023 | 2022 › Placss 2023 | Placss 2023 | 2023 › Placss 2023 | LFSS 2024 | 2024 › LFSS 2024 | LFSS 2024 | 2025 › LFSS 2024 | LFSS 2024 | 2026 › LFSS 2024 | LFSS 2024 | 2027 › LFSS 2024 | s. o. | 2028 › s. o. |
+|  |  | Placss 2023 | 2019 › Placss 2023 | Placss 2023 | 2020 › Placss 2023 | Placss 2023 | 2021 › Placss 2023 | Placss 2023 | 2022 › Placss 2023 | Placss 2023 | 2023 › Placss 2023 | LFSS 2024 | 2024 › LFSS 2024 | LFSS 2024 | 2025 › LFSS 2024 | LFSS 2024 | 2026 › LFSS 2024 | LFSS 2024 | 2027 › LFSS 2024 | s. o. | 2028 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes |  | 14,7 |  | 13,5 |  | 15,1 |  | 16,2 |  | 16,8 |  | 17,1 |  | 17,7 |  | 17,7 |  | 18,3 |  |  |  |
 | Dépenses |  | 13,6 |  | 13,6 |  | 13,6 |  | 13,9 |  | 15,4 |  | 16,0 |  | 16,6 |  | 16,9 |  | 17,3 |  |  |  |

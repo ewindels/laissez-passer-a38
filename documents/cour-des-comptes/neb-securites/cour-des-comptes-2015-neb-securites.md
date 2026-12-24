@@ -36,7 +36,7 @@ errata: []
 <!-- tableau id=p002-t195 pages=2 -->
 Sécurités
 
-| Programmes › de la mission : | 176 – Police nationale › 152 – Gendarmerie nationale | 152 – Gendarmerie nationale |  |  |  |  |  |
+| Programmes de la mission : | 176 – Police nationale › 152 – Gendarmerie nationale | 152 – Gendarmerie nationale |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 207 – Sécurité et éducation routières |  |  |  |  |  |  |  |
 | 161 – Sécurité civile |  |  |  |  |  |  |  |
@@ -1579,7 +1579,7 @@ Ainsi, si le nombre de crimes ou délits en matière d’atteinte aux biens cons
 <!-- tableau id=p062-t194 pages=62 -->
 Tableau 40. Indicateurs représentatifs de la mission en progrès
 
-| Prog. | N° | Nature |  | Réalisé › en 2014 |  | Objectif › 2015 |  | Réalisé › en 2015 |
+| Prog. | N° | Nature |  | Réalisé en 2014 |  | Objectif › 2015 |  | Réalisé en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 152 | 1.1 | Evolution du nombre de victimes de violences physiques non crapuleuses et de violences sexuelles | 6,6 % |  | Suivi |  | 4,1% |  |
 |  | 1.2 | Evolution du nombre de crimes et délits en matière d’atteinte aux biens constatés | 1,1% |  | ↓ |  | -2% |  |
@@ -1606,7 +1606,7 @@ Les événements de 2015 ont même pu avoir une incidence négative non anticip�
 <!-- tableau id=p063-t186 pages=63 -->
 Tableau 41. Indicateurs représentatifs de la mission dont l’objectif n’est pas atteint
 
-| Prog. | N° | Nature |  | Réalisé › en 2014 |  | Objectif › 2015 |  | Réalisé › en 2015 |
+| Prog. | N° | Nature |  | Réalisé en 2014 |  | Objectif › 2015 |  | Réalisé en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 152 | 1.1 | Evolution du nombre de violences physiques crapuleuses | 0,8% |  | ↓ |  | 0% |  |
 |  | 2.1 | Taux d’élucidation des homicides | 92,1% |  | ↑ |  | 82,6% |  |

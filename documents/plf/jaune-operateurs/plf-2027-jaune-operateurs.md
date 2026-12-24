@@ -642,7 +642,7 @@ Le tableau relatif aux taxes affectées figurant en annexe ne présente qu’une
 <!-- tableau id=p025-t584 pages=25-26 -->
 CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2027
 
-|  |  | SCI | SCSP | Transferts | Taxes › affectées › plafonnées | Total |
+|  |  | SCI | SCSP | Transferts | Taxes affectées plafonnées | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Intégration de personnels des directions régionales de l’ONISEP dans les rectorats |  | -1 900 000 |  |  |  |
 |  | Transfert d’emplois ministériels vers l’Observatoire national de la conjoncture économique |  | 3 380 000 |  |  |  |
@@ -1511,7 +1511,7 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 51 -->
 
 <!-- tableau id=p051-t124 pages=51 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | LFI 2026 › Autorisations › d'engagement | Crédits › de paiement | PLF 2027 › Autorisations › d'engagement | Autorisations › d'engagement | (en milliers d'euros) › Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | LFI 2026 › Autorisations d'engagement | Crédits de paiement | PLF 2027 › Autorisations d'engagement | Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |
 | Subvention pour charges d'investissement (titre 5 – catégorie 53) | 4 700 | 300 |  | 9 100 | 300 |
@@ -1563,7 +1563,7 @@ P334 - Livre et industries culturelles
 <!-- entete-page: 52 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p052-t124 pages=52 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | LFI 2026 › Autorisations › d'engagement | Crédits › de paiement | PLF 2027 › Autorisations › d'engagement | Autorisations › d'engagement | (en milliers d'euros) › Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | LFI 2026 › Autorisations d'engagement | Crédits de paiement | PLF 2027 › Autorisations d'engagement | Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 211 115 | 211 115 | 216 505 |  | 216 505 |
@@ -2214,7 +2214,7 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 ## Emplois 2026/2027 des opérateurs de l'État
 
 <!-- tableau id=p067-t197 pages=67-73 -->
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres › programmes (1) | LFI 2026 › ETPT rémunérés par ce › programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres › programmes (1) | PLF 2027 › ETPT rémunérés par ce › programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Académie des technologies |  |  | 9 |  |  |  |  |  | 9 |  |  |  |
 | ACMOSS - Agence des Communications Mobiles Opérationnelles de Sécurité et de Secours |  |  | 98 | 3 |  | 3 |  |  | 100 | 5 |  | 5 |
@@ -4023,7 +4023,7 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- entete-page: 118 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p118-t141 pages=118 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 | Crédits › de paiement | Exécution 2024 | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 | Crédits de paiement | Exécution 2024 | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |  |  |
 | Subventions pour charges de service public | 191 028 |  | 190 896 |  | 193 314 | 193 291 | 192 461 | 192 472 |
@@ -4079,7 +4079,7 @@ P104 - Intégration et accès à la nationalité française | P107 - Administrat
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 119 -->
 
 <!-- tableau id=p119-t141 pages=119-120 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Exécution 2025 › Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
 | Subventions pour charges de service public | 52 187 | 52 187 | 52 593 | 52 593 | 54 815 | 54 815 |
@@ -4181,7 +4181,7 @@ P144 - Environnement et prospective de la politique de défense | P159 - Experti
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 121 -->
 
 <!-- tableau id=p121-t141 pages=121 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Exécution 2025 › Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
 | Transferts | 920 | 920 | 923 | 923 | 4 251 | 4 251 |
@@ -4446,7 +4446,7 @@ Transferts
 <!-- entete-page: 126 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p126-t141 pages=126 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |  |  |
 | Transferts |  | 69 | 69 |  | 83 | 73 | 29 | 29 |
@@ -4503,7 +4503,7 @@ P144 - Environnement et prospective de la politique de défense | P146 - Équipe
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 127 -->
 
 <!-- tableau id=p127-t141 pages=127 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
 | Subventions pour charges de service public | 19 569 | 19 569 | 38 887 | 38 887 | 41 132 | 41 132 |
@@ -4693,7 +4693,7 @@ P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement tech
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 131 -->
 
 <!-- tableau id=p131-t141 pages=131-132 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Exécution 2025 › Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
 | Transferts | 0 | 0 | 150 | 150 | 100 | 100 |
@@ -5012,7 +5012,7 @@ P175 - Patrimoines | P219 - Sport | P224 - Soutien aux politiques du ministère 
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 137 -->
 
 <!-- tableau id=p137-t141 pages=137 -->
-| Exécution 2023 › Opérateurs ou catégorie d'opérateurs Autorisations › Programmes budgétaires financeurs d'engagement | Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Exécution 2023 › Opérateurs ou catégorie d'opérateurs Autorisations › Programmes budgétaires financeurs d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |
 | Subventions pour charges de service public 3 457 | 3 457 | 3 152 | 3 152 | 3 193 | 3 193 |
@@ -5069,7 +5069,7 @@ P175 - Patrimoines | P219 - Sport | P224 - Soutien aux politiques du ministère 
 <!-- entete-page: 138 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p138-t141 pages=138-139 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs › Titres et catégories de financement | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs › Titres et catégories de financement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Transferts | 0 | 0 | 134 | 108 | 156 | 135 |
 | (titre 6) |  |  |  |  |  |  |
@@ -5293,7 +5293,7 @@ Subventions pour charges de service public
 <!-- entete-page: 142 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p142-t141 pages=142 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Exécution 2024 › Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Exécution 2025 › Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
 | Transferts | 1 040 | 1 173 | 1 131 | 1 676 | 856 | 1 078 |
@@ -5356,7 +5356,7 @@ P131 - Création
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 143 -->
 
 <!-- tableau id=p143-t141 pages=143 -->
-| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations › d'engagement | Exécution 2023 › Crédits › de paiement | Exécution 2024 › Autorisations › d'engagement | Crédits › de paiement | Exécution 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
 | Subventions pour charges de service public | 13 147 | 13 147 | 12 921 | 12 921 | 13 506 | 13 506 |
@@ -8496,7 +8496,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p222-t402 pages=222 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 709 | 709 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 1 575 1 550 25 |
 | dont contribution employeur au CAS Pensions | 1 | 1 |  |  |
@@ -8592,7 +8592,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p225-t170 pages=225 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 001 | 8 001 | Recettes globalisées : | 96 628 |
 | dont contribution employeur au CAS Pensions | 555 | 555 | – subvention pour charges de service public | 16 171 |
@@ -8690,7 +8690,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p227-t402 pages=227 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 116 235 | 116 235 | Recettes globalisées : | 1 061 387 |
 | dont contribution employeur au CAS Pensions | 900 | 900 | – subvention pour charges de service public | 958 374 |
@@ -8812,7 +8812,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p230-t416 pages=230 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 905 060 | 905 060 | Recettes globalisées : | 1 084 447 |
 | dont contribution employeur au CAS Pensions | 195 044 | 195 044 | – subvention pour charges de service public | 386 475 |
@@ -8905,7 +8905,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p233-t170 pages=233 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 | 70 | Recettes globalisées : | 3 757 456 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public |  |
@@ -9057,7 +9057,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p237-t170 pages=237 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 963 | 2 963 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 7 180 4 825 2 355 |
 | dont contribution employeur au CAS Pensions |  |  |  |  |
@@ -9150,7 +9150,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p239-t402 pages=239 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 144 505 | 144 505 | Recettes globalisées : | 2 455 868 |
 | dont contribution employeur au CAS Pensions | 6 301 | 6 301 | – subvention pour charges de service public |  |
@@ -9256,7 +9256,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p242-t402 pages=242 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 850 | 6 850 | Recettes globalisées : | 22 626 |
 | dont contribution employeur au CAS Pensions | 1 572 | 1 572 | – subvention pour charges de service public | 12 074 |
@@ -9352,7 +9352,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p245-t170 pages=245 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 21 716 | 21 716 | Recettes globalisées : | 27 622 |
 | dont contribution employeur au CAS Pensions | 197 | 197 | – subvention pour charges de service public | 11 072 |
@@ -9453,7 +9453,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p247-t402 pages=247 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 25 000 | 25 000 | Recettes globalisées : | 2 721 589 |
 | dont contribution employeur au CAS Pensions | 1 476 | 1 476 | – subvention pour charges de service public | 160 811 |
@@ -9549,7 +9549,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p250-t170 pages=250 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 015 | 16 015 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 17 861 17 784 77 |
 | dont contribution employeur au CAS Pensions | 1 968 | 1 968 |  |  |
@@ -9643,7 +9643,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p252-t402 pages=252 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 30 125 | 30 125 | Recettes globalisées : | 103 643 |
 | dont contribution employeur au CAS Pensions | 2 530 | 2 530 | – subvention pour charges de service public | 63 646 |
@@ -9805,7 +9805,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p256-t402 pages=256 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 26 310 | 26 310 | Recettes globalisées : | 39 825 |
 | dont contribution employeur au CAS Pensions | 1 610 | 1 610 | – subvention pour charges de service public | 38 205 |
@@ -9907,7 +9907,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p259-t170 pages=259 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 710 | 9 710 | Recettes globalisées : | 208 135 |
 | dont contribution employeur au CAS Pensions | 263 | 263 | – subvention pour charges de service public | 12 031 |
@@ -10007,7 +10007,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p261-t402 pages=261 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 36 625 | 36 625 | Recettes globalisées : | 984 291 |
 | dont contribution employeur au CAS Pensions | 860 | 860 | – subvention pour charges de service public | 39 985 |
@@ -10104,7 +10104,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p264-t170 pages=264 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 780 | 7 780 | Recettes globalisées : | 358 527 |
 | dont contribution employeur au CAS Pensions | 900 | 900 | – subvention pour charges de service public | 6 625 |
@@ -10197,7 +10197,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p266-t402 pages=266 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 404 | 2 404 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 29 466 10 536 18 930 |
 | dont contribution employeur au CAS Pensions | 30 | 30 |  |  |
@@ -10295,7 +10295,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p269-t170 pages=269 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 119 599 | 119 599 | Recettes globalisées : | 153 064 |
 | dont contribution employeur au CAS Pensions | 8 567 | 8 567 | – subvention pour charges de service public | 114 660 |
@@ -10391,7 +10391,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p271-t402 pages=271 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 100 | 8 100 | Recettes globalisées : | 173 541 |
 | dont contribution employeur au CAS Pensions | 580 | 580 | – subvention pour charges de service public | 108 483 |
@@ -10492,7 +10492,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p274-t170 pages=274 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 400 | 12 400 | Recettes globalisées : | 342 065 |
 | dont contribution employeur au CAS Pensions | 769 | 769 | – subvention pour charges de service public |  |
@@ -10595,7 +10595,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p276-t416 pages=276 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 14 760 | 14 760 | Recettes globalisées : | 18 176 |
 | dont contribution employeur au CAS Pensions | 971 | 971 | – subvention pour charges de service public | 17 404 |
@@ -10696,7 +10696,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p279-t170 pages=279 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 712 303 | 712 303 | Recettes globalisées : | 801 768 |
 | dont contribution employeur au CAS Pensions | 111 454 | 111 454 | – subvention pour charges de service public | 610 128 |
@@ -10797,7 +10797,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p281-t402 pages=281 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 528 | 10 528 | Recettes globalisées : | 440 565 |
 | dont contribution employeur au CAS Pensions | 915 | 915 | – subvention pour charges de service public | 434 812 |
@@ -10904,7 +10904,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p284-t170 pages=284 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 174 647 | 174 647 | Recettes globalisées : | 301 803 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 172 210 |
@@ -11125,7 +11125,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p290-t170 pages=290 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 052 504 | 1 052 504 | Recettes globalisées : | 1 376 375 |
 | dont contribution employeur au CAS Pensions | 201 895 | 201 895 | – subvention pour charges de service public | 946 831 |
@@ -11242,7 +11242,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p293-t170 pages=293 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 167 831 | 167 831 | Recettes globalisées : | 251 216 |
 | dont contribution employeur au CAS Pensions | 30 904 | 30 904 | – subvention pour charges de service public | 208 934 |
@@ -11343,7 +11343,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p295-t402 pages=295 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 121 | 3 121 | Recettes globalisées : | 12 524 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 7 384 |
@@ -11562,7 +11562,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p301-t170 pages=301 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 333 | 15 333 | Recettes globalisées : | 20 625 |
 | dont contribution employeur au CAS Pensions | 176 | 176 | – subvention pour charges de service public | 5 068 |
@@ -11660,7 +11660,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p303-t402 pages=303 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 413 | 11 413 | Recettes globalisées : | 25 733 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 17 941 |
@@ -11829,7 +11829,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p308-t170 pages=308 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 707 | 16 707 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 46 509 42 238 4 271 |
 | dont contribution employeur au CAS Pensions | 2 012 | 2 012 |  |  |
@@ -11928,7 +11928,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p310-t402 pages=310 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 225 600 | 225 600 | Recettes globalisées : | 256 172 |
 | dont contribution employeur au CAS Pensions | 52 583 | 52 583 | – subvention pour charges de service public | 183 822 |
@@ -12029,7 +12029,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p313-t170 pages=313 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 640 | 8 640 | Recettes globalisées : | 7 262 |
 | dont contribution employeur au CAS Pensions | 2 355 | 2 355 | – subvention pour charges de service public | 6 924 |
@@ -12123,7 +12123,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p315-t402 pages=315 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 334 | 3 334 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 575 908 568 700 7 208 |
 | dont contribution employeur au CAS Pensions | 297 | 297 |  |  |
@@ -12223,7 +12223,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p318-t170 pages=318 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 305 | 11 305 | Recettes globalisées : | 19 397 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 13 574 |
@@ -12432,7 +12432,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p323-t402 pages=323 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 105 021 | 105 021 | Recettes globalisées : | 185 629 |
 | dont contribution employeur au CAS Pensions | 10 384 | 10 384 | – subvention pour charges de service public | 40 869 |
@@ -12587,7 +12587,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p327-t402 pages=327 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 247 | 70 247 | Recettes globalisées : | 117 118 |
 | dont contribution employeur au CAS Pensions | 1 943 | 1 943 | – subvention pour charges de service public | 76 022 |
@@ -12689,7 +12689,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p330-t170 pages=330 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 617 | 1 617 | Recettes globalisées : | 11 880 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 9 519 |
@@ -12787,7 +12787,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p332-t402 pages=332 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 14 200 | 14 200 | Recettes globalisées : | 18 103 |
 | dont contribution employeur au CAS Pensions | 1 900 | 1 900 | – subvention pour charges de service public | 17 760 |
@@ -12887,7 +12887,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p335-t170 pages=335 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 39 450 | 39 450 | Recettes globalisées : | 862 395 |
 | dont contribution employeur au CAS Pensions | 1 533 | 1 533 | – subvention pour charges de service public |  |
@@ -12988,7 +12988,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p337-t402 pages=337 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 027 | 7 027 | Recettes globalisées : | 10 740 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 9 574 |
@@ -13090,7 +13090,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p340-t170 pages=340 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 63 415 | 63 415 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 87 096 28 276 58 821 |
 | dont contribution employeur au CAS Pensions | 13 515 | 13 515 |  |  |
@@ -13187,7 +13187,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p342-t402 pages=342 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 285 067 | 285 067 | Recettes globalisées : | 1 377 270 |
 | dont contribution employeur au CAS Pensions | 931 | 931 | – subvention pour charges de service public | 776 660 |
@@ -13289,7 +13289,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p345-t170 pages=345 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 476 | 5 476 | Recettes globalisées : | 23 027 |
 | dont contribution employeur au CAS Pensions | 470 | 470 | – subvention pour charges de service public | 21 293 |
@@ -13387,7 +13387,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p347-t402 pages=347 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 400 | 10 400 | Recettes globalisées : | 98 753 |
 | dont contribution employeur au CAS Pensions | 285 | 285 | – subvention pour charges de service public | 19 440 |
@@ -13491,7 +13491,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p350-t170 pages=350 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 30 089 | 30 089 | Recettes globalisées : | 32 958 |
 | dont contribution employeur au CAS Pensions | 788 | 788 | – subvention pour charges de service public | 16 339 |
@@ -13695,7 +13695,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p355-t170 pages=355 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 155 | 3 155 | Recettes globalisées : | 5 466 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 5 052 |
@@ -13793,7 +13793,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p357-t402 pages=357 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 350 | 13 350 | Recettes globalisées : | 16 749 |
 | dont contribution employeur au CAS Pensions | 582 | 582 | – subvention pour charges de service public | 14 380 |
@@ -13894,7 +13894,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p360-t170 pages=360 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 24 879 | 24 879 | Recettes globalisées : | 31 108 |
 | dont contribution employeur au CAS Pensions | 280 | 280 | – subvention pour charges de service public | 26 960 |
@@ -13992,7 +13992,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p362-t402 pages=362 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 34 309 | 34 309 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 42 960 31 618 11 342 |
 | dont contribution employeur au CAS Pensions |  |  |  |  |
@@ -14094,7 +14094,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p365-t170 pages=365 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 42 022 | 42 022 | Recettes globalisées : | 84 471 |
 | dont contribution employeur au CAS Pensions | 2 758 | 2 758 | – subvention pour charges de service public | 20 694 |
@@ -14204,7 +14204,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p368-t170 pages=368 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 26 500 | 26 500 | Recettes globalisées : | 32 540 |
 | dont contribution employeur au CAS Pensions | 10 466 | 10 466 | – subvention pour charges de service public | 28 776 |
@@ -14303,7 +14303,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p370-t402 pages=370 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 4 854 | 4 854 | Recettes globalisées : | 8 012 |
 | dont contribution employeur au CAS Pensions | 181 | 181 | – subvention pour charges de service public | 1 854 |
@@ -14407,7 +14407,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p373-t170 pages=373 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 32 504 | 32 504 | Recettes globalisées : | 41 909 |
 | dont contribution employeur au CAS Pensions | 11 206 | 11 206 | – subvention pour charges de service public | 36 621 |
@@ -14505,7 +14505,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p375-t402 pages=375 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 40 659 | 40 659 | Recettes globalisées : | 71 612 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 53 332 |
@@ -14606,7 +14606,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p378-t170 pages=378 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 066 | 7 066 | Recettes globalisées : | 15 207 |
 | dont contribution employeur au CAS Pensions | 34 | 34 | – subvention pour charges de service public | 11 463 |
@@ -14707,7 +14707,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p380-t402 pages=380 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 85 567 | 85 567 | Recettes globalisées : | 182 465 |
 | dont contribution employeur au CAS Pensions | 130 | 130 | – subvention pour charges de service public | 49 666 |
@@ -14811,7 +14811,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p383-t170 pages=383 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 114 604 | 1 114 604 | Recettes globalisées : | 1 331 082 |
 | dont contribution employeur au CAS Pensions | 246 182 | 246 182 | – subvention pour charges de service public | 919 006 |
@@ -14929,7 +14929,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p386-t170 pages=386 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 641 | 13 641 | Recettes globalisées : | 26 819 |
 | dont contribution employeur au CAS Pensions | 2 690 | 2 690 | – subvention pour charges de service public | 12 604 |
@@ -15024,7 +15024,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p388-t402 pages=388 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 223 | 19 223 | Recettes globalisées : | 26 020 |
 | dont contribution employeur au CAS Pensions | 3 147 | 3 147 | – subvention pour charges de service public | 22 854 |
@@ -15127,7 +15127,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p391-t170 pages=391 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 86 376 | 86 376 | Recettes globalisées : | 146 048 |
 | dont contribution employeur au CAS Pensions | 15 057 | 15 057 | – subvention pour charges de service public | 105 716 |
@@ -15228,7 +15228,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p393-t402 pages=393 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 21 447 | 21 447 | Recettes globalisées : | 35 455 |
 | dont contribution employeur au CAS Pensions | 6 417 | 6 417 | – subvention pour charges de service public | 34 900 |
@@ -15328,7 +15328,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p396-t170 pages=396 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 657 | 18 657 | Recettes globalisées : | 1 516 327 |
 | dont contribution employeur au CAS Pensions | 3 205 | 3 205 | – subvention pour charges de service public | 11 338 |
@@ -15427,7 +15427,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p398-t402 pages=398 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 32 468 | 32 468 | Recettes globalisées : | 49 737 |
 | dont contribution employeur au CAS Pensions | 5 944 | 5 944 | – subvention pour charges de service public | 47 873 |
@@ -15528,7 +15528,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p401-t170 pages=401 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 921 | 18 921 | Recettes globalisées : | 34 786 |
 | dont contribution employeur au CAS Pensions | 6 320 | 6 320 | – subvention pour charges de service public | 30 532 |
@@ -15629,7 +15629,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p403-t402 pages=403 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 366 | 11 366 | Recettes globalisées : | 13 413 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 12 047 |
@@ -15730,7 +15730,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p406-t170 pages=406 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 444 | 7 444 | Recettes globalisées : | 12 095 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 9 340 |
@@ -15828,7 +15828,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p408-t402 pages=408 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 952 | 5 952 | Recettes globalisées : | 7 754 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 5 873 |
@@ -15975,7 +15975,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p412-t402 pages=412 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 20 939 | 20 939 | Recettes globalisées : | 26 258 |
 | dont contribution employeur au CAS Pensions | 3 754 | 3 754 | – subvention pour charges de service public | 21 814 |
@@ -16078,7 +16078,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p415-t170 pages=415 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 420 | 9 420 | Recettes globalisées : | 15 512 |
 | dont contribution employeur au CAS Pensions | 85 | 85 | – subvention pour charges de service public |  |
@@ -16174,7 +16174,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p417-t402 pages=417 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 22 100 | 22 100 | Recettes globalisées : | 37 222 |
 | dont contribution employeur au CAS Pensions | 6 400 | 6 400 | – subvention pour charges de service public | 31 671 |
@@ -16276,7 +16276,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p420-t170 pages=420 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 24 801 | 24 801 | Recettes globalisées : | 50 661 |
 | dont contribution employeur au CAS Pensions | 4 528 | 4 528 | – subvention pour charges de service public | 40 831 |
@@ -16378,7 +16378,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p422-t402 pages=422 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 229 | 11 229 | Recettes globalisées : | 27 196 |
 | dont contribution employeur au CAS Pensions | 4 180 | 4 180 | – subvention pour charges de service public | 24 199 |
@@ -16483,7 +16483,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p425-t170 pages=425 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 61 304 | 61 304 | Recettes globalisées : | 106 878 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 46 947 |
@@ -16582,7 +16582,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p427-t402 pages=427 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 65 056 | 65 056 | Recettes globalisées : | 123 682 |
 | dont contribution employeur au CAS Pensions | 859 | 859 | – subvention pour charges de service public | 106 586 |
@@ -16683,7 +16683,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p430-t170 pages=430 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 20 190 | 20 190 | Recettes globalisées : | 57 198 |
 | dont contribution employeur au CAS Pensions | 1 001 | 1 001 | – subvention pour charges de service public | 44 759 |
@@ -16784,7 +16784,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p432-t402 pages=432 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 740 | 1 740 | Recettes globalisées : | 14 298 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 47 |
@@ -16885,7 +16885,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p435-t170 pages=435 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 224 | 6 224 | Recettes globalisées : | 13 316 |
 | dont contribution employeur au CAS Pensions | 151 | 151 | – subvention pour charges de service public | 10 509 |
@@ -16985,7 +16985,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p437-t402 pages=437 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 21 362 | 21 362 | Recettes globalisées : | 49 175 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 22 474 |
@@ -17086,7 +17086,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p440-t170 pages=440 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 200 | 3 200 | Recettes globalisées : | 59 815 |
 | dont contribution employeur au CAS Pensions | 145 | 145 | – subvention pour charges de service public | 3 320 |
@@ -17180,7 +17180,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p442-t402 pages=442 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 587 | 12 587 | Recettes globalisées : | 16 172 |
 | dont contribution employeur au CAS Pensions | 163 | 163 | – subvention pour charges de service public | 13 412 |
@@ -17281,7 +17281,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p445-t170 pages=445 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 256 | 70 256 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 148 885 35 945 112 939 |
 | dont contribution employeur au CAS Pensions |  |  |  |  |
@@ -17381,7 +17381,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p447-t402 pages=447 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 788 | 788 | Recettes globalisées : | 12 611 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 3 268 |
@@ -17485,7 +17485,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p450-t170 pages=450 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 680 | 680 | Recettes globalisées : | 1 611 |
 | dont contribution employeur au CAS Pensions | 129 | 129 | – subvention pour charges de service public | 551 |
@@ -17582,7 +17582,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p452-t402 pages=452 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 23 927 | 23 927 | Recettes globalisées : | 38 462 |
 | dont contribution employeur au CAS Pensions | 3 205 | 3 205 | – subvention pour charges de service public | 1 352 |
@@ -17677,7 +17677,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p455-t170 pages=455 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses › Personnel dont contribution employeur au CAS Pensions | Autorisations › d’engagement | Crédits › de paiement | Recettes › Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 325 000 275 000 50 000 |
+| Dépenses › Personnel dont contribution employeur au CAS Pensions | Autorisations d’engagement | Crédits de paiement | Recettes › Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 325 000 275 000 50 000 |
 | --- | --- | --- | --- | --- |
 | Fonctionnement | 10 | 10 |  |  |
 | Intervention | 524 783 | 402 557 |  |  |
@@ -17881,7 +17881,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p460-t402 pages=460 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 85 628 | 85 628 | Recettes globalisées : | 279 670 |
 | dont contribution employeur au CAS Pensions | 19 335 | 19 335 | – subvention pour charges de service public | 96 727 |
@@ -17998,7 +17998,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p463-t402 pages=463 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 52 242 | 52 242 | Recettes globalisées : | 55 364 |
 | dont contribution employeur au CAS Pensions | 15 370 | 15 370 | – subvention pour charges de service public | 50 315 |
@@ -18213,7 +18213,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p469-t170 pages=469 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 956 | 1 956 | Recettes globalisées : | 3 170 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 2 625 |
@@ -18481,7 +18481,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p476-t170 pages=476 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 25 590 | 25 590 | Recettes globalisées : | 30 596 |
 | dont contribution employeur au CAS Pensions | 3 627 | 3 627 | – subvention pour charges de service public | 22 652 |
@@ -18580,7 +18580,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p478-t402 pages=478 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 349 825 | 349 825 | Recettes globalisées : | 416 498 |
 | dont contribution employeur au CAS Pensions | 33 217 | 33 217 | – subvention pour charges de service public | 272 696 |
@@ -18681,7 +18681,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p481-t170 pages=481 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 41 060 | 41 060 | Recettes globalisées : | 59 508 |
 | dont contribution employeur au CAS Pensions | 7 163 | 7 163 | – subvention pour charges de service public | 36 435 |
@@ -18859,7 +18859,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p485-t402 pages=485 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 131 985 | 131 985 | Recettes globalisées : | 264 062 |
 | dont contribution employeur au CAS Pensions | 756 | 756 | – subvention pour charges de service public | 192 472 |
@@ -18960,7 +18960,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p488-t170 pages=488 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 121 310 | 121 310 | Recettes globalisées : | 181 090 |
 | dont contribution employeur au CAS Pensions | 19 877 | 19 877 | – subvention pour charges de service public | 98 365 |
@@ -19059,7 +19059,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p490-t402 pages=490 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 734 | 5 734 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 12 340 6 481 5 859 |
 | dont contribution employeur au CAS Pensions | 722 | 722 |  |  |
@@ -19156,7 +19156,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p493-t170 pages=493 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 20 350 | 20 350 | Recettes globalisées : | 23 790 |
 | dont contribution employeur au CAS Pensions | 5 531 | 5 531 | – subvention pour charges de service public | 16 640 |
@@ -19258,7 +19258,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p495-t402 pages=495 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 700 | 15 700 | Recettes globalisées : | 113 450 |
 | dont contribution employeur au CAS Pensions | 103 | 103 | – subvention pour charges de service public | 39 600 |
@@ -19459,7 +19459,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p500-t402 pages=500 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 49 560 | 49 560 | Recettes globalisées : | 76 472 |
 | dont contribution employeur au CAS Pensions | 97 | 97 | – subvention pour charges de service public | 42 074 |
@@ -19561,7 +19561,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p503-t170 pages=503 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 336 | 336 | Recettes globalisées : | 1 181 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 928 |
@@ -19659,7 +19659,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p505-t402 pages=505 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 30 850 | 30 850 | Recettes globalisées : | 40 381 |
 | dont contribution employeur au CAS Pensions | 6 300 | 6 300 | – subvention pour charges de service public | 14 196 |
@@ -19760,7 +19760,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p508-t170 pages=508 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 886 | 6 886 | Recettes globalisées : | 10 361 |
 | dont contribution employeur au CAS Pensions | 765 | 765 | – subvention pour charges de service public | 7 671 |
@@ -19854,7 +19854,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p510-t402 pages=510 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 64 370 | 64 370 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 144 531 4 410 140 121 |
 | dont contribution employeur au CAS Pensions | 1 151 | 1 151 |  |  |
@@ -20054,7 +20054,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p515-t402 pages=515 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 135 980 | 135 980 | Recettes globalisées : | 184 616 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 93 796 |
@@ -20255,7 +20255,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p520-t402 pages=520 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 22 314 | 22 314 | Recettes globalisées : | 36 922 |
 | dont contribution employeur au CAS Pensions | 3 267 | 3 267 | – subvention pour charges de service public | 24 899 |
@@ -20462,7 +20462,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p525-t402 pages=525 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 35 024 | 35 024 | Recettes globalisées : | 43 661 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 38 819 |
@@ -20566,7 +20566,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p528-t170 pages=528 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 744 | 13 744 | Recettes globalisées : | 27 077 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 24 631 |
@@ -20662,7 +20662,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p530-t402 pages=530 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 730 | 8 730 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 14 377 13 950 427 |
 | dont contribution employeur au CAS Pensions | 1 665 | 1 665 |  |  |
@@ -20756,7 +20756,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p533-t170 pages=533 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 633 | 6 633 | Recettes globalisées : | 17 434 |
 | dont contribution employeur au CAS Pensions | 110 | 110 | – subvention pour charges de service public | 16 520 |
@@ -20853,7 +20853,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p535-t402 pages=535 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 711 | 8 711 | Recettes globalisées : | 13 637 |
 | dont contribution employeur au CAS Pensions | 220 | 220 | – subvention pour charges de service public | 7 339 |
@@ -21115,7 +21115,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p542-t170 pages=542 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 29 855 | 29 855 | Recettes globalisées : | 72 574 |
 | dont contribution employeur au CAS Pensions | 4 025 | 4 025 | – subvention pour charges de service public | 45 831 |
@@ -21213,7 +21213,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p544-t402 pages=544 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 320 | 12 320 | Recettes globalisées : | 81 842 |
 | dont contribution employeur au CAS Pensions | 142 | 142 | – subvention pour charges de service public | 7 590 |
@@ -21369,7 +21369,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p548-t402 pages=548 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 45 723 | 45 723 | Recettes globalisées : | 60 220 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 51 587 |
@@ -21471,7 +21471,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p551-t170 pages=551 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 255 730 | 255 730 | Recettes globalisées : | 476 029 |
 | dont contribution employeur au CAS Pensions | 59 890 | 59 890 | – subvention pour charges de service public | 197 883 |
@@ -21573,7 +21573,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p553-t402 pages=553 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 495 | 1 495 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 3 601 3 109 492 |
 | dont contribution employeur au CAS Pensions | 140 | 140 |  |  |
@@ -21671,7 +21671,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p556-t170 pages=556 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 031 | 6 031 | Recettes globalisées : | 23 880 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 18 368 |
@@ -21770,7 +21770,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p558-t402 pages=558 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 52 270 | 52 270 | Recettes globalisées : | 91 390 |
 | dont contribution employeur au CAS Pensions | 8 300 | 8 300 | – subvention pour charges de service public | 35 185 |
@@ -21871,7 +21871,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p561-t170 pages=561 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 000 | 7 000 | Recettes globalisées : | 14 105 |
 | dont contribution employeur au CAS Pensions | 690 | 690 | – subvention pour charges de service public | 11 053 |
@@ -21969,7 +21969,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p563-t402 pages=563 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 14 719 | 14 719 | Recettes globalisées : | 26 031 |
 | dont contribution employeur au CAS Pensions | 2 035 | 2 035 | – subvention pour charges de service public | 10 043 |
@@ -22146,7 +22146,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p568-t170 pages=568 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 147 428 | 147 428 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 275 032 87 899 187 133 |
 | dont contribution employeur au CAS Pensions | 32 819 | 32 819 |  |  |
@@ -22246,7 +22246,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p570-t402 pages=570 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 131 | 3 131 | Recettes globalisées : | 12 397 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 4 387 |
@@ -22347,7 +22347,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p573-t170 pages=573 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 450 | 450 | Recettes globalisées : | 1 452 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 1 008 |
@@ -22445,7 +22445,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p575-t402 pages=575 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 860 | 8 860 | Recettes globalisées : | 19 175 |
 | dont contribution employeur au CAS Pensions | 666 | 666 | – subvention pour charges de service public | 11 081 |
@@ -22547,7 +22547,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p578-t170 pages=578 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 4 676 | 4 676 | Recettes globalisées : | 15 062 |
 | dont contribution employeur au CAS Pensions | 166 | 166 | – subvention pour charges de service public | 4 586 |
@@ -22642,7 +22642,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p580-t402 pages=580 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 698 | 3 698 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 11 926 5 006 6 920 |
 | dont contribution employeur au CAS Pensions |  |  |  |  |
@@ -22742,7 +22742,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p583-t170 pages=583 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 234 030 | 234 030 | Recettes globalisées : | 515 382 |
 | dont contribution employeur au CAS Pensions | 46 500 | 46 500 | – subvention pour charges de service public | 116 278 |
@@ -22848,7 +22848,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p586-t170 pages=586 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 877 | 2 877 | Recettes globalisées : | 2 707 |
 | dont contribution employeur au CAS Pensions | 145 | 145 | – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 2 707 |
@@ -22939,7 +22939,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p588-t402 pages=588 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 80 919 | 80 919 | Recettes globalisées : | 309 446 |
 | dont contribution employeur au CAS Pensions | 3 968 | 3 968 | – subvention pour charges de service public | 232 725 |
@@ -23038,7 +23038,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p591-t170 pages=591 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 77 348 | 77 348 | Recettes globalisées : | 116 012 |
 | dont contribution employeur au CAS Pensions | 18 248 | 18 248 | – subvention pour charges de service public | 107 606 |
@@ -23134,7 +23134,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p593-t402 pages=593 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 50 700 | 50 700 | Recettes globalisées : | 62 136 |
 | dont contribution employeur au CAS Pensions | 9 204 | 9 204 | – subvention pour charges de service public | 59 636 |
@@ -23239,7 +23239,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p596-t170 pages=596 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 210 906 | 210 906 | Recettes globalisées : | 319 522 |
 | dont contribution employeur au CAS Pensions | 690 | 690 | – subvention pour charges de service public | 115 758 |
@@ -23400,7 +23400,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p600-t170 pages=600 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 24 678 | 24 678 | Recettes globalisées : | 26 331 |
 | dont contribution employeur au CAS Pensions | 6 550 | 6 550 | – subvention pour charges de service public | 20 890 |
@@ -23499,7 +23499,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p602-t402 pages=602 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 832 | 13 832 | Recettes globalisées : | 21 218 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 12 711 |
@@ -23601,7 +23601,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p605-t170 pages=605 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 176 175 | 176 175 | Recettes globalisées : | 260 723 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 102 400 |
@@ -23699,7 +23699,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p607-t402 pages=607 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 53 494 | 53 494 | Recettes globalisées : | 155 495 |
 | dont contribution employeur au CAS Pensions | 2 535 | 2 535 | – subvention pour charges de service public | 49 877 |
@@ -23799,7 +23799,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p610-t170 pages=610 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 424 | 11 424 | Recettes globalisées : | 13 560 |
 | dont contribution employeur au CAS Pensions | 562 | 562 | – subvention pour charges de service public | 12 372 |
@@ -23895,7 +23895,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p612-t402 pages=612 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 107 | 1 107 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 1 880 1 689 191 |
 | dont contribution employeur au CAS Pensions | 46 | 46 |  |  |
@@ -23991,7 +23991,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p615-t170 pages=615 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 69 089 | 69 089 | Recettes globalisées : | 79 038 |
 | dont contribution employeur au CAS Pensions | 11 571 | 11 571 | – subvention pour charges de service public |  |
@@ -24148,7 +24148,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p619-t170 pages=619 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 89 068 | 89 068 | Recettes globalisées : | 95 394 |
 | dont contribution employeur au CAS Pensions | 24 545 | 24 545 | – subvention pour charges de service public | 81 000 |
@@ -24246,7 +24246,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p621-t402 pages=621 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 639 171 | 639 171 | Recettes globalisées : | 1 469 727 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 590 279 |
@@ -24402,7 +24402,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p625-t402 pages=625 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 154 277 | 154 277 | Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 1 277 442 984 898 292 543 |
 | dont contribution employeur au CAS Pensions | 986 | 986 |  |  |
@@ -24505,7 +24505,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p628-t170 pages=628 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 48 651 | 48 651 | Recettes globalisées : | 64 389 |
 | dont contribution employeur au CAS Pensions | 11 873 | 11 873 | – subvention pour charges de service public | 46 827 |
@@ -24660,7 +24660,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p632-t170 pages=632 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 488 | 8 488 | Recettes globalisées : | 12 054 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 10 146 |
@@ -24757,7 +24757,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p634-t402 pages=634 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 291 | 12 291 | Recettes globalisées : | 19 086 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 13 241 |
@@ -24858,7 +24858,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p637-t170 pages=637 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 338 | 9 338 | Recettes globalisées : | 13 814 |
 | dont contribution employeur au CAS Pensions |  |  | – subvention pour charges de service public | 10 452 |
@@ -24957,7 +24957,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p639-t402 pages=639 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 81 215 | 81 215 | Recettes globalisées : | 137 002 |
 | dont contribution employeur au CAS Pensions | 2 190 | 2 190 | – subvention pour charges de service public | 101 546 |
@@ -25058,7 +25058,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p642-t170 pages=642 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 14 096 593 | 14 096 593 | Recettes globalisées : | 16 150 699 |
 | dont contribution employeur au CAS Pensions | 3 756 600 | 3 756 600 | – subvention pour charges de service public | 12 692 827 |
@@ -25176,7 +25176,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p645-t170 pages=645 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 285 569 | 285 569 | Recettes globalisées : | 493 015 |
 | dont contribution employeur au CAS Pensions | 55 382 | 55 382 | – subvention pour charges de service public | 243 855 |
@@ -25272,7 +25272,7 @@ COMPTE DE RESULTAT
 <!-- tableau id=p647-t402 pages=647 unite="(en milliers d'euros)" -->
 AUTORISATIONS BUDGETAIRES
 
-| Dépenses | Autorisations › d’engagement | Crédits › de paiement | Recettes |  |
+| Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 81 510 | 81 510 | Recettes globalisées : | 154 561 |
 | dont contribution employeur au CAS Pensions | 4 737 | 4 737 | – subvention pour charges de service public | 109 644 |

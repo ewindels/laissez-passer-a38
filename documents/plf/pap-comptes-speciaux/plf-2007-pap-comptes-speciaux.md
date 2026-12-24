@@ -526,7 +526,7 @@ Le barème de la taxe sur la publicité radiophonique et télévisée a conduit 
 <!-- tableau id=p025-t233 pages=25 -->
 RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
-| Section / Programme / Action | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Section / Programme / Action | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section 1. Industries cinématographiques |  |  |  |  |  |  |  |
 | 711 | Industries cinématographiques | 263 761 000 | 269 816 000 |  | 263 761 000 | 269 816 000 |  |
@@ -1142,7 +1142,7 @@ Source des données : CNC : Service des études, des statistiques et de la prosp
 <!-- tableau id=p049-t221 pages=49 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 118 800 000 | 118 800 000 |  | 118 800 000 | 118 800 000 |
 | 02 | Distribution et promotion |  | 41 453 000 | 41 453 000 |  | 41 453 000 | 41 453 000 |
@@ -2413,7 +2413,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- tableau id=p097-t233 pages=97 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 751 | Radars (libellé modifié) | 131 000 000 | 116 000 000 |  | 131 000 000 | 116 000 000 |  |
 | › Titre 3 Dépenses de fonctionnement |  | 50 000 000 | 62 000 000 |  | 50 000 000 | 62 000 000 |  |
@@ -3251,7 +3251,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- tableau id=p133-t233 pages=133 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 775 | Développement agricole et rural pluriannuel (libellé modifié) | 135 460 000 | 87 950 000 |  | 110 900 000 | 87 950 000 |  |
 | › Titre 3 Dépenses de fonctionnement |  | 500 000 | 200 000 |  | 500 000 | 200 000 |  |
@@ -4065,7 +4065,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- tableau id=p167-t233 pages=167 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 721 | Contribution au désendettement ’ de lÉtat (libellé modifié) | 479 000 000 | 75 000 000 |  | 479 000 000 | 75 000 000 |  |
 | › Titre 3 Dépenses de fonctionnement |  | 139 000 000 | 75 000 000 |  | 139 000 000 | 75 000 000 |  |
@@ -4754,7 +4754,7 @@ Les recettes du compte ne font pas l’objet d’une affectation ex ante entre l
 <!-- tableau id=p199-t233 pages=199 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-| Programme / Action | Programme / Action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Action | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 731 | Opérations en capital intéressant les participations financières de l’État (libellé modifié) | 14 000 000 000 | 1 400 000 000 |  | 14 000 000 000 | 1 400 000 000 |  |
 | › 01 Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 900 000 000 | 1 300 000 000 |  | 1 900 000 000 | 1 300 000 000 |  |
@@ -5931,7 +5931,7 @@ Ligne n° 94 : Cette recette se trouve inscrite en dépenses du programme du bud
 <!-- tableau id=p243-t233 pages=243 -->
 RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
-| Section / Programme / Action |  | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Section / Programme / Action |  | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section 1. Pensions civiles et militaires de retraite et allocations temporaires d’invalidité |  |  |  |  |  |  |  |
 | 741 | Pensions civiles et militaires de retraite et allocations temporaires d’invalidité | 40 633 400 000 | 42 098 208 548 |  | 40 633 400 000 | 42 098 208 548 |  |
@@ -6422,7 +6422,7 @@ Précisions méthodologiques : en ce qui concerne la prévision, les données du
 <!-- tableau id=p261-t221 pages=261 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 | 0 | 33 396 779 949 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 | 0 | 8 563 000 000 |
@@ -6904,7 +6904,7 @@ Précisions méthodologiques : les applications informatiques ne permettent pas 
 <!-- tableau id=p279-t221 pages=279 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 515 630 000 | 0 | 1 515 630 000 | 1 515 630 000 | 0 | 1 515 630 000 |
 | 02 | Cessations anticipées d’activité | 122 470 000 | 0 | 122 470 000 | 122 470 000 | 0 | 122 470 000 |
@@ -7427,7 +7427,7 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 <!-- tableau id=p299-t221 pages=299 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 756 018 889 | 756 018 889 |  | 756 018 889 | 756 018 889 |
 | 02 | Réparation |  | 1 965 000 000 | 1 965 000 000 |  | 1 965 000 000 | 1 965 000 000 |
@@ -7778,7 +7778,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- tableau id=p313-t233 pages=313 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 811 | Relations avec l’Union monétaire ouest-africaine (libellé modifié) | 0 | 0 |  | 0 | 0 |  |
 | › Titre 6 Dépenses d’intervention |  | 0 | 0 |  | 0 | 0 |  |
@@ -8004,7 +8004,7 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- tableau id=p325-t221 pages=325 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Relations avec l’Union monétaire ouest-africaine (libellé modifié) |  | 0 | 0 |  | 0 | 0 |
 | Totaux |  |  | 0 | 0 |  | 0 | 0 |
@@ -8624,7 +8624,7 @@ Le remboursement des avances consenties en 2005 et 2006 au budget annexe « Cont
 <!-- tableau id=p357-t233 pages=357 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-| Programme / Action | Programme / Action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Action | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 821 | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune (libellé modifié) | 13 600 000 000 | 14 000 000 000 |  | 13 600 000 000 | 14 000 000 000 |  |
 | › 01 Avances au titre du préfinancement des aides communautaires de la politique agricole commune |  | 13 500 000 000 | 14 000 000 000 |  | 13 500 000 000 | 14 000 000 000 |  |
@@ -9627,7 +9627,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- tableau id=p407-t233 pages=407 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Programme / Titre | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 822 | Télévision (libellé modifié) | 2 720 540 000 | 2 133 318 000 |  | 2 720 540 000 | 2 133 318 000 |  |
 | › Titre 7 Dépenses d’opérations financières |  | 2 720 540 000 | 2 133 318 000 |  | 2 720 540 000 | 2 133 318 000 |  |
@@ -10550,7 +10550,7 @@ Précision méthodologique : le chiffre d’affaires constitue les ressources to
 <!-- tableau id=p443-t221 pages=443 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radio France |  | 518 872 000 | 518 872 000 |  | 518 872 000 | 518 872 000 |
 | 02 | Radio France Internationale |  | 57 717 000 | 57 717 000 |  | 57 717 000 | 57 717 000 |
@@ -11113,7 +11113,7 @@ La prévision 2007 intègre une progression des émissions et recouvrements d’
 <!-- tableau id=p467-t233 pages=467 -->
 RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
-| Section / Programme / Action |  | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Section / Programme / Action |  | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section 1. Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  |  |  |  |  |
 | 832 | Avances aux collectivités et établissements publics, et à la | 6 800 000 | 6 800 000 |  | 6 800 000 | 6 800 000 |  |
@@ -11382,7 +11382,7 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 million
 <!-- tableau id=p481-t221 pages=481 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
 | 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
@@ -11822,7 +11822,7 @@ Source des données : DGCP / Comptabilité générale de l’État (Infocentre c
 <!-- tableau id=p499-t221 pages=499 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 73 400 000 000 | 73 400 000 000 |  | 73 400 000 000 | 73 400 000 000 |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers |  | 4 941 824 606 | 4 941 824 606 |  | 4 941 824 606 | 4 941 824 606 |
@@ -12013,7 +12013,7 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 <!-- tableau id=p507-t233 pages=507 -->
 RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
-| Section / Programme / Action | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Section / Programme / Action | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section 1. Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |  |  |  |  |  |
 | 851 | Prêts à des États étrangers, de la | 300 000 000 | 300 000 000 |  | 150 000 000 | 150 000 000 |  |
@@ -12957,7 +12957,7 @@ La baisse des recettes par rapport à 2006 est due à la diminution des encours 
 <!-- tableau id=p553-t233 pages=553 -->
 RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
-| Section / Programme / Action | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Section / Programme / Action | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section 1. Prêts et avances à des particuliers ou à des associations |  |  |  |  |  |  |  |
 | 861 | Prêts et avances à des particuliers ou à des associations | 10 950 000 | 930 000 |  | 10 950 000 | 930 000 |  |
@@ -13265,7 +13265,7 @@ Source des données : Minéfi : DGCP.
 <!-- tableau id=p567-t221 pages=567 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
@@ -13576,7 +13576,7 @@ Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi d
 <!-- tableau id=p581-t221 pages=581 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | Totaux |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |

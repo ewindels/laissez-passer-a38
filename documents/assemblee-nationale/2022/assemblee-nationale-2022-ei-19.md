@@ -306,7 +306,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t071 pages=17 -->
-| Article | Objet de l’article › d’assurance, couvrant les consommateurs, souscrits par voie électronique | Consultations obligatoires | Consultations facultatives |
+| Article | Objet de l’article d’assurance, couvrant les consommateurs, souscrits par voie électronique | Consultations obligatoires | Consultations facultatives |
 | --- | --- | --- | --- |
 | 9 | Aggravation des sanctions pour les pratiques commerciales déloyales |  |  |
 | › 10 | Sécurisation du remplissage à 100% des stockages |  |  |
@@ -323,7 +323,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t071 pages=18 -->
-| Article | Objet de l’article › historique du fournisseur défaillant | Consultations obligatoires | Consultations facultatives |
+| Article | Objet de l’article historique du fournisseur défaillant | Consultations obligatoires | Consultations facultatives |
 | --- | --- | --- | --- |
 | 18 | Suppression du guichet d’accès régulé à l'électricité nucléaire historique de mi- année |  |  |
 | › 19 | Validation du rehaussement du volume de l’accès régulé à l'électricité nucléaire historique |  |  |
@@ -562,7 +562,7 @@ Au regard des données chiffrées disponibles, il apparaît que les entreprises 
 Les données disponibles sur les effets des dispositifs précédents doivent être prises avec précaution cependant. En effet, les circonstances particulières de leur mise en œuvre, les évolutions de paramètres qui en ont modifié les limites et conditions de versement et l’absence de recul significatif sur les données ne permettent pas d’en tirer des conclusions générales sur les différents dispositifs, dont celui proposé diffère par ailleurs sur plusieurs points.
 
 <!-- tableau id=p028-t190 pages=28 -->
-|  | Tranche › d'effectifs › salariés | Montant total de prime PEPA versé | 2021 | 2021 › Montant moyen prime PEPA | Montant total de prime PEPA versé | 2022 | 2022 › Montant moyen prime PEPA |
+|  | Tranche d'effectifs salariés | Montant total de prime PEPA versé | 2021 | 2021 › Montant moyen prime PEPA | Montant total de prime PEPA versé | 2022 | 2022 › Montant moyen prime PEPA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 à 9 |  |  | 536 584 151 € | 786 € |  | 116 827 035 € | 703 € |
 | › 10 à 19 |  |  | 242 598 685 € | 703 € |  | 64 527 356 € | 618 € |
@@ -2158,7 +2158,7 @@ Le tableau 3 ci-dessous présente les effets de la mesure pour un retraité dont
 <!-- tableau id=p086-t246 pages=86 -->
 s’établissait à 1200 € en 2021.
 
-|  | Montant mensuel 2021 | Montant mensuel après revalorisation du 1er janvier 2022 | Montant mensuel après revalorisation du 1er juillet 2022 | Impact de la revalorisation de 4% au 1er juillet | Ecart entre le › montant de la › pension au › 31/12/21 et au › 01/07/22 |
+|  | Montant mensuel 2021 | Montant mensuel après revalorisation du 1er janvier 2022 | Montant mensuel après revalorisation du 1er juillet 2022 | Impact de la revalorisation de 4% au 1er juillet | Ecart entre le montant de la pension au 31/12/21 et au 01/07/22 |
 | --- | --- | --- | --- | --- | --- |
 | Pension de 1200€ (pension de base pour un assuré du secteur privé, ou pension totale pour un assuré du secteur public) | 1 200 € | 1 213 € | 1 262 € | 49 € | 62 € |
 <!-- /tableau -->
@@ -2179,7 +2179,7 @@ Les familles peuvent bénéficier de minima sociaux, si leur niveau de ressource
 <!-- tableau id=p087-t115 pages=87 -->
 3 ans, ou de deux enfants de plus de 14 ans) et pour 3 niveaux de ressources (revenu de chacun des parents équivalent à 0,5 Smic, à 1 Smic et à 2 Smic)
 
-| Couple avec deux enfants à charge dont 1 enfant | Depuis le 1er janvier 2022 › à moins de 3 ans et l'autre entre 3 et 6 ans | après revalorisation de 4% au 1er juillet 2022 › à moins de 3 ans et l'autre entre 3 et 6 ans | Impact de la revalorisation de 4% au 1er juillet 2022 › à moins de 3 ans et l'autre entre 3 et 6 ans |
+| Couple avec deux enfants à charge dont 1 enfant | Depuis le 1er janvier 2022 à moins de 3 ans et l'autre entre 3 et 6 ans | après revalorisation de 4% au 1er juillet 2022 à moins de 3 ans et l'autre entre 3 et 6 ans | Impact de la revalorisation de 4% au 1er juillet 2022 à moins de 3 ans et l'autre entre 3 et 6 ans |
 | --- | --- | --- | --- |
 | 0,5 Smic chacun | 525 € | 570 € | 45 € |
 | › PPA | 216 € | 248 € | 32 € |
@@ -2286,7 +2286,7 @@ L’application de ce coefficient de +4,0% aboutirait à une hausse de 5,98 % du
 <!-- pied-page: 90 -->
 
 <!-- tableau id=p090-t076 pages=90 -->
-| Avec › revalorisation › juillet 2021 |  | RS 2021 | Avec › revalorisation › BMAF cumulée › de 5,8% au 1er › juillet 2021 | Variation › RS22/RS21 |
+| Avec revalorisation juillet 2021 |  | RS 2021 | Avec revalorisation › BMAF cumulée de 5,8% au 1er juillet 2021 | Variation › RS22/RS21 |
 | --- | --- | --- | --- | --- |
 |  | Bourses |  |  |  |
 | › | Echelon 1 | 105 € | 111 € | 6 € |

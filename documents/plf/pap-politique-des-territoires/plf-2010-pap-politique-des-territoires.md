@@ -878,7 +878,7 @@ Lecture et pertinence : L’indicateur proposé permet de mesurer, à partir des
 <!-- tableau id=p036-t403 pages=36 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi |  | Emplois (ETPT) › Plafond › autorisé › pour 2009 | Demandés › pour 2010 | Variation › 2010/ 2009 | Crédits › Demandés › pour 2010 › (y.c. charges sociales) |
+| Catégorie d’emploi |  | Emplois (ETPT) › Plafond autorisé pour 2009 | Demandés pour 2010 | Variation › 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  | 96 | 80 | -16 | 6 895 690 |
 | Catégorie B |  | 21 | 25 | \+4 | 1 219 735 |
@@ -1074,7 +1074,7 @@ Les engagements CPER : En 2010, les AE FNADT prévues pour les engagements CPER 
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 344 557 161 |  |  | 337 065 958 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1374,7 +1374,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p049-t637 pages=49 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés › par les opérateurs (3) › contrats |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -1481,7 +1481,7 @@ Instruments de pilotage et d’étude
 <!-- tableau id=p051-t620 pages=51 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Attractivité économique et compétitivité des territoires | 137 200 000 | \+7 098 883 | 0 | \+144 298 883 | \+131 167 097 |
 | Développement solidaire et équilibré des territoires | 178 758 190 | \+7 665 282 | 0 | \+186 423 472 | \+200 184 864 |
@@ -1948,7 +1948,7 @@ Le plan chlordécone étant inscrit au PITE jusqu'en 2010, la prévision pour 20
 <!-- tableau id=p071-t173 pages=71 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 41 931 253 |  |  | 46 160 942 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |

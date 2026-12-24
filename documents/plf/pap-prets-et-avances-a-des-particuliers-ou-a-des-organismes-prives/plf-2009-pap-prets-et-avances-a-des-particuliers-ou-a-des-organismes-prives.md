@@ -278,7 +278,7 @@ PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ 
 <!-- tableau id=p017-t254 pages=17 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 |  |
@@ -292,7 +292,7 @@ PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ 
 <!-- tableau id=p017-t473 pages=17 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 |  |
@@ -311,7 +311,7 @@ PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ 
 <!-- tableau id=p018-t255 pages=18 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 50 000 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 150 000 |  |
@@ -325,7 +325,7 @@ PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ 
 <!-- tableau id=p018-t473 pages=18 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 50 000 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 150 000 |  |
@@ -515,7 +515,7 @@ Source des données : Ministère du budget : DGFiP.
 <!-- tableau id=p026-t173 pages=26 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 800 000 |  |  | 800 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -690,7 +690,7 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- tableau id=p033-t254 pages=33 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Totaux |  | 10 000 000 |  |
@@ -701,7 +701,7 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- tableau id=p033-t387 pages=33 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Totaux |  | 10 000 000 |  |
@@ -717,7 +717,7 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- tableau id=p034-t255 pages=34 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Totaux |  | 10 000 000 |  |
@@ -728,7 +728,7 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- tableau id=p034-t387 pages=34 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Totaux |  | 10 000 000 |  |
@@ -871,7 +871,7 @@ Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiem
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 10 000 000 |  |  | 10 000 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |

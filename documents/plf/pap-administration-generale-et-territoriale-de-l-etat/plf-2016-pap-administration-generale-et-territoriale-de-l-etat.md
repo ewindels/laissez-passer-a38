@@ -301,7 +301,7 @@ Par ailleurs, le programme 307 reçoit des déversements de crédits de fonction
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p015-t420 pages=15 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P307 – Administration territoriale | 1 693 067 | 0 | \+238 782 | 1 931 848 | \+14,1 % |
 | › P307_01 – Coordination de la sécurité des personnes et des biens | 156 673 | \+22 673 | \+27 689 | 207 035 | \+32,1 % |

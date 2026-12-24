@@ -746,7 +746,7 @@ Les Préfectures se sont très fortement mobilisées en 2012. En effet, 42 sites
 <!-- tableau id=p026-t254 pages=26 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2012 | 231 137 774 | 23 100 125 | 1 712 293 |  | 255 950 192 | 255 950 192 |
 | + |  | Consommation 2012 | 220 901 726 | 16 905 760 | -1 268 071 | 524 | 236 539 949 |  |
@@ -775,7 +775,7 @@ Consommations sur le titre 4 : 61
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2012 | 231 137 774 | 19 783 001 | 1 712 293 |  | 252 633 068 | 252 633 068 |
 | + |  | Consommation 2012 | 220 901 726 | 17 012 077 | 846 224 | 524 | 238 760 561 |  |
@@ -806,7 +806,7 @@ Consommations sur le titre 4 : 61
 <!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2011 | 228 851 672 | 26 085 886 | 1 840 110 |  |  | 256 777 668 | 256 777 668 |
 | + |  | Consommation 2011 | 224 040 138 | 20 179 155 | 1 904 855 | -2 643 |  |  | 246 121 505 |
@@ -827,7 +827,7 @@ Consommations sur le titre 4 : 61
 <!-- tableau id=p028-t508 pages=28 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2011 | 228 851 672 | 22 024 619 | 1 840 110 |  |  | 252 716 401 | 252 716 401 |
 | + |  | Consommation 2011 | 224 040 138 | 20 366 122 | 1 820 468 | -2 643 |  |  | 246 224 085 |
@@ -1215,7 +1215,7 @@ Le solde de la réserve de précaution en fin de gestion 2012 s’établit à 4,
 <!-- tableau id=p038-t356 pages=38 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1294,7 +1294,7 @@ Parmi les flux enregistrés en 2012 (4 925 entrées et 5 308 sorties), les dépa
 <!-- tableau id=p040-t162 pages=40 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux | 897 | 915 | 909 |
@@ -1339,7 +1339,7 @@ L’indicateur gérant-géré est présenté pour l’ensemble du ministère de 
 <!-- tableau id=p041-t137 pages=41 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2011 retraitée | 1 019,8 |
 | › | Exécution 2011 hors CAS Pensions | 1 029,1 |
@@ -2046,7 +2046,7 @@ Les mouvements de crédits de titre 6 sur l’action 5 sont principalement const
 <!-- tableau id=p056-t221 pages=56 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
-| Nature de la dépense | Réalisation 2011 (RAP 2011) › Autorisations d’engagement | Réalisation 2011 (RAP 2011) › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | Réalisation 2012 › Autorisations › d’engagement | Réalisation 2012 › Crédits de paiement |
+| Nature de la dépense | Réalisation 2011 (RAP 2011) › Autorisations d’engagement | Réalisation 2011 (RAP 2011) › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3-2) | 30 674 302 | 34 615 936 |  |  | 20 379 358 | 20 379 358 |
 | Dotations en fonds propres (titre 7-2) |  |  |  |  |  |  |
@@ -2061,7 +2061,7 @@ Les montants de la subvention pour charge de service public figurant dans le tab
 <!-- tableau id=p056-t498 pages=56 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -2310,7 +2310,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p062-t500 pages=62 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de la sécurité des personnes et des biens | 238 761 | \+22 036 | 260 796 | -10 121 | -8 447 |
 | 02 - Garantie de l’identité et de la nationalité, délivrance de titres | 659 282 | \+60 715 | 719 996 | -9 865 | -20 063 |
@@ -2334,7 +2334,7 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 <!-- tableau id=p063-t292 pages=63 unite="(en milliers d’euros)" -->
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2012 ont été conservées. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de la sécurité des personnes et des biens | 260 796 | \+116 114 | 376 911 | \+9 479 | -38 737 |
 | 02 - Garantie de l’identité et de la nationalité, délivrance de titres | 719 996 | \+113 349 | 833 345 | -1 113 | -6 570 |
@@ -2627,7 +2627,7 @@ La reconnaissance d’utilité publique est accordée, par décret en Conseil d�
 <!-- tableau id=p074-t255 pages=74 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis | Prévision LFI 2011 |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
 | + |  | Consommation 2011 |  |  |  | 74 861 323 |  | 74 861 323 |
@@ -2648,7 +2648,7 @@ La reconnaissance d’utilité publique est accordée, par décret en Conseil d�
 <!-- tableau id=p074-t493 pages=74 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis | Prévision LFI 2011 |  |  |  | 76 000 000 | 76 000 000 | 76 000 000 |
 | + |  | Consommation 2011 |  |  |  | 74 861 323 |  | 74 861 323 |
@@ -2870,7 +2870,7 @@ Pour les crédits de T2, le montant de la réserve était de 0,4 M€ (correspon
 Deux mouvements de fongibilité asymétrique de crédits ont été réalisés au cours de l’exercice 2012. Le premier mouvement, d’un montant de 18 M€, a été réalisé pour permettre aux préfectures de mettre en paiement les factures émises par leur routeur dans le cadre de la mise sous pli de la propagande électorale des élections présidentielle et législatives. En effet, traditionnellement, la mise sous pli de la propagande électorale est effectuée en régie par des agents de préfecture, éventuellement assistés de personnels extérieurs à l’administration : les dépenses résultant de ce mode de gestion sont imputées sur des crédits de personnel (titre 2). Cependant, depuis quelques années, de plus en plus de préfets décident de confier les travaux de mise sous pli à des sociétés de routage rémunérées sur des crédits de fonctionnement (hors titre 2). Cette tendance s’est confirmée en 2012 puisque près de la moitié des préfectures ont externalisé leurs travaux de mise sous pli (contre 19 en 2007). Cette situation a eu pour conséquence de diminuer les besoins des préfectures en crédits de titre 2 et d’accroître leurs besoins en crédits hors titre 2. Le second mouvement de fongibilité asymétrique (20 M€) a été réalisé pour permettre la mise en paiement des remboursements des dépenses de campagne des candidats aux élections législatives. Initialement, le montant des crédits devant être consacrés à ces paiements sur l’année 2012 ne devait pas dépasser 4,8 M€ (cf. 2007). Or, le calendrier d’examen des comptes retenu par la CNCCFP en 2012 s’est révélé beaucoup plus soutenu qu’en 2007 puisqu’au 31 décembre 2012, près du tiers des décisions avaient été rendues (pour un montant finalement arrêté à 20,1 M€) contre 10 % seulement en 2007. Pour ne pas retarder la mise en paiement de ces remboursements, il a été décidé d’utiliser la marge de crédits de titre 2 restés sans emploi pour mettre en paiement un maximum de remboursements avant la fin de l’exercice. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p081-t466 pages=81 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -2912,7 +2912,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p082-t290 pages=82 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux |  |  |  |
@@ -3436,7 +3436,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p096-t456 pages=96 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Financement des partis | 71 119 | 0 | 71 119 | -881 | -3 742 |
 | 02 - Organisation des élections | 283 831 | \+177 | 284 009 | -55 909 | \+200 923 |
@@ -3460,7 +3460,7 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 <!-- tableau id=p097-t143 pages=97 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Financement des partis | 71 119 | \+1 000 | 72 119 | \+119 | -2 742 |
 | 02 - Organisation des élections | 284 009 | \+3 584 | 287 592 | -53 747 | \+201 880 |
@@ -3696,7 +3696,7 @@ Mode de calcul : Enquête de recensement menée tous les ans auprès des directi
 <!-- tableau id=p104-t330 pages=104 -->
 indicateur transversal
 
-| Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité › heure | 2010 Réalisation › 14h17 › 24h04 | 2011 Réalisation › 12h51 › 30h46 | 2012 Prévision PAP 2012 › 13h › 28h | 2012 Prévision mi 2012 › 13h › 26h | 2012 Réalisation › 9h08 › 38h56 | 2013 Cible PAP 2012 › 13h › 26h |
+| Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité heure | 2010 Réalisation › 14h17 › 24h04 | 2011 Réalisation › 12h51 › 30h46 | 2012 Prévision PAP 2012 › 13h › 28h | 2012 Prévision mi 2012 › 13h › 26h | 2012 Réalisation › 9h08 › 38h56 | 2013 Cible PAP 2012 › 13h › 26h |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d’efficience bureautique | €/poste | 525 | 522 | 510 | 422 | 412 | 500 |
 | Nombre de postes bureautiques | Nombre | 189 285 | 181 559 | 186 874 | 180 934 | 184 458 | 186 874 |
@@ -3943,7 +3943,7 @@ Cette augmentation s’explique essentiellement par :
 <!-- tableau id=p110-t255 pages=110 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | Prévision LFI 2011 | 25 666 445 | 10 024 700 |  |  | 35 691 145 | 35 796 145 |
 | + |  | Consommation 2011 | 26 035 148 | 10 551 686 |  | 26 000 |  | 36 612 834 |
@@ -3966,7 +3966,7 @@ Cette augmentation s’explique essentiellement par :
 <!-- tableau id=p110-t511 pages=110 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | Prévision LFI 2011 | 25 666 445 | 10 024 700 |  |  | 35 691 145 | 35 796 145 |
 | + |  | Consommation 2011 | 26 035 148 | 11 719 783 |  | 26 000 |  | 37 780 931 |
@@ -4298,7 +4298,7 @@ L’intégralité des crédits de titre 2 mis en réserve a été dégelée en c
 <!-- tableau id=p118-t291 pages=118 -->
 Aucun mouvement de fongibilité asymétrique n’a été réalisé par le programme 216. DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -4376,7 +4376,7 @@ Le tableau ci-dessus est établi à périmètre constant. Il n’intègre pas le
 <!-- tableau id=p120-t162 pages=120 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 3 157 | 3 184 | 3 157 |
 | Services régionaux | 615 | 566 | 558 |
@@ -4409,7 +4409,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p120-t537 pages=120 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2011 retraitée | 241,7 |
 | › Exécution 2011 hors CAS Pensions | 240,9 |
@@ -5281,7 +5281,7 @@ Le tableau reproduit ci-dessous comporte deux erreurs
 <!-- tableau id=p140-t609 pages=140 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -5299,7 +5299,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p141-t150 pages=141 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-|  | 2011 (*) › Emplois sous › plafond › au 31 décembre › en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des transferts externes | Corrections techniques | Solde net des › créations ou › suppressions › d'emplois | 2012 › Emplois sous › plafond › au 31 décembre › en ETP |
+|  | 2011 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | 2012 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision |  | 214 |  |  |  | 0 | 214 |
 | Réalisation |  | 192 |  |  |  | 0 | 192 |
@@ -5508,7 +5508,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p146-t458 pages=146 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État-major | 59 785 | \+12 908 | 72 693 | -5 492 | \+21 334 |
 | 02 - Expertise, audit, prévision, études (ancien) |  |  |  |  | -10 736 |
@@ -5541,7 +5541,7 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 <!-- tableau id=p147-t143 pages=147 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État-major | 72 693 | \+746 | 73 439 | -5 484 | \+21 565 |
 | 02 - Expertise, audit, prévision, études (ancien) |  |  |  |  | -10 736 |

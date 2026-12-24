@@ -2613,7 +2613,7 @@ LES DÉPENSES DE L’ETAT
 <!-- tableau id=p123-t198 pages=123 -->
 Tableau n° 25 :  dépenses du budget général par nature (en Md€)
 
-|  | Exéc. 2022 | 2022 › format › 2023* | Exéc. 2023 | 2022-2023 › en Md€ | 2022-2023 › en % |
+|  | Exéc. 2022 | 2022 format › 2023* | Exéc. 2023 | 2022-2023 › en Md€ | 2022-2023 › en % |
 | --- | --- | --- | --- | --- | --- |
 | Titre 1 : Pouvoirs publics | 1,0 | 1,0 | 1,1 | 0,0 | 2,7 % |
 | Titre 2 : Personnel | 138,8 | 138,8 | 144,8 | 6,0 | 4,3 % |

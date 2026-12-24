@@ -840,7 +840,7 @@ Plus précisément, le niveau de dette cumulée résulte de la situation nette p
 <!-- tableau id=p025-t094 pages=25 -->
 Tableau 20 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par caisse ou régime (en €)
 
-| NOM DU RÉGIME | Situation nette au 31/12/2023 › (a) | Versements pour 2023 et antérieurs › (b) | Coût total de la mesure en 2024 › [c] | Versements de l'État pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 › (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
+| NOM DU RÉGIME | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'État pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- |
 | CNAM AM | -807 176 546,17 € | 55 172 223,10 € | 3 220 298 935,04 € | 3 116 168 752,41 € | -758 218 586,64 € |
 | › CNAM ATMP | -181 272 937,18 € | 1 738 716,04 € | 125 479 284,45 € | 130 790 315,92 € | -188 322 684,69 € |
@@ -879,7 +879,7 @@ Note de lecture : Les montants positifs désignent une dette de l’État vis-à
 <!-- tableau id=p025-t632 pages=25 -->
 Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par dispositif (en €)
 
-| DISPOSITIFS | Situation nette au 31/12/2023 › (a) | Versements pour 2023 et antérieurs › (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 › (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
+| DISPOSITIFS | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS | -251 866 050,74 € | -295 440 304,40 € | 44 040 645 087,28 € | 43 834 719 116,91 € | 249 500 224,03 € |
 | › 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES | 458 660 465,32 € | 14 857 173,63 € | 6 809 907 581,13 € | 6 547 894 927,59 € | 657 230 819,94 € |
@@ -895,7 +895,7 @@ Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2
 <!-- pied-page: PLFSS 2026 - Annexe 3 • 25 -->
 
 <!-- tableau id=p026-t054 pages=26-28 -->
-| DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2023 › (a) | Versements pour 2023 et antérieurs › (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 › (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
+| DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | -251 866 050,74 € | -295 440 304,40 € | 44 040 645 087,28 € | 43 834 719 116,91 € | 249 500 224,03 € |
 | › MISSION SANTE |  | 17 790 041,99 € | 0,00 € | 1 256 245 533,60 € | 1 089 180 000,00 € | 184 855 575,59 € |

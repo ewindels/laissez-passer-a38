@@ -1145,7 +1145,7 @@ déconcentrées
 <!-- tableau id=p041-t178 pages=41 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Revenu de solidarité active | 544 000 |  | \+947 | 544 947 | \+0,2 % |
 | 12 - Economie sociale et solidaire | 5 000 |  |  | 5 000 | 0 % |
@@ -1498,7 +1498,7 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 <!-- tableau id=p053-t254 pages=53 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des jeunes et des familles vulnérables (libellé modifié) |  | 9 608 199 | 9 608 199 |  |
 | 02 | Soutien en faveur des familles monoparentales |  | 0 | 0 |  |
@@ -1511,7 +1511,7 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 <!-- tableau id=p053-t429 pages=53 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des jeunes et des familles vulnérables (libellé modifié) |  | 9 608 199 | 9 608 199 |  |
 | 02 | Soutien en faveur des familles monoparentales |  | 0 | 0 |  |
@@ -1746,7 +1746,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p060-t311 pages=60 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -1762,7 +1762,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p060-t533 pages=60 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -1961,7 +1961,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p067-t423 pages=67 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | AFA - Agence française de l’adoption |  | 30 | 12 |  |  | 33 | 18 |  |  | 32 | 18 |  |
@@ -2124,7 +2124,7 @@ déconcentrées
 <!-- tableau id=p071-t178 pages=71 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Accompagnement des jeunes et des familles vulnérables (libellé modifié) | 9 608 |  | \+12 440 | 22 048 | \+129,5 % |
 | 02 - Soutien en faveur des familles monoparentales | 0 |  |  | 0 | non dotée en crédits directs |
@@ -2904,7 +2904,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p094-t311 pages=94 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 |  |  |
 | AE nouvelles pour 2014 | CP demandés sur AE nouvelles en 2014 | Estimation des CP 2015 sur AE nouvelles en 2014 | Estimation des CP 2016 sur AE nouvelles en 2014 | Estimation des CP au-delà de 2016 |
@@ -2918,7 +2918,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p094-t533 pages=94 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -3078,7 +3078,7 @@ Les titulaires de l’ASI peuvent également bénéficier depuis 2007 des compl�
 <!-- tableau id=p100-t436 pages=100 -->
 Le nombre de bénéficiaires de l’AAH s’élevait à 997 000 fin 2012 (DREES).
 
-| Déterminants de dépenses | 2008 › (constaté) | 2009 › (constaté) | 2010 › (constaté) | 2011 › (constaté) | 2012 › (constaté) | 2013 › (prévision) | 2014 › (prévision) |
+| Déterminants de dépenses | 2008 (constaté) | 2009 (constaté) | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (prévision) | 2014 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de bénéficiaires (tous régimes – France entière) | 848 800 | 883 300 | 914 950 | 956 600 | 997 000 | 1 012 900 | 1 028 200 |
 | Montant moyen mensuel de l'allocation | 565 | 595 | 619 | 623 | 666 | 670 | 680 |
@@ -3347,7 +3347,7 @@ déconcentrées
 <!-- tableau id=p108-t180 pages=108 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Évaluation et orientation personnalisée des personnes handicapées | 64 378 |  | \+62 299 | 126 677 | \+96,8 % |
 | 02 - Incitation à l’activité professionnelle | 2 706 564 |  | \+401 | 2 706 964 | \+0 % |
@@ -3681,7 +3681,7 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- tableau id=p122-t254 pages=122 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale |  | 1 942 841 | 1 942 841 |  |
 | 12 | Promotion des droits, prévention et lutte contre les violences sexistes |  | 13 897 922 | 13 897 922 |  |
@@ -3696,7 +3696,7 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- tableau id=p122-t502 pages=122 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale |  | 1 942 841 | 1 942 841 |  |
 | 12 | Promotion des droits, prévention et lutte contre les violences sexistes |  | 13 897 922 | 13 897 922 |  |
@@ -3716,7 +3716,7 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- tableau id=p123-t255 pages=123 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale |  | 1 893 858 | 1 893 858 |  |
 | 12 | Promotion des droits, prévention et lutte contre les violences sexistes |  | 14 672 739 | 14 672 739 |  |
@@ -3730,7 +3730,7 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- tableau id=p123-t474 pages=123 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale |  | 1 893 858 | 1 893 858 |  |
 | 12 | Promotion des droits, prévention et lutte contre les violences sexistes |  | 14 672 739 | 14 672 739 |  |
@@ -4207,7 +4207,7 @@ P333 Moyens mutualisés des administrations déconcentrées
 <!-- tableau id=p138-t180 pages=138 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | 1 943 | \+375 | \+4 728 | 7 046 | \+262,7 % |
 | 12 - Promotion des droits, prévention et lutte contre les violences sexistes | 13 898 | \+375 | \+4 728 | 19 001 | \+36,7 % |
@@ -4915,7 +4915,7 @@ Les trois directions d’appui que sont la direction des affaires financières, 
 <!-- tableau id=p162-t156 pages=162 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Emplois fonctionnels | 173 |  | -1 | -22 | -10 | 140 | 16 738 643 |
@@ -4950,7 +4950,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emplois fonctionnels | 17 | 10 | 3,6 | 7 |  |  | 3,1 | -10 |
 | A administratifs | 343 | 96 | 5,3 | 309 | 171 |  | 5,7 | -34 |
@@ -5734,7 +5734,7 @@ Les crédits alloués aux opérateurs pour 2014 comprennent :
 <!-- tableau id=p184-t462 pages=184 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | Agences régionales de santé |  | 8 897 |  |  |  | 9 038 |  |  |  | 8 888 |  |  |
@@ -6090,7 +6090,7 @@ P303 Immigration et asile
 <!-- tableau id=p190-t485 pages=190 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 10 - Fonctionnement des services | 21 670 |  | -18 240 | 3 430 | -84,2 % |
 | 11 - Systèmes d’information | 25 133 |  | -21 155 | 3 979 | -84,2 % |

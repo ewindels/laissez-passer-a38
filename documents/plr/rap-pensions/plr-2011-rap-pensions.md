@@ -166,7 +166,7 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t511 pages=8 -->
-| Section / Programme | Section / Programme | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Section / Programme | Section / Programme | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 |  | Section : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité | 48 200 989 133 | 48 440 875 836 | -239 886 703 |
 |  | Pensions civiles et militaires de retraite et allocations temporaires d’invalidité |  | 48 440 875 836 |  |
@@ -736,7 +736,7 @@ L'action de la DGFiP en termes de contrôle des versements au CAS pensions s'est
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2010 | 37 307 600 000 | 400 000 | 37 308 000 000 | 37 308 000 000 |
 | + |  | Consommation 2010 | 37 120 210 849 | 146 647 |  | 37 120 357 496 |
@@ -753,7 +753,7 @@ L'action de la DGFiP en termes de contrôle des versements au CAS pensions s'est
 <!-- tableau id=p026-t452 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2010 | 37 307 600 000 | 400 000 | 37 308 000 000 | 37 308 000 000 |
 | + |  | Consommation 2010 | 37 120 210 849 | 146 647 |  | 37 120 357 496 |
@@ -844,7 +844,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 38 803 890 922 | 38 803 890 922 | 38 803 890 922 |  |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 495 997 114 | 9 495 997 114 | 9 495 997 114 |  |  |
@@ -1630,7 +1630,7 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 <!-- tableau id=p051-t255 pages=51 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  |  | 1 736 261 332 |
@@ -1650,7 +1650,7 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 <!-- tableau id=p051-t493 pages=51 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  |  | 1 736 261 332 |
@@ -1733,7 +1733,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p054-t236 pages=54 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 772 589 589 | 1 772 589 589 | 1 772 589 589 |  |  |
 | 02 | Cessations anticipées d’activité |  |  |  |  |  |
@@ -2220,7 +2220,7 @@ MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS
 <!-- tableau id=p070-t255 pages=70 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2010 |  |  | 799 763 500 | 799 763 500 | 799 763 500 |
 | + |  | Consommation 2010 |  | 11 086 | 799 227 574 |  | 799 238 660 |
@@ -2245,7 +2245,7 @@ MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS
 <!-- tableau id=p070-t539 pages=70 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2010 |  |  | 799 763 500 | 799 763 500 | 799 763 500 |
 | + |  | Consommation 2010 |  | 11 086 | 799 227 574 |  | 799 238 660 |
@@ -2324,7 +2324,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p073-t236 pages=73 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 799 467 072 | 799 467 072 | 799 467 072 |  |  |
 | 02 | Réparation | 1 679 176 094 | 1 679 176 094 | 1 679 176 094 |  |  |

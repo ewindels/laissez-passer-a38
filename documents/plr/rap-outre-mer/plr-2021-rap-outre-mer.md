@@ -2141,7 +2141,7 @@ Le programme 138 « Emploi outre-mer » vise à soutenir la politique de l'emp
 <!-- tableau id=p059-t644 pages=59 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LADOM - L'agence de l'Outre-mer pour la mobilité | Réalisation 2020 | 0 | 127 | 10 | 10 | 0 | 6 |
 | + | Prévision 2021 | 0 | 127 | 15 | 15 | 0 | 8 |

@@ -320,7 +320,7 @@ Le montant en dépenses complètes de la mission s’établit à 1,5 Md€, cont
 <!-- tableau id=p018-t259 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 104 – Intégration et accès à la nationalité française | 188 554 |  | \+25 072 | 213 626 | \+13,3 % | 273 252 | -21,8 % |
 | › 104_11 – Accueil des étrangers primo arrivants | 124 312 |  | \+748 | 125 060 | \+0,6 % | 173 524 | -27,9 % |

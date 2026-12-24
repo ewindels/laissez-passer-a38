@@ -2792,7 +2792,7 @@ Pour les autres transferts de moindre montant, ils résultent principalement de 
 <!-- tableau id=p075-t189 pages=75 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | EPIDE - Etablissement pour l'insertion dans l'emploi | Réalisation 2020 | 0 | 1 053 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 1 090 | 0 | 0 | 0 | 0 |
@@ -5998,7 +5998,7 @@ En dehors des subventions pour charges de services publics versés à Pôle empl
 <!-- tableau id=p159-t374 pages=159 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFPA - Agence nationale pour la formation professionnelle des adultes | Réalisation 2020 | 0 | 5 985 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 5 985 | 0 | 0 | 0 | 0 |
@@ -7615,7 +7615,7 @@ Ont également été imputées comme subventions pour charges de service public,
 <!-- tableau id=p205-t209 pages=205 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANACT - Agence nationale pour l'amélioration des conditions de travail | Réalisation 2020 | 0 | 68 | 6 | 2 | 0 | 0 |
 | + | Prévision 2021 | 0 | 68 | 9 | 3 | 0 | 0 |
@@ -10145,7 +10145,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p263-t641 pages=263 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | Réalisation 2020 | 1 | 87 | 15 | 0 | 4 | 0 |
 | + | Prévision 2021 | 3 | 86 | 10 | 5 | 0 | 0 |

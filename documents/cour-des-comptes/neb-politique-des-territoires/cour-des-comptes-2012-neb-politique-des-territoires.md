@@ -590,7 +590,7 @@ La mission ne compte aucune dépense de guichet ni réglementée. Elle ne compre
 <!-- tableau id=p024-t246 pages=24 -->
 Répartition des dépenses d’intervention par catégories
 
-| Dépenses › discrétionnaires | Liste | Montant 2012 › (M€) |
+| Dépenses discrétionnaires | Liste | Montant 2012 (M€) |
 | --- | --- | --- |
 | PITE Versement de la PAT Financement des pôles d'excellence rurale FNADT CPER FNADT hors CPER | actions | 48,70 |
 | › |  | 28,39 |

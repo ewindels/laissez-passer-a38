@@ -691,7 +691,7 @@ Source : MAAF-DGER et MEN-DEPP.
 <!-- tableau id=p023-t567 pages=23 -->
 Taux d'insertion professionnelle
 
-| Insertion à 7 mois (enquête 2018 sur les sortants des classes terminales de la › voie scolaire de l'enseignement technique agricole en 2017) | Taux d'emploi des sortants de l'enseignement technique agricole* › Hommes | Taux d'emploi des sortants de l'enseignement technique agricole* › Femmes | Taux d'emploi des sortants de l'enseignement technique agricole* › Ensemble |
+| Insertion à 7 mois (enquête 2018 sur les sortants des classes terminales de la voie scolaire de l'enseignement technique agricole en 2017) | Taux d'emploi des sortants de l'enseignement technique agricole* › Hommes | Taux d'emploi des sortants de l'enseignement technique agricole* › Femmes | Taux d'emploi des sortants de l'enseignement technique agricole* › Ensemble |
 | --- | --- | --- | --- |
 | BTSA | 75,5% | 66,1% | 71,5% |
 | › Bac pro | 67,9% | 59,6% | 63,0% |
@@ -1794,7 +1794,7 @@ Le premier indicateur est repris du programme 150 « Formations supérieures et
 <!-- tableau id=p053-t166 pages=53 -->
 Indicateur 1.1 - Pourcentage d'une classe d'âge titulaire d'un diplôme de l'enseignement supérieur par sexe :
 
-|  | unité de mesure | périodicité de mesure | 2009 › réalisé | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé |
+|  | unité de mesure | périodicité de mesure | 2009 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble (hommes+ femmes) | % | annuelle | 43,0 | 46,0 | 47,7 | 48,5 | 49,2 | 50,4 | 51,3 |
 | Etudiants | % | annuelle | 37,2 | 40,0 | 41,3 | 42,3 | 42,4 | 43,8 | 45,0 |

@@ -849,7 +849,7 @@ Au RAP2017, les dépenses complètes du programme sont en légère hausse de 2 %
 <!-- tableau id=p030-t163 pages=30-31 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 142 – Enseignement supérieur et recherche agricoles | 329 682 | 0 | -2 182 | 327 500 | -0,7 % | 344 716 | -5 % |
 | › 142_01 – Enseignement supérieur | 296 145 | -87 748 | -9 919 | 198 478 | -33 % | 211 066 | -6 % |
@@ -20419,7 +20419,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p502-t512 pages=502 -->
 AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2017 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 180 074 745 | 0 | 0 | 161 092 515 | -18 982 230 | 180 074 745 | 0 | 166 701 387 | -13 373 358 |
 | Total |  | 180 074 745 | 0 | 0 | 161 092 515 | -18 982 230 | 180 074 745 | 0 | 166 701 387 | -13 373 358 |
@@ -20600,7 +20600,7 @@ En parallèle, les actions de recherche concernant les phases de collecte et de 
 <!-- tableau id=p507-t162 pages=507 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2017 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LF › (5) = (3) +(4 - (1) - (2) | CP › Prévision LFI I › ) (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LF (5) = (3) +(4 - (1) - (2) | CP › Prévision LFI I › ) (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences du vivant | 7 775 100 | 0 | 0 | 7 239 950 | -535 150 | 7 775 100 | 0 | 7 506 041 | -269 059 |
 | Total |  | 7 775 100 | 0 | 0 | 7 239 950 | -535 150 | 7 775 100 | 0 | 7 506 041 | -269 059 |
@@ -20676,7 +20676,7 @@ En 2017, des travaux menés ont porté sur le développement de nouvelles métho
 <!-- tableau id=p508-t419 pages=508 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2017 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences et techniques de l'information et de la communication | 6 349 900 | 0 | 0 | 5 383 351 | -966 549 | 6 349 900 | 0 | 5 872 012 | -477 888 |
 | Total |  | 6 349 900 | 0 | 0 | 5 383 351 | -966 549 | 6 349 900 | 0 | 5 872 012 | -477 888 |
@@ -20753,7 +20753,7 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- tableau id=p510-t325 pages=510 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2017 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale dans le domaine aérospatial | 152 756 714 | 0 | 0 | 136 115 640 | -16 641 074 | 152 756 714 | 0 | 140 536 177 | -12 220 537 |
 | Total |  | 152 756 714 | 0 | 0 | 136 115 640 | -16 641 074 | 152 756 714 | 0 | 140 536 177 | -12 220 537 |
@@ -20835,7 +20835,7 @@ En parallèle, les actions de recherche concernant la détection d’explosifs e
 <!-- tableau id=p512-t163 pages=512 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2017 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) +(4) - (1) - (2) | CP › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Autres recherches et développements technologiques duaux | 13 193 031 | 0 | 0 | 12 353 574 | -839 457 | 13 193 031 | 0 | 12 787 157 | -405 874 |
 | Total |  | 13 193 031 | 0 | 0 | 12 353 574 | -839 457 | 13 193 031 | 0 | 12 787 157 | -405 874 |

@@ -816,7 +816,7 @@ En prenant en compte les dépenses exécutées sur la mission Plan de relance, l
 <!-- tableau id=p044-t182 pages=44 -->
 Tableau n° 14 : Exécution des crédits d’investissement
 
-| En M€ | Exécution 2020 › AE | Exécution 2020 › CP | LFI pour 2021 › AE | LFI pour 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | Taux d’exécution des CP ouverts en › LFI |
+| En M€ | Exécution 2020 › AE | Exécution 2020 › CP | LFI pour 2021 › AE | LFI pour 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 168,17 | 170,8 | 191,04 | 194,65 | 186,32 | 184,88 | 94,98% |
 | P 176 | 187,61 | 218,04 | 198,99 | 195,08 | 200,93 | 185,25 | 94,96% |

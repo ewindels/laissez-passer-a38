@@ -875,7 +875,7 @@ La Caisse de Prévoyance et de Retraite du Personnel Ferroviaire (nouvelle déno
 Les crédits inscrits sur cette action financent la dotation d’équilibre versée par l’État à la CRPF. Le montant de cette subvention est calculé sur la base du compte de résultat prévisionnel de la caisse figurant ci-dessous. Les charges de pensions et les produits de cotisations sont les éléments principaux de ce compte de résultat.
 
 <!-- tableau id=p030-t626 pages=30 -->
-| Charges | Charges › LFI 2023(A) | Charges › Exécution (B) | Charges › Écarts › (A – B) | Produits | Produits › LFI 2023 (A) | Produits › Exécution (B) | Produits › Écarts › (A – B) |
+| Charges | Charges › LFI 2023(A) | Charges › Exécution (B) | Charges › Écarts (A – B) | Produits | Produits › LFI 2023 (A) | Produits › Exécution (B) | Produits › Écarts (A – B) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Masse des pensions | 5471,5 | 5384,6 | -86,9 | Masse des cotisations | 1915,0 | 1988,8 | 73,8 |
 | Gestion administrative | 26,1 | 27,1 | 1,1 | Subvention de l’État | 3450,1 | 3245,8 | -205,9 |
@@ -1385,7 +1385,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p043-t461 pages=43 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENIM - Etablissement national des invalides de la marine | 0 | 281 | 0 | 0 | 0 | 0 |
 | + | 0 | 290 | 0 | 0 | 0 | 0 |
@@ -1449,7 +1449,7 @@ La maîtrise des dépenses de gestion est un objectif prioritaire pour l’Énim
 <!-- tableau id=p045-t581 pages=45 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 21 766 | 21 766 |  |  |  |  |
 | › Transferts | 21 766 | 21 766 |  |  |  |  |

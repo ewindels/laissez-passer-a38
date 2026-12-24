@@ -372,7 +372,7 @@ De plus, à travers l’Agence française pour les investissements internationau
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2008 |  | 8 250 000 |  | 107 020 000 | 115 270 000 | 115 270 000 |
 | + |  | Consommation 2008 |  | 9 300 749 |  | 89 603 209 |  | 98 903 958 |
@@ -389,7 +389,7 @@ De plus, à travers l’Agence française pour les investissements internationau
 <!-- tableau id=p020-t441 pages=20 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2008 |  | 8 250 000 |  | 129 020 000 | 137 270 000 | 137 270 000 |
 | + |  | Consommation 2008 |  | 8 563 763 |  | 137 846 692 |  | 146 410 455 |
@@ -573,7 +573,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p025-t342 pages=25-27 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (20)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730306 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse | 200 | 185 | 190 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -691,7 +691,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (20)
 <!-- tableau id=p028-t150 pages=28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 080206 | Crédit d’impôt "anti-délocalisation" pour les entreprises implantées dans des zones d’emploi en grande difficulté | 143 | 200 | 140 |
 |  | Taxe professionnelle |  |  |  |
@@ -746,7 +746,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p029-t137 pages=29 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 220101 | Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine | 125 | 150 | 115 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -771,7 +771,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p030-t236 pages=30 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires | 129 772 551 | 155 485 927 | 162 055 717 | 128 232 411 | 134 889 570 |
 | 02 | Développement solidaire et équilibré des territoires | 179 784 319 | 246 080 630 | 253 106 668 | 207 362 810 | 214 483 293 |
@@ -1047,7 +1047,7 @@ L’analyse des résultats des deux indicateurs de cet objectif met en exergue l
 <!-- tableau id=p038-t504 pages=38 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 236 856 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -1250,7 +1250,7 @@ En 2009, les AE prévues pour les engagements CPER correspondaient à la couvert
 <!-- tableau id=p043-t184 pages=43 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 369 240 344 |  |  |  |  |  |  |
 |  | 358 140 554 |  |  |  |  |  |  |
@@ -1477,7 +1477,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p051-t165 pages=51 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › Total |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -1628,7 +1628,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p054-t259 pages=54 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Attractivité économique et compétitivité des territoires | 155 485 927 | \+6 569 790 | 162 055 717 | \+30 888 620 | \+4 376 030 |
 | Développement solidaire et équilibré des territoires | 246 080 630 | \+7 026 038 | 253 106 668 | \+52 921 804 | \+33 019 110 |
@@ -1641,7 +1641,7 @@ Modalités de déversement
 Au sein du programme « Impulsion et coordination de la politique d’aménagement du territoire », l’action « Instruments de pilotage et d’étude » regroupe l’ensemble des crédits de personnel et de fonctionnement nécessaires à la mise en œuvre du programme ainsi que les crédits de rémunération et d’études de la mission «  Région-Capitale ». Les crédits de l’action « Instruments de pilotage et d’étude » sont ventilés dans les deux autres actions du programme, à l’exception des crédits de personnels et de fonctionnement  de la DATAR dédiés à l’activité d’études et d’évaluation et des crédits de rémunération et d’études de la mission Région-Capitale. En ce qui concerne le personnel, les crédits ont été répartis en fonction du temps passé par les 148 ETPT de la DATAR dans les différentes actions du programme. Les ETPT de la mission Région-Capitale et leur masse salariale ne sont pas concernés par cette répartition et restent  sur l’action soutien. Pour les crédits de fonctionnement, il a été tenu compte des agents mis à disposition. Les crédits ont donc été ventilés au prorata de l’ensemble des agents de la DATAR (hors mission région-capitale). DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p054-t534 pages=54 -->
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Attractivité économique et compétitivité des territoires | 162 055 717 |  | 162 055 717 | \+28 856 270 | \+4 376 030 |
 | Développement solidaire et équilibré des territoires | 253 106 668 |  | 253 106 668 | \+49 854 154 | \+33 019 110 |
@@ -1799,7 +1799,7 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- tableau id=p061-t255 pages=61 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Le Rhin et la bande rhénane - Alsace | Prévision LFI 2008 | 104 690 | 30 000 | 18 869 | 153 559 | 1 136 059 |
 | + |  | Consommation 2008 | 54 390 |  | 19 248 |  | 73 638 |
@@ -1824,7 +1824,7 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- tableau id=p061-t539 pages=61 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Le Rhin et la bande rhénane - Alsace | Prévision LFI 2008 | 222 368 | 12 000 | 17 009 | 251 377 | 251 377 |
 | + |  | Consommation 2008 | 95 278 |  | 145 816 |  | 241 094 |
@@ -1946,7 +1946,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p064-t236 pages=64 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | 2 829 368 | 12 937 997 | 12 937 997 |  |  |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse | 60 565 643 | 82 122 143 | 82 122 143 |  |  |
@@ -2455,7 +2455,7 @@ Pour cet axe étaient prévus des crédits d’intervention à hauteur de 3 474 
 <!-- tableau id=p085-t152 pages=85 -->
 La programmation initiale des MAE porte sur 2,9M€ qui ont été engagées au bénéfice de l’ASP. La contractualisation s’établit comme suit :
 
-| GENERAL | MPH › HE1 | HE2 | Mesure prairie à forte valeur › biologique "pâturage et fauche" › HE2 | HE3 | Mesure prairie à forte valeur › biologique "fauche dominante" › HE3 | Mesure RTA › HE4 | Mesure › "Râle des genêts" › RA2 | Mesure › "mizottes" › MI2 | Total |
+| GENERAL | MPH › HE1 | HE2 | Mesure prairie à forte valeur biologique "pâturage et fauche" › HE2 | HE3 | Mesure prairie à forte valeur biologique "fauche dominante" › HE3 | Mesure RTA › HE4 | Mesure › "Râle des genêts" › RA2 | Mesure › "mizottes" › MI2 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charente-Maritime | 319,58 |  | 291,44 |  | 81,08 | 38,41 | 0 | 28,93 | 759,44 |
 | Deux-Sèvres | 382,89 |  | 303,07 |  | 8,24 | 29,32 | 15,63 | 0 | 739,15 |
@@ -2589,7 +2589,7 @@ logements vides, bâtiments non concernés (hangar, ruine, …), abandon après 
 Informations complémentaires : Intégrée au PITE au cours de l’année 2009, l’action 8 comporte désormais un volet performance dont les premiers résultats peuvent d’ores et déjà être présentés : Les indicateurs nationaux de performance retenus pour l’action 8 du PITE sont relatifs aux programmes de santé « jardins familiaux » :
 
 <!-- tableau id=p092-t215 pages=92 -->
-|  | Unité | 2008 › réalisation | 2009 › Prévision PAP | 2009 › Prévision actualisée | 2009 › réalisation | 2010 › Cible |
+|  | Unité | 2008 réalisation | 2009 › Prévision PAP | 2009 › Prévision actualisée | 2009 › réalisation | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux cumulé de foyers enquêtés par rapport à la cible tri-annuelle des foyers à risque d’exposition élevée identifiés | % | 9% | 9% | 45% | 75% | 90% |
 | › Taux cumulé de foyers reconnus en situation de surexposition ayant fait l’objet de mesures d’accompagnement | % | 0% | 0% | 80% | 1% | 100% |

@@ -310,7 +310,7 @@ Sur le périmètre de la mission, le programme 334 « Livre et industries cultur
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p017-t209 pages=17 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P180 – Presse | 256 231 |  | \+5 004 | 261 235 | \+2 % |
 | › P180_01 – Relations financières avec l'AFP | 127 476 |  | \+153 | 127 629 | \+0,1 % |
@@ -1624,7 +1624,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 <!-- tableau id=p062-t345 pages=62 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 › sur AE antérieures à 2016 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
 | 66 790 882 | 12 621 485 | 11 597 000 | 23 895 625 | 18 676 772 |
 | AE nouvelles pour 2016 | CP demandés sur AE nouvelles en 2016 | Estimation des CP 2017 sur AE nouvelles en 2016 | Estimation des CP 2018 sur AE nouvelles en 2016 | Estimation des CP au-delà de 2018 |

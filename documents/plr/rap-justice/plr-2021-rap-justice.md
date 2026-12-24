@@ -3775,7 +3775,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p102-t432 pages=102 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 54 | 0 | 0 | 0 | 0 |
@@ -5802,7 +5802,7 @@ Le nombre d'apprentis pour l'année scolaire 2020-2021 est de 132, représentant
 <!-- tableau id=p153-t310 pages=153 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (ETP) |  | 42 753 |
 | Effectifs gérants | 948 | 2,22% |
@@ -6970,7 +6970,7 @@ Outre la subvention pour charges de service public versée à l’École nationa
 <!-- tableau id=p182-t189 pages=182 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENAP - École nationale de l'administration pénitentiaire | Réalisation 2020 | 0 | 262 | 3 | 0 | 3 | 0 |
 | + | Prévision 2021 | 0 | 267 | 0 | 0 | 0 | 0 |
@@ -8245,7 +8245,7 @@ Ces apprentis, dont l’âge moyen est de 22,8 ans, préparent, pour une majorit
 <!-- tableau id=p213-t405 pages=213 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés |  | Effectifs gérés en physiques › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés |  | Effectifs gérés en physiques (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 |  | ETP | 9 441 |
 | Effectifs gérants administrant et gérant | 289,74 | 3,07% |
@@ -13140,7 +13140,7 @@ Concernant l’APIJ et le GIP MRDJ, les différences entre les prévisions LFI 2
 <!-- tableau id=p335-t575 pages=335 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | APIJ - Agence publique pour l'immobilier de la Justice | Réalisation 2020 | 0 | 127 | 1 | 0 | 1 | 0 |
 | + | Prévision 2021 | 0 | 140 | 2 | 0 | 0 | 0 |

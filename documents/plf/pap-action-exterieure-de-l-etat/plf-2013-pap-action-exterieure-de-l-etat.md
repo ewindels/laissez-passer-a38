@@ -1380,7 +1380,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p045-t488 pages=45 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -1409,7 +1409,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p046-t137 pages=46 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 422 | 156 | 9 | 407 |  | 2 | 9 | -15 |
 | Titulaires et CDI dans le réseau | 0 |  | 8,5 | 0 |  | 6 | 8,5 | 0 |
@@ -2945,7 +2945,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p083-t147 pages=83 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de l’action diplomatique | 89 281 161 | \+79 321 343 |  | 168 602 504 | 151 629 336 |
 | 02 - Action européenne | 49 876 495 | \+10 431 185 |  | 60 307 680 | 62 963 481 |
@@ -3524,7 +3524,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p100-t471 pages=100 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)-(4)-(0) |  |
 | Titulaires et CDI en administration centrale | 103 | 105 |  | 0 | 0 | \+2 | 8 182 005 |
@@ -3986,7 +3986,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p114-t303 pages=114 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures › à 2013 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
 | 31/12/2012 |  |  |  |  |
 |  | 0 |  |  |  |
@@ -4799,7 +4799,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p134-t405 pages=134 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -5345,7 +5345,7 @@ développement
 <!-- tableau id=p148-t147 pages=148 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Animation du réseau | 47 569 501 | \+37 174 933 | \+15 491 965 | 100 236 399 | 100 983 082 |
 | 02 - Coopération culturelle et promotion du français | 77 314 600 | \+29 704 627 | \+16 766 521 | 123 785 748 | 130 763 371 |
@@ -5676,7 +5676,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p161-t400 pages=161 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -5705,7 +5705,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p162-t137 pages=162 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 99 | 14 | 9 | 94 |  | 0 | 9 | -5 |
 | Titulaires et CDI dans le réseau | 195 |  | 8,5 | 191 |  | 2 | 8,5 | -4 |
@@ -6336,7 +6336,7 @@ développement
 <!-- tableau id=p180-t171 pages=180 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Offre d’un service public de qualité aux Français à l’étranger | 201 322 809 |  | \+79 529 051 | 280 851 860 | 277 938 272 |
 | 02 - Accès des élèves français au réseau AEFE | 110 300 000 |  |  | 110 300 000 | 125 500 000 |

@@ -3933,7 +3933,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p092-t714 pages=92-93 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Traitement et jugement des contentieux civils | 949 969 | \+458 483 | \+41 973 | 1 450 425 | \+52,7 % |
 | 02 - Conduite de la politique pénale et jugement des affaires pénales | 1 002 540 | \+584 077 | \+79 558 | 1 666 175 | \+66,2 % |
@@ -3955,7 +3955,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p093-t370 pages=93 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Traitement et jugement des contentieux civils | 929 102 | \+458 685 | \+34 666 | 1 422 452 | \+53,1 % |
 | 02 - Conduite de la politique pénale et jugement des affaires pénales | 967 159 | \+586 140 | \+79 607 | 1 632 905 | \+68,8 % |
@@ -6242,7 +6242,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p148-t604 pages=148 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Garde et contrôle des personnes placées sous main de justice | 1 951 409 | \+201 868 | \+101 060 | 2 254 337 | \+15,5 % |
 | 02 - Accueil et accompagnement des personnes placées sous main de justice | 1 023 305 | \+53 361 | \+23 199 | 1 099 864 | \+7,5 % |
@@ -6260,7 +6260,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p149-t223 pages=149 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Garde et contrôle des personnes placées sous main de justice | 1 932 001 | \+244 488 | \+97 403 | 2 273 891 | \+17,7 % |
 | 02 - Accueil et accompagnement des personnes placées sous main de justice | 942 401 | \+52 396 | \+16 283 | 1 011 080 | \+7,3 % |
@@ -7872,7 +7872,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p189-t173 pages=189 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre des décisions judiciaires (libellé modifié) | 655 425 | \+127 758 | \+28 967 | 812 149 | \+23,9 % |
 | 03 - Soutien | 98 736 | -98 736 |  | 0 | -100 % |
@@ -7887,7 +7887,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p189-t416 pages=189 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre des décisions judiciaires (libellé modifié) | 630 825 | \+127 070 | \+25 099 | 782 994 | \+24,1 % |
 | 03 - Soutien | 104 573 | -104 573 |  | 0 | -100 % |
@@ -9118,7 +9118,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p222-t577 pages=222 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aide juridictionnelle | 345 406 |  | \+27 037 | 372 443 | \+7,8 % |
 | 02 - Développement de l'accès au droit et du réseau judiciaire de proximité | 5 499 |  | \+10 176 | 15 675 | \+185,1 % |
@@ -9137,7 +9137,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p223-t223 pages=223 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aide juridictionnelle | 360 474 |  | \+21 647 | 382 121 | \+6 % |
 | 02 - Développement de l'accès au droit et du réseau judiciaire de proximité | 4 834 |  | \+8 376 | 13 210 | \+173,3 % |
@@ -10033,7 +10033,7 @@ Titre 2 : La réserve de précaution a été modifiée par le dégel de 503 938 
 <!-- tableau id=p246-t264 pages=246 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation |  | LFI › 2014 |  | Transferts › de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation |  | LFI › 2014 |  | Transferts de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  |  | 2 |  |  | 3 |  | 4 |  |  |  | 5 |  | 5 | - (3 + 4) |  |
 | Magistrats de l'ordre judiciaire |  |  |  |  |  |  | 195 |  |  | 197 |  |  |  |  |  | 200 |  | \+3 | 23 785 236 |
@@ -11452,7 +11452,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p281-t606 pages=281 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État major | 9 664 | \+5 674 |  | 15 338 | \+58,7 % |
 | 02 - Activité normative | 22 787 |  | -22 787 | 0 | -100 % |
@@ -11473,7 +11473,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p282-t223 pages=282 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État major | 10 097 | \+6 114 |  | 16 212 | \+60,6 % |
 | 02 - Activité normative | 22 796 |  | -22 796 | 0 | -100 % |
@@ -11941,7 +11941,7 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- tableau id=p296-t148 pages=296 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 |  |  | LFI › 2014 |  | Transferts › de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 |  |  | LFI › 2014 |  | Transferts de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  |  | 2 |  |  | 3 |  | 4 |  |  |  |  | 5 |  | 5 | - (3 + 4) |  |
 | Magistrats de l'ordre judiciaire |  |  |  |  |  |  | 3 |  |  | 3 |  |  |  |  |  |  | 3 |  | 0 | 143 260 |

@@ -2879,7 +2879,7 @@ Prestations sociales (D62+D632)
 <!-- pied-page: 87 -->
 
 <!-- tableau id=p087-t071 pages=87 -->
-| Évolution annuelle en % › Rémunération des salariés (D1) › Consommations intermédiaires (P2) › Transferts courants (D7) (*) › Transferts en capital (D9) (*) | 2019 › ns | 2020 › ns | 2021 › ns | 2022 › ns | 2023 › ns | 2024 › ns |
+| Évolution annuelle en % › Rémunération des salariés (D1) › Consommations intermédiaires (P2) › Transferts courants (D7) (*) › Transferts en capital (D9) (*) | 2019 ns | 2020 ns | 2021 ns | 2022 ns | 2023 ns | 2024 ns |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition nette d'actifs non financiers (P5+NP) | ns | ns | ns | ns | ns | ns |
 | Autres dépenses (1) (*) | ns | ns | ns | ns | ns | ns |

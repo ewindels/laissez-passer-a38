@@ -670,7 +670,7 @@ Source : Cour des comptes d’après données du SRE
 <!-- tableau id=p033-t207 pages=33 -->
 Tableau n° 10 :  Entrées et sorties de pensions militaires en 2020 et 2021, en écart à la LFI 2021
 
-|  |  |  | 2020 › LFI 2021 | 2020 | 2020 › Exécution |  | 2021 › LFI 2021 | 2021 › E | 2021 › xécution* |  | Ecart à la › LFI 2021 |
+|  |  |  | 2020 › LFI 2021 | 2020 | 2020 › Exécution |  | 2021 › LFI 2021 | 2021 › E | 2021 › xécution* |  | Ecart à la LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entrées de pensions de droit direct |  |  | 12 500 |  | 12 100 |  | 12 000 |  | 12 500 |  | 100 |
 | Entrées de pensions de droit dérivé |  |  | 8 200 |  | 8 100 |  | 8 000 |  | 7 500 |  | -600 |
@@ -763,7 +763,7 @@ S’agissant du reste des dépenses, on constate une sous-exécution de 0,2 M€
 <!-- tableau id=p036-t250 pages=36 -->
 Tableau n° 12 : Les dépenses du programme 743
 
-| Les dépenses de la section 3 (M€) | 2020 › Exécution › 2020 | 2021 › Prévision › LFI 2021 | 2021 › Exécution › 2021 | 2021 › Écart à › la LFI |
+| Les dépenses de la section 3 (M€) | 2020 › Exécution › 2020 | 2021 › Prévision › LFI 2021 | 2021 › Exécution › 2021 | 2021 › Écart à la LFI |
 | --- | --- | --- | --- | --- |
 | Action 1 Reconnaissance de la Nation | 692 | 646 | 640 | -5,6 |
 | Action 2 Réparation | 918 | 851 | 852 | 0,9 |
@@ -942,7 +942,7 @@ Par ailleurs, le calcul fait pour le régime des ouvriers des établissements in
 <!-- tableau id=p044-t308 pages=44 -->
 Tableau n° 15 :  Besoin de financement actualisé des pensions de la fonction publiques d’État et des pensions des ouvriers d’État
 
-|  | Fonctionnaires civils et militaires de l’État › Fonctionnaires de La Poste | Fonctionnaires civils et militaires de l’État › Fonctionnaires hors La Poste | Ouvriers › d’État | Total |
+|  | Fonctionnaires civils et militaires de l’État › Fonctionnaires de La Poste | Fonctionnaires civils et militaires de l’État › Fonctionnaires hors La Poste | Ouvriers d’État | Total |
 | --- | --- | --- | --- | --- |
 | BFA en Md€ | 153,9 | -65,6 | 47 | 141,3 |
 | BFA en % du total | 109 % | -46 % | 33 % | 100 % |
@@ -1108,7 +1108,7 @@ En conséquence, le coût unitaire de contrôle des liquidations est bien supér
 <!-- tableau id=p053-t192 pages=53 -->
 Tableau n° 19 : Indicateurs 1 et 2 du programme 742
 
-|  | Unité | Réalisé | 2019 › Réalisé | Réalisé | 2020 › Réalisé |  | 2021 › Prévision › PAP 2021 |  | 2021 › Prévision › actualisée |
+|  | Unité | Réalisé | 2019 › Réalisé | Réalisé | 2020 › Réalisé |  | 2021 › Prévision › PAP 2021 |  | 2021 › Prévision actualisée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût du processus de contrôle de liquidation | M€ | 1,287 |  | 1,369 |  | 1,293 |  | 1,355 |  |
 | Nombre de contrôles de liquidations | Nombre | 4 665 |  | 3 716 |  | 3 900 |  | 3 683 |  |

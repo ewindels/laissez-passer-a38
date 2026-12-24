@@ -127,7 +127,7 @@ Ce compte retrace : 1º En recettes : a) La part du quota mentionnée au deuxiè
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t475 pages=8 -->
-| Programme | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Programme | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Péréquation entre régions des ressources de la taxe d’apprentissage |  | 200 000 000 |  |
 | + |  | 200 000 000 |  |
@@ -353,7 +353,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage (nouveau) | 200 000 000 | 200 000 000 | 200 000 000 |  |  |
 | Total |  | 200 000 000 | 200 000 000 | 200 000 000 |  |  |
@@ -566,7 +566,7 @@ Dans un contexte économique qui reste difficile, les effectifs d’apprentis on
 <!-- tableau id=p029-t254 pages=29 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -586,7 +586,7 @@ Dans un contexte économique qui reste difficile, les effectifs d’apprentis on
 <!-- tableau id=p029-t482 pages=29 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -659,7 +659,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p032-t236 pages=32 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage (nouveau) | 272 683 000 | 265 183 000 | 265 183 000 |  |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national (nouveau) |  |  |  |  |  |
@@ -1128,7 +1128,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p046-t236 pages=46 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % (nouveau) | 85 000 | 85 000 | 85 000 |  |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage (nouveau) | 1 213 588 | 1 074 472 | 1 074 472 |  |  |

@@ -3180,7 +3180,7 @@ Source : Urssaf Caisse nationale Les travailleurs indépendants mais également 
 <!-- tableau id=p122-t363 pages=122 -->
 Tableau 1 ● Taux de restes à recouvrer du secteur privé hors contrôle vu à fin juin n+1 (en %) – Métropole
 
-| Tranche d'effectif de l'entreprise › moins de 10 salariés 10 à 19 salariés 20 à 49 salariés 50 à 249 salariés 250 à 399 salariés 400 à 1999 salariés Plus de 2000 salariés | 2014 2015 2016 2017 2018 2019 › 2,58 2,36 2,16 2,78 2,34 1,69 1,33 1,18 1,01 1,05 1,01 0,88 0,83 0,68 0,59 0,60 0,60 0,60 0,46 0,43 0,32 0,33 0,32 0,35 0,42 0,32 0,18 0,19 0,20 0,17 0,26 0,16 0,06 0,10 0,10 0,12 0,10 0,02 0,02 0,02 0,03 0,07 | 2020 › 7,36 6,69 5,64 3,14 1,83 1,50 1,54 |
+| Tranche d'effectif de l'entreprise moins de 10 salariés 10 à 19 salariés 20 à 49 salariés 50 à 249 salariés 250 à 399 salariés 400 à 1999 salariés Plus de 2000 salariés | 2014 2015 2016 2017 2018 2019 › 2,58 2,36 2,16 2,78 2,34 1,69 1,33 1,18 1,01 1,05 1,01 0,88 0,83 0,68 0,59 0,60 0,60 0,60 0,46 0,43 0,32 0,33 0,32 0,35 0,42 0,32 0,18 0,19 0,20 0,17 0,26 0,16 0,06 0,10 0,10 0,12 0,10 0,02 0,02 0,02 0,03 0,07 | 2020 › 7,36 6,69 5,64 3,14 1,83 1,50 1,54 |
 | --- | --- | --- |
 | Total | 0,75 0,64 0,54 0,64 0,61 0,49 | 3,47 |
 <!-- /tableau -->

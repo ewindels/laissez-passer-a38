@@ -98,7 +98,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p007-t483 pages=7 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 551 – Provision relative aux rémunérations publiques | LFI 2024 | 285 526 298 |  |  | 285 526 298 |  |  |
 | + | PLF 2025 | 70 000 000 | -75,48 % |  | 70 000 000 | -75,48 % |  |
@@ -158,7 +158,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- tableau id=p010-t266 pages=10 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP › attendus |
+| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2024 |  |  |
 | PLF 2025 |  |  |
@@ -173,7 +173,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p010-t398 pages=10 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP › attendus |
+| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2024 |  |  |
 | PLF 2025 |  |  |
@@ -191,7 +191,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p011-t236 pages=11 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 285 526 298 |  | 285 526 298 |  |
 | + | PLF 2025 | 70 000 000 |  | 70 000 000 |  |
@@ -321,7 +321,7 @@ Total 70 000 000 70 000 000 0 0
 <!-- tableau id=p016-t254 pages=16 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP › attendus |
+| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2024 |  |  |
 | PLF 2025 |  |  |
@@ -336,7 +336,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p016-t385 pages=16 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP › attendus |
+| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2024 |  |  |
 | PLF 2025 |  |  |
@@ -354,7 +354,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p017-t236 pages=17 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 525 000 000 |  | 225 000 000 |  |
 | + | PLF 2025 | 425 000 000 |  | 125 000 000 |  |

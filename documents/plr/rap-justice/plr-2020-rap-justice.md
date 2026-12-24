@@ -5246,7 +5246,7 @@ En 2020 et en dépit de la crise sanitaire qui a pesé sur l’ambition initiale
 <!-- tableau id=p137-t263 pages=137 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (ETP) |  | 42 248 |
 | Effectifs gérants | 948 | 2,24 % |
@@ -7599,7 +7599,7 @@ Ces apprentis, dont l’âge moyen est de 22 ans, préparent pour une majorité 
 <!-- tableau id=p193-t669 pages=193 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés |  |  | Effectifs gérés en physiques › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés |  |  | Effectifs gérés en physiques (inclus dans le plafond d'emplois) |
 | --- | --- | --- | --- |
 |  |  | ETP | 9 425 |
 | › Effectifs gérants |  | 292,52 | 3,10 % |

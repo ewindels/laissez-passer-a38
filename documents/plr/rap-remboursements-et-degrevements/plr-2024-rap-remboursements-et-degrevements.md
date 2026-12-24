@@ -757,7 +757,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p026-t254 pages=26-27 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Remboursements et restitutions liés à la mécanique de l'impôt | Prévision LFI |  | 103 358 158 375 | 103 358 158 375 |  | 103 358 158 375 | 103 358 158 375 |
 | + | Consommation |  | 107 982 187 077 | 107 982 187 077 |  | 107 982 287 904 | 107 982 287 904 |
@@ -926,7 +926,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p029-t656 pages=29-30 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 103 358 158 375 | 107 982 187 077 | 103 358 158 375 | 107 982 287 904 |
 | Transferts aux ménages | 12 449 390 000 | 14 006 298 850 | 12 449 390 000 | 14 006 298 850 |
@@ -1218,7 +1218,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t113 pages=37 -->
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 1 349 689 1 293 003 |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 1 349 689 1 293 003 |
 | --- | --- | --- | --- | --- |
 | 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues |  | 1 349 689 |  |  |
 | 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions |  | 1 293 003 |  |  |
@@ -1337,7 +1337,7 @@ Cette sous-action retrace les dégrèvements de prélèvement à la source faisa
 <!-- tableau id=p040-t199 pages=40 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | IFCE - Institut français du cheval et de l'équitation (P149) |  | 4 831 |  |  |  | 2 029 |
 | › Transferts |  | 4 831 |  |  |  | 2 029 |
@@ -1786,7 +1786,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p052-t712 pages=52-53 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement |  | 50 549 850 |  | 50 549 850 |
 | Dépenses de fonctionnement autres que celles de personnel |  | 50 549 850 |  | 50 549 850 |
@@ -1839,7 +1839,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p054-t157 pages=54 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 311 000 000 | 1 255 440 452 | 311 000 000 | 1 255 423 744 |
 | Transferts aux collectivités territoriales | 311 000 000 | 1 255 440 452 | 311 000 000 | 1 255 423 744 |
@@ -1888,7 +1888,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p055-t501 pages=55 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 6 : Dépenses d’intervention | 443 000 000 | 489 507 017 | 443 000 000 | 489 507 017 |
 | Transferts aux collectivités territoriales | 443 000 000 | 489 507 017 | 443 000 000 | 489 507 017 |

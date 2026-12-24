@@ -638,7 +638,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 164 720 511 | 146 501 412 | 163 756 720 | 154 156 379 | 194 294 584 |
 | 02 | Politique de mémoire | 7 630 810 | 7 817 400 | 7 839 471 | 6 831 206 | 6 851 462 |
@@ -748,7 +748,7 @@ La JAPD constitue la mission principale de la DSN. L’objectif est de sensibili
 <!-- tableau id=p029-t456 pages=29 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -781,7 +781,7 @@ La JAPD constitue la mission principale de la DSN. L’objectif est de sensibili
 <!-- tableau id=p030-t137 pages=30 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties | dont départs › en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 14 | 2 | 14 |  | 0 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 25 | 9 | 11 |  | -14 |
@@ -852,7 +852,7 @@ Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent 
 <!-- tableau id=p031-t490 pages=31 -->
 1 – Réalisation de sorties en 2009
 
-| Personnes physiques | Sorties définitives (1) › Total | Sorties définitives (1) › Total | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) | Autres sorties (2) | Total | Total |
+| Personnes physiques | Sorties définitives (1) › Total | Sorties définitives (1) › Total | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) | Autres sorties (2) | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 |
 | Civils | 81 | 70 | 59 | 57 | 72,8 % | 81,4 % | 95 | 168 | 176 | 238 |
@@ -884,7 +884,7 @@ L'importance des sorties d'effectifs témoigne notamment de l'avance prise par l
 <!-- tableau id=p032-t190 pages=32 -->
 2 – Réalisation d’entrées en 2009
 
-| Personnes physiques | Recrutements › PAP 2009 | Recrutements › RAP 2009 | Autres entrées (1) › Autres entrées › PAP 2009 | Autres entrées (1) › Autres entrées › RAP 2009 | Autres entrées (1) › Dont changement de › programmes › PAP 2009 | Autres entrées (1) › Dont changement de › programmes › RAP 2009 | Total › PAP 2009 | Total › RAP 2009 |
+| Personnes physiques | Recrutements › PAP 2009 | Recrutements › RAP 2009 | Autres entrées (1) › Autres entrées › PAP 2009 | Autres entrées (1) › Autres entrées › RAP 2009 | Autres entrées (1) › Dont changement de programmes › PAP 2009 | Autres entrées (1) › Dont changement de programmes › RAP 2009 | Total › PAP 2009 | Total › RAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 1 | 9 | 75 | 89 |  |  | 76 | 98 |
 | › Catégorie A | 0 | 2 | 2 | 12 |  |  | 2 | 14 |
@@ -1890,7 +1890,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p052-t259 pages=52 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense | 146 501 412 |  | 146 501 412 | -9 994 064 | -5 958 924 |
 | Politique de mémoire | 7 817 400 |  | 7 817 400 | \+790 436 | -1 037 945 |
@@ -1902,7 +1902,7 @@ Modalités de déversement
 <!-- tableau id=p052-t412 pages=52 -->
 Ce programme ne possédant pas d’action de soutien, il n’y a pas de déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense | 146 501 412 | \+17 255 308 | 163 756 720 | -7 585 261 | -15 177 356 |
 | Politique de mémoire | 7 817 400 | \+22 071 | 7 839 471 | \+798 954 | -1 038 729 |
@@ -2457,7 +2457,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p068-t256 pages=68 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant | 180 | 190 | 205 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2497,7 +2497,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p069-t236 pages=69 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 620 100 000 | 2 620 100 000 | 2 645 867 654 | 2 620 100 000 | 2 651 738 888 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 207 760 679 | 207 844 213 | 233 517 816 | 214 536 821 | 248 280 913 |
@@ -2850,7 +2850,7 @@ L’objectif de performance fixé à l’institution nationale des Invalides (IN
 <!-- tableau id=p078-t221 pages=78 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation |  |  |  |  |  |  |  |
 | › 01 | Administration de la dette viagère |  | 2 606 000 000 | 2 606 000 000 |  | 2 606 000 000 | 2 606 000 000 |
@@ -2910,7 +2910,7 @@ L’objectif de performance fixé à l’institution nationale des Invalides (IN
 <!-- tableau id=p079-t156 pages=79 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 |  |  |  | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -2987,7 +2987,7 @@ FLUX DE SORTIES ET D’ENTRÉES
 <!-- tableau id=p080-t503 pages=80 -->
 1 – Réalisation de sorties en 2009
 
-| Personnes physiques | Sorties définitives (1) › Total | Sorties définitives (1) › Total | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) | Autres sorties (2) | Total | Total |
+| Personnes physiques | Sorties définitives (1) › Total | Sorties définitives (1) › Total | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) | Autres sorties (2) | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 | PAP 2009 | RAP 2009 |
 | Catégorie A | 13 | 4 | 11 | 2 | 84,60 % | 50,0 % | 3 | 11 | 16 | 15 |
@@ -3009,7 +3009,7 @@ FLUX DE SORTIES ET D’ENTRÉES
 <!-- tableau id=p081-t131 pages=81 -->
 2 – Réalisation d’entrées en 2009
 
-| Personnes physiques | Recrutements › PAP 2009 | Recrutements › RAP 2009 | Autres entrées (1) › Autres entrées › PAP 2009 | Autres entrées (1) › Autres entrées › RAP 2009 | Autres entrées (1) › Dont changement de › programmes › PAP 2009 | Autres entrées (1) › Dont changement de › programmes › RAP 2009 | Total › PAP 2009 | Total › RAP 2009 |
+| Personnes physiques | Recrutements › PAP 2009 | Recrutements › RAP 2009 | Autres entrées (1) › Autres entrées › PAP 2009 | Autres entrées (1) › Autres entrées › RAP 2009 | Autres entrées (1) › Dont changement de programmes › PAP 2009 | Autres entrées (1) › Dont changement de programmes › RAP 2009 | Total › PAP 2009 | Total › RAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 0 | 4 | 4 | 5 |  |  | 4 | 9 |
 | Catégorie B | 0 | 0 | 13 | 8 |  |  | 13 | 8 |
@@ -4537,7 +4537,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p110-t165 pages=110 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -4755,7 +4755,7 @@ L'écart à la prévision 2009 après ventilation interne est de -14,9 M€ pour
 L’écart entre l’exécution 2009 et 2008, après ventilation interne, est de -103,8 M€, soit -3,2 %. Cet écart s’explique en totalité par le niveau d’exécution budgétaire avant ventilation, en particulier sur l’action "Administration de la dette viagère" pour laquelle la dépense a diminué de plus de 80 M€ par rapport à 2008. Le niveau des crédits inscrits en LFI 2009 est lui-même en baisse de près de 5 % par rapport à 2008 (LFI 2008 : 3 362 M€, LFI 2009 : 3 302 M€). DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p115-t231 pages=115 -->
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 638 240 896 | \+7 626 758 | 2 645 867 654 | \+13 082 176 | -82 977 432 |
 | Gestion des droits liés aux pensions militaires d’invalidité | 232 089 875 | \+1 427 941 | 233 517 816 | -16 496 162 | -17 715 533 |
@@ -4878,7 +4878,7 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 <!-- tableau id=p121-t254 pages=121 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2009 | 1 899 506 | 1 200 000 | 55 180 276 | 58 279 782 | 58 279 782 |
 | + |  | Consommation 2009 | 1 843 933 | 973 299 | 55 918 499 | 58 735 731 |  |
@@ -4896,7 +4896,7 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 <!-- tableau id=p121-t483 pages=121 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2009 | 1 899 506 | 600 000 | 55 180 276 | 57 679 782 | 57 679 782 |
 | + |  | Consommation 2009 | 1 843 933 | 545 415 | 55 918 499 | 58 307 847 |  |
@@ -4919,7 +4919,7 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 <!-- tableau id=p122-t255 pages=122 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2008 | 2 590 000 | 289 910 | 89 599 225 | 92 479 135 | 92 479 135 |
 | + |  | Consommation 2008 | 2 000 650 | -4 458 268 | 88 208 673 |  | 85 751 055 |
@@ -4934,7 +4934,7 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 <!-- tableau id=p122-t445 pages=122 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2008 | 2 590 000 | 289 910 | 94 317 225 | 97 197 135 | 97 197 135 |
 | + |  | Consommation 2008 | 2 000 650 | 187 619 | 88 208 673 |  | 90 396 942 |
@@ -5056,7 +5056,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p126-t236 pages=126 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 58 735 731 | 58 307 847 | 59 760 393 | 95 948 179 | 97 471 595 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 66 893 618 | 66 893 618 | 67 055 618 | 146 060 222 | 146 222 222 |
@@ -5200,7 +5200,7 @@ Le rythme de traitement des dossiers demeure soutenu depuis le début de la camp
 <!-- tableau id=p131-t484 pages=131 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -5248,7 +5248,7 @@ Ventilation des crédits par catégorie de dépenses - Exécution 2009
 <!-- tableau id=p132-t516 pages=132 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie C | 1 |  |  |  | 1 |
 | Contractuels | 4 |  | 3 |  | 1 |
@@ -5343,7 +5343,7 @@ La contribution de l’employeur au compte d’affectation spécial des pensions
 <!-- tableau id=p134-t416 pages=134 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévisions | Réalisations |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévisions | Réalisations |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  |  |  |  |
 | Accidents de service, de travail et maladies professionnelles |  |  |  |  |
@@ -5363,7 +5363,7 @@ PRESTATIONS SOCIALES
 <!-- tableau id=p135-t184 pages=135 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 126 816 249 |  |  |  |  |  |  |
 |  | 124 866 743 |  |  |  |  |  |  |
@@ -5582,7 +5582,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p140-t259 pages=140 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 58 307 847 |  | 58 307 847 | \+628 065 | -32 089 095 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 66 893 618 |  | 66 893 618 | \+19 175 570 | \+18 389 262 |
@@ -5594,7 +5594,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p140-t423 pages=140 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 58 307 847 | \+1 452 546 | 59 760 393 | \+739 760 | -32 219 610 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 66 893 618 | \+162 000 | 67 055 618 | \+19 175 570 | \+18 351 262 |

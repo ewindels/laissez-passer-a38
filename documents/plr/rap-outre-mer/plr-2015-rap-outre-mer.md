@@ -358,7 +358,7 @@ Le programme 138 enregistre une variation de -1,3 % et le programme 123 une vari
 <!-- tableau id=p016-t163 pages=16 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 - Emploi outre-mer | 1 372 846 | 0 | \+8 677 | 1 381 523 | \+0,6 | 1 399 511 | -1,3 |
 | › 138_01 - Soutien aux entreprises | 1 100 849 | \+892 | \+1 593 | 1 103 334 | \+0,2 | 1 138 404 | -3,1 |

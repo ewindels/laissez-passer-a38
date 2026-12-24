@@ -214,7 +214,7 @@ Indicateur 134-1.2 Taux de pérennité à trois ans des entreprises aidées Cet 
 <!-- tableau id=p012-t176 pages=12 -->
 Indicateur 134-1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
-| Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 134) › a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité › points | Prévision 2013 › >=10 (génération 2008) |
+| Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 134) a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | Prévision 2013 › >=10 (génération 2008) |
 | --- | --- | --- |
 | b) Taux de pérennité à 3 ans des entreprises aidées par le FISAC | % | 91 |
 <!-- /tableau -->
@@ -406,7 +406,7 @@ Source des données : DG Trésor / Oséo Mode de calcul : Périmètre des entrep
 <!-- tableau id=p022-t157 pages=22 -->
 indicateur de la mission
 
-| a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité › points | 2010 Réalisation › 14,0 (génération 2005) | 2011 Réalisation › 8,7 (génération 2006) | 2012 Prévision PAP 2012 › >=10 | 2012 Prévision actualisée › >=5 (génération 2007) | 2013 Prévision › >=10 (génération 2008) | 2015 Cible › >=10 (génération 2010) |
+| a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | 2010 Réalisation › 14,0 (génération 2005) | 2011 Réalisation › 8,7 (génération 2006) | 2012 Prévision PAP 2012 › >=10 | 2012 Prévision actualisée › >=5 (génération 2007) | 2013 Prévision › >=10 (génération 2008) | 2015 Cible › >=10 (génération 2010) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | b) Taux de pérennité à 3 ans des entreprises aidées par le FISAC | % | 95,5 | 94,5 | 91 | 91 | 91 | 92 |
 <!-- /tableau -->
@@ -1345,7 +1345,7 @@ A partir de 2013, le programme intègre les crédits de la politique du tourisme
 - la nouvelle action 20 « Financement des entreprises et attractivité du territoire » regroupe les crédits destinés à l’Agence française pour les investissements internationaux (AFII) et ceux destinés aux moyens des garanties financières aux entreprises. Les actions 2 (« Commerce, artisanat, services) et 7 (« Développement international des entreprises ») sont renommées. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p046-t407 pages=46 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -2717,7 +2717,7 @@ Les crédits de transfert (titre 6) versés en 2013 à des opérateurs correspon
 <!-- tableau id=p083-t467 pages=83-84 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -3772,7 +3772,7 @@ P205 Sécurité et affaires maritimes, pêche et aquaculture
 <!-- tableau id=p109-t184 pages=109 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Commerce, artisanat et services (libellé modifié) | 101 298 341 | -36 582 884 | \+4 947 784 | 69 663 241 | 91 040 822 |
 | 03 - Actions en faveur des entreprises industrielles | 213 951 759 | -7 776 256 | \+3 722 891 | 209 898 394 | 199 535 364 |
@@ -4163,7 +4163,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p124-t428 pages=124 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -4918,7 +4918,7 @@ P309 Entretiens des bâtiments de l’Etat
 <!-- tableau id=p141-t607 pages=141 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Infrastructure statistique | 154 401 179 | \+55 190 827 | \+15 087 244 | 224 679 250 | 221 894 765 |
 | 02 - Information sur les entreprises et synthèses économiques | 54 238 318 | \+23 017 098 | \+6 292 070 | 83 547 486 | 92 659 769 |
@@ -5328,7 +5328,7 @@ Source des données : Banque de France
 <!-- tableau id=p154-t254 pages=154 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 61 361 133 | 336 871 190 |  | 1 500 000 | 399 732 323 | 1 500 000 |
 | 02 | Développement international de l’économie française | 74 546 712 | 16 939 337 | 1 680 000 |  | 93 166 049 | 70 000 |
@@ -5341,7 +5341,7 @@ Source des données : Banque de France
 <!-- tableau id=p154-t429 pages=154 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 61 361 133 | 336 871 190 |  | 1 500 000 | 399 732 323 | 1 500 000 |
 | 02 | Développement international de l’économie française | 74 546 712 | 16 939 337 | 1 680 000 |  | 93 166 049 | 70 000 |
@@ -5359,7 +5359,7 @@ Source des données : Banque de France
 <!-- tableau id=p155-t255 pages=155 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 59 579 906 | 335 018 499 |  | 1 600 000 | 396 198 405 | 1 500 000 |
 | 02 | Développement international de l’économie française | 73 272 344 | 18 145 416 | 1 841 885 |  | 93 259 645 | 70 000 |
@@ -5372,7 +5372,7 @@ Source des données : Banque de France
 <!-- tableau id=p155-t429 pages=155 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 59 579 906 | 335 018 499 |  | 1 600 000 | 396 198 405 | 1 500 000 |
 | 02 | Développement international de l’économie française | 73 272 344 | 18 145 416 | 1 841 885 |  | 93 259 645 | 70 000 |
@@ -5468,7 +5468,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p158-t424 pages=158 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -5600,7 +5600,7 @@ L’action n°03 « Élaboration de la législation fiscale », mise en œuvre p
 <!-- tableau id=p161-t324 pages=161 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés › (ETP) | Ratios effectifs gestionnaires / effectifs gérés › (ETP) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 860* |
+| Ratios effectifs gestionnaires / effectifs gérés (ETP) | Ratios effectifs gestionnaires / effectifs gérés (ETP) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 860* |
 | --- | --- | --- | --- |
 | Effectifs gérants | 31 |  | 3,6 % |
 | administrant et gérant | 22 |  | 2,5 % |
@@ -6130,7 +6130,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p175-t188 pages=175 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou › au sein du programme | Ventilation des crédits de pilotage, › de polyvalence › entre programmes | PLF 2013 › après ventilation › (y.c. FDC et ADP) | LFI 2012 › après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou au sein du programme | Ventilation des crédits de pilotage, › de polyvalence entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- |
 | 01 - Définition et mise en oeuvre de la 401 232 323 politique économique et financière de la France dans le cadre national, international et européen | 0 | \+17 239 222 | 418 471 545 | 416 743 789 |
 | 02 - Développement international de 93 236 049 l’économie française | 0 | \+1 734 677 | 94 970 726 | 96 114 913 |

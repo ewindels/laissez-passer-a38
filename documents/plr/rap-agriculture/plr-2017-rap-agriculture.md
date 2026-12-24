@@ -407,7 +407,7 @@ La méthodologie n’a pas évolué entre la LFI et le RAP. Les règles de venti
 <!-- tableau id=p018-t332 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 149 – Économie et développement durable des entreprises agricoles, agroalimentaires et forestières | 3 357 742 |  | \+369 446 | 3 727 188 | \+11 % | 2 556 203 | \+45,8 % |
 | › 149_21 – Adaptation des filières à l'évolution des marchés | 241 180 |  | \+25 764 | 266 944 | \+10,7 % | 229 958 | \+16,1 % |

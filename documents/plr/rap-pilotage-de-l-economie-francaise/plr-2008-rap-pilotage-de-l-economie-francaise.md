@@ -334,7 +334,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | Prévision LFI 2007 | 116 984 422 | 21 572 644 |  | 18 055 000 | 156 612 066 | 164 715 413 |
 | + |  | Consommation 2007 | 117 628 210 | 16 854 006 |  | 18 489 026 |  | 152 971 242 |
@@ -355,7 +355,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p016-t488 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | Prévision LFI 2007 | 116 984 422 | 21 440 251 |  | 18 055 000 | 156 479 673 | 164 583 020 |
 | + |  | Consommation 2007 | 117 628 210 | 15 545 922 | 916 | 20 584 984 |  | 153 760 032 |
@@ -594,7 +594,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 151 910 062 | 157 994 937 | 251 118 885 | 156 636 364 | 248 009 155 |
 | 02 | Information sur les entreprises et synthèses économiques | 73 439 639 | 73 715 489 | 124 205 453 | 73 448 979 | 123 239 954 |
@@ -779,7 +779,7 @@ L’indicateur mesure l’efficience de la collecte régulière de l’Enquête 
 <!-- tableau id=p029-t524 pages=29 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -807,7 +807,7 @@ L’indicateur mesure l’efficience de la collecte régulière de l’Enquête 
 <!-- tableau id=p030-t137 pages=30 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 27 | 27 | 28 | 13 |
 | Catégorie A | 55 | 31 | 89 | 44 |
@@ -1571,7 +1571,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p044-t259 pages=44 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Infrastructure statistique | 157 994 937 | \+75 788 049 | 233 782 986 | \+13 019 732 | \+6 648 915 |
 | Information sur les entreprises et synthèses économiques | 73 715 489 | \+33 948 281 | 107 663 770 | -6 326 471 | \+4 864 085 |
@@ -1607,7 +1607,7 @@ L’analyse des écarts entre la prévision et la réalisation des dépenses par
 <!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 45 -->
 
 <!-- tableau id=p045-t194 pages=45 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Infrastructure statistique | 233 782 986 | \+17 335 899 | 251 118 885 | \+12 171 192 | \+10 694 859 |
 | Information sur les entreprises et synthèses économiques | 107 663 770 | \+16 541 683 | 124 205 453 | -9 399 676 | \+8 230 744 |
@@ -1725,7 +1725,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p051-t254 pages=51 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2008 | 55 499 754 | 131 078 964 | 0 | 147 288 | 186 726 006 | 186 726 006 |
 | + |  | Consommation 2008 | 50 574 582 | 167 172 535 |  | 1 657 038 | 219 404 155 |  |
@@ -1747,7 +1747,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p051-t537 pages=51 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2008 | 55 499 754 | 130 924 947 | 0 | 147 372 | 186 572 073 | 186 572 073 |
 | + |  | Consommation 2008 | 50 574 582 | 165 406 751 |  | 1 657 038 | 217 638 371 |  |
@@ -1774,7 +1774,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p052-t255 pages=52 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2007 | 50 913 371 | 152 338 155 |  | 149 019 | 203 400 545 | 203 400 545 |
 | + |  | Consommation 2007 | 48 388 716 | 170 408 244 |  | 330 000 |  | 219 126 960 |
@@ -1791,7 +1791,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p052-t455 pages=52 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | Prévision LFI 2007 | 50 913 371 | 152 178 155 |  | 149 019 | 203 240 545 | 203 240 545 |
 | + |  | Consommation 2007 | 48 388 716 | 170 187 693 |  | 330 000 |  | 218 906 409 |
@@ -1919,7 +1919,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p056-t342 pages=56-57 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 520305 | Réduction de droits pour les donations | 560 | 600 | 440 |
 |  | Droits d’enregistrement et de timbre |  |  |  |
@@ -2002,7 +2002,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 <!-- tableau id=p058-t236 pages=58 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | 219 404 155 | 217 638 371 | 236 226 429 | 226 881 841 | 246 004 407 |
 | 02 | Développement international de l’économie française (nouveau) | 147 184 480 | 154 422 751 | 157 053 324 | 157 333 149 | 160 015 641 |
@@ -2098,7 +2098,7 @@ S’agissant de l’indicateur 1.1, les années 2006 et 2007 ont été marquées
 <!-- tableau id=p062-t221 pages=62 -->
 (du point de vue du citoyen)
 
-| Date d’achèvement du code applicable au 1er janvier | Unité › date | 2006 Réalisation › 26 mars 2006 | 2007 Réalisation › 31 mars 2007 | 2008 Prévision PAP 2008 › 1er avril 2008 | 2008 Prévision mi 2008 › 2 avril 2008 | 2008 Réalisation › 2 avril 2008 | 2008 Cible PAP 2008 › 1er avril 2008 |
+| Date d’achèvement du code applicable au 1er janvier | Unité date | 2006 Réalisation › 26 mars 2006 | 2007 Réalisation › 31 mars 2007 | 2008 Prévision PAP 2008 › 1er avril 2008 | 2008 Prévision mi 2008 › 2 avril 2008 | 2008 Réalisation › 2 avril 2008 | 2008 Cible PAP 2008 › 1er avril 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de textes d’application publiés dans le délai de 6 mois après l’entrée en vigueur du texte appliqué | % | 33 | 75 | 75 | 75 | 76 | 75 |
 <!-- /tableau -->
@@ -2199,7 +2199,7 @@ Le premier indicateur mesure le flux de directives non transposées dans les dé
 <!-- tableau id=p065-t579 pages=65 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 14 945 440 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -2227,7 +2227,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p066-t241 pages=66 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 66 | 5 | 59 | 14 |
 | Catégorie A | 111 | 13 | 77 | 50 |
@@ -3081,7 +3081,7 @@ Le programme ne comprend pas d’action de soutien interne.
 <!-- tableau id=p081-t143 pages=81 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (nouveau) | 217 638 371 | \+18 588 058 | 236 226 429 | \+29 957 511 | \+5 729 135 |
 | Développement international de l’économie française (nouveau) | 154 422 751 | \+2 630 573 | 157 053 324 | -16 575 416 | -5 323 291 |

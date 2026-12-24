@@ -1013,7 +1013,7 @@ En 2022, les dépenses d’intervention (titre 6) représentent 12,1 % des dépe
 <!-- tableau id=p033-t241 pages=33 -->
 Tableau n° 10 : dépenses d’intervention mission DAG
 
-| En › Intitulé M€ | Exéc. 2021 › AE | Exéc. 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | Evol exéc 2022/2021 › AE | Evol exéc 2022/2021 › CP |
+| En Intitulé M€ | Exéc. 2021 › AE | Exéc. 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | Evol exéc 2022/2021 › AE | Evol exéc 2022/2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 129 | 51,6 | 51,9 | 47,8 | 47,5 | 59,3 | 58,9 | \+7,7 | \+7 |
 | P 308 | 37,5 | 37,5 | 46,6 | 46,6 | 46,4 | 46,4 | 8,9 | 8,9 |

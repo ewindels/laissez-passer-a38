@@ -1074,7 +1074,7 @@ En 2014 (année de démarrage du nouveau dispositif), 223 bacheliers en avaient 
 <!-- tableau id=p048-t418 pages=48 -->
 Les résultats du dispositif « Meilleurs bacheliers »
 
-|  | Nombre de › « meilleurs bacheliers » contactés | Nombre de propositions acceptées |
+|  | Nombre de « meilleurs bacheliers » contactés | Nombre de propositions acceptées |
 | --- | --- | --- |
 | 2014 | 5 907 | 233 |
 | 2015 | 5 871 | 1 596 |

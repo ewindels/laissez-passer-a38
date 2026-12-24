@@ -1124,7 +1124,7 @@ Enfin, le mécanisme de la fongibilité asymétrique a été mis en œuvre sur l
 <!-- tableau id=p042-t270 pages=42 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts › de gestion 2014 | Transferts › de gestion 2014 | Réalisation › 2014 | Réalisation › 2014 | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 | Transferts de gestion 2014 | Réalisation › 2014 | Réalisation › 2014 | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |  |
 | Catégorie A + |  |  |  |  | 5 |  | 18 |  | -5 |  |  | 13 |  | 0 |  | 809 457 |
@@ -2068,7 +2068,7 @@ du territoire
 <!-- tableau id=p064-t656 pages=64 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Attractivité économique et compétitivité des territoires | 106 534 | \+7 591 |  | 114 124 | \+7,1 % |
 | 02 - Développement solidaire et équilibré des territoires | 139 460 | \+7 831 |  | 147 291 | \+5,6 % |
@@ -2086,7 +2086,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p065-t223 pages=65 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Attractivité économique et compétitivité des territoires | 74 174 | \+7 089 |  | 81 263 | \+9,6 % |
 | 02 - Développement solidaire et équilibré des territoires | 150 436 | \+7 314 |  | 157 750 | \+4,9 % |

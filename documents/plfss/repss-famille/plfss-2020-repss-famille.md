@@ -2010,7 +2010,7 @@ Dans le cadre de son soutien au développement à la parentalité, la branche fa
 <!-- tableau id=p059-t117 pages=59 -->
 LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
-| Objectif | Indicateur | Cibles | Producteurs techniques | Responsables › administratifs › portant les › politiques à › titre principal |
+| Objectif | Indicateur | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- | --- |
 | 1 : Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |
 | › | 2-1 - Niveau de vie des ménages avant et après impôt sur le | Réduction des écarts de niveau de vie | Drees |  |

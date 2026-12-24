@@ -755,7 +755,7 @@ Cette évolution recouvre :
 - la stabilité des fonds de concours et attributions de produits (3,5 milliards €) par rapport à 2012. 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 284,0 milliards € contre 268,4 milliards € en 2012 (+ 5,8 %).
 
 <!-- tableau id=p030-t534 pages=30 -->
-|  | Total des › prévisions › au › 31/12/2013 | Exécution › au 31 décembre | Exécution › au 31 décembre | Variations en % | Variations en % |
+|  | Total des prévisions au 31/12/2013 | Exécution au 31 décembre | Exécution au 31 décembre | Variations en % | Variations en % |
 | --- | --- | --- | --- | --- | --- |
 | en milliards € |  |  |  |  |  |
 |  |  |  |  | Exécution | Exécution |
@@ -1473,7 +1473,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 2
 
 <!-- tableau id=p057-t224 pages=57-60 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagementnon › consomméesetnon › reportées |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagementnon consomméesetnon reportées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | (en euros) |
 | Action extérieure de l'État |  |  | 2 989 714 090,47 |  |  |  | 38 874 395,74 |
@@ -1625,7 +1625,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- entete-page: 62 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t106 pages=62-65 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non › consommés et non › reportés › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Agriculture, alimentation, forêt et affaires rurales | 3 315 246 055,52 |  |  |  | 2 282 461,33 |  |
 | - Économie et développement durable de l'agriculture et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 1 782 347 865,34 295 886 854,41 504 694 217,22 732 317 118,55 |  |  |  | 0,96 1,46 1 298 543,00 983 915,91 |  |
@@ -1761,7 +1761,7 @@ I. Le montant des autorisations d’engagement consommées sur les budgets annex
 <!-- tableau id=p067-t224 pages=67 -->
 1
 
-| Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations ' › dautorisations ' › dengagement non › engagées et non |
+| Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations ' dautorisations ' dengagement non engagées et non |
 | --- | --- | --- | --- |
 |  |  |  | reportées |
 |  |  |  | (en euros) |
@@ -1785,7 +1785,7 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2013 sont
 4
 
 <!-- tableau id=p067-t482 pages=67 -->
-| Désignation des budgets annexes |  | Dépenses | Opérations de l’année (en euros) | Opérations de l’année (en euros) › Recettes | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des › crédits non › consommés et non › reportes |
+| Désignation des budgets annexes |  | Dépenses | Opérations de l’année (en euros) | Opérations de l’année (en euros) › Recettes | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | (en euros) |
 | Contrôle et exploitation aériens |  |  | 2 094 676 044,26 | 2 094 676 044,26 |  | 56 390 642,82 |  | 65 689 441,07 |
@@ -1833,7 +1833,7 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 1
 
 <!-- tableau id=p069-t254 pages=69 -->
-| Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations › d'autorisations › d'engagement non |
+| Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | consommées et non reportées |
 | Comptes d'affectation spéciale |  |  |  |  |
@@ -1930,7 +1930,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 4
 
 <!-- tableau id=p071-t523 pages=71 -->
-| Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ouvertures de crédits complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations de › crédits non › consommés et non |
+| Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ouvertures de crédits complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations de crédits non consommés et non |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | reportés |
 | Comptes d'affectation spéciale |  |  |  |  |  |
@@ -2000,7 +2000,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: 74 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p074-t100 pages=74 -->
-| Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de › règlement › Majorations du › découvert (en euros) |
+| Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement › Majorations du découvert (en euros) |
 | --- | --- | --- | --- | --- | --- |
 | Comptes de commerce |  |  |  |  |  |
 | Approvisionnement des armées en produits pétroliers, autres fluides et produits complémentaires |  | 768 076 382,01 |  | 815 319 823,28 |  |

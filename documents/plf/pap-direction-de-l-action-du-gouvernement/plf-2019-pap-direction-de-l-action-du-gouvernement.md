@@ -1282,7 +1282,7 @@ Ventilation des crédits demandés par destination et titre
 <!-- tableau id=p044-t180 pages=44 -->
 AUTORISATIONS D'ENGAGEMENT  (AE)
 
-| Intitulé | titre 2 | Autorisations d'engagement (AE) › titre 3 titre 5 titre 6 | titre 7 | (en euros) › total |
+| Intitulé | titre 2 | Autorisations d'engagement (AE) titre 3 titre 5 titre 6 | titre 7 | (en euros) › total |
 | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental | 62 825 675 | 15 605 500 - 17 184 994 | - | 95 616 169 |
 | › Cabinet du Premier ministre et ministres rattachés | 29 608 716 | 2 223 039 8 375 179 |  | 40 206 934 |
@@ -1312,7 +1312,7 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 <!-- tableau id=p044-t478 pages=44 unite="(en euros)" -->
 CRÉDITS DE PAIEMENT  (CP)
 
-| Intitulé | titre 2 | Crédits de paiement (CP) › titre 3 titre 5 titre 6 | titre 7 total |
+| Intitulé | titre 2 | Crédits de paiement (CP) titre 3 titre 5 titre 6 | titre 7 total |
 | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental | 62 825 675 | 15 670 029 - 17 184 994 | - 95 680 698 |
 | › Cabinet du Premier ministre et ministres rattachés | 29 608 716 | 2 287 568 8 375 179 | 40 271 463 |

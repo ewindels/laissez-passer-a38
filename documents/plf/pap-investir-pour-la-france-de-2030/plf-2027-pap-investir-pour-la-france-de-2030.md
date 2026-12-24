@@ -404,7 +404,7 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p016-t169 pages=16-17 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 421 – Soutien des progrès de l'enseignement et de la recherche | LFI 2026 |  |  |  | 200 693 126 |  |  |
 | + | PLF 2027 |  |  |  | 81 000 000 | -59,64 % |  |
@@ -673,7 +673,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p027-t236 pages=27 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 |  |  | 200 693 126 |  |
 | + | PLF 2027 |  |  | 81 000 000 |  |
@@ -1025,7 +1025,7 @@ Tous les appels à projets et procédures prévus pour cette action sont à pré
 <!-- tableau id=p040-t199 pages=40 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANR - Agence nationale de la recherche (P172) | 0 | 177 993 126 | 0 | 81 000 000 |
 | › Transferts | 0 | 177 993 126 | 0 | 81 000 000 |
@@ -1233,7 +1233,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p047-t236 pages=47 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | Prévision indicative 2028 |  |  | 10 000 000 |  |
 | 6 - Dépenses d’intervention | LFI 2026 |  |  | 32 161 600 |  |
@@ -1544,7 +1544,7 @@ Au 30 juin 2026, l’action était engagée à hauteur de 121 M€ et décaissé
 <!-- tableau id=p058-t198 pages=58 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ADEME - Agence de l'environnement et de la maîtrise de l'énergie (P181) | 0 | 7 296 089 | 0 | 18 017 712 |
 | › Transferts | 0 | 7 296 089 | 0 | 18 017 712 |
@@ -2400,7 +2400,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p085-t236 pages=85 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 |  |  | 435 563 445 |  |
 | + | PLF 2027 |  |  | 155 075 405 |  |
@@ -2907,7 +2907,7 @@ Pour 2027, les CP proposés à hauteur de 745 M€ seront répartis par opérate
 <!-- tableau id=p100-t199 pages=100 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ADEME - Agence de l'environnement et de la maîtrise de l'énergie (P181) | 0 | 148 500 000 | 0 | 220 000 000 |
 | › Transferts | 0 | 148 500 000 | 0 | 220 000 000 |
@@ -3133,7 +3133,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p108-t236 pages=108 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 |  |  | 85 000 000 |  |
 | + | Prévision indicative 2028 |  |  | 60 000 000 |  |
@@ -3374,7 +3374,7 @@ Les instruments sont les suivants :
 <!-- tableau id=p119-t199 pages=119 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANR - Agence nationale de la recherche (P172) | 0 | 611 300 000 | 0 | 355 000 000 |
 | › Transferts | 0 | 611 300 000 | 0 | 355 000 000 |

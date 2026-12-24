@@ -233,7 +233,7 @@ Par convention, les prévisions pluriannuelles reposent sur une hypothèse de st
 ##### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p013-t239 pages=13 lignes=2027|2028|2029 -->
-| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Section : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 2027 | 67 667 414 375 | 66 628 110 439 | 66 628 110 439 | \+1 039 303 936 |
 | + | 2028 | 67 950 534 983 | 67 812 733 065 | 67 812 733 065 | \+137 801 918 |
@@ -1022,7 +1022,7 @@ TRANSFERTS EN CRÉDITS
 <!-- tableau id=p040-t693 pages=40 unite="(en ETPT)" -->
 EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2026 › (1) | Effet des › mesures de › périmètre › pour 2027 › (2) | Effet des › mesures de › transfert › pour 2027 › (3) | Effet des › corrections › techniques › pour 2027 › (4) | Impact des › schémas › d’emplois › pour 2027 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2026 sur 2027 | dont impact › des schémas › d'emplois › 2027 sur 2027 | Plafond › demandé › pour 2027 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des › mesures de › périmètre pour 2027 (2) | Effet des › mesures de › transfert pour 2027 (3) | Effet des › corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2026 sur 2027 | dont impact des schémas d'emplois › 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->

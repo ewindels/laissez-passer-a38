@@ -728,7 +728,7 @@ Tableau n° 10 : montant des dépenses fiscales de la mission anciens combattant
 <!-- tableau id=p043-t151 pages=43 -->
 MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 43
 
-| personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France › Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit › Exonération de droits de mutation pour les successions des victimes notamment d'opérations militaires ou d'actes de terrorisme | n°120143 › n°520108 | 2010 › 1939 | 2010 › 2016 | Impôt sur le revenu › Droit d’enregistre ment et de timbre | Exonération de droits › Exonération de droit | Non | Article 81-33° ter du CGI › Article 796-I-1° à 10° du CGI |
+| personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France › Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit › Exonération de droits de mutation pour les successions des victimes notamment d'opérations militaires ou d'actes de terrorisme | n°120143 n°520108 | 2010 › 1939 | 2010 › 2016 | Impôt sur le revenu › Droit d’enregistre ment et de timbre | Exonération de droits › Exonération de droit | Non | Article 81-33° ter du CGI › Article 796-I-1° à 10° du CGI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) | n°520302 | 1949 | 2000 | Droit d’enregistre ment et de timbre | Réduction de droits | 305 € | Article 782 du CGI |
 <!-- /tableau -->

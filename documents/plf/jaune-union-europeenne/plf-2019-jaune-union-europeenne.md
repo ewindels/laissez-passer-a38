@@ -1675,7 +1675,7 @@ Le projet de budget de la Commission sert de référence aux discussions entre l
 <!-- tableau id=p065-t459 pages=65 -->
 Tableau comparatif du budget 2018, du projet de budget 2019 et de la position du Conseil sur le projet de budget 2019
 
-| en M€ | Budget 2018 › (dont BR 1 à 3) › CE | Budget 2018 › (dont BR 1 à 3) › CP | PB2019 C i i › - ommsson › CE | PB2019 C i i › - ommsson › CP | Position du Conseil › sur PB 2019 › CE | Position du Conseil › sur PB 2019 › CP | Ecart PB 2019 / › Budget 2018 voté › CE | Ecart PB 2019 / › Budget 2018 voté › CP | Ecart position Conseil / › Budget 2018 voté › CE | Ecart position Conseil / › Budget 2018 voté › CP |
+| en M€ | Budget 2018 (dont BR 1 à 3) › CE | Budget 2018 (dont BR 1 à 3) › CP | PB2019 C i i › - ommsson › CE | PB2019 C i i › - ommsson › CP | Position du Conseil sur PB 2019 › CE | Position du Conseil sur PB 2019 › CP | Ecart PB 2019 / › Budget 2018 voté › CE | Ecart PB 2019 / › Budget 2018 voté › CP | Ecart position Conseil / › Budget 2018 voté › CE | Ecart position Conseil / › Budget 2018 voté › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rubrique 1a | 22 001 | 20 097 | 22 860 | 20 467 | 22 066 | 20 422 | \+ 3,9% | \+ 1,8% | \+ 0,3% | \+ 1,6% |
 | Rubrique 1b | 55 532 | 46 527 | 57 113 | 47 051 | 57 073 | 47 034 | \+ 2,8% | \+ 1,1% | \+ 2,8% | \+ 1,1% |

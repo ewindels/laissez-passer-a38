@@ -297,7 +297,7 @@ Quant au site « entreprendre.service-public.fr », référence pour les entrepr
 <!-- tableau id=p013-t138 pages=13 unite="(en millions et en %)" -->
 Accès aux informations et aux démarches administratives
 
-|  | 2022 | 2023 | 2024 › (cible) | 2025 › (cible) | 2026 › (cible) | 2027 › (cible) |
+|  | 2022 | 2023 | 2024 (cible) | 2025 (cible) | 2026 (cible) | 2027 (cible) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « service-public.fr » | 577,8 | 605,4 | 630 | 660 | 700 | 735 |
 | Dont le nombre de visites sur le sous-domaine « entreprendre.service-public.fr » | 30 | 42,3 | 38 | 48 | 50 | 53 |

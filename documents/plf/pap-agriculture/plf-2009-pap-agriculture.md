@@ -454,7 +454,7 @@ Le programme 154 résulte de la fusion des programmes 154 « Gestion durable de 
 <!-- tableau id=p027-t254 pages=27 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés (nouveau) | 100 000 |  | 417 273 728 | 417 373 728 |  |
 | 12 | Gestion des crises et des aléas de la production (nouveau) |  |  | 44 000 000 | 44 000 000 |  |
@@ -470,7 +470,7 @@ Le programme 154 résulte de la fusion des programmes 154 « Gestion durable de 
 <!-- tableau id=p027-t499 pages=27 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés (nouveau) | 100 000 |  | 415 860 962 | 415 960 962 |  |
 | 12 | Gestion des crises et des aléas de la production (nouveau) |  |  | 74 600 000 | 74 600 000 |  |
@@ -491,7 +491,7 @@ Le programme 154 résulte de la fusion des programmes 154 « Gestion durable de 
 <!-- tableau id=p028-t255 pages=28 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 300 000 |  | 402 552 927 | 402 852 927 |  |
 | 12 | Gestion des crises et des aléas de la production |  |  | 45 216 509 | 45 216 509 |  |
@@ -507,7 +507,7 @@ Le programme 154 résulte de la fusion des programmes 154 « Gestion durable de 
 <!-- tableau id=p028-t499 pages=28 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 300 000 |  | 396 472 927 | 396 772 927 |  |
 | 12 | Gestion des crises et des aléas de la production |  |  | 64 045 018 | 64 045 018 |  |
@@ -1432,7 +1432,7 @@ Ces crédits CPER comprennent 1,89 M€  pour l’action 11 et 1,22 M€ pour l�
 <!-- tableau id=p058-t173 pages=58 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 921 866 699 |  |  | 1 694 678 595 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -2148,7 +2148,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p082-t648 pages=82-83 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -2919,7 +2919,7 @@ ECHANGES
 <!-- tableau id=p102-t168 pages=102 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Adaptation des filières à l’évolution des marchés (nouveau) | 415 960 962 | \+845 147 | \+49 791 743 | \+466 597 852 | \+444 849 887 |
 | Gestion des crises et des aléas de la production (nouveau) | 74 600 000 | 0 | \+10 304 025 | \+84 904 025 | \+74 369 122 |
@@ -3425,7 +3425,7 @@ Les contrats de projets 2007-2013 signés entre l’Etat et les régions d’Out
 <!-- tableau id=p123-t173 pages=123 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 308 152 730 |  |  | 319 407 517 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -3845,7 +3845,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p134-t685 pages=134-135 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -4194,7 +4194,7 @@ Prévention des risques et protection de la forêt
 <!-- tableau id=p144-t171 pages=144 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Développement économique de la filière forêt – bois | 36 951 244 | 0 | \+6 044 626 | \+42 995 870 | \+40 623 744 |
 | Régime forestier et patrimoine forestier domanial | 172 804 862 | 0 | \+3 866 999 | \+176 671 861 | \+182 180 243 |
@@ -4291,7 +4291,7 @@ Cette même volonté inspire le pilotage du programme « sécurité et qualité 
 <!-- tableau id=p150-t254 pages=150 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 7 758 911 | 1 346 000 | 7 440 000 | 16 544 911 | 2 665 774 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 74 929 137 | 350 000 | 30 759 591 | 106 038 728 | 23 060 273 |
@@ -4308,7 +4308,7 @@ Cette même volonté inspire le pilotage du programme « sécurité et qualité 
 <!-- tableau id=p150-t512 pages=150 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 7 758 911 | 2 796 916 | 8 940 000 | 19 495 827 | 435 774 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 75 825 804 | 350 000 | 30 759 591 | 106 935 395 | 23 060 273 |
@@ -4330,7 +4330,7 @@ Cette même volonté inspire le pilotage du programme « sécurité et qualité 
 <!-- tableau id=p151-t255 pages=151 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 8 093 006 | 0 | 10 171 874 | 18 264 880 |  |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 83 264 707 | 240 000 | 18 196 373 | 101 701 080 | 28 457 151 |
@@ -4347,7 +4347,7 @@ Cette même volonté inspire le pilotage du programme « sécurité et qualité 
 <!-- tableau id=p151-t513 pages=151 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 9 394 529 | 2 230 000 | 8 437 160 | 20 061 689 | 4 935 000 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 86 841 769 | 240 000 | 17 620 078 | 104 701 847 | 28 457 151 |
@@ -4799,7 +4799,7 @@ La prévision 2009 ne pourra être obtenue qu’en fin d’année 2008, les prem
 <!-- tableau id=p169-t534 pages=169 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2008 | Demandés › pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés › pour 2009 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs |  |  | 105 | 113 | \+8 | 13 699 062 |
 | A techniques |  |  | 960 | 1 075 | \+115 | 50 864 873 |
@@ -4952,7 +4952,7 @@ Le montant des allocations suivantes est variable en fonction du montant des res
 <!-- tableau id=p173-t173 pages=173 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 528 209 516 |  |  | 584 358 957 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -5909,7 +5909,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p198-t643 pages=198 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -6159,7 +6159,7 @@ URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 <!-- tableau id=p205-t168 pages=205 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Prévention et gestion des risques inhérents à la production végétale | 19 931 601 | \+35 163 273 | \+15 990 508 | \+71 085 382 | \+71 940 203 |
 | Lutte contre les maladies animales et protection des animaux | 129 995 668 | \+74 000 737 | \+21 401 780 | \+225 398 185 | \+227 713 745 |
@@ -6263,7 +6263,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p212-t254 pages=212 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 168 343 655 | 52 218 449 | 300 000 | 150 000 | 221 012 104 | 260 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 16 271 460 | 9 961 266 | 220 000 |  | 26 452 726 | 2 099 000 |
@@ -6277,7 +6277,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p212-t490 pages=212 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 168 343 655 | 41 672 115 | 300 000 | 150 000 | 210 465 770 | 260 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 16 271 460 | 8 383 686 | 220 000 |  | 24 875 146 | 2 099 000 |
@@ -6296,7 +6296,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p213-t255 pages=213 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 41 670 358 | 310 000 | 150 000 | 204 289 300 | 98 500 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 934 186 |  |  | 21 674 486 | 2 109 000 |
@@ -6310,7 +6310,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p213-t482 pages=213 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 39 040 623 | 310 000 | 150 000 | 201 659 565 | 98 500 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 284 186 |  |  | 21 024 486 | 2 109 000 |
@@ -6711,7 +6711,7 @@ Données de base :
 <!-- tableau id=p227-t480 pages=227 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2008 | Demandés › pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés › pour 2009 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs |  |  | 1 250 | 1 369 | \+119 | 115 641 623 |
 | A techniques |  |  | 3 020 | 2 641 | -379 | 227 507 867 |
@@ -6978,7 +6978,7 @@ Le périmètre couvert par le ratio d’efficience bureautique concerne l’admi
 <!-- tableau id=p235-t173 pages=235 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 901 840 910 |  |  | 865 625 309 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -7618,7 +7618,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p250-t648 pages=250 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -7841,7 +7841,7 @@ URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 <!-- tableau id=p254-t171 pages=254 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Moyens de l’administration centrale | 210 725 770 | -12 358 513 | -149 773 475 | \+48 593 782 | \+48 724 336 |
 | Évaluation de l’impact des politiques publiques et information économique | 26 974 146 | \+56 611 738 | \+3 037 150 | \+86 623 034 | \+72 184 710 |

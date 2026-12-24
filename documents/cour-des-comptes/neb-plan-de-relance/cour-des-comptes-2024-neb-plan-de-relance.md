@@ -711,7 +711,7 @@ La direction générale du Trésor publie sur son site internet la liste des 100
 <!-- tableau id=p030-t256 pages=30 -->
 Tableau n° 11 :  liste des quinze premiers bénéficiaires du PNRR en décembre 2024
 
-| Bénéficiaire | Montant reçu en › M€ |
+| Bénéficiaire | Montant reçu en M€ |
 | --- | --- |
 | Bpifrance | 2 189,52 |
 | DDFiP de l’Essonne – programme 203 Infrastructures et services de transport | 982,24 |
@@ -1186,7 +1186,7 @@ Il en a été de même s’agissant des dispositifs de soutien aux relocalisatio
 <!-- tableau id=p049-t603 pages=49-50 -->
 Tableau n° 18 :  exécution consolidée des dispositifs de soutien aux relocalisations entre 2021 et 2024 (en M€)
 
-|  |  | 2023 | Crédits exécutés sur le › programme › 2023 | Crédits exécutés sur le › programme › 2024 | 2023 | Versements effectués par › Bpifrance28 › 2023 | Versements effectués par › Bpifrance28 › 2024 |
+|  |  | 2023 | Crédits exécutés sur le programme › 2023 | Crédits exécutés sur le programme › 2024 | 2023 | Versements effectués par Bpifrance28 › 2023 | Versements effectués par Bpifrance28 › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soutien aux approvisionnem ents critiques | AE |  | 571,09 | 557,2 |  | 556,97 | 544,49 |
 |  | CP |  | 313,21 | 361,59 |  | 292,08 | 357,16 |
@@ -1247,7 +1247,7 @@ Fin 2024, les restes à payer du programme s’établissent à 598,78 M€. Ils 
 <!-- tableau id=p051-t147 pages=51 -->
 Tableau n° 20 :  restes à payer pour les BOP du programme 363 au 31 décembre 2024 (en M€)
 
-|  | Restes à › payer |
+|  | Restes à payer |
 | --- | --- |
 | BOP CDCR | 15,70 |
 | BOP CDGN | 73,19 |
@@ -1348,7 +1348,7 @@ Les exécutions de CP les plus importantes sont intervenues sur le BOP 0364-MCTR
 <!-- tableau id=p054-t639 pages=54-55 -->
 Tableau n° 22 :  niveaux de consommation des crédits, par BOP (CP, en M€)
 
-| Dispositifs et total par BOP | AE | Crédits › disponibles au › niveau des BOP › AE | Crédits › disponibles au › niveau des BOP › CP | AE | Crédits exécutés › AE | Crédits exécutés › CP |
+| Dispositifs et total par BOP | AE | Crédits disponibles au niveau des BOP › AE | Crédits disponibles au niveau des BOP › CP | AE | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | BOP MTEI |  | 0 | 0 |  | -972 | -83 |
 | BOP MEFR |  | 0 | 41 |  | -13 | 41 |
@@ -1419,7 +1419,7 @@ Dans le cadre de la préparation de la clôture du programme, un état des lieux
 <!-- tableau id=p057-t242 pages=57 -->
 Tableau n° 24 :  état prévisionnel de la trésorerie de l’ASP sur les dispositifs relance établi au 31 octobre 2024 (en M€)
 
-|  | Solde › prévisionnel de › trésorerie à › l’ASP |
+|  | Solde prévisionnel de trésorerie à l’ASP |
 | --- | --- |
 | Activité partielle de longue durée | -57,16 |
 | Aide apprentis CT EP | -3,15 |
@@ -1465,7 +1465,7 @@ Le BOP 0364-MTEI géré par la DGEFP a connu une évolution singulièrement diff
 <!-- tableau id=p058-t478 pages=58-59 -->
 Tableau n° 26 :  comparaison entre la trajectoire initiale du BOP MTEI et les crédits exécutés au 31 décembre 2024 (en M€)
 
-|  | Trajectoire › initiale AE | Trajectoire initiale CP | Exécution AE | Exécution CP | Ecart en AE | Ecart en CP |
+|  | Trajectoire initiale AE | Trajectoire initiale CP | Exécution AE | Exécution CP | Ecart en AE | Ecart en CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | IAE création entreprises | 15 | 15 | 15 | 15 | 0 | 0 |
 | Cap'Jeunes- Création d'entreprises Jeunes | 25 | 25 | 20,98 | 20,98 | -4,02 | -4,02 |
@@ -1714,7 +1714,7 @@ ANNEXES
 <!-- tableau id=p069-t161 pages=69 -->
 Annexe n° 4 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par › la Cour du degré › de mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (recommandation reformulée) Etablir un rapport de synthèse sur l’exécution réelle des crédits de la mission, y compris les crédits transférés et ceux exécutés par les opérateurs, précisant les modalités de reprise des crédits en cas de sous-consommation, en distinguant les données pour chaque exercice budgétaire (direction du budget). | « En 2024, la direction du budget a renforcé son suivi des opérateurs bénéficiant de crédits relance. Le premier travail, conduit au printemps 2024, a consisté en la création d’une base de données recensant l’ensemble des subventions (titre 6) versées par l’un des programmes de la mission « Plan de relance » à un opérateur de l’Etat depuis la création de la mission. (…). Sur la base de ce travail, les ministères (et organes de contrôle, dont l’appui pouvait être sollicité) ont été saisis à l’été d’une commande dédiée spécifiquement au suivi des opérateurs relance, visant à : - Fiabiliser les versements effectués de la mission aux opérateurs : cette demande avait notamment pour but de compléter la base de données des éventuels versements comptabilisés en 2020 avant la création de la mission « Plan de relance », ou de recenser les crédits relance transférés sur un autre programme du budget général puis versés à un opérateur ; - Collecter l’ensemble des données relatives aux décaissements finaux des opérateurs relance depuis 2020 : cette demande répondait à l’objectif de suivi des dépenses relance jusqu’aux bénéficiaires finaux. Un retour des ministères était initialement attendu pour septembre ; compte tenu des difficultés à collecter ces informations auprès des opérateurs, ce retour a été décalé à la fin de l’année 2024. (…) A ce jour, une grande majorité d’opérateurs a répondu à la commande. Des données doivent être complétées par l’ASP, BPiFrance, BusinessFrance et l’ANTS et ont fait l’objet de demandes complémentaires, en cours de traitement. Par ailleurs, les données, reçues pour certaines fin décembre (BPiFrance, Culture), sont en cours d’analyse. Un dialogue a d’ores et déjà pu être créé avec plusieurs opérateurs importants (AFITF, ASP, ADEME) à la suite de leur réponse. Ce dialogue a notamment permis d’enregistrer sur 2024 un rétablissement de crédits de 38 M € auprès de l’ANAH au titre de MaPrimRénov en décembre 2024, et des retraits d’engagements à hauteur des taux de chute constatés sur plusieurs dispositifs pilotés par la DGE. Le suivi des décaissements finaux comptabilisés en 2024 sera poursuivi par la direction au moment du rapport annuel de performances pour 2024. | Les éléments fournis par la DB montrent une accélération de la démarche visant à structurer le suivi consolidé de la mission. Pour réelles et plus intenses que soient les actions, celles-ci sont confrontées à des difficultés structurelles à obtenir à intervalles réguliers et sur des nomenclatures et périodes calendaires identiques, des éléments fiables sur l’exécution. En outre, la Cour n’a pas été en mesure de consulter les éléments recueillis et la restitution consolidée qui en a été faite, ceux-ci étant annoncés comme devant être insérés dans les rapports annuels de performance des trois programmes. | Partiellement mise en œuvre Recommandation reformulée |  |
 <!-- /tableau -->

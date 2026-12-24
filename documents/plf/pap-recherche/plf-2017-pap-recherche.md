@@ -595,7 +595,7 @@ Le calcul de ces déversements est établi à partir d’enquêtes d’activité
 #### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p027-t179 pages=27-28 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P142 – Enseignement supérieur et recherche agricoles | 340 670 | 0 | \+3 512 | 344 182 | \+1 % |
 | › P142_01 – Enseignement supérieur | 303 984 | -86 213 | -5 956 | 211 814 | -30,3 % |
@@ -1651,7 +1651,7 @@ Les équipes de recherche des pays de l’Union européenne et des pays associé
 <!-- tableau id=p061-t130 pages=61 -->
 Historique des valeurs de l'indicateur :
 
-| Participations | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Participations | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 1,59 | 1,54 | 1,49 | 1,46 | 1,54 | 1,45 | -9 |
 | Nombre de participations des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 114 | 157 | 208 | 193 | 220 | 256 | 125 |
@@ -1659,7 +1659,7 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- tableau id=p061-t384 pages=61 -->
-| Coordination | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Coordination | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 2,03 | 2,36 | 2,36 | 2,3 | 2,4 | 2,3 | 12 |
 | Nombre de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 24 | 40 | 61 | 55 | 63 | 75 | 213 |
@@ -1790,7 +1790,7 @@ Sous-indicateur 2 : Consultation des ressources numériques :
 <!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 <!-- tableau id=p065-t114 pages=65 -->
-| Réalisations › numériques |  |  |  |  | Prévisions |  |  |
+| Réalisations numériques |  |  |  |  | Prévisions |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’étudiants | 1 540 370 | 1 551 871 | 1 570 336 | 1 603 707 | 1 632 836 | 1 666 740 | 1 701 349 |
 | Nombre d’enseignants chercheurs | 54 917 | 54 783 | 55 382 | 55 500 | 55 500 | 55 500 | 55 500 |
@@ -7226,7 +7226,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 <!-- tableau id=p218-t322 pages=218 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 › sur AE antérieures à 2017 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
 | 604 025 504 | 597 601 783 | 3 120 093 | 3 303 628 | 0 |
 | AE nouvelles pour 2017 | CP demandés sur AE nouvelles en 2017 | Estimation des CP 2018 sur AE nouvelles en 2017 | Estimation des CP 2019 sur AE nouvelles en 2017 | Estimation des CP au-delà de 2019 |
@@ -16582,7 +16582,7 @@ Pour le volet NRBC-E (4,2 M€), l’effort de recherche portera sur les dévelo
 <!-- tableau id=p475-t209 pages=475 -->
 TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
-| Ni › veau | D i ti › escrp on | Prévisions de crédits 2017 › AE | Prévisions de crédits 2017 › CP | U itéd' › n œuvre | V l › oume | Ratio › (en CP) |
+| Ni veau | D i ti escrp on | Prévisions de crédits 2017 › AE | Prévisions de crédits 2017 › CP | U itéd' n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences du viv ant | 7,78 | 7,78 | - | - | ND |
 | Total |  | 7,78 | 7,78 |  |  |  |
@@ -16749,7 +16749,7 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- tableau id=p478-t500 pages=478 -->
 TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
-| Ni › v eau | D i ti › escrp on | Prév isions de crédits 2017 › AE | Prév isions de crédits 2017 › CP | U itéd' › n œuvre | V l › oume | Ratio › (en CP) |
+| Ni v eau | D i ti escrp on | Prév isions de crédits 2017 › AE | Prév isions de crédits 2017 › CP | U itéd' n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale dans le domaine aérospatial | 152,76 | 152,76 | - | - | ND |
 |  | Total | 152,76 | 152,76 |  |  |  |
@@ -16833,7 +16833,7 @@ Les études de faisabilité concernant le développement de média filtrants, y 
 <!-- tableau id=p480-t262 pages=480 -->
 TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
-| Ni › veau | D i ti › escrp on | Prévisions de crédits 2017 › AE | Prévisions de crédits 2017 › CP | U itéd' › n œuvre | V l › oume | Ratio › (en CP) |
+| Ni veau | D i ti escrp on | Prévisions de crédits 2017 › AE | Prévisions de crédits 2017 › CP | U itéd' n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Autres recherches et développements technologiques duaux | 13,19 | 13,19 | - | - | ND |
 |  | Total | 13,19 | 13,19 |  |  |  |
@@ -18484,7 +18484,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 <!-- tableau id=p534-t322 pages=534 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 › sur AE antérieures à 2017 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
 | 10 817 670 | 5 564 446 | 3 925 070 | 664 077 | 664 077 |
 | AE nouvelles pour 2017 | CP demandés sur AE nouvelles en 2017 | Estimation des CP 2018 sur AE nouvelles en 2017 | Estimation des CP 2019 sur AE nouvelles en 2017 | Estimation des CP au-delà de 2019 |

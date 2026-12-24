@@ -322,7 +322,7 @@ En 2022, la diminution d’occupation des surfaces de bureaux concerne principal
 <!-- tableau id=p013-t142 pages=13 -->
 Évolution entre 2020 et 2022 des surfaces de bureaux occupées par l’État et les opérateurs :
 
-| Superficies bureaux occupées par ministère › (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
+| Superficies bureaux occupées par ministère (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 492 034 | 23 119 | 515 153 | 582 537 | 15 514 | 598 051 | 582 475 | 15 245 | 597 720 |
 | Affaires sociales | 275 084 | 1 346 768 | 1 621 852 | 283 425 | 2 226 977 | 2 510 402 | 291 249 | 1 600 522 | 1 891 772 |

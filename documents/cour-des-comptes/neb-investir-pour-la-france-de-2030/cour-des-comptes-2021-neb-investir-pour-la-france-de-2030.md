@@ -835,7 +835,7 @@ Il est à noter qu’en cours de gestion, 500 M€ ont été réorientés vers l
 <!-- tableau id=p041-t206 pages=41 -->
 Tableau n° 8 : ventilation des crédits du plan de relance au sein du PIA 4
 
-| Axe du plan de relance | Mesure du plan de relance | Enveloppe du PIA consacrée au plan de relance en Md€ | Montant cible › du PIA 4 sur 5 › ans (2021-2026) | Imputation budgétaire |
+| Axe du plan de relance | Mesure du plan de relance | Enveloppe du PIA consacrée au plan de relance en Md€ | Montant cible du PIA 4 sur 5 ans (2021-2026) | Imputation budgétaire |
 | --- | --- | --- | --- | --- |
 | Volet dirigé du PIA 4 |  |  |  |  |
 | Ecologie | Soutien aux marchés clés « verts » | 3,4 | 5,7 | Programme 424 - Financement des investissements stratégiques |
@@ -1000,7 +1000,7 @@ En effet, au troisième trimestre 2021, selon les données communiquées par le 
 <!-- tableau id=p048-t567 pages=48 -->
 Tableau n° 11 : enveloppe au troisième trimestre 2021 des restes à payer par programme
 
-| Programmes PIA 3 et 4 | Programmes PIA 3 et 4 | Montant des restes › à payer en M€ |
+| Programmes PIA 3 et 4 | Programmes PIA 3 et 4 | Montant des restes à payer en M€ |
 | --- | --- | --- |
 |  | 421 | 1 550 |
 |  | 422 | 1 264 |
@@ -2128,7 +2128,7 @@ Annexe n° 7 tableau des redéploiements en cours de gestion en 2021
 <!-- tableau id=p102-t177 pages=102 -->
 102 COUR DES COMPTES
 
-| LFR | Objet | Actions contributrices | PIA | Prog. | Actions cibles | PIA |  | Montant › (AE en M€) | Prog. | Type de mouvements |
+| LFR | Objet | Actions contributrices | PIA | Prog. | Actions cibles | PIA |  | Montant (AE en M€) | Prog. | Type de mouvements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 | Recharge du Fonds de société de | Fonds à l'internationalisation des PME (FBI) | 3 | 731 | SPI 2 | 3 |  | 95,527 | 731 | Fonds propres |
 | 2 | projets industriels (SPI) 2- 700 | Sociétés universitaires de recherche | 3 |  | SPI 2 | 3 |  | 150 | 423 | Fonds propres |

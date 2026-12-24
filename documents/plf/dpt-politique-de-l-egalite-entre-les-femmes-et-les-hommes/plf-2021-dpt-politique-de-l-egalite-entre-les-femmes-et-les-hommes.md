@@ -1742,7 +1742,7 @@ Le premier indicateur est repris du programme 150 « Formations supérieures et
 <!-- tableau id=p054-t182 pages=54 -->
 Indicateur 1.1 - Pourcentage d'une classe d'âge titulaire d'un diplôme de l'enseignement supérieur par sexe :
 
-|  | unité de mesure | périodicité de mesure | 2009 › réalisé | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé |
+|  | unité de mesure | périodicité de mesure | 2009 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble (hommes+ femmes) | % | annuelle | 43,0 | 46,0 | 47,7 | 48,5 | 49,2 | 50,4 | 51,3 | 52,9 |
 | Etudiants | % | annuelle | 37,2 | 40,0 | 41,3 | 42,3 | 42,4 | 43,8 | 45,0 | 46,1 |
@@ -1852,7 +1852,7 @@ Le cinquième indicateur, ci-dessous, spécifique au présent DPT, est issu du p
 La formation professionnelle en mobilité est ainsi un vecteur important du développement économique et social des collectivités et départements d’outre-mer. L'Agence de l'Outre-mer pour la mobilité (LADOM) participe à la mise en œuvre de cette politique à travers l’octroi d’un Passeport pour la Mobilité de la Formation Professionnelle (PMFP). Ce passeport regroupe une allocation d’installation, une allocation mensuelle et la prise en charge des frais pédagogiques. En 2019, 48,3 % des bénéficiaires de PMFP tous territoires confondus étaient des femmes, soit une hausse de 3,8% par rapport à l’exercice 2018. Malgré cette relative parité, il existe des disparités fortes entre territoires :
 
 <!-- tableau id=p058-t650 pages=58 -->
-| PMFP PAR COLLECTIVITES | Femmes › en nombre | poids | Hommes › en nombre | poids | Total |
+| PMFP PAR COLLECTIVITES | Femmes en nombre | poids | Hommes en nombre | poids | Total |
 | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | 231 | 50,3 % | 228 | 49,7 % | 459 |
 | Guyane | 131 | 37,1 % | 222 | 62,9 % | 353 |

@@ -678,7 +678,7 @@ Précisions méthodologiques Les données sont notamment issues des recensements
 <!-- tableau id=p022-t121 pages=22 -->
 Bénéficiaires des principales prestations à caractère familial
 
-| Nombre de familles bénéficiaires (en milliers) | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Évolution annuelle › moyenne › 2014/ › 2015 | Évolution annuelle › moyenne › 2008/ › 2015 |
+| Nombre de familles bénéficiaires (en milliers) | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Évolution annuelle moyenne › 2014/ › 2015 | Évolution annuelle moyenne › 2008/ › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allocations familiales (AF) | 4 877 | 4 898 | 4 918 | 4 952 | 4 973 | 5 007 | 5 038 | 5 032 | -0,1 % | 0,4 % |
 | Complément familial (CF) | 866 | 865 | 863 | 859 | 853 | 858 | 865 | 881 | 1,8 % | 0,3 % |
@@ -1784,7 +1784,7 @@ Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la
 <!-- tableau id=p056-t206 pages=56 -->
 Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2015 comme suit :
 
-|  | Niveau de vie de référence médian | Avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la › taxe d’habitation | Impact de l’impôt sur le revenu et de la › taxe d’habitation › Impact supplémen-taire du quotient familial | Impact de l’impôt sur le revenu et de la › taxe d’habitation › Impact supplémen-taire de la PPE et de la TH | Niveau de vie de référence médian après impôt | Impact des prestations › Impact des prestations familiales | Impact des prestations | Impact des prestations › Impact › supplémen- › taire des aides | Niveau de vie final médian | Objectif |
+|  | Niveau de vie de référence médian | Avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen-taire du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen-taire de la PPE et de la TH | Niveau de vie de référence médian après impôt | Impact des prestations › Impact des prestations familiales | Impact des prestations | Impact des prestations › Impact supplémen-taire des aides | Niveau de vie final médian | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | au logement, des minima sociaux et du |  |  |
 |  |  |  |  |  |  |  |  |  | RSA « activité » |  |  |
@@ -1883,7 +1883,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p059-t302 pages=59 -->
 Rapport interdéciles des distributions de niveaux de vie avant et après transferts (D9/D1)
 
-|  | avec 1 enfant | couples | couples › avec 2 enfants | couples | couples › avec3enfants › ou plus | parent isolé | Objectif |
+|  | avec 1 enfant | couples | couples › avec 2 enfants | couples | couples › avec3enfants ou plus | parent isolé | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de vie primaire | 4,1 |  | 4,2 | 7,3 |  | ns | Réduction des écarts de niveau de vie (par configuration familiale) |
 | Après IR sans quotient familial Après IR y.c. quotient familial Après PPE et TH | 3,7 3,8 3,7 |  | 3,8 3,8 3,8 | 6,6 7,0 6,9 |  | ns ns ns |  |
@@ -2080,7 +2080,7 @@ Finalité : évaluer dans quelle mesure les allocations logement compensent les 
 Résultats : le taux d’effort médian des ménages après prise en compte de l’allocation logement, ainsi que la réduction du taux d’effort permise par cette prestation, sont fournis dans le tableau ci-dessous.
 
 <!-- tableau id=p065-t190 pages=65 -->
-|  | Taux d'effort net médian › 2014 | Taux d'effort net médian › 2015 | Impact des AL sur le taux d’effort (2015) | % allocataires avec › un loyer réel > loyer plafond (2015)* | Objectif |
+|  | Taux d'effort net médian › 2014 | Taux d'effort net médian › 2015 | Impact des AL sur le taux d’effort (2015) | % allocataires avec un loyer réel > loyer plafond (2015)* | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Configuration familiale |  |  |  |  |  |
 | › Isolés (sans enfant) | 24,8 % | 24,9 % | -53,4 % | 82,6 % |  |
@@ -2200,7 +2200,7 @@ Finalité : le développement de l’offre d’accueil des jeunes enfants consti
 Résultats : du côté de l’accueil collectif, la variation du nombre de solutions d’accueil se décompose en quatre parties. La première concerne la création brute de places supplémentaires dans des établissements relevant d’un financement par la prestation de service unique (PSU), ce qui correspond à la délivrance de nouveaux agréments par les services de la protection maternelle et infantile (PMI) des conseils départementaux concernant les établissements d’accueil du jeune enfant (EAJE). En 2015, elle intègre également les places déjà existantes dans des EAJE qui ne relevaient antérieurement d’aucun financement de la part de la branche famille et bénéficient désormais d’une prestation de service du fait du respect des conditions d’accès (dont l’application du barème national des participations familiales). Pour les années 2013 à 2015, cette variation du nombre de places physiques par création brute ou par intégration dans le périmètre de la prestation de service s’établit à 41 800 avec une évolution annuelle respective de 13 700 en 2013, 14 700 en 2014 et 13 400 en 2015.
 
 <!-- tableau id=p069-t374 pages=69 -->
-| Décomposition de la création nette de solutions d'accueil en EAJE | 2013 | 2014 | 2015 (p) | Taux de › réalisation des › objectifs › 2013-2015 (p) | Objectif 2013-2015 | Objectif 2013-2017 |  |
+| Décomposition de la création nette de solutions d'accueil en EAJE | 2013 | 2014 | 2015 (p) | Taux de réalisation des objectifs › 2013-2015 (p) | Objectif 2013-2015 | Objectif 2013-2017 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Variation du nombre de solutions d'accueil par création/intégration nette de places physiques en équipement relevant de la PSU | 8 700 | 9 000 | 8 500* |  |  |  |  |
 | Créations/intégrations brutes de places physiques | 13 700 | 14 700 | 13 400 |  |  |  |  |
@@ -2417,7 +2417,7 @@ Si les études reposant sur un découpage départemental permettent d’avoir un
 Dans la mesure où elle correspond à un maillage territorial plus fin que le département, elle met en évidence une dispersion territoriale plus forte que l’indicateur départemental. En 2014, la densité par zone d’emploi médiane se situe à 58,4 places d’accueil par les modes d’accueil formels pour 100 enfants de moins de trois ans (59,2 en métropole). La densité moyenne dans les 50 zones d’emploi les mieux dotées est de 76,3 places contre 34,4 dans les 50 zones d’emploi les moins bien dotées. Sur la base de cette référence, l’indicateur de dispersion qui en découle est égal à 2,2 en 2014. Il est resté stable depuis 2013.
 
 <!-- tableau id=p076-t381 pages=76 -->
-| Capacité d’accueil par les modes d’accueil formels pour 100 enfants de moins de trois ans (densité) › par zone d’emploi | 2013 | 2014 | Objectif |  |
+| Capacité d’accueil par les modes d’accueil formels pour 100 enfants de moins de trois ans (densité) par zone d’emploi | 2013 | 2014 | Objectif |  |
 | --- | --- | --- | --- | --- |
 | Densité en zone d’emploi médiane | 57,6 | 58,4 |  |  |
 | › Champ France métropolitaine | 58,8 | 59,2 |  |  |

@@ -1098,7 +1098,7 @@ Les apprentis seront affectés dans les services centraux du Conseil d’État e
 <!-- tableau id=p032-t393 pages=32 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou | (Effectifs physiques ou | (Effectifs physiques ou | Effectifs gérés intégralement (inclus dans le plafond d’emplois) › ETP) 2878 |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou | (Effectifs physiques ou | (Effectifs physiques ou | Effectifs gérés intégralement (inclus dans le plafond d’emplois) › ETP) 2878 |
 | --- | --- | --- | --- |
 | Effectifs gérants |  | 73,5 | 2,55 % |
 | administrant et gérant |  | 32 | 1,11 % |

@@ -675,7 +675,7 @@ Enfin, les dépenses conjointes des fonctions publiques d’Etat, territoriale, 
 <!-- tableau id=p031-t130 pages=31 -->
 Tableau 1. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2022 et 2023
 
-|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure › de la › dépense en › 2023 › (en %) |
+|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure de la dépense en 2023 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opérateurs de compétences (Opco) État Régions* Autres collectivités territoriales Autres organismes exerçant une mission de service public France Travail* Autres (CDC, Agefiph…) Ménages |  | 11 282 |  | 12 230 |  | 8,4 |  | 22,1 |
 | + |  | 8 043 |  | 8 533 |  | 6,1 |  | 15,4 |
@@ -704,7 +704,7 @@ En 2023, sur les 55,3 Md€ de dépense nationale de formation, 15,5 Md€ sont 
 Comme en 2022, ce sont les dépenses en faveur des dispositifs ciblés sur les jeunes qui enregistrent la plus forte progression en 2023, avec une hausse de 8,3 %, malgré un net ralentissement (+22,5 % en 2022). A l’inverse, les dépenses intermédiées pour les actifs occupés se réduisent (-4,9 % par rapport à 2022) de même que celles en faveur des personnes en recherche d’emploi (-1,2 %). Les dépenses en formations sanitaires et sociales continuent de croître (+6,4 % en 2023 après +5,9 % en 2022). Tableau 2. Dépense nationale par public bénéficiaire en 2022 et 2023
 
 <!-- tableau id=p032-t226 pages=32 -->
-|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure › de la › dépense en › 2023 › (en %) |
+|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure de la dépense en 2023 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes * Apprentissage* Autres formations | 14 276 |  | 15 456 |  | 8,3 | 28,0 |  |
 |  |  | 14 126 |  | 15 309 | 8,4 |  | 27,7 |
@@ -799,7 +799,7 @@ Ainsi, la dépense intermédiée des entreprises représente 44,4 % de la dépen
 <!-- tableau id=p035-t130 pages=35 -->
 Tableau 4. Dépense des entreprises, directe et intermédiée par les opérateurs de compétences, par public bénéficiaire en 2022 et 2023
 
-|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure › de la › dépense en › 2023 › (en %) |
+|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure de la dépense en 2023 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes* Apprentissage** Ecoles de la 2e chance (E2C) |  | 7 381 |  | 8 237 |  | 11,6 |  | 29,9 |
 | + |  | 7 376 |  | 8 232 |  | 11,6 |  | 29,9 |
@@ -841,7 +841,7 @@ En 2023, les Régions contribuent à hauteur de 4,1 Md€ aux dépenses de forma
 <!-- tableau id=p036-t197 pages=36 -->
 Tableau 5. Dépenses des Régions par public bénéficiaire en 2022 et 2023
 
-|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure › de la › dépense en › 2023 › (en %) |
+|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure de la dépense en 2023 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes Apprentissage |  | 280 |  | 285 |  | 1,9 |  | 6,8 |
 | + |  | 280 |  | 285 |  | 1,9 |  | 6,8 |
@@ -910,7 +910,7 @@ Enfin, la dépense de l’État pour la formation de ses propres agents est esti
 <!-- tableau id=p038-t115 pages=38 -->
 Tableau 6. Dépenses de l’État par public bénéficiaire en 2022 et 2023
 
-|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure › dela › dépense en › 2023 › (en %) |
+|  | Dépenses › 2022 (en M€) | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure dela dépense en 2023 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes Apprentissage Ecoles de la 2e chance, Epide |  | 5 972 |  | 6 259 |  | 4,8 |  | 55,8 |
 | + |  | 5 837 |  | 6 128 |  | 5,0 |  | 54,6 |
@@ -953,7 +953,7 @@ Hospitalier), s’élèvent à 7,1 Md€. Hors dépenses de formation des agents
 <!-- tableau id=p039-t305 pages=39 -->
 Tableau 7. Dépenses des organismes exerçant une mission de service public* par public bénéficiaire en 2022 et 2023
 
-|  | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure › dela › dépense en › 2023 › (en %) |
+|  | Dépenses › 2022 (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses › 2023 (p) (en M€) | Dépenses | Dépenses › Évolution › 2022 / 2023 › (en %) |  | Structure dela dépense en 2023 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes Apprentissage hors Prépa apprentissage Prépa apprentissage** | 217 169 47,9 |  | 178 |  | n.d. | 2,5 2,5 0,0** |  |
 | + |  | 178 |  | 5,3 |  |  |  |
@@ -1508,7 +1508,7 @@ Une nouvelle convention d’objectifs et de performance entre l’État et l’o
 <!-- tableau id=p060-t118 pages=60 -->
 En millions d'euros
 
-|  |  |  | 2022 › (comptes › clos) |  | 2023 › (Comptes › clos) | Evolution 2023/2022 | Evolution 2023/2022 |  |  | 2024 › Budget › Initial | 2024 Budget rect | 2024 Budget rect |
+|  |  |  | 2022 (comptes clos) |  | 2023 (Comptes clos) | Evolution 2023/2022 | Evolution 2023/2022 |  |  | 2024 › Budget › Initial | 2024 Budget rect | 2024 Budget rect |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | CUFPA, CSA, contribution au CPF | 9 943 |  | 10 544 |  | 6% |  | 10 908 |  |  | 10 799 |  |
 | des CDD |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1772,7 +1772,7 @@ Sources : états statistiques et financiers des OPCO pour 2023 (partie comptes d
 <!-- tableau id=p068-t233 pages=68 -->
 En millions d’euros
 
-|  | Alternance | Dont contrats › d'apprentissage | Dont contrats de › professionnalisation |
+|  | Alternance | Dont contrats d'apprentissage | Dont contrats de professionnalisation |
 | --- | --- | --- | --- |
 | AFDAS | 535,9 | 503,1 | 19,9 |
 | AKTO | 1 144,3 | 1 038,4 | 103,9 |
@@ -1966,7 +1966,7 @@ Les ressources dont disposent les AT Pro pour l’accomplissement de leurs missi
 <!-- tableau id=p076-t145 pages=76 -->
 TABLEAU DE SYNTHESE DES FRAIS DE GESTION DES TRANSITIONS PRO EN 2023
 
-| En million d’euros › CPIR | Produits › de › formation | Dotation › 2023 | Evolution de › la dotation › 2022/2023 | Frais de › gestion | En million d’euros › Taux de › frais de › gestion sur | En million d’euros › ETP en N |
+| En million d’euros › CPIR | Produits de formation | Dotation › 2023 | Evolution de la dotation › 2022/2023 | Frais de gestion | En million d’euros › Taux de frais de gestion sur | En million d’euros › ETP en N |
 | --- | --- | --- | --- | --- | --- | --- |
 | dotation |  |  |  |  |  |  |
 | Auvergne- |  |  |  |  |  |  |
@@ -2021,7 +2021,7 @@ Les travailleurs non-salariés bénéficient d’un droit personnel à la format
 <!-- tableau id=p078-t280 pages=78 -->
 CARACTERISTIQUES DES FAF
 
-| En millions d’euros › Fonds | Professions principales | Total des › Produits › de › formation | Dont › Contribution › comptabilisée | En millions d’euros › Total › charges de › formation | En millions d’euros › Frais › de › gestion |
+| En millions d’euros › Fonds | Professions principales | Total des Produits de formation | Dont › Contribution comptabilisée | En millions d’euros › Total charges de formation | En millions d’euros › Frais de gestion |
 | --- | --- | --- | --- | --- | --- |
 | AFDAS* | Artistes auteurs | 11,8 | 11,7 | 10,8 | 0,95 |
 | AGEFICE dirigeants non-salariés du commerce, de l'industrie et des services | Commerçants et | 69,8 | 69,8 | 57,9 | 6,83 |
@@ -2353,7 +2353,7 @@ Régions pour la formation professionnelle et l’apprentissage. Elles progresse
 <!-- tableau id=p091-t552 pages=91 -->
 TABLEAU 1. DEPENSES DE L’ENSEMBLE DES REGIONS POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2022 (d) ET 2023 (p)
 
-|  | 2022 (d) | 2022 (d) › Montant › (en M€) | 2022 (d) › Structure › (en %) | 2023 (p) | 2023 (p) › Montant › (en M€) | 2023 (p) › Structure › (en %) | Évolution › entre 2022 › et 2023 › (en%) |
+|  | 2022 (d) | 2022 (d) › Montant › (en M€) | 2022 (d) › Structure › (en %) | 2023 (p) | 2023 (p) › Montant › (en M€) | 2023 (p) › Structure › (en %) | Évolution entre 2022 et 2023 (en%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation professionnelle continue |  | 2 926,0 | 63,9 |  | 2 825,4 | 61,6 | -3,4 |
 | Dont Dépenses de fonctionnement* en faveur des PRE** |  | 1 845,4 | - |  | 1 731,2 | - | -6,2 |
@@ -2453,7 +2453,7 @@ Alpes Côte d’Azur (-20,0 %). A l’inverse, elles progressent fortement en Gu
 <!-- tableau id=p094-t127 pages=94 -->
 TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2023 (EN M€)
 
-| Région | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur › des actifs › occupés | Dépenses de fonctionnement* › Autres › dépenses › *** | Dépenses de rémunération | Dépenses de rémunération | Dépenses d'investissement **** | Dépenses d'investissement **** | Ensemble | Ensemble |
+| Région | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des actifs occupés | Dépenses de fonctionnement* › Autres dépenses › *** | Dépenses de rémunération | Dépenses de rémunération | Dépenses d'investissement **** | Dépenses d'investissement **** | Ensemble | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Auvergne-Rhône-Alpes |  | 88,0 |  | 84,7 | 0,1 | 3,3 |  | 42,4 |  | 1,6 |  | 132,0 |
 |  | Bourgogne-Franche-Comté |  | 107,9 |  | 96,6 | 2,3 | 8,9 |  | 54,1 |  | 0,0 |  | 162,0 |
@@ -2498,7 +2498,7 @@ Enfin, les autres dépenses de fonctionnement (201 M€), qui couvrent les dépe
 <!-- tableau id=p095-t150 pages=95 -->
 POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2023
 
-| Région | Région | Montant (en M€) | Montant (en M€) | Répartition par type de formation (en %) › Formations › d'insertion sociale › et professionnelle | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Ensemble | Répartition par type de formation (en %) › Ensemble |
+| Région | Région | Montant (en M€) | Montant (en M€) | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Ensemble | Répartition par type de formation (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  |  | 84,7 | 45,5 |  | 6,6 |  | 47,9 |  | 100,0 |
 | + |  |  | 96,6 | 38,1 |  | 1,1 |  | 60,8 |  | 100,0 |
@@ -4570,7 +4570,7 @@ d’État
 Sources : Enquête annuelle Formation, DGAFP-SDessi ; Siasp, Insee. Champ : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l’étranger. Les ministères de la Justice et de la Culture intègrent les effectifs en formation de certains EPA (établissements publics à caractère administratif), dont ceux de l'École nationale de la magistrature et du musée du Louvre, par exemple. Note : Ces données ne sont pas comparables à celles publiées l'année précédente pour 2021 en raison de changements de périmètre dans certains ministères, notamment dans l'Éducation nationale (voir Définitions et méthode). Lecture : En 2022, les agents de catégorie B ont suivi en moyenne 9,0 jours de formation, dont 5,2 jours pour de la formation statutaire et 3,8 jours pour la formation professionnelle.
 
 <!-- tableau id=p161-t510 pages=161 -->
-|  |  | Formation › Nombre de jours | statutaire › Nombre › moyen de jours par agent | statutaire › Nombre › moyen de jours par agent | Formation professionnelle › Nombre de jours | Formation professionnelle › Nombre › moyen de jours par agent | Ensemble › Nombre de jours | Ensemble › Nombre › moyen de jours par agent |
+|  |  | Formation › Nombre de jours | statutaire › Nombre moyen de jours par agent | statutaire › Nombre moyen de jours par agent | Formation professionnelle › Nombre de jours | Formation professionnelle › Nombre moyen de jours par agent | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Femmes | 861 500 |  | 1,1 | 1 646 800 | 2,1 | 2 508 300 | 3,3 |
 | › Catégorie A | Hommes | 521 100 |  | 1,5 | 759 900 | 2,1 | 1 280 900 | 3,6 |
@@ -4911,7 +4911,7 @@ Comme pour les cohortes précédentes, le CAP Accompagnant éducatif petite enfa
 - Répartition de l’activité de formation en 2022 par filière de la FPT
 
 <!-- tableau id=p173-t324 pages=173 -->
-|  | 2022 | Part dans › l'activité du › CNFPT | Poids des › effectifs FPT au › 31/12/2017* |
+|  | 2022 | Part dans l'activité du CNFPT | Poids des effectifs FPT au 31/12/2017* |
 | --- | --- | --- | --- |
 | Administrative | 306 843 | 27,55% | 24,80% |
 | Animation | 63 226 | 5,68% | 4,70% |
@@ -6223,7 +6223,7 @@ Graphique 2 : Nombre de formations entre 1999 et 2023, hors apprentissage
 (1) Données non disponibles à la suite d’un changement de système d’information (2) Changement de méthode de calcul (Voir encadré) (p)  Données provisoires Source : Bilans pédagogiques et financiers ; traitement Dares. Champ : organismes d'enseignement ou de formation continue ayant déclaré des actions de formation continue à titre principal ou secondaire dans les BPF, hors formation en apprentissage, voir Encadré. Lecture : En 2023, il y a eu 31,6 millions de formations déclarées dans les BPF, hors apprentissage. Tableau 4 : Entrées en formation en 2021,2022, 2023, hors apprentissage
 
 <!-- tableau id=p220-t423 pages=220 -->
-| Année | Nombre de formations (en milliers) › 2021 | Nombre de formations (en milliers) › 2022 | Nombre de formations (en milliers) › 2023 (p) | Evolution 2022- › 2023 (en %) |
+| Année | Nombre de formations (en milliers) › 2021 | Nombre de formations (en milliers) › 2022 | Nombre de formations (en milliers) › 2023 (p) | Evolution 2022-2023 (en %) |
 | --- | --- | --- | --- | --- |
 | Ensemble | 29 315 | 31 878 | 31 590 | -0,9 |
 | Selon le secteur en % |  |  |  |  |

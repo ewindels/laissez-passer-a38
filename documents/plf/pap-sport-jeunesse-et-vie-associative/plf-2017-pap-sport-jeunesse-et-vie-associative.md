@@ -312,7 +312,7 @@ Au sein de la mission« Sport, jeunesse et vie associative », la variation obse
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p016-t347 pages=16 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P163 – Jeunesse et vie associative | 476 720 |  | \+108 285 | 585 005 | \+22,7 % |
 | › P163_01 – Développement de la vie associative | 17 508 |  | \+13 827 | 31 335 | \+79 % |

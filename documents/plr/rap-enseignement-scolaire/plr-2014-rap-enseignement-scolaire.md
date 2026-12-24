@@ -2244,7 +2244,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p065-t173 pages=65 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 4 931 942 | \+840 843 | \+204 135 | 5 976 921 | \+21,2 % |
 | 02 - Enseignement élémentaire | 9 412 524 | \+1 598 842 | \+389 371 | 11 400 737 | \+21,1 % |
@@ -2263,7 +2263,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p065-t458 pages=65 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 5 023 171 | \+779 854 | \+206 121 | 6 009 146 | \+19,6 % |
 | 02 - Enseignement élémentaire | 9 780 889 | \+1 545 423 | \+402 989 | 11 729 302 | \+19,9 % |
@@ -3889,7 +3889,7 @@ DÉPENSES DE PERSONNEL
 <!-- entete-page: PLR 2014 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 105 -->
 
 <!-- tableau id=p105-t117 pages=105 -->
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  |  | 3 |  | 4 |  | 5 |  | 5 - (3 + 4) |  |
 | Personnels administratif, technique et de service |  |  | \+2 |  | 30 737 |  | 30 | 399 |  | \+7 | 30 896 |  | \+490 | 1 582 725 338 |
@@ -4951,7 +4951,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p129-t199 pages=129 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement en collège | 10 870 431 | \+2 128 621 | \+463 842 | 13 462 894 | \+23,8 % |
 | 02 - Enseignement général et technologique en lycée | 6 859 712 | \+1 645 640 | \+305 613 | 8 810 965 | \+28,4 % |
@@ -4976,7 +4976,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p129-t599 pages=129-130 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement en collège | 10 907 993 | \+2 237 091 | \+451 464 | 13 596 548 | \+24,6 % |
 | 02 - Enseignement général et technologique en lycée | 8 078 787 | \+1 725 807 | \+335 934 | 10 140 528 | \+25,5 % |
@@ -6997,7 +6997,7 @@ déconcentrées
 <!-- tableau id=p182-t159 pages=182 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Vie scolaire et éducation à la responsabilité | 2 307 928 |  | \+100 832 | 2 408 760 | \+4,4 % |
 | 02 - Santé scolaire | 460 744 |  | \+17 132 | 477 876 | \+3,7 % |
@@ -7015,7 +7015,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p182-t442 pages=182 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Vie scolaire et éducation à la responsabilité | 2 213 079 |  | \+98 058 | 2 311 137 | \+4,4 % |
 | 02 - Santé scolaire | 525 336 |  | \+19 068 | 544 403 | \+3,6 % |
@@ -7561,7 +7561,7 @@ Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’él
 <!-- tableau id=p195-t442 pages=195 -->
 (du point de vue du citoyen)
 
-| Taux d'accès au diplôme de CAP des élèves de première année de CAP | Unité › % | 2012 Réalisation › s.o | 2013 Réalisation › s.o | 2014 Prévision PAP 2014 › s.o | 2014 Prévision actualisée PAP 2015 › s.o | 2014 Réalisation › s.o | 2015 Cible PAP 2014 › s.o |
+| Taux d'accès au diplôme de CAP des élèves de première année de CAP | Unité › % | 2012 Réalisation s.o | 2013 Réalisation s.o | 2014 Prévision PAP 2014 s.o | 2014 Prévision actualisée PAP 2015 s.o | 2014 Réalisation s.o | 2015 Cible PAP 2014 s.o |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Par la voie scolaire | % | 68 | 69,6 | 68,7 | 71 | 70,8 | 69 |
 | 2. Par apprentissage | % | 61,2 | 60,9 | 62,5 | 62,5 | n.d | 63 |
@@ -9102,7 +9102,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p232-t186 pages=232 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 444 552 | \+35 863 | \+19 113 | 499 528 | \+12,4 % |
 | 02 - Enseignement élémentaire | 1 173 325 | \+100 694 | \+50 622 | 1 324 641 | \+12,9 % |
@@ -9126,7 +9126,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p232-t550 pages=232 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 397 479 | \+32 453 | \+16 842 | 446 774 | \+12,4 % |
 | 02 - Enseignement élémentaire | 1 142 157 | \+93 703 | \+48 344 | 1 284 204 | \+12,4 % |
@@ -9841,7 +9841,7 @@ Mode de calcul :
 <!-- tableau id=p252-t145 pages=252 -->
 Cet indicateur a été calculé à partir d’un panel de projets informatiques et immobiliers prioritaires, dont la description est présentée ci-après :
 
-| Désignation des projets › du projet Nombre d’années Projets informatiques | Durée Année initiale du d’initialisation projet › du projet Nombre d’années Projets informatiques | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé Écart entre du projet coût révisé (M€) et coût initial › b c=b-a |
+| Désignation des projets du projet Nombre d’années Projets informatiques | Durée Année initiale du d’initialisation projet du projet Nombre d’années Projets informatiques | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé Écart entre du projet coût révisé (M€) et coût initial b c=b-a |
 | --- | --- | --- | --- | --- |
 | SIRHEN | 2009 7 | 10 | 80 | 290 210 |
 | OCEAN (CYCLADES) | 2009 7 | 10 | 12,5 | 19 6,5 |
@@ -12842,7 +12842,7 @@ P193 Recherche spatiale
 <!-- tableau id=p321-t172 pages=321 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et mise en oeuvre des politiques éducatives | 382 853 |  | -351 353 | 31 500 | -91,8 % |
 | 02 - Évaluation et contrôle | 77 801 |  | -77 801 | 0 | -100 % |
@@ -12864,7 +12864,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p321-t510 pages=321 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et mise en oeuvre des politiques éducatives | 418 332 |  | -383 912 | 34 420 | -91,8 % |
 | 02 - Évaluation et contrôle | 88 883 |  | -88 883 | 0 | -100 % |
@@ -14000,7 +14000,7 @@ La mise en réserve initiale opérée sur les crédits ouverts en LFI en hors ti
 <!-- tableau id=p355-t148 pages=355 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 | LFI › 2014 |  | Transferts › de gestion 2014 |  | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |
 | A administratifs |  |  |  |  | 610 |  | 607 |  | \+1 |  |  | 622 |  | \+14 | 59 584 338 |
@@ -14913,7 +14913,7 @@ Entretien des bâtiments de l’Etat
 <!-- tableau id=p376-t159 pages=376 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre de l'enseignement dans les établissements publics | 682 677 | -74 569 | \+37 504 | 645 612 | -5,4 % |
 | 02 - Mise en oeuvre des enseignements dans les établissements privés | 565 934 | \+3 564 | \+10 461 | 579 959 | \+2,5 % |
@@ -14930,7 +14930,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p376-t459 pages=376 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre de l'enseignement dans les établissements publics | 692 825 | -69 114 | \+37 794 | 661 505 | -4,5 % |
 | 02 - Mise en oeuvre des enseignements dans les établissements privés | 568 532 | \+4 794 | \+12 066 | 585 391 | \+3 % |

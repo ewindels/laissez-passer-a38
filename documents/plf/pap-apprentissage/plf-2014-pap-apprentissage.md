@@ -252,7 +252,7 @@ Ce programme a pour but :
 <!-- tableau id=p017-t254 pages=17 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 60 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 430 773 990 |  |
@@ -264,7 +264,7 @@ Ce programme a pour but :
 <!-- tableau id=p017-t408 pages=17 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 60 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 430 773 990 |  |
@@ -281,7 +281,7 @@ Ce programme a pour but :
 <!-- tableau id=p018-t255 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 250 000 000 |  |
@@ -293,7 +293,7 @@ Ce programme a pour but :
 <!-- tableau id=p018-t409 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 250 000 000 |  |
@@ -594,7 +594,7 @@ INDICATEUR 1.1 : Effectif d’apprentis au 31 décembre de l’année considér�
 <!-- tableau id=p028-t254 pages=28 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -606,7 +606,7 @@ INDICATEUR 1.1 : Effectif d’apprentis au 31 décembre de l’année considér�
 <!-- tableau id=p028-t416 pages=28 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -623,7 +623,7 @@ INDICATEUR 1.1 : Effectif d’apprentis au 31 décembre de l’année considér�
 <!-- tableau id=p029-t255 pages=29 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 353 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -635,7 +635,7 @@ INDICATEUR 1.1 : Effectif d’apprentis au 31 décembre de l’année considér�
 <!-- tableau id=p029-t417 pages=29 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 353 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -693,7 +693,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t311 pages=32 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 |  | 0 | 0 | 0 | 0 |
 |  | 0 |  |  |  |
@@ -709,7 +709,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t533 pages=32 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -868,7 +868,7 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- tableau id=p038-t254 pages=38 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 4 900 000 |  |
@@ -881,7 +881,7 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- tableau id=p038-t437 pages=38 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 4 900 000 |  |
@@ -899,7 +899,7 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- tableau id=p039-t255 pages=39 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 900 000 | 6 000 000 | 6 900 000 |  |
@@ -912,7 +912,7 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- tableau id=p039-t437 pages=39 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 900 000 | 6 000 000 | 6 900 000 |  |
@@ -974,7 +974,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p042-t311 pages=42 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 |  | 15 000 000 | 0 | 0 | 0 |
 |  | -15 000 000 |  |  |  |
@@ -990,7 +990,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p042-t533 pages=42 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->

@@ -342,7 +342,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p018-t254 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 200 000 000 |  |
 | Total |  | 7 200 000 000 |  |
@@ -353,7 +353,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p018-t395 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 200 000 000 |  |
 | Total |  | 7 200 000 000 |  |
@@ -369,7 +369,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p019-t255 pages=19 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -380,7 +380,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p019-t395 pages=19 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -677,7 +677,7 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 <!-- tableau id=p030-t254 pages=30 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 500 000 |  |
 | Total |  | 62 500 000 |  |
@@ -688,7 +688,7 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 <!-- tableau id=p030-t395 pages=30 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 500 000 |  |
 | Total |  | 62 500 000 |  |
@@ -704,7 +704,7 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 <!-- tableau id=p031-t255 pages=31 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 600 000 |  |
 | Total |  | 62 600 000 |  |
@@ -715,7 +715,7 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 <!-- tableau id=p031-t395 pages=31 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 600 000 |  |
 | Total |  | 62 600 000 |  |
@@ -1004,7 +1004,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p041-t254 pages=41 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 247 949 304 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1016,7 +1016,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p041-t387 pages=41 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 247 949 304 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1033,7 +1033,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p042-t255 pages=42 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 250 291 607 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1045,7 +1045,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p042-t387 pages=42 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 250 291 607 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1306,7 +1306,7 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- tableau id=p051-t254 pages=51 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex (nouveau) |  |  |
@@ -1318,7 +1318,7 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- tableau id=p051-t395 pages=51 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex (nouveau) |  |  |

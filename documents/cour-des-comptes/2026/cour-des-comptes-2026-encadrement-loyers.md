@@ -3862,7 +3862,7 @@ Est calculée ci-dessous la proportion de cellules renseignées par moins de 50 
 <!-- tableau id=p163-t442 pages=163 -->
 Tableau n° 39 : proportion de médianes estimées par modélisation
 
-| Territoire | % de cellules à moins › de 50 observations |
+| Territoire | % de cellules à moins de 50 observations |
 | --- | --- |
 | Bordeaux | 16,8 % |
 | › Montpellier | 19,0 % |

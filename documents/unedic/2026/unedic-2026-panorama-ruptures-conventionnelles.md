@@ -216,7 +216,7 @@ L’indemnité médiane de rupture conventionnelle s’élève à 1 465 €. Ell
 <!-- tableau id=p005-t359 pages=5 -->
 TABLEAU 1 – INDEMNITÉS MÉDIANES PERÇUES, PAR CATÉGORIE SOCIOPROFESSIONNELLE ET PAR ANCIENNETÉ
 
-|  | Indemnité médiane › Ensemble des › salariés ayant signé | Indemnité médiane › Salariés › d'ancienneté | Indemnité médiane › Salariés › d'ancienneté | Indemnité médiane › Salariés › d'ancienneté |
+|  | Indemnité médiane › Ensemble des salariés ayant signé | Indemnité médiane › Salariés d'ancienneté | Indemnité médiane › Salariés d'ancienneté | Indemnité médiane › Salariés d'ancienneté |
 | --- | --- | --- | --- | --- |
 |  | une rupture |  |  | supérieure à 10 |
 | › |  | inférieure à 3 ans | entre 3 et 10 ans |  |

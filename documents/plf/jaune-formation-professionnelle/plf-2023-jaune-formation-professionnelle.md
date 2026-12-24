@@ -3667,7 +3667,7 @@ L’accès des salariés à la formation est fortement lié à la taille de l’
 <!-- tableau id=p122-t436 pages=122 -->
 Tableau 2. Accès des salariés la formation selon la taille de l’entreprise en 2020
 
-| Moins de 50 salariés | Taux d'accès annuel à la formation (en %) › 19,9 40,5 53,9 61,0 | Nombre moyen d'heures de formation dans l’année par salarié formé (en heures / an) › n.d. 23,9 20,9 21,8 | Nombre moyen d'heures de formation dans l’année par salarié (en heures / an) › n.d. 9,7 11,3 13,3 |
+| Moins de 50 salariés | Taux d'accès annuel à la formation (en %) › 19,9 40,5 53,9 61,0 | Nombre moyen d'heures de formation dans l’année par salarié formé (en heures / an) n.d. 23,9 20,9 21,8 | Nombre moyen d'heures de formation dans l’année par salarié (en heures / an) n.d. 9,7 11,3 13,3 |
 | --- | --- | --- | --- |
 | De 50 à 249 salariés |  |  |  |
 | De 250 à 999 salariés |  |  |  |

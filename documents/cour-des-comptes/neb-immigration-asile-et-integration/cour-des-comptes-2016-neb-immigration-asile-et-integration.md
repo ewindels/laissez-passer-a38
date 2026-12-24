@@ -1212,7 +1212,7 @@ Source : Dépafi et DGEF, février 2017
 <!-- tableau id=p056-t234 pages=56 -->
 Annexe n° 2 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal par action
 
-| en M€ › PG | en M€ › Action | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 › retraitée › AE | LPFP 2015-2017 › Annuité 2016 › retraitée | LPFP 2015-2017 › Annuité 2016 › retraitée › CP | Exécution 2016 | Exécution 2016 › AE | Exécution 2016 | Exécution 2016 › CP | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › CP | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › CP |
+| en M€ › PG | en M€ › Action | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée | LPFP 2015-2017 › Annuité 2016 retraitée › CP | Exécution 2016 | Exécution 2016 › AE | Exécution 2016 | Exécution 2016 › CP | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › CP | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 |  | Action 01 Circulation des étrangers et politique des visas | 0,56 |  | 0,56 |  | 0,33 |  | 0,33 |  | -0,23 |  | -0,23 |  | -40,28% |  | -40,28% |  |
 | › |  | Action 02 Garantie de l'exercice du droit d'asile | 517,89 |  | 517,89 |  | 793,86 |  | 793,41 |  | 275,98 |  | 275,52 |  | 53,29% |  | 53,20% |  |
@@ -1230,7 +1230,7 @@ Source : Dépafi et DGEF, février 2017
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 57 -->
 
 <!-- tableau id=p057-t177 pages=57 -->
-| en M€ | en M€ › PG | en M€ › Action | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 › retraitée | LPFP 2015-2017 › Annuité 2016 › retraitée | Exécution 2016 |  | Exécution 2016 |  | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 |
+| en M€ | en M€ › PG | en M€ › Action | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 retraitée | LPFP 2015-2017 › Annuité 2016 retraitée | Exécution 2016 |  | Exécution 2016 |  | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 |  | Action 11 Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique |  | 10,53 |  | 10,53 | 17,62 |  | 17,62 |  | 7,09 | 7,09 | 67,30% | 67,30% |
 | › |  |  | Action 12 Actions d'intégration des étrangers en situation régulière | 24,93 |  | 24,93 | 22,13 |  | 21,99 |  | -2,80 | -2,94 | -11,22% | -11,78% |
@@ -1251,7 +1251,7 @@ Source : Dépafi et DGEF, février 2017
 <!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t164 pages=58 -->
-| en M€ | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 › retraitée | LPFP 2015-2017 › Annuité 2016 › retraitée | Exécution 2016 |  |  | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 |
+| en M€ | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 retraitée | LPFP 2015-2017 › Annuité 2016 retraitée | Exécution 2016 |  |  | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 | Ecart (exécution / LPFP) 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TOTAL Mission IAI avec FDC |  |  |  |  |  | 1 008,20 | 1 000,38 |  |  |  |  |
 | TOTAL Mission IAI hors FDC |  |  | 666,74 | 665,44 |  | 974,03 | 967,60 | 307,29 | 302,16 | 46,09 % | 45,41% |

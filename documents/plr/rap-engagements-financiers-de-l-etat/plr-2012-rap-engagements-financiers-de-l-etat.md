@@ -550,7 +550,7 @@ Source des données : Agence France Trésor
 <!-- tableau id=p021-t215 pages=21 -->
 (du point de vue du contribuable)
 
-| Rémunération des opérations de pensions livrées (prêts de liquidités garantis par une | Unité › % | 2010 Réalisation › SWAP EONIA - | 2011 Réalisation › SWAP EONIA - | 2012 Prévision PAP 2012 › SWAP EONIA - 0,02 | 2012 Prévision mi 2012 › n. s. | 2012 Réalisation › SWAP EONIA - | 2013 Cible PAP 2012 › SWAP EONIA - 0,02 |
+| Rémunération des opérations de pensions livrées (prêts de liquidités garantis par une | Unité › % | 2010 Réalisation › SWAP EONIA - | 2011 Réalisation › SWAP EONIA - | 2012 Prévision PAP 2012 › SWAP EONIA - 0,02 | 2012 Prévision mi 2012 n. s. | 2012 Réalisation › SWAP EONIA - | 2013 Cible PAP 2012 › SWAP EONIA - 0,02 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent) réalisées avec les Spécialistes en Valeur du Trésor |  | 0,088 | 0,089 |  |  | 0,089 |  |
 <!-- /tableau -->
@@ -1533,7 +1533,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p043-t260 pages=43 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart à l’exécution 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Dette négociable | 46 301 708 |  | 46 301 708 | -1 615 292 | \+47 279 |
 | 02 - Dette non négociable | 1 010 |  | 1 010 | \+10 | -148 |
@@ -1546,7 +1546,7 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- tableau id=p043-t415 pages=43 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision 2012 | Écart à l’exécution 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Dette négociable | 46 301 708 | \+3 759 | 46 305 467 | -1 613 480 | \+48 765 |
 | 02 - Dette non négociable | 1 010 | 0 | 1 010 | \+10 | -148 |
@@ -1578,7 +1578,7 @@ La construction de coûts complets, assise exclusivement sur des données de com
 Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’appropriation significative de la comptabilité générale ainsi que le déploiement abouti de l’outil Chorus permettent désormais d’envisager une utilisation et une interprétation plus fiables et pertinentes des résultats.
 
 <!-- tableau id=p044-t349 pages=44 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | Exécution 2012 › Coûts complets | Écart à l’exécution 2011 › Coûts complets |
+| Intitulé de l’action | Exécution 2012 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | Exécution 2012 › Coûts complets | Écart à l’exécution 2011 › Coûts complets |
 | --- | --- | --- | --- | --- |
 | 01 - Dette négociable | 46 301 708 | \+3 742 | 46 305 450 | \+48 735 |
 | 02 - Dette non négociable | 1 010 |  | 1 010 | -148 |
@@ -2377,7 +2377,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p072-t471 pages=72 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Agriculture et environnement |  | 0 | 0 | -1 100 | 0 |
 | 02 - Soutien au domaine social, logement, santé | 5 100 | 0 | 5 100 | -1 800 | -22 192 |
@@ -2392,7 +2392,7 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- tableau id=p072-t650 pages=72 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Agriculture et environnement | 0 | 0 | 0 | -1 100 | 0 |
 | 02 - Soutien au domaine social, logement, santé | 5 100 | 0 | 5 100 | -1 800 | -22 192 |
@@ -2735,7 +2735,7 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- tableau id=p083-t255 pages=83 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | Prévision LFI 2011 | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
 | + |  | Consommation 2011 | 640 632 | 692 000 000 |  | 692 640 632 |
@@ -2750,7 +2750,7 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- tableau id=p083-t418 pages=83 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | Prévision LFI 2011 | 866 244 | 1 115 669 749 | 1 116 535 993 | 1 116 535 993 |
 | + |  | Consommation 2011 | 640 632 | 692 000 000 |  | 692 640 632 |
@@ -2838,7 +2838,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p087-t342 pages=87-90 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120108 | Exonération des sommes versées au titre de la participation, de l’intéressement et de l’abondement aux plans d’épargne salariale | 1 120 | 1 150 | 1 440 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2978,7 +2978,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 <!-- tableau id=p090-t504 pages=90 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120508 | Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire (PERP) au titre de la primo-accession à la propriété de la résidence principale lors de la retraite | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -3350,7 +3350,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p098-t446 pages=98 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Épargne logement | 650 133 |  | 650 133 | -119 336 | -42 508 |
 | 02 - Instruments de financement du logement | 3 644 |  | 3 644 | -664 | -684 |
@@ -3512,7 +3512,7 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- tableau id=p104-t255 pages=104 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -3527,7 +3527,7 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- tableau id=p104-t395 pages=104 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |

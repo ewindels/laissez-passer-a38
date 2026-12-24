@@ -499,7 +499,7 @@ Le dispositif a fait l’objet de deux revalorisations en 2018 :
 <!-- tableau id=p030-t218 pages=30 -->
 Tableau n° 7 :  Les revalorisations du point d’indice PMI par l’arrêté du 9 novembre 2018
 
-|  | Revalorisation du › point d’indice › PMI | Jusqu’au 31 décembre 2016 | 1er janvier 2017 | 1er avril 2017 |
+|  | Revalorisation du point d’indice › PMI | Jusqu’au 31 décembre 2016 | 1er janvier 2017 | 1er avril 2017 |
 | --- | --- | --- | --- | --- |
 | Valeur du point d’indice PMI |  | 14,40€ | 14,42€ | 14,45€ |
 <!-- /tableau -->
@@ -754,7 +754,7 @@ Les effectifs et la masse salariale associée figurent dans le tableau ci-après
 <!-- tableau id=p043-t217 pages=43 -->
 Tableau n° 12 :  Effectif et masse salariale des opérateurs - exécution 2018
 
-| Exécution 2018 | Effectif total | masse salariale › en M€ |
+| Exécution 2018 | Effectif total | masse salariale en M€ |
 | --- | --- | --- |
 | ONAC-VG | 883 | 54,5 |
 | INI | 430 | 26 |
@@ -1004,7 +1004,7 @@ Source : Cour des comptes
 <!-- tableau id=p061-t227 pages=61 -->
 Fiche de synthèse des trois opérateurs de la mission anciens combattants
 
-| Opérateur › statut › ODAC › décret n°2012-1246 GBCP › Tutelle | ONAC‐VG › EPA › Oui › Ministère des armées | INI › EPA › Non › Oui › Ministère des armées | CNCCL › EPA › Oui › Ministère des armées |
+| Opérateur statut › ODAC décret n°2012-1246 GBCP › Tutelle | ONAC‐VG › EPA › Oui › Ministère des armées | INI › EPA › Non › Oui › Ministère des armées | CNCCL › EPA › Oui › Ministère des armées |
 | --- | --- | --- | --- |
 | COP | 2014-2018 | 2017-2021 | Non |
 | SCSP (M€) | 57,4 | 12,1 | 1,6 |

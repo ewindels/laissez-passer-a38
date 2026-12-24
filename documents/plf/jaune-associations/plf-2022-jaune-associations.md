@@ -184,7 +184,7 @@ Près de 70 % des versements aux associations au niveau des programmes sont des 
 <!-- tableau id=p009-t388 pages=9 -->
 RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
 
-|  | Nombre de versements | Nombre de versements | Répartition › en % | En % › cumulé | Montant en M€ | Montant en M€ | Montant en › % du total | Montant moyen en K€ | Montant moyen en K€ |
+|  | Nombre de versements | Nombre de versements | Répartition en % | En % cumulé | Montant en M€ | Montant en M€ | Montant en % du total | Montant moyen en K€ | Montant moyen en K€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant versé |  |  |  |  |  |  |  |  |  |
 |  |  | dont |  |  |  | dont |  |  |  |
@@ -212,7 +212,7 @@ Presque les trois quarts (72,8 %) de l’ensemble des versements aux association
 <!-- tableau id=p010-t626 pages=10-11 -->
 RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
 
-| Missions du budget général | Montant des versements › en M€ › Ensemble | Montant des versements › en M€ › Subventions | En % du › montant total › Ensemble | Nombre de versements › Ensemble | Nombre de versements › Subventions | en % du › nombre total › Ensemble | Montant moyen en K€ › Ensemble | Montant moyen en K€ › Subventions |
+| Missions du budget général | Montant des versements en M€ › Ensemble | Montant des versements en M€ › Subventions | En % du montant total › Ensemble | Nombre de versements › Ensemble | Nombre de versements › Subventions | en % du nombre total › Ensemble | Montant moyen en K€ › Ensemble | Montant moyen en K€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Égalité des territoires et logement | 1 897 | 1 868 | 21,1 | 3 826 | 3 179 | 4,0 | 495,7 | 587,7 |
 | Enseignement scolaire | 1 256 | 1 138 | 14,0 | 11 023 | 4 149 | 11,5 | 114,0 | 274,4 |

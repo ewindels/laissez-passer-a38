@@ -337,7 +337,7 @@ Le projet de budget de l’Assemblée nationale pour 2013 présente une baisse d
 <!-- tableau id=p019-t511 pages=19 -->
 Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
-|  | Budget › 2011 | Exécuté › 2011 | Taux › d’exécution | Budget › 2012 | Budget › 2013 | Variations 2013 / 2012 | Variations 2013 / 2012 › en valeur › absolue | Variations 2013 / 2012 › en % |  |
+|  | Budget › 2011 | Exécuté › 2011 | Taux d’exécution | Budget › 2012 | Budget › 2013 | Variations 2013 / 2012 | Variations 2013 / 2012 › en valeur absolue | Variations 2013 / 2012 › en % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES |  |  |  |  |  |  |  |  |  |
 | I – Section de fonctionnement | 521 520 200 | 510 856 955 | 97,96% | 527 048 236 | 521 631 666 |  | -5 416 570 |  | -1,03% |

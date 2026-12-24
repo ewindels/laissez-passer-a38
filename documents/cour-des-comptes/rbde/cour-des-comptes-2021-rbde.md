@@ -1237,7 +1237,7 @@ Pour l’année 2021, compte tenu du montant très élevé de reports, les créd
 <!-- tableau id=p061-t386 pages=61 -->
 Tableau n° 10 : prévisions de dépenses du budget général (y compris fonds de concours) et de solde de l’État dans les lois de finances et après prise en compte des reports de crédits (Md€)
 
-| montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFI › montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 1 › montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 2 › montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) |
+| montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFI montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 1 montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 2 montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) |
 | --- | --- | --- | --- |
 | dépenses nettes BG | 390,6 | 410,7 | 412,5 |
 | solde du budget général | - 172,4 | - 189,4 | - 177,0 |

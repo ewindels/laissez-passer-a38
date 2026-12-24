@@ -6385,7 +6385,7 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 30
 <!-- tableau id=p155-t573 pages=155 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › G |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › G |
 | --- | --- | --- |
 | Effectifs gérants | 516 | 3,00 % |
 | administrant et gérant | 291 | 1,70 % |

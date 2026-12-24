@@ -241,7 +241,7 @@ En effet, le financement des activités d’Action Logement Services (ALS) au ti
 Avec le recours à l’emprunt, le total des ressources de la période 2018-2022 s’élève à près de 19,5 Md€, contre 24 Md€ d’emplois sur la même période, ce qui explique la diminution de la trésorerie d’ALS de 2018 à 2022.
 
 <!-- tableau id=p009-t657 pages=9 -->
-| Trésorerie au › 31/12 (en Md€) | 2017 | 2017 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 |
+| Trésorerie au 31/12 (en Md€) | 2017 | 2017 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action | 3,62 |  | 4,01 | 5,61 |  | 4,21 |  | 2,61 |  | 2,80 |  |
 | Logement |  |  |  |  |  |  |  |  |  |  |  |
@@ -592,7 +592,7 @@ Ainsi, sur l’ensemble du NPNRU, Action Logement s’engage à apporter 10,1 Md
 La convention quinquennale 2018-2022 et ses avenants prévoyaient le financement de la rénovation urbaine par Action Logement au titre du PNRU et du NPNRU. Les objectifs contractualisés ont été atteints.
 
 <!-- tableau id=p020-t618 pages=20 -->
-| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018- › 2022 |  | Avancement › vs. objectifs › (%) |
+| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018-2022 |  | Avancement vs. objectifs (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
 |  | Prêts (valeur nominale) | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |  |
@@ -611,7 +611,7 @@ Concernant le NPNRU uniquement, la convention 2023-2027 prévoit une contributio
 En contrepartie du financement issu de la PEEC, Action Logement obtient des droits de réservation sur les futurs logements ainsi que des terrains ou des droits à construire dans les quartiers au profit de l’AFL et des filiales ESH du groupe.
 
 <!-- tableau id=p021-t180 pages=21 -->
-| Engagements › d'AL (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
+| Engagements d'AL (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions |  | 324 |  | 400 |  | 400 |  | 530 |  | 546 | 2 200 |
 | Prêts |  | 350 |  | 450 |  | 280 |  | 260 |  | 260 | 1 600 |

@@ -163,7 +163,7 @@ Les services déconcentrés de la DGFiP (service France Domaine) ont en charge l
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Contribution au désendettement de l’État | Prévision LFI |  | 65 000 000 | 65 000 000 |  |
 | + | Exécution |  | 61 395 975 | 61 395 975 |  |
@@ -430,7 +430,7 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- tableau id=p023-t255 pages=23 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -445,7 +445,7 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- tableau id=p023-t395 pages=23 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -740,7 +740,7 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- tableau id=p035-t255 pages=35 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |  |  |
@@ -755,7 +755,7 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- tableau id=p035-t402 pages=35 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |  |  |

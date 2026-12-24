@@ -1451,7 +1451,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p044-t152 pages=44 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 27 409 147 658 |  | 27 409 147 658 |  |
 | + | PLF 2026 | 27 853 974 129 | 30 000 | 27 853 974 129 | 30 000 |
@@ -1656,7 +1656,7 @@ Le schéma d’emplois du programme connaît une hausse de 1 615 emplois à la r
 <!-- tableau id=p048-t481 pages=48 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 341 540,00 | 341 897,25 | 0,00 | 0,00 | 132,25 | \+225,01 | -313,33 | \+538,34 |
 | Total | 341 540,00 | 341 897,25 | 0,00 | 0,00 | 132,25 | \+225,01 | -313,33 | \+538,34 |
@@ -3251,7 +3251,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p093-t467 pages=93 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 39 002 127 978 | 130 000 | 39 002 127 978 | 130 000 |
 | + | PLF 2026 | 39 646 484 228 | 665 000 | 39 646 484 228 | 665 000 |
@@ -5244,7 +5244,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p154-t152 pages=154 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 5 478 367 027 |  | 5 478 367 027 |  |
 | + | PLF 2026 | 5 631 528 394 |  | 5 631 528 394 |  |
@@ -5477,7 +5477,7 @@ Le schéma d’emplois du programme connaît une hausse de 1 590 emplois à la r
 <!-- tableau id=p159-t503 pages=159 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 124 815,00 | 129 577,33 | 0,00 | \+2 666,67 | 119,00 | \+1 976,66 | \+1 446,66 | \+530,00 |
 | Total | 124 815,00 | 129 577,33 | 0,00 | \+2 666,67 | 119,00 | \+1 976,66 | \+1 446,66 | \+530,00 |
@@ -6295,7 +6295,7 @@ A compter de 2026, ces crédits sont inscrits au programme 119 « Concours finan
 <!-- tableau id=p183-t199 pages=183 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Pass Culture (P361) | 0 | 0 | 61 797 025 | 61 797 025 |
 | › Transferts | 0 | 0 | 61 797 025 | 61 797 025 |
@@ -7127,7 +7127,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p207-t423 pages=207 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 8 010 855 803 |  | 8 010 855 803 |  |
 | + | PLF 2026 | 7 974 120 679 |  | 7 974 120 679 |  |
@@ -7219,7 +7219,7 @@ Conformément aux engagements pris par le Gouvernement, le projet de loi de fina
 <!-- tableau id=p209-t728 pages=209-210 unite="(en ETPT)" -->
 EMPLOIS REMUNERES PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2025 › (1) | Effet des › mesures de › périmètre › pour 2026 › (2) | Effet des › mesures de › transfert › pour 2026 › (3) | Effet des › corrections › techniques › pour 2026 › (4) | Impact des › schémas › d’emplois › pour 2026 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2025 sur 2026 | dont impact › des schémas › d'emplois › 2026 sur 2026 | Plafond › demandé › pour 2026 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des › mesures de › périmètre pour 2026 (2) | Effet des › mesures de › transfert pour 2026 (3) | Effet des › corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2025 sur 2026 | dont impact des schémas d'emplois › 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1106 - Enseignants du 1er degré | 43 087,79 | 0,00 | 0,00 | -243,00 | -240,53 | -79,87 | -160,67 | 42 604,26 |
 | 1107 - Enseignants du 2nd degré | 87 159,13 | 0,00 | 0,00 | 0,00 | -53,06 | \+40,27 | -93,33 | 87 106,07 |
@@ -7265,7 +7265,7 @@ Le schéma d’emplois du programme « Enseignement privé du premier et du seco
 <!-- tableau id=p211-t272 pages=211 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 132 606,92 | 132 343,00 | 0,00 | 0,00 | -243,00 | -20,93 | -39,60 | \+18,67 |
 | Total | 132 606,92 | 132 343,00 | 0,00 | 0,00 | -243,00 | -20,93 | -39,60 | \+18,67 |
@@ -9149,7 +9149,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p262-t418 pages=262 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 2 145 480 739 | 190 000 | 2 145 480 739 | 190 000 |
 | + | PLF 2026 | 2 199 743 616 | 447 500 | 2 199 743 616 | 447 500 |
@@ -9751,7 +9751,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p276-t314 pages=276 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2025 |  |  |  |  |  |
 | › 1 106 447 668 | 283 395 255 |  | 180 458 822 | 119 119 040 | 523 474 551 |
@@ -10831,7 +10831,7 @@ Pour rappel, en 2024, le coût moyen par élève constaté est de 579 € pour l
 <!-- tableau id=p306-t199 pages=306 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | CEREQ - Centre d'Etudes et de Recherches sur les Qualifications (P214) | 7 074 346 | 7 074 346 | 6 083 492 | 6 083 492 |
 | › Subvention pour charges de service public | 7 074 346 | 7 074 346 | 6 083 492 | 6 083 492 |
@@ -10858,7 +10858,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p306-t589 pages=306 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CEREQ - Centre d'Etudes et de Recherches sur les Qualifications |  |  | 99 | 8 |  | 4 |  |  | 96 | 6 |  | 2 |
 | CNED - Centre national d'enseignement à distance |  |  | 927 | 30 |  | 14 |  |  | 927 | 30 |  | 13 |
@@ -10931,7 +10931,7 @@ Le CEREQ engagera également les travaux préparatoires visant à définir son p
 <!-- tableau id=p309-t151 pages=309 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P214 Soutien de la politique de l'éducation nationale | 7 074 | 7 074 | 6 083 | 6 083 |
 | Subvention pour charges de service public | 7 074 | 7 074 | 6 083 | 6 083 |
@@ -11003,7 +11003,7 @@ Avec le concours financier du Secrétariat général pour l’investissement (SG
 <!-- tableau id=p311-t151 pages=311 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P214 Soutien de la politique de l'éducation nationale | 30 841 | 30 841 | 28 894 | 28 894 |
 | Subvention pour charges de service public | 30 841 | 30 841 | 28 894 | 28 894 |
@@ -11072,7 +11072,7 @@ Après l’achèvement des premiers travaux de rénovation du site immobilier de
 <!-- tableau id=p312-t687 pages=312-313 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P214 Soutien de la politique de l'éducation nationale | 4 108 | 4 108 | 1 390 | 1 390 |
 | Subvention pour charges de service public | 4 108 | 4 108 | 1 390 | 1 390 |
@@ -11158,7 +11158,7 @@ Par ailleurs, conformément à la recommandation de la Cour des comptes, la comp
 <!-- tableau id=p315-t151 pages=315 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P214 Soutien de la politique de l'éducation nationale | 17 243 | 17 243 | 20 100 | 20 100 |
 | Subvention pour charges de service public | 17 243 | 17 243 | 20 100 | 20 100 |
@@ -11233,7 +11233,7 @@ Dans le cadre de son plan de retour à l’équilibre, des actions seront poursu
 <!-- tableau id=p317-t231 pages=317 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P214 Soutien de la politique de l'éducation nationale | 83 037 | 83 037 | 82 231 | 82 231 |
 | Subvention pour charges de service public | 83 037 | 83 037 | 82 231 | 82 231 |
@@ -11589,7 +11589,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p330-t152 pages=330 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 1 172 372 333 |  | 1 172 372 333 |  |
 | + | PLF 2026 | 1 149 864 516 |  | 1 149 864 516 |  |
@@ -11795,7 +11795,7 @@ Hypothèses d’Entrées : Le programme prévoit également 1 518 entrées, dont
 <!-- tableau id=p334-t636 pages=334 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 15 872,00 | 16 046,00 | \+5,00 | \+179,00 | 0,00 | -10,00 | -30,00 | \+20,00 |
 | Total | 15 872,00 | 16 046,00 | \+5,00 | \+179,00 | 0,00 | -10,00 | -30,00 | \+20,00 |

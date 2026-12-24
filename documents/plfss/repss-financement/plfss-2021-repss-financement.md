@@ -1757,7 +1757,7 @@ Finalité Les ressources propres de la Cades lui permettent d’une part de paye
 <!-- tableau id=p082-t168 pages=82 -->
 Tableau 2 ● Amortissements annuels et intérêts versés par la Cades
 
-| en Md€ › Montant des ressources affectées Intérêts versés par la Cades Montant de la dette amortie | 2009 › 8,1 2,8 5,3 | 2010 › 8,2 3 5,1 | 2011 › 15,5 3,8 11,7 | 2012 › 16 4,1 11,9 | 2013 › 15,8 3,4 12,4 | 2014 › 16 3,2 12,7 | 2015 › 16,5 2,7 13,5 | 2016 › 16,8 2,3 14,4 | 2017 › 17,2 2,2 15 | 2018 › 17,7 2,2 15,4 | 2019 › 18,3 2,0 16,2 | 2020 (p) › 17,4 1,6 15,9 | Objectif › Augmentation du ratio › dette amortie/ ressources |
+| en Md€ › Montant des ressources affectées Intérêts versés par la Cades Montant de la dette amortie | 2009 › 8,1 2,8 5,3 | 2010 › 8,2 3 5,1 | 2011 › 15,5 3,8 11,7 | 2012 › 16 4,1 11,9 | 2013 › 15,8 3,4 12,4 | 2014 › 16 3,2 12,7 | 2015 › 16,5 2,7 13,5 | 2016 › 16,8 2,3 14,4 | 2017 › 17,2 2,2 15 | 2018 › 17,7 2,2 15,4 | 2019 › 18,3 2,0 16,2 | 2020 (p) › 17,4 1,6 15,9 | Objectif › Augmentation du ratio dette amortie/ ressources |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dette amortie/ ressources affectées | 65,4% | 62,2% | 75,5% | 74,4% | 78,5% | 79,4% | 81,8% | 85,7% | 87,2% | 87,0% | 88,5% | 91,4% |  |
 <!-- /tableau -->
@@ -1817,7 +1817,7 @@ Finalité Bien qu’elle en constitue la plus grande part, la dette portée par 
 <!-- tableau id=p084-t169 pages=84 -->
 Tableau 1 ● Dette «courante» des organismes de Sécurité sociale (non reprise par la Cades)
 
-| Situation au 31 décembre, en Md€ › Solde cumulé du régime général net des reprises de dette Solde cumulé du FSV net des reprises de dette Solde cumulé du régime des exploitants agricoles* net des reprises de dette | 2013 › -25,8 -2,9 -2,8 | Reprises de dette en 2014 › 7,3 2,7 0,0 | 2014 › -28,2 -3,6 -3,0 | Reprises de dette en 2015 › 6,2 3,8 0,0 | 2015 › -28,9 -3,7 -3,3 | Reprises de dette en 2016 › 19,8 3,8 0,0 | 2016 › -13,2 -3,6 -3,6 | 2017 › -15,4 -6,6 -3,8 | 2018 › -14,8 -8,3 -3,7 | 2019(p) › -16,3 -9,9 -3,6 | Objectif › Solde ositifou › p nul |
+| Situation au 31 décembre, en Md€ › Solde cumulé du régime général net des reprises de dette Solde cumulé du FSV net des reprises de dette Solde cumulé du régime des exploitants agricoles* net des reprises de dette | 2013 › -25,8 -2,9 -2,8 | Reprises de dette en 2014 › 7,3 2,7 0,0 | 2014 › -28,2 -3,6 -3,0 | Reprises de dette en 2015 › 6,2 3,8 0,0 | 2015 › -28,9 -3,7 -3,3 | Reprises de dette en 2016 › 19,8 3,8 0,0 | 2016 › -13,2 -3,6 -3,6 | 2017 › -15,4 -6,6 -3,8 | 2018 › -14,8 -8,3 -3,7 | 2019(p) › -16,3 -9,9 -3,6 | Objectif › Solde ositifou p nul |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | -31,5 | 10,0 | -34,8 | 10,0 | -35,9 | 23,6 | -20,3 | -25,7 | -26,8 | -29,8 |  |
 <!-- /tableau -->

@@ -1259,7 +1259,7 @@ du 1er avril 2024 au 31 mars 2025
 <!-- tableau id=p055-t472 pages=55 -->
 (Métropole, DOM, hors Mayotte)
 
-| Ressources nettes › mensuelles |  | Nombre d’enfant de moins de 21 ans à charge › Pas › d’enfant | Nombre d’enfant de moins de 21 ans à charge › 1 enfant | Nombre d’enfant de moins de 21 ans à charge › 2 enfants | Nombre d’enfant de moins de 21 ans à charge › 3 enfants | Nombre d’enfant de moins de 21 ans à charge | Nombre d’enfant de moins de 21 ans à charge › par enfant › supplémentaire |
+| Ressources nettes mensuelles |  | Nombre d’enfant de moins de 21 ans à charge › Pas d’enfant | Nombre d’enfant de moins de 21 ans à charge › 1 enfant | Nombre d’enfant de moins de 21 ans à charge › 2 enfants | Nombre d’enfant de moins de 21 ans à charge › 3 enfants | Nombre d’enfant de moins de 21 ans à charge | Nombre d’enfant de moins de 21 ans à charge › par enfant supplémentaire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inférieures ou égales à | 635,71 € |  | 953,57 € | 1 144,28 € | 1 398,56 € | 254,28 € |  |
 | 699,35€ (0,5 SMIC) |  |  |  |  |  |  |  |

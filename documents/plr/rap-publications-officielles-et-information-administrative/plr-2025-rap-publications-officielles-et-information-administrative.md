@@ -1757,7 +1757,7 @@ En 2025, le schéma d’emplois fixé à 0 ETP a été strictement respecté. À
 <!-- tableau id=p061-t192 pages=61 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 485,91 | 441,50 | 0,00 | 0,00 | \+1,68 | -16,51 | -8,24 | -8,27 |
 | Total | 485,91 | 441,50 | 0,00 | 0,00 | \+1,68 | -16,51 | -8,24 | -8,27 |

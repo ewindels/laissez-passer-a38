@@ -1482,7 +1482,7 @@ P224 Transmission des savoirs et démocratisation de la culture
 <!-- tableau id=p049-t649 pages=49 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Relations financières avec l'AFP | 123 001 |  | \+100 | 123 101 | \+0,1 % |
 | 02 - Aides à la presse | 134 071 |  | \+3 607 | 137 678 | \+2,7 % |
@@ -1499,7 +1499,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p050-t223 pages=50 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Relations financières avec l'AFP | 123 001 |  | \+89 | 123 090 | \+0,1 % |
 | 02 - Aides à la presse | 131 880 |  | \+3 279 | 135 159 | \+2,5 % |
@@ -2790,7 +2790,7 @@ L'importante sous-consommation constatée du plafond d'emplois (66 ETPT vacants 
 <!-- tableau id=p085-t343 pages=85 -->
 CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
-| En tant qu’opérateur intermédiaire PIA 1 › Crédits reçus en 2010 au titre Consommation réalisée des dépenses d’avenir (1) cumulée au 31/12/2013 › Crédits › engagés | Crédits reçus en 2010 au titre Consommation réalisée des dépenses d’avenir (1) cumulée au 31/12/2013 › Crédits › consommés | Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits › engagés | Prévision de consommation Consommation réalisée en 2014 en 2014 › consommés engagés | Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits › consommés engagés | Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits › consommés engagés | (en milliers d’euros) › Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits › consommés |
+| En tant qu’opérateur intermédiaire PIA 1 › Crédits reçus en 2010 au titre Consommation réalisée des dépenses d’avenir (1) cumulée au 31/12/2013 › Crédits engagés | Crédits reçus en 2010 au titre Consommation réalisée des dépenses d’avenir (1) cumulée au 31/12/2013 › Crédits consommés | Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits engagés | Prévision de consommation Consommation réalisée en 2014 en 2014 › consommés engagés | Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits consommés engagés | Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits consommés engagés | (en milliers d’euros) › Prévision de consommation Consommation réalisée en 2014 en 2014 › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 000 8 040 | 8 040 | 850 |  | 850 | 850 | 850 |
 | (1) Sur la base des conventions d’attribution signées. |  |  |  |  |  |  |
@@ -3092,7 +3092,7 @@ déconcentrées
 <!-- tableau id=p091-t673 pages=91 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Livre et lecture | 251 270 |  | \+32 687 | 283 957 | \+13 % |
 | 02 - Industries culturelles | 10 529 |  | \+1 943 | 12 472 | \+18,5 % |
@@ -3109,7 +3109,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p092-t223 pages=92 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Livre et lecture | 240 704 |  | \+27 386 | 268 090 | \+11,4 % |
 | 02 - Industries culturelles | 10 080 |  | \+2 375 | 12 454 | \+23,6 % |
@@ -3739,7 +3739,7 @@ P309 Entretien des bâtiments de l’État
 <!-- tableau id=p111-t620 pages=111 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - France Télévisions | 112 705 |  | \+1 694 | 114 399 | \+1,5 % |
 | 03 - Soutien à l'expression radiophonique locale | 28 957 |  | \+777 | 29 734 | \+2,7 % |
@@ -3756,7 +3756,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p112-t223 pages=112 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - France Télévisions | 103 593 |  | \+1 418 | 105 011 | \+1,4 % |
 | 03 - Soutien à l'expression radiophonique locale | 29 001 |  | \+709 | 29 710 | \+2,4 % |

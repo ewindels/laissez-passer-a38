@@ -860,7 +860,7 @@ Selon les données de la DGFiP, qui n’ont pas été contre-expertisées par la
 <!-- tableau id=p036-t458 pages=36 -->
 Tableau n°15 : Les effets de la réforme de 2010
 
-| Impact réforme de 2010 * › en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Réalisé › 2013 | Projections actualisées › 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 | Projections actualisées › 2017 |
+| Impact réforme de 2010 * en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Réalisé › 2013 | Projections actualisées › 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 | Projections actualisées › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE |  |  |  |  |  |  |  |
 |  | 0,05 | 0,41 | 0,87 | 1,32 | 1,81 | 2,32 | 2,73 |

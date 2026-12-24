@@ -111,7 +111,7 @@ La présente annexe budgétaire est prise en application de l’article 31 de la
 Le Gouvernement déploie le Grand plan d’investissement (GPI) depuis le 1er janvier 2018 ; il s’agit d’un programme de 57 milliards d’euros mené tout au long du quinquennat, afin d’accompagner les réformes structurelles, transformer notre économie et nos territoires en répondant à quatre défis majeurs de la France :
 
 <!-- tableau id=p009-t192 pages=9 -->
-| Priorités | Enveloppe › quinquennale › à fin 2018 |
+| Priorités | Enveloppe quinquennale à fin 2018 |
 | --- | --- |
 | Accélérer la transition écologique | 21 Md€ |
 | › Édifier une société de compétences | 15 Md€ |

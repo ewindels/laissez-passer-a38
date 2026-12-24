@@ -273,7 +273,7 @@ La situation nette de l’État vis-à-vis de la sécurité sociale au 31 décem
 <!-- tableau id=p010-t082 pages=10 -->
 Tableau 3 - Situation arrêtée au 30 juin 2020 au titre des exercices 2019 et antérieurs, par caisse ou régime (en M€)
 
-| NOM DU REGIME | Situation nette au 31/12/2018 actualisée au 30/06/2019 › (a) | Versements pour 2018 et antérieurs effectués entre le 1 janvier et le 31 décembre 2019 › (b) | Coût total de la mesure en 2019 › [c] | Versements de l'Etat pour 2019 comptabilisés entre le 1er janvier et le 31 décembre 2019 › (d) | Situation nette au 31 décembre 2019 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2020 › (g)=(e+f) |
+| NOM DU REGIME | Situation nette au 31/12/2018 actualisée au 30/06/2019 (a) | Versements pour 2018 et antérieurs effectués entre le 1 janvier et le 31 décembre 2019 (b) | Coût total de la mesure en 2019 › [c] | Versements de l'Etat pour 2019 comptabilisés entre le 1er janvier et le 31 décembre 2019 (d) | Situation nette au 31 décembre 2019 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2020 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAM AM | 86 022 739,20 € | -4 074 338,70 € | 3 282 450 329,33 € | 3 734 658 698,89 € | -362 111 291,66 € | 0,00 € | -362 111 291,66 € |
 | › CNAM AT | -123 672 276,95 € | -147 806,24 € | 97 668 835,53 € | 121 092 236,16 € | -146 947 871,34 € | 0,00 € | -146 947 871,34 € |

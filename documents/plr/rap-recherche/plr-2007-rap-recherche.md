@@ -726,7 +726,7 @@ En matière de performance, le bilan du programme est globalement positif mais a
 <!-- tableau id=p026-t254 pages=26 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2007 | 1 964 366 840 | 252 542 663 |  | 15 000 |  | 2 216 924 503 | 2 217 784 503 |
 | + |  | Consommation 2007 | 1 910 112 602 | 170 800 562 |  | 2 600 |  | 2 080 915 764 |  |
@@ -775,7 +775,7 @@ En matière de performance, le bilan du programme est globalement positif mais a
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2007 | 1 964 366 840 | 252 542 663 |  | 15 000 |  | 2 216 924 503 | 2 217 784 503 |
 | + |  | Consommation 2007 | 1 910 112 602 | 170 733 892 |  | 7 799 |  | 2 080 854 293 |  |
@@ -826,7 +826,7 @@ En matière de performance, le bilan du programme est globalement positif mais a
 <!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2006 | 1 936 453 710 | 131 252 221 |  |  |  | 2 067 705 931 | 2 068 565 931 |
 | + |  | Consommation 2006 | 1 877 608 141 | 43 225 038 |  | 2 600 |  |  | 1 920 835 779 |
@@ -872,7 +872,7 @@ En matière de performance, le bilan du programme est globalement positif mais a
 <!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | Prévision LFI 2006 | 1 936 453 710 | 131 252 221 |  |  |  | 2 067 705 931 | 2 068 565 931 |
 | + |  | Consommation 2006 | 1 877 608 141 | 43 205 247 |  | 2 600 |  |  | 1 920 815 988 |
@@ -1158,7 +1158,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 <!-- tableau id=p036-t336 pages=36 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 410114 | Exonération des établissements d’enseignement supérieurs visés au livre VII du code de l’éducation qui organisent des formations conduisant à la délivrance au nom de l’Etat d’un diplôme sanctionnant cinq années d’étude après le baccalauréat | - | - | - |
 |  | Taxe sur les salaires |  |  |  |
@@ -1180,7 +1180,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p037-t236 pages=37 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 2 080 915 764 | 2 080 854 293 | 4 976 131 867 | 2 094 494 912 | 4 877 691 668 |
 | 02 | Formation initiale et continue de niveau master | 1 854 808 044 | 1 854 744 993 | 3 140 529 466 | 1 868 038 669 | 2 999 094 039 |
@@ -1573,7 +1573,7 @@ Licence : La valeur de l’indicateur n’est stabilisée que depuis 2006. Les �
 <!-- tableau id=p049-t221 pages=49 -->
 (du point de vue du citoyen)
 
-| numérateur › dénominateur | Unité › Effectifs | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 › so | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 › so |
+| numérateur dénominateur | Unité › Effectifs | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 so | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 so |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ratio | % | 5,7 | 7,4 | 7,75 | 7,3 |  | 10 |
 <!-- /tableau -->
@@ -3308,7 +3308,7 @@ Précisions méthodologiques : Les données relatives aux emplois (ETPT) rémun�
 <!-- tableau id=p101-t585 pages=101-102 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Universités | 106 147 | 13 460 |  |  | 119 054 | 13 769 |  |  | 120 435 | 14 532 |  |  |
@@ -4710,7 +4710,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p135-t259 pages=135 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Formation initiale et continue du baccalauréat à la licence | 2 080 854 293 | \+1 426 015 868 | 3 506 870 161 | \+225 499 026 | \+327 359 423 |
 | Formation initiale et continue de niveau master | 1 854 744 993 | \+1 322 826 706 | 3 177 571 699 | \+277 278 715 | \+158 258 866 |
@@ -4752,7 +4752,7 @@ Préalablement aux opérations de déversement internes et externes, il a été 
 <!-- tableau id=p137-t143 pages=137 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Formation initiale et continue du baccalauréat à la licence | 3 506 870 161 | \+1 469 261 706 | 4 976 131 867 | -808 754 141 | \+337 886 722 |
 | Formation initiale et continue de niveau master | 3 177 571 699 | -37 042 233 | 3 140 529 466 | \+277 474 144 | \+129 359 273 |
@@ -4976,7 +4976,7 @@ Enfin, sans attendre la refonte du système des aides sociales, la ministre a d�
 <!-- tableau id=p147-t255 pages=147 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | Prévision LFI 2006 |  | 22 455 145 | 1 346 976 504 | 7 048 980 | 1 376 480 629 | 1 382 480 629 |
 | + |  | Consommation 2006 |  | 134 187 426 | 1 316 811 057 | 2 265 195 |  | 1 453 263 678 |
@@ -4995,7 +4995,7 @@ Enfin, sans attendre la refonte du système des aides sociales, la ministre a d�
 <!-- tableau id=p147-t477 pages=147 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | Prévision LFI 2006 |  | 22 455 145 | 1 346 976 504 | 7 048 980 | 1 376 480 629 | 1 382 480 629 |
 | + |  | Consommation 2006 |  | 23 347 114 | 1 426 026 120 | 3 597 605 |  | 1 452 970 839 |
@@ -5208,7 +5208,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 <!-- tableau id=p153-t336 pages=153 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110238 | Crédit d’impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus | 1 | 5 | 1 |
 | › | Impôt sur le revenu |  |  |  |
@@ -5236,7 +5236,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p154-t131 pages=154 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 200 | 220 | 220 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5268,7 +5268,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p155-t236 pages=155 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | 1 433 343 279 | 1 433 301 793 | 1 437 796 019 | 1 432 915 832 | 1 437 442 181 |
 | 02 | Aides indirectes | 245 771 281 | 245 771 280 | 353 528 499 | 245 766 782 | 341 524 064 |
@@ -5893,7 +5893,7 @@ Précisions méthodologiques : Le personnel du réseau des œuvres universitaire
 <!-- tableau id=p175-t577 pages=175 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Réseau des oeuvres universitaires et scolaires |  |  | 12 752 |  |  |  | 12 752 |  |  |  | 12 734 |  |
@@ -6134,7 +6134,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p182-t456 pages=182 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Aides directes | 1 433 301 793 | \+1 378 057 | 1 434 679 850 | -12 668 260 | -19 096 843 |
 | Aides indirectes | 245 771 280 | \+67 318 694 | 313 089 974 | \+20 578 887 | \+46 498 243 |
@@ -6151,7 +6151,7 @@ La dépense de 68,7 M€ constatée au niveau de l’action « Pilotage et anima
 <!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 231 Vie étudiante 183 -->
 
 <!-- tableau id=p183-t259 pages=183 -->
-| Intitulé de l’action |  | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action |  | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aides directes |  | 1 434 679 850 | \+3 116 169 | 1 437 796 019 | -11 629 898 | -17 983 409 |
 | Aides indirectes |  | 313 089 974 | \+40 438 525 | 353 528 499 | \+21 504 144 | \+86 246 745 |
@@ -6359,7 +6359,7 @@ européenne
 <!-- tableau id=p194-t254 pages=194 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | Prévision LFI 2007 | 300 000 | 3 120 000 | 10 756 770 | 14 176 770 | 14 986 770 |
 | + |  | Consommation 2007 |  | 3 921 956 | 14 952 830 | 18 874 786 |  |
@@ -6404,7 +6404,7 @@ européenne
 <!-- tableau id=p195-t254 pages=195 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | Prévision LFI 2007 | 300 000 | 3 120 000 | 10 756 770 | 14 176 770 | 14 986 770 |
 | + |  | Consommation 2007 |  | 2 791 398 | 15 164 309 | 17 955 707 |  |
@@ -6451,7 +6451,7 @@ européenne
 <!-- tableau id=p196-t255 pages=196 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
@@ -6495,7 +6495,7 @@ européenne
 <!-- tableau id=p197-t254 pages=197 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
@@ -6684,7 +6684,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 <!-- tableau id=p202-t336 pages=202 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 200302 | Crédit d’impôt en faveur de la recherche | 800 | 900 | 1 000 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -6704,7 +6704,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p202-t600 pages=202 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 080204 | Dégrèvement afférent aux immobilisations affectées à la recherche | 19 | 11 | 22 |
 |  | Taxe professionnelle |  |  |  |
@@ -6724,7 +6724,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p203-t156 pages=203 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 820 | 800 | 880 |
 |  | Impôt sur le revenu |  |  |  |
@@ -6756,7 +6756,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p204-t236 pages=204 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation du programme et de la mission | 18 874 786 | 17 955 707 | 0 | 13 691 367 | 0 |
 | 02 | Actions incitatives et soutien à l’innovation | 17 212 333 | 16 985 555 | 0 | 15 917 965 | 0 |
@@ -8022,7 +8022,7 @@ Sous réserve d’éléments d’explication complémentaires, les écarts obser
 <!-- tableau id=p243-t143 pages=243 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | ANR - Agence nationale de la recherche (ANR) |  | 79 |  |  |  | 82 |  |  |  | 82 |  |  |
@@ -9142,7 +9142,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p275-t259 pages=275 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et animation du programme et de la mission | 17 955 707 | -7 325 928 | 10 629 779 | \+1 757 611 | -3 155 855 |
 | Actions incitatives et soutien à l’innovation | 16 985 555 | -2 788 979 | 14 196 576 | -5 446 824 | \+487 523 |
@@ -9210,7 +9210,7 @@ Ce constat se vérifie en prévision comme en exécution. Il s’explique pour b
 <!-- tableau id=p277-t143 pages=277 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et animation du programme et de la mission | 10 629 779 | -10 629 779 | 0 | 0 | 0 |
 | Actions incitatives et soutien à l’innovation | 14 196 576 | -14 196 576 | 0 | 0 | 0 |
@@ -9483,7 +9483,7 @@ Les opérateurs ont participé à la préparation d’une feuille de route natio
 <!-- tableau id=p288-t254 pages=288 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2007 | 250 050 372 | 250 050 372 |
 | + |  | Consommation 2007 | 250 050 372 |  |
@@ -9516,7 +9516,7 @@ Les opérateurs ont participé à la préparation d’une feuille de route natio
 <!-- tableau id=p289-t254 pages=289 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2007 | 250 050 372 | 250 050 372 |
 | + |  | Consommation 2007 | 243 605 816 |  |
@@ -9551,7 +9551,7 @@ Les opérateurs ont participé à la préparation d’une feuille de route natio
 <!-- tableau id=p290-t255 pages=290 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2006 | 202 715 664 | 202 715 664 |
 | + |  | Consommation 2006 | 198 491 912 | 198 491 912 |
@@ -9581,7 +9581,7 @@ Les opérateurs ont participé à la préparation d’une feuille de route natio
 <!-- tableau id=p291-t254 pages=291 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | Prévision LFI 2006 | 202 715 664 | 202 715 664 |
 | + |  | Consommation 2006 | 198 491 912 | 198 491 912 |
@@ -9693,7 +9693,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p295-t236 pages=295 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 250 050 372 | 243 605 816 | 347 485 138 | 250 050 372 | 354 976 732 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 243 022 351 | 234 955 809 | 305 497 982 | 243 022 351 | 314 492 221 |
@@ -10341,7 +10341,7 @@ Sous réserve d’éléments d’explication complémentaires, les écarts obser
 <!-- tableau id=p313-t156 pages=313 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | BRGM - Bureau de recherches géologiques et minières (BRGM) |  | 846 |  |  |  | 866 |  |  |  | 855 |  |  |
@@ -11414,7 +11414,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p350-t259 pages=350 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 243 605 816 | \+100 709 377 | 344 315 193 | -10 365 216 | \+58 384 548 |
 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 234 955 809 | \+67 008 295 | 301 964 104 | -11 568 546 | \+12 350 247 |
@@ -11449,7 +11449,7 @@ Les écarts à la prévision 2007 de l’exécution 2007 après ventilation refl
 <!-- tableau id=p351-t143 pages=351 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 344 315 193 | \+3 169 945 | 347 485 138 | -10 379 984 | \+57 943 330 |
 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 301 964 104 | \+3 533 878 | 305 497 982 | -11 609 944 | \+11 121 430 |
@@ -11619,7 +11619,7 @@ L’année 2007 a été une année décisive pour l’implication de l’Union e
 <!-- tableau id=p358-t254 pages=358 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2007 | 62 469 962 | 65 082 000 | 127 551 962 | 127 551 962 |
 | + |  | Consommation 2007 | 62 476 962 | 65 075 000 | 127 551 962 |  |
@@ -11650,7 +11650,7 @@ L’année 2007 a été une année décisive pour l’implication de l’Union e
 <!-- tableau id=p359-t254 pages=359 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2007 | 62 469 962 | 65 082 000 | 127 551 962 | 127 551 962 |
 | + |  | Consommation 2007 | 62 476 962 | 65 075 000 | 127 551 962 |  |
@@ -11683,7 +11683,7 @@ L’année 2007 a été une année décisive pour l’implication de l’Union e
 <!-- tableau id=p360-t255 pages=360 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2006 | 68 900 000 | 88 910 000 | 157 810 000 | 157 810 000 |
 | + |  | Consommation 2006 | 68 900 000 | 88 910 000 |  | 157 810 000 |
@@ -11711,7 +11711,7 @@ L’année 2007 a été une année décisive pour l’implication de l’Union e
 <!-- tableau id=p361-t254 pages=361 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | Prévision LFI 2006 | 68 900 000 | 88 910 000 | 157 810 000 | 157 810 000 |
 | + |  | Consommation 2006 | 68 900 000 | 88 910 000 |  | 157 810 000 |
@@ -11810,7 +11810,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p365-t236 pages=365 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 127 551 962 | 127 551 962 | 140 459 749 | 127 551 962 | 140 374 032 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 207 946 202 | 207 946 202 | 236 647 861 | 207 946 202 | 236 583 617 |
@@ -12062,7 +12062,7 @@ A l’issue de la gestion 2007, l’écart constaté entre les crédits ouverts 
 <!-- tableau id=p373-t174 pages=373 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 261 031 485 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -12355,7 +12355,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p379-t538 pages=379 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | CNES - Centre national d’études spatiales |  | 2 417 |  |  |  | 2 420 |  |  |  | 2 405 |  |  |
@@ -12639,7 +12639,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p387-t523 pages=387 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Développement de la technologie spatiale au service de la science | 127 551 962 | \+12 221 185 | 139 773 147 | 0 | -32 018 024 |
 | Développement de la technologie spatiale au service de l’observation de la terre | 207 946 202 | \+28 194 487 | 236 140 689 | 0 | \+101 076 382 |
@@ -12667,7 +12667,7 @@ Les écarts à la prévision 2007 de l’exécution 2007 après ventilation refl
 <!-- tableau id=p388-t228 pages=388 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Développement de la technologie spatiale au service de la science | 139 773 147 | \+686 602 | 140 459 749 | -38 017 | -31 649 773 |
 | Développement de la technologie spatiale au service de l’observation de la terre | 236 140 689 | \+507 172 | 236 647 861 | -17 096 | \+101 329 699 |
@@ -12855,7 +12855,7 @@ programmes de recherche du ministère.
 <!-- tableau id=p398-t254 pages=398 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | Prévision LFI 2007 | 4 867 948 |  | 4 867 948 | 4 867 948 |
 | + |  | Consommation 2007 | 5 215 248 |  | 5 215 248 |  |
@@ -12882,7 +12882,7 @@ programmes de recherche du ministère.
 <!-- tableau id=p399-t254 pages=399 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | Prévision LFI 2007 | 4 867 948 |  | 4 867 948 | 4 867 948 |
 | + |  | Consommation 2007 | 6 037 421 |  | 6 037 421 |  |
@@ -12911,7 +12911,7 @@ programmes de recherche du ministère.
 <!-- tableau id=p400-t255 pages=400 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | Prévision LFI 2006 | 4 900 000 |  | 4 900 000 | 4 900 000 |
 | + |  | Consommation 2006 | 4 681 174 |  |  | 4 681 174 |
@@ -12935,7 +12935,7 @@ programmes de recherche du ministère.
 <!-- tableau id=p401-t254 pages=401 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | Prévision LFI 2006 | 4 900 000 |  | 4 900 000 | 4 900 000 |
 | + |  | Consommation 2006 | 5 531 174 |  |  | 5 531 174 |
@@ -13060,7 +13060,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p405-t236 pages=405 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 5 215 248 | 6 037 421 | 6 041 696 | 11 393 414 | 11 397 675 |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 096 895 | 1 096 895 | 1 097 750 | 4 362 295 | 4 363 147 |
@@ -13677,7 +13677,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p424-t538 pages=424 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | IRSN - Institut de radioprotection et de sûreté nucléaire |  | 1 651 |  |  |  | 1 667 |  |  |  | 1 645 |  |  |
@@ -13883,7 +13883,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p428-t514 pages=428 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 6 037 421 | 0 | 6 037 421 | \+1 169 473 | \+506 247 |
 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 096 895 | 0 | 1 096 895 | \+4 090 | \+46 019 |
@@ -13901,7 +13901,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p429-t143 pages=429 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 6 037 421 | \+4 275 | 6 041 696 | \+1 165 848 | \+510 522 |
 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 096 895 | \+855 | 1 097 750 | \+3 365 | \+46 874 |
@@ -14083,7 +14083,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p437-t254 pages=437 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | Prévision LFI 2007 | 436 724 504 |  |  | 436 724 504 | 436 724 504 |
 | + |  | Consommation 2007 | 397 702 454 |  |  | 397 702 454 |  |
@@ -14103,7 +14103,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p437-t505 pages=437 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | Prévision LFI 2007 | 436 724 504 |  |  | 436 724 504 | 436 724 504 |
 | + |  | Consommation 2007 | 397 702 454 |  |  | 397 702 454 |  |
@@ -14128,7 +14128,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p438-t255 pages=438 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | Prévision LFI 2006 | 414 806 102 |  |  | 414 806 102 | 414 806 102 |
 | + |  | Consommation 2006 | 1 573 603 196 |  |  |  | 1 573 603 196 |
@@ -14145,7 +14145,7 @@ industriels au financement des projets de recherche financés sur fonds publics 
 <!-- tableau id=p438-t467 pages=438 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | Prévision LFI 2006 | 415 654 602 |  |  | 415 654 602 | 415 654 602 |
 | + |  | Consommation 2006 | 1 586 107 132 |  |  |  | 1 586 107 132 |
@@ -14279,7 +14279,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 <!-- tableau id=p442-t336 pages=442 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 230404 | Provision pour reconstitution des gisements d’hydrocarbures | 5 | nc | 15 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -14300,7 +14300,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p443-t236 pages=443 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 397 702 454 | 397 702 454 | 398 529 169 | 397 702 454 | 398 528 142 |
 | 02 | Nouvelles technologies de l’énergie | 69 595 208 | 69 595 208 | 70 170 280 | 81 577 080 | 82 152 415 |
@@ -14952,7 +14952,7 @@ Précisions méthodologiques : Le CEA et l’ADEME étant rattachés respectivem
 <!-- tableau id=p462-t586 pages=462 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | IFP - Institut français du pétrole |  | 2 042 |  |  |  | 2 034 |  |  |  | 2 027 |  |  |
@@ -15212,7 +15212,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p468-t272 pages=468 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Compétitivité, sécurité et développement de l’énergie nucléaire | 397 702 454 | 0 | 397 702 454 | -39 022 050 | -1 188 404 678 |
 | Nouvelles technologies de l’énergie | 69 595 208 | 0 | 69 595 208 | -6 157 478 | \+20 593 012 |
@@ -15225,7 +15225,7 @@ Le programme qui ne comporte pas de dépense de soutien ne donne lieu à aucun d
 <!-- tableau id=p468-t528 pages=468 -->
 Le programme ne donne lieu à aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Compétitivité, sécurité et développement de l’énergie nucléaire | 397 702 454 | \+826 715 | 398 529 169 | -39 366 712 | \+64 926 065 |
 | Nouvelles technologies de l’énergie | 69 595 208 | \+575 072 | 70 170 280 | -6 248 530 | \+20 671 994 |
@@ -15429,7 +15429,7 @@ OSEO-anvar.
 <!-- tableau id=p478-t255 pages=478 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | Prévision LFI 2006 | 82 819 096 |  |  | 82 819 096 | 82 819 096 |
 | + |  | Consommation 2006 | 81 567 669 |  |  |  | 81 567 669 |
@@ -15446,7 +15446,7 @@ OSEO-anvar.
 <!-- tableau id=p478-t448 pages=478 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | Prévision LFI 2006 | 82 819 096 |  |  | 82 819 096 | 82 819 096 |
 | + |  | Consommation 2006 | 81 567 669 |  |  |  | 81 567 669 |
@@ -15606,7 +15606,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
 <!-- tableau id=p483-t336 pages=483-485 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110218 | Réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation | 110 | 100 | 140 |
 |  | Impôt sur le revenu |  |  |  |
@@ -15697,7 +15697,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p485-t293 pages=485 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 320103 | Taxation au taux réduit des plus-values à long terme provenant de cession de titres de participation et de certaines parts de FCPR et de SCR, ainsi que, sous certaines conditions, de leurs distributions, et des produits de concession de brevets | 2 600 | 2 300 | 3 200 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -15719,7 +15719,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p486-t236 pages=486 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base | 84 570 078 | 84 570 078 | 85 315 379 | 84 570 078 | 85 322 862 |
 | 02 | Soutien et diffusion de l’innovation technologique | 601 875 570 | 602 861 195 | 613 597 961 | 625 874 255 | 635 561 629 |
@@ -16095,7 +16095,7 @@ En ce qui concerne l'indicateur 6.1 (effet de levier des aides du FCE), l'écart
 <!-- tableau id=p499-t174 pages=499 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 124 152 788 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -16325,7 +16325,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p507-t538 pages=507 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | OSEO innovation |  |  | 451 |  |  |  | 437 |  |  |  | 424 |  |
@@ -16648,7 +16648,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p515-t259 pages=515 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche publique sur les technologies de base | 84 570 078 | 0 | 84 570 078 | -848 872 | \+3 002 409 |
 | Soutien et diffusion de l’innovation technologique | 602 861 195 | 0 | 602 861 195 | \+435 711 195 | \+451 776 194 |
@@ -16661,7 +16661,7 @@ Avertissement : la comptabilité d’analyse du coût des actions est présenté
 <!-- tableau id=p515-t552 pages=515 -->
 Le programme ne donne pas lieu à déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- |
 | Recherche publique sur les technologies de 84 570 078 base | \+745 301 | 85 315 379 | -623 689 | -17 154 519 |
 | Soutien et diffusion de l’innovation 602 861 195 technologique | \+10 736 766 | 613 597 961 | \+431 618 356 | \+460 143 177 |
@@ -17111,7 +17111,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p530-t236 pages=530 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 44 909 341 | 45 368 651 | 46 203 028 | 45 941 975 | 47 025 876 |
 | 02 | Recherche et développement dans le domaine de l’aéronautique civile | 268 686 576 | 241 637 662 | 250 122 730 | 134 062 883 | 138 751 783 |
@@ -17623,7 +17623,7 @@ Précisions méthodologiques :. En 2007, le LCPC disposait de 592 agents dont  e
 <!-- tableau id=p547-t577 pages=547 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | INRETS - Institut national de recherche sur les transports et leur sécurité (INRETS) |  | 507 |  |  |  | 526 |  |  |  | 527 |  |  |
@@ -18017,7 +18017,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p558-t493 pages=558 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 45 368 651 | 0 | 45 368 651 | \+14 509 | \+2 429 575 |
 | Recherche et développement dans le domaine de l’aéronautique civile | 241 637 662 | 0 | 241 637 662 | -15 087 002 | -22 895 250 |
@@ -18034,7 +18034,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p559-t146 pages=559 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action |  | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recherche et développement dans le domaine du génie civil et de l’aménagement |  | 45 368 651 | \+834 377 | 46 203 028 | -1 570 503 | \+2 304 027 |
 | Recherche et développement dans le domaine de l’aéronautique civile |  | 241 637 662 | \+8 485 068 | 250 122 730 | -10 101 934 | -17 859 545 |
@@ -18063,7 +18063,7 @@ Avertissement
 La construction de coûts complets assis exclusivement sur des données de comptabilité générale (charges) a pour but de compléter l’information du Parlement en donnant une image plus fidèle de la consommation de l’ensemble des ressources, imputable à l’exercice, permettant l’atteinte des objectifs des politiques publiques. Il s’agit là d’un objectif à terme. En effet, la présentation des coûts complets revêt encore un aspect lacunaire, tant dans leur teneur que dans leur interprétation. La palette des données comptables à analyser est certes large en théorie : charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), rattachement de charges à l’exercice et charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). Toutefois, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. La non exhaustivité du bilan de l’État et les difficultés inhérentes à l’appropriation progressive de la comptabilité générale limitent encore de fait la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p560-t335 pages=560 -->
-| Intitulé de l’action | Exécution 2007 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | Exécution 2007 › Coûts complets | Écart à l’exécution 2006 › Coûts complets |
+| Intitulé de l’action | Exécution 2007 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | Exécution 2007 › Coûts complets | Écart à l’exécution 2006 › Coûts complets |
 | --- | --- | --- | --- | --- |
 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 45 941 975 | \+1 083 901 | 47 025 876 | \+2 761 013 |
 | Recherche et développement dans le domaine de l’aéronautique civile | 134 062 883 | \+4 688 900 | 138 751 783 | \+54 388 719 |
@@ -18217,7 +18217,7 @@ Seuls les indicateurs de performance mesurant la part des projets ayant des reto
 <!-- tableau id=p568-t255 pages=568 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | Prévision LFI 2006 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2006 | 19 810 000 | 19 810 000 |
@@ -18236,7 +18236,7 @@ Seuls les indicateurs de performance mesurant la part des projets ayant des reto
 <!-- tableau id=p568-t476 pages=568 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | Prévision LFI 2006 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2006 | 19 810 000 | 19 810 000 |
@@ -18334,7 +18334,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p572-t236 pages=572 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant |  |  | 19 427 545 | 0 | 19 427 490 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 33 968 278 | 33 968 278 | 4 856 886 | 33 968 278 | 4 856 872 |
@@ -19150,7 +19150,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p593-t464 pages=593 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche duale en sciences du vivant |  | \+19 410 445 | 19 410 445 | -389 555 | -399 555 |
 | Recherche duale en sciences et techniques de l’information et de la communication | 33 968 278 | -29 115 667 | 4 852 611 | -97 389 | -105 155 |
@@ -19173,7 +19173,7 @@ L’écart à la prévision 2007, après ventilation interne, est de - 1,815 mil
 <!-- tableau id=p594-t143 pages=594 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche duale en sciences du vivant | 19 410 445 | \+17 100 | 19 427 545 | -404 055 | -382 455 |
 | Recherche duale en sciences et techniques de l’information et de la communication | 4 852 611 | \+4 275 | 4 856 886 | -101 014 | -100 880 |
@@ -19209,7 +19209,7 @@ Avertissement
 La construction de coûts complets assis exclusivement sur des données de comptabilité générale (charges) a pour but de compléter l’information du Parlement en donnant une image plus fidèle de la consommation de l’ensemble des ressources, imputable à l’exercice, permettant l’atteinte des objectifs des politiques publiques. Il s’agit là d’un objectif à terme. En effet, la présentation des coûts complets revêt encore un aspect lacunaire, tant dans leur teneur que dans leur interprétation. La palette des données comptables à analyser est certes large en théorie : charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), rattachement de charges à l’exercice et charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). Toutefois, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. La non exhaustivité du bilan de l’État et les difficultés inhérentes à l’appropriation progressive de la comptabilité générale limitent encore de fait la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p595-t338 pages=595 -->
-| Intitulé de l’action |  | Exécution › 2007 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou › au sein du programme | Ventilation des coûts de pilotage, › de polyvalence › entre programmes | Exécution › 2007 › Coûts complets | Écart › à l’exécution 2006 › Coûts complets |
+| Intitulé de l’action |  | Exécution › 2007 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou au sein du programme | Ventilation des coûts de pilotage, › de polyvalence entre programmes | Exécution › 2007 › Coûts complets | Écart à l’exécution 2006 › Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recherche duale en sciences du vivant |  | 0 | \+19 410 445 | \+17 045 | 19 427 490 | \+19 427 490 |
 | Recherche duale en sciences et techniques de l’information et de la communication |  | 33 968 278 | -29 115 667 | \+4 261 | 4 856 872 | \+4 856 872 |
@@ -19352,7 +19352,7 @@ Le programme “ Recherche culturelle et culture scientifique ” vise d’une p
 <!-- tableau id=p602-t255 pages=602 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | Prévision LFI 2006 | 5 312 791 | 3 370 991 | 1 204 000 | 3 092 074 | 12 979 856 | 12 979 856 |
 | + |  | Consommation 2006 |  | 2 678 120 | 842 617 | 2 657 756 |  | 6 178 493 |
@@ -19371,7 +19371,7 @@ Le programme “ Recherche culturelle et culture scientifique ” vise d’une p
 <!-- tableau id=p602-t464 pages=602 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | Prévision LFI 2006 | 5 312 791 | 3 376 991 | 1 028 000 | 3 110 852 | 12 828 634 | 13 193 634 |
 | + |  | Consommation 2006 |  | 3 770 623 | 490 269 | 2 962 325 |  | 7 223 217 |
@@ -19533,7 +19533,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p607-t236 pages=607 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | 5 724 563 | 6 454 036 | 33 146 115 | 6 539 221 | 33 656 445 |
 | 02 | Recherche en faveur de la création | 1 920 552 | 2 246 886 | 11 537 215 | 2 343 401 | 12 058 890 |
@@ -19737,7 +19737,7 @@ Les crédits alloués au ministère de la culture et de la communication pour le
 - - par des factures tardives arrivées dans les services après la date de clôture budgétaire et pour lesquelles des crédits avaient été réservés (0,12 M€ en CP). DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p616-t297 pages=616 -->
-| Catégorie d’emplois | Emplois exprimés en | Emplois exprimés en › Réalisation › 2006 | Emplois exprimés en › LFI › 2007 |  | ETPT | ETPT | Transferts › de gestion | Transferts › de gestion | Réalisation Écart | Réalisation Écart › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en | Emplois exprimés en › Réalisation › 2006 | Emplois exprimés en › LFI › 2007 |  | ETPT | ETPT | Transferts de gestion | Transferts de gestion | Réalisation Écart | Réalisation Écart › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative |  |  |  |  |  | 19 |  |  |  | 39 |  | \+20 |  | 1 236 530 |
 | Filière scientifique |  | 605 |  | 588 |  |  |  |  |  | 576 |  | -12 |  | 32 798 532 |
@@ -20161,7 +20161,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p627-t538 pages=627 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | CSI - Cité des sciences et de l’industrie | 49 | 926 |  |  | 50 | 937 |  |  |  | 920 |  |  |
@@ -20385,7 +20385,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p632-t477 pages=632 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Recherche en faveur des patrimoines | 6 454 036 | \+26 680 964 | 33 135 000 | -2 543 797 | -1 401 525 |
 | Recherche en faveur de la création | 2 246 886 | \+9 288 619 | 11 535 505 | \+1 211 149 | \+1 386 697 |
@@ -20408,7 +20408,7 @@ L’action “ Recherche transversale et pilotage du programme” est une action
 - des dépenses pour la valorisation des travaux de la recherche. A ce titre et afin de mieux évaluer l’effort de recherche du ministère dans les domaines du patrimoine et de la création, cette action est donc déversée a posteriori sur l’action “ recherche en faveur du patrimoine ” et sur l’action “ recherche en faveur de la création ” selon les mêmes règles de déversement que celles appliquées sur la LFI c'est-à-dire au prorata des dépenses directes de ces deux actions l’une par rapport à l’autre. Le poste principal du programme “ Recherche culturelle et culture scientifique ” correspond aux opérateurs de la culture scientifique que sont la Cité des Sciences et de l’Industrie et le Palais de la découverte. L’action “ Opérateurs de la culture scientifique du programme ” représente en effet plus de près de 70% des dépenses du programme en dépenses directes comme en dépenses complètes. Pour les dépenses ne relevant pas des opérateurs, il apparaît clairement que la recherche au ministère de la culture et de la communication se porte majoritairement sur les domaines relatifs au patrimoine. Ainsi, en dépenses complètes, l’action “ Recherche en faveur des patrimoines ”, représente environ 21,5% du programme, contre 4,4% en dépenses directes. Les dépenses relatives à la création restent minoritaires passant environ de 1,5% en dépenses directes à 7,5% du programme en dépenses complètes. L’action “ Recherches transversales et pilotage du programme ” est quant à elle entièrement ventilée. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p633-t370 pages=633 -->
-| Intitulé de l’action |  | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action |  | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recherche en faveur des patrimoines |  | 33 135 000 | \+11 115 | 33 146 115 | -2 733 974 | -1 390 410 |
 | Recherche en faveur de la création |  | 11 535 505 | \+1 710 | 11 537 215 | \+1 181 891 | \+1 388 407 |
@@ -20565,7 +20565,7 @@ En matière de recherche et de développement en appui aux politiques publiques,
 <!-- tableau id=p641-t255 pages=641 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | Prévision LFI 2006 | 145 027 767 | 45 825 195 | 28 971 741 | 219 824 703 | 219 824 703 |
 | + |  | Consommation 2006 | 137 591 226 | 42 508 036 | 27 656 938 |  | 207 756 200 |
@@ -20580,7 +20580,7 @@ En matière de recherche et de développement en appui aux politiques publiques,
 <!-- tableau id=p641-t418 pages=641 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | Prévision LFI 2006 | 145 027 767 | 46 609 195 | 28 971 741 | 220 608 703 | 220 608 703 |
 | + |  | Consommation 2006 | 137 591 226 | 42 989 384 | 27 815 376 |  | 208 395 986 |
@@ -20703,7 +20703,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 <!-- tableau id=p645-t336 pages=645 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques, d’enseignement et d’assistance pour leurs revenus fonciers agricoles et mobiliers | nc | nc | nc |
 |  | Impôt sur les sociétés |  |  |  |
@@ -20718,7 +20718,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p645-t507 pages=645 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110242 | Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur | 165 | 165 | 175 |
 |  | Impôt sur le revenu |  |  |  |
@@ -20740,7 +20740,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p646-t236 pages=646 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 220 852 686 | 221 649 550 | 226 904 177 | 230 092 799 | 236 430 074 |
 | 02 | Recherche, développement et transfert de technologie | 40 593 725 | 43 320 708 | 45 845 312 | 41 670 020 | 44 403 322 |
@@ -21330,7 +21330,7 @@ Précisions méthodologiques : La différence entre les prévisions et les réal
 <!-- tableau id=p664-t568 pages=664 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Ecoles d’enseignement supérieur agricole et vétérinaire | 2 614 | 850 |  |  | 2 668 | 829 |  |  | 2 561 | 941 |  |  |
@@ -21739,7 +21739,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p675-t428 pages=675 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement supérieur | 221 649 550 | 0 | 221 649 550 | -10 416 442 | \+13 253 564 |
 | Recherche, développement et transfert de technologie | 43 320 708 | 0 | 43 320 708 | -458 515 | \+2 593 529 |
@@ -21753,7 +21753,7 @@ Il n’y a pas de ventilation interne au sein du programme. ANALYSE DES RÉSULTA
 <!-- tableau id=p675-t642 pages=675 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement supérieur | 221 649 550 | \+5 254 627 | 226 904 177 | -12 665 402 | \+10 538 102 |
 | Recherche, développement et transfert de technologie | 43 320 708 | \+2 524 604 | 45 845 312 | \+146 367 | -5 037 509 |

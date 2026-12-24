@@ -136,7 +136,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Enseignement scolaire public du |  | Ministre de l’éducation nation., de | 15.767.413.101 |  | 15.767.413.101 |  | 335.398 |  |
 |  | premier degré |  | l’enseign. sup. et de la recherche |  |  |  |  |  |  |
@@ -160,7 +160,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7-8 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier |  |  |  |  |  |  |
 |  |  | 14.613.782.586 | 15.767.413.101 |  | 14.613.782.586 | 15.767.413.101 |  |
@@ -242,7 +242,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p009-t154 pages=9 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier |  |  |  |  |  |  |
 | › |  | 14.613.782.586 | 15.767.413.101 |  | 14.613.782.586 | 15.767.413.101 |  |
@@ -314,7 +314,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p012-t244 pages=12 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3.870.152.776 | 1.916.997 | 6.832.750 | 3.878.902.523 |  |
 | 02 | Enseignement élémentaire | 7.351.675.772 | 22.675.537 | 19.079.542 | 7.393.430.851 |  |
@@ -331,7 +331,7 @@ Autorisations d’engagement
 <!-- tableau id=p012-t431 pages=12 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3.870.152.776 | 1.916.997 | 6.832.750 | 3.878.902.523 |  |
 | 02 | Enseignement élémentaire | 7.351.675.772 | 22.675.537 | 19.079.542 | 7.393.430.851 |  |
@@ -1975,7 +1975,7 @@ Crédits demandés pour 2006
 <!-- tableau id=p041-t621 pages=41 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 15.767.413.101 |  | 15.767.413.101 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -2047,7 +2047,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p044-t109 pages=44 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire |  |  | 3.878.902.523 | \+687.993.363 | \+154.689.467 |  | 4.721.585.353 |
 | Enseignement élémentaire |  |  | 7.393.430.851 | \+1.309.104.032 | \+294.902.899 |  | 8.997.437.782 |
@@ -2125,7 +2125,7 @@ Les crédits restants sont ventilés au prorata des effectifs d’ETP d’enseig
 <!-- tableau id=p048-t244 pages=48 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.889.085.785 | 1.870.815 | 4.911.078 | 9.895.867.678 |  |
 | 02 | Enseignement général et |  |  |  |  |  |
@@ -2189,7 +2189,7 @@ Crédits de paiement
 <!-- tableau id=p050-t174 pages=50 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.334.918.861 | 1.870.815 | 4.911.078 | 9.341.700.754 |  |
 | 02 | Enseignement général et |  |  |  |  |  |
@@ -2219,7 +2219,7 @@ Autorisations d’engagement
 <!-- tableau id=p050-t501 pages=50 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.334.918.861 | 1.870.815 | 4.911.078 | 9.341.700.754 |  |
 | 02 | Enseignement général et |  |  |  |  |  |
@@ -2643,7 +2643,7 @@ L’enseignement général et technologique en lycées est sanctionné par le di
 <!-- tableau id=p058-t425 pages=58 -->
 Évolution des effectifs du 2nd cycle GT
 
-| Année scolaire › nombre | 1990-1991 › 1.276. | 1995-1996 › 1.206. | 2000-2001 › 1.199. | 2001-2002 › 1.202. | 2002-2003 › 1.207. | 2003-2004 › 1.206. | 2004-2005 › 1.207. |
+| Année scolaire nombre | 1990-1991 › 1.276. | 1995-1996 › 1.206. | 2000-2001 › 1.199. | 2001-2002 › 1.202. | 2002-2003 › 1.207. | 2003-2004 › 1.206. | 2004-2005 › 1.207. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | d’élèves | 700 | 600 | 400 | 300 | 000 | 600 | 600 |
 <!-- /tableau -->
@@ -3446,7 +3446,7 @@ Enfin, la prise en compte des engagements européens est intégrée à travers l
 <!-- tableau id=p071-t394 pages=71 -->
 Indicateur n° 1 : Taux d’accès au baccalauréat
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 62,5 |  | 61,4 | 62 | 62,5 | 65 |
 | % | 33,3 |  | 32 |  |  |  |
@@ -3670,7 +3670,7 @@ Indicateur n° 8 : Taux de réussite au Brevet
 <!-- tableau id=p075-t231 pages=75 -->
 Indicateur n° 9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 11 | 11 | 9,7 | <6 |
 | % |  |  | 5,2 | 5 | 4,7 | < 3 |
@@ -3811,7 +3811,7 @@ Il est calculé en rapportant le nombre de filles inscrites dans les classes aux
 <!-- tableau id=p077-t452 pages=77 -->
 Indicateur n° 15 : Proportion d’élèves apprenant l’allemand
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 16,2 |  | 15,7 | 15,7 | 16,4 | 19,4 |
 | % | 14,1 |  | 14,2 |  |  |  |
@@ -3926,7 +3926,7 @@ Les pourcentages a et b ne peuvent  être calculés que pour les seuls candidats
 <!-- tableau id=p079-t300 pages=79 -->
 Indicateur n° 3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | point | -2,5 |  | -2,5 | -2,5 | -2,5 | -2,5 |
 | E/D | 21,4 |  | 21,3 |  |  |  |
@@ -4100,7 +4100,7 @@ CAP BEP BTS
 <!-- tableau id=p082-t149 pages=82 -->
 Indicateur n° 4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 62,6 |  | 68,6 | 70 | 70 | 70 |
 | % | 9,4 |  | 7 | 7 | 8 | 10 |
@@ -4237,7 +4237,7 @@ Le système éducatif, qui participe depuis longtemps à la formation continue d
 <!-- tableau id=p084-t411 pages=84 -->
 Indicateur n° 1 : Taux de certification des bénéficiaires du dispositif VAE.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 49,1 |  | 56,3 | > 55 | > 55 | > 55 |
 | % | 39 |  | 33,5 | > 35 | > 35 | > 35 |
@@ -4460,7 +4460,7 @@ en heures selon le rendement horaires des emplois constaté dans les bases acad�
 <!-- tableau id=p088-t149 pages=88 -->
 Indicateur n° 3 : Pourcentage d’heures d’enseignement non assurées
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 4,3 |  | 4,4 | 4,4 | 4,3 | < 4 |
 | % | 4,2 |  | 3,2 | 2,5 | < 1 | < 1 |
@@ -4491,7 +4491,7 @@ Le taux de réponse passe de 76% en 2003 à 84% en 2004, la structure des répon
 <!-- tableau id=p088-t524 pages=88 -->
 Indicateur n° 4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 6,5 |  | 6,5 | < 6,5 | < 6,5 | < 6,5 |
 | % | 7,9 |  | 8,1 | < 8 | < 8 | < 8 |
@@ -4526,7 +4526,7 @@ b :  Nombre de LP de moins de 200 élèves/ nombre total de LP.
 <!-- tableau id=p089-t208 pages=89 -->
 Indicateur n° 5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de moins de dix élèves ou moins
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 2,8 |  | 2,8 |  |  |  |
 | % | 37,4 |  | 36,4 |  |  |  |
@@ -4590,7 +4590,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p090-t628 pages=90 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 |  | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  | 9.953 | 9.951 | -2 |  | 467.468.127 |
 | Enseignants du 2nd degré |  | 398.555 | 397.958 | -597 |  | 23.352.175.440 |
@@ -5261,7 +5261,7 @@ En 2006, l’Etat finance 3,3 M€ à ce titre.
 <!-- tableau id=p104-t125 pages=104 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 27.790.376.346 |  | 27.790.376.346 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -5474,7 +5474,7 @@ LA RECHERCHE
 <!-- tableau id=p109-t106 pages=109 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège |  |  | 9.895.867.678 | \+1.892.457.145 | \+399.450.777 |  | 12.187.775.600 |
 | Enseignement général et technologique en lycée |  |  | 5.971.867.725 | \+1.543.925.057 | \+254.666.246 |  | 7.770.459.028 |
@@ -5609,7 +5609,7 @@ Les crédits destinés aux missions des personnels exerçant des fonctions admin
 <!-- tableau id=p114-t244 pages=114 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la |  |  |  |  |  |
 |  | responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
@@ -5626,7 +5626,7 @@ Autorisations d’engagement
 <!-- tableau id=p114-t421 pages=114 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la |  |  |  |  |  |
 |  | responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
@@ -6191,7 +6191,7 @@ Les indicateurs retenus devraient permettre de vérifier l’évolution de deux 
 <!-- tableau id=p125-t418 pages=125 -->
 Indicateur n° 1 : Taux d’absentéisme des élèves.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  |  |  |
 | % |  |  | 2,2 | 2,6 | 2,5 | < 2 |
@@ -6234,7 +6234,7 @@ Le sous indicateur relatif au premier degré le sera en fonction de l’avanceme
 <!-- tableau id=p126-t186 pages=126 -->
 Indicateur n° 2 : Proportions d’actes de violence grave signalés.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux | 7,2 |  | 7,6 | 7,6 | 7 | < 5 |
 | taux | 25,7 |  | 28,6 | 28,6 | 25,1 | < 15 |
@@ -6374,7 +6374,7 @@ Pour le PLF 2007, une enquête spécifique, plus exhaustive que l'actuelle pourr
 <!-- tableau id=p128-t480 pages=128 -->
 Indicateur n° 2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 44,08 |  |  |  |
 | % |  |  | 56,87 |  |  |  |
@@ -6418,7 +6418,7 @@ Une légère augmentation globale des taux de participation aux élections des r
 <!-- tableau id=p129-t281 pages=129 -->
 Indicateur n° 3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 15,50 |  | 15,02 | > 15 | > 15 | > 15 |
 | % | 20,60 |  | 21,22 | 22 | 23 | > 25 |
@@ -6586,7 +6586,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p132-t483 pages=132 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants stagiaires |  |  | 461 | 444 |  | -17 |  | 15.515.580 |
 | Personnels d’accompagnement et de suivi des élèves et étudiants |  |  | 39.784 | 38.616 | -1.168 |  | 1.161.028.656 |  |
@@ -7086,7 +7086,7 @@ Sur l’action 5 du programme vie de l’élève, il est prévu de rembourser en
 <!-- tableau id=p144-t125 pages=144 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 5.905.822.859 |  | 5.905.822.859 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -7140,7 +7140,7 @@ Accueil et service aux élèves
 <!-- tableau id=p146-t106 pages=146 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité |  |  | 1.983.390.219 |  | \+82.404.638 |  | 2.065.794.857 |
 | Santé scolaire |  |  | 332.349.193 |  | \+15.915.374 |  | 348.264.567 |
@@ -7188,7 +7188,7 @@ Ce programme se singularise dans la mesure où aucun de ses crédits n’est ven
 <!-- tableau id=p148-t244 pages=148 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562.365.331 |  |  | 562.365.331 |  |
 | 02 | Enseignement élémentaire | 1.003.191.495 |  |  | 1.003.191.495 |  |
@@ -7214,7 +7214,7 @@ Autorisations d’engagement
 <!-- tableau id=p148-t529 pages=148 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562.365.331 |  |  | 562.365.331 |  |
 | 02 | Enseignement élémentaire | 1.003.191.495 |  |  | 1.003.191.495 |  |
@@ -8202,7 +8202,7 @@ Enfin, la prise en compte des engagements européens est intégrée à travers l
 <!-- tableau id=p165-t610 pages=165 -->
 Indicateur n° 1 : Taux d’accès au baccalauréat.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 62,5 |  | 61,4 | 62 | 62,5 | 65 |
 | % | 33,3 |  | 32,0 |  |  |  |
@@ -8509,7 +8509,7 @@ Indicateur n° 11 : Proportion d’élèves en classes terminales des filières 
 <!-- tableau id=p170-t582 pages=170 -->
 Indicateur n° 12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 38,2 |  | 39,0 | 39 | 40,4 | 46,8 |
 | % | 42,8 |  | 43,5 |  |  |  |
@@ -8534,7 +8534,7 @@ o Sources des données : MENESR - DEP.
 <!-- tableau id=p171-t170 pages=171 -->
 Indicateur n° 13 : Proportion d’élèves apprenant l’allemand.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 15,8 |  | 15,4 | 15,4 | 16 | 18,5 |
 | % | 13,8 |  | 13,9 |  |  |  |
@@ -8615,7 +8615,7 @@ L’exploitation du système d’information du 2nd degré tel qu’il existe ac
 <!-- tableau id=p172-t443 pages=172 -->
 Indicateur n° 2 : Proportion d’élèves handicapés intégrés parmi les élèves.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 0,4 |  | 0,4 | 0,4 | 0,6 | 2 |
 | % | 0,3 |  | 0,3 | 0,3 | 0,4 | 1,6 |
@@ -8832,7 +8832,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p176-t603 pages=176 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | 43.790 | 43.843 |  | \+53 | 1.655.248.622 |
 | Enseignants du 2nd degré |  |  | 85.338 | 85.246 |  | -92 | 3.766.679.756 |
@@ -9166,7 +9166,7 @@ Le nombre d’emplois jeunes devrait passer de 600 à 400 entre le 1er janvier e
 - Financement des droits de reproduction d’œuvres protégées dans le premier (0,3 M€) et le second degrés.
 
 <!-- tableau id=p183-t187 pages=183 -->
-| Types d’établissement | Prévision de dépense | Coût moyen par élève | Dépenses couvertes par la subvention › manuels scolaires, carnet de correspondance, |
+| Types d’établissement | Prévision de dépense | Coût moyen par élève | Dépenses couvertes par la subvention manuels scolaires, carnet de correspondance, |
 | --- | --- | --- | --- |
 | Collèges | 9,8 M€ | 16,90 € | Technologie de l’information et de la communication pour l’enseignement (TICE), droits de reproduction |
 | › Lycées | 0,8 M€ | 2,90 € | TICE et droits de reproduction |
@@ -9274,7 +9274,7 @@ Une enveloppe de 2,2 M€ est prévue pour prendre en charge les frais de dépla
 <!-- tableau id=p185-t125 pages=185 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 7.045.695.706 |  | 7.045.695.706 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -9348,7 +9348,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p187-t106 pages=187 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire |  |  | 562.365.331 | \+46.046.674 | \+21.878.502 |  | 630.290.507 |
 | Enseignement élémentaire |  |  | 1.003.191.495 | \+81.819.398 | \+39.008.784 |  | 1.124.019.677 |
@@ -9432,7 +9432,7 @@ Action « Soutien ». Cette action comprend les crédits destinés aux prestatio
 <!-- tableau id=p190-t244 pages=190 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des |  |  |  |  |  |  |
 |  | politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
@@ -9455,7 +9455,7 @@ Autorisations d’engagement
 <!-- tableau id=p190-t495 pages=190 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des |  |  |  |  |  |  |
 |  | politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
@@ -9971,7 +9971,7 @@ Enfin, pour permettre la réalisation des grands rendez-vous de l’année scola
 <!-- tableau id=p200-t234 pages=200 -->
 Indicateur n° 1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre nombre |  |  | 158 |  | <250 | <250 |
 | nombre nombre |  |  | 553 |  | <500 | <500 |
@@ -10021,7 +10021,7 @@ Epreuves du baccalauréat Effectifs de candidats concernés au baccalauréat Epr
 <!-- tableau id=p201-t170 pages=201 -->
 Indicateur n° 3 : Coût des examens des élèves et des concours de personnels par candidat présent
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | euro | 2,75 |  |  |  | 2,6 | 2,03 |
 | euro | 30,8 |  |  |  | 29,2 | 22,8 |
@@ -10048,7 +10048,7 @@ Brevet des collèges CAP/BEP BAC BTS Concours des professeurs des écoles Concou
 <!-- tableau id=p201-t521 pages=201 -->
 Indicateur n° 4 : Dispersion académique des emplois administratifs par rapport à  la moyenne nationale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 230 |  | 213 | 195 | 178 | 98 |
 | nombre | -252 |  | -256 | -252 | -230 | -126 |
@@ -10092,7 +10092,7 @@ Compte tenu de l’importance, tant du point de vue quantitatif que qualitatif, 
 <!-- tableau id=p202-t490 pages=202 -->
 Indicateur n° 1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 23,50 |  | 23,16 |  | 22 | 20,0 |
 | % | 18,78 |  | 13,17 |  | 13,5 | 15 |
@@ -10155,7 +10155,7 @@ Indicateur n° 3 : Stabilité des enseignants en établissement difficile
 <!-- tableau id=p203-t466 pages=203 -->
 Indicateur n° 4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 202,26 |  |  | nd | 205,8 | 220 |
 | nombre | 92,31 |  |  | nd | 108,6 | 174 |
@@ -10180,7 +10180,7 @@ Moyenne nationale Moyenne académique minimale Moyenne académique maximale Ecar
 <!-- tableau id=p204-t107 pages=204 -->
 Indicateur n° 5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 2,86 |  | 2,68 |  | <1 | < 1 |
 | % | 4,46 |  | 6,29 |  | <4 | < 4 |
@@ -10202,7 +10202,7 @@ Enseignants du premier degré : Public Enseignants du premier degré : Privé so
 <!-- tableau id=p204-t351 pages=204 -->
 Indicateur n° 6 : Part des surnombres disciplinaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 177,83 |  |  |  |  |  |
 | % nombre % | 0,43 |  |  |  |  |  |
@@ -10317,7 +10317,7 @@ S’agissant des moyens logistiques, l’objectif est d’optimiser leur utilisa
 <!-- tableau id=p205-t546 pages=205 -->
 Indicateur n° 1 : Dépense de fonctionnement par agent
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | euro | 7058 |  | 7058 | 7058 | 7058 | 7058 |
 | euro | 2698 |  | 2663 | 2663 | 2663 | 2663 |
@@ -10347,7 +10347,7 @@ La valeur cible pour les deux premiers sous-indicateurs est donnée en euros con
 <!-- tableau id=p206-t122 pages=206 -->
 Indicateur n° 2 : Disponibilité des applications nationales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 98,5 |  | 99 |  | 100 | 100 |
 | % | 99,55 |  | 98,5 |  | 100 | 100 |
@@ -10408,7 +10408,7 @@ Dans le domaine juridique, il s’agit de développer le conseil et l’expertis
 <!-- tableau id=p207-t122 pages=207 -->
 Indicateur n° 1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible › supérieur |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible supérieur |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 85 |  | 80 |  |  | ou égal à 80 |
 <!-- /tableau -->
@@ -10492,7 +10492,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p208-t562 pages=208 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | 108 | 108 |  | 0 |  | 5.073.516 |
 | Enseignants du 2nd degré |  |  | 120 | 115 |  | -5 |  | 6.748.200 |
@@ -11514,7 +11514,7 @@ Le chapitre III de la loi n°2004-809 du 13 août 2004 relative aux libertés et
 <!-- tableau id=p228-t531 pages=228 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.971.991.191 |  | 1.919.398.969 |  | 52.592.222 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 267.296.000 |  | 48.542.572 |  | 218.753.428 |
@@ -11536,7 +11536,7 @@ Le chapitre III de la loi n°2004-809 du 13 août 2004 relative aux libertés et
 <!-- tableau id=p229-t241 pages=229 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 166.255.386 | 166.213.386 | 167.466.494 | 167.424.494 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -11611,7 +11611,7 @@ Un contrat d’objectif, signé en 2004 entre le ministère et le CEREQ identifi
 <!-- tableau id=p230-t649 pages=230 -->
 Financements de l’État *
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 07 : Établissements d’appui de la politique éducative |  |  |  |  | 7.135.326 | 7.135.326 |  | 7 013 694 | 7 013 694 |
 | › Subventions pour charges de service public |  |  |  | 7.135.326 7.135.326 |  |  | 7 013 694 7 013 694 |  |  |
@@ -11695,7 +11695,7 @@ Un contrat d’objectif, au sein de ses missions statutaires, signé en 2003 ent
 <!-- tableau id=p232-t370 pages=232 -->
 Financements de l’État
 
-| Action n° 05 : Action internationale › Subventions pour charges de service public | Action intéressée / nature de la › dépense › Action n° 05 : Action internationale › Subventions pour charges de service public | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement › 9.027.618 9.027.618 | LFI 2005 › Crédits de › paiement › 9.027.618 9.027.618 | 8 908 339 8 908 339 | PLF 2006 › Autorisations › d’engagement › 8 908 339 8 908 339 | PLF 2006 › Crédits de › paiement › 8 908 339 8 908 339 |
+| Action n° 05 : Action internationale › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 05 : Action internationale › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement › 9.027.618 9.027.618 | LFI 2005 › Crédits de paiement › 9.027.618 9.027.618 | 8 908 339 8 908 339 | PLF 2006 › Autorisations d’engagement › 8 908 339 8 908 339 | PLF 2006 › Crédits de paiement › 8 908 339 8 908 339 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total |  |  | 9.027.618 | 9.027.618 |  | 8 908 339 | 8 908 339 |
 <!-- /tableau -->
@@ -11777,7 +11777,7 @@ Dans le cadre d’un renforcement du dialogue de gestion avec l’établissement
 <!-- tableau id=p233-t658 pages=233 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 07 : Établissement d’appui de la politique éducative |  |  |  |  | 27.355.421 | 27.355.421 |  | 27 667 923 | 27 667 923 |
 | › Subventions pour charges de service public |  |  |  | 27.355.421 27.355.421 |  |  | 27 667 923 27 667 923 |  |  |
@@ -11859,7 +11859,7 @@ Dans le cadre d’un renforcement du dialogue de gestion avec l’établissement
 <!-- tableau id=p235-t244 pages=235 -->
 Financements de l’État
 
-| Action n° 07 : Établissements d’appui de la politique éducative › Subventions pour charges de service public | Action intéressée / nature de la › dépense › Action n° 07 : Établissements d’appui de la politique éducative › Subventions pour charges de service public | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement › 28.021.107 28.021.107 | LFI 2005 › Crédits de › paiement › 28.021.107 28.021.107 | 28 121 259 28 121 259 | PLF 2006 › Autorisations › d’engagement › 28 121 259 28 121 259 | PLF 2006 › Crédits de › paiement › 28 121 259 28 121 259 |
+| Action n° 07 : Établissements d’appui de la politique éducative › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 07 : Établissements d’appui de la politique éducative › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement › 28.021.107 28.021.107 | LFI 2005 › Crédits de paiement › 28.021.107 28.021.107 | 28 121 259 28 121 259 | PLF 2006 › Autorisations d’engagement › 28 121 259 28 121 259 | PLF 2006 › Crédits de paiement › 28 121 259 28 121 259 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total |  |  | 28.021.107 | 28.021.107 |  | 28 121 259 | 28 121 259 |
 <!-- /tableau -->
@@ -11942,7 +11942,7 @@ Un premier contrat d’objectifs formalisera en 2006 les axes prioritaires qui s
 <!-- tableau id=p236-t576 pages=236 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 07 : Établissements d’appui de la politique éducative |  |  |  |  | 94.715.914 | 94.673.914 |  | 95 755 279 | 95 713 279 |
 | › Subventions pour charges de service public |  |  |  | 94.715.914 94.673.914 |  |  | 95 755 279 95 713 279 |  |  |
@@ -12067,7 +12067,7 @@ RECHERCHE SPATIALE
 <!-- tableau id=p239-t106 pages=239 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives et de recherche |  |  | 364.181.203 |  | -364.181.203 |  | 0 |
 | Évaluation et contrôle |  |  | 51.652.657 |  | -51.652.657 |  | 0 |
@@ -12153,7 +12153,7 @@ Les crédits restants relèvent exclusivement de la mission « Enseignement scol
 <!-- tableau id=p242-t244 pages=242 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement |  |  |  |  |  |  |
 |  | dans les établissements publics | 659.204.136 | 5.921.283 | 170.000 | 21.965.954 | 687.261.373 |  |
@@ -12173,7 +12173,7 @@ Autorisations d’engagement
 <!-- tableau id=p242-t446 pages=242 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement |  |  |  |  |  |  |
 |  | dans les établissements publics | 659.204.136 | 5.921.283 | 436.500 | 21.965.954 | 687.527.873 |  |
@@ -12521,7 +12521,7 @@ Le renseignement du taux d’efficacité scolaire (nombre de jeunes ayant obtenu
 <!-- tableau id=p251-t297 pages=251 -->
 Indicateur n° 1 : Taux de réussite aux examens
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 73.1 |  | 73.0 | 71.3 |  |  |
 | % | 77.7 |  | 77.6 | 78.4 |  |  |
@@ -12548,7 +12548,7 @@ BTSA Bac S Bac Techno Bac Pro BTA BEPA CAPA Moyenne pondérée
 <!-- tableau id=p251-t629 pages=251 -->
 Indicateur n° 2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 93.0 |  | 91.7 |  |  | 93.0 |
 | % | 88.5 |  | 88.5 |  |  | 88.0 |
@@ -12580,7 +12580,7 @@ Un taux d’insertion global est calculé par une moyenne des taux relatifs à c
 <!-- tableau id=p252-t262 pages=252 -->
 Indicateur n° 3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 82.3 |  | NS |  |  |  |
 | % | 82.3 |  | 84.0 |  |  |  |
@@ -12641,7 +12641,7 @@ L’indicateur est en cours de construction. Les premières données, relatives 
 <!-- tableau id=p253-t345 pages=253 -->
 Indicateur n° 2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 5,5 |  |  |  |
 | % |  |  | 1,5 |  |  |  |
@@ -13453,7 +13453,7 @@ L’Observatoire National de l’Enseignement Agricole (ONEA) doit disposer dans
 <!-- tableau id=p270-t423 pages=270 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.259.204.474 |  | 1.256.624.803 |  | 2.579.671 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.846.171 |  | 2.846.171 |  | 0 |
@@ -13475,7 +13475,7 @@ L’Observatoire National de l’Enseignement Agricole (ONEA) doit disposer dans
 <!-- tableau id=p271-t241 pages=271 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 4.103.217 | 4.103.217 | 2.366.000 | 2.366.000 |
 | Transferts ou dotations |  |  |  | 92.000 | 1.838.700 | 990.000 | 990.000 |
@@ -13571,7 +13571,7 @@ L’activité des quatre établissements publics nationaux est organisée au tra
 <!-- tableau id=p273-t103 pages=273 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°01 : mise en œuvre de l’enseignement dans les établissements publics : |  |  |  | 92 000 | 1 874 800 | 2 496 000 | 2 496 000 |
 | › Subventions pour charges de service public |  |  |  |  | 1 554 000 | 2 256 000 | 2 256 000 |
@@ -13661,7 +13661,7 @@ Moyens communs à l’enseignement technique agricole, public et privé
 <!-- tableau id=p275-t130 pages=275 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics |  |  | 687.527.873 | -29.167.704 | \+35.515.303 |  | 693.875.472 |
 | Mise en oeuvre des enseignements dans les établissements privés |  |  | 483.255.062 | \+6.783.883 | \+15.359.143 |  | 505.398.088 |

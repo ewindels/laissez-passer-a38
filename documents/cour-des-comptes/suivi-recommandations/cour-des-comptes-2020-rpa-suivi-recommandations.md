@@ -4455,7 +4455,7 @@ Cette augmentation du nombre de recommandations à suivre n’a pas de conséque
 <!-- tableau id=p254-t385 pages=254 -->
 Tableau n° 2 : cotation des recommandations suivies au cours des trois derniers exercices
 
-| Cotation | 2017 › Suivi des › recommandations › formulées en 2014 › Nombre | 2017 › Suivi des › recommandations › formulées en 2014 › % | 2018 › Suivi des › recommandations › formulées en 2015 › Nombre | 2018 › Suivi des › recommandations › formulées en 2015 › % | 2019 › Suivi des › recommandations › formulées en 2016 › Nombre | 2019 › Suivi des › recommandations › formulées en 2016 › % |
+| Cotation | 2017 › Suivi des recommandations formulées en 2014 › Nombre | 2017 › Suivi des recommandations formulées en 2014 › % | 2018 › Suivi des recommandations formulées en 2015 › Nombre | 2018 › Suivi des recommandations formulées en 2015 › % | 2019 › Suivi des recommandations formulées en 2016 › Nombre | 2019 › Suivi des recommandations formulées en 2016 › % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Totalement mise en œuvre | 180 | 32,1 % | 193 | 34,9 % | 196 | 31,3 % |
 | Mise en œuvre en cours | 134 | 23,9 % | 139 | 25,1 % | 175 | 28,0 % |

@@ -1871,7 +1871,7 @@ Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des
 Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
 <!-- tableau id=p101-t544 pages=101 -->
-| Évolutions des dépenses en faveur du sport des régions › Rémunération des salariés (D1) › Consommations intermédiaires (P2) › Transferts courants (D7) (*) | Évolutions des dépenses en faveur du sport des régions › 2018 › ns | et départements › 2019 › ns | et départements › 2020 › ns | et départements › 2021 › ns | 2022 › ns | 2023 › ns |
+| Évolutions des dépenses en faveur du sport des régions › Rémunération des salariés (D1) › Consommations intermédiaires (P2) › Transferts courants (D7) (*) | Évolutions des dépenses en faveur du sport des régions › 2018 ns | et départements › 2019 ns | et départements › 2020 ns | et départements › 2021 ns | 2022 ns | 2023 ns |
 | --- | --- | --- | --- | --- | --- | --- |
 | Transferts en capital (D9) (*) | ns | ns | ns | ns | ns | ns |
 | Acquisition nette d'actifs non financiers |  |  |  |  |  |  |

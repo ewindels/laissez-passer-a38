@@ -103,7 +103,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement des entreprises |  |  | Ministre de l’économie, des finances et de l’industrie | 1 141 153 237 |  | 1 117 135 729 |  | 3 937 |  |
 |  | Contrôle et prévention des risques technologiques et développement industriel | Ministre de l’économie, des finances et de l’industrie |  | 265 113 243 |  | 261 093 243 |  | 2 450 |  |
@@ -119,7 +119,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9-10 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 | Développement des entreprises | 1 174 134 428 | 1 141 153 237 | 3 682 000 | 1 165 035 928 | 1 117 135 729 | 3 702 000 |
 | › 01 | Politique de l’énergie et des matières premières | 80 255 097 | 69 889 686 |  | 76 237 437 | 68 389 686 |  |
@@ -161,7 +161,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p011-t170 pages=11 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 134 / Développement des entreprises | 1 174 134 428 | 1 141 153 237 | 3 682 000 | 1 165 035 928 | 1 117 135 729 | 3 702 000 |
 | Titre 2. Dépenses de personnel | 262 410 180 | 265 711 903 |  | 262 410 180 | 265 711 903 |  |
@@ -1080,7 +1080,7 @@ L’insuffisance des ressources énergétiques fossiles dont dispose la France c
 <!-- entete-page: 42 Développement des entreprises Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p042-t118 pages=42 -->
-|  | Unités | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2010 › cible |
+|  | Unités | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la production d’électricité d’origine renouvelable /consommation intérieure brute d’électricité | % | 14 | 15 | 14 | 15,5 | 16,5 | 21 |
 <!-- /tableau -->
@@ -1189,7 +1189,7 @@ Précisions méthodologiques : Mode de calcul : pourcentage de personnes répond
 <!-- tableau id=p045-t221 pages=45 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières premières | 17 604 986 | 52 284 700 | 69 889 686 | 17 604 986 | 50 784 700 | 68 389 686 |
 | 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 14 945 264 | 264 739 990 | 279 685 254 | 14 945 264 | 266 939 990 | 281 885 254 |
@@ -1206,7 +1206,7 @@ Précisions méthodologiques : Mode de calcul : pourcentage de personnes répond
 <!-- tableau id=p045-t506 pages=45 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 437 | 462 | \+25 | 61 316 335 |
 | Catégorie A |  | 1 191 | 1 182 | -9 | 104 441 468 |
@@ -2872,7 +2872,7 @@ APPELS EN GARANTIE DE l’ÉTAT
 <!-- tableau id=p093-t184 pages=93 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Politique de l’énergie et des matières premières | 68 389 686 |  | -40 726 |  | \+10 572 624 |  | \+78 921 584 |  | \+84 167 328 |  |
 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 283 385 254 |  |  |  | \+8 761 337 |  | \+292 146 591 |  | \+298 334 315 |  |
@@ -3607,7 +3607,7 @@ Précisions méthodologiques : Le coût de la fonction soutien prend en compte l
 <!-- tableau id=p122-t459 pages=122 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 85 |  | 95 |  | \+10 | 10 950 828 |
 | Catégorie A |  | 718 |  | 733 |  | \+15 | 55 977 837 |
@@ -4322,7 +4322,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p146-t184 pages=146 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévention des nuisances et des risques industriels |  |  | \+27 704 300 |  | -27 704 300 |  | 0 |  | 0 |  |
 | Contrôles techniques de sécurité et de métrologie | 50 874 197 |  | \+27 840 351 |  | \+803 293 |  | \+79 517 841 |  | \+78 074 572 |  |
@@ -5157,7 +5157,7 @@ Précisions méthodologiques : L’indicateur est disponible trimestriellement e
 <!-- tableau id=p178-t533 pages=178 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 645 |  | 715 |  | \+70 | 70 132 638 |
 | Catégorie A |  | 5 226 |  | 5 340 |  | \+114 | 351 596 397 |
@@ -6355,7 +6355,7 @@ ET DU SECTEUR PUBLIC LOCAL
 <!-- tableau id=p208-t184 pages=208 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régulation concurrentielle des marchés | 59 164 422 |  | \+20 360 792 |  | \+6 224 810 |  | \+85 750 024 |  | \+79 842 426 |  |
 | Protection économique du consommateur | 107 046 918 |  | \+35 104 815 |  | \+10 732 431 |  | \+152 884 164 |  | \+148 881 703 |  |
@@ -7489,7 +7489,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p245-t184 pages=245 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gestion de l’après-mines | 78 200 000 |  |  |  | \+2 454 778 |  | \+80 654 778 |  | \+76 597 648 |  |
 | Indemnisation liée aux sinistres de l’après-mines | 500 000 |  |  |  | \+350 593 |  | \+850 593 |  | \+905 234 |  |

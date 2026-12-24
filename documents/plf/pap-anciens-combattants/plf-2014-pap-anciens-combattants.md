@@ -507,7 +507,7 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- tableau id=p022-t356 pages=22 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A (personnels civils titulaires et non titulaires) | 58 |  |  | 3 | -1 | 60 | 4 580 714 |
@@ -597,7 +597,7 @@ FLUX DE SORTIES ET D’ENTREES
 <!-- tableau id=p024-t362 pages=24 -->
 1 - Prévisions de sorties en 2014
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › PAP 2014 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › PAP 2014 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 90 | 54 | 58 | 43 | 64.4 % | 79,6 % | 115 | 107 | 205 | 161 |
 | › Catégorie A | 7 | 4 | 3 | 3 | 42.9 % | 75,0 % | 3 | 6 | 10 | 10 |
@@ -626,7 +626,7 @@ FLUX DE SORTIES ET D’ENTREES
 <!-- tableau id=p025-t139 pages=25 -->
 2 - Prévisions d’entrées en 2014
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › Dont changement de › programmes › PAP 2013 | Autres entrées (1) › Dont changement de › programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › Dont changement de programmes › PAP 2013 | Autres entrées (1) › Dont changement de programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 42 | 9 | 113 | 136 | - | - | 155 | 145 |
 | › Catégorie A | 5 | 0 | 6 | 9 | - | - | 11 | 9 |
@@ -1352,7 +1352,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p042-t194 pages=42 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Journée défense et citoyenneté | 93 934 |  | \+41 896 | 135 830 | \+44,6 % |
 | 02 - Politique de mémoire | 23 313 |  | \+30 | 23 343 | \+0,1 % |
@@ -1938,7 +1938,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p062-t311 pages=62 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 |  | 0 |  |  |  |
@@ -1954,7 +1954,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p062-t533 pages=62 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -2003,7 +2003,7 @@ La dotation au PLF 2014 est en diminution de 64,67 M€ par rapport à la loi de
 <!-- tableau id=p064-t162 pages=64 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Niveau | Description | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’oeuvre | Volume › (effectif moyen) | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’oeuvre | Volume (effectif moyen) | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Pensions militaires d’invalidité et des victimes de guerre | 1 426 030 000 | 1 426 030 000 | Nombre de pensionnés | 259 443 | ND |
 |  | Total | 1 426 030 000 | 1 426 030 000 |  |  |  |
@@ -2147,7 +2147,7 @@ La dotation du PLF 2014 diminue de 4,28 M€ par rapport à la LFI 2013 en raiso
 <!-- tableau id=p067-t431 pages=67 -->
 Aspects financiers : Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Soins médicaux gratuits | 38 620 000 | 38 620 000 | Nombre de bénéficiaires | 62 023 | 623 |
 | Activité | Appareillage des mutilés | 7 500 000 | 7 500 000 | Nombre de bénéficiaires | 8 450 | 888 |
@@ -2232,7 +2232,7 @@ La dotation augmente de 0,1 M€ par rapport à la LFI 2013, pour s’établir �
 <!-- tableau id=p069-t307 pages=69 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Compensation des dispositifs de réduction des tarifs de transport SNCF | 3 400 000 | 3 400 000 | Nombre de bénéficiaires | 50 293 | 68 |
 |  | Total | 3 400 000 | 3 400 000 |  |  |  |
@@ -2272,7 +2272,7 @@ La dotation 2014 diminue de 6,5 M€ par rapport à la loi de finances 2013.
 <!-- tableau id=p070-t162 pages=70 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Remboursement à la CNAMTS des prestations versées | 96 500 000 | 96 500 000 | Nombre de bénéficiaires | ND | ND |
 |  | Total | 96 500 000 | 96 500 000 |  |  |  |
@@ -2370,7 +2370,7 @@ La dotation est en baisse de 8,1 M€ en PLF 2014 par rapport à la LFI 2013. Le
 <!-- tableau id=p072-t162 pages=72 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Majoration des rentes mutualistes | 255 000 000 | 255 000 000 | Nombre de bénéficiaires | 392 882 | 649 |
 |  | Total | 255 000 000 | 255 000 000 |  |  |  |
@@ -2410,7 +2410,7 @@ Reconduction de la dotation 2013 hors réserve parlementaire
 <!-- tableau id=p072-t724 pages=72 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions aux associations | 260 000 | 260 000 | Nombre d’associations bénéficiaires | 50 | 5 200 |
 |  | Total | 260 000 | 260 000 |  |  |  |
@@ -2438,7 +2438,7 @@ Reconduction de la dotation 2013.
 <!-- tableau id=p073-t419 pages=73 -->
 Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Indemnités, pécules et frais de voyages sur les tombes | 110 000 | 110 000 |  |  |  |
 |  | - dont allocations diverses | 3 000 | 3 000 | Nombre de bénéficiaires | 35 | 85,7 |
@@ -2472,7 +2472,7 @@ L’augmentation de 1,3 M€ du budget d’action sociale de l’ONAC-VG pour 20
 <!-- tableau id=p074-t274 pages=74 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions pour œuvres sociales – hors effort de R & T (ONAC-VG) | 21 900 000 | 21 900 000 | Nombre de bénéficiaires | 55 000 | 398,18 |
 |  | Total | 21 900 000 | 21 900 000 |  |  |  |
@@ -2508,7 +2508,7 @@ Reconduction de la dotation 2013.
 <!-- tableau id=p075-t162 pages=75 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subvention de fonctionnement | 57 473 494 | 57 473 494 | Opérateur de l’Etat | 1 | 57 473 494 |
 |  | Total | 57 473 494 | 57 473 494 |  |  | 57 473 494 |
@@ -2529,7 +2529,7 @@ La subvention allouée à l’INI diminue de 0,27 M€ par rapport à 2013, du f
 <!-- tableau id=p075-t447 pages=75 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions de fonctionnement | 12 089 143 | 12 089 143 | Opérateur de l’État | 1 | 12 089 143 |
 | Activité | Subventions d’investissement | 0 | 0 | Opérateur de l’État | 1 | 0 |
@@ -2695,7 +2695,7 @@ Afin de pérenniser l’action entreprise et remédier à la multiplicité des s
 <!-- tableau id=p079-t175 pages=79 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Désendettement des rapatriés réinstallés | 500 000 | 500 000 |  |  |  |
 | Activité | Aides à la formation | 300 000 | 300 000 |  |  |  |
@@ -2761,7 +2761,7 @@ Les subventions pour charges de service public financent les salaires et charges
 <!-- tableau id=p081-t535 pages=81 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | INI - Institution nationale des |  | 445 | 1 |  |  | 453 | 1 |  |  | 441 | 1 |  |
@@ -3072,7 +3072,7 @@ monde combattant
 <!-- tableau id=p090-t621 pages=90 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Administration de la dette viagère | 2 233 970 |  | \+228 | 2 234 198 | \+0 % |
 | 02 - Gestion des droits liés aux pensions militaires d’invalidité | 151 989 |  |  | 151 989 | 0 % |
@@ -3258,7 +3258,7 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- tableau id=p097-t254 pages=97 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 626 492 | 1 412 457 | 48 289 197 | 51 328 146 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 302 438 | 52 986 669 | 53 289 107 |  |
@@ -3270,7 +3270,7 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- tableau id=p097-t432 pages=97 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 626 492 | 812 457 | 48 289 197 | 50 728 146 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 302 438 | 52 986 669 | 53 289 107 |  |
@@ -3287,7 +3287,7 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- tableau id=p098-t255 pages=98 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 883 503 | 523 124 | 53 417 587 | 55 824 214 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 302 512 | 53 581 314 | 53 883 826 |  |
@@ -3299,7 +3299,7 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- tableau id=p098-t433 pages=98 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 883 503 | 823 124 | 53 417 587 | 56 124 214 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 302 512 | 53 581 314 | 53 883 826 |  |
@@ -3417,7 +3417,7 @@ en euros
 <!-- tableau id=p102-t143 pages=102 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A | 2 | 0 | 0 | 2 | 0 | 4 | 188 397 |
@@ -3457,7 +3457,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 0 |  | 7 | 0 |  |  | 7 | 0 |
 | Catégorie B | 0 |  | 7 | 0 |  |  | 7 | 0 |
@@ -3625,7 +3625,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p106-t311 pages=106 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 148 050 | 148 050 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -3641,7 +3641,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p106-t533 pages=106 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 99,3 % | 0,3 % | 0,3 % | 0,1 % |
 <!-- /tableau -->
@@ -3846,7 +3846,7 @@ P129 Coordination du travail gouvernemental
 <!-- tableau id=p112-t510 pages=112 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 50 728 |  | \+444 | 51 172 | \+0,9 % |
 | 02 - Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 53 289 |  |  | 53 289 | 0 % |

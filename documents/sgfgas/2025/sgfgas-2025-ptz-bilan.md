@@ -100,7 +100,7 @@ Le montant maximum du PTZ est défini par l’application d’une quotité régl
 <!-- tableau id=p004-t251 pages=4 -->
 Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 2025)
 
-| Tranche de › revenu | Quotité standard | Quotité standard | HLM | HLM |
+| Tranche de revenu | Quotité standard | Quotité standard | HLM | HLM |
 | --- | --- | --- | --- | --- |
 | 1 |  | 50% |  | 20% |
 | 2 |  | 40% |  | 20% |
@@ -113,7 +113,7 @@ Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 202
 <!-- tableau id=p004-t384 pages=4 -->
 Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 2025)
 
-| Tranche de revenu | Tranche de revenu | Quotité standard | Quotité standard | Maison › individuelle › neuve (*) | HLM | HLM |
+| Tranche de revenu | Tranche de revenu | Quotité standard | Quotité standard | Maison individuelle neuve (*) | HLM | HLM |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 |  | 50% | 30% |  | 20% |
 |  | 2 |  | 40% | 20% |  | 20% |
@@ -130,7 +130,7 @@ Les coûts d’opérations à prendre en compte sont plafonnés selon la zone et
 <!-- tableau id=p004-t584 pages=4 -->
 Tableau 2 - Les plafonds d’opération par taille de ménage
 
-| Taille de › ménage | Zone A | Zone A | Zone B1 | Zone B1 | Zone B2 | Zone B2 | Zone C | Zone C |
+| Taille de ménage | Zone A | Zone A | Zone B1 | Zone B1 | Zone B2 | Zone B2 | Zone C | Zone C |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  | 150 000 € |  | 135 000 € |  | 110 000 € |  | 100 000 € |
 | 2 |  | 225 000 € |  | 202 500 € |  | 165 000 € |  | 150 000 € |
@@ -230,7 +230,7 @@ Le rebond de fin d’année s’explique non seulement par un marché dynamique 
 <!-- tableau id=p008-t075 pages=8 -->
 Tableau 5 - PTZ selon le type d’opération
 
-| Description | Description | Neuf 2024 | Neuf 2024 |  | Ancien › avec › travaux › 2024 | HLM 2024 | HLM 2024 | Neuf 2025 | Neuf 2025 |  | Ancien › avec › travaux › 2025 | HLM 2025 | HLM 2025 |
+| Description | Description | Neuf 2024 | Neuf 2024 |  | Ancien avec travaux › 2024 | HLM 2024 | HLM 2024 | Neuf 2025 | Neuf 2025 |  | Ancien avec travaux › 2025 | HLM 2025 | HLM 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Surface moyenne en m² | 68 |  | 99 |  | 75 |  | 77 |  | 99 |  | 76 |  |
 |  | Montant moyen d’opération (€) | 238 879 |  | 159 730 |  | 141 088 |  | 244 105 |  | 161 879 |  | 141 088 |  |

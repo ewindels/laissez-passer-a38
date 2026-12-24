@@ -144,7 +144,7 @@ Ces modalités de règlement fractionné expliquent que seuls 175 M€ aient ét
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t453 pages=8 -->
-| Programme | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Programme | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Contribution à l’exploitation des services nationaux de transport conventionnés |  | 100 000 000 |  |
 |  |  | 100 000 000 |  |
@@ -390,7 +390,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés (nouveau) | 100 000 000 | 100 000 000 | 100 000 000 |  |  |
 | Total |  | 100 000 000 | 100 000 000 | 100 000 000 |  |  |
@@ -827,7 +827,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p034-t236 pages=34 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés (nouveau) | 75 000 000 | 75 000 000 | 75 000 000 |  |  |
 | Total |  | 75 000 000 | 75 000 000 | 75 000 000 |  |  |

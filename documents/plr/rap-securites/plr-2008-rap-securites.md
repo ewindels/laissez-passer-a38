@@ -471,7 +471,7 @@ Ces deux tableaux présentent la restitution comptable brute :
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT (APRES REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2007 | 874 305 268 | 90 945 392 | 14 000 000 |  | 979 250 660 | 988 650 660 |
 | + |  | Consommation 2007 | 991 547 584 | 73 226 454 | 12 080 832 |  |  | 1 076 854 870 |
@@ -494,7 +494,7 @@ Ces deux tableaux présentent la restitution comptable brute :
 <!-- tableau id=p019-t511 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT (APRES REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2007 | 874 305 268 | 90 945 392 | 14 000 000 |  | 979 250 660 | 988 650 660 |
 | + |  | Consommation 2007 | 991 547 584 | 75 191 546 | 9 990 158 |  |  | 1 076 729 288 |
@@ -530,7 +530,7 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 <!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2007 | 874 305 268 | 90 945 392 | 14 000 000 |  | 979 250 660 | 988 650 660 |
 | + |  | Consommation 2007 | 991 547 584 | 73 226 454 | 12 080 832 |  |  | 1 076 854 870 |
@@ -553,7 +553,7 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 <!-- tableau id=p020-t510 pages=20 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2007 | 874 305 268 | 90 945 392 | 14 000 000 |  | 979 250 660 | 988 650 660 |
 | + |  | Consommation 2007 | 991 547 584 | 75 191 546 | 9 990 158 |  |  | 1 076 729 288 |
@@ -820,7 +820,7 @@ Avertissement Les dépenses des services d’activité pluridisciplinaire, des s
 Ces clefs sont déclaratives, et sont issues des directions d’emploi qui effectuent une répartition par activité de leurs missions avec les outils du contrôle de gestion. Les données ci-dessous présentent la restitution comptable brute :
 
 <!-- tableau id=p026-t517 pages=26 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 075 198 393 | 1 078 413 798 | 1 338 384 893 | 1 261 773 206 | 1 636 763 770 |
 | 02 | Sécurité et paix publiques | 2 608 890 297 | 2 620 986 993 | 3 311 051 178 | 2 264 959 047 | 3 037 838 494 |
@@ -1327,7 +1327,7 @@ Les données ci-dessous présentent la restitution comptable brute :
 <!-- tableau id=p043-t496 pages=43 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 0 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -1358,7 +1358,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p044-t150 pages=44 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Personnels administratifs | 726 | 210 | 1195 |  |
 | Personnels techniques | 224 | 53 | 204 |  |
@@ -2116,7 +2116,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p064-t643 pages=64 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | ENSPolice - Ecole nationale supérieure de la police |  |  |  |  |  | 147 |  | 147 |  | 135 |  | 135 |
@@ -2462,7 +2462,7 @@ D’un point de vue méthodologique les règles et conventions adoptées lors de
 <!-- tableau id=p072-t143 pages=72 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2008 | Écart › à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 288 798 232 | \+49 586 661 | 1 338 384 893 | \+108 904 388 | \+23 817 894 |
 | Sécurité et paix publiques | 3 226 155 687 | \+84 895 491 | 3 311 051 178 | -5 045 044 | \+121 708 546 |
@@ -2727,7 +2727,7 @@ Le bilan 2008, dans la continuité des six exercices précédents, est donc posi
 <!-- tableau id=p082-t255 pages=82 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2007 | 2 731 432 899 |  |  |  | 2 731 432 899 | 2 731 432 899 |
 | + |  | Consommation 2007 | 2 765 231 620 |  |  |  |  | 2 765 231 620 |
@@ -2748,7 +2748,7 @@ Le bilan 2008, dans la continuité des six exercices précédents, est donc posi
 <!-- tableau id=p082-t488 pages=82 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2007 | 2 731 432 899 |  |  |  | 2 731 432 899 | 2 731 432 899 |
 | + |  | Consommation 2007 | 2 765 231 620 |  |  |  |  | 2 765 231 620 |
@@ -2926,7 +2926,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p087-t342 pages=87 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2947,7 +2947,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p088-t236 pages=88 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 756 592 018 | 2 756 592 018 | 4 164 621 882 | 2 802 126 278 | 4 276 624 286 |
 | 02 | Sécurité routière | 722 226 091 | 722 226 091 | 1 081 280 714 | 734 521 274 | 1 110 449 742 |
@@ -3605,7 +3605,7 @@ L'action internationale de la gendarmerie contribue à la promotion de la France
 <!-- tableau id=p106-t549 pages=106 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 0 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -3636,7 +3636,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p107-t241 pages=107 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 | 1 | 6 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 4 | 3 | 6 |  |
@@ -4705,7 +4705,7 @@ Un écart non significatif est observé entre la prévision après ventilation i
 Un écart non significatif est constaté entre les niveaux d’exécution 2008 et 2007 (-16,4 M€, soit 0,22 % en rapport au montant exécuté 2008). S’agissant des actions, les écarts entre prévision et exécution 2008, comme entre exécutions 2007 et 2008 demeurent très faibles. Pour la plupart, ils sont inférieurs à 1% et ne dépassent jamais 4 %. L’augmentation de l’action 3 (police judiciaire et concours à la Justice) s’inscrit pleinement dans les objectifs gouvernementaux. Elle est la conséquence d’une augmentation des effectifs en section de recherches, et d’un engagement marqué des unités territoriales en police judiciaire. Cet engagement s’accompagne d’une baisse corrélative de l’action 1 (sécurité publique). En outre, la diminution des dépenses de l’action 2 (sécurité routière) est liée à la baisse des effectifs au sein des pelotons d’autoroute, induite par l’abandon de la mission du « réseau d’appels d’urgence » (RAU). DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p133-t293 pages=133 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Ordre et sécurité publics | 4 061 695 327 | \+102 926 555 | 4 164 621 882 | \+4 082 514 | -10 901 668 |
 | Sécurité routière | 1 054 434 206 | \+26 846 508 | 1 081 280 714 | -36 248 908 | -17 000 762 |

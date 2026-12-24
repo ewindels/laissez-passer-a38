@@ -359,7 +359,7 @@ Prévision 2027 Le « plan CRA 3000 » prévoit une augmentation du nombre de pl
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p017-t169 pages=17 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 – Immigration et asile | LFI 2026 | 1 845 004 221 |  | 65 792 230 | 1 766 727 085 |  | 65 792 230 |
 | + | PLF 2027 | 1 897 971 865 | \+2,87 % | 6 640 000 | 1 723 707 422 | -2,43 % |  |
@@ -420,7 +420,7 @@ Prévision 2027 Le « plan CRA 3000 » prévoit une augmentation du nombre de pl
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p018-t474 pages=18 -->
-| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le › programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le › programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 – Immigration et asile |  |  | 1 113 |  | 1 113 |  |  | 1 113 |  | 1 113 |
 | 104 – Intégration et accès à la nationalité française |  |  | 1 195 |  | 1 195 |  |  | 1 203 |  | 1 203 |
@@ -941,7 +941,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p035-t236 pages=35 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 314 502 104 | 26 392 230 | 312 813 302 | 26 392 230 |
 | + | PLF 2027 | 328 492 172 | 6 640 000 | 323 337 955 |  |
@@ -1124,7 +1124,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p040-t314 pages=40 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 461 425 922 | 461 425 922 |  | 0 | 0 | 0 |
@@ -1540,7 +1540,7 @@ Ces moyens permettent de poursuivre deux objectifs principaux :
 <!-- tableau id=p054-t199 pages=54 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides (P303) | 122 994 945 | 122 994 945 | 106 217 805 | 106 217 805 |
 | › Subvention pour charges de service public | 121 119 945 | 121 119 945 | 104 342 805 | 104 342 805 |
@@ -1563,7 +1563,7 @@ Il convient de noter que les crédits de transferts inscrits au niveau de l’OF
 <!-- tableau id=p054-t617 pages=54 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides |  |  | 1 113 |  |  |  |  |  | 1 113 |  |  |
 | Total ETPT |  |  | 1 113 |  |  |  |  |  | 1 113 |  |  |
@@ -1643,7 +1643,7 @@ Plusieurs défis marqueront l’année 2027 :
 <!-- tableau id=p057-t359 pages=57 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P303 Immigration et asile | 122 995 | 122 995 | 106 218 | 106 218 |
 | Subvention pour charges de service public | 121 120 | 121 120 | 104 343 | 104 343 |
@@ -2074,7 +2074,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p072-t128 pages=72 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 Présentation des crédits par titre pour 2026, 2027, 2028 et 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 292 533 589 |  | 292 448 403 |  |
 | + | PLF 2027 | 275 772 710 |  | 275 752 424 |  |
@@ -2360,7 +2360,7 @@ Depuis 2025, la gestion de l’intégralité des crédits de l’action est déc
 <!-- tableau id=p082-t199 pages=82 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | OFII - Office français de l'immigration et de l'intégration (P104) | 271 697 875 | 271 697 875 | 255 523 052 | 255 523 052 |
 | › Subvention pour charges de service public | 246 450 384 | 246 450 384 | 228 151 052 | 228 151 052 |
@@ -2390,7 +2390,7 @@ Les crédits de l’action 11 du programme 104 en PLF 2027 constituent la source
 <!-- tableau id=p083-t180 pages=83 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OFII - Office français de l'immigration et de l'intégration |  |  | 1 195 |  |  |  |  |  | 1 203 |  |  |  |
 | Total ETPT |  |  | 1 195 |  |  |  |  |  | 1 203 |  |  |  |
@@ -2473,7 +2473,7 @@ L’année 2027 marquera une phase de consolidation du parcours d’intégration
 <!-- tableau id=p086-t151 pages=86 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P303 Immigration et asile | 289 081 | 289 081 | 269 298 | 269 298 |
 | Subvention pour charges de service public | 5 033 | 5 033 | 4 322 | 4 322 |

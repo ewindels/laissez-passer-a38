@@ -126,7 +126,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Concours financiers aux communes et |  | Ministre de l’intérieur et de | 791.921.832 |  | 723.587.832 |  |  |  |
 |  | groupements de communes |  | l’aménagement du territoire |  |  |  |  |  |  |
@@ -145,7 +145,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 | Concours financiers aux communes et |  |  |  |  |  |  |
 |  |  | 762.973.909 | 791.921.832 |  | 697.585.909 | 723.587.832 |  |
@@ -172,7 +172,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 | Concours financiers aux communes et |  |  |  |  |  |  |
 | › |  | 762.973.909 | 791.921.832 |  | 697.585.909 | 723.587.832 |  |
@@ -218,7 +218,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et |  |  |
 |  | groupements de communes | 584.396.000 |  |
@@ -231,7 +231,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t374 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et |  |  |
 |  | groupements de communes | 516.062.000 |  |
@@ -621,7 +621,7 @@ Chaque transfert de compétences a été soumis pour avis à la commission consu
 <!-- tableau id=p020-t604 pages=20 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 791.921.832 |  | 249.605.673 |  | 542.316.159 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 650.634.149 |  | 473.982.159 |  | 176.651.990 |
@@ -651,7 +651,7 @@ Chaque transfert de compétences a été soumis pour avis à la commission consu
 <!-- tableau id=p022-t244 pages=22 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des |  |  |
 |  | départements | 629.017.000 |  |
@@ -664,7 +664,7 @@ Autorisations d’engagement
 <!-- tableau id=p022-t374 pages=22 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des |  |  |
 |  | départements | 614.132.000 |  |
@@ -1001,7 +1001,7 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- tableau id=p032-t125 pages=32 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 786.043.390 |  | 225.735.015 |  | 560.308.375 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 748.723.974 |  | 545.423.375 |  | 203.300.599 |
@@ -1031,7 +1031,7 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- tableau id=p034-t244 pages=34 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des régions | 640.347.000 |  |
 | 02 | Dotation générale de décentralisation | 756.232.289 |  |
@@ -1043,7 +1043,7 @@ Autorisations d’engagement
 <!-- tableau id=p034-t366 pages=34 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des régions | 621.937.000 |  |
 | 02 | Dotation générale de décentralisation | 756.232.289 |  |
@@ -1334,7 +1334,7 @@ Ce dispositif constitue un transfert aux collectivités territoriales.
 <!-- tableau id=p043-t125 pages=43 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.396.579.289 |  | 284.872.732 |  | 1.111.706.557 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.098.823.179 |  | 1.093.296.557 |  | 5.526.622 |
@@ -1364,7 +1364,7 @@ Ce dispositif constitue un transfert aux collectivités territoriales.
 <!-- tableau id=p046-t244 pages=46 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités |  |  |  |  |  |  |
 |  | territoriales |  |  |  | 14.200.000 | 14.200.000 |  |
@@ -1378,7 +1378,7 @@ Autorisations d’engagement
 <!-- tableau id=p046-t382 pages=46 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités |  |  |  |  |  |  |
 |  | territoriales |  |  |  | 14.200.000 | 14.200.000 |  |
@@ -1530,7 +1530,7 @@ Pour illustrer cet objectif, l’indicateur retenu est le délai moyen de consom
 <!-- tableau id=p051-t279 pages=51 -->
 Indicateur n° 1 : Délai de réalisation des opérations engagées.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Années |  |  | 2,9 | 2,8 | 2,6 | 2,5 |
 | % |  |  | 98% | 98% | 99% | 100% |
@@ -1762,7 +1762,7 @@ Cet indicateur est renseigné annuellement.
 <!-- tableau id=p055-t107 pages=55 -->
 Indicateur n° 2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 995 969 |  | 1 075 000 | 1 100 000 |
 | % |  |  | 26% |  | 28% | 30% |
@@ -1801,7 +1801,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p056-t445 pages=56 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs |  |  | 151 | 153 |  | \+2 | 7.888.303 |
 | Personnels techniques |  |  | 5 | 5 |  | 0 | 253.324 |
@@ -2117,7 +2117,7 @@ PRINCIPALES MESURES DE L’ANNÉE
 <!-- tableau id=p063-t265 pages=63 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 25.342.627 |  | 25.042.627 |  | 300.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 3.198.237 |  | 384.000 |  | 2.814.237 |
@@ -2191,7 +2191,7 @@ DE L’INTÉRIEUR
 <!-- tableau id=p065-t136 pages=65 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales |  |  | 14.200.000 |  |  |  | 14.200.000 |
 | Administration des relations avec les collectivités territoriales |  |  | 11.226.627 |  | \+7.604.152 |  | 18.830.779 |
@@ -2533,7 +2533,7 @@ Le taux de correction global des inégalités s’établissait à 54% en 2001.
 <!-- tableau id=p074-t131 pages=74 -->
 Effort financier de l’État en faveur des collectivités locales
 
-|  | Crédits de paiement › (en milliers d’euros) › Prévision › d’exécution › 2005 | Crédits de paiement › (en milliers d’euros) › PLF › pour › 2006 |
+|  | Crédits de paiement › (en milliers d’euros) › Prévision d’exécution › 2005 | Crédits de paiement › (en milliers d’euros) › PLF pour 2006 |
 | --- | --- | --- |
 | Dotations sous enveloppe |  |  |
 | Prélèvements sur les recettes de l’État : |  |  |
@@ -2613,7 +2613,7 @@ Par exception et en application de la loi n° 91-428 du 13 mai 1991 portant stat
 <!-- tableau id=p075-t398 pages=75 -->
 Taxes sur les certificats d'immatriculation des véhicules [ou cartes grises] (2)
 
-| Régions (et départements) › France métropolitaine : Alsace (Bas-Rhin, Haut-Rhin) Aquitaine (Dordogne, Gironde, Landes, Lot-et-Garonne, Pyrénées-Atlantiques) Auvergne (Allier, Cantal, Haute-Loire, Puy-de-Dôme) Bourgogne (Côte d'Or, Nièvre, Saône-et-Loire, Yonne) Bretagne (Côtes-d'Armor, Finistère, Ille-et-Vilaine, Morbihan) Centre (Cher, Eure-et-Loir, Indre, Indre-et-Loire, Loir-et-Cher, Loiret) Champagne -Ardenne (Ardennes, Aube, Marne, Haute-Marne) Corse (Haute-Corse, Corse-du-Sud) Franche-Comté (Doubs, Jura, Haute-Saône, Territoire de Belfort) Île-de-France (Ville de Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Val-d'Oise) Languedoc –Roussillon (Aude, Gard, Hérault, Lozère, Pyrénées-Orientales) Limousin (Corrèze, Creuse, Haute-Vienne) Lorraine (Meurthe-et-Moselle, Meuse, Moselle, Vosges) Midi-Pyrénées (Ariège, Aveyron, Haute-Garonne, Gers, Lot, Hautes-Pyrénées, Tarn, Tarn-et-Garonne) Nord - Pas-de-Calais (Nord, Pas-de-Calais) Basse-Normandie (Calvados, Manche, Orne) Haute-Normandie (Eure, Seine-Maritime) Pays de la Loire (Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe, Vendée) Picardie (Aisne, Oise, Somme) Poitou-Charentes (Charente, Charente-Maritime, Deux-Sèvres, Vienne) Provence-Alpes-Côte d'Azur (Alpes-de-Haute-Provence, Hautes-Alpes, Alpes-Maritimes, Bouches-du-Rhône, Var, Vaucluse) Rhône-Alpes (Ain, Ardèche, Drôme, Isère, Loire, Rhône, Savoie, Haute-Savoie) Total pour la France métropolitaine › Départements d’outre-mer : Guadeloupe Martinique Guyane Réunion Total pour les départements d’outre-mer | Rendement › effectif › pour 2004 › 46.451.867 77.944.934 27.397.381 38.924.684 60.542.073 44.505.858 32.566.216 6.474.264 29.018.014 251.618.309 60.619.718 14.330.208 63.935.443 66.472.662 90.847.786 35.363.129 50.835.465 73.696.080 52.913.205 35.580.623 133.147.777 151.938.560 1.445.486.020 › 9.656.515 7.844.826 2.530.157 13.092.006 33.123.504 |
+| Régions (et départements) › France métropolitaine : Alsace (Bas-Rhin, Haut-Rhin) Aquitaine (Dordogne, Gironde, Landes, Lot-et-Garonne, Pyrénées-Atlantiques) Auvergne (Allier, Cantal, Haute-Loire, Puy-de-Dôme) Bourgogne (Côte d'Or, Nièvre, Saône-et-Loire, Yonne) Bretagne (Côtes-d'Armor, Finistère, Ille-et-Vilaine, Morbihan) Centre (Cher, Eure-et-Loir, Indre, Indre-et-Loire, Loir-et-Cher, Loiret) Champagne -Ardenne (Ardennes, Aube, Marne, Haute-Marne) Corse (Haute-Corse, Corse-du-Sud) Franche-Comté (Doubs, Jura, Haute-Saône, Territoire de Belfort) Île-de-France (Ville de Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Val-d'Oise) Languedoc –Roussillon (Aude, Gard, Hérault, Lozère, Pyrénées-Orientales) Limousin (Corrèze, Creuse, Haute-Vienne) Lorraine (Meurthe-et-Moselle, Meuse, Moselle, Vosges) Midi-Pyrénées (Ariège, Aveyron, Haute-Garonne, Gers, Lot, Hautes-Pyrénées, Tarn, Tarn-et-Garonne) Nord - Pas-de-Calais (Nord, Pas-de-Calais) Basse-Normandie (Calvados, Manche, Orne) Haute-Normandie (Eure, Seine-Maritime) Pays de la Loire (Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe, Vendée) Picardie (Aisne, Oise, Somme) Poitou-Charentes (Charente, Charente-Maritime, Deux-Sèvres, Vienne) Provence-Alpes-Côte d'Azur (Alpes-de-Haute-Provence, Hautes-Alpes, Alpes-Maritimes, Bouches-du-Rhône, Var, Vaucluse) Rhône-Alpes (Ain, Ardèche, Drôme, Isère, Loire, Rhône, Savoie, Haute-Savoie) Total pour la France métropolitaine › Départements d’outre-mer : Guadeloupe Martinique Guyane Réunion Total pour les départements d’outre-mer | Rendement effectif pour 2004 › 46.451.867 77.944.934 27.397.381 38.924.684 60.542.073 44.505.858 32.566.216 6.474.264 29.018.014 251.618.309 60.619.718 14.330.208 63.935.443 66.472.662 90.847.786 35.363.129 50.835.465 73.696.080 52.913.205 35.580.623 133.147.777 151.938.560 1.445.486.020 › 9.656.515 7.844.826 2.530.157 13.092.006 33.123.504 |
 | --- | --- |
 | Total général | 1.478.609.524 |
 <!-- /tableau -->

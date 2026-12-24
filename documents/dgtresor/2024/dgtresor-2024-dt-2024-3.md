@@ -173,7 +173,7 @@ Les mesures retenues pour la France correspondent au champ des mesures du Progra
 <!-- tableau id=p009-t458 pages=9 -->
 Tableau 1 : Montants pris en compte pour les chocs pour la France
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 13,2 (10,9) | Montant total › (Md€) › 2022 › 13,2 (10,9) | Montant total › (Md€) › 14,3 (13) | Montant total › (Md€) › 2023 › 14,3 (13) | Mesures | Mesures › Mesures de soutien aux ménages, dont : › Mesures temporaires : Aide exceptionnelle de rentrée, chèques de soutien aux |
+| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 13,2 (10,9) | Montant total (Md€) › 2022 › 13,2 (10,9) | Montant total (Md€) › 14,3 (13) | Montant total (Md€) › 2023 › 14,3 (13) | Mesures | Mesures › Mesures de soutien aux ménages, dont : › Mesures temporaires : Aide exceptionnelle de rentrée, chèques de soutien aux |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | ménages modestes (chèque énergie exceptionnel, chèque fioul, chèque bois et indemnité carburant) |
 |  |  |  |  |  |  |  | Mesures pérennes : Revalorisation anticipée des retraites et prestations, barème kilométrique, revalorisation du point d’indice des fonctionnaires en 2022, annonces salariales de juin 2023 pour les agents de la fonction publique |
@@ -201,7 +201,7 @@ La mesure de report de l’augmentation du prix du CO2 est ventilée au prorata 
 <!-- tableau id=p010-t384 pages=10 -->
 Tableau 2 : Montants pris en compte pour les chocs pour l’Allemagne
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 25,3 (4,5) | Montant total (Md€) › 2022 › 25,3 (4,5) | Montant total (Md€) › 29,6 (16,8) | Montant total (Md€) › 2023 › 29,6 (16,8) | Mesures | Mesures › Mesures de soutien aux ménages, dont : › Mesures temporaires : Première allocation de chauffage, chèque énergie de › 300 €, bonus de 100 € par enfant, paiement unique de 200 € aux bénéficiaires |
+| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 25,3 (4,5) | Montant total (Md€) › 2022 › 25,3 (4,5) | Montant total (Md€) › 29,6 (16,8) | Montant total (Md€) › 2023 › 29,6 (16,8) | Mesures | Mesures › Mesures de soutien aux ménages, dont : › Mesures temporaires : Première allocation de chauffage, chèque énergie de 300 €, bonus de 100 € par enfant, paiement unique de 200 € aux bénéficiaires |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | de l'allocation sociale de base, TVA réduite dans la restauration12, deuxième allocation de chauffage (septembre-décembre), forfait de 300 € versé aux retraités, exonération sociale pour les employeurs en cas de versement de primes, forfait de 200 € versé aux étudiants, aides pour les « cas de rigueur » |
 |  |  |  |  |  |  |  | insuffisamment protégés par les frein à la hausse des prix |
@@ -235,7 +235,7 @@ Les mesures de baisse de TVA sur l’électricité et le gaz, de baisse des acci
 <!-- tableau id=p011-t252 pages=11 -->
 Tableau 3 : Montants pris en compte pour les chocs pour l’Italie
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 2022 › 15,0 (1,9) | Montant total › (Md€) | Montant total › (Md€) › 2023 › 3,6 (0,2) | Montant total › (Md€) › 2023 › 3,6 (0,2) | Mesures | Mesures › Mesure de soutien aux ménages, dont : › Mesures temporaires : Baisse temporaire des cotisations sociales employés, |
+| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 2022 › 15,0 (1,9) | Montant total (Md€) | Montant total (Md€) › 2023 › 3,6 (0,2) | Montant total (Md€) › 2023 › 3,6 (0,2) | Mesures | Mesures › Mesure de soutien aux ménages, dont : › Mesures temporaires : Baisse temporaire des cotisations sociales employés, |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | bonus social, bonus carburant salariés, aides exceptionnelles (chèques), indemnisation des travailleurs indépendants et libéraux, aide locataires, soutien au secteur non lucratif (associations sociales) |
 |  |  |  |  |  |  |  | Mesures pérennes : Revalorisation anticipée des pensions de retraite |
@@ -265,7 +265,7 @@ La mesure de réduction d’impôt sur l’énergie est ventilée en fonction du
 <!-- tableau id=p012-t083 pages=12 -->
 Tableau 4 : Montants pris en compte pour les chocs pour l’Espagne
 
-| Catégorie | Catégorie |  | Montant total › (Md€) › 2022 | Montant total › (Md€) | Montant total › (Md€) › 2023 | Mesures | Mesures |
+| Catégorie | Catégorie |  | Montant total (Md€) › 2022 | Montant total (Md€) | Montant total (Md€) › 2023 | Mesures | Mesures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soutien aux ménages |  | 2,2 |  | 7,6 (2,1) |  |  | Mesures de soutien aux ménages, dont : |
 |  |  |  |  |  |  |  | Mesures temporaires : Aides directes au revenu des ménages, augmentation de 15 % du revenu minimum vital et des pensions non contributives, aide aux économies d'énergie, suppression de la TVA sur les aliments de première nécessité |
@@ -296,7 +296,7 @@ Les mesures de réduction de TVA sur les matériaux énergétiques et de plafonn
 <!-- tableau id=p013-t083 pages=13 -->
 Tableau 5 : Montants pris en compte pour les chocs pour le Royaume-Uni
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 31,2 (6,3) | Montant total › (Md£) › 2022 | Montant total › (Md£) › 17,4 (6,1) | Montant total › (Md£) › 2023 › 17,4 (6,1) | Mesures | Mesures › Mesures de soutien aux ménages dont : › Mesures temporaires : Paquet de soutien aux prix de l'énergie, fonds de |
+| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 31,2 (6,3) | Montant total (Md£) › 2022 | Montant total (Md£) › 17,4 (6,1) | Montant total (Md£) › 2023 › 17,4 (6,1) | Mesures | Mesures › Mesures de soutien aux ménages dont : › Mesures temporaires : Paquet de soutien aux prix de l'énergie, fonds de |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | soutien aux ménages, chèque coût de la vie, chèque retraités, chèque soutien au handicap, prolongement du paquet de soutien, prolongement du fonds de soutien, chèques supplémentaires aux ménages vulnérables |
 |  |  |  |  |  |  |  | Mesures pérennes : Baisse de cotisations sociales |

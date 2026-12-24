@@ -888,7 +888,7 @@ Source des données : Ministère de l'intérieur, de l'outre-mer et des collecti
 <!-- tableau id=p039-t413 pages=39 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 51 | 75 | \+24 | 9 663 537 |
 | Catégorie A | 170 | 138 | -32 | 10 700 616 |
@@ -926,7 +926,7 @@ La ventilation du plafond d’emplois 2011 par catégorie est réalisée sur la 
 <!-- tableau id=p040-t246 pages=40 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées prévues | dont primo- › recrutements | Sorties › prévues | dont départs en retraite | dont autres › départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 7 | 3 | 7 | 0 | 0 | 0 |
 | Catégorie A | 7 | 4 | 7 | 4 | 0 | 0 |
@@ -1107,7 +1107,7 @@ Les dépenses d’action sociale sont réparties entre le ministère de l’Immi
 <!-- tableau id=p044-t173 pages=44 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 491 383 546 |  |  | 484 132 213 |  |
 |  | 452 917 806 |  |  | 445 666 473 |  |
@@ -1717,7 +1717,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p060-t423 pages=60 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -1912,7 +1912,7 @@ DEVELOPPEMENT SOLIDAIRE ET MIGRATIONS
 <!-- tableau id=p064-t184 pages=64 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Circulation des étrangers et politique des visas | 2 550 000 | \+23 789 485 | \+11 213 447 | 37 552 932 | 37 320 930 |
 | Garantie de l’exercice du droit d’asile | 332 678 274 | \+7 966 232 | \+7 061 786 | 347 706 292 | 339 357 749 |
@@ -2036,7 +2036,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p070-t254 pages=70 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 14 400 715 |  | 14 400 715 | 3 850 714 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 2 850 000 | 39 000 000 | 41 850 000 | 3 125 501 |
@@ -2051,7 +2051,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p070-t458 pages=70 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 14 400 715 |  | 14 400 715 | 3 850 714 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 2 850 000 | 39 000 000 | 41 850 000 | 3 125 501 |
@@ -2071,7 +2071,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p071-t255 pages=71 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 15 000 000 |  | 15 000 000 | 5 360 000 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 3 000 000 | 45 175 742 | 48 175 742 | 3 970 000 |
@@ -2087,7 +2087,7 @@ Les crédits de l’action 11 en faveur de l’OFII pour soutenir le financement
 <!-- tableau id=p071-t470 pages=71 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 15 000 000 |  | 15 000 000 | 5 360 000 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 3 000 000 | 45 301 375 | 48 301 375 | 3 970 000 |
@@ -2397,7 +2397,7 @@ Source : Ministère de l’immigration, de l’intégration, de l’identité na
 <!-- tableau id=p084-t173 pages=84 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 83 602 015 |  |  | 84 008 370 |  |
 |  | 83 602 015 |  |  | 84 008 370 |  |
@@ -2825,7 +2825,7 @@ Les crédits du PLF 2011 (AE = CP) dédiés aux opérateurs sont répartis comme
 <!-- tableau id=p096-t466 pages=96 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2840,7 +2840,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p096-t637 pages=96 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés › par les opérateurs (3) › contrats |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -3049,7 +3049,7 @@ IMMIGRATION ET ASILE
 <!-- tableau id=p102-t171 pages=102 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 18 251 429 |  | \+5 877 850 | 24 129 279 | 23 440 023 |
 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | 44 975 501 |  | \+4 881 724 | 49 857 225 | 57 053 849 |

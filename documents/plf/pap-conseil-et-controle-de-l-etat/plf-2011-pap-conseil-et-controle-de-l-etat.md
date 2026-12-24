@@ -1170,7 +1170,7 @@ Le ratio 2009 intègre les dépenses d’entretien et de maintenance des équipe
 <!-- tableau id=p043-t173 pages=43 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 357 730 422 |  |  | 324 187 280 |  |
 |  | 97 510 082 |  |  | 63 966 940 |  |
@@ -1699,7 +1699,7 @@ Cour nationale du droit d’asile
 <!-- tableau id=p055-t168 pages=55 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Fonction juridictionnelle : Conseil d’État | 24 291 682 | \+10 283 630 |  | 34 575 312 | 33 845 442 |
 | Fonction juridictionnelle : Cours administratives d’appel | 51 619 340 | \+8 871 604 | \+233 684 | 60 724 628 | 59 456 605 |
@@ -2187,7 +2187,7 @@ L’activité internationale fait maintenant partie des missions du CESE après 
 <!-- tableau id=p071-t384 pages=71 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés › pour 2011 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A + | 16 | 16 | 0 | 2 600 516 |
 | Catégorie A | 19 | 21 | \+2 | 2 089 484 |
@@ -2248,7 +2248,7 @@ Pour 2011, le financement budgétaire de la Caisse de retraites est prévu pour 
 <!-- tableau id=p072-t377 pages=72 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées prévues | dont primo- › recrutements | Sorties › prévues | dont départs en retraite | dont autres › départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 2 |  |  |  |  | 2 |
 | Catégorie B | 3 |  | 1 | 1 |  | 2 |
@@ -2323,7 +2323,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p073-t545 pages=73 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie › (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Catégorie A | 70 000 |  |
 | Catégorie B | 65 000 | 50 000 |
@@ -2453,7 +2453,7 @@ Entre 2009 et 2010, l’augmentation du nombre de postes correspond au renouvell
 <!-- tableau id=p076-t173 pages=76 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 37 596 025 |  |  | 37 606 882 |  |
 |  | 6 939 143 |  |  | 6 950 000 |  |
@@ -3037,7 +3037,7 @@ AE = CP
 <!-- tableau id=p094-t688 pages=94 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties prévues | dont départs › en retraite | dont autres départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + | 97 | 12 | 69 | 12 | 23 | 0 |
 | Catégorie A | 34 | 0 | 27 | 7 | 20 | 0 |
@@ -3483,7 +3483,7 @@ L’élaboration du triennal 2011-2013 du programme 164 n’intègre pas l’imp
 <!-- tableau id=p105-t173 pages=105 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 219 100 803 |  |  | 219 017 333 |  |
 |  | 41 572 253 |  |  | 41 488 783 |  |
@@ -3783,7 +3783,7 @@ Soutien aux activités des juridictions financières
 <!-- tableau id=p111-t628 pages=111 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Contrôle externe et indépendant des comptes publics | 46 751 457 | \+18 138 949 | \+188 690 | 65 079 096 | 64 582 386 |
 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 100 680 235 | \+32 962 976 | \+342 897 | 133 986 108 | 132 011 220 |

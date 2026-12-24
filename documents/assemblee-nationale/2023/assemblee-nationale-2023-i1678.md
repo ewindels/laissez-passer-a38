@@ -678,7 +678,7 @@ Or les placements risqués sont à l’origine de la majorité des plus-values c
 <!-- tableau id=p028-t321 pages=28 -->
 RENDEMENT DES DIFFÉRENTS ACTIFS FINANCIERS
 
-| Dépôts | Encours 2002 (Mds€) 878 | Structure 2002 › (%) 35,20% | Encours 2022 (Mds€) 2 025 | Structure 2022 › (%) 33,70% | Variation (Mds€) 1 146 | Flux (Mds€) 1 132 | Valorisation (Mds€) 14 |
+| Dépôts | Encours 2002 (Mds€) 878 | Structure 2002 (%) 35,20% | Encours 2022 (Mds€) 2 025 | Structure 2022 (%) 33,70% | Variation (Mds€) 1 146 | Flux (Mds€) 1 132 | Valorisation (Mds€) 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions et autres participations Parts de fonds d'investissement | 570 237 | 22,80% 9,50% | 1 443 | 24,00% | 873 | 179 | 694 |
 |  |  |  | 311 | 5,20% | 74 | -103 | 177 |
@@ -3646,7 +3646,7 @@ COMPARAISON DES ABATTEMENTS ET TARIFS APPLICABLES SELON LE LIEN
 <!-- tableau id=p142-t101 pages=142 -->
 DE PARENTÉ ENTRE DONATION ET SUCCESSION EN FRANCE
 
-| Lien de parenté |  |  | Abattement › donation |  | Abattement › succession | Barème des droits | Barème des droits |
+| Lien de parenté |  |  | Abattement donation |  | Abattement succession | Barème des droits | Barème des droits |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Parents à enfants |  | 100 000 € (+ 31 865 €*) |  | 100 000 € |  | ≤ 8 072 euros | 5 % |
 | › |  |  |  |  |  | Comprise entre 8 072 et 15 932 euros | 10 % |

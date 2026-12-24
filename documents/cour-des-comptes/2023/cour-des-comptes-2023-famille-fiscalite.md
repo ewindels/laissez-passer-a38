@@ -1026,7 +1026,7 @@ Contrairement à l’ancien ISF, l’IFI ne porte pas sur l’ensemble du patrim
 <!-- tableau id=p038-t108 pages=38 -->
 Tableau n° 10 :  Barème d’imposition à l’IFI
 
-| Fraction de la valeur nette taxable du patrimoine | Fraction de la valeur nette taxable du patrimoine | Taux › applicable |
+| Fraction de la valeur nette taxable du patrimoine | Fraction de la valeur nette taxable du patrimoine | Taux applicable |
 | --- | --- | --- |
 |  | Tranche 1 : n’excédant pas 800 000€ | 0% |
 | › Tranche 2 : supérieure à 800 000€ et inférieur ou égale à 1,3 M€34 |  | 0,50% |
@@ -1905,7 +1905,7 @@ Assez logiquement, les gains sont concentrés sur les couples, et en particulier
 <!-- tableau id=p075-t108 pages=75 -->
 Tableau n° 20 :  Impôt annuel, gain/perte moyen et gain/perte total, par configuration familiale
 
-| Configuration familiale au sens de l’Insee77 | Configuration familiale au sens de l’Insee77 | Gain › moyen › (euros) | Gain total › M€ | Gain total › % | Perte › moyenne › (euros) | Perte totale › M€ | Perte totale › % |
+| Configuration familiale au sens de l’Insee77 | Configuration familiale au sens de l’Insee77 | Gain moyen (euros) | Gain total › M€ | Gain total › % | Perte moyenne (euros) | Perte totale › M€ | Perte totale › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Célibataires |  | 1 206 | 1 774 | 6,3 | -449 | -8 | 1,7 |
 |  | Fam. monoparentales | 1 737 | 2 102 | 7,5 | -3 314 | -10 | 2,1 |
@@ -1969,7 +1969,7 @@ Tableau n° 21 : Proportion de mise en commun des ressources dans les couples do
 <!-- tableau id=p077-t428 pages=77 -->
 membres est actif professionnellement
 
-|  |  | Mariés | Mariés | Pacsés | Pacsés |  | Union › libre | Ensemble | Ensemble |
+|  |  | Mariés | Mariés | Pacsés | Pacsés |  | Union libre | Ensemble | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Tous les revenus sont mis en commun, et chacun utilise l'argent aussi bien pour les dépenses communes que pour ses dépenses personnelles | 74% |  | 30% |  | 37% |  | 64% |  |
 | › Chacun réserve une partie de ses revenus pour les dépenses communes, et dispose comme il l'entend du reste de ses revenus |  |  | 12% |  | 41% |  | 32% |  | 18% |
@@ -1997,7 +1997,7 @@ La conjugalisation et la familialisation bénéficient davantage aux ménages le
 <!-- tableau id=p078-t401 pages=78 -->
 Tableau n° 22 :  Revenu disponible, niveau de vie et pauvreté selon la configuration familiale en 2018
 
-|  |  | Revenu disponible moyen du ménage (en euros) | Revenu disponible moyen du ménage (en euros) |  | Niveau de vie des individus du › ménages (en euros) › Moyenne | Niveau de vie des individus du › ménages (en euros) | Niveau de vie des individus du › ménages (en euros) › Médiane | Part (en %) | Part (en %) | Taux de pauvreté (en %) | Taux de pauvreté (en %) |
+|  |  | Revenu disponible moyen du ménage (en euros) | Revenu disponible moyen du ménage (en euros) |  | Niveau de vie des individus du ménages (en euros) › Moyenne | Niveau de vie des individus du ménages (en euros) | Niveau de vie des individus du ménages (en euros) › Médiane | Part (en %) | Part (en %) | Taux de pauvreté (en %) | Taux de pauvreté (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personne seule |  |  | 22 290 |  | 22 290 |  | 18 940 |  | 12,1 |  | 20,2 |
 |  | Famille monoparentale | 28 420 |  | 16 930 |  | 15 140 |  | 13,0 |  | 35,3 |  |
@@ -2040,7 +2040,7 @@ L’avantage fiscal de la spécialisation domestique est donc maximal pour les c
 <!-- tableau id=p080-t173 pages=80 -->
 Tableau n° 23 :  Cas types d’imposition des couples à partir du barème sur les revenus de 2022
 
-|  | Type › d’imposition | Revenus au › barème (en euros) | Revenus au › barème (en euros) | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Commune | Imposition (en euros) › Commune | Imposition (en euros) › Gain | Imposition (en euros) › Gain | Séparée | Taux d’imposition sur le › revenu au barème (en %) | Taux d’imposition sur le › revenu au barème (en %) › Séparée | Taux d’imposition sur le › revenu au barème (en %) › Séparée | Taux d’imposition sur le › revenu au barème (en %) › Commune* | Taux d’imposition sur le › revenu au barème (en %) › Commune* |  |
+|  | Type d’imposition | Revenus au barème (en euros) | Revenus au barème (en euros) | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Commune | Imposition (en euros) › Commune | Imposition (en euros) › Gain | Imposition (en euros) › Gain | Séparée | Taux d’imposition sur le revenu au barème (en %) | Taux d’imposition sur le revenu au barème (en %) › Séparée | Taux d’imposition sur le revenu au barème (en %) › Séparée | Taux d’imposition sur le revenu au barème (en %) › Commune* | Taux d’imposition sur le revenu au barème (en %) › Commune* |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Apporteur de revenus |  | 1 | 2 |  | 1 | 2 | Couple |  | Couple |  |  | 1 | 2 |  |  | 1 | 2 |
 |  | Cas 1 | 25 000 | 0 |  | 1 564 | 0 |  | 378 |  | 1 186 |  | 6,3 |  | 0 |  | 1,5 |  |
@@ -2228,7 +2228,7 @@ Tableau n° 25 :  Seuils de revenus à partir duquel le plafond de QF est attein
 <!-- tableau id=p088-t488 pages=88-89 -->
 mariés ou pacsés (en €)
 
-| Nombre › d’enfants à › charge exclusive | Nombre de parts du foyer | Nombre de parts du foyer | 1er revenu plafonné en euros › 2012 | 1er revenu plafonné en euros › 2022 | Evolution | Evolution |
+| Nombre d’enfants à charge exclusive | Nombre de parts du foyer | Nombre de parts du foyer | 1er revenu plafonné en euros › 2012 | 1er revenu plafonné en euros › 2022 | Evolution | Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  | 2,5 | 69 584 | 57 562 |  | -17% |
 | 2 |  | 3 | 81 042 | 62 982 |  | -22% |
@@ -2485,7 +2485,7 @@ Source : déclaration de revenus 2021 – brochure pratique 2022
 <!-- tableau id=p100-t133 pages=100-101 -->
 Annexe n° 3. Seuils de RFR de l’année 2023 sur les revenus de 2022 pour les allègements de la taxe foncière (en €)
 
-| Dispositif | Parts de RFR | Métropole |  | Guadeloupe, › Martinique, La › Réunion | Guyane | Mayotte |
+| Dispositif | Parts de RFR | Métropole |  | Guadeloupe, › Martinique, La Réunion | Guyane | Mayotte |
 | --- | --- | --- | --- | --- | --- | --- |
 | Article 1417-I |  |  |  |  |  |  |
 | ›  Exonération doctrinale de TF pour les titulaires de l’AAH (BOI-IF-TFB-10-55-10 §10 et 40)  Exonération de TF pour les personnes âgées de plus de 75 ans (art.1391)  Dégrèvement de 100 € de TF pour les contribuables âgés de plus de 65 ans (art.1391 B et 1391 B bis) | Pour la première part | 11 885 | 14 064 |  | 14 703 | 22 036 |

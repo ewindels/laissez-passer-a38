@@ -594,7 +594,7 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- tableau id=p025-t254 pages=25 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 2 089 003 000 | 2 089 003 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 418 000 000 | 418 000 000 |  |
@@ -612,7 +612,7 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- tableau id=p025-t517 pages=25 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 2 089 003 000 | 2 089 003 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 418 000 000 | 418 000 000 |  |
@@ -635,7 +635,7 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- tableau id=p026-t255 pages=26 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 620 000 000 | 620 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 270 000 000 | 270 000 000 |  |
@@ -650,7 +650,7 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- tableau id=p026-t489 pages=26 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 620 000 000 | 620 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 270 000 000 | 270 000 000 |  |
@@ -1093,7 +1093,7 @@ Pour information complémentaire, la part des recettes du CAS PFE affectée au d
 <!-- tableau id=p039-t254 pages=39 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -1104,7 +1104,7 @@ Pour information complémentaire, la part des recettes du CAS PFE affectée au d
 <!-- tableau id=p039-t387 pages=39 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -1120,7 +1120,7 @@ Pour information complémentaire, la part des recettes du CAS PFE affectée au d
 <!-- tableau id=p040-t255 pages=40 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -1131,7 +1131,7 @@ Pour information complémentaire, la part des recettes du CAS PFE affectée au d
 <!-- tableau id=p040-t387 pages=40 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |

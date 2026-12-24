@@ -2018,7 +2018,7 @@ Enfin, une attention particulière est également portée à la prévention et �
 <!-- tableau id=p075-t250 pages=75 -->
 Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
-|  | Numéro et intitulé du programme | Numéro et intitulé du programme | Exécution 2023 › Autorisations › d'engagement |  | Crédits Autorisations › de paiement d'engagement | LFI + LFRs 2024 › Crédits Autorisations › de paiement d'engagement | Crédits › de paiement | Crédits › de paiement | PLF 2025 › Autorisations › d'engagement | Crédits › de paiement | Crédits › de paiement |
+|  | Numéro et intitulé du programme | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement |  | Crédits Autorisations de paiement d'engagement | LFI + LFRs 2024 › Crédits Autorisations de paiement d'engagement | Crédits de paiement | Crédits de paiement | PLF 2025 › Autorisations d'engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | – Accès au droit et à la justice |  | 21 179 517 |  | 21 279 517 22 755 796 |  | 22 | 755 796 | 27 213 968 |  | 27 213 968 |
 |  |  |  | Exécution 2023 |  |  | LFI + LFR 2024 |  |  | PLF 2025 |  |  |
@@ -3133,7 +3133,7 @@ Précisions méthodologiques
 <!-- tableau id=p121-t621 pages=121 -->
 Années antérieures
 
-|  | Unité de mesure | Périodicité de mesure | 2010 › réalisé | 2013 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › réalisé | 2021 › réalisé | 2022* › réalisé |
+|  | Unité de mesure | Périodicité de mesure | 2010 réalisé | 2013 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022* réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  |  |  |  |  |  |  |  |  |  |  |  |
 | (hommes+ |  |  |  |  |  |  |  |  |  |  |  | 50,7 |
@@ -3727,7 +3727,7 @@ Le taux moyen d’admissibilité est de 49 % : sur 702 élèves, 344 ont été a
 <!-- tableau id=p140-t133 pages=140 -->
 --> Taux d’admission
 
-| Taux moyen | Taux médian | Taux maximum | Taux minimum | Nombre de › dont le taux | Prépas › est > à | Nombre de › dont le taux | Prépas › est < à |
+| Taux moyen | Taux médian | Taux maximum | Taux minimum | Nombre de dont le taux | Prépas est > à | Nombre de dont le taux | Prépas est < à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 50 % |  | 50 % |  |
 | 31 % | 29 % | 78 % | 0 % | 34 |  | 19 |  |
@@ -4486,7 +4486,7 @@ L’ensemble des dépenses engagées sur l’année en faveur de la politique tr
 <!-- tableau id=p168-t197 pages=168 -->
 Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme |  | Exécution 2023 › Autorisations › d'engagement |  | Crédits › de paiement | Crédits › de paiement | LFI + › Autorisations › d'engagement | LFRs 2024 › Autorisations › d'engagement |  | Crédits › de paiement |  | PLF 2025 › Autorisations › d'engagement | PLF 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Numéro et intitulé du programme | Numéro et intitulé du programme |  | Exécution 2023 › Autorisations d'engagement |  | Crédits de paiement | Crédits de paiement | LFI + › Autorisations d'engagement | LFRs 2024 › Autorisations d'engagement |  | Crédits de paiement |  | PLF 2025 › Autorisations d'engagement | PLF 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 205 – Affaires maritimes, pêche et |  |  |  | 447 000 |  | 258 000 |  |  | 60 000 |  | 191 000 |  | 60 000 | 80 000 |
 | aquaculture | Exécution 2023 |  |  | LFI + LFR 2024 |  |  |  |  | PLF 2025 |  |  |  |  |  |
@@ -5968,7 +5968,7 @@ En termes de communication, l’organisation d’un « escape game » dans les l
 <!-- tableau id=p226-t197 pages=226 -->
 Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
-| Numéro et intitulé du programme Autorisations | Exécution 2023 › Numéro et intitulé du programme Autorisations › d'engagement |  | Crédits › de paiement d'engagement de paiement d'engagement | de paiement d'engagement de paiement d'engagement | LFI + LFRs 2024 › Autorisations Crédits Autorisations › de paiement d'engagement de paiement d'engagement | LFI + LFRs 2024 › Autorisations Crédits Autorisations › de paiement d'engagement de paiement d'engagement | PLF 2025 › Autorisations Crédits Autorisations › de paiement d'engagement de paiement d'engagement |  | Crédits › de paiement | Crédits › de paiement |
+| Numéro et intitulé du programme Autorisations | Exécution 2023 › Numéro et intitulé du programme Autorisations d'engagement |  | Crédits de paiement d'engagement de paiement d'engagement | de paiement d'engagement de paiement d'engagement | LFI + LFRs 2024 › Autorisations Crédits Autorisations de paiement d'engagement de paiement d'engagement | LFI + LFRs 2024 › Autorisations Crédits Autorisations de paiement d'engagement de paiement d'engagement | PLF 2025 › Autorisations Crédits Autorisations de paiement d'engagement de paiement d'engagement |  | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 – Coordination du travail | 3 411 232 |  | 3 354 |  | 232 3 153 375 3 153 375 3 417 056 |  |  |  |  | 3 417 056 |
 | gouvernemental | Exécution 2023 |  |  | 2024 |  |  | PLF 2025 |  |  |  |
@@ -8005,7 +8005,7 @@ Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, D
 <!-- /tableau -->
 
 <!-- tableau id=p300-t528 pages=300 -->
-| Numéro et intitulé du › programme ou de › l’action | Exécution 2023 › Autorisations › d’engagement | Exécution 2023 › Crédits › de paiement | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Numéro et intitulé du programme ou de l’action | Exécution 2023 › Autorisations d’engagement | Exécution 2023 › Crédits de paiement | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 - Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 118 509 839 | 118 509 839 | 120 191 340 | 120 191 340 | 128 751 034 | 128 751 034 |
 | › Internats de la réussite | 2 170 444 | 2 170 444 | 2 170 444 | 2 170 444 | 2 296 766 | 2 296 766 |
@@ -8756,7 +8756,7 @@ Le sous-indicateur 2.1.4 (Taux de maintien dans l’emploi des travailleurs bén
 <!-- tableau id=p323-t280 pages=323 -->
 Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : , Délégation générale à l'emploi et à la formation professionnelle
 
-| Numéro et intitulé du programme Autorisations | Exécution 2023 › Numéro et intitulé du programme Autorisations › d'engagement | de paiement | Crédits › de paiement | LFI + LFRs 2024 › Autorisations › d'engagement | PLF › Crédits Autorisations › de paiement d'engagement | 2025 › Crédits Autorisations › de paiement d'engagement | Crédits › de paiement |  |
+| Numéro et intitulé du programme Autorisations | Exécution 2023 › Numéro et intitulé du programme Autorisations d'engagement | de paiement | Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | PLF › Crédits Autorisations de paiement d'engagement | 2025 › Crédits Autorisations de paiement d'engagement | Crédits de paiement |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 102 – Accès et retour à l'emploi | 601 648 565 |  | 567 674 846 | 675 806 797 | 675 641 615 | 550 688 265 |  | 553 261 509 |
 |  | Exécution 2023 |  | LFI 2024 |  | PLF 2025 |  |  |  |
@@ -9791,7 +9791,7 @@ Dans le cadre de la mise en œuvre du 3e plan national d’action femmes paix et
 <!-- tableau id=p359-t280 pages=359 -->
 Mission : Aide publique au développement Responsable du programme : Olivier RICHARD, Directeur général adjoint de la mondialisation (en l'absence de directeur général)
 
-| Exécution 2023 › Numéro et intitulé du programme Autorisations › d'engagement | Crédits › de paiement | LFI + LFRs 2024 › Autorisations › d'engagement | Crédits › de paiement | PLF 2025 › Autorisations › d'engagement | Crédits › de paiement |
+| Exécution 2023 › Numéro et intitulé du programme Autorisations d'engagement | Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | Crédits de paiement | PLF 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | 209 – Solidarité à l'égard des pays en 530 705 417 développement | 687 621 516 | 40 046 839 | 82 838 790 | 12 000 000 | 83 791 951 |
 | Début des notes de travail |  |  |  |  |  |
@@ -11115,7 +11115,7 @@ MISSION
 <!-- tableau id=p400-t207 pages=400 -->
 Publications officielles et information administrative
 
-| Mission | Code Programm e | Programme | Libellé Indicateur › l’intégrité physique (AVIP) constatés › Évolution du nombre de crimes et délits et de victimes en matière | Libellé Sous Indicateur › Nombre de femmes victimes de | Unité | Résulta t 2022 | Résulta t 2023 | Cible 2024 | Cible 2025 |
+| Mission | Code Programm e | Programme | Libellé Indicateur l’intégrité physique (AVIP) constatés › Évolution du nombre de crimes et délits et de victimes en matière | Libellé Sous Indicateur › Nombre de femmes victimes de | Unité | Résulta t 2022 | Résulta t 2023 | Cible 2024 | Cible 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurités | P152 | Gendarmerie nationale | d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie | violences physiques non crapuleuses et violences sexuelles | Nb | 128372 |  | Suivi | Suivi |
 |  |  |  | Évolution du nombre de crimes et délits et de victimes en matière | Nombre de victimes de violences |  |  |  |  |  |
@@ -11306,7 +11306,7 @@ C 2
 <!-- tableau id=p404-t418 pages=404 -->
 Liste des indicateurs sexués du Projet de loi de finances pour 2025
 
-| Code › Progra › Mission mme › Action extérieure de | Programme › Action de la France en Europe et dans | Libellé Sous Indicateur | Unit › é | Résul › tat › 2022 | Résul › tat › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 | Cible › 2027 |
+| Code › Progra › Mission mme › Action extérieure de | Programme › Action de la France en Europe et dans | Libellé Sous Indicateur | Unit é | Résul tat › 2022 | Résul tat › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 | Cible › 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | l'État P105 | le monde | Part de femmes participant aux formations | % | 7 | 8 | 7,8 | 8 | 8,1 | 8,1 |
 | Action extérieure de | Action de la France en Europe et dans |  |  | Sans |  | Sans |  |  |  |
@@ -11357,7 +11357,7 @@ Liste des indicateurs sexués du Projet de loi de finances pour 2025
 <!-- p. 405 -->
 
 <!-- tableau id=p405-t116 pages=405 -->
-| Mission | Code › Progra › mme | Programme | Libellé Sous Indicateur › Ecart du taux de réussite, par genre, au brevet des collèges | Unit › é › poin | Résul › tat › 2022 | Résul › tat › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 | Cible › 2027 |
+| Mission | Code › Progra mme | Programme | Libellé Sous Indicateur › Ecart du taux de réussite, par genre, au brevet des collèges | Unit é poin | Résul tat › 2022 | Résul tat › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 | Cible › 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cohésion des territoires |  |  | des élèves scolarisés en collège REP+ dans un QPV | ts | 9 |  | 9 | 9 | 9 | 9 |
 |  |  |  | Ecart du taux de réussite, par genre, au brevet pour les | poin |  |  |  |  |  |  |
@@ -11457,7 +11457,7 @@ MISSION
 <!-- tableau id=p406-t210 pages=406 -->
 Publications officielles et information administrative
 
-| Mission | Code › Progra › mme | Programme › Enseignement privé du premier et du | Libellé Sous Indicateur › Pour information : proportion d'élèves ayant obtenu une note › égale ou supérieure à 10/20 à l’épreuve de mathématiques du | Unit › é | Résul › tat › 2022 | Résul › tat › 2023 | Cible › 2024 › Sans | Cible › 2025 › Sans | Cible › 2026 › Sans | Cible › 2027 › Sans |
+| Mission | Code › Progra mme | Programme › Enseignement privé du premier et du | Libellé Sous Indicateur › Pour information : proportion d'élèves ayant obtenu une note égale ou supérieure à 10/20 à l’épreuve de mathématiques du | Unit é | Résul tat › 2022 | Résul tat › 2023 | Cible › 2024 › Sans | Cible › 2025 › Sans | Cible › 2026 › Sans | Cible › 2027 › Sans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement scolaire | P139 | second degrés | DNB - filles | % | 65,83 |  | objet | objet | objet | objet |
 |  |  |  | Pour information : proportion d'élèves ayant obtenu une note |  |  |  |  |  |  |  |
@@ -11540,7 +11540,7 @@ Publications officielles et information administrative
 <!-- p. 407 -->
 
 <!-- tableau id=p407-t116 pages=407 -->
-| Mission | Code › Progra › mme | Programme › Enseignement scolaire public du | Libellé Sous Indicateur | Unit › é | Résul › tat › 2022 | Résul › tat › 2023 | Cible › 2024 › Sans | Cible › 2025 › Sans | Cible › 2026 › Sans | Cible › 2027 › Sans |
+| Mission | Code › Progra mme | Programme › Enseignement scolaire public du | Libellé Sous Indicateur | Unit é | Résul tat › 2022 | Résul tat › 2023 | Cible › 2024 › Sans | Cible › 2025 › Sans | Cible › 2026 › Sans | Cible › 2027 › Sans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement scolaire | P141 | second degré | Pour information : Taux de poursuite des filles | % | 80,5 |  | objet | objet | objet | objet |
 |  |  | Enseignement scolaire public du |  |  |  |  | Sans | Sans | Sans | Sans |
@@ -11634,7 +11634,7 @@ MISSION
 <!-- tableau id=p408-t210 pages=408 -->
 Publications officielles et information administrative
 
-| Code › Progra › Mission mme Programme | Libellé Sous Indicateur › Nombre de femmes victimes de violences physiques non | Unit › é | Résul › tat › 2022 › 1905 | Résul › tat › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 | Cible › 2027 |
+| Code › Progra › Mission mme Programme | Libellé Sous Indicateur › Nombre de femmes victimes de violences physiques non | Unit é | Résul tat › 2022 › 1905 | Résul tat › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 | Cible › 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurités P176 Police nationale | crapuleuses et violences sexuelles | Nb | 55 |  | Suivi | Suivi | Suivi | Suivi |
 |  | Nombre de victimes de violences physiques non crapuleuses |  |  |  |  |  |  |  |
@@ -11715,7 +11715,7 @@ Publications officielles et information administrative
 <!-- p. 409 -->
 
 <!-- tableau id=p409-t116 pages=409 -->
-| Mission › Travail, emploi et › administration des | Code › Progra › mme | Programme › Accompagnement des mutations › économiques et développement de | Libellé Sous Indicateur | Unit › é | Résul › tat › 2022 | Résul › tat › 2023 | Cible › 2024 › Non › déter | Cible › 2025 | Cible › 2026 | Cible › 2027 |
+| Mission › Travail, emploi et administration des | Code › Progra mme | Programme › Accompagnement des mutations économiques et développement de | Libellé Sous Indicateur | Unit é | Résul tat › 2022 | Résul tat › 2023 | Cible › 2024 › Non déter | Cible › 2025 | Cible › 2026 | Cible › 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ministères sociaux | P103 | l'emploi | Hommes | % | 59,5 |  | miné | 60 | 60 | 61 |
 | Travail, emploi et |  |  |  |  |  |  |  |  |  |  |

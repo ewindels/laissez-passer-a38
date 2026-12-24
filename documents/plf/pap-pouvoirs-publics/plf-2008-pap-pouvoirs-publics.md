@@ -553,7 +553,7 @@ Ces crédits exceptionnels portent sur :
 - d’autre part, à hauteur de 39 300 €, l’étude en 2008 de la rénovation des quatrième et cinquième étages. Ces locaux, particulièrement vétustes, posent des problèmes de sécurité. Ils feront l’objet d’une remise aux normes des réseaux électrique et informatique, d’un réaménagement des espaces et d’un traitement de l’air, compte tenu de leur situation sous les combles. Les travaux proprement dits seront réalisés en 2009 et feront l’objet d’une dotation exceptionnelle au titre de cet exercice. Le tableau ci-joint présente la répartition du budget prévisionnel 2008 en 5 actions.
 
 <!-- tableau id=p036-t538 pages=36 -->
-| Action | Montant prévisionnel › par action |
+| Action | Montant prévisionnel par action |
 | --- | --- |
 | I – Contrôle des normes | 3 124 000 |
 | II – Élections | 452 500 |

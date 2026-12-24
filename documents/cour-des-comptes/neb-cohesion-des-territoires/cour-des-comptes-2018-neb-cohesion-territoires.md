@@ -2078,7 +2078,7 @@ Concernant ses recettes présentées dans le tableau ci-dessous, l’ANAH ne dis
 <!-- tableau id=p118-t243 pages=118 -->
 Tableau n° 25 : Recettes de l’ANAH en 2018 (en M€)
 
-|  | Budget initial 2018 | Prévision › d’exécution › 2018 | Budget › initial › 2019 |
+|  | Budget initial 2018 | Prévision d’exécution › 2018 | Budget initial › 2019 |
 | --- | --- | --- | --- |
 | Taxe sur les logements vacants | 21 | 21 | 61 |
 | Produits issus des ventes de quotas carbone | 336,73 | 550 | 420 |

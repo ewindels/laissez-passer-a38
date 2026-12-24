@@ -2411,7 +2411,7 @@ Mercredi 30 avril 2025 - Table ronde Mairie de Ramatuelle et Mairie de Villeneuv
 <!-- tableau id=p127-t160 pages=127 -->
 TABLEAU DE MISE EN OEUVRE ET DE SUIVI DES PRINCIPALES PROPOSITIONS
 
-|  | N° de la › proposition | Proposition |  |  | Acteurs › concernés | Calendrier › prévisionnel | Support |
+|  | N° de la proposition | Proposition |  |  | Acteurs concernés | Calendrier prévisionnel | Support |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 |  |  | Rationaliser l’élaboration des PBBE sur un même territoire et en faire un outil stratégique de réduction du bruit et non un simple outil de reporting européen | Infrastructures de transports et acteurs locaux |  |  | Bonnes pratiques |
 | 4 |  |  | Prendre en compte le bruit émis par les transports terrestres dans les documents d’urbanisme au même titre que le bruit aérien | Ministère de la transition écologique et DGPR |  |  | Projet de loi de finances pour 2026 et circulaires |

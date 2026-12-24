@@ -343,7 +343,7 @@ A compter du PLF 2018, le commissariat général à l'égalité des territoires 
 #### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p015-t522 pages=15-16 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P129 – Coordination du travail gouvernemental | 728 275 | 0 | -32 211 | 696 064 | -4,4 % |
 | › P129_01 – Coordination du travail gouvernemental | 93 658 | \+69 458 |  | 163 117 | \+74,2 % |
@@ -1532,7 +1532,7 @@ Ventilation des crédits demandés par destination et titre
 <!-- tableau id=p051-t177 pages=51 -->
 AUTORISATIONS D'ENGAGEMENT  (AE)
 
-| Intitulé | titre 2 | Autorisations d'engagement (AE) › titre 3 titre 5 titre 6 | titre 7 | (en euros) › total |
+| Intitulé | titre 2 | Autorisations d'engagement (AE) titre 3 titre 5 titre 6 | titre 7 | (en euros) › total |
 | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental | 61 010 452 | 15 650 072 - 16 933 296 | - | 93 593 820 |
 | › Cabinet du Premier ministre et ministres rattachés | 29 116 822 | 2 229 609 8 098 204 |  | 39 444 635 |
@@ -1563,7 +1563,7 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 <!-- tableau id=p051-t473 pages=51 -->
 CRÉDITS DE PAIEMENT  (CP)
 
-| Intitulé | titre 2 | Crédits de paiement (CP) › titre 3 titre 5 titre 6 | titre 7 | (en euros) › total |
+| Intitulé | titre 2 | Crédits de paiement (CP) titre 3 titre 5 titre 6 | titre 7 | (en euros) › total |
 | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental | 61 010 452 | 15 714 575 - 16 933 296 | - | 93 658 323 |
 | › Cabinet du Premier ministre et ministres rattachés | 29 116 822 | 2 294 112 8 098 204 |  | 39 509 138 |

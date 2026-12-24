@@ -1610,7 +1610,7 @@ En 2011, le taux d’adéquation des recettes et des dépenses de la CNSA relati
 Finalité : cet indicateur vise à évaluer la part des dépenses relatives à l’Allocation personnalisée d’autonomie (APA) et à la Prestation de compensation du handicap - PCH financées par la Caisse nationale de solidarité pour l’autonomie (CNSA), le restant étant à la charge des départements. Résultats : la part des dépenses d’APA et de PCH financées par la CNSA évolue de la manière suivante :
 
 <!-- tableau id=p076-t200 pages=76 -->
-| Type de prestation (M€) › Dépenses d’APA versées par les départements dont concours de la CNSA Part des dépenses d’APA financées par la CNSA › Dépenses de PCH | 2005 › 3 930 1 341 34,1% | 2006 › 4 243 1 437 33,9% | 2007 › 4 555 1 521 33,4% | 2008 › 4 855 1 619 33,4% | 2009 › 5 029 1 548 30,8% | 2010 › 5 168 1 536 29,7% | 2011 › 5 263 1 621 30,8% | 2012 › 5 368 1 656 30,8% | Objectif › Stabilité (pour la PCH, une fois la › montée |
+| Type de prestation (M€) › Dépenses d’APA versées par les départements dont concours de la CNSA Part des dépenses d’APA financées par la CNSA › Dépenses de PCH | 2005 › 3 930 1 341 34,1% | 2006 › 4 243 1 437 33,9% | 2007 › 4 555 1 521 33,4% | 2008 › 4 855 1 619 33,4% | 2009 › 5 029 1 548 30,8% | 2010 › 5 168 1 536 29,7% | 2011 › 5 263 1 621 30,8% | 2012 › 5 368 1 656 30,8% | Objectif › Stabilité (pour la PCH, une fois la montée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | versées par les départements | - | 79 | 277 | 569 | 843 | 1 088 | 1 242 | 1 397 | en charge achevée) |
 | dont concours de la CNSA |  | 523 | 530 | 551 | 509 | 502 | 528 | 545 |  |

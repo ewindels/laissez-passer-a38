@@ -359,7 +359,7 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI 2006 | 133 477 014 | 46 027 230 | 609 000 | 10 000 | 180 123 244 | 180 123 244 |
 | + |  | Consommation 2006 | 131 722 399 | 42 550 830 | 416 992 | 55 000 |  | 174 745 221 |
@@ -378,7 +378,7 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- tableau id=p017-t464 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | Prévision LFI 2006 | 133 477 014 | 32 116 502 | 305 000 | 10 000 | 165 908 516 | 165 908 516 |
 | + |  | Consommation 2006 | 131 722 399 | 31 501 417 | 454 845 | 55 000 |  | 163 733 661 |
@@ -550,7 +550,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 161 142 785 | 157 146 853 | 172 364 235 | 157 624 976 | 171 938 807 |
 | 02 | Politique de mémoire | 4 327 007 | 5 614 315 | 5 614 315 | 4 698 188 | 4 698 188 |
@@ -1208,7 +1208,7 @@ Justifications des écarts : voir commentaires à l’action ou sous-action.
 <!-- tableau id=p041-t174 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 276 456 336 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -2683,7 +2683,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p079-t598 pages=79 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | ECPAD - Etablissement de communication et de production audiovisuelle de la défense | 110 |  | 2 |  | 0 |  | 302 |  | 0 |  | 276 |  |
@@ -2783,7 +2783,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p082-t259 pages=82 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense | 157 146 853 | 0 | 157 146 853 | -1 054 202 | -6 586 808 |
 | Politique de mémoire | 5 614 315 | 0 | 5 614 315 | \+557 595 | -9 609 773 |
@@ -2797,7 +2797,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p082-t424 pages=82 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense | 157 146 853 | \+15 217 382 | 172 364 235 | -4 626 458 | -5 128 679 |
 | Politique de mémoire | 5 614 315 | 0 | 5 614 315 | \+557 595 | -9 853 925 |
@@ -3312,7 +3312,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
 <!-- tableau id=p096-t336 pages=96-97 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100101 | Déduction des versements effectués en vue de la retraite mutualiste du combattant | 80 | 70 | 60 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3359,7 +3359,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p098-t236 pages=98 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 811 756 000 | 2 811 756 000 | 2 831 633 458 | 2 811 758 857 | 2 832 716 724 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 251 771 179 | 258 007 805 | 284 177 124 | 244 215 305 | 271 897 016 |
@@ -3604,7 +3604,7 @@ L’objectif de performance fixé à l’institution nationale des Invalides (IN
 <!-- tableau id=p106-t221 pages=106 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation |  |  |  |  |  |  |  |
 | › 01 | Administration de la dette viagère |  | 2 814 000 000 | 2 814 000 000 |  | 2 814 000 000 | 2 814 000 000 |
@@ -3671,7 +3671,7 @@ La DSPRS a bénéficié de deux amendements parlementaires lors de la discussion
 <!-- tableau id=p108-t143 pages=108 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 147 | 168 |  | 155 | -13 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 214 | 219 |  | 199 | -20 |  |
@@ -5087,7 +5087,7 @@ Précisions méthodologiques : Comme indiqué dans le projet annuel de performan
 <!-- tableau id=p139-t586 pages=139 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | ONAC - Office national des anciens combattants | 0 | 1 606 |  |  | 0 | 1 540 |  |  |  | 1 439 |  |  |
@@ -5352,7 +5352,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p146-t468 pages=146 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 811 756 000 | \+18 622 496 | 2 830 378 496 | -3 854 249 | \+83 027 895 |
 | Gestion des droits liés aux pensions militaires d’invalidité | 258 007 805 | \+24 575 589 | 282 583 394 | -2 314 630 | \+1 069 007 |
@@ -5374,7 +5374,7 @@ L'écart à la prévision 2007 après ventilation interne est de – 5,9 M€ po
 <!-- tableau id=p147-t143 pages=147 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 830 378 496 | \+1 254 962 | 2 831 633 458 | -4 149 608 | \+71 450 337 |
 | Gestion des droits liés aux pensions militaires d’invalidité | 282 583 394 | \+1 593 730 | 284 177 124 | -2 738 870 | \+495 144 |
@@ -5476,7 +5476,7 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- tableau id=p153-t254 pages=153 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2007 | 2 570 000 | 315 000 | 85 956 700 | 88 841 700 | 88 841 700 |
 | + |  | Consommation 2007 | 1 955 014 | -4 609 747 | 83 034 196 | 80 379 463 |  |
@@ -5494,7 +5494,7 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- tableau id=p153-t483 pages=153 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2007 | 2 570 000 | 315 000 | 88 956 700 | 91 841 700 | 91 841 700 |
 | + |  | Consommation 2007 | 1 955 014 | 189 169 | 83 034 196 | 85 178 379 |  |
@@ -5517,7 +5517,7 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- tableau id=p154-t255 pages=154 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2006 | 80 730 000 | 80 730 000 |
 | + |  | Consommation 2006 | 131 954 779 | 131 954 779 |
@@ -5532,7 +5532,7 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- tableau id=p154-t445 pages=154 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2006 | 80 730 000 | 80 730 000 |
 | + |  | Consommation 2006 | 122 482 407 | 122 482 407 |
@@ -5620,7 +5620,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p158-t236 pages=158 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 80 379 463 | 85 178 379 | 86 123 423 | 85 208 629 | 86 150 204 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 59 465 804 | 59 465 804 | 59 855 804 | 59 465 804 | 59 855 804 |
@@ -5678,7 +5678,7 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 <!-- tableau id=p160-t482 pages=160 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  | 3 |  | 3 | 0 | 124 951 |
 | Catégorie C |  | 4 |  | 7 | \+3 | 234 731 |
@@ -5967,7 +5967,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p166-t259 pages=166 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 85 178 379 |  | 85 178 379 | -6 663 321 | -37 304 028 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 59 465 804 |  | 59 465 804 | -1 577 496 | -135 051 789 |
@@ -5979,7 +5979,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p166-t423 pages=166 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 85 178 379 | \+945 044 | 86 123 423 | -6 681 692 | -40 613 991 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 59 465 804 | \+390 000 | 59 855 804 | -1 577 496 | -135 093 789 |

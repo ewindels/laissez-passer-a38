@@ -1570,7 +1570,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p042-t568 pages=42 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 7 351 804 |  | 7 351 804 |  |  |  |  |
 | 03/2023 |  | 529 797 |  | 529 797 |  |  |  |  |
@@ -1595,7 +1595,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p043-t164 pages=43 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 158 740 |  | 158 740 |  |  |  |  |
 | 03/2023 |  | 712 650 |  | 712 650 |  |  |  |  |
@@ -1659,7 +1659,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p044-t264 pages=44 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 | 4 505 561 |  | 4 505 561 |  |  | 6 895 696 |  | 5 315 611 |
 | 30/10/2023 |  |  |  |  |  |  |  | 732 952 |
@@ -2958,7 +2958,7 @@ Ces activités financent indistinctement différentes dotations :
 <!-- tableau id=p075-t199 pages=75 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés (P354) | 25 564 516 | 25 564 516 | 28 000 000 | 28 000 000 | 48 687 278 | 48 687 278 |
 | › Subventions pour charges de service public |  |  |  |  | 15 272 073 | 15 272 073 |
@@ -2994,7 +2994,7 @@ Les dépenses constatées en 2022 au titre du P217 et du P150 correspondent à d
 <!-- tableau id=p076-t180 pages=76 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés | 0 | 137 | 7 | 0 | 7 | 0 |
 | + | 0 | 148 | 8 | 0 | 8 | 0 |
@@ -3109,7 +3109,7 @@ L’ANTS contribue à la réalisation de l’objectif du programme 354 « Admini
 <!-- tableau id=p079-t165 pages=79 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P354 – Administration territoriale de l'État | 25 565 | 25 565 | 28 000 | 28 000 | 48 687 | 48 687 |
 | › Subventions pour charges de service public |  |  |  |  | 15 272 | 15 272 |
@@ -3402,7 +3402,7 @@ Outre l’organisation des élections, le ministère participe également au fin
 <!-- tableau id=p087-t339 pages=87 -->
 (du point de vue du citoyen)
 
-| Municipales - Délai moyen du remboursement de la propagande électorale › Départementales - Délai moyen du remboursement de la propagande électorale | Unité › jours | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2024 Cible › Sans objet |
+| Municipales - Délai moyen du remboursement de la propagande électorale › Départementales - Délai moyen du remboursement de la propagande électorale | Unité jours | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2024 Cible › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sénatoriales - Délai moyen du remboursement de la propagande électorale | jours | Sans objet | Sans objet | Sans objet | 16,56 | donnée non retenue | Sans objet |
 | Européennes - Délai moyen du remboursement de la propagande électorale | jours | Sans objet | Sans objet | 102 | Sans objet | donnée non retenue | Sans objet |
@@ -3451,7 +3451,7 @@ Les élections sénatoriales (série 1) ayant eu lieu le 24 septembre 2023, le r
 <!-- tableau id=p088-t304 pages=88 -->
 (du point de vue du citoyen)
 
-| Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité › jours | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2024 Cible › Sans objet |
+| Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité jours | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2024 Cible › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Européennes - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours | Sans objet | Sans objet | Sans objet | Sans objet | donnée non renseignée | 127 |
 | Régionales - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours | Sans objet | Sans objet | Sans objet | Sans objet | donnée non retenue | Sans objet |
@@ -3495,7 +3495,7 @@ Les élections sénatoriales (série 1) ayant eu lieu le 24 septembre 2023, le d
 <!-- tableau id=p089-t359 pages=89 -->
 (du point de vue du contribuable)
 
-| 1.1.1 - Municipales › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2024 Cible › Sans objet |
+| 1.1.1 - Municipales › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2024 Cible › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.2 - Départementales | €/électeur inscrit | 3,37 | 2,99 | Sans objet | Sans objet | donnée non retenue | Sans objet |
 | Part du coût de la propagande par électeur - Élections départementales | €/électeur inscrit | 1,54 | 1,52 | Sans objet | Sans objet | donnée non retenue | Sans objet |
@@ -3573,7 +3573,7 @@ Le coût définitif de ce scrutin ne sera donc connu qu’en 2025.
 <!-- tableau id=p091-t322 pages=91 -->
 (du point de vue du citoyen)
 
-| 2.1.1 Municipales - taux de plis non distribués (PND) › 2.1.2 Municipales - taux de plis sous contrat de réexpédition et n'ayant pas pu être distribués par les services postaux › 2.2.1 Départementales - taux de plis non distribués (PND) › 2.2.2 Départementales - taux de plis sous contrat de réexpédition et n'ayant pas pu être distribués par les services postaux | Unité › % | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2024 Cible › Sans objet |
+| 2.1.1 Municipales - taux de plis non distribués (PND) › 2.1.2 Municipales - taux de plis sous contrat de réexpédition et n'ayant pas pu être distribués par les services postaux › 2.2.1 Départementales - taux de plis non distribués (PND) › 2.2.2 Départementales - taux de plis sous contrat de réexpédition et n'ayant pas pu être distribués par les services postaux | Unité › % | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Sans objet | 2023 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2024 Cible › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.3.1 Sénatoriales - taux de plis non distribués (PND) | % | Sans objet | Sans objet | Sans objet | 1,02 | donnée non retenue | Sans objet |
 | 2.3.2 Sénatoriales - taux de plis sous contrat de réexpédition et n'ayant pas pu être distribués par les services postaux | % | Sans objet | Sans objet | Sans objet | 0,43 | donnée non retenue | Sans objet |
@@ -3951,7 +3951,7 @@ Le programme 232 n’a pas de schéma d’emplois. Toutefois, les flux font l’
 <!-- tableau id=p100-t295 pages=100 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 55,00 | 52,71 | 0,00 | 0,00 | -8,12 | 0,00 | 0,00 | 0,00 |
 | Total | 55,00 | 52,71 | 0,00 | 0,00 | -8,12 | 0,00 | 0,00 | 0,00 |
@@ -4969,7 +4969,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p127-t564 pages=127 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 318 384 |  | 318 384 |  |  |  |  |
 | 03/2023 |  | 35 204 |  | 35 204 |  |  |  |  |
@@ -4994,7 +4994,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p128-t136 pages=128 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 | 115 273 | 2 159 886 | 115 273 | 2 159 886 |  |  |  |  |
 | 05/2023 |  | 298 050 |  | 298 050 |  |  |  |  |
@@ -5059,7 +5059,7 @@ DÉCRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p129-t264 pages=129 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 | 185 484 |  | 185 484 |  |  | 3 252 253 |  | 2 497 223 |
 | 20/11/2023 | 217 934 |  | 217 934 |  |  | 98 907 |  | 98 907 |
@@ -6850,7 +6850,7 @@ Les crédits d’intervention du FIPD ont été répartis comme suit :
 <!-- tableau id=p178-t199 pages=178 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNAPS - Conseil national des activités privées de sécurité (P216) | 17 274 343 | 17 274 343 | 17 500 000 | 17 500 000 | 21 588 193 | 21 588 193 |
 | › Subventions pour charges de service public | 17 274 343 | 17 274 343 | 17 200 000 | 17 200 000 | 20 588 193 | 20 588 193 |
@@ -6922,7 +6922,7 @@ Le P216 a également contribué exceptionnellement au financement de l’ANSC po
 <!-- tableau id=p180-t175 pages=180 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNAPS - Conseil national des activités privées de sécurité | 0 | 213 | 0 | 0 | 0 | 0 |
 | + | 0 | 231 | 0 | 0 | 0 | 0 |

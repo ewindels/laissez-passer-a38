@@ -1172,7 +1172,7 @@ Un mouvement de fongibilité asymétrique est intervenu à hauteur de 0,7 M€ e
 <!-- tableau id=p039-t143 pages=39 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1411,7 +1411,7 @@ Pour le personnel militaire, les crédits destinés au financement d'un pécule 
 <!-- tableau id=p044-t647 pages=44 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 2 200 | 2 228 | 2 235 |
 | Services régionaux |  |  |  |
@@ -1451,7 +1451,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p045-t466 pages=45 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2012 retraitée | 445,7 |
 | › Exécution 2012 hors CAS Pensions | 443,6 |
@@ -2578,7 +2578,7 @@ Niveau
 <!-- tableau id=p072-t127 pages=72 -->
 AE CP
 
-| Description › humaines | Prévision LFI (1) | Affecta-tion sur TF (2) | Engagement hors TF (3) | Ecart Utilisation / prévision LFI (2)+(3)-(1) | Prévision LFI | Consommation | Ecart Consommation / prévision LFI | Volume | Unité d'œuvre |
+| Description humaines | Prévision LFI (1) | Affecta-tion sur TF (2) | Engagement hors TF (3) | Ecart Utilisation / prévision LFI (2)+(3)-(1) | Prévision LFI | Consommation | Ecart Consommation / prévision LFI | Volume | Unité d'œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | transferts | 264 451 388 |  | 264 451 388 | 0 | 264 451 388 | 264 451 388 | 0 | ND | ND |
 |  | 267 503 337 |  | 267 043 353 | -459 984 | 267 503 337 | 266 501 328 | -1 002 009 |  |  |
@@ -2969,7 +2969,7 @@ Les crédits versés aux opérateurs du programme 144 correspondent aux montants
 <!-- tableau id=p080-t461 pages=80 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ENSTA Bretagne - Ecole nationale supérieure de techniques avancées |  | 169 | 39 |  |  | 168 | 45 |  |  | 168 | 43 |  |
@@ -3505,7 +3505,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p093-t196 pages=93 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 695 119 |  | \+28 428 | 723 547 | \+4,1 % |
 | 07 - Prospective de défense (nouveau) | 1 080 269 |  | \+139 161 | 1 219 429 | \+12,9 % |
@@ -3520,7 +3520,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p093-t445 pages=93 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 734 631 |  | \+29 582 | 764 213 | \+4 % |
 | 07 - Prospective de défense (nouveau) | 996 230 |  | \+137 477 | 1 133 707 | \+13,8 % |
@@ -3549,7 +3549,7 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- tableau id=p094-t143 pages=94 unite="(en milliers d’euros)" -->
 TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -3596,7 +3596,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p095-t270 pages=95 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Analyse stratégique (ancien) |  |  |  |  | 0 % | 11 770 | -11 770 | -100 % |
@@ -4944,7 +4944,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p134-t342 pages=134 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 30 | 22 | 34 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5162,7 +5162,7 @@ Le programme 178 "Préparation et emploi des forces" représente 88 % du plafond
 <!-- tableau id=p139-t536 pages=139 -->
 PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
-| Catégorie | Prévision LFI (AE = CP) | Consommation › (AE = CP) |
+| Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
 | Rémunérations d’activité | 8 210 290 409 | 8 875 221 721 |
 | Cotisations et contributions sociales | 7 289 885 908 | 7 266 436 530 |
@@ -5574,7 +5574,7 @@ Pour le personnel militaire, les crédits destinés au financement d'un pécule 
 <!-- tableau id=p145-t391 pages=145 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 7 711 | 7 711 | 7 633 |
 | Services régionaux |  |  |  |
@@ -6546,7 +6546,7 @@ La moindre consommation en autorisation d’engagement est la conséquence du re
 <!-- tableau id=p163-t561 pages=163 -->
 SYNTHESE ACTION 1
 
-| OS | Prévision LFI › (1) | AE › Affectation sur TF › (2) | (M€] › Engagement hors TF › (3) | Ecart Consommation / prévision LFI › (2)+(3)-(1) | Prévision LFI › (4) | CP (M€) › Consommation › (5) | Ecart Consommation / prévision LFI › (5)-(4) |
+| OS | Prévision LFI (1) | AE › Affectation sur TF (2) | (M€] › Engagement hors TF (3) | Ecart Consommation / prévision LFI (2)+(3)-(1) | Prévision LFI (4) | CP (M€) › Consommation (5) | Ecart Consommation / prévision LFI (5)-(4) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activités opérationnelles | 71,26 | 0,00 | 53,58 | -17,68 | 71,26 | 55,99 | -15,27 |
 | EAC | 316,70 | 109,43 | 252,34 | 45,07 | 311,02 | 255,47 | -55,55 |
@@ -8995,7 +8995,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p212-t157 pages=212 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 605 316 | \+150 285 | \+157 246 | 1 912 848 | \+19,2 % |
 | 02 - Préparation des forces terrestres | 7 669 169 | \+1 475 995 | \+1 220 490 | 10 365 654 | \+35,2 % |
@@ -9014,7 +9014,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p212-t457 pages=212 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 501 558 | \+156 089 | \+150 859 | 1 808 506 | \+20,4 % |
 | 02 - Préparation des forces terrestres | 7 904 648 | \+1 525 299 | \+1 219 074 | 10 649 021 | \+34,7 % |
@@ -9138,7 +9138,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p215-t257 pages=215 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Planification des moyens et conduite des opérations | 1 903 475 | \+152 801 | \+172 340 | 2 228 616 | \+17,1 % | 2 007 784 | \+220 832 | \+11 % |
@@ -10033,7 +10033,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p242-t342 pages=242 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120140 | Exonération du pécule modulable d’incitation à une seconde carrière qui fait suite à un service au sein du ministère de la défense | 13 | 12 | 14 |
 |  | Impôt sur le revenu |  |  |  |
@@ -10061,7 +10061,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p243-t137 pages=243 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 090201 | Crédit d’impôt pour les micro entreprises implantées en zone de restructuration de la défense | 1 | 1 | 1 |
 | › | Cotisation foncière des entreprises |  |  |  |
@@ -10202,7 +10202,7 @@ Titre 2 : la réserve de précaution (6,1 M€) a été levée partiellement le 
 <!-- tableau id=p246-t572 pages=246 -->
 Un mouvement de fongibilité asymétrique de 9,9 M€ en AE/CP a été réalisé en fin de gestion. DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -10326,7 +10326,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p249-t139 pages=249 -->
 1 - Réalisation de sorties en 2013
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › RAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2013 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › RAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2013 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 422 | 518 | 202 | 283 | 47,9 % | 54,7% | 236 | 1 096 | 658 | 1 614 |
 | › Catégorie A | 70 | 145 | 38 | 58 | 54,3 % | 40,1% | 59 | 172 | 129 | 317 |
@@ -10352,7 +10352,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p249-t541 pages=249 -->
 2 - Réalisation d’entrées en 2013
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › RAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › RAP 2013 | Autres entrées (1) › Dont changement de › programmes › PAP 2013 | Autres entrées (1) › Dont changement de › programmes › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › RAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › RAP 2013 | Autres entrées (1) › Dont changement de programmes › PAP 2013 | Autres entrées (1) › Dont changement de programmes › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 249 | 312 | 428 | 983 | 224 | 0 | 67 | 7 1 295 |
 | › Catégorie A | 77 | 140 | 64 | 140 | 19 |  | 14 | 1 280 |
@@ -10488,7 +10488,7 @@ Pour le personnel militaire, les crédits destinés au financement d'un pécule 
 <!-- tableau id=p252-t663 pages=252 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 5 791 | 5 535 | 5 485 |
 | Services régionaux |  |  |  |
@@ -10527,7 +10527,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p253-t433 pages=253 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2012 retraitée | 909,2 |
 | › Exécution 2012 hors CAS Pensions | 949,1 |
@@ -14126,7 +14126,7 @@ Les crédits de subventions pour charges de service public comprennent le financ
 <!-- tableau id=p334-t521 pages=334 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › ECPAD - Etablissement de communication et de production |  | 257 | 1 |  |  | 290 | 1 |  |  | 256 | 0 |  |
@@ -14154,7 +14154,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p335-t150 pages=335 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | CEA - Commissariat à l’énergie atomique et aux énergies alternatives / 172 Recherches scientifiques et technologiques pluridisciplinaires |  | 11 519 | 1 984 |  |  | 11 631 | 1 706 |  |  | 11 449 | 2 042 |  |
@@ -14893,7 +14893,7 @@ P152 Gendarmerie nationale P309 Entretien des bâtiments de l'État
 <!-- tableau id=p350-t196 pages=350 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 04 - Politique immobilière | 1 168 339 | -250 120 | -918 219 | 0 | -100 % |
 | 05 - Systèmes d’information, d’administration et de gestion | 106 231 | -39 391 | -66 841 | 0 | -100 % |
@@ -14911,7 +14911,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p350-t499 pages=350 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 04 - Politique immobilière | 1 258 873 | -275 601 | -983 039 | 233 | -100 % |
 | 05 - Systèmes d’information, d’administration et de gestion | 130 924 | -48 547 | -82 377 | 0 | -100 % |
@@ -15004,7 +15004,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p352-t670 pages=352-353 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Direction et pilotage (ancien) |  |  |  |  | 0 % | 75 923 | -75 923 | -100 % |
@@ -16264,7 +16264,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p383-t221 pages=383-386 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 2 434 073 675 | 2 434 073 675 |  | 2 496 133 875 | 2 496 133 875 |
 | + |  |  | 2 338 081 263 | 2 338 081 263 |  | 2 565 238 144 | 2 565 238 144 |
@@ -16469,7 +16469,7 @@ Les crédits de la réserve résiduelle ont été annulés dans le cadre du déc
 <!-- tableau id=p388-t143 pages=388 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -16587,7 +16587,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p390-t199 pages=390 -->
 Réalisation de sorties en 2013
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › RAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2013 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › RAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2013 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 607 | 347 | 322 | 241 | 53,0 % | 69,5% | 587 | 322 | 1 194 | 669 |
 | › Catégorie A | 111 | 125 | 79 | 83 | 71,2 % | 66,3% | 179 | 112 | 290 | 237 |
@@ -16613,7 +16613,7 @@ Réalisation de sorties en 2013
 <!-- tableau id=p390-t570 pages=390 -->
 Réalisation d’entrées en 2013
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › RAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › RAP 2013 | Autres entrées (1) › Dont changement de › programmes › PAP 2013 | Autres entrées (1) › Dont changement de › programmes › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › RAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › RAP 2013 | Autres entrées (1) › Dont changement de programmes › PAP 2013 | Autres entrées (1) › Dont changement de programmes › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 344 | 109 | 349 | 335 | 8 | 0 | 693 | 444 |
 | › Catégorie A | 208 | 71 | 146 | 74 | 8 |  | 354 | 145 |
@@ -16732,7 +16732,7 @@ Pour le personnel militaire, les crédits destinés au financement d'un pécule 
 <!-- tableau id=p394-t249 pages=394 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 590 | 590 | 560 |
 | Services régionaux |  |  |  |
@@ -16765,7 +16765,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 ### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p395-t113 pages=394-395 -->
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 | Socle Exécution 2012 retraitée |  | 652 |
 | Exécution 2012 hors CAS Pensions |  | 663,9 |
@@ -21696,7 +21696,7 @@ Cette sous-action regroupe les travaux et opérations participant au maintien de
 <!-- tableau id=p493-t151 pages=493 -->
 1.2 - Cible
 
-| Matériels › Missiles MM40 Block 3 | Initiale › 45 retrofits | PAP 2013 › 45 retrofits | Actuelle › 45 retrofits | Raison de la modification › mise en cohérence avec les |
+| Matériels › Missiles MM40 Block 3 | Initiale › 45 retrofits | PAP 2013 › 45 retrofits | Actuelle › 45 retrofits | Raison de la modification mise en cohérence avec les |
 | --- | --- | --- | --- | --- |
 | Missiles MM40 Block 3c | 35 | 35 | 15 | travaux de programmation 2014-2019 |
 | Kits AM39 Block 2 Mod 2 | 40 kits | 40 kits | 40 kits |  |
@@ -22882,7 +22882,7 @@ Conforme au projet annuel de performances 2013, il n’y a pas eu en 2013 d’é
 <!-- tableau id=p516-t263 pages=516 -->
 4.1 - Calendrier
 
-| Opération › RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | Événements › RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | PLF › RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | PLR › janvier 2012 2012 | Ecart en mois › 2013 | Ecart en mois › Après 2013 | Ecart en mois › Cible totale |
+| Opération › RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | Événements › RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | PLF › RMV MISTRAL Première livraison de série janvier 2012 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR Avant 2012 | PLR janvier 2012 2012 | Ecart en mois › 2013 | Ecart en mois › Après 2013 | Ecart en mois › Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Commandes | PLF | 1050 |  |  | 450 | 1500 |
 | › RMV MISTRAL |  | PLR | 1050 |  |  | -200 | 850 |
@@ -23967,7 +23967,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p539-t157 pages=539 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 2 496 134 | \+324 156 | \+18 737 | 2 839 028 | \+13,7 % |
 | 07 - Commandement et maîtrise de l’information | 547 946 | \+76 772 | \+12 281 | 637 000 | \+16,3 % |
@@ -23986,7 +23986,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p539-t457 pages=539 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 2 565 238 | \+381 712 | \+20 178 | 2 967 129 | \+15,7 % |
 | 07 - Commandement et maîtrise de l’information | 350 056 | \+56 093 | \+11 811 | 417 961 | \+19,4 % |
@@ -24021,7 +24021,7 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- tableau id=p540-t156 pages=540 unite="(en milliers d’euros)" -->
 TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -24067,7 +24067,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p541-t257 pages=541 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 06 - Dissuasion | 2 269 535 | \+484 929 | \+22 806 | 2 777 270 | \+22,4 % | 2 076 579 | \+700 691 | \+33,7 % |

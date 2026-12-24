@@ -3680,7 +3680,7 @@ Finalité : la réforme de 2014 réaffirme « l’objectif de solidarité entre 
 Résultats : le tableau suivant donne le montant brut des pensions de droit direct (droit acquis en contrepartie de l’activité professionnelle et donc en particulier des cotisations versées qui y sont liées) versées aux hommes et aux femmes tous régimes confondus, ainsi que l’évolution de l’écart entre genres :
 
 <!-- tableau id=p087-t187 pages=87 -->
-| Pensions moyennes (base et complémentaires) | En euros › courants par › mois › Pensions moyennes (base et complémentaires) | 2004 › Pensions moyennes (base et complémentaires) | 2005 › Pensions moyennes (base et complémentaires) | 2006 › Pensions moyennes (base et complémentaires) | 2007 › Pensions moyennes (base et complémentaires) | 2008 › Pensions moyennes (base et complémentaires) | 2009 › Pensions moyennes (base et complémentaires) | 2010 › Pensions moyennes (base et complémentaires) | 2011 › Pensions moyennes (base et complémentaires) | 2012 › Pensions moyennes (base et complémentaires) | 2013 › Pensions moyennes (base et complémentaires) | 2014 › Pensions moyennes (base et complémentaires) | 2015 › Pensions moyennes (base et complémentaires) | Objectif › Réduction des écarts entre hommes et femmes (hausse du ratio) |
+| Pensions moyennes (base et complémentaires) | En euros courants par mois › Pensions moyennes (base et complémentaires) | 2004 › Pensions moyennes (base et complémentaires) | 2005 › Pensions moyennes (base et complémentaires) | 2006 › Pensions moyennes (base et complémentaires) | 2007 › Pensions moyennes (base et complémentaires) | 2008 › Pensions moyennes (base et complémentaires) | 2009 › Pensions moyennes (base et complémentaires) | 2010 › Pensions moyennes (base et complémentaires) | 2011 › Pensions moyennes (base et complémentaires) | 2012 › Pensions moyennes (base et complémentaires) | 2013 › Pensions moyennes (base et complémentaires) | 2014 › Pensions moyennes (base et complémentaires) | 2015 › Pensions moyennes (base et complémentaires) | Objectif › Réduction des écarts entre hommes et femmes (hausse du ratio) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hommes Femmes |  | 1 338 730 | 1 378 756 | 1 420 789 | 1 459 820 | 1 500 857 | 1 524 877 | 1 552 899 | 1 603 932 | 1 617 967 | 1 642 993 | 1 660 1 007 | 1 673 1 021 |  |
 | Ratio femmes / hommes (%) |  | 54,6 | 54,7 | 55,5 | 56,2 | 57,1 | 57,5 | 57,9 | 58,1 | 59,8 | 60,5 | 60,7 | 61,0 |  |
@@ -4245,7 +4245,7 @@ Proportion d’assurés ayant validé des trimestres l’année même ou l’ann
 <!-- /tableau -->
 
 <!-- tableau id=p101-t460 pages=101 -->
-| Validation › au titre | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Hommes › 2011 | Hommes › 2012 | Hommes › 2013 | Hommes › 2014 | Hommes › 2015 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Femmes › 2011 | Femmes › 2012 | Femmes › 2013 | Femmes › 2014 | Femmes › 2015 |
+| Validation au titre | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Hommes › 2011 | Hommes › 2012 | Hommes › 2013 | Hommes › 2014 | Hommes › 2015 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Femmes › 2011 | Femmes › 2012 | Femmes › 2013 | Femmes › 2014 | Femmes › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | d’un emploi | 58,0 | 52,3 | 55,9 | 55,9 | 58,4 | 60,5 | 61,5 | 65,3 | 42,9 | 40,6 | 44,7 | 43,1 | 43,1 | 46,1 | 48,1 | 50,5 |
 | - salarie | 40,4 | 35,5 | 38,0 | 36,3 | 39,4 | 41,6 | 41,0 | 48,7 | 29,0 | 27,9 | 30,2 | 29,4 | 30,5 | 32,2 | 33,5 | 38,8 |

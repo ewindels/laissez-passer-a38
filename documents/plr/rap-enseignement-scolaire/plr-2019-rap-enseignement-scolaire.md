@@ -9365,7 +9365,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE) (ex- SI Paie en
 <!-- tableau id=p233-t134 pages=233 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé du projet (M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 13 | 16,5 | 24,4 | 7,9 |
 | Regroupement des services du rectorat de l’académie de Nancy-Metz et du service départemental de Meurthe et Moselle | 2011 | 5 | 10 | 21 | 33,35 | 12,35 |

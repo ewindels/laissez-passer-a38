@@ -582,7 +582,7 @@ Le tableau ci-dessous montre qu’à périmètre courant, le total des CP consom
 <!-- tableau id=p028-t194 pages=28 -->
 Tableau n° 7 :  Comparaison exécution 2016/exécution 2015 (CP, M€)
 
-| En M€ (CP) | Périmètre courant › Exécution 2015 | Périmètre courant › Exécution 2016 | Evol. 2016/2015 › en % | Périmètre constant › Exécution 201510 | Périmètre constant › Exécution 2016 | Evol. 2016/2015 › en % |
+| En M€ (CP) | Périmètre courant › Exécution 2015 | Périmètre courant › Exécution 2016 | Evol. 2016/2015 en % | Périmètre constant › Exécution 201510 | Périmètre constant › Exécution 2016 | Evol. 2016/2015 en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 304 | 2 834,47 | 5 460,11 | 92,6% | 5 342,97 | 5 460,11 | 2,2% |
 | Programme 157 | 11 909,97 | 12 115,88 | 1,7% | 11 894,95 | 12 100,88 | 1,7% |

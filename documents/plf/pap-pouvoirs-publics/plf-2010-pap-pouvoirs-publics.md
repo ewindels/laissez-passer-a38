@@ -268,7 +268,7 @@ Le projet de budget de l’Assemblée nationale présente pour la troisième ann
 - le prélèvement sur les disponibilités serait de 14 815 400 € en diminution de 37,95% par rapport au budget 2009. Le budget de 2010 tient compte des effets de l’acquisition au 31 mars 2009 par l’Assemblée nationale d’un immeuble sis 33 rue Saint Dominique dont elle était locataire auparavant. Les crédits nécessaires à cet achat, 61 167 000 €, ont été prélevés en 2009 sur les disponibilités. L’opération immobilière se traduit dans le budget de 2010 par une diminution substantielle des dépenses de location (- 5 M€) et par une augmentation, mais de plus faible importance, des dépenses d’entretien sur le patrimoine immobilier. Ces conséquences budgétaires expliquent largement la stabilité de la section charges de fonctionnement qui, à défaut de la diminution des loyers, aurait augmenté de 1,05%. Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
 <!-- tableau id=p021-t517 pages=21 -->
-|  | Exécuté 2008 |  | Taux › d’exécution | Budget 2009 | Budget 2010 | Variations 2010 / 2009 › en valeur absolue | Variations 2010 / 2009 › en % |
+|  | Exécuté 2008 |  | Taux d’exécution | Budget 2009 | Budget 2010 | Variations 2010 / 2009 › en valeur absolue | Variations 2010 / 2009 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES |  |  |  |  |  |  |  |
 | I – Section de fonctionnement | 508 100 463 | 98,5% |  | 521 033 100 | 521 520 200 | \+ 487 100 | \+ 0,09% |

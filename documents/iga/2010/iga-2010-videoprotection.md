@@ -1510,7 +1510,7 @@ Les CBV et les vols avec violence sont moins bien maîtrisés dans ces catégori
 <!-- tableau id=p057-t137 pages=57 -->
 Tableau 15 : Evolution des AVIP – France entière
 
-| Faits constatés par habitant › évolution 2009/2000 en FC par habitant | Vols avec violence › CSP de 150 000 à 250 000 hab. | Vols avec violence › CSP de 100 000 à 150000 hab. | CBV › CSP de 150 000 à 250 000 hab. | CBV › CSP de 100 000 à 150000 hab. |
+| Faits constatés par habitant évolution 2009/2000 en FC par habitant | Vols avec violence › CSP de 150 000 à 250 000 hab. | Vols avec violence › CSP de 100 000 à 150000 hab. | CBV › CSP de 150 000 à 250 000 hab. | CBV › CSP de 100 000 à 150000 hab. |
 | --- | --- | --- | --- | --- |
 | toutes CSP | 6,0% | 2,8% | 50,7% | 62,1% |
 | › densité supérieure à 1 caméra pour 4 000 habitants | 16,3% | 2,7% | 89,2% | 85% |

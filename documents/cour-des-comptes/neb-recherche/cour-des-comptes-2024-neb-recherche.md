@@ -2402,7 +2402,7 @@ ANNEXES
 113
 
 <!-- tableau id=p113-t114 pages=113 -->
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 › (ESA) et établir un document budgétaire transverse permettant de rendre compte au Parlement de l'exécution des crédits publics de la recherche spatiale quelle que soit leur origine ; des résultats obtenus en termes d'accès souverain à l'espace, de conduite des grands projets spatiaux, de soutien aux acteurs émergents ; et des perspectives pluriannuelles de soutenabilité des engagements pris par la France au sein de l’ESA en regard de la trajectoire budgétaire prévue par la LPR 2021-2030 et la LPFP 2023-2027 | Réponse de l’administration › choix de coopération européenne, à l’ESA ou à l’UE. | Analyse de la Cour › enjeux de soutenabilité des trajectoires d’investissement du CNES et de l’ESA. | Appréciation par la Cour du degré de mise en œuvre |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 (ESA) et établir un document budgétaire transverse permettant de rendre compte au Parlement de l'exécution des crédits publics de la recherche spatiale quelle que soit leur origine ; des résultats obtenus en termes d'accès souverain à l'espace, de conduite des grands projets spatiaux, de soutien aux acteurs émergents ; et des perspectives pluriannuelles de soutenabilité des engagements pris par la France au sein de l’ESA en regard de la trajectoire budgétaire prévue par la LPR 2021-2030 et la LPFP 2023-2027 | Réponse de l’administration choix de coopération européenne, à l’ESA ou à l’UE. | Analyse de la Cour enjeux de soutenabilité des trajectoires d’investissement du CNES et de l’ESA. | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 8 | (2013, reformulée en 2022, maintenue en 2023, MEFSIN) : Ne pas anticiper le dégel de la réserve de précaution du programme 193-Recherche spatiale dans les documents prévisionnels de gestion soumis au visa du CBCM dès lors que cette levée de réserve est destinée à couvrir les dépenses de contributions obligatoires aux organisations scientifiques internationales et inscrire les dépenses de contributions afférentes au niveau adéquat ou les exonérer de réserve. | P193 : en 2024, la totalité de la réserve de précaution a été annulée | Les annulations supportées par le P193 en 2024 (la totalité de la réserve et un surgel) rendent caduques cette recommandation. | Mis en œuvre |
 | 9 | (2022, maintenue 2023, MESR, MEFSIN) : Borner et évaluer les dépenses fiscales de la mission qui ne l’ont pas encore été. | DLF : l’évaluation des dépenses fiscales de la mission relève de la compétence du MESR. Aucun nouveau bornage n’a été prévu en 2024 (PLF2025). P232 : la DGESIP ne dispose pas des données relatives aux dépenses fiscales, elles sont renseignées par la Direction du trésor. | L’évaluation et le bornage des dépenses fiscales doit constituer une priorité partagée du ministère concerné et du de l’économie et des finances. | Non mis en œuvre |
@@ -2453,7 +2453,7 @@ Les délais impartis n’ont pas permis une analyse plus fine ni un contrôle in
 <!-- tableau id=p116-t161 pages=116 -->
 Annexe n° 3 :  liste des opérateurs retenus pour l’analyse des indicateurs financiers
 
-|  | Programme › budgétaire | Opérateur |
+|  | Programme budgétaire | Opérateur |
 | --- | --- | --- |
 | 142 |  | École nationale supérieure de formation de l'enseignement agricole |
 |  |  | École nationale supérieure de paysage de Versailles |
@@ -2501,7 +2501,7 @@ ANNEXES
 117
 
 <!-- tableau id=p117-t114 pages=117-118 -->
-| Programme › budgétaire | Opérateur |
+| Programme budgétaire | Opérateur |
 | --- | --- |
 |  | École nationale supérieure Louis-Lumière |
 |  | École normale supérieure |
@@ -2596,7 +2596,7 @@ ANNEXES
 119
 
 <!-- tableau id=p119-t114 pages=119-120 -->
-|  | Programme › budgétaire | Opérateur › Université Marie et Louis Pasteur › Université Paris Nanterre (Paris X) › Université Paris-Dauphine |
+|  | Programme budgétaire | Opérateur › Université Marie et Louis Pasteur › Université Paris Nanterre (Paris X) › Université Paris-Dauphine |
 | --- | --- | --- |
 |  |  | Université Paris-Panthéon-Assas |
 | 172 |  | Académie des technologies |

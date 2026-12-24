@@ -1115,7 +1115,7 @@ Cet indicateur a pour seul objet de mesurer l’utilisation de ce nouveau procé
 <!-- tableau id=p043-t458 pages=43 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 8 785 | 8 927 | \+142 | 959 611 602 |
 | Personnels d’encadrement | 2 889 | 2 811 | -78 | 189 347 927 |
@@ -1380,7 +1380,7 @@ Il est précisé que le calcul des coûts moyens prend en compte tous les mouvem
 <!-- tableau id=p049-t341 pages=49 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée › (1) | Coût de sortie (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 47 060 | 92 036 |
 | Personnels d’encadrement | 43 605 | 53 590 |
@@ -1625,7 +1625,7 @@ Cette augmentation est liée notamment :
 <!-- tableau id=p055-t173 pages=55 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 470 039 641 |  |  | 2 968 980 783 |  |
 |  | 2 433 337 226 |  |  | 932 278 368 |  |
@@ -2318,7 +2318,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p071-t405 pages=71 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -2529,7 +2529,7 @@ Support à l’accès au droit et à la justice
 <!-- tableau id=p076-t628 pages=76 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Traitement et jugement des contentieux civils | 925 562 280 | \+431 793 693 | \+42 247 855 | 1 399 603 828 | 1 381 056 705 |
 | Conduite de la politique pénale et jugement des affaires pénales | 1 040 522 050 | \+473 970 551 | \+67 561 531 | 1 582 054 132 | 1 575 027 225 |
@@ -3483,7 +3483,7 @@ AE = CP
 <!-- tableau id=p107-t137 pages=107 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 0 | 0 | 1 | 0 | 0 |  | 1 | 0 |
 | Personnels d’encadrement | 55 | 47 | 2,6 | 111 | 62 |  | 8,2 | 56 |
@@ -3933,7 +3933,7 @@ L’exactitude des prévisions de dépenses d’entretien courant est conditionn
 <!-- tableau id=p116-t173 pages=116 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 680 823 247 |  |  | 2 828 731 817 |  |
 |  | 1 870 994 648 |  |  | 1 018 903 218 |  |
@@ -4577,7 +4577,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p133-t423 pages=133 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -4753,7 +4753,7 @@ CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 <!-- tableau id=p137-t588 pages=137 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Garde et contrôle des personnes placées sous main de justice | 1 844 526 692 | \+208 600 592 | \+86 157 958 | 2 139 285 242 | 2 005 588 284 |
 | Accueil et accompagnement des personnes placées sous main de justice | 924 571 826 | \+54 016 215 | \+22 310 228 | 1 000 898 269 | 915 313 467 |
@@ -4900,7 +4900,7 @@ L’année 2012 correspond à la première année du projet stratégique nationa
 <!-- tableau id=p144-t254 pages=144 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 337 103 678 | 222 184 023 | 41 489 811 | 1 600 000 | 602 377 512 |  |
 | 03 | Soutien | 72 975 330 | 14 015 332 | 1 617 000 | 1 560 000 | 90 167 662 |  |
@@ -4916,7 +4916,7 @@ L’année 2012 correspond à la première année du projet stratégique nationa
 <!-- tableau id=p144-t450 pages=144 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 337 103 678 | 222 184 023 | 21 489 811 | 1 600 000 | 582 377 512 |  |
 | 03 | Soutien | 72 975 330 | 14 015 332 | 1 617 000 | 1 560 000 | 90 167 662 |  |
@@ -4937,7 +4937,7 @@ L’année 2012 correspond à la première année du projet stratégique nationa
 <!-- tableau id=p145-t255 pages=145 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 |  |
 | 03 | Soutien | 78 599 175 | 16 292 202 | 1 650 000 | 1 600 000 | 98 141 377 |  |
@@ -4953,7 +4953,7 @@ L’année 2012 correspond à la première année du projet stratégique nationa
 <!-- tableau id=p145-t450 pages=145 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 |  |
 | 03 | Soutien | 78 599 175 | 16 267 666 | 1 650 000 | 1 600 000 | 98 116 841 |  |
@@ -5437,7 +5437,7 @@ Cet objectif est ambitieux car il dépend de l’appropriation par les conseils 
 <!-- tableau id=p163-t445 pages=163 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 10 | 10 | 0 | 1 085 914 |
 | Personnels d’encadrement | 2 473 | 2 467 | -6 | 148 543 349 |
@@ -5778,7 +5778,7 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 <!-- tableau id=p171-t180 pages=171 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité | 2009 › Services déconcentrés | 2010 › Services déconcentrés |  | PAP 2012 › Services › déconcentrés |
+| Nature | Repère | Libellé | Unité | 2009 › Services déconcentrés | 2010 › Services déconcentrés |  | PAP 2012 › Services déconcentrés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surface | 1 | SHON du parc | m2 | 424 443 | 426 196 | 358 536 |  |
 | + | 2 | SUB du parc | m2 | 358 954 | 346 501 | 290 414 |  |
@@ -5816,7 +5816,7 @@ Les dépenses de fonctionnement du secteur public comprennent les dépenses de f
 <!-- tableau id=p173-t173 pages=173 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 777 315 563 |  |  | 764 885 724 |  |
 |  | 349 117 110 |  |  | 336 687 271 |  |
@@ -6251,7 +6251,7 @@ Les dépenses de fonctionnement courant de cette action couvrent les charges loc
 <!-- tableau id=p183-t667 pages=183 -->
 Exécution 2010 (RAP 2010)
 
-| Récapitulatif formation › ENPJJ et pôles territoriaux de formation Prévision 2011 (PAP 2011) Récapitulatif formation | Unité › journées Unité | Volume › 71 207 Volume | Prix › 112 Prix | Charge › 7 992 000 Charge |
+| Récapitulatif formation › ENPJJ et pôles territoriaux de formation Prévision 2011 (PAP 2011) Récapitulatif formation | Unité journées Unité | Volume › 71 207 Volume | Prix › 112 Prix | Charge › 7 992 000 Charge |
 | --- | --- | --- | --- | --- |
 | ENPJJ et pôles territoriaux de formation | journées | 74 074 | 108 | 8 000 000 |
 <!-- /tableau -->
@@ -6497,7 +6497,7 @@ JUSTICE
 <!-- tableau id=p189-t171 pages=189 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 582 377 512 | \+57 507 515 | \+22 794 382 | 662 679 409 | 655 139 887 |
 | Soutien | 90 167 662 | -90 167 662 |  | 0 | 0 |
@@ -7104,7 +7104,7 @@ L’enquête nationale de suivi des victimes d’infractions pénales menée ann
 <!-- tableau id=p213-t173 pages=213 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 411 372 184 |  |  | 354 895 500 |  |
 |  | 411 372 184 |  |  | 354 895 500 |  |
@@ -7526,7 +7526,7 @@ Médiation familiale et espaces de rencontre
 <!-- tableau id=p225-t605 pages=225 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Aide juridictionnelle | 336 300 000 |  | \+22 803 656 | 359 103 656 | 335 525 615 |
 | Développement de l’accès au droit et du réseau judiciaire de proximité | 5 950 000 |  | \+7 483 272 | 13 433 272 | 13 617 145 |
@@ -8138,7 +8138,7 @@ Source : Cet indicateur mesure annuellement et en pourcentage la part des béné
 <!-- tableau id=p245-t430 pages=245 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 191 | 191 | 0 | 21 204 232 |
 | Personnels d’encadrement | 614 | 726 | \+112 | 60 719 787 |
@@ -8483,7 +8483,7 @@ Les surfaces hors œuvre nettes (SHON) des bâtiments loués ne sont pas indiqu�
 <!-- tableau id=p252-t173 pages=252 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 259 537 519 |  |  | 265 680 184 |  |
 |  | 159 512 238 |  |  | 165 654 903 |  |
@@ -9198,7 +9198,7 @@ Le programme 310 comprend trois opérateurs, l’Agence publique pour l’immobi
 <!-- tableau id=p270-t493 pages=270 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -9589,7 +9589,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p280-t171 pages=280 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | État major | 10 577 514 | \+5 717 563 |  | 16 295 077 | 17 574 556 |
 | Activité normative | 21 568 998 | \+13 885 509 | -35 454 507 | 0 | 0 |
@@ -10041,7 +10041,7 @@ PRESTATIONS SOCIALES
 <!-- tableau id=p295-t173 pages=295 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * › (3) | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) › AE demandées pour 2012 › (4) | CP demandés sur AE antérieures à 2012 › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2012 › (6) | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) › Total des CP demandés pour 2012 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** › (8) = (3) + (1) - (2) + (4) - (7) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * (3) | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) › AE demandées pour 2012 (4) | CP demandés sur AE antérieures à 2012 (5) = (7) – (6) | CP demandés sur AE nouvelles en 2012 (6) | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) › Total des CP demandés pour 2012 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** (8) = (3) + (1) - (2) + (4) - (7) |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 664 654 | 0 | 3 521 124 | 3 521 124 | 143 530 |
 |  | 1 175 205 | 0 | 1 031 675 | 1 031 675 | 143 530 |

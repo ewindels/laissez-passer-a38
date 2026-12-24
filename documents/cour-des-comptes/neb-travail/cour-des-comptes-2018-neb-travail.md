@@ -1520,7 +1520,7 @@ Le dispositif des exonérations a fait l’objet de plusieurs évaluations ces d
 <!-- tableau id=p058-t202 pages=58 -->
 Insertion par l’activité économique
 
-|  | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › LFI | 2018 › réalisé |
+|  | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 › LFI | 2018 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ateliers et chantiers d'insertion (ACI) |  |  |  |  |  |  |
 | › Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales | s.o | s.o | s.o | 103,2 | 124,6 | 126,5 |
@@ -1607,7 +1607,7 @@ Les missions locales se sont développées depuis 1982 et ont pour objet d'aider
 <!-- tableau id=p061-t204 pages=61 -->
 Financement sur le programme 102 des missions locales et des principaux dispositifs qu’elles mettent en œuvre
 
-| En CP (M€) | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › LFI | 2018 › réalisé |
+| En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 › LFI | 2018 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits alloués aux missions locales | 242,2 | 266 | 280,9 | 323,3 | 354,8 | 322,8 |
 | Subvention de fonctionnement | 191,9 | 192,8 | 196,5 | 208,3 | 206,1 | 199,4 |

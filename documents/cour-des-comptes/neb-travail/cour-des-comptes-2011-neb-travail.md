@@ -212,7 +212,7 @@ Aperçu général de l'exécution 2011
 <!-- /tableau -->
 
 <!-- tableau id=p014-t501 pages=14 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits › ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses › nettes |
+| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | (b) |
 | 10 2 | Accès et retour à l'emploi | 6 199,15 | 6 477,44 | 6 321,47 |

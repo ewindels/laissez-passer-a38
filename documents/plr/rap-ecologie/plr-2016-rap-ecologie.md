@@ -643,7 +643,7 @@ Les écarts significatifs entre les dépenses complètes du RAP et les crédits 
 <!-- tableau id=p023-t535 pages=23-25 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 113 - Paysages, eau et biodiversité | 242 742 | 0 | \+471 215 | 713 957 | \+194,1 | 747 638 | -4,5 |
 | › 113_01 - Sites, paysages, publicité | 5 005 |  | \+42 428 | 47 434 | \+847,7 | 44 757 | \+6 |
@@ -13227,7 +13227,7 @@ Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensembl
 Les personnels d’administration centrale et des services déconcentrés œuvrant pour le programme 181 « Prévention des risques » et la masse salariale correspondante sont comptabilisés dans le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ». Hors effectifs de l’Autorité de Sûreté Nucléaire, budgétés directement sur le programme 181, 3 396 ETPT ont concouru à la mise en œuvre des actions du programme. La répartition des effectifs selon les actions du programme 181 est fournie à titre indicatif.
 
 <!-- tableau id=p347-t224 pages=347 -->
-| Actions › ction 1 : prévention des risques technologiques et des pollutions | ETPT › 1921 |
+| Actions ction 1 : prévention des risques technologiques et des pollutions | ETPT › 1921 |
 | --- | --- |
 | ction 9 : Contrôle de la sûreté nucléaire et de la radioprotection (hors ASN) * | 6 |
 | ction 10 : Prévention des risques naturels et hydrauliques | 1431 |

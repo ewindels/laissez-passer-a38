@@ -762,7 +762,7 @@ Tableau 6. Dépenses de l’État en tant que financeur final, par public béné
 <!-- tableau id=p042-t114 pages=42 -->
 2023 et 2024
 
-|  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses | Dépenses › Évolution › 2023 / 2024 › (en %) |  | Structure › de la › dépense en › 2024 › (en %) |
+|  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses | Dépenses › Évolution › 2023 / 2024 › (en %) |  | Structure de la dépense en 2024 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes Apprentissage Dont : aides aux employeurs d'apprentis Écoles de la 2e chance, EPIDE |  | 6 746 |  | 6 459 |  | -4,3 |  | 56,7 |
 | + |  | 6 619 |  | 6 332 |  | -4,3 |  | 55,6 |
@@ -1494,7 +1494,7 @@ professionnelles composent cet OPCO.
 <!-- tableau id=p071-t346 pages=71 -->
 \1. Nombre de salariés des entreprises adhérentes et fonds gérés par OPCO
 
-| Opérateur de › compétences | Nombres de salariés des entreprises adhérentes › 2023 | Nombres de salariés des entreprises adhérentes › 2024 | Nombres de salariés des entreprises adhérentes › Evolution 2023 / 2024 | Fonds gérés › 2023 (M€) | Fonds gérés › 2024 (M€) | Fonds gérés › Evolution 2023 / 2024 |
+| Opérateur de compétences | Nombres de salariés des entreprises adhérentes › 2023 | Nombres de salariés des entreprises adhérentes › 2024 | Nombres de salariés des entreprises adhérentes › Evolution 2023 / 2024 | Fonds gérés › 2023 (M€) | Fonds gérés › 2024 (M€) | Fonds gérés › Evolution 2023 / 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFDAS | 616 943 | 602 165 | -2% | 642 | 657 | 2% |
 | AKTO | 3 097 663 | 3 805 779 | 19% | 1 509 | 1 503 | 0% |
@@ -1562,7 +1562,7 @@ Les opérateurs de compétences ont pris en charge financièrement les contrats 
 <!-- tableau id=p074-t287 pages=74 -->
 En M€
 
-|  | Opérateur de › compétences | Produits › 2023 | Produits › 2024 | Produits › % | Charges › 2023 | Charges › 2024 | Charges › % |
+|  | Opérateur de compétences | Produits › 2023 | Produits › 2024 | Produits › % | Charges › 2023 | Charges › 2024 | Charges › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFDAS |  | 48,7 | 34,7 | -29% | 43,5 | 36,8 | -15% |
 | AKTO |  | 104,8 | 103,4 | -1% | 85,4 | 122 | 43% |
@@ -1597,7 +1597,7 @@ Les opérations de gestion des contributions fixées par accords de branche, dit
 <!-- tableau id=p075-t647 pages=75-76 -->
 En millions d’euros
 
-| Opérateur de › compétences | Produits › 2023 | Produits › 2024 | Produits › % | Charges › 2023 | Charges › 2024 | Charges › % |
+| Opérateur de compétences | Produits › 2023 | Produits › 2024 | Produits › % | Charges › 2023 | Charges › 2024 | Charges › % |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFDAS | 84,5 | 77,1 | -9% | 85,0 | 79,6 | -6% |
 | AKTO | 70,6 | 68,1 | -4% | 44,1 | 48,2 | 9% |
@@ -1661,7 +1661,7 @@ En 2024, l’activité conventionnelle des branches professionnelles en matière
 <!-- tableau id=p077-t619 pages=77-78 -->
 En M€
 
-| Opérateur de › compétences | Produits › 2023 | Produits › 2024 | Produits › % | Dont aides de l'Etat17 › 2023 | Dont aides de l'Etat17 › 2024 | Dont aides de l'Etat17 › % | Charges de formation › 2023 | Charges de formation › 2024 | Charges de formation › % |
+| Opérateur de compétences | Produits › 2023 | Produits › 2024 | Produits › % | Dont aides de l'Etat17 › 2023 | Dont aides de l'Etat17 › 2024 | Dont aides de l'Etat17 › % | Charges de formation › 2023 | Charges de formation › 2024 | Charges de formation › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFDAS | 26,1 | 19,7 | -25% | 0,6 | 0,8 | 33% | 24,1 | 17,1 | -29% |
 | AKTO | 259,3 | 210,2 | -19% | 145,7 | 51,7 | -65% | 253,6 | 210 | -17% |
@@ -2195,7 +2195,7 @@ Les dépenses allouées à la formation professionnelle continue se décomposent
 <!-- tableau id=p103-t170 pages=103 -->
 TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2024 (EN M€)
 
-| Région | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* | Dépenses de fonctionnement* › En › faveur › des › actifs | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de rémunérati on des stagiaires | Dépenses de rémunérati on des stagiaires | Dépenses d'investisse ment**** | Dépenses d'investisse ment**** | Ensembl e | Ensembl e |
+| Région | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* | Dépenses de fonctionnement* › En faveur des actifs | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de rémunérati on des stagiaires | Dépenses de rémunérati on des stagiaires | Dépenses d'investisse ment**** | Dépenses d'investisse ment**** | Ensembl e | Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | occupé s |  |  |  |  |  |  |  |  |
 |  | Auvergne-Rhône- |  | 84,0 |  | 80,5 |  | 0 |  | 3,5 |  | 42,3 |  | 1,4 |  | 127,8 |
@@ -2242,7 +2242,7 @@ Enfin, les autres dépenses de fonctionnement (173 M€), qui couvrent les dépe
 <!-- tableau id=p104-t382 pages=104 -->
 TABLEAU 5. REPARTITION PAR TYPE DE FORMATION DES DEPENSES DE FONCTIONNEMENT POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2024
 
-| Région | Région | Montant (en M€) | Montant (en M€) |  | Répartition par type de formation (en %) › Formations › d'insertion › sociale et › professionnelle | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) | Répartition par type de formation (en %) › Formation › s › certifiante › s | Répartition par type de formation (en %) › Ensembl e | Répartition par type de formation (en %) › Ensembl e |
+| Région | Région | Montant (en M€) | Montant (en M€) |  | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) | Répartition par type de formation (en %) › Formation s certifiante s | Répartition par type de formation (en %) › Ensembl e | Répartition par type de formation (en %) › Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  |  | 80,5 |  | 42,4 |  | 7,1 |  | 50,5 |  | 100,0 |
 | + |  | 82,4 |  | 42,7 |  | 1,7 |  | 55,6 |  | 100,0 |  |
@@ -2499,7 +2499,7 @@ Dépenses réelles de fonctionnement du budget général par fonction
 Précisions méthodologiques : à compter de 2024 (mise en place d’une nouvelle segmentation budgétaire), regroupement des dépenses des fonctions support et des opérations financières sur la politique Gestion. Par ailleurs, la masse salariale des agents du CNFPT affectée en totalité à la mission apprentissage et à la formation des sapeurs-pompiers professionnels est inscrite directement sur les budgets annexes (opérations donnant lieu à refacturation jusqu’en 2023). Enfin, la masse salariale des agents du CNFPT affectés à la gestion des carrières des agents A+ de la fonction publique territoriale est affectée à la mission formation.
 
 <!-- tableau id=p113-t440 pages=113 -->
-| Dépenses réelles de fonctionnement - Budget général |  | 2019 | 2020 | 2021 | 2022 | CF 2023 | 2023 › reconstitu › é | CF › 2024 | 2024 › reconstitué |
+| Dépenses réelles de fonctionnement - Budget général |  | 2019 | 2020 | 2021 | 2022 | CF 2023 | 2023 reconstitu é | CF › 2024 | 2024 reconstitué |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonction formation |  | 287,9 M€ | 236,6 M€ | 267,3 M€ | 286,4 M€ | 321,2 M€ | 340,9 M€ | 361,0 M€ | 341,3 M€ |
 | › Fonction missions |  | 26,7 M€ | 26,5 M€ | 29,5 M€ | 22,9 M€ | 26,9 M€ | 27,0 M€ | 27,0 M€ |  |
@@ -3171,7 +3171,7 @@ L’accès des salariés à la formation est toutefois fortement lié à la tail
 <!-- tableau id=p140-t415 pages=140 -->
 Tableau 2. Accès des salariés à la formation professionnelle selon la taille de l’entreprise en 2024 (p)
 
-| Répartition par taille des entreprises | Taux d'accès › annuel à la › formation (en %) |
+| Répartition par taille des entreprises | Taux d'accès annuel à la formation (en %) |
 | --- | --- |
 | Moins de 50 salariés | 22 |
 | De 50 à 249 salariés | 44 |
@@ -3260,7 +3260,7 @@ En 2024, le nombre de prises en charge d’actions de formation par les OPCO dan
 <!-- tableau id=p145-t105 pages=145 -->
 \1. Répartition des stagiaires par catégorie professionnelle
 
-|  | Ouvriers | Employés | Agents de › maîtrise, › techniciens et › professions › intermédiaires | Ingénieurs et cadres | Non répartis | Total |
+|  | Ouvriers | Employés | Agents de maîtrise, techniciens et professions intermédiaires | Ingénieurs et cadres | Non répartis | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des stagiaires | 25% | 30% | 12% | 16% | 17% | 100% |
 <!-- /tableau -->
@@ -4584,7 +4584,7 @@ La durée moyenne de formation est en légère hausse : 4,4 mois, contre 4,3 moi
 <!-- p. 213 -->
 
 <!-- tableau id=p213-t028 pages=213 -->
-| formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Total | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la › formation › Total |
+| formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Total | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entrées en 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Auvergne-Rhône-Alpes |  | 11 700 |  | 31 000 |  | 3 000 |  | 700 |  | 500 |  | 3 600 |  | 38 700 |  | 2 300 |  | 91 600 |
@@ -5548,7 +5548,7 @@ Chiffre d'affaires, financement apprentissage
 Source : Bilans pédagogiques et financiers ; Agora pour les années 2020 à 2024 ; traitement Dares. Champ : Organismes de formation déclarant un chiffre d’affaires non nul dans le bilan pédagogique et financier de l’année considérée, et pour 2020 à 2024 les organismes de formation ne déclarant pas de bilan pédagogique et financier mais percevant des fonds de la Caisse des dépôts et consignation au titre du CPF (hors auto-écoles), voir Encadré. Lecture : En 2024, le chiffre d’affaires hors apprentissage est de 20,7 milliards d’euros. Le chiffre d’affaires lié à l’apprentissage est de 8,6 milliards d’euros. La part de l’apprentissage dans le total du chiffre d’affaires est en hausse depuis 2019. Tableau 2 : Financeurs de la formation professionnelle en 2023 et 2024
 
 <!-- tableau id=p252-t656 pages=252 -->
-| Financeur | 2023 | Chiffre d'Affaires (en M€) et répartition › du CA | Chiffre d'Affaires (en M€) et répartition › du CA › 2023 | Chiffre d'Affaires (en M€) et répartition › du CA › 2024 (p) | Chiffre d'Affaires (en M€) et répartition › du CA › 2024 (p) | Evolution 2023-2024 (p) |
+| Financeur | 2023 | Chiffre d'Affaires (en M€) et répartition du CA | Chiffre d'Affaires (en M€) et répartition du CA › 2023 | Chiffre d'Affaires (en M€) et répartition du CA › 2024 (p) | Chiffre d'Affaires (en M€) et répartition du CA › 2024 (p) | Evolution 2023-2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Entreprises |  | 6 116 | 21 % | 6 201 | 21 % | 1 % |
 | Pouvoirs publics (État, conseil régional, France travail) |  | 5 103 | 17 % | 4 567 | 16 % | -11 % |

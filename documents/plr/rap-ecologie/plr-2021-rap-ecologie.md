@@ -3920,7 +3920,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p098-t189 pages=98 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | EPSF - Etablissement public de sécurité ferroviaire | Réalisation 2020 | 0 | 102 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 106 | 0 | 0 | 0 | 0 |
@@ -6084,7 +6084,7 @@ Le financement des opérateurs concerne :
 <!-- tableau id=p145-t189 pages=145 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENSM - Ecole nationale supérieure maritime | Réalisation 2020 | 0 | 220 | 2 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 232 | 16 | 0 | 0 | 0 |
@@ -7945,7 +7945,7 @@ Ces financements ont été notamment destinés à l’Office national des forêt
 <!-- tableau id=p195-t338 pages=195 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agences de l'eau | Réalisation 2020 | 0 | 1 522 | 9 | 0 | 9 | 0 |
 | + | Prévision 2021 | 0 | 1 497 | 13 | 0 | 13 | 0 |
@@ -11618,7 +11618,7 @@ Enfin, les transferts en faveur du CNRS correspondent, d’une part, à la valor
 <!-- tableau id=p290-t288 pages=290 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Météo-France | Réalisation 2020 | 0 | 2 736 | 75 | 0 | 14 | 0 |
 | + | Prévision 2021 | 0 | 2 641 | 90 | 0 | 20 | 0 |
@@ -15083,7 +15083,7 @@ L’appui de l’opérateur aux budgets opérationnels de programme (BOP) décon
 <!-- tableau id=p375-t492 pages=375 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADEME - Agence de l'environnement et de la maîtrise de l'énergie | Réalisation 2020 | 0 | 853 | 217 | 0 | 21 | 3 |
 | + | Prévision 2021 | 0 | 867 | 242 | 0 | 35 | 3 |
@@ -17423,7 +17423,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p439-t471 pages=439 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANDRA - Agence nationale pour la gestion des déchets radioactifs | Réalisation 2020 | 0 | 254 | 441 | 22 | 0 | 0 |
 | + | Prévision 2021 | 0 | 263 | 458 | 21 | 0 | 0 |
@@ -18760,7 +18760,7 @@ Pour la trajectoire du gaz, il a été retenu les prix spot constatés jusqu’e
 <!-- tableau id=p472-t492 pages=472 -->
 Les prix utilisés pour l’évaluation des engagements hors bilan 2021 sont les suivants :
 
-| € /MWh › courants | Scénarios de prix › 2021 | Scénarios de prix › 2023 | Scénarios de prix › 2025 | Scénarios de prix › 2030+ |
+| € /MWh courants | Scénarios de prix › 2021 | Scénarios de prix › 2023 | Scénarios de prix › 2025 | Scénarios de prix › 2030+ |
 | --- | --- | --- | --- | --- |
 | Prix de marché électricité base | 109,27 | 68,87 | 45,3 | 62,4 |
 | Prix de vente solaire | 88,04 | 55,49 | 36,5 | 48,1 |
@@ -21661,7 +21661,7 @@ Enfin, le schéma de fin de gestion a arbitré la réutilisation, par fongibilit
 <!-- tableau id=p541-t189 pages=541 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENPC - Ecole nationale des Ponts et | 0 | 277 | 176 | 0 | 7 | 0 |
 | Chaussées | 0 | 307 | 141 | 16 | 14 | 1 |

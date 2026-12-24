@@ -170,7 +170,7 @@ La présentation du budget 2014 de la Présidence s’inscrit dans le souci de t
 <!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
-|  |  | Budget 2012 | Budget 2013 | Budget 2014 › (1) |
+|  |  | Budget 2012 | Budget 2013 | Budget 2014 (1) |
 | --- | --- | --- | --- | --- |
 | 1 Charges de fonctionnement courant |  | 19 049 000 | 17 641 360 | 17 925 200 |
 | › Approvisionnements |  | 4 295 000 | 4 053 000 | 4 250 881 |
@@ -389,7 +389,7 @@ Comme les deux années précédentes, cette demande ne couvre pas l’ensemble d
 - le prélèvement sur les disponibilités serait encore significatif en 2014 et s’élèverait à 15 529 966 €, soit un montant comparable au prélèvement prévu au budget 2013. Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
 <!-- tableau id=p021-t455 pages=21 -->
-|  | Budget › 2012 | Exécuté › 2012 | Taux › d’exécution | Budget › 2013 | Budget › 2014 | Variations 2014 / 2013 | Variations 2014 / 2013 › en valeur › absolue | Variations 2014 / 2013 › en % |  |
+|  | Budget › 2012 | Exécuté › 2012 | Taux d’exécution | Budget › 2013 | Budget › 2014 | Variations 2014 / 2013 | Variations 2014 / 2013 › en valeur absolue | Variations 2014 / 2013 › en % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES |  |  |  |  |  |  |  |  |  |
 | I – Section de fonctionnement | 527 048 236 | 520 101 445 | 98,68 % | 521 631 666 | 517 892 573 |  | - 3 739 093 |  | - 0,72 % |

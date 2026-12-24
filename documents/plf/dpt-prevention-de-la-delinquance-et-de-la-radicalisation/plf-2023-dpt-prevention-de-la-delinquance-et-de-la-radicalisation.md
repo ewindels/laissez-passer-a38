@@ -3205,7 +3205,7 @@ Mission : Solidarité, insertion et égalité des chances Responsable du program
 <!-- /tableau -->
 
 <!-- tableau id=p103-t496 pages=103 -->
-| Numéro et intitulé du programme › ou de l’action | Exécution 2021 › Autorisations d’engagement | Exécution 2021 › Crédits de paiement | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
+| Numéro et intitulé du programme ou de l’action | Exécution 2021 › Autorisations d’engagement | Exécution 2021 › Crédits de paiement | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 17- Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 11 052 800 | 9 580 000 | 12 775 000 | 12 775 000 | 13 521 000 | 13 521 000 |
 | Total | 11 052 800 | 9 580 000 | 12 775 000 | 12 775 000 | 13 521 000 | 13 521 000 |

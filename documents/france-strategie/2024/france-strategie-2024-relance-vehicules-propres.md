@@ -532,7 +532,7 @@ Les montants plafonds revalorisés au 1er juin 2020 ont été réduits de 1 00
 <!-- tableau id=p020-t176 pages=20-21 -->
 Tableau 2 – Montant du bonus écologique avant et après France Relance
 
-| Acqui- | Type de | Type de | Prix › d’acqui- | Barème avant › France Relance, | Barème de › France › Relance 1er juin | Barème de France › Relance, depuis le | Barème › depuis le |
+| Acqui- | Type de | Type de | Prix d’acqui- | Barème avant › France Relance, | Barème de France › Relance 1er juin | Barème de France › Relance, depuis le | Barème depuis le |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | sition | véhicule | moteur |  | au 1er janvier |  |  |  |
 | › |  |  | sition |  | 2020 | 1er juillet 2021 | 1er janvier 2023 |
@@ -1811,7 +1811,7 @@ Les véhicules assemblés en France sont donc soumis à un malus moins important
 <!-- tableau id=p053-t472 pages=53-54 -->
 Tableau 8 – Description du bonus-malus par pays d’assemblage en 2019
 
-| Pays | Part de marché (%) › Total | Part de marché (%) › Électrique | Part des ventes avec… (%) › Malus | Part des ventes avec… (%) › Bonus | Malus-bonus › moyen |
+| Pays | Part de marché (%) › Total | Part de marché (%) › Électrique | Part des ventes avec… (%) › Malus | Part des ventes avec… (%) › Bonus | Malus-bonus moyen |
 | --- | --- | --- | --- | --- | --- |
 | France | 21 | 16,2 | 14,8 | 0,2 | 70,3 |
 | Espagne | 19 | 2,2 | 41,2 | 0,03 | 211,9 |

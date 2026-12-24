@@ -1728,7 +1728,7 @@ Pour autant, il n’existe pas de vision exhaustive de l’impact environnementa
 <!-- tableau id=p067-t103 pages=67 -->
 Tableau 5 : Taux réduits de TVA évalués dans le « budget vert » 2023
 
-| Taux réduit | Montant en 2021 | Cotation › environnementa › le |
+| Taux réduit | Montant en 2021 | Cotation environnementa le |
 | --- | --- | --- |
 | Taux à 5,5 % pour les travaux d'amélioration énergétique | 1 760 M€ |  |
 | › |  | Favorable |

@@ -1146,7 +1146,7 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 <!-- tableau id=p041-t369 pages=41 -->
 4 – 1 - Prévisions de sorties en 2009
 
-| Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
+| Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 |
 | Civils | 48 | 64 | 41 | 41 | 85,4% | 64,1% | 23 | 144 | 71 | 208 |
@@ -1492,7 +1492,7 @@ Les coûts bureautiques du programme 144 sont actuellement portés et répartis 
 <!-- tableau id=p049-t173 pages=49 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 743 223 392 |  |  | 1 689 691 211 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -1615,7 +1615,7 @@ SYNTHESE ACTION 1
 <!-- tableau id=p052-t309 pages=52 -->
 AU TITRE DES EXERCICES ANTERIEURS A 2009
 
-| Reste à payer fin 2007 * › Total action 1 › * Engagements – paiements effectués au › Paiements associés | 2008 | 5,28* › 31/12/2007 › 2008 | 2009 |  | 2010 | 2010 | 2011 | Après 2011 | Total |
+| Reste à payer fin 2007 * › Total action 1 › * Engagements – paiements effectués au Paiements associés | 2008 | 5,28* › 31/12/2007 › 2008 | 2009 |  | 2010 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total action 1 |  | 3,93 | 0,39 |  |  | 0,16 |  | 0,80 | 5,28 |
 | Engagements 2008 |  |  |  |  |  |  |  |  |  |
@@ -1736,7 +1736,7 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p055-t266 pages=55 -->
 Crédits spécifiques
 
-| Catégorie de coûts | Prévisions de › AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
+| Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
 | Interventions - AED | 4 649 500 | 4 649 500 | 1 | Nombre de bénéficiaires | 4 649 500 |
 <!-- /tableau -->
@@ -2241,7 +2241,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- tableau id=p067-t281 pages=67 -->
 Crédits spécifiques
 
-| Catégorie de coûts | Prévisions de › AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
+| Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
 | EPD – Études amont Espace | 59 050 000 | 57 690 000 | ND | ND | ND |
 <!-- /tableau -->
@@ -2278,7 +2278,7 @@ Les études amont « Espace » financent les recherches et études directement r
 <!-- tableau id=p068-t281 pages=68 -->
 Crédits spécifiques
 
-| Catégorie de coûts | Prévisions de › AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
+| Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
 | EPD – Études amont Nucléaire | 104 251 400 | 77 000 000 | ND | ND | ND |
 <!-- /tableau -->
@@ -2794,7 +2794,7 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p080-t482 pages=80 -->
 Crédits spécifiques
 
-| Catégorie de coûts | Prévisions de › AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
+| Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
 | Interventions – PMG8 | 8 000 000 ** | 1 675 000 ** | 1 | Nombre de bénéficiaire | 1 675 000 |
 
@@ -2903,7 +2903,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p083-t165 pages=83 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -2988,7 +2988,7 @@ Diplomatie de défense
 <!-- tableau id=p085-t184 pages=85 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 4 095 201 |  | \+9 822 153 | \+13 917 354 | \+12 437 748 |
 | Prospective des systèmes de forces | 38 880 762 |  | \+5 342 411 | \+44 223 173 | \+43 812 945 |
@@ -4306,7 +4306,7 @@ Précisions méthodologiques : Sans comptabilité analytique performante, il est
 <!-- tableau id=p127-t143 pages=127 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation › 2009 / 2008 | Crédits › Demandés › pour 2009 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 2 594 | 2 585 | -9 | 170 770 304 |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 6 811 | 6 873 | \+62 | 308 440 628 |
@@ -4489,7 +4489,7 @@ La population militaire est jeune, puisque relevant majoritairement du statut co
 <!-- tableau id=p130-t380 pages=130 -->
 Le solde des entrées et sorties est négatif  de – 7 079 personnels, dont – 6 205 militaires et – 874 civils 4 – 1 Prévisions de sorties en 2009
 
-| Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
+| Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 1 861 | 2 200 | 1 505 | 1 518 | 80,9% | 69,0% | 2 377 | 2 991 | 4 238 | 5 191 |
 | › Catégorie A | 160 | 122 | 72 | 86 | 45,0% | 70,5% | 72 | 103 | 232 | 225 |
@@ -4964,7 +4964,7 @@ Total P178 6 751,10 **
 <!-- tableau id=p141-t173 pages=141 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 21 756 273 507 |  |  | 21 543 247 316 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -6249,7 +6249,7 @@ La principale mesure de l'année concerne le corps de réaction rapide européen
 <!-- tableau id=p170-t469 pages=170 -->
 Crédits spécifiques
 
-| Catégorie de coûts | Prévisions de › AE | crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
+| Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
 | Interventions | 2 372 753 | 2 372 753 | 9 | Nombre de bénéficiaires | 263 639,22 |
 <!-- /tableau -->
@@ -8555,7 +8555,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p227-t648 pages=227 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -8648,7 +8648,7 @@ Surcoûts liés aux opérations intérieures
 <!-- tableau id=p229-t171 pages=229 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 1 256 926 030 | \+28 330 862 | \+65 041 091 | \+1 350 297 983 | \+1 038 796 169 |
 | Préparation des forces terrestres | 9 211 703 032 | \+128 939 535 | \+1 052 398 927 | \+10 393 041 494 | \+10 761 156 814 |
@@ -9525,7 +9525,7 @@ Le solde des entrées et sorties est négatif de – 120 personnels dont – 21 
 <!-- tableau id=p259-t131 pages=259 -->
 4 – 1 Prévisions de sorties en 2009.
 
-| Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
+| Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 273 | 385 | 250 | 276 | 91,6% | 71,7% | 199 | 432 | 472 | 817 |
 | › Catégorie A | 57 | 71 | 49 | 52 | 86,0% | 73,2% | 18 | 51 | 75 | 122 |
@@ -10150,7 +10150,7 @@ L'indicateur bureautique présenté au niveau du programme 212 est défini à pa
 <!-- tableau id=p274-t173 pages=274 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 123 652 335 |  |  | 2 667 628 120 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -12218,7 +12218,7 @@ DÉPENSES DE FONCTIONNEMENT
 - crédits de soutien des DRAS terre. 2. Crédits liés à la structure
 
 <!-- tableau id=p323-t662 pages=323 -->
-| Catégorie de coûts | Sous-catégorie de coûts | Prévisions de › AE | crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
+| Catégorie de coûts | Sous-catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coûts liés aux infrastructures | Entretien, maintenance et travaux immobiliers | 1 800 000 | 1 800 000 | 230 618 | m² de SHON | 7,80 |
 <!-- /tableau -->
@@ -13158,7 +13158,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p349-t648 pages=349-350 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -13182,7 +13182,7 @@ EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 Information : Le tableau ci-dessous présente les emplois des opérateurs rattachés au présent programme et à un ou plusieurs autres programmes et dont les emplois sont comptabilisés dans l’un de ces autres programmes (programme chef de file) au titre du plafond d’emplois des opérateurs.
 
 <!-- tableau id=p350-t365 pages=350 -->
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › présent › programme | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › présent › programme | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés › par le › présent › programme | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le présent programme | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par le présent programme | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par le présent programme | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 212 |  |  |  | 212 |  |  |  | 212 |  |  |  |
 | programme chef de file |  |  |  |  |  | ETP (2) |  |  |  | ETP |  |  |
@@ -13325,7 +13325,7 @@ GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p352-t171 pages=352 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 67 738 810 | 0 | 0 | \+67 738 810 | \+59 619 358 |
 | Fonction de contrôle | 28 318 997 | 0 | 0 | \+28 318 997 | \+23 133 826 |
@@ -14737,7 +14737,7 @@ Le solde des entrées et sorties est négatif de – 275 personnels dont – 199
 <!-- tableau id=p396-t139 pages=396 -->
 4 – 1 Prévisions de sorties en 2009
 
-| Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont départs › en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
+| Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 | PAP 2008 | PAP 2009 |
 | Civils | 532 | 609 | 462 | 458 | 86,8% | 75.2% | 531 | 395 | 1 063 | 1 004 |
@@ -15069,7 +15069,7 @@ AU TITRE DE L’EXERCICE 2009
 <!-- tableau id=p404-t173 pages=404 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 14 446 758 661 |  |  | 12 686 624 110 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -17364,7 +17364,7 @@ Elle comprend également le suivi en service de moyens de communication navals e
 <!-- tableau id=p453-t404 pages=453 -->
 1.2 – Cible
 
-| Opération › RIFAN étape 1 › RIFAN étape 2 › TEOREM (OCTOPUS) | Matériels › bâtiments › A préciser en 2009 › équipements | Initiale › 52 bâtiments › 13 000 * | Actuelle › 51 bâtiments › 13 000 * | Raisons de la modification › Modification du périmètre de l’opération avec la suppression des CMT et 1 bâtiment retiré de la cible dont la commande était prévue initialement en 2008 › Stade de conception a débuté fin 2007. Le périmètre de la réalisation sera établi en 2009 |
+| Opération › RIFAN étape 1 › RIFAN étape 2 › TEOREM (OCTOPUS) | Matériels bâtiments › A préciser en 2009 équipements | Initiale › 52 bâtiments › 13 000 * | Actuelle › 51 bâtiments › 13 000 * | Raisons de la modification › Modification du périmètre de l’opération avec la suppression des CMT et 1 bâtiment retiré de la cible dont la commande était prévue initialement en 2008 › Stade de conception a débuté fin 2007. Le périmètre de la réalisation sera établi en 2009 |
 | --- | --- | --- | --- | --- |
 | INTRACED | Fédérateurs | 2 | 2 |  |
 | TELCOMARSAT | Stations Navales et téléports | 56 stations et 4 téléports | 56 stations et 6 téléports |  |
@@ -22659,7 +22659,7 @@ Parts étrangères et programmes civils
 <!-- tableau id=p568-t184 pages=568 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Dissuasion | 3 297 003 432 | \+419 359 263 | \+39 300 264 | \+3 755 662 959 | \+3 331 557 836 |
 | Commandement et maîtrise de l’information | 882 804 760 | \+146 194 840 | \+17 356 987 | \+1 046 356 587 | \+1 544 734 125 |

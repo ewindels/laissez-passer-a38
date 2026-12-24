@@ -375,7 +375,7 @@ En effet, les restes à payer fin 2019, à la fois issus des engagements du 11e 
 - TABLEAU 6 : Autorisations budgétaires annuelles (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- tableau id=p022-t249 pages=22 -->
-| Les 6 agences de l'eau › Dépenses › Personnel (AE=CP) › dont charges de pensions civiles (AE=CP) › Fonctionnement | BI 2019 › AE › 124 599 699 3 469 686 › 55 359 280 2 116 625 660 | BI 2019 › CP › 124 599 699 3 469 686 › 55 555 389 2 129 101 601 | BR 2019 › AE › 124 525 014 3 469 686 › 63 359 280 2 099 599 454 | BR 2019 › CP › 124 525 014 3 469 686 › 63 555 389 2 162 454 001 | CF 2019 › AE › 121 104 332 3 610 125 › 43 293 775 1 965 530 693 | CF 2019 › CP › 121 150 775 3 610 125 › 43 363 561 1 932 112 641 |
+| Les 6 agences de l'eau › Dépenses › Personnel (AE=CP) dont charges de pensions civiles (AE=CP) › Fonctionnement | BI 2019 › AE › 124 599 699 3 469 686 › 55 359 280 2 116 625 660 | BI 2019 › CP › 124 599 699 3 469 686 › 55 555 389 2 129 101 601 | BR 2019 › AE › 124 525 014 3 469 686 › 63 359 280 2 099 599 454 | BR 2019 › CP › 124 525 014 3 469 686 › 63 555 389 2 162 454 001 | CF 2019 › AE › 121 104 332 3 610 125 › 43 293 775 1 965 530 693 | CF 2019 › CP › 121 150 775 3 610 125 › 43 363 561 1 932 112 641 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Intervention |  |  |  |  |  |  |
 | Investissement | 20 720 655 | 20 485 863 | 19 990 655 | 22 404 358 | 13 471 852 | 12 997 223 |

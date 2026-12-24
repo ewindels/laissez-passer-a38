@@ -589,7 +589,7 @@ Cependant, les objectifs de produits fixés par le plan de retour à l’équili
 <!-- tableau id=p030-t396 pages=30 -->
 Tableau n° 1 : évolution des recettes des hôpitaux militaires
 
-| En M€ | 2009 | 2010 | 2011 › taux de évolution M€ réalisation* 2009-2011 | 2012** › taux de évolution M€ réalisation* 2009-2012 |
+| En M€ | 2009 | 2010 | 2011 taux de évolution M€ réalisation* 2009-2011 | 2012** taux de évolution M€ réalisation* 2009-2012 |
 | --- | --- | --- | --- | --- |
 | Produits | 531 | 585 | 591 98 % 11 % | 615 97 % 16 % |
 | › Extrabudgétaires | 466 | 495 | 503 99 % 8 % | 527 98 % 13 % |
@@ -8257,7 +8257,7 @@ Ces enseignants, qui ne peuvent plus accomplir, momentanément ou de manière du
 <!-- tableau id=p424-t466 pages=424 -->
 En nombre de copies et en ETP
 
-|  | PACD › gérés par les académies | PALD › gérés par les académies | PALD › gérés par le CNED | Total | Vacataires |
+|  | PACD gérés par les académies | PALD › gérés par les académies | PALD › gérés par le CNED | Total | Vacataires |
 | --- | --- | --- | --- | --- | --- |
 | nombre de copies corrigées | 321 031 | 177 000 | 514 473 | 922 504 | 696 872 |
 | effectif 2009 en ETP | 399 | 225 | 649 | 1 273 | 136 |
@@ -9228,7 +9228,7 @@ Les deux tableaux ci-dessous résument la situation :
 Financement public récurrent
 
 <!-- tableau id=p477-t214 pages=477 -->
-| (millions d'euros hors taxe) | 2008 réel | 2009 réel | 2010 réel | 2011 › réel | 2012 › budget | Evolution 2011 / 2012 › M€ | Evolution 2011 / 2012 › % |
+| (millions d'euros hors taxe) | 2008 réel | 2009 réel | 2010 réel | 2011 réel | 2012 budget | Evolution 2011 / 2012 › M€ | Evolution 2011 / 2012 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total ressources publiques hors taxe s/salaire (hors TV5 Monde) | 223,3 | 229,4 | 240,1 | 246,7 | 233,2 | (13,5) | -5,5% |
 | variation N / N-1 |  | 2,7% | 4,7% | 2,7% | -5,5% |  |  |
@@ -9243,7 +9243,7 @@ Financement public récurrent
 (1) Les années 2008 à 2010 ne sont pas directement comparables aux années 2011 et suivantes car les périmètres ne sont pas les mêmes. En effet, depuis 2011, l'AEF est assujettie à la taxe sur les salaires. Ceci représente un impact financier annuel de l'ordre de 7,5 M€ qui se traduit par une dotation publique supplémentaire pérenne à due concurrence de ce montant venant financer le coût de cette taxe.
 
 <!-- tableau id=p477-t380 pages=477 -->
-| Financement public exceptionnel (millions d'euros hors taxe) | 2008 réel | 2009 réel | 2010 réel | 2011 › réel | 2012 › Budget |
+| Financement public exceptionnel (millions d'euros hors taxe) | 2008 réel | 2009 réel | 2010 réel | 2011 réel | 2012 › Budget |
 | --- | --- | --- | --- | --- | --- |
 | Financements publics excep non liés à l'AEF | 0,0 | 16,9 | 1,0 | 27,0 | 0,0 |
 | › Recapitalisation RFI (apurement pertes antérieures) |  | 16,9 |  |  |  |

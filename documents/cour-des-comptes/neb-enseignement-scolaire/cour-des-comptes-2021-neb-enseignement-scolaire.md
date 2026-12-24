@@ -811,7 +811,7 @@ En 2021, la masse salariale exécutée a augmenté de 1,38 Md€, soit + 2 % con
 <!-- tableau id=p037-t243 pages=37 -->
 Tableau n° 11 : Évolution des emplois et de la masse salariale
 
-|  | Emplois en ETPT › 2020 | Emplois en ETPT › 2021 | Emplois en ETPT › Evol. en ETPT | Emplois en ETPT › Evol. En % | Masse salariale › (crédits T2 hors CAS pensions) › 2020 | Masse salariale › (crédits T2 hors CAS pensions) › 2021 | Masse salariale › (crédits T2 hors CAS pensions) › Evol. en M€ | Masse salariale › (crédits T2 hors CAS pensions) › Evol. En % |
+|  | Emplois en ETPT › 2020 | Emplois en ETPT › 2021 | Emplois en ETPT › Evol. en ETPT | Emplois en ETPT › Evol. En % | Masse salariale (crédits T2 hors CAS pensions) › 2020 | Masse salariale (crédits T2 hors CAS pensions) › 2021 | Masse salariale (crédits T2 hors CAS pensions) › Evol. en M€ | Masse salariale (crédits T2 hors CAS pensions) › Evol. En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 140 | 340 755 | 341 791 | 1 036 | 0,3% | 14 718,63 | 15 113,15 | 394,52 | 2,7% |
 | P 141 | 450 251 | 449 322 | -929 | -0,2% | 22 258,41 | 22 738,16 | 479,75 | 2,2% |

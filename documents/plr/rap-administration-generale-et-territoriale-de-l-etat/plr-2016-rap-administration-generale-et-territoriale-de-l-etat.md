@@ -460,7 +460,7 @@ Le programme 216 de la mission « Administration générale et territoriale de l
 <!-- tableau id=p019-t408 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 216 - Conduite et pilotage des politiques de l'intérieur | 797 213 |  | -791 373 | 5 839 | -99,3 | 9 789 | -40,3 |
 | › 216_01 - État-major et services centraux | 342 216 |  | -336 807 | 5 409 | -98,4 | 9 789 | -44,7 |

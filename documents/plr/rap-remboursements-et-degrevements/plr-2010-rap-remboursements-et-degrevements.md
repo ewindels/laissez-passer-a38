@@ -421,7 +421,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt (nouveau) | 54 684 783 970 | 54 684 783 970 | 54 684 783 970 |  |  |
 | 12 | Remboursements et dégrèvements liées à des politiques publiques (nouveau) | 12 276 483 481 | 12 276 483 481 | 12 276 483 481 |  |  |
@@ -678,7 +678,7 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 <!-- tableau id=p028-t184 pages=28 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 74 503 014 000 |  |  |  |  |  |  |
 |  | 74 503 014 000 |  |  |  |  |  |  |
@@ -940,7 +940,7 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 <!-- tableau id=p038-t229 pages=38 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI 2009 | 12 768 000 000 | 12 768 000 000 |
 | + |  | Consommation 2009 | 13 471 993 706 | 13 471 993 706 |
@@ -1026,7 +1026,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p041-t236 pages=41 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale | 11 651 159 920 | 11 651 159 920 | 11 651 159 920 |  |  |
 | 02 | Taxes foncières | 678 072 382 | 678 072 382 | 678 072 382 |  |  |
@@ -1122,7 +1122,7 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 <!-- tableau id=p045-t184 pages=45 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 16 049 000 000 |  |  |  |  |  |  |
 |  | 16 049 000 000 |  |  |  |  |  |  |

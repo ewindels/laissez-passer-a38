@@ -3946,7 +3946,7 @@ Enfin, les familles nombreuses (de 5 personnes ou plus) sont sous-représentées
 Tableau 11. Répartition (%) de l’échantillon Enfants de 0 à 17 ans (données brutes avant redressement) selon des caractéristiques socio-démographiques et comparaison avec les données nationales de référence
 
 <!-- tableau id=p108-t110 pages=108 -->
-|  | Participants › ETUDE › (n=2 698) | Participants › AA › (n=2 084) | Participants › CONSO › (n=1 993) | Population › nationale* › (N=13 863 076) |
+|  | Participants › ETUDE (n=2 698) | Participants › AA (n=2 084) | Participants › CONSO (n=1 993) | Population nationale* (N=13 863 076) |
 | --- | --- | --- | --- | --- |
 | Sexe |  |  |  |  |
 | › Garçon | 52,1 | 51,1 | 51,2 | 51,1 |
@@ -3991,7 +3991,7 @@ selon des caractéristiques socio-démographiques et comparaison avec les donné
 <!-- tableau id=p109-t111 pages=109 -->
 référence
 
-|  | Participants › ETUDE › (n=3 157) | Participants › AA › (n=2 288) | Participants › CONSO › (n=2 121) | Population › nationale * › (N=45 382 917) |
+|  | Participants › ETUDE (n=3 157) | Participants › AA (n=2 288) | Participants › CONSO (n=2 121) | Population nationale * (N=45 382 917) |
 | --- | --- | --- | --- | --- |
 | Sexe |  |  |  |  |
 | › Homme | 43,6 | 42,3 | 41,8 | 48,5 |
@@ -4998,7 +4998,7 @@ Tableau 27. Taux de consommateurs, consommations journalières moyennes et contr
 <!-- tableau id=p134-t098 pages=134-136 -->
 journalière par groupe d’aliments, selon l’âge, pour les enfants de 0 à 10 ans (n=1 035)
 
-| Groupe d’aliments | Age | % | Taux de consommateurs1 | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test2 | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test › moy.2 | % | Contribution à la › ration journalière | Contribution à la › ration journalière | Contribution à la › ration journalière › Ecart- › Type | Contribution à la › ration journalière › Test2 |
+| Groupe d’aliments | Age | % | Taux de consommateurs1 | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test2 | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test moy.2 | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | 0-11 mois | 17,9 [9,0-32,4] |  |  |  | 2,2 | 5,0 |  | 0,0 |  |  | 0,21 |  | 0,43 |  |  |
 | › | 1-3 ans | 73,4 [62,2-82,2] |  |  | *** | 22,2 | 20,9 |  | 12,5 | *** |  | 1,44 |  | 1,21 |  | *** |
@@ -5207,7 +5207,7 @@ Tableau 28. Taux de consommateurs, consommations journalières moyennes et contr
 <!-- tableau id=p137-t409 pages=137-138 -->
 journalière par groupe d’aliments, selon l’âge, pour les adolescents de 11 à 17 ans (n=949)
 
-| Groupe d’aliments | Age | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation › Moy. | Consommation › Ecart-Type | Consommation › Méd. | Consommation › Test moy. | % | Contribution à la › ration journalière | Contribution à la › ration journalière › Ecart-Type | Contribution à la › ration journalière › Test |
+| Groupe d’aliments | Age | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation › Moy. | Consommation › Ecart-Type | Consommation › Méd. | Consommation › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | 11-14 ans | 88,8 [82,3-93,1] |  | ns | 65,6 | 72,2 | 49,5 | ns | 3,10 |  | 3,09 | ns |
 | › | 15-17 ans | 87,9 [81,4-92,3] |  |  | 74,8 | 83,3 | 54,4 |  | 3,36 |  | 3,56 |  |
@@ -5324,7 +5324,7 @@ Tableau 29. Taux de consommateurs et consommations journalières moyennes par gr
 <!-- tableau id=p139-t421 pages=139-142 -->
 selon le niveau d’étude du représentant, pour les enfants de 0 à 10 ans (n=1 035)
 
-| Groupe d’aliments | Niveau d'étude | % | Taux de › consommateurs1 | Taux de › consommateurs1 › [IC à 95%] | Taux de › consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Méd. | Consommation (g/j) | Consommation (g/j) › Test › moy. | % | Contribution à la › ration journalière | Contribution à la › ration journalière | Contribution à la › ration journalière › Ecart- › Type | Contribution à la › ration journalière › Test |
+| Groupe d’aliments | Niveau d'étude | % | Taux de consommateurs1 | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Méd. | Consommation (g/j) | Consommation (g/j) › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | Primaire/Collège | 72,8 [63,7-80,4] |  |  | * | 35,6 | 47,2 |  | 16,7 | * |  | 1,81 |  | 2,10 |  | ** |
 | › | Lycée/Bac | 78,2 [68,5-85,6] |  |  |  | 30,9 | 31,6 |  | 19,4 |  |  | 1,77 |  | 1,68 |  |  |
@@ -5551,7 +5551,7 @@ Tableau 30. Taux de consommateurs, consommations journalières moyennes et contr
 <!-- tableau id=p143-t110 pages=143-145 -->
 ans (n=943)
 
-| Groupe d’aliments | Niveau d'étude | % | Taux de › consommateurs1 | Taux de › consommateurs1 › [IC à 95%] | Taux de › consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Méd. | Consommation (g/j) | Consommation (g/j) › Test › moy. | % | Contribution à la › ration journalière | Contribution à la › ration journalière | Contribution à la › ration journalière › Ecart- › Type | Contribution à la › ration journalière › Test |
+| Groupe d’aliments | Niveau d'étude | % | Taux de consommateurs1 | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Méd. | Consommation (g/j) | Consommation (g/j) › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | Primaire/Collège | 87,8 [80,5-92,6] |  |  | ns | 62,4 | 61,8 |  | 45,0 | ns |  | 3,05 |  | 2,74 |  | ns |
 | › | Lycée/Bac | 90,3 [79,8-95,6] |  |  |  | 71,6 | 86,4 |  | 52,5 |  |  | 3,38 |  | 3,95 |  |  |
@@ -6443,7 +6443,7 @@ Tableau 38. Taux de consommateurs, consommations journalières moyennes et contr
 <!-- tableau id=p162-t136 pages=162-164 -->
 journalière par groupe d’aliments, selon l’âge, pour les adultes de 18 à 79 ans (n=2 121)
 
-| Groupe d’aliments | Age | % | Taux de consommateurs1 | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test › moy. | % | Contribution à la › ration journalière | Contribution à la › ration journalière | Contribution à la › ration journalière › Ecart- › Type | Contribution à la › ration journalière › Test |
+| Groupe d’aliments | Age | % | Taux de consommateurs1 | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | 18-44 ans | 90,2 [86,8-92,8] |  |  | ** | 93,0 | 80,2 |  | 69,3 | *** |  | 3,24 |  | 2,92 |  | *** |
 | › | 45-64 ans | 94,9 [92,6-96,5] |  |  |  | 121,3 | 103,4 |  | 95,8 |  |  | 4,03 |  | 3,27 |  |  |
@@ -10770,7 +10770,7 @@ Tableau 87. Nombre de produits consommés (moyenne et écart-type) au cours des 
 <!-- tableau id=p267-t099 pages=267 -->
 selon le type de produits, chez les enfants de 3 à 17 ans consommateurs de CA
 
-|  | Consommateurs de CA › au sens large › (n=514) › Moyenne | Consommateurs de CA › au sens large › (n=514) › Ecart-type | Moyenne | Consommateurs de CA › au sens réglementaire › (n=383) › Moyenne | Consommateurs de CA › au sens réglementaire › (n=383) › Ecart-type |
+|  | Consommateurs de CA au sens large (n=514) › Moyenne | Consommateurs de CA au sens large (n=514) › Ecart-type | Moyenne | Consommateurs de CA au sens réglementaire (n=383) › Moyenne | Consommateurs de CA au sens réglementaire (n=383) › Ecart-type |
 | --- | --- | --- | --- | --- | --- |
 | CA au sens réglementaire | 0,7 | 0,8 |  | 1,0 | 0,7 |
 | Médicament source de nutriment | 0,4 | 0,6 |  | 0,1 | 0,4 |
@@ -10856,7 +10856,7 @@ Tableau 90. Nombre de produits consommés (moyenne et écart-type) au cours des 
 <!-- tableau id=p269-t416 pages=269 -->
 selon le type de produits, chez les adultes de 18 à 79 ans consommateurs de CA
 
-|  | Consommateurs de CA › au sens large › (n=949) › Moyenne | Consommateurs de CA › au sens large › (n=949) › Ecart-type | Moyenne | Consommateurs de CA › au sens réglementaire › (n=749) | Consommateurs de CA › au sens réglementaire › (n=749) › Ecart-type |
+|  | Consommateurs de CA au sens large (n=949) › Moyenne | Consommateurs de CA au sens large (n=949) › Ecart-type | Moyenne | Consommateurs de CA au sens réglementaire (n=749) | Consommateurs de CA au sens réglementaire (n=749) › Ecart-type |
 | --- | --- | --- | --- | --- | --- |
 | CA au sens réglementaire | 1,0 | 1,0 |  | 1,3 | 1,0 |
 | Médicament source de nutriment | 0,5 | 0,6 |  | 0,3 | 0,5 |
@@ -11016,7 +11016,7 @@ Tableau 94. Durée de consommation (moyenne, écart-type en jours/an) des produi
 <!-- tableau id=p274-t615 pages=274 -->
 au cours des 12 derniers mois par les enfants de 3 à 17 ans, selon l’âge
 
-|  | Compléments › alimentaires (n=391) › Moyenne | Compléments › alimentaires (n=391) › Ecart-type | Médicaments sources de nutriments (n=182) › Moyenne | Médicaments sources de nutriments (n=182) › Ecart-type |
+|  | Compléments alimentaires (n=391) › Moyenne | Compléments alimentaires (n=391) › Ecart-type | Médicaments sources de nutriments (n=182) › Moyenne | Médicaments sources de nutriments (n=182) › Ecart-type |
 | --- | --- | --- | --- | --- |
 | 3-6 ans | 90,9 | 105,1 | 41,3 | 99,5 |
 | 7-10 ans | 60,1 | 77,7 | 41,3 | 83,8 |
@@ -11076,7 +11076,7 @@ Tableau 95. Durée de consommation (moyenne, écart-type en jours/an) des produi
 <!-- tableau id=p277-t166 pages=277 -->
 cours des 12 derniers mois par les adultes de 18 à 79 ans, selon l’âge
 
-|  | Compléments › alimentaires (n=964) › Moyenne | Compléments › alimentaires (n=964) › Ecart-type | Médicaments sources de nutriments (n=445) › Moyenne | Médicaments sources de nutriments (n=445) › Ecart-type |
+|  | Compléments alimentaires (n=964) › Moyenne | Compléments alimentaires (n=964) › Ecart-type | Médicaments sources de nutriments (n=445) › Moyenne | Médicaments sources de nutriments (n=445) › Ecart-type |
 | --- | --- | --- | --- | --- |
 | 18-44 ans | 114,6 | 117,0 | 93,8 | 121,7 |
 | 45-64 ans | 152,1 | 153,0 | 118,6 | 133,7 |
@@ -11842,7 +11842,7 @@ Tableau 112. Répartition (% et IC à 95%) des matériaux d’emballages au cont
 <!-- tableau id=p305-t084 pages=305-306 -->
 ans
 
-|  | n / %* | Plastique |  | Multi- › matériaux et › papier/ film › aluminisé | Verre | Carton/ Papier | Boîte en métal | Aluminium | Autres matériaux | Indéterminé |
+|  | n / %* | Plastique |  | Multi-matériaux et papier/ film aluminisé | Verre | Carton/ Papier | Boîte en métal | Aluminium | Autres matériaux | Indéterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Céréales pour petit déjeuner et barres céréalières | 47 / 8,0 | 81,2 [61,8-92,0] | 9,1 [3,0-24,0] |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 9,7 [3,3-25,2] |
 | Viennoiseries, pâtisseries, gâteaux et biscuits sucrés | 2612 / 52,7 | 68,0 [64,7-71,2] | 4,8 [3,4-6,8] |  | 0,02 [0-0,1] | 11,2 [9,0-13,8] | 0,0 | 1,2 [0,6-2,3] | 0,0 | 14,8 [12,6-17,3] |
@@ -12101,7 +12101,7 @@ Tableau 119. Taux de consommateurs (% et IC à 95%) de différentes denrées ani
 <!-- tableau id=p312-t207 pages=312 -->
 fonction de la PCS98, chez les adultes de 18 à 79 ans (n=2 275)
 
-| Œufs ou préparations › Mollusques › Poisson › Viande de bœuf | Employé › 59,1 [50,9-67,3] › 42,7 [34,3-51,1] › 28,9 [21,8-36,0] › 24,2 [17,6-30,8] | Ouvrier › 63,9 [55,9-71,8] › 31,6 [23,5-39,7] › 12,9 [8,4-17,4] › 21,3 [13,9-28,7] | Agriculteur › 73,3 [50,8-95,8] › 37,9 [13,8-62,0] › 9,9 [0-21,3] › 9,8 [0-21,4] | Artisan, commerçant, chef d’entreprise › 56,0 [35,0-76,9] › 43,8 [22,7-64,8] › 33,6 [13,9-53,2] › 16,2 [6,1-26,3] | Profession intermé-diaire › 71,8 [65,2-78,4] › 54,4 [46,8-62,0] › 41,3 [34,8-47,8] › 39,9 [33,2-46,7] | Cadre, profession libérale › 72,9 [66,2-79,7] › 61,0 [53,4-68,5] › 56,0 [49,2-62,8] › 49,3 [40,2-58,4] | Retraité, ancien actif › 60,5 [52,5-68,4] › 47,0 [38,5-55,4] › 26,2 [17,5-34,8] › 31,8 [22,4-41,2] | Autres inactifs › 63,3 [54,4-72,2] › 42,4 [30,8-54,1] › 25,9 [17,7-34,0] › 15,4 [7,8-23,0] | Test › ns › *** |
+| Œufs ou préparations › Mollusques › Poisson › Viande de bœuf | Employé › 59,1 [50,9-67,3] › 42,7 [34,3-51,1] › 28,9 [21,8-36,0] › 24,2 [17,6-30,8] | Ouvrier › 63,9 [55,9-71,8] › 31,6 [23,5-39,7] › 12,9 [8,4-17,4] › 21,3 [13,9-28,7] | Agriculteur › 73,3 [50,8-95,8] › 37,9 [13,8-62,0] › 9,9 [0-21,3] › 9,8 [0-21,4] | Artisan, commerçant, chef d’entreprise › 56,0 [35,0-76,9] › 43,8 [22,7-64,8] › 33,6 [13,9-53,2] › 16,2 [6,1-26,3] | Profession intermé-diaire › 71,8 [65,2-78,4] › 54,4 [46,8-62,0] › 41,3 [34,8-47,8] › 39,9 [33,2-46,7] | Cadre, profession libérale › 72,9 [66,2-79,7] › 61,0 [53,4-68,5] › 56,0 [49,2-62,8] › 49,3 [40,2-58,4] | Retraité, ancien actif › 60,5 [52,5-68,4] › 47,0 [38,5-55,4] › 26,2 [17,5-34,8] › 31,8 [22,4-41,2] | Autres inactifs › 63,3 [54,4-72,2] › 42,4 [30,8-54,1] › 25,9 [17,7-34,0] › 15,4 [7,8-23,0] | Test ns › *** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lardons | 14,5 [8,3-20,8] | 24,1 [15,8-32,4] | 0,0 | 10,3 [0-20,7] | 15,6 [10,1-21,1] | 10,9 [6,5-15,3] | 16,1 [9,3-22,8] | 10,8 [4,9-16,8] | ** |
 | Viande de porc | 6,1 [2,1-10,2] | 7,4 [2,0-12,9] | 21,6 [0-45,1] | 6,3 [0-12,7] | 9,6 [4,6-14,5] | 3,1 [0,8-5,4] | 2,8 [0,5-5,1] | 4,5 [1,3-7,6] | * |
@@ -12250,7 +12250,7 @@ Tableau 124. Répartition des matériaux des ustensiles de cuisson (% des ménag
 <!-- tableau id=p316-t403 pages=316 -->
 du ménage (n=4 312)
 
-| Antiadhésif › Inox › Fonte › Céramique | Employé › 70,9 [64,3-77,5] › 49,0 [41,5-56,5] › 17,5 [11,1-24,0] › 13,2 [8,3-18,1] | Ouvrier › 66,2 [60,4-71,9] › 48,5 [41,7-55,3] › 19,1 [14,3-23,9] › 15,9 [10,0-21,8] | Agriculteur › 71,7 [54,1-89,2] › 51,5 [31,5-71,5] › 41,4 [21,0-61,8] › 4,4 [0,0-9,6] | Artisan, commerçant et chef d'entreprise › 63,0 [52,2-73,8] › 47,4 [37,7-57,0] › 24,3 [15,2-33,4] › 17,2 [9,4-25,0] | Profession intermédiaire › 74,5 [69,8-79,2] › 47,4 [42,0-52,7] › 19,0 [13,5-24,4] › 12,2 [7,8-16,7] | Cadre, profession libérale › 74,8 [69,5-80,0] › 52,8 [46,3-59,2] › 17,5 [13,2-21,9] › 10,2 [7,0-13,5] | Retraité, ancien actif › 60,4 [54,3-66,6] › 49,6 [43,3-56,0] › 15,7 [12,4-19,0] › 9,8 [6,6-13,1] | Autre inactif › 64,2 [53,5-74,9] › 48,6 [37,0-60,1] › 6,2 [1,4-11,1] › 21,2 [9,8-32,6] | Test › * › ns › ** › ns |
+| Antiadhésif › Inox › Fonte › Céramique | Employé › 70,9 [64,3-77,5] › 49,0 [41,5-56,5] › 17,5 [11,1-24,0] › 13,2 [8,3-18,1] | Ouvrier › 66,2 [60,4-71,9] › 48,5 [41,7-55,3] › 19,1 [14,3-23,9] › 15,9 [10,0-21,8] | Agriculteur › 71,7 [54,1-89,2] › 51,5 [31,5-71,5] › 41,4 [21,0-61,8] › 4,4 [0,0-9,6] | Artisan, commerçant et chef d'entreprise › 63,0 [52,2-73,8] › 47,4 [37,7-57,0] › 24,3 [15,2-33,4] › 17,2 [9,4-25,0] | Profession intermédiaire › 74,5 [69,8-79,2] › 47,4 [42,0-52,7] › 19,0 [13,5-24,4] › 12,2 [7,8-16,7] | Cadre, profession libérale › 74,8 [69,5-80,0] › 52,8 [46,3-59,2] › 17,5 [13,2-21,9] › 10,2 [7,0-13,5] | Retraité, ancien actif › 60,4 [54,3-66,6] › 49,6 [43,3-56,0] › 15,7 [12,4-19,0] › 9,8 [6,6-13,1] | Autre inactif › 64,2 [53,5-74,9] › 48,6 [37,0-60,1] › 6,2 [1,4-11,1] › 21,2 [9,8-32,6] | Test › * ns › ** ns |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aluminium | 10,0 [5,8-14,2] | 10,0 [6,6-13,5] | 10,4 [0,6-20,3] | 6,5 [2,2-10,9] | 9,9 [5,4-14,5] | 6,0 [3,3-8,8] | 13,3 [7,0-19,6] | 8,3 [3,1-13,5] | ns |
 | Métal brillant (sans précision) | 3,3 [0,7-5,9] | 3,7 [1,5-5,9] | 0,5 [0,0-1,5] | 7,0 [0,0-14,7] | 6,1 [3,4-8,8] | 7,5 [4,0-11,1] | 4,6 [2,2-7,0] | 6,9 [1,3-12,6] | ns |
@@ -13302,7 +13302,7 @@ Les fréquences de respect ou de dépassement des DLC sont également associées
 Tableau 147. Fréquence de respect ou de dépassement des DLC (% des ménages et IC à 95%) pour différents aliments en fonction du niveau d’étude de la personne de référence du ménage ajusté sur l’âge de la personne de référence (n=4 325)
 
 <!-- tableau id=p352-t110 pages=352 -->
-| Jambon | Avant la DLC › Le jour de la DLC › 1 à 6 jours après la DLC | 48,3 [44,9-51,8] › 18,6 [15,6-21,7] › 18,9 [16,2-21,6] | Primaire/ › Collège › 48,3 [44,9-51,8] › 18,6 [15,6-21,7] › 18,9 [16,2-21,6] | Lycée › 46,3 [41,1-51,5] › 20,8 [17,1-24,6] › 19,5 [14,8-24,3] | Bac +1/3 › 42,4 [36,4-48,4] › 25,0 [19,7-30,2] › 18,8 [15,1-22,6] | Bac +4 et plus › 42,1 [36,8-47,5] › 22,3 [18,2-26,4] › 21,2 [16,6-25,8] | Test › ns |
+| Jambon | Avant la DLC › Le jour de la DLC › 1 à 6 jours après la DLC | 48,3 [44,9-51,8] › 18,6 [15,6-21,7] › 18,9 [16,2-21,6] | Primaire/ › Collège › 48,3 [44,9-51,8] › 18,6 [15,6-21,7] › 18,9 [16,2-21,6] | Lycée › 46,3 [41,1-51,5] › 20,8 [17,1-24,6] › 19,5 [14,8-24,3] | Bac +1/3 › 42,4 [36,4-48,4] › 25,0 [19,7-30,2] › 18,8 [15,1-22,6] | Bac +4 et plus › 42,1 [36,8-47,5] › 22,3 [18,2-26,4] › 21,2 [16,6-25,8] | Test ns |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 7 jours ou plus après la DLC | 0,9 [0,3-1,4] |  | 0,9 [0,1-1,7] | 0,7 [0,1-1,3] | 0,8 [0,1-1,6] |  |
 |  | Ne regarde pas la DLC | 0,6 [0-1,1] |  | 0,6 [0-1,5] | 0,1 [0-0,2] | 0,3 [0-0,7] |  |
@@ -14567,7 +14567,7 @@ des aliments achetés (% et IC à 95%), chez les adolescents de 15 à 17 ans lis
 <!-- tableau id=p388-t473 pages=388 -->
 étiquettes et les emballages (n=182)
 
-|  | Si information lue › Influence toujours › l’achat | Si information lue › Influence parfois › l’achat | Si information lue › N’influence jamais › l’achat | I f ti › norma on non lue | Non réponse |
+|  | Si information lue › Influence toujours l’achat | Si information lue › Influence parfois l’achat | Si information lue › N’influence jamais l’achat | I f ti norma on non lue | Non réponse |
 | --- | --- | --- | --- | --- | --- |
 | Informations relatives aux portions | 4,4 [1,8-10,2] | 14,9 [8,6-24,7] | 36,5 [25,3-49,4] | 44,1 [31,6-57,4] | 0,0 |
 | Liste des ingrédients présents dans le produits (sel, sucre, colorants, conservateurs, etc.) | 5,1 [1,9-12,8] | 24,5 [17,3-33,4] | 36,2 [26,0-47,8] | 34,2 [23,1-47,4] | 0,0 |
@@ -16047,7 +16047,7 @@ Tableau 201. Prévalences de la maigreur, du surpoids et de l’obésité (% et 
 <!-- tableau id=p428-t098 pages=428 -->
 de 3 à 17 ans, dans d’autres enquêtes nationales
 
-| Enquête nationale › (1) INCA2 | Années › 2006- › 2007 | Population › 3 à 10 ans › 11 à 14 ans › 15 à 17 ans › Total enfants 3-17 ans | Maigreur › 14,6 [11,7-17,9] › 7,5 [5,2-10,8] › 12,1 [9,0-16,3] › 12,2 [10,4-14,3] | Surpoids › 11,1 [8,6-13,5] › 13,2 [9,3-17,1] › 9,0 [5,9-12,1] › 11,2 [9,4-13,0] | Obésité › 3,1 [1,5-4,8] › 2,0 [0,6-3,5] › 2,9 [1,1-4,7] › 2,8 [1,8-3,8] | Surpoids + obésité › 14,2 [11,4-16,9] › 15,3 [11,1-19,4] › 11,9 [8,4-15,5] › 14,0 [12,0-16,0] | Référence › (Afssa 2009) |
+| Enquête nationale (1) INCA2 | Années › 2006-2007 | Population › 3 à 10 ans › 11 à 14 ans › 15 à 17 ans › Total enfants 3-17 ans | Maigreur › 14,6 [11,7-17,9] › 7,5 [5,2-10,8] › 12,1 [9,0-16,3] › 12,2 [10,4-14,3] | Surpoids › 11,1 [8,6-13,5] › 13,2 [9,3-17,1] › 9,0 [5,9-12,1] › 11,2 [9,4-13,0] | Obésité › 3,1 [1,5-4,8] › 2,0 [0,6-3,5] › 2,9 [1,1-4,7] › 2,8 [1,8-3,8] | Surpoids + obésité › 14,2 [11,4-16,9] › 15,3 [11,1-19,4] › 11,9 [8,4-15,5] › 14,0 [12,0-16,0] | Référence (Afssa 2009) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | (2) ENNS | 2006-2007 | 3-17 ans | garçons : 9,5 filles : 8,7 | 14,3 [12,0-16,6] | 3,5 [2,3-4,6] | 17,8 | (USEN 2007)150 |
 |  |  | Élèves de |  |  |  |  |  |
@@ -16414,7 +16414,7 @@ Tableau 208. Niveau d’activité physique chez les enfants de 3 à 17 ans dans 
 <!-- tableau id=p441-t289 pages=441 -->
 nationales
 
-|  | Enquêtes › nationales | Année | Population | Questionnaire | Type d'activité | Garçons | Filles | Ensemble | Référence |
+|  | Enquêtes nationales | Année | Population | Questionnaire | Type d'activité | Garçons | Filles | Ensemble | Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INCA2 |  | 2006-2007 | 3-10 ans | Questionnaire InVS1 | Pratique de jeux en plein air les jours entiers d'école | 71% | 69% | 70% | (Afssa 2009) |
 |  |  |  |  |  | Pratique de jeux en plein air les jours avec peu ou pas d'école | 86% | 83% | 85% |  |
@@ -16505,7 +16505,7 @@ Enfin, dans la dernière enquête de consommation alimentaire belge (Bel et al. 
 <!-- tableau id=p444-t087 pages=444 -->
 Tableau 210. Activité physique chez les adultes de 18 à 79 ans dans d’autres enquêtes nationales
 
-|  | Enquête › nationale | Années | Population | Questionnaire | Type d'activité | Hommes | Femmes | Ensemble | Référence |
+|  | Enquête nationale | Années | Population | Questionnaire | Type d'activité | Hommes | Femmes | Ensemble | Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INCA2 |  | 2006-2007 | 18-79 ans | IPAQ | Score modéré de l'IPAQ | - | - | 25% | (Afssa 2009) |
 |  |  |  |  |  | Score élevé de l'IPAQ | 48% | 41% | 45% |  |
@@ -16652,7 +16652,7 @@ Enfin, dans la dernière enquête de consommation alimentaire belge (Bel et al. 
 <!-- tableau id=p448-t087 pages=448 -->
 Tableau 214. Niveau de sédentarité chez les enfants de 3 à 17 ans dans d’autres enquêtes nationales
 
-| ENNS | Enquête › nationale › ENNS | Années › 2006 | Population › 3-10 ans | Type d'activité › Durée télé | Garçons › 3-6 ans : 117 min/j 7-10 ans : 125 min/j | Filles › 3-6 ans : 97 min/j 7-10 ans : 135 min/j | Référence › (USEN 2007)2 |
+| ENNS | Enquête nationale › ENNS | Années › 2006 | Population › 3-10 ans | Type d'activité › Durée télé | Garçons › 3-6 ans : 117 min/j 7-10 ans : 125 min/j | Filles › 3-6 ans : 97 min/j 7-10 ans : 135 min/j | Référence (USEN 2007)2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | Durée télé > 2h/j | 38% | 39% |  |
 | › |  |  |  | Durée écran1 | 3-6 ans : 137 min/j 7-10 ans : 166 min/j | 3-6 ans : 117 min/j 7-10 ans : 169 min/j |  |
@@ -16799,7 +16799,7 @@ Tableau 218. Niveau de sédentarité chez les adultes de 18 à 79 ans dans d’a
 <!-- tableau id=p452-t262 pages=452 -->
 nationales
 
-|  | Enquête › nationale | Année | Population | Type d'activité | Hommes | Femmes | Ensemble | Référence |
+|  | Enquête nationale | Année | Population | Type d'activité | Hommes | Femmes | Ensemble | Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENNS |  | 2006 | 18-29 ans | Durée télé | 133 min/j | 150 min/j | - | (USEN 2007)2 |
 |  |  |  |  | Durée télé > 2 h/j | 54% | 66% | - |  |
@@ -18029,7 +18029,7 @@ Annexe 5. Zonage géographique en cinq catégories réalisé à partir des nouve
 <!-- tableau id=p491-t163 pages=491-492 -->
 Pour les enfants de 0 à 10 ans (n=1 035)
 
-| Groupe d’aliments | Sexe | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test › moy. | % | Contribution à la ration › journalière | Contribution à la ration › journalière | Contribution à la ration › journalière › Ecart- › Type | Contribution à la ration › journalière › Test |
+| Groupe d’aliments | Sexe | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | Garçons | 80,9 [75,6-85,4] |  | ns | 43,2 | 47,3 |  | 24,2 | * |  | 2,30 |  | 2,27 |  | ns |
 | › | Filles | 79,1 [72,5-84,4] |  |  | 33,7 | 43,8 |  | 19,4 |  |  | 1,94 |  | 2,29 |  |  |
@@ -18134,7 +18134,7 @@ Pour les enfants de 0 à 10 ans (n=1 035)
 <!-- tableau id=p493-t087 pages=493-494 -->
 Pour les adolescents de 11 à 17 ans (n=949)
 
-| Groupe d’aliments | Sexe | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test › moy. | % | Contribution à la ration › journalière | Contribution à la ration › journalière | Contribution à la ration › journalière › Ecart- › Type | Contribution à la ration › journalière › Test |
+| Groupe d’aliments | Sexe | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | Garçons | 87,8 [82,2-91,8] |  | ns | 79,6 | 87,4 |  | 57,0 | *** |  | 3,44 |  | 3,51 |  | ns |
 | › | Filles | 89,1 [82,5-93,4] |  |  | 58,8 | 62,6 |  | 44,6 |  |  | 2,96 |  | 3,02 |  |  |
@@ -18474,7 +18474,7 @@ Pour les enfants de 0 à 10 ans (n=1 035)
 <!-- tableau id=p500-t107 pages=500-502 -->
 Pour les adolescents de 11 à 17 ans (n=949)
 
-| Groupe d’aliments | Age | Age |  | Garçons › Taux de › consommateurs1 › % | Garçons › Taux de › consommateurs1 › [IC à 95%] | Garçons › Consommation (g/j) | Garçons › Consommation (g/j) › Moy. | Garçons › Consommation (g/j) | Garçons › Consommation (g/j) › ET | Garçons › Consommation (g/j) | Garçons › Consommation (g/j) › Méd. |  | Filles › Taux de › consommateurs1 › % | Filles › Taux de › consommateurs1 › [IC à 95%] | Filles › Consommation (g/j) | Filles › Consommation (g/j) › Moy. | Filles › Consommation (g/j) | Filles › Consommation (g/j) › ET | Filles › Consommation (g/j) | Filles › Consommation (g/j) › Méd. | Taux | Test sexe › Taux | Test sexe › Cons. | Test sexe › Cons. |
+| Groupe d’aliments | Age | Age |  | Garçons › Taux de consommateurs1 › % | Garçons › Taux de consommateurs1 › [IC à 95%] | Garçons › Consommation (g/j) | Garçons › Consommation (g/j) › Moy. | Garçons › Consommation (g/j) | Garçons › Consommation (g/j) › ET | Garçons › Consommation (g/j) | Garçons › Consommation (g/j) › Méd. |  | Filles › Taux de consommateurs1 › % | Filles › Taux de consommateurs1 › [IC à 95%] | Filles › Consommation (g/j) | Filles › Consommation (g/j) › Moy. | Filles › Consommation (g/j) | Filles › Consommation (g/j) › ET | Filles › Consommation (g/j) | Filles › Consommation (g/j) › Méd. | Taux | Test sexe › Taux | Test sexe › Cons. | Test sexe › Cons. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | 11-14 ans |  | 89,5 [82,1-94,0] |  |  | 73,9 |  | 80,0 |  | 53,7 |  | 88,1 [76,8-94,3] |  |  | 56,9 |  | 62,4 |  | 44,6 |  | ns |  | * |  |
 | › | 15-17 ans |  | 85,4 [73,6-92,4] |  |  | 87,8 |  | 96,1 |  | 62,0 |  | 90,5 [83,6-94,7] |  |  | 61,3 |  | 62,4 |  | 47,4 |  | ns |  | ** |  |
@@ -18620,7 +18620,7 @@ Pour les adolescents de 11 à 17 ans (n=949)
 <!-- tableau id=p503-t130 pages=503-504 -->
 Annexe 8. Taux de consommateurs, consommations moyennes et contribution à la ration journalière par groupes d’aliments, selon le sexe, pour les adultes de 18 à 79 ans (n=2 121)
 
-| Groupe d’aliments | Sexe | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart- › Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test › moy. | % | Contribution à la ration › journalière | Contribution à la ration › journalière | Contribution à la ration › journalière › Ecart- › Type | Contribution à la ration › journalière › Test |
+| Groupe d’aliments | Sexe | Taux de consommateurs1 › % | Taux de consommateurs1 › [IC à 95%] | Taux de consommateurs1 › Test | Consommation (g/j) › Moy. | Consommation (g/j) | Consommation (g/j) › Ecart-Type | Consommation (g/j) › Médiane | Consommation (g/j) | Consommation (g/j) › Test moy. | % | Contribution à la ration journalière | Contribution à la ration journalière | Contribution à la ration journalière › Ecart-Type | Contribution à la ration journalière › Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche raffinés | Hommes | 92,8 [89,5-95,2] |  | ns | 130,8 | 98,9 |  | 112,4 | *** |  | 4,20 |  | 3,18 |  | ** |
 | › | Femmes | 93,0 [91,0-94,6] |  |  | 86,7 | 87,2 |  | 69,7 |  |  | 3,32 |  | 3,45 |  |  |
@@ -19266,7 +19266,7 @@ Apports en énergie, macronutriments et acides gras, selon l’âge et le sexe
 <!-- tableau id=p517-t140 pages=517 -->
 chez les enfants de 0 à 10 ans (n=1 025)
 
-| sexe |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test › sexe |
+| sexe |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Energie totale AET (kcal/j) | 0-11 mois |  | 732,9 | 308,2 |  | 683,9 |  | 674,2 | 128,6 |  | 697,0 |  | ns |
 | › | 1-3 ans |  | 1232,3 | 183,2 |  | 1252,1 |  | 1175,7 | 262,2 |  | 1134,8 |  | ns |
@@ -19421,7 +19421,7 @@ Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,
 <!-- tableau id=p519-t088 pages=519 -->
 Apports en vitamines, selon l’âge et le sexe, chez les enfants de 0 à 10 ans (n=1 025)
 
-|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test › sexe |
+|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rétinol (µg/j) | 0-11 mois |  | 414,2 | 171,2 |  | 428,8 | 439,3 | 85,5 |  | 438,0 |  | ns |
 | › | 1-3 ans |  | 364,3 | 167,3 |  | 279,7 | 336,8 | 120,8 |  | 303,2 |  | ns |
@@ -19498,7 +19498,7 @@ Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,
 <!-- tableau id=p520-t088 pages=520 -->
 Apports en minéraux, selon l’âge et le sexe, chez les enfants de 0 à 10 ans (n=1 025)
 
-|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test › sexe |
+|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sodium (mg/j) | 0-11 mois |  | 475,6 | 388,1 |  | 309,2 |  | 372,8 | 193,5 |  | 229,3 |  | ns |
 | › | 1-3 ans |  | 1265,0 | 287,1 |  | 1267,3 |  | 1302,0 | 453,8 |  | 1265,4 |  | ns |
@@ -19572,7 +19572,7 @@ Apports en énergie, macronutriments et acides gras, selon l’âge et le sexe,
 <!-- tableau id=p521-t098 pages=521-522 -->
 chez les adolescents de 11 à 17 ans (n=949)
 
-|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test › sexe |
+|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Energie totale AET (kcal/j) | 11-14 ans |  | 2078,4 | 527,1 |  | 1986,0 |  | 1989,7 | 786,9 |  | 1860,1 |  | ns |
 | › | 15-17 ans |  | 2187,0 | 706,7 |  | 2171,2 |  | 1577,5 | 520,1 |  | 1557,1 |  | *** |
@@ -19668,7 +19668,7 @@ Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,
 <!-- tableau id=p523-t087 pages=523 -->
 Apports en vitamines, selon l’âge et le sexe, chez les adolescents de 11 à 17 ans (n=949)
 
-|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test › sexe |
+|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rétinol (µg/j) | 11-14 ans |  | 384,1 | 313,7 |  | 310,1 | 311,5 | 208,2 |  | 254,3 |  | * |
 | › | 15-17 ans |  | 366,5 | 313,8 |  | 286,3 | 236,4 | 234,1 |  | 188,0 |  | ** |
@@ -19719,7 +19719,7 @@ Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,
 <!-- tableau id=p524-t096 pages=524 -->
 Apports en minéraux, selon l’âge et le sexe, chez les adolescents de 11 à 17 ans (n=949)
 
-|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test › sexe |
+|  |  |  | Garçons › Moy | Garçons | Garçons › ET | Garçons › Med | Filles › Moy | Filles | Filles › ET | Filles | Filles › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sodium (mg/j) | 11-14 ans |  | 2731,0 | 1605,0 |  | 2549,6 | 2539,8 | 1092,1 |  | 2372,0 |  | ns |
 | › | 15-17 ans |  | 2975,7 | 1278,6 |  | 2819,1 | 2087,8 | 852,1 |  | 1842,6 |  | *** |
@@ -20858,7 +20858,7 @@ Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,
 <!-- tableau id=p543-t089 pages=543 -->
 Apports en minéraux, selon l’âge et le sexe, chez les adultes de 18 à 79 ans (n=2 121)
 
-|  |  |  | Hommes › Moy | Hommes | Hommes › ET | Hommes › Med | Femmes › Moy | Femmes | Femmes › ET | Femmes | Femmes › Med | Test › sexe |
+|  |  |  | Hommes › Moy | Hommes | Hommes › ET | Hommes › Med | Femmes › Moy | Femmes | Femmes › ET | Femmes | Femmes › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sodium (mg/j) | 18-44 ans |  | 3597,3 | 1155,0 |  | 3457,9 | 2759,5 | 1119,1 |  | 2593,4 |  | *** |
 | › | 45-64 ans |  | 3644,8 | 1272,7 |  | 3504,0 | 2790,2 | 1300,5 |  | 2599,4 |  | *** |
@@ -20919,7 +20919,7 @@ Test des différences selon l’âge et le sexe : ns (non significatif), * (p<0,
 <!-- tableau id=p544-t089 pages=544 -->
 Apports en vitamines, selon l’âge et le sexe, chez les adultes de 18 à 79 ans (n=2 121)
 
-|  |  |  | Hommes › Moy | Hommes | Hommes › ET | Hommes › Med | Femmes › Moy | Femmes | Femmes › ET | Femmes | Femmes › Med | Test › sexe |
+|  |  |  | Hommes › Moy | Hommes | Hommes › ET | Hommes › Med | Femmes › Moy | Femmes | Femmes › ET | Femmes | Femmes › Med | Test sexe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rétinol (µg/j) | 18-44 ans |  | 498,5 | 494,5 |  | 323,1 | 360,6 | 421,4 |  | 266,6 |  | * |
 | › | 45-64 ans |  | 549,4 | 776,0 |  | 348,2 | 369,3 | 622,2 |  | 268,2 |  | * |
@@ -21288,7 +21288,7 @@ a La modalité "non spécifié" regroupe les non réponses et les modalités "ne
 <!-- tableau id=p552-t099 pages=552-553 -->
 Annexe 19 : Fréquence (% et IC à 95%) des pratiques de respect ou de dépassement des DLC pour différents aliments*, en fonction de la PCS de la personne de référence du ménage (n=4 353)
 
-| Jambon | Avant la DLC › Le jour de la DLC | Employé › 44,3 [37,8-51,0] › 22,4 [17,3-28,4] | Ouvrier › 48,8 [43,3-54,4] › 20,7 [15,9-26,4] | Agriculteur › 43,7 [26,2-62,9] › 23,7 [12,7-39,9] | Artisan, commerçant, › chef d’entreprise › 45,0 [33,8-56,7] › 20,0 [13,0-29,5] | Profession › intermédiaire › 42,5 [37,3-47,9] › 21,4 [17,5-25,9] | Cadre, profession › libérale › 33,4 [27,8-39,4] › 24,4 [19,8-29,6] | Retraité, › ancien actif › 51,1 [46,4-55,9] › 18,6 [15,2-22,6] | Autres › inactifs › 44,5 [34,6-54,9] › 22,6 [15,5-31,8] | Test › ** |
+| Jambon | Avant la DLC › Le jour de la DLC | Employé › 44,3 [37,8-51,0] › 22,4 [17,3-28,4] | Ouvrier › 48,8 [43,3-54,4] › 20,7 [15,9-26,4] | Agriculteur › 43,7 [26,2-62,9] › 23,7 [12,7-39,9] | Artisan, commerçant, chef d’entreprise › 45,0 [33,8-56,7] › 20,0 [13,0-29,5] | Profession intermédiaire › 42,5 [37,3-47,9] › 21,4 [17,5-25,9] | Cadre, profession libérale › 33,4 [27,8-39,4] › 24,4 [19,8-29,6] | Retraité, ancien actif › 51,1 [46,4-55,9] › 18,6 [15,2-22,6] | Autres inactifs › 44,5 [34,6-54,9] › 22,6 [15,5-31,8] | Test › ** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 à 6 jours après la DLC | 19,5 [14,9-25,1] | 16,7 [12,8-21,5] | 23,8 [13,9-37,8] | 20,4 [14,6-27,8] | 21,6 [17,9-25,9] | 26,4 [20,5-33,2] | 17,2 [14,5-20,4] | 13,9 [8,1-22,9] |  |
 | › | 7 jours ou plus après la DLC | 0,3 [0,1-1,7] | 0,8 [0,2-2,8] | 0,0 | 0,0 | 0,9 [0,4-2,2] | 1,3 [0,5-3,0] | 1,0 [0,5-2,0] | 1,4 [0,3-6,3] |  |
@@ -21345,7 +21345,7 @@ Annexe 19 : Fréquence (% et IC à 95%) des pratiques de respect ou de dépassem
 <!-- tableau id=p554-t118 pages=554 -->
 Annexe 20 : Fréquence (% et IC à 95%) de la durée maximale de conservation après achat de différents produits non pré-emballés*, en fonction de la PCS, ajustée sur l’âge de la personne de référence du ménage (n=4 354)
 
-| Jambon | 1 jour › 2-3 jours | Employé › 17,2 [11,1-23,3] › 50,0 [42,4-57,6] | Ouvrier › 15,8 [11,2-20,3] › 49,8 [43,1-56,5] | Agriculteur › 5,2 [0-11,5] › 45,1 [26,6-63,6] | 0,1 [7,6-21,2] › 56,0 [45,9-66,1] | Artisan, › commerçant, chef › d’entreprise › 0,1 [7,6-21,2] › 56,0 [45,9-66,1] | Profession intermédiaire › 11,0 [7,3-14,8] › 52,6 [47,1-58,1] | 8,6 [5,3-11,8] › 47,8 [42,0-53,7] | Cadre, › profession › libérale › 8,6 [5,3-11,8] › 47,8 [42,0-53,7] | Retraité, ancien actif › 19,4 [14,7-24,1] › 45,3 [39,1-51,4] | Autres inactifs › 14,2 [6,8-21,6] › 41,4 [29,2-53,7] | Test › *** |
+| Jambon | 1 jour › 2-3 jours | Employé › 17,2 [11,1-23,3] › 50,0 [42,4-57,6] | Ouvrier › 15,8 [11,2-20,3] › 49,8 [43,1-56,5] | Agriculteur › 5,2 [0-11,5] › 45,1 [26,6-63,6] | 0,1 [7,6-21,2] › 56,0 [45,9-66,1] | Artisan, commerçant, chef d’entreprise › 0,1 [7,6-21,2] › 56,0 [45,9-66,1] | Profession intermédiaire › 11,0 [7,3-14,8] › 52,6 [47,1-58,1] | 8,6 [5,3-11,8] › 47,8 [42,0-53,7] | Cadre, profession libérale › 8,6 [5,3-11,8] › 47,8 [42,0-53,7] | Retraité, ancien actif › 19,4 [14,7-24,1] › 45,3 [39,1-51,4] | Autres inactifs › 14,2 [6,8-21,6] › 41,4 [29,2-53,7] | Test › *** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 4-7 jours | 11,3 [7,3-15,4] | 9,4 [5,7-13,1] | 22,6 [8,2-36,9] | 9,1 [4,1-14,0] |  | 10,8 [7,7-13,9] | 20,1 [14,8-25,4] |  | 11,0 [6,6-15,4] | 12,2 [5,4-19,0] |  |
 |  | Plus d'une semaine | 0,6 [0-1,5] | 0,1 [0-0,3] | 3,5 [0-10,7] | 0,0 |  | 0,5 [0,01-1,1] | 1,1 [0-2,4] |  | 0,3 [0-0,9] | 0,2 [0-0,7] |  |
@@ -21373,7 +21373,7 @@ Annexe 20 : Fréquence (% et IC à 95%) de la durée maximale de conservation ap
 <!-- pied-page: page 527 / 535 Avril 2017 -->
 
 <!-- tableau id=p555-t058 pages=555 -->
-| Entrées froides traiteur | 1 jour › 2-3 jours | Employé › 17,5 [10,6-24,5] › 30,5 [23,7-37,3] | Ouvrier › 11,7 [6,3-17,1] › 40,8 [34,7-46,8] | Agriculteur › 8,5 [2,2-14,8] › 22,1 [9,0-35,3] | 8,9 [3,9-13,9] › 38,6 [27,8-49,6] | Artisan, › commerçant, chef › d’entreprise › 8,9 [3,9-13,9] › 38,6 [27,8-49,6] | Profession intermédiaire › 12,5 [7,6-17,4] › 30,0 [24,9-35,2] | 13,2 [8,1-18,3] › 31,8 [24,9-38,8] | Cadre, › profession › libérale › 13,2 [8,1-18,3] › 31,8 [24,9-38,8] | Retraité, ancien actif › 9,4 [6,4-12,4] › 23,9 [19,1-28,6] | Autres inactifs › 11,7 [3,9-19,5] › 34,2 [21,3-47,1] | Test › *** |
+| Entrées froides traiteur | 1 jour › 2-3 jours | Employé › 17,5 [10,6-24,5] › 30,5 [23,7-37,3] | Ouvrier › 11,7 [6,3-17,1] › 40,8 [34,7-46,8] | Agriculteur › 8,5 [2,2-14,8] › 22,1 [9,0-35,3] | 8,9 [3,9-13,9] › 38,6 [27,8-49,6] | Artisan, commerçant, chef d’entreprise › 8,9 [3,9-13,9] › 38,6 [27,8-49,6] | Profession intermédiaire › 12,5 [7,6-17,4] › 30,0 [24,9-35,2] | 13,2 [8,1-18,3] › 31,8 [24,9-38,8] | Cadre, profession libérale › 13,2 [8,1-18,3] › 31,8 [24,9-38,8] | Retraité, ancien actif › 9,4 [6,4-12,4] › 23,9 [19,1-28,6] | Autres inactifs › 11,7 [3,9-19,5] › 34,2 [21,3-47,1] | Test › *** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 4-7 jours | 17,3 [11,6-22,9] | 13,5 [9,9-17,1] | 19,1 [3,9-34,3] | 10,8 [4,6-16,9] |  | 14,9 [10,2-19,6] | 10,7 [7,4-14,0] |  | 12,9 [8,0-17,7] | 16,4 [8,7-24,0] |  |
 |  | Plus d'une semaine | 3,3 [0,4-6,3] | 1,4 [0,4-2,5] | 3,0 [0-9,0] | 0,0 |  | 2,5 [0,2-4,9] | 1,1 [0,1-2,2] |  | 2,5 [0-5,6] | 2,8 [0,1-5,6] |  |

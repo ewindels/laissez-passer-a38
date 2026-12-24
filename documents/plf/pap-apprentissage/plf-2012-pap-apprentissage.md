@@ -363,7 +363,7 @@ Les données relatives à ce second critère sont fournies par la direction de l
 <!-- tableau id=p022-t173 pages=22 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 200 000 000 |  |  | 200 000 000 |  |
 |  | 200 000 000 |  |  | 200 000 000 |  |
@@ -511,7 +511,7 @@ Le programme permet également de financer les actions de modernisation et de d�
 <!-- tableau id=p027-t254 pages=27 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -523,7 +523,7 @@ Le programme permet également de financer les actions de modernisation et de d�
 <!-- tableau id=p027-t416 pages=27 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -724,7 +724,7 @@ Le renseignement de cet indicateur implique que l’ensemble des bilans d’exé
 <!-- tableau id=p035-t173 pages=35 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 386 000 000 |  |  | 386 000 000 |  |
 |  | 386 000 000 |  |  | 386 000 000 |  |
@@ -905,7 +905,7 @@ Ce programme a principalement pour objectif de financer le « bonus » versé au
 <!-- tableau id=p042-t254 pages=42 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 5 000 000 |  | 5 000 000 |  |
@@ -917,7 +917,7 @@ Ce programme a principalement pour objectif de financer le « bonus » versé au
 <!-- tableau id=p042-t416 pages=42 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 5 000 000 |  | 5 000 000 |  |
@@ -1128,7 +1128,7 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif pr
 <!-- tableau id=p051-t173 pages=51 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 15 000 000 |  |  | 15 000 000 |  |
 |  | 15 000 000 |  |  | 15 000 000 |  |

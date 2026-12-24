@@ -1284,7 +1284,7 @@ suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 <!-- tableau id=p052-t161 pages=52 -->
 taxes affectées relevant des politiques publiques financées par la mission –2021 et 2022 (en M€)
 
-| M€ › Opérateur | M€ › Taxes affectées | 2021 › Plafond | 2021 › Exécution | 2021 › Revers. › Etat | 2022 › Plafond | 2022 › Prévision › d’exécution |
+| M€ › Opérateur | M€ › Taxes affectées | 2021 › Plafond | 2021 › Exécution | 2021 › Revers. › Etat | 2022 › Plafond | 2022 › Prévision d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP | Taxe sur cession à titre onéreux des terrains nus rendus constructibles | 12,0 |  |  |  |  |
 |  |  |  | 11,5 | / | 12 | 11,5 |

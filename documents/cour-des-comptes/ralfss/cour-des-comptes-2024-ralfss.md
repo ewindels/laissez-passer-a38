@@ -2246,7 +2246,7 @@ En 2023, 64 % des établissements n’ont toujours pas retrouvé leur niveau d�
 <!-- tableau id=p112-t337 pages=112 -->
 Tableau n° 18 :  évolution de l’activité de médecine, chirurgie et obstétrique par secteur d’établissements de santé de 2019 à 2023
 
-|  | Établissements publics › et privés non lucratifs › Nombre › de | Établissements publics › et privés non lucratifs › Volume économique | Cliniques privées › Nombre › de | Cliniques privées › Volume économique |
+|  | Établissements publics et privés non lucratifs › Nombre de | Établissements publics et privés non lucratifs › Volume économique | Cliniques privées › Nombre de | Cliniques privées › Volume économique |
 | --- | --- | --- | --- | --- |
 |  | séjours |  | séjours |  |
 | › Séjours ambulatoires | 22 % | 18 % | 22 % | 27 % |
@@ -5079,7 +5079,7 @@ Les médecins, qu’ils soient praticiens hospitaliers ou contractuels, peuvent 
 <!-- tableau id=p264-t295 pages=264 -->
 Tableau n° 28 : comparaison des montants de la PST et de l’intérim
 
-|  |  | Rémunération brute pour 24H | Avec frais › de › gestion319 |
+|  |  | Rémunération brute pour 24H | Avec frais de gestion319 |
 | --- | --- | --- | --- |
 | PST | du lundi au vendredi | 1 441 € |  |
 | › | samedi | 1 575 € |  |
@@ -5938,7 +5938,7 @@ Les conventions d’objectifs et de gestion 2018-2022 des branches du régime g�
 <!-- tableau id=p309-t473 pages=309 -->
 Tableau n° 31 : indice de satisfaction globale des usagers dans les trois branches (2018-2022)
 
-|  | Résultat | Résultat | Cible | Atteinte › de l’objectif |
+|  | Résultat | Résultat | Cible | Atteinte de l’objectif |
 | --- | --- | --- | --- | --- |
 | Branche |  |  |  |  |
 |  | 2018 | 2022 | 2022 | 2022 |
@@ -5962,7 +5962,7 @@ Cependant, quand les usagers sont interrogés plus précisément sur la qualité
 <!-- tableau id=p310-t243 pages=310 -->
 Tableau n° 32 : indice de satisfaction des usagers sur la qualité du contact avec les caisses (2018-2022)
 
-| Branche | Résultat › 2018 | Résultat › 2022 | Cible › 2022 | Atteinte de › l’objectif › 2022 |
+| Branche | Résultat › 2018 | Résultat › 2022 | Cible › 2022 | Atteinte de l’objectif › 2022 |
 | --- | --- | --- | --- | --- |
 | Maladie | 71,0 % | 52,6 % | 82,0 % | Non |
 | › Famille (téléphone) | 77,2 % | 75,7 % | 78,0 % | Non |
@@ -5979,7 +5979,7 @@ La qualité de service est également appréhendée, dans toutes les branches à
 <!-- tableau id=p310-t473 pages=310 -->
 Tableau n° 33 : indicateurs de qualité de service communs aux trois branches (2018-2022)
 
-| Indicateur | Branche | Résultat › 2018 | Résultat › 2022 | Cible › 2022 | Atteinte › de l’objectif › 2022 |
+| Indicateur | Branche | Résultat › 2018 | Résultat › 2022 | Cible › 2022 | Atteinte de l’objectif › 2022 |
 | --- | --- | --- | --- | --- | --- |
 |  | Maladie | 80,0 % | 82,2 % | 80 % | Oui |
 | › Courriels traités |  |  |  |  |  |
@@ -6041,7 +6041,7 @@ LA QUALITÉ DES SERVICES RENDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME
 <!-- tableau id=p313-t201 pages=313 -->
 Tableau n° 34 : indicateurs de délai de traitement (2018-2022)
 
-| Indicateur › Remboursement de feuille de soins (maladie) › Versement de la première indemnité journalière (maladie) | Résultat › 6,4 jours › 30,3 jours | Résultat › 2018 › 6,4 jours › 30,3 jours | Résultat › 6,4 jours › 32,7 jours | Résultat › 2022 › 6,4 jours › 32,7 jours | Cible › 7 jours › 25 jours | Cible › 2022 › 7 jours › 25 jours | Oui › Non | Atteinte › de l’objectif › 2022 › Oui › Non |
+| Indicateur › Remboursement de feuille de soins (maladie) › Versement de la première indemnité journalière (maladie) | Résultat › 6,4 jours › 30,3 jours | Résultat › 2018 › 6,4 jours › 30,3 jours | Résultat › 6,4 jours › 32,7 jours | Résultat › 2022 › 6,4 jours › 32,7 jours | Cible › 7 jours › 25 jours | Cible › 2022 › 7 jours › 25 jours | Oui › Non | Atteinte de l’objectif › 2022 › Oui › Non |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Traitement de demande de prestation légale (famille) | 16,7 jours |  | 17,1 jours |  | 16 jours |  | Non |  |
 | › Traitement des minima sociaux (famille) | 13,7 jours |  | 14,6 jours |  | 12,5 jours |  | Non |  |

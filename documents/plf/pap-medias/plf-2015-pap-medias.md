@@ -778,7 +778,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t313 pages=32 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 71 418 295 | 20 455 413 | 13 844 618 | 7 827 216 | 29 291 048 |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -792,7 +792,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t535 pages=32 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 92 % | 3,4 % | 3,1 % | 1,5 % |
 <!-- /tableau -->
@@ -1145,7 +1145,7 @@ Au titre des déversements extérieurs, le programme 180 reçoit des crédits du
 <!-- tableau id=p044-t157 pages=44 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Relations financières avec l’AFP | 126 140 |  | \+103 | 126 243 | \+0,1 % |
 | 02 - Aides à la presse | 130 118 |  | \+4 226 | 134 344 | \+3,2 % |
@@ -1822,7 +1822,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p070-t428 pages=70 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › BnF - Bibliothèque nationale de France |  | 2 244 | 12 | 4 |  | 2 335 2 335 | 8 8 | 8 |  |  |  |  |
@@ -2436,7 +2436,7 @@ Au titre des déversements extérieurs, le programme 334 reçoit des crédits du
 <!-- tableau id=p087-t157 pages=87 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Livre et lecture | 258 253 |  | \+27 586 | 285 838 | \+10,7 % |
 | 02 - Industries culturelles | 10 302 |  | \+2 167 | 12 469 | \+21 % |
@@ -2941,7 +2941,7 @@ Au titre des déversements extérieurs, le programme 313 reçoit des crédits du
 <!-- tableau id=p106-t157 pages=106 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - France Télévisions | 160 417 |  | \+1 443 | 161 860 | \+0,9 % |
 | 10 - Soutien à l’expression radiophonique locale (nouveau) | 29 000 |  | \+618 | 29 618 | \+2,1 % |

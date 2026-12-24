@@ -1222,7 +1222,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p038-t236 pages=38 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 2 149 963 134 |  | 2 149 963 134 |  |
 | + | PLF 2027 | 2 151 382 178 | 252 502 | 2 151 382 178 | 252 502 |
@@ -1801,7 +1801,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- tableau id=p052-t314 pages=52 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 700 647 609 | 243 919 210 |  | 178 026 046 | 140 908 446 | 125 703 907 |
@@ -2143,7 +2143,7 @@ Sur cette action, s’ajoutent au PLF 2027 les prévisions de rattachement de fo
 <!-- tableau id=p061-t199 pages=61 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés (P354) | 29 500 000 | 29 500 000 | 29 500 000 | 29 500 000 |
 | › Transferts | 29 500 000 | 29 500 000 | 29 500 000 | 29 500 000 |
@@ -2158,7 +2158,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p061-t420 pages=61 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés |  |  | 163 | 8 |  | 8 |  |  | 167 | 8 |  | 8 |
 | Total ETPT |  |  | 163 | 8 |  | 8 |  |  | 167 | 8 |  | 8 |
@@ -2275,7 +2275,7 @@ L’émergence des titres numériques ouvre la voie à une diminution à terme d
 <!-- tableau id=p064-t542 pages=64 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P354 Administration territoriale de l'État | 29 500 | 29 500 | 29 500 | 29 500 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2509,7 +2509,7 @@ L’indicateur « délai moyen du remboursement forfaitaire des dépenses de cam
 <!-- tableau id=p073-t282 pages=73 -->
 (du point de vue du citoyen)
 
-| 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale › 3.1.3. - Sénatoriales - Délai moyen du remboursement de la propagande électorale | Unité › jours | 2024 › Sans objet | 2025 › Sans objet | 2026 (Cible PAP 2026) › Non déterminé › Sans objet › Non déterminé | 2027 (Cible) › Sans objet | 2028 (Cible) › Sans objet › Non déterminé › Sans objet | 2029 (Cible) › Sans objet › Non déterminé |
+| 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale › 3.1.3. - Sénatoriales - Délai moyen du remboursement de la propagande électorale | Unité jours | 2024 › Sans objet | 2025 › Sans objet | 2026 (Cible PAP 2026) › Non déterminé › Sans objet › Non déterminé | 2027 (Cible) › Sans objet | 2028 (Cible) › Sans objet › Non déterminé › Sans objet | 2029 (Cible) › Sans objet › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.1.4. - Européennes - Délai moyen du remboursement de la propagande électorale | jours | 42,14 | Sans objet | Sans objet | Sans objet | Sans objet | 42 |
 | 3.1.5. - Régionales - Délai moyen du remboursement de la propagande électorale | jours | Sans objet | Sans objet | Sans objet | Sans objet | Non déterminé | Sans objet |
@@ -2569,7 +2569,7 @@ Ainsi, à l’inverse des élections européennes ou présidentielle, pour lesqu
 <!-- tableau id=p074-t511 pages=74 -->
 (du point de vue du citoyen)
 
-| 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.3. - Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité › jours | 2024 › Sans objet | 2025 › Sans objet | 2026 (Cible PAP 2026) › Non déterminé › Sans objet › Non déterminé | 2027 (Cible) › Sans objet | 2028 (Cible) › Sans objet › Non déterminé › Sans objet | 2029 (Cible) › Sans objet › Non déterminé |
+| 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.3. - Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité jours | 2024 › Sans objet | 2025 › Sans objet | 2026 (Cible PAP 2026) › Non déterminé › Sans objet › Non déterminé | 2027 (Cible) › Sans objet | 2028 (Cible) › Sans objet › Non déterminé › Sans objet | 2029 (Cible) › Sans objet › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.2.4. - Européennes - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours | 123,43 | Sans objet | Sans objet | Sans objet | Sans objet | 125 |
 | 3.2.5. - Régionales - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours | Sans objet | Sans objet | Sans objet | Sans objet | Non déterminé | Sans objet |
@@ -2665,7 +2665,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p077-t236 pages=77 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 15 222 943 |  | 15 222 943 |  |
 | + | PLF 2027 | 46 695 568 |  | 46 695 568 |  |
@@ -2775,7 +2775,7 @@ Au sein du plafond d’emplois de 61 ETPT, le nombre d’emplois permanents est 
 <!-- tableau id=p080-t400 pages=80 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2027 | dont extension › en année pleine › du schéma › d'emplois › 2026 sur 2027 | dont impact › du schéma › d'emplois › 2027 sur 2027 |
+| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois › 2026 sur 2027 | dont impact du schéma d'emplois › 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 61,00 | 61,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total | 61,00 | 61,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -3567,7 +3567,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p103-t236 pages=103 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 898 254 925 | 1 962 397 | 898 254 925 | 1 962 397 |
 | + | PLF 2027 | 909 619 807 | 3 866 935 | 909 619 807 | 3 866 935 |
@@ -4162,7 +4162,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- tableau id=p118-t314 pages=118 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 1 213 111 495 | 623 291 996 |  | 404 081 293 | 94 143 587 | 91 594 619 |
@@ -4853,7 +4853,7 @@ Les crédits de paiement à hauteur de 26,1 M€ seront consacrés à hauteur de
 <!-- tableau id=p136-t199 pages=136 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | CNAPS - Conseil national des activités privées de sécurité (P216) | 18 371 285 | 18 371 285 | 18 371 285 | 18 371 285 |
 | › Subvention pour charges de service public | 18 071 285 | 18 071 285 | 18 071 285 | 18 071 285 |
@@ -4877,7 +4877,7 @@ S’agissant de l’ACMOSS, le montant de la subvention pour charges de service 
 <!-- tableau id=p136-t555 pages=136 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACMOSS - Agence des Communications Mobiles Opérationnelles de Sécurité et de Secours |  |  | 98 | 3 |  | 3 |  |  | 100 | 5 |  | 5 |
 | CNAPS - Conseil national des activités privées de sécurité |  |  | 217 |  |  |  |  |  | 217 |  |  |  |
@@ -4985,7 +4985,7 @@ Les priorités de l’ACMOSS pour 2027 sont :
 <!-- tableau id=p139-t568 pages=139 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P216 Conduite et pilotage des politiques de l'intérieur | 71 000 | 71 000 | 73 000 | 73 000 |
 | Subvention pour charges de service public | 17 000 | 17 000 | 60 000 | 60 000 |
@@ -5053,7 +5053,7 @@ Le siège du CNAPS et la délégation territoriale d’Île-de-France (DT IDF) s
 <!-- tableau id=p141-t577 pages=141 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P216 Conduite et pilotage des politiques de l'intérieur | 18 371 | 18 371 | 18 371 | 18 371 |
 | Subvention pour charges de service public | 18 071 | 18 071 | 18 071 | 18 071 |

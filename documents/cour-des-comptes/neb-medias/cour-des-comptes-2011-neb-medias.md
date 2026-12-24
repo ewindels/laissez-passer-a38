@@ -413,7 +413,7 @@ D’une façon générale, il apparaît que la mécanique des contrats d’objec
 <!-- p. 23 -->
 
 <!-- tableau id=p023-t093 pages=23 -->
-| AE › unité: € | AE › unité: € | 2011 › LFI | 2011 › Mouvements de crédits | 2011 › Reports | 2011 › Consommations | 2011 › var LFI/conso | Var conso 2011/20 10 |
+| AE unité: € | AE unité: € | 2011 › LFI | 2011 › Mouvements de crédits | 2011 › Reports | 2011 › Consommations | 2011 › var LFI/conso | Var conso 2011/20 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 180 | Presse | 421 477 426 | 4 400 000 | 15 856 092 | 417 903 236 | -1% | -7,0% |
 | Programme 334 | Livre et industries culturelles | 298 823 043 | - 2 950 091 |  | 290 867 513 | -3% | -5,4% |

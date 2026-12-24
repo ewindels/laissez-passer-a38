@@ -335,7 +335,7 @@ Par ailleurs, il a été décidé de doter la DRIEETS IDF d’une enveloppe de 2
 <!-- tableau id=p022-t107 pages=22 -->
 Chapitre 6 : Le ministère de l’Europe et des affaires étrangères
 
-| En M€ | En M€ › Ministère de l'Europe et des affaires › étrangères | Exécution 2022 › AE | Exécution 2022 › AE | CP | CP | LFI 2023 › AE | LFI 2023 › AE | CP | CP | PLF 2024 › AE | PLF 2024 › AE | CP | CP |
+| En M€ | En M€ › Ministère de l'Europe et des affaires étrangères | Exécution 2022 › AE | Exécution 2022 › AE | CP | CP | LFI 2023 › AE | LFI 2023 › AE | CP | CP | PLF 2024 › AE | PLF 2024 › AE | CP | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mission Action extérieure de l'Etat |  | 8,02 |  | 8,02 |  | 6,17 |  | 6,17 |  | 6,14 |  | 6,14 |
 | Programme 185 "Diplomatie culturelle et d'influence" |  |  | 8,02 |  | 8,02 |  | 6,17 |  | 6,17 |  | 6,14 |  | 6,14 |
@@ -1300,7 +1300,7 @@ Source: Poids économique du sport – Édition 2023, INJEP-MEDES, à partir des
 <!-- tableau id=p075-t567 pages=75 -->
 Évolutions des dépenses en faveur du sport des régions et départements
 
-| Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2016 › ns ns ns ns ns ns | 2017 › ns ns ns ns ns ns | 2018 › ns ns ns ns ns ns | 2019 › ns ns ns ns ns ns | 2020 › ns ns ns ns ns ns | 2021 › ns ns ns ns ns ns |
+| Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2016 ns ns ns ns ns ns | 2017 ns ns ns ns ns ns | 2018 ns ns ns ns ns ns | 2019 ns ns ns ns ns ns | 2020 ns ns ns ns ns ns | 2021 ns ns ns ns ns ns |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total des dépenses (*) | -3,8 | 3,9 | -1,4 | 13,6 | 6,2 | 0,3 |
 <!-- /tableau -->

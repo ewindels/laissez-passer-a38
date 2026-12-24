@@ -509,7 +509,7 @@ ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 <!-- /tableau -->
 
 <!-- tableau id=p019-t628 pages=19-20 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 - Développement des entreprises et du tourisme | 861 166 | 0 | \+60 071 | 921 236 | \+7 | 907 619 | \+1,5 |
 | › 134_02 - Commerce, artisanat et services | 78 183 | -10 750 | \+6 075 | 73 509 | -6 | 65 176 | \+12,8 |

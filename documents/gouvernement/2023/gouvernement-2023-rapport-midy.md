@@ -3022,7 +3022,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 <!-- p. 54 -->
 
 <!-- tableau id=p054-t145 pages=54 -->
-| Tableau récapitulatif des mesures - Mission Midy › BLOC 2 — Mo des grandes en | Tableau récapitulatif des mesures - Mission Midy › bilisation des moyens existants treprises et acteurs institutionnels | I › Invest. › générés (en millions d'euros par an) | mpacts en cibl › Emplois › créés (en milliers par an) | e › Coûts (en millions d'euros par an) | Résultat consultation d é › (% e r ponses pour) |
+| Tableau récapitulatif des mesures - Mission Midy › BLOC 2 — Mo des grandes en | Tableau récapitulatif des mesures - Mission Midy › bilisation des moyens existants treprises et acteurs institutionnels | I › Invest. générés (en millions d'euros par an) | mpacts en cibl › Emplois créés (en milliers par an) | e › Coûts (en millions d'euros par an) | Résultat consultation d é (% e r ponses pour) |
 | --- | --- | --- | --- | --- | --- |
 | Proposition 3 | Mobiliser les grandes entreprises - Mettre à contribution les grandes entreprises et pousser au développement de fonds de Corporate VC (CVC) via une initiative de place (type initiative « Tibi ») | 500 | 5 500 |  | 91.2% |
 | Proposition 4 | Mobiliser les grandes entreprises - Obtenir un engagement de nos grands groupes français à augmenter leurs achats auprès de nos start-ups et PME innovantes au travers d’une «Charte Achats Jeunes Entreprises» |  |  |  |  |

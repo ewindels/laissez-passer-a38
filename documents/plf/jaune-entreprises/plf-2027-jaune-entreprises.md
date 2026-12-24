@@ -1159,7 +1159,7 @@ Aides budgétaires directes – périmètres socle (P1) et élargi (P2)
 
 Annexe 1 : Liste des aides budgétaires directes
 
-| Nom du dispositif | Programme(s) / ODAC de rattachement | Type de dispositif | Périmètre | Montant › (M€) |
+| Nom du dispositif | Programme(s) / ODAC de rattachement | Type de dispositif | Périmètre | Montant (M€) |
 | --- | --- | --- | --- | --- |
 | Prise en charge des contrats d’apprentissage, des contrats de professionnalisation et de la promotion par alternance (Pro-A) | OPCO - Opérateurs de Compétences | Subvention | P2 | 7 663 |
 | Engagements retraites (La Poste) | 741 - Pensions civiles et militaires de retraite et allocations temporaires d’invalidité | Prise en charge de retraites | P2 | 4 845 |
@@ -1870,7 +1870,7 @@ Plusieurs Etats que la France accordent des tarifs réduits d’accises hors aé
 <!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t057 pages=81-82 -->
-| Pays | CIR | Avantage accordé | Avantage accordé › Dispositif s’en approchant | Taux | Assiette |  | Dépenses prises en compte › Salaires › des › chercheurs | Dépenses prises en compte › Immo-bilisations | Dépenses prises en compte › Autres | Plafond du crédit | Imputation/Remboursement/Autre |
+| Pays | CIR | Avantage accordé | Avantage accordé › Dispositif s’en approchant | Taux | Assiette |  | Dépenses prises en compte › Salaires des chercheurs | Dépenses prises en compte › Immo-bilisations | Dépenses prises en compte › Autres | Plafond du crédit | Imputation/Remboursement/Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne | Oui |  |  | 25% | Dépenses de R&D | Oui |  | Non | Oui (1) | Oui : crédit max. 3M€ (1) | Imputation sur l’IS Remboursement pour le surplus non imputable |
 | › Autriche | Oui |  |  | 14% | Dépenses de recherche fondamentale | Oui |  | Oui | Oui (2) | Non | Imputation sur l’IS Remboursement pour le surplus non imputable |

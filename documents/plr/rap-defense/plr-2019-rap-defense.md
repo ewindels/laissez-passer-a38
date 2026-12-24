@@ -10379,7 +10379,7 @@ En 2019, le référentiel budgétaire de cette opération stratégique a évolu�
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 259 -->
 
 <!-- tableau id=p259-t126 pages=259-261 -->
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (3) | AE › Ecart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Réaliser la restructuration de la fonction hospitalière du SSA | 0 | 0 | 0 | -3 028 | -3 028 | 27 015 742 | 0 | 9 264 059 | -17 751 683 |
 | ACT | Accueillir et mettre en œuvre les SIC | 13 740 000 | 0 | 0 | 12 646 500 | -1 093 500 | 2 061 000 | 0 | 25 369 501 | 23 308 501 |
@@ -11020,7 +11020,7 @@ Au sein des JPE des différentes sous actions, les éléments présentés intèg
 <!-- tableau id=p281-t164 pages=281 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2019 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommati on / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Fonctionnement et activités spécifiques (FAS) | 153 573 233 | 2 040 009 | 0 | 165 525 292 | 9 912 050 | 153 623 183 | 2 040 009 | 159 862 431 | 4 199 239 |
 | Total |  | 153 573 233 | 2 040 009 | 0 | 165 525 292 | 9 912 050 | 153 623 183 | 2 040 009 | 159 862 431 | 4 199 239 |
@@ -11602,7 +11602,7 @@ Les dépenses de fonctionnement regroupent les crédits liés aux engagements co
 <!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p300-t114 pages=300 -->
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Alimentation | 3 402 300 | 0 | 4 262 220 | 859 920 | 3 402 300 | 0 | 4 032 202 | 629 902 |
 | OB | Communication et relations publiques | 3 444 230 | 0 | 3 720 795 | 276 565 | 3 444 230 | 0 | 3 441 190 | -3 040 |
@@ -15012,7 +15012,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p375-t445 pages=375 -->
 AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2019 (EN €)
 
-|  | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Conso › (3) | CP › Ecart Conso / Prévision LFI › (4) = (3) - (1) - (2) |
+|  | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Conso (3) | CP › Ecart Conso / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelle s (AOP) | 17 096 782 | 250 000 | 0 | 23 677 535 | 6 330 753 | 16 674 889 | 250 000 | 21 792 999 | 4 868 110 |
 | OS | Autres opérations d'Armement (AOA) | 1 562 614 187 | 6 842 215 | 0 | 1 769 163 869 | 199 707 467 | 1 326 611 860 | 6 842 215 | 1 481 552 845 | 148 098 770 |
@@ -17805,7 +17805,7 @@ Engagement et combat
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 467 -->
 
 <!-- tableau id=p467-t114 pages=467 -->
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 39 522 763 10 104 112 159 428 747 |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 39 522 763 10 104 112 159 428 747 |
 | --- | --- | --- | --- | --- |
 | 09.78 – Frapper à distance - Mirage 2000 |  | 8 297 075 |  |  |
 | 09.88 – Opérer en milieu hostile - missile moyenne portée MMP |  | 2 485 297 |  |  |

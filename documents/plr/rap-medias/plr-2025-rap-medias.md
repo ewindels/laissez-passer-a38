@@ -924,7 +924,7 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Relations financières avec l'AFP | Prévision LFI |  | 142 974 143 | 142 974 143 |  | 142 974 143 | 142 974 143 |
 | + | Consommation |  | 142 974 143 | 142 974 143 |  | 142 974 143 | 142 974 143 |
@@ -2247,7 +2247,7 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- tableau id=p075-t182 pages=75 -->
 Crédits de l’État pour la politique du livre et de la lecture – 2025
 
-| P334 Livre et industries culturelles : Action 1 Livre et lecture › en M€ › Brique de budgétisation | Consommation 2025 › AE | CP |
+| P334 Livre et industries culturelles : Action 1 Livre et lecture en M€ › Brique de budgétisation | Consommation 2025 › AE | CP |
 | --- | --- | --- |
 | Bibliothèque nationale de France - SCSP | 211,44 | 211,44 |
 | Bibliothèque nationale de France - dotation en capital | 29,61 | 33,61 |
@@ -2263,7 +2263,7 @@ Crédits de l’État pour la politique du livre et de la lecture – 2025
 <!-- /tableau -->
 
 <!-- tableau id=p075-t405 pages=75 -->
-| P361 Transmission des savoirs et démocratisation de la culture : « EAC Livre et lecture » › en M€ › Interventions financées sur crédits centraux | Consommation 2025 › AE | CP |
+| P361 Transmission des savoirs et démocratisation de la culture : « EAC Livre et lecture » en M€ › Interventions financées sur crédits centraux | Consommation 2025 › AE | CP |
 | --- | --- | --- |
 | Nuits de la lecture et interventions en faveur de la lecture, facteur d’inclusion social - été culturel - crédits délégués au CNL | 1,11 | 1,11 |
 | Divers fonctionnement | 0,02 | 0,02 |
@@ -2399,7 +2399,7 @@ Outre le versement de la subvention pour charges de service public imputée sur 
 <!-- tableau id=p079-t199 pages=79 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CMN - Centre des monuments nationaux (P175) | 10 000 | 10 000 |  |  |  |  |
 | › Transferts | 10 000 | 10 000 |  |  |  |  |
@@ -2453,7 +2453,7 @@ Le versement de 40 000 € en faveur de l’École nationale supérieure des sci
 <!-- tableau id=p080-t296 pages=80 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | BnF - Bibliothèque nationale de France | 0 | 2 131 | 15 | 0 | 0 | 0 |
 | + | 0 | 2 202 | 13 | 0 | 13 | 0 |
@@ -2562,7 +2562,7 @@ La cartographie des risques et le plan d’actions en matière de contrôle inte
 <!-- tableau id=p083-t586 pages=83-84 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 2 |  |  |  | 8 |
 | › Transferts |  | 2 |  |  |  | 8 |
@@ -2831,7 +2831,7 @@ L’établissement dispose à présent d’une occasion majeure de formaliser sa
 <!-- tableau id=p090-t165 pages=90 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P361 – Transmission des savoirs et démocratisation de la culture | 112 | 112 |  |  | 36 | 36 |
 | › Subventions pour charges de service public | 112 | 112 |  |  | 36 | 36 |
@@ -3079,7 +3079,7 @@ S’agissant du COP 2024-2028, de nouveaux indicateurs relatifs au soutien finan
 <!-- tableau id=p095-t667 pages=95-96 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence | 300 | 300 |  |  | 600 | 600 |
 | › Transferts | 300 | 300 |  |  | 600 | 600 |
@@ -3331,7 +3331,7 @@ Le contrat d’objectifs et de performance 2022/2026 a été approuvé par le co
 <!-- tableau id=p101-t477 pages=101 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création |  |  |  |  | 150 | 150 |
 | › Subventions pour charges de service public |  |  |  |  | 150 | 150 |
@@ -3594,7 +3594,7 @@ Par décret du 5 février 2025, Gaëtan BRUEL a été nommé président du Centr
 <!-- tableau id=p107-t603 pages=107-108 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 6 |  |  |  |  |
 | › Transferts |  | 6 |  |  |  |  |

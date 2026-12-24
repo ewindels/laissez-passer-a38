@@ -823,7 +823,7 @@ Enfin, ce panorama ne prétend pas à l’exhaustivité dans le détail du fonct
 <!-- tableau id=p031-t089 pages=31 -->
 Tableau 7 : Les incitations fiscales en faveur de l’innovation en 2019
 
-| Incitations fiscales | Objectif (mention dans › le projet de loi de › finances pour 2021) | Montant réalisé en 2019 (M€) |
+| Incitations fiscales | Objectif (mention dans le projet de loi de finances pour 2021) | Montant réalisé en 2019 (M€) |
 | --- | --- | --- |
 | Dépenses fiscales de la MIRES |  |  |
 | › | Augmenter les dépenses | 6 400 |
@@ -915,7 +915,7 @@ Par ailleurs, si la taxation au taux réduit des plus-values à long terme prove
 <!-- tableau id=p034-t095 pages=34 -->
 Tableau 8 : Dépenses fiscales de la mission « Recherche et enseignement supérieur » dirigées vers l’innovation en 2019
 
-|  | Finalité | Création | Fin du fait › générateur | Fin › d’incidence › budgétaire | Montant › réalisé en › 2019 (en M€) | Bénéficiaires | Référence |
+|  | Finalité | Création | Fin du fait générateur | Fin d’incidence budgétaire | Montant réalisé en 2019 (en M€) | Bénéficiaires | Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 172 – Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |  |  |
 |  |  | 1982 |  |  |  | 21 090 entreprises | code général des |
@@ -2002,7 +2002,7 @@ L’intensité en R&D des effectifs des JEI, définie comme le rapport entre le 
 <!-- tableau id=p064-t089 pages=64 -->
 Tableau 23 : Intensité de recherche des JEI
 
-|  |  | Ensemble des entreprises ayant une activité interne de › R&D, selon l’effectif salarié au 31 décembre 2018 | Ensemble des entreprises ayant une activité interne de › R&D, selon l’effectif salarié au 31 décembre 2018 | Ensemble des entreprises ayant une activité interne de › R&D, selon l’effectif salarié au 31 décembre 2018 | Ensemble des entreprises ayant une activité interne de › R&D, selon l’effectif salarié au 31 décembre 2018 |
+|  |  | Ensemble des entreprises ayant une activité interne de R&D, selon l’effectif salarié au 31 décembre 2018 | Ensemble des entreprises ayant une activité interne de R&D, selon l’effectif salarié au 31 décembre 2018 | Ensemble des entreprises ayant une activité interne de R&D, selon l’effectif salarié au 31 décembre 2018 | Ensemble des entreprises ayant une activité interne de R&D, selon l’effectif salarié au 31 décembre 2018 |
 | --- | --- | --- | --- | --- | --- |
 |  | JEI |  | De 20 à 249 salariés | 250 | Ensemble |
 |  |  | Moins de 20 |  |  |  |
@@ -2662,7 +2662,7 @@ Ce crédit d’impôt a été mis en place en 2021 en fusionnant plusieurs méca
 <!-- tableau id=p080-t538 pages=80 -->
 Tableau 27 : Taux applicable de l’« Integrated investment tax credit »
 
-|  | Taux applicable aux investissements › faits pendant l’année | Taux applicable aux investissements › faits pendant l’année | Taux applicable aux investissements › faits pendant l’année | Déduction fiscale › supplémentaire |
+|  | Taux applicable aux investissements faits pendant l’année | Taux applicable aux investissements faits pendant l’année | Taux applicable aux investissements faits pendant l’année | Déduction fiscale supplémentaire |
 | --- | --- | --- | --- | --- |
 | Integrated investment tax credit |  |  |  |  |
 | › | Grande |  |  | sur le surplus |
@@ -4795,7 +4795,7 @@ Tableau 2 : Montant (Md wons) et bénéficiaires de la réduction d’impôt en 
 <!-- tableau id=p164-t453 pages=164 -->
 pour la R&D et les ressources humaines
 
-|  |  | 2017 › Nombre de › bénéficiaires | 2017 › Montant › réduit | 2018 › Nombre de › bénéficiaires | 2018 › Montant › réduit | 2019 › Nombre de › bénéficiaires | 2019 › Montant réduit |
+|  |  | 2017 › Nombre de bénéficiaires | 2017 › Montant réduit | 2018 › Nombre de bénéficiaires | 2018 › Montant réduit | 2019 › Nombre de bénéficiaires | 2019 › Montant réduit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total |  | 32 891 | 2 306,7 | 36 087 | 2 386,5 | 42 134 | 2 320,7 |
 | Personne physique |  | 4 749 | 79,5 | 5 734 | 86,7 | 8 012 | 90,2 |
@@ -4875,7 +4875,7 @@ La catégorie des « technologies stratégiques nationales », qui a été cré�
 <!-- tableau id=p166-t282 pages=166 -->
 Tableau 5 : Taux applicable (en pourcentage de la dépense)
 
-|  | Taux applicable aux investissements › faits pendant l’année | Taux applicable aux investissements › faits pendant l’année | Taux applicable aux investissements › faits pendant l’année | Déduction fiscale › supplémentaire |
+|  | Taux applicable aux investissements faits pendant l’année | Taux applicable aux investissements faits pendant l’année | Taux applicable aux investissements faits pendant l’année | Déduction fiscale supplémentaire |
 | --- | --- | --- | --- | --- |
 | Integrated investment tax credit |  |  |  |  |
 | › | Grande |  |  | sur le surplus |

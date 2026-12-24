@@ -566,7 +566,7 @@ Source : DGCL. Cette inégale répartition du potentiel fiscal se traduit mécan
 <!-- tableau id=p023-t104 pages=23 -->
 Tableau 6 – Dispersion des recettes de la fiscalité directe locale – 2025
 
-| Strate et › assujettis | Ménages | Commune › Entreprise | Total | Ménages | EPCI › Entreprise | EPCI › Total |
+| Strate et assujettis | Ménages | Commune › Entreprise | Total | Ménages | EPCI › Entreprise | EPCI › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne (en €) | 474 | 13,3 | 487,2 | 88,8 | 213,4 | 302,2 |
 | Ecart-type (en €) | 500,6 | 255,7 | 657,7 | 92,1 | 131 | 182,9 |

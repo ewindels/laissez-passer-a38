@@ -1021,7 +1021,7 @@ Les crédits relatifs au titre 3 Les crédits relatifs au fonctionnement courant
 <!-- tableau id=p042-t219 pages=42 -->
 (FIPD), estimée à 900 000 € en AE et en CP. DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Magistrats de l’ordre judiciaire | 9 174 |  |  |  | -49 | 9 125 | 987 783 263 |
@@ -1058,7 +1058,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 303 | 293 | 7 | 367 | 168 |  | 7 | 64 |
 | Personnels d’encadrement | 83 | 64 | 7 | 83 | 24 |  | 7 | 0 |
@@ -1326,7 +1326,7 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 <!-- tableau id=p048-t643 pages=48 unite="(en millions d’euros)" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d’engagement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits de paiement |  |  |  |  |  |  |  |  |
 | › Investissement | 986,1 | -96,6 |  |  |  |  |  | 889,5 |
@@ -1347,7 +1347,7 @@ La construction du futur palais de justice de Paris répond, d’une part, à l�
 <!-- tableau id=p049-t272 pages=49 unite="(en millions d’euros)" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d’engagement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits de paiement |  |  |  |  |  |  |  |  |
 | › Investissement | 43,1 | -3 |  |  |  |  |  | 40,1 |
@@ -1440,7 +1440,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p052-t313 pages=52 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 2 067 008 150 | 493 308 493 | 198 879 976 | 112 513 965 | 1 262 305 716 |
 |  | 0 |  |  |  |
@@ -1456,7 +1456,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p052-t535 pages=52 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 51,7 % | 29,3 % | 9,6 % | 9,4 % |
 <!-- /tableau -->
@@ -1797,7 +1797,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p064-t410 pages=64 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ENM - Ecole nationale de la magistrature |  | 173 0 | 3 0 | 0 0 |  | 172 172 | 3 3 | 0 0 |  |  |  |  |
@@ -2003,7 +2003,7 @@ S’agissant des déversements internes au programme 166 : - Les crédits de l�
 <!-- tableau id=p072-t157 pages=72 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Traitement et jugement des contentieux civils | 928 055 | \+467 061 | \+37 167 | 1 432 284 | \+54,3 % |
 | 02 - Conduite de la politique pénale et jugement des affaires pénales | 961 563 | \+607 227 | \+81 975 | 1 650 765 | \+71,7 % |
@@ -2642,7 +2642,7 @@ Au titre de l’année 2015, les crédits « autres titres » s’élèvent au t
 <!-- tableau id=p095-t143 pages=95 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Magistrats de l’ordre judiciaire | 17 |  |  |  | 0 | 17 | 2 036 310 |
@@ -2687,7 +2687,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p096-t137 pages=96 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 0 | 0 | 1 | 0 | 0 |  | 1 | 0 |
 | Personnels d’encadrement | 96 | 31 | 6 | 166 | 106 |  | 8 | 70 |
@@ -3059,7 +3059,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p104-t313 pages=104 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 3 346 627 558 | 673 450 332 | 357 948 769 | 265 530 516 | 2 049 697 941 |
 |  | 0 |  |  |  |
@@ -3075,7 +3075,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p104-t535 pages=104 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 23,2 % | 10,1 % | 10,1 % | 56,6 % |
 <!-- /tableau -->
@@ -3437,7 +3437,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p120-t428 pages=120 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › ENAP - Ecole nationale de l’administration pénitentiaire |  | 226 226 |  |  |  | 231 231 |  |  |  |  |  |  |
@@ -3605,7 +3605,7 @@ Pour le déversement interne, les crédits de l’action « Soutien et formation
 <!-- tableau id=p124-t157 pages=124 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Garde et contrôle des personnes placées sous main de justice | 2 060 865 | \+211 799 | \+108 925 | 2 381 589 | \+15,6 % |
 | 02 - Accueil et accompagnement des personnes placées sous main de justice | 1 068 808 | \+55 486 | \+21 420 | 1 145 714 | \+7,2 % |
@@ -4037,7 +4037,7 @@ De nouvelles briques de budgétisation ont été introduites en 2015 afin d’am
 <!-- tableau id=p141-t143 pages=141 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Magistrats de l’ordre judiciaire | 10 |  |  |  | 0 | 10 | 1 190 346 |
@@ -4292,7 +4292,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p146-t313 pages=146 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 35 638 609 | 26 834 046 | 6 133 100 | 2 671 463 | 0 |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -4306,7 +4306,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p146-t535 pages=146 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 90,8 % | 7,4 % | 1,5 % | 0,2 % |
 <!-- /tableau -->
@@ -4705,7 +4705,7 @@ Le déversement des crédits du programme 309 « Entretien des bâtiments de l�
 <!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 ANALYSE DES COÛTS PLF 2015 -->
 
 <!-- tableau id=p156-t206 pages=156 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre des décisions judiciaires | 652 825 | \+124 955 | \+30 889 | 808 668 | \+23,9 % |
 | 03 - Soutien | 97 596 | -97 596 |  | 0 | -100 % |
@@ -5132,7 +5132,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p172-t313 pages=172 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 80 000 | 80 000 |  |  |  |
 | + | 0 |  |  |  |
@@ -5148,7 +5148,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p172-t535 pages=172 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 99,6 % | 0,2 % | 0,2 % | 0 % |
 <!-- /tableau -->
@@ -5629,7 +5629,7 @@ Le programme 101 « Accès au droit et à la justice » fait l’objet de déver
 <!-- tableau id=p186-t157 pages=186 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aide juridictionnelle | 336 265 |  | \+25 432 | 361 697 | \+7,6 % |
 | 02 - Développement de l’accès au droit et du réseau judiciaire de proximité | 5 000 |  | \+9 571 | 14 571 | \+191,4 % |
@@ -6193,7 +6193,7 @@ Ils se décomposent, par brique de budgétisation, de la manière suivante :
 <!-- tableau id=p203-t143 pages=203 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Magistrats de l’ordre judiciaire | 197 |  | 0 |  | -2 | 195 | 25 079 361 |
@@ -7076,7 +7076,7 @@ Le programme 310 comprend trois opérateurs, d’une part deux établissements p
 <!-- tableau id=p228-t509 pages=228 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | APIJ - Agence publique pour l’immobilier de la Justice |  | 109 111 | 2 1 | 2 1 |  | 109 109 | 2 2 | 2 2 |  |  |  |  |
@@ -7469,7 +7469,7 @@ S’agissant des déversements internes au programme 310 : Les crédits de l’a
 <!-- tableau id=p240-t157 pages=240 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État major | 9 805 | \+4 345 |  | 14 150 | \+44,3 % |
 | 02 - Activité normative | 22 500 |  | -22 500 | 0 | -100 % |
@@ -7719,7 +7719,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p251-t359 pages=251 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Magistrats de l’ordre judiciaire | 3 |  |  |  | 0 | 3 | 394 946 |
@@ -7883,7 +7883,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p254-t313 pages=254 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 3 097 372 | 750 408 | 959 640 | 975 324 | 412 000 |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -7897,7 +7897,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p254-t535 pages=254 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 96,5 % | 3,5 % | 0 % | 0 % |
 <!-- /tableau -->

@@ -382,7 +382,7 @@ La situation nette de l’État vis-à-vis de la sécurité sociale au 31 décem
 <!-- tableau id=p015-t090 pages=15 -->
 Tableau 5 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par caisse ou régime (en M€)
 
-| NOM DU REGIME | Situation nette au 31/12/2019 actualisée au 30/06/2020 › (a) | Versements pour 2019 et antérieurs effectués entre le 1 janvier et le 31 décembre 2019 › (b) | Coût total de la mesure en 2020 › [c] | Versements de l'Etat pour 2020 comptabilisés entre le 1er janvier et le 31 décembre 2020 › (d) | Situation nette au 31 décembre 2020 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2021 › (g)=(e+f) |
+| NOM DU REGIME | Situation nette au 31/12/2019 actualisée au 30/06/2020 (a) | Versements pour 2019 et antérieurs effectués entre le 1 janvier et le 31 décembre 2019 (b) | Coût total de la mesure en 2020 › [c] | Versements de l'Etat pour 2020 comptabilisés entre le 1er janvier et le 31 décembre 2020 (d) | Situation nette au 31 décembre 2020 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2021 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAM AM | -362 926 061,00 € | -17 624 378,52 € | 3 506 344 478,41 € | 3 804 119 267,79 € | -643 076 471,86 € | -11 098 255,68 € | -654 174 727,54 € |
 | › CNAM AT | -146 947 871,34 € | 0,00 € | 176 206 087,19 € | 89 065 048,90 € | -59 806 833,05 € | 25 015,00 € | -59 781 818,05 € |
@@ -424,7 +424,7 @@ Note de lecture : Les montants positifs désignent une dette de l’État, les m
 <!-- tableau id=p016-t117 pages=16-18 -->
 Tableau 6 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par dispositif (en M€)
 
-| DISPOSITIFS | r o g r a m m e | Situation nette au 31/12/2019 actualisée au 30/06/2020 › (a) | Versements pour 2019 et antérieurs › (b) | Coût total de la mesure en 2020 › [c] | Versements de l'Etat pour 2020 comptabilisés entre le 1er janvier et le 31 décembre 2020 › (d) | Situation nette au 31 décembre 2020 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2021 › (g)=(e+f) |
+| DISPOSITIFS | r o g r a m m e | Situation nette au 31/12/2019 actualisée au 30/06/2020 (a) | Versements pour 2019 et antérieurs (b) | Coût total de la mesure en 2020 › [c] | Versements de l'Etat pour 2020 comptabilisés entre le 1er janvier et le 31 décembre 2020 (d) | Situation nette au 31 décembre 2020 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2021 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | 930 414 661,93 € | 361 511 753,20 € | 42 609 866 980,61 € | 42 329 983 607,86 € | 848 786 281,48 € | 0,00 € | 848 786 281,48 € |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | 173 207 652,87 € | 43 907 106,84 € | 8 093 007 087,06 € | 9 316 822 841,49 € | -1 094 515 208,39 € | -23 268 769,92 € | -1 117 783 978,31 € |

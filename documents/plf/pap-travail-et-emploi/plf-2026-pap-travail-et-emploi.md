@@ -443,7 +443,7 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p018-t159 pages=18-19 -->
-| Programme / Titre › LFI 2025 › PLF 2026 › Prévision indicative 2027 › Prévision indicative 2028 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre › LFI 2025 › PLF 2026 › Prévision indicative 2027 › Prévision indicative 2028 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 102 – Accès et retour à l'emploi | 7 549 135 684 |  |  | 7 067 132 189 |  |  |
 | + | 6 692 579 102 | -11,35 % | 50 000 000 | 6 765 692 415 | -4,27 % | 50 000 000 |
@@ -1203,7 +1203,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p040-t222 pages=40 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 1 467 234 242 |  | 1 467 234 242 |  |
 | + | PLF 2026 | 1 274 863 511 |  | 1 274 863 511 |  |
@@ -1400,7 +1400,7 @@ Il a pour ambition :
 <!-- tableau id=p046-t643 pages=46 -->
 Coût détaillé par nature (en millions d'euros)
 
-|  | 2023 › et années › précédentes › AE | 2023 › et années › précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 13,65 | 10,70 | 8,20 | 10,31 | 6,24 | 6,70 | 5,08 | 5,46 | 0,00 | 0,00 | 33,17 | 33,17 |
 | Titre 2 | 2,75 | 2,75 | 3,07 | 3,07 | 2,65 | 2,65 | 2,66 | 2,66 | 0,00 | 0,00 | 11,13 | 11,13 |
@@ -1820,7 +1820,7 @@ Les différentes structures soutenues sont les suivantes :
 - Les ateliers et chantiers d’insertion (ACI) sont des dispositifs sans personnalité morale créés et portés par une structure porteuse (employeurs listés à l’article R. 5132-27 du Code du travail). Ils produisent des biens et services et embauchent les publics les plus éloignés de l’emploi. Les salariés en insertion sont mis en situation de travail sur des actions collectives qui participent essentiellement au développement d’activités d’utilité sociale, répondant à des besoins collectifs non satisfaits.
 
 <!-- tableau id=p059-t434 pages=59 -->
-| ACI › Effectifs › (1) | ACI › Montant aide au poste › (2) | ACI › Modulation moyenne › (3) | ACI › Montant des allocations AE › (4) = (1) x (2) x [1 + (3)] | Montant des allocations CP |
+| ACI › Effectifs (1) | ACI › Montant aide au poste (2) | ACI › Modulation moyenne (3) | ACI › Montant des allocations AE (4) = (1) x (2) x [1 + (3)] | Montant des allocations CP |
 | --- | --- | --- | --- | --- |
 | 36 220 | 23 921 € | 5 % | 916,3 M€ | 924,2 M€ |
 <!-- /tableau -->
@@ -1830,7 +1830,7 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 - Les associations intermédiaires (AI) sont des associations loi 1901 conventionnées par l’État. Elles accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
 
 <!-- tableau id=p059-t599 pages=59 -->
-| AI › Effectifs › (1) | AI › Montant aide au poste › (2) | AI › Modulation moyenne › (3) | AI › Montant des allocations AE › (4) = (1) x (2) x [1 + (3)] | Montant des allocations CP |
+| AI › Effectifs (1) | AI › Montant aide au poste (2) | AI › Modulation moyenne (3) | AI › Montant des allocations AE (4) = (1) x (2) x [1 + (3)] | Montant des allocations CP |
 | --- | --- | --- | --- | --- |
 | 13 200 | 1 619 € | 5 % | 22,4 M€ | 22,6 M€ |
 <!-- /tableau -->
@@ -1861,7 +1861,7 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 <!-- tableau id=p060-t346 pages=60 -->
 EITI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations AE › (4) = (1) x (2) x [1 + (3)] | Montant des allocations AE |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations AE › (4) = (1) x (2) x [1 + (3)] | Montant des allocations AE |
 | --- | --- | --- | --- | --- |
 | 1 800 | 5 400 € | 0 % | 9,7 M€ | 9,7 M€ |
 <!-- /tableau -->
@@ -1871,7 +1871,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 - Les entreprises de travail temporaire d’insertion (ETTI) sont soumises à la réglementation juridique sur les entreprises de travail temporaire. Les salariés sont en mission auprès d’entreprises clientes, dans le cadre de missions d’intérim.
 
 <!-- tableau id=p060-t493 pages=60 -->
-| ETTI › Effectifs › (1) | ETTI › Montant aide au poste › (2) | ETTI › Modulation moyenne › (3) | ETTI › Montant des allocations AE › (4) = (1) x (2) x [1 + (3)] | Montant des allocations CP › (4) = (1) x (2) x [1 + (3)] |
+| ETTI › Effectifs (1) | ETTI › Montant aide au poste (2) | ETTI › Modulation moyenne (3) | ETTI › Montant des allocations AE (4) = (1) x (2) x [1 + (3)] | Montant des allocations CP (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- | --- |
 | 12 920 | 4 781 € | 5 % | 64,9 M€ | 65,5 M€ |
 <!-- /tableau -->
@@ -1989,7 +1989,7 @@ Les différentes structures soutenues sont les suivantes :
 1/ L’aide au poste finançant l’embauche de salariés dans les entreprises adaptées en contrat classique. Elle est une compensation salariale versée aux entreprises pour l’emploi des personnes handicapées.
 
 <!-- tableau id=p064-t653 pages=64 -->
-| Aide au poste classique › Effectifs › (1) | Aide au poste classique › Montant pondéré de l’aide au poste après écrêtement › (2) | Aide au poste classique › Montant des allocations en AE › (3) = (1) x (2) | Montant des allocations en CP |
+| Aide au poste classique › Effectifs (1) | Aide au poste classique › Montant pondéré de l’aide au poste après écrêtement (2) | Aide au poste classique › Montant des allocations en AE (3) = (1) x (2) | Montant des allocations en CP |
 | --- | --- | --- | --- |
 | 25 130 | 18 456 € | 463,7 M€ | 459,9 M€ |
 <!-- /tableau -->
@@ -2002,7 +2002,7 @@ Cette enveloppe de 463,7 M€ en autorisations d’engagement et de 459,9 M€ e
 <!-- tableau id=p065-t193 pages=65 -->
 2/ L’aide au poste finançant les CDD tremplins a pour objectif de favoriser les transitions professionnelles des travailleurs handicapés vers les autres entreprises
 
-| CDD tremplins › Effectifs › (1) | CDD tremplins › Montant de l’aide au poste › (2) | CDD tremplins › Montant des allocations en AE › (3) = (1) x (2) | Montant des allocations en CP |
+| CDD tremplins › Effectifs (1) | CDD tremplins › Montant de l’aide au poste (2) | CDD tremplins › Montant des allocations en AE (3) = (1) x (2) | Montant des allocations en CP |
 | --- | --- | --- | --- |
 | 1 203 | 12 453 € | 15,7 M€ | 15,7 M€ |
 <!-- /tableau -->
@@ -2012,7 +2012,7 @@ Cette enveloppe de 463,7 M€ en autorisations d’engagement et de 459,9 M€ e
 <!-- tableau id=p065-t324 pages=65 -->
 3/ L’aide au poste finançant l’accompagnement par les entreprises adaptées des travailleurs mis à disposition en entreprise du milieu ordinaire.
 
-| MAD › Effectifs › (1) | MAD › Montant de l’aide au poste › (2) | MAD › Montant des allocations en AE › (3) = (1) x (2) | Montant des allocations en CP |
+| MAD › Effectifs (1) | MAD › Montant de l’aide au poste (2) | MAD › Montant des allocations en AE (3) = (1) x (2) | Montant des allocations en CP |
 | --- | --- | --- | --- |
 | 39 | 4 854 € | 0,2 M€ | 0,2 M€ |
 <!-- /tableau -->
@@ -2020,7 +2020,7 @@ Cette enveloppe de 463,7 M€ en autorisations d’engagement et de 459,9 M€ e
 <!-- tableau id=p065-t456 pages=65 -->
 4/ L’aide finançant l’accompagnement réalisé par les entreprises adaptées de travail temporaire (EATT) dans le cadre de placements de travailleurs handicapés en intérim.
 
-| EATT › Effectifs › (1) | EATT › Montant de l’aide au poste › (2) | EATT › Montant des allocations › (3) = (1) x (2) | Montant des allocations en CP |
+| EATT › Effectifs (1) | EATT › Montant de l’aide au poste (2) | EATT › Montant des allocations (3) = (1) x (2) | Montant des allocations en CP |
 | --- | --- | --- | --- |
 | 290 | 5 293 € | 1,6 M€ | 1,6 M€ |
 <!-- /tableau -->
@@ -2028,7 +2028,7 @@ Cette enveloppe de 463,7 M€ en autorisations d’engagement et de 459,9 M€ e
 5/ L’aide au poste finançant les ETP des entreprises adaptées implantées en établissement pénitentiaire, créée en 2021. Cette aide financière contribue à compenser les conséquences du handicap et les actions engagées liées à l’accompagnement des opérateurs en situation de handicap
 
 <!-- tableau id=p065-t599 pages=65 -->
-| EA pénitentiaires › Effectifs › (1) | EA pénitentiaires › Montant pondéré de l’aide au poste › (2) | EA pénitentiaires › Montant des allocations › (3) = (1) x (2) | Montant des allocations en CP |
+| EA pénitentiaires › Effectifs (1) | EA pénitentiaires › Montant pondéré de l’aide au poste (2) | EA pénitentiaires › Montant des allocations (3) = (1) x (2) | Montant des allocations en CP |
 | --- | --- | --- | --- |
 | 18 | 18 440 € | 0,3 M€ | 0,3 M€ |
 <!-- /tableau -->
@@ -2273,7 +2273,7 @@ En 2026, le financement de l’État est de 16,20 M€ en crédits de paiement, 
 <!-- tableau id=p074-t188 pages=74 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 3 325 235 887 | 2 865 139 032 | 2 437 995 077 | 2 446 855 349 |
 | › Subvention pour charges de service public | 56 167 196 | 56 167 196 | 36 167 196 | 36 167 196 |
@@ -2302,7 +2302,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p074-t593 pages=74-75 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par › d’autres programme s (1) | LFI 2025 › ETPT rémunérés par ce › programm e (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | dont apprenti s | PLF 2026 › ETPT rémunérés par › d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce › programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprenti aidés s |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programme s (1) | LFI 2025 › ETPT rémunérés par ce programm e (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | dont apprenti s | PLF 2026 › ETPT rémunérés par d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprenti aidés s |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EPIDE - Établissement pour l'insertion dans l'emploi |  |  | 1 142 |  |  |  |  |  | 1 142 |  |  |  |
 | France Travail |  |  | 49 147 | 3 905 |  |  |  |  | 48 632 |  |  |  |
@@ -2382,7 +2382,7 @@ En parallèle, avec l’objectif d’augmenter la part des publics QPV et des je
 <!-- tableau id=p077-t544 pages=77-78 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P102 Accès et retour à l'emploi | 83 339 | 83 339 | 85 446 | 101 648 |
 | Subvention pour charges de service public | 71 409 | 71 409 | 73 909 | 73 909 |
@@ -2506,7 +2506,7 @@ Par ailleurs, France Travail poursuivra sa démarche d’efficience afin d’opt
 <!-- tableau id=p080-t466 pages=80 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P102 Accès et retour à l'emploi | 3 276 097 | 3 276 097 | 3 261 877 | 3 262 349 |
 | Subvention pour charges de service public | 1 321 578 | 1 321 578 | 1 162 913 | 1 162 913 |
@@ -2611,7 +2611,7 @@ Dans la continuité de la stratégie présentée à la dernière Assemblée gén
 <!-- tableau id=p084-t143 pages=84 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P102 Accès et retour à l'emploi | 7 643 | 7 643 | 4 359 | 4 359 |
 | Subvention pour charges de service public | 3 730 | 3 730 | 1 874 | 1 874 |
@@ -3294,7 +3294,7 @@ Les indicateurs retenus doivent permettre d’évaluer l’atteinte de ces objec
 <!-- tableau id=p102-t251 pages=102-103 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 › PLF 2026 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 › PLF 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | 01 – Développement des compétences par l'alternance | 370 208 | 4 442 333 460 | 4 442 703 668 | 0 |
 | + | 373 951 | 3 207 258 202 | 3 207 632 153 | 0 |
@@ -3413,7 +3413,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p105-t222 pages=105 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 975 045 896 |  | 975 045 896 |  |
 | + | PLF 2026 | 742 002 140 |  | 742 002 140 |  |
@@ -3609,7 +3609,7 @@ MESURES DE PÉRIMÈTRE
 <!-- tableau id=p113-t236 pages=113 -->
 Génération 2015-2020
 
-| Action / Opérateur | Rappel › du montant › contractualisé | Autorisations › d'engagement › réalisées en › 2015-2020 | Crédits › de paiement › réalisés au › 31/12/2025 | Crédits › de paiement › demandés pour › 2026 | CP sur › engagements › à couvrir après › 2026 |
+| Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement › réalisés au 31/12/2025 | Crédits de paiement › demandés pour 2026 | CP sur engagements à couvrir après › 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 01 Développement des compétences par l'alternance | 86 610 588 |  |  |  |  |
 | 02 Formation professionnelle des demandeurs d'emploi | 123 729 412 |  |  |  |  |
@@ -4571,7 +4571,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 <!-- tableau id=p143-t188 pages=143 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 3 401 544 901 | 3 648 839 231 | 2 422 913 461 | 2 602 651 556 |
 | › Transferts | 3 401 544 901 | 3 648 839 231 | 2 422 913 461 | 2 602 651 556 |
@@ -4599,7 +4599,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p143-t612 pages=143-144 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par › d’autres programme s (1) | LFI 2025 › ETPT rémunérés par ce › programm e (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprenti s | PLF 2026 › ETPT rémunérés par › d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce › programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprenti aidés s |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programme s (1) | LFI 2025 › ETPT rémunérés par ce programm e (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprenti s | PLF 2026 › ETPT rémunérés par d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprenti aidés s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFPA - Agence nationale pour la formation professionnelle des adultes |  |  | 5 330 |  |  |  |  |  | 4 824 |  |  |
 | Centre info - Centre pour le développement de l'information sur la formation permanente |  |  | 72 |  |  |  |  |  |  |  |  |
@@ -4697,7 +4697,7 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 <!-- tableau id=p146-t242 pages=146 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P103 Accompagnement des mutations économiques et développement de l'emploi | 113 849 | 113 849 | 123 849 | 123 849 |
 | Subvention pour charges de service public | 113 849 | 113 849 | 123 849 | 123 849 |
@@ -4734,7 +4734,7 @@ Dans le cadre de la démarche de rénovation de l’action publique, la subventi
 <!-- tableau id=p147-t268 pages=147 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P103 Accompagnement des mutations économiques et développement de l'emploi | 2 638 | 2 638 | 0 | 0 |
 | Subvention pour charges de service public | 2 638 | 2 638 | 0 | 0 |
@@ -4798,7 +4798,7 @@ France compétences poursuivra ses actions de régulation des dépenses en mati�
 <!-- tableau id=p149-t268 pages=149 unite="(En milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P103 Accompagnement des mutations économiques et développement de l'emploi | 850 283 | 850 283 | 613 043 | 613 043 |
 | Subvention pour charges de service public | 850 283 | 850 283 | 613 043 | 613 043 |
@@ -4862,7 +4862,7 @@ En 2026, les principaux nouveaux objectifs seront :
 <!-- tableau id=p151-t143 pages=151 unite="(En milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P103 Accompagnement des mutations économiques et développement de l'emploi | 4 695 | 4 695 | 1 525 | 1 525 |
 | Subvention pour charges de service public | 4 695 | 4 695 | 1 525 | 1 525 |
@@ -5254,7 +5254,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p164-t222 pages=164 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 24 337 403 |  | 27 215 959 |  |
 | + | PLF 2026 | 22 501 135 | 130 968 | 22 499 690 | 130 968 |
@@ -5275,7 +5275,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p164-t544 pages=164-165 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | 3 – Dépenses de fonctionnement | 24 337 403 | 0 | 27 215 959 | 0 |
 | + | 22 501 135 | 130 968 | 22 499 690 | 130 968 |
@@ -5412,7 +5412,7 @@ L’année 2025 marque le début du cycle de mesure de la représentativité pou
 <!-- tableau id=p170-t617 pages=170 -->
 Coût détaillé par nature (en millions d'euros)
 
-|  | 2023 › et années › précédentes › AE | 2023 › et années › précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 14,93 | 12,56 | 26,46 | 26,14 | 2,69 | 5,10 | 3,76 | 3,76 | 34,37 | 34,65 | 82,21 | 82,21 |
 | Titre 2 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -5692,7 +5692,7 @@ Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité sant
 <!-- tableau id=p181-t188 pages=181 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (P206) | 8 210 000 | 8 210 000 | 7 790 000 | 7 790 000 |
 | › Subvention pour charges de service public | 8 210 000 | 8 210 000 | 7 790 000 | 7 790 000 |
@@ -5711,7 +5711,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p181-t479 pages=181 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres › programmes (1) | LFI 2025 › ETPT rémunérés par ce › programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors dont plafond contrats aidés |  | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par › d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce › programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs hors dont plafond contrats aidés |  | LFI 2025 › ETPT rémunérés par les opérateurs dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANACT - Agence nationale pour l'amélioration des conditions de travail |  |  | 265 | 25 | 3 |  |  |  | 265 | 25 | 3 |
 | Total ETPT |  |  | 265 | 25 | 3 |  |  |  | 265 | 25 | 3 |
@@ -5818,7 +5818,7 @@ Par ailleurs, en 2026, l’Anact continuera de jouer un rôle essentiel dans la 
 <!-- tableau id=p185-t143 pages=185 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P103 Accompagnement des mutations économiques et développement de l'emploi | 0 | 0 | 4 870 | 4 984 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -6270,7 +6270,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p199-t222 pages=199 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 1 068 978 088 | 3 200 000 | 1 068 978 088 | 3 200 000 |
 | + | PLF 2026 | 1 077 279 008 | 3 800 000 | 1 077 279 008 | 3 800 000 |
@@ -6302,7 +6302,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p200-t143 pages=200 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 – Dépenses de personnel | LFI 2025 | 1 068 978 088 | 3 200 000 | 1 068 978 088 | 3 200 000 |
 | + | PLF 2026 | 1 077 279 008 | 3 800 000 | 1 077 279 008 | 3 800 000 |
@@ -7628,7 +7628,7 @@ ACTION 39 – Formations à des métiers de la santé et du soin
 <!-- tableau id=p235-t188 pages=235 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ARS - Agences régionales de santé (P155) | 612 748 706 | 612 748 706 | 627 141 633 | 627 141 633 |
 | › Subvention pour charges de service public | 612 748 706 | 612 748 706 | 627 141 633 | 627 141 633 |
@@ -7645,7 +7645,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p235-t444 pages=235 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par › d’autres programme s (1) | LFI 2025 › ETPT rémunérés par ce › programm e (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprenti s | PLF 2026 › ETPT rémunérés par › d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce › programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprenti aidés s |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programme s (1) | LFI 2025 › ETPT rémunérés par ce programm e (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprenti s | PLF 2026 › ETPT rémunérés par d’autres programme s (1) | PLF 2026 › ETPT rémunérés par ce programm e (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprenti aidés s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ARS - Agences régionales de santé |  |  | 8 273 |  |  |  |  |  | 8 114 |  |  |
 | INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle |  | 1 | 91 | 9 | 5 |  |  | 1 | 91 |  | 7 |
@@ -7734,7 +7734,7 @@ La mise en œuvre du plan de lutte contre les déserts médicaux se poursuivra e
 <!-- tableau id=p239-t536 pages=239 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P155 Soutien des ministères sociaux | 612 749 | 612 749 | 627 142 | 627 142 |
 | Subvention pour charges de service public | 612 749 | 612 749 | 627 142 | 627 142 |
@@ -7821,7 +7821,7 @@ Pas de contribution de l’INTEFP.
 <!-- tableau id=p242-t143 pages=242 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P155 Soutien des ministères sociaux | 12 987 | 12 987 | 14 387 | 14 387 |
 | Subvention pour charges de service public | 12 987 | 12 987 | 14 387 | 14 387 |

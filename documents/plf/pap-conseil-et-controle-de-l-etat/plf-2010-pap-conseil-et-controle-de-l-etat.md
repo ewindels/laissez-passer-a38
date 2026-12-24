@@ -1166,7 +1166,7 @@ A la fin de l’exercice 2008, le Conseil d’État a installé, par anticipatio
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 315 278 865 |  |  | 305 785 594 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1681,7 +1681,7 @@ Cour nationale du droit d’asile
 <!-- tableau id=p053-t184 pages=53 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Fonction juridictionnelle : Conseil d’État | 23 379 906 | \+10 407 018 |  | \+33 786 924 | \+32 780 739 |
 | Fonction juridictionnelle : Cours administratives d’appel | 49 352 107 | \+9 866 985 | \+182 032 | \+59 401 124 | \+56 242 650 |
@@ -2125,7 +2125,7 @@ La cible 2011 a été abaissée de 30 à 25 par rapport à la cible du PAP 2009,
 <!-- tableau id=p069-t384 pages=69 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés › pour 2010 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A + | 16 | 16 | 0 | 2 630 795 |
 | Catégorie A | 19 | 19 | 0 | 1 924 243 |
@@ -2244,7 +2244,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- /tableau -->
 
 <!-- tableau id=p071-t695 pages=71 -->
-| Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie › (1) |
+| Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie (1) |
 | --- | --- | --- |
 | Catégorie A + | 80 000 | 120 000 |
 | Catégorie B | 38 000 | 65 000 |
@@ -2338,7 +2338,7 @@ Entre 2008 et 2009, l’augmentation du nombre de postes correspond au renouvell
 <!-- tableau id=p074-t173 pages=74 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 36 944 321 |  |  | 36 944 321 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2832,7 +2832,7 @@ L’indicateur est constitué du rapport : masse salariale de la fonction soutie
 <!-- tableau id=p092-t421 pages=92 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A + | 722 | 722 | 0 | 106 710 092 |
 | Catégorie A | 332 | 342 | \+10 | 27 571 322 |
@@ -3190,7 +3190,7 @@ Pour l’ensemble des juridictions financières, le montant des crédits de fonc
 <!-- tableau id=p101-t173 pages=101 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 212 595 329 |  |  | 213 911 844 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -3459,7 +3459,7 @@ Soutien aux activités des juridictions financières
 <!-- tableau id=p107-t628 pages=107 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Contrôle externe et indépendant des comptes publics | 45 838 358 | \+18 463 390 | \+147 486 | \+64 449 234 | \+67 675 125 |
 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 97 987 154 | \+33 514 655 | \+267 716 | \+131 769 525 | \+122 666 357 |

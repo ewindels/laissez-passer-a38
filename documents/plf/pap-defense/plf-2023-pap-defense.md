@@ -13785,7 +13785,7 @@ Les travaux liés aux infrastructures sont confiés au Service d’Infrastructur
 <!-- tableau id=p313-t222 pages=313 -->
 III - CALENDRIER - DATES CLÉS
 
-| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration | Dates › avril 2013 › août 2012 › août 2015 | Références initiales › avril 2013 › août 2012 › décembre 2014 |
+| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration | Dates avril 2013 août 2012 août 2015 | Références initiales avril 2013 août 2012 décembre 2014 |
 | --- | --- | --- | --- |
 |  | Lancement du stade de réalisation | décembre 2018 | - |
 | › TRANSAERO | Lancement du stade d’orientation | août 2015 | août 2014 |
@@ -18600,7 +18600,7 @@ II – CIBLE
 <!-- entete-page: 400 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p400-t114 pages=400 -->
-| Matériels | Initiale | Actuelle | Raison de la modification › acquisition de trois avions A330-200 (dont 2 |
+| Matériels | Initiale | Actuelle | Raison de la modification acquisition de trois avions A330-200 (dont 2 |
 | --- | --- | --- | --- |
 | MRTT | 12 | 15 | d’occasion) qui seront transformés ultérieurement en MRTT |
 <!-- /tableau -->
@@ -19556,7 +19556,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p417-t350 pages=417 -->
 4.1 - Calendrier
 
-| Opérations Évènements › ATM2 CDG | Opérations Évènements › Approbation du Dossier d’Orientation › Début d’arrêt technique majeur n° 2 › Fin d’arrêt technique majeur n° 2 › Lancement en préparation | Début d’arrêt technique majeur n° 2 › Fin d’arrêt technique majeur n° 2 | Dates › 2010 › mars 2017 › octobre 2018 › novembre 2021 |  |  |  |  | Références | Références › 2010 › 2016 › 2017 › 2021 | initiales |  |  |  |
+| Opérations Évènements › ATM2 CDG | Opérations Évènements › Approbation du Dossier d’Orientation › Début d’arrêt technique majeur n° 2 › Fin d’arrêt technique majeur n° 2 › Lancement en préparation | Début d’arrêt technique majeur n° 2 › Fin d’arrêt technique majeur n° 2 | Dates › 2010 mars 2017 octobre 2018 novembre 2021 |  |  |  |  | Références | Références › 2010 › 2016 › 2017 › 2021 | initiales |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ATM3 CDG | Lancement en réalisation |  | septembre 2023 |  |  |  |  |  | 2023 |  |  |  |  |
 |  | Lancement en préparation |  | 2018 |  |  |  |  |  | 2018 |  |  |  |  |
@@ -19734,7 +19734,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p421-t234 pages=421 -->
 4.1 - Calendrier
 
-| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates › mars 2005 › avril 2013 › décembre 2015 › novembre 2015 | Références initiales › 2009 › Novembre 2015 |
+| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates mars 2005 avril 2013 décembre 2015 novembre 2015 | Références initiales › 2009 › Novembre 2015 |
 | --- | --- | --- | --- |
 | TIGRE Standard 3 | Lancement du stade d’orientation | avril 2015 | Avril 2015 |
 | › | Lancement du stade d’élaboration | mai 2018 | - |
@@ -22946,7 +22946,7 @@ II – CIBLE
 <!-- /tableau -->
 
 <!-- tableau id=p478-t400 pages=478 -->
-| Opérations › Lutte anti-drones › Opérations | Lancement | Événements › en réalisation incrément 0 › en réalisation incrément 1 › C/L | Événements › en réalisation incrément 0 › en réalisation incrément 1 | en réalisation incrément 0 › en réalisation incrément 1 | en réalisation incrément 0 › en réalisation incrément 1 › Avant 2022 | en réalisation incrément 0 › en réalisation incrément 1 › Avant 2022 |  |  | Dates › mars 2021 › avril 2022 › 2022 | Dates › mars 2021 › avril 2022 › 2022 |  |  | 2023 |  | Références initiales › mars › avril 2022 › Après 2023 | Références initiales › 2021 › avril 2022 › Après 2023 | Références initiales › Cible totale |
+| Opérations › Lutte anti-drones › Opérations | Lancement | Événements en réalisation incrément 0 en réalisation incrément 1 › C/L | Événements en réalisation incrément 0 en réalisation incrément 1 | en réalisation incrément 0 en réalisation incrément 1 | en réalisation incrément 0 en réalisation incrément 1 › Avant 2022 | en réalisation incrément 0 en réalisation incrément 1 › Avant 2022 |  |  | Dates mars 2021 avril 2022 › 2022 | Dates mars 2021 avril 2022 › 2022 |  |  | 2023 |  | Références initiales › mars avril 2022 › Après 2023 | Références initiales › 2021 avril 2022 › Après 2023 | Références initiales › Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Commandes |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  | 3 |
 | LAD (Incrément 0) - Systèmes BASSALT |  | Livraisons |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  | 3 |

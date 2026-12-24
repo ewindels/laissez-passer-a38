@@ -335,7 +335,7 @@ financières
 <!-- tableau id=p017-t255 pages=17 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 30 000 |  |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 300 000 |  |
@@ -347,7 +347,7 @@ financières
 <!-- tableau id=p017-t416 pages=17 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 30 000 |  |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 300 000 |  |
@@ -403,7 +403,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p020-t311 pages=20 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -419,7 +419,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p020-t533 pages=20 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -561,7 +561,7 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- tableau id=p027-t254 pages=27 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -572,7 +572,7 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- tableau id=p027-t387 pages=27 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -588,7 +588,7 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- tableau id=p028-t255 pages=28 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -599,7 +599,7 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- tableau id=p028-t387 pages=28 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -839,7 +839,7 @@ Il n’est pas prévu de nouveaux engagements budgétaires en 2014 mais le compt
 <!-- tableau id=p036-t254 pages=36 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 0 |  |
 | 03 | Fonds de soutien à la filière automobile | 0 |  |
@@ -851,7 +851,7 @@ Il n’est pas prévu de nouveaux engagements budgétaires en 2014 mais le compt
 <!-- tableau id=p036-t407 pages=36 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 0 |  |
 | 03 | Fonds de soutien à la filière automobile | 0 |  |
@@ -868,7 +868,7 @@ Il n’est pas prévu de nouveaux engagements budgétaires en 2014 mais le compt
 <!-- tableau id=p037-t255 pages=37 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile |  |  |
 | 03 | Fonds de soutien à la filière automobile | 15 000 000 |  |
@@ -880,7 +880,7 @@ Il n’est pas prévu de nouveaux engagements budgétaires en 2014 mais le compt
 <!-- tableau id=p037-t408 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile |  |  |
 | 03 | Fonds de soutien à la filière automobile | 15 000 000 |  |
@@ -937,7 +937,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p040-t311 pages=40 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2014 | CP demandés sur AE nouvelles en 2014 | Estimation des CP 2015 sur AE nouvelles en 2014 | Estimation des CP 2016 sur AE nouvelles en 2014 | Estimation des CP au-delà de 2016 |
@@ -951,7 +951,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p040-t533 pages=40 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 0 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -1360,7 +1360,7 @@ L’action « Prêts aux projets territoriaux intégrés pour la transition éne
 <!-- tableau id=p054-t236 pages=54 -->
 TYPE DE VERSEMENT DE L’ÉTAT
 
-| Opérateurs | Dotations › consommables | Dotations non › consommables | Prêts | Avances › remboursables | Prises de › participation | Total › pour 2014 |
+| Opérateurs | Dotations consommables | Dotations non consommables | Prêts | Avances remboursables | Prises de participation | Total pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Caisse des dépôts et consignations |  |  | 40 000 000 |  |  | 40 000 000 |
 | EPIC BPI-Groupe |  |  | 960 000 000 |  |  | 960 000 000 |

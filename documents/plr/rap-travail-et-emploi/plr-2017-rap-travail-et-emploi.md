@@ -504,7 +504,7 @@ En proportion, la dépense déversée par le programme 155 vers les programmes d
 <!-- tableau id=p020-t271 pages=20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 102 – Accès et retour à l'emploi | 7 688 301 |  | \+111 552 | 7 799 853 | \+1,5 % | 7 784 509 | \+0,2 % |
 | › 102_01 – Amélioration de l’efficacité du service public de l’emploi | 2 843 453 |  | \+39 001 | 2 882 454 | \+1,4 % | 3 043 046 | -5,3 % |
@@ -1759,7 +1759,7 @@ Cette différence s’explique par un nombre de bénéficiaires plus important q
 <!-- tableau id=p052-t216 pages=52 -->
 f) L’allocation fonds intermittents
 
-| Allocation fonds intermittents › dont allocations de professionnalisation et de solidarité (APS) : | LFI 2017 › dont allocations de professionnalisation et de solidarité (APS) : | Réalisé 2017 |
+| Allocation fonds intermittents dont allocations de professionnalisation et de solidarité (APS) : | LFI 2017 dont allocations de professionnalisation et de solidarité (APS) : | Réalisé 2017 |
 | --- | --- | --- |
 | Effectifs (1) | 73 | 16 |
 | Taux journalier moyen 2017 (2) | 34€ | 33,30 € |
@@ -6899,7 +6899,7 @@ Le périmètre de cet indicateur comprend les marchés des programmes de la miss
 <!-- tableau id=p190-t677 pages=190 -->
 (du point de vue du contribuable)
 
-| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2015 Réalisation › s.o. | 2016 Réalisation › s.o. | 2017 Prévision PAP 2017 › s.o. | 2017 Prévision actualisée PAP 2018 › s.o. | 2017 Réalisation › s.o. | 2017 Cible PAP 2017 › s.o. |
+| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée PAP 2018 s.o. | 2017 Réalisation s.o. | 2017 Cible PAP 2017 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart calendaire agrégé (projets informatiques) | % | n.d. | 43 | 10 | 0 | s.o. | 10 |
 | Taux d'écart budgétaire agrégé (projets informatiques) | % | n.d. | 12.6 | 5 | 0 | s.o. | 5 |

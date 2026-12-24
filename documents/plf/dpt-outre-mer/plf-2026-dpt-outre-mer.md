@@ -5397,7 +5397,7 @@ De ce fait c’est un niveau de zéro charges patronales qui est atteint au nive
 Dans ce cadre, pour un salarié rémunéré au niveau de 2 SMIC, l’aide financière accordée chaque mois à l’employeur au titre des exonérations de charges patronales LODEOM s’inscrit en 2025 entre 447,28 €, à 1 431,71 € selon le régime dont il relève (cf. tableau ci-après).
 
 <!-- tableau id=p195-t269 pages=195 -->
-| SMIC › brut | Montant › salaire brut | Exos droit › commun | Exos proportionnelles › (bandeaux) › Famille | Exos proportionnelles › (bandeaux) › Maladie | Exos outre-mer - › Régimede › compétitivité › Montant | Exos outre-mer - › Régimede › compétitivité › Écart droit | Exos outre-mer - Régime › decompétitivité › renforcée › Montant | Exos outre-mer - Régime › decompétitivité › renforcée › Écart droit | Exos outre-mer - Régime › Innovation et croissance › Montant | Exos outre-mer - Régime › Innovation et croissance › Écart droit |
+| SMIC brut | Montant salaire brut | Exos droit commun | Exos proportionnelles (bandeaux) › Famille | Exos proportionnelles (bandeaux) › Maladie | Exos outre-mer - › Régimede compétitivité › Montant | Exos outre-mer - › Régimede compétitivité › Écart droit | Exos outre-mer - Régime › decompétitivité renforcée › Montant | Exos outre-mer - Régime › decompétitivité renforcée › Écart droit | Exos outre-mer - Régime › Innovation et croissance › Montant | Exos outre-mer - Régime › Innovation et croissance › Écart droit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | (1,80 %) | (6 %) | exos | commun | exos | commun | exos | commun |
 | 1 | 1 801,80 € | 715,86 € | 32,43 € | 108,11 € | 715,86 € | 0,00 € | 715,86 € | 0,00 € | 715,86 € | 0,00 € |
@@ -5626,7 +5626,7 @@ Tableau A – Compléments de rémunération 2024 dans les DOM par missions et p
 <!-- tableau id=p203-t670 pages=203-205 -->
 Tableau B – Compléments de rémunération 2024 dans les COM par missions et programmes :
 
-| Mission | Numéro et intitulé du programme | Numéro et intitulé du programme | Nouvelle- › Calédonie | Polynésie | Saint-Pierre-Et- › Miquelon | Wallis-et- › Futuna | Total COM |
+| Mission | Numéro et intitulé du programme | Numéro et intitulé du programme | Nouvelle-Calédonie | Polynésie | Saint-Pierre-Et-Miquelon | Wallis-et-Futuna | Total COM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | 105 | Action de la France en Europe et dans le monde | 99 639 | 47 498 |  |  | 147 137 |
 | Administration | 354 | Administration territoriale de l’État | 4 175 228 | 4 371 771 | 957 377 | 2 916 425 | 12 420 801 |
@@ -5944,7 +5944,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible ; so : sa
 <!-- tableau id=p214-t400 pages=214 -->
 Tableaux K et L : nombre de pensions assorties de l’itr entre 2010 et le 1er juiN 2025
 
-|  | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2025 |
+|  | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2025 | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif au 31/12 (sauf |  |  |  |  |  |  |
 | › | Nouvelle-Calédonie et îles Wallis-et-Futuna | Polynésie française | La Réunion | Saint-Pierre-et-Miquelon | Mayotte | Total |
@@ -6127,7 +6127,7 @@ En 2025, les départements d’outre-mer sont prélevés à hauteur de 10,14 M�
 <!-- entete-page: 220 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p220-t113 pages=220 -->
-|  | Population DGF 2025 | Produits DMTO 2024 › (art. 1594 A et 1595 CGI) | Prélèvement 2025 | Reversement 2025 | Solde 2025 | Solde 2024 |
+|  | Population DGF 2025 | Produits DMTO 2024 (art. 1594 A et 1595 CGI) | Prélèvement 2025 | Reversement 2025 | Solde 2025 | Solde 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | GUADELOUPE | 407 729 | 27 295 115 | 1 817 252 | 35 243 113 | 33 425 861 | 38 567 194 |
 | MARTINIQUE | 376005 | 24 674 673 | 1 640 842 | 19 758 547 | 18 117 705 | 26 615 651 |

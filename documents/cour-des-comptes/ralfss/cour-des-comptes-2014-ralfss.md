@@ -2742,7 +2742,7 @@ Comme les années précédentes, une sous-exécution est constatée, mais limit�
 <!-- tableau id=p116-t419 pages=116 -->
 En M€
 
-|  | ONDAM › Montants fixés par arrêtés | Personnes âgées › Montants fixés par arrêtés | Personnes › handicapées › Montants fixés par arrêtés | Sous-consommation |
+|  | ONDAM › Montants fixés par arrêtés | Personnes âgées › Montants fixés par arrêtés | Personnes handicapées › Montants fixés par arrêtés | Sous-consommation |
 | --- | --- | --- | --- | --- |
 | 2013 | 17 124 | 8 388 | 8 736 | 100 |
 | 2012 | 17 628 | 8 925 | 8 703 | 173 |
@@ -2887,7 +2887,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE EFFICACITÉ RÉDU
 <!-- tableau id=p121-t201 pages=121 -->
 En M€
 
-| Sous-objectifs (2013 / 2012) | Composantes |  | ONDAM › réalisé › 2013 | ONDAM › objectifs › 2013 | ONDAM › exécuté › 2012 | ONDAM › base votée › pour 2013 | ONDAM › objectifs › 2012 |
+| Sous-objectifs (2013 / 2012) | Composantes |  | ONDAM › réalisé › 2013 | ONDAM › objectifs › 2013 | ONDAM › exécuté › 2012 | ONDAM › base votée pour 2013 | ONDAM › objectifs › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville |  |  | 79 446 | 80 549 | 77 900 | 78 522 | 78 900 |
 | Établissements de santé tarifés à l'activité |  |  | 56 650 | 56 657 |  | 55 356 | 55 356 |
@@ -5146,7 +5146,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE-MALADIE POUR LES SOINS DE VILLE
 <!-- tableau id=p233-t204 pages=233 -->
 en M€
 
-|  | Économies › directes / indirectes | Économies › directes / indirectes | Économies › directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
+|  | Économies directes / indirectes | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville |  | Directes | Baisse de tarifs de certains professionnels de santé | 260 |  | 217 |  | 200 |  | 202 |  | 240 |  | 188 |  |
 | › |  |  | Baisse de prix (médicaments et produits de santé) | 980 |  | 974 |  | 500 |  | 525 |  | 600 |  | 673 |  |

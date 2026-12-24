@@ -1709,7 +1709,7 @@ Direction de la communication du porte-parolat.
 <!-- tableau id=p055-t604 pages=55 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés, en ETP › (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés, en ETP › (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés, en ETP › (inclus dans le plafond d'emplois) › Total |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
 |  | ETP | 14 395 | 824 | 15 219 |
 | › Effectifs gérants administrants et gérants | 337,8 | 2,35% | 40,97% | 2,22% |
@@ -1888,7 +1888,7 @@ Parc domanial : le parc domanial est constitué de biens contrôlés et non cont
 <!-- tableau id=p061-t173 pages=61 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 855 390 007 |  |  | 1 713 070 830 |  |
 |  | 1 322 538 483 |  |  | 1 180 219 306 |  |
@@ -2926,7 +2926,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p084-t168 pages=84 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de l’action diplomatique | 82 032 328 | \+77 537 012 |  | 159 569 340 | 167 368 212 |
 | Action européenne | 49 634 403 | \+2 629 342 |  | 52 263 745 | 50 587 777 |
@@ -3846,7 +3846,7 @@ Les bourses et financements engagés pour la prise en charge des élèves ont é
 <!-- tableau id=p111-t478 pages=111 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 139 | 138 | -1 | 8 130 340 |
 | Titulaires et CDI dans le réseau | 85 | 66 | -19 | 7 221 957 |
@@ -3873,7 +3873,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p112-t147 pages=112 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties › prévues | dont départs en retraite | dont autres › départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale |  |  |  | 72 |  | 0 |
 | Titulaires et CDI dans le réseau |  |  |  |  |  | 0 |
@@ -3998,7 +3998,7 @@ Ces établissements se différencient des précédents par leur secteur d’inte
 <!-- tableau id=p114-t636 pages=114 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés, en ETP › (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés, en ETP › (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés, en ETP › (inclus dans le plafond d'emplois) › Total |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
 |  | ETP | 14 395 | 824 | 15 219 |
 | Effectifs gérants administrants et gérants | 337,8 | 2,35% | 40,97% | 2,22% |
@@ -4250,7 +4250,7 @@ Les crédits de soutien sont ventilés par action et par sous-action. Ce sont de
 <!-- tableau id=p123-t173 pages=123 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 769 063 047 |  |  | 772 298 237 |  |
 |  | 679 902 103 |  |  | 683 137 293 |  |
@@ -4878,7 +4878,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p140-t405 pages=140 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -5329,7 +5329,7 @@ Dépenses de personnel concourant au programme "Diplomatie culturelle et d’inf
 <!-- tableau id=p154-t168 pages=154 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Animation du réseau | 50 302 082 | \+39 002 487 | \+19 822 898 | 109 127 467 | 106 508 633 |
 | Coopération culturelle et promotion du français (libellé modifié) | 79 321 571 | \+32 277 920 | \+16 406 790 | 128 006 281 | 135 958 042 |
@@ -5822,7 +5822,7 @@ Précisions méthodologiques
 <!-- tableau id=p173-t400 pages=173 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 529 | 523 | -6 | 27 727 538 |
 | Titulaires et CDI dans le réseau | 1 111 | 1 107 | -4 | 126 343 200 |
@@ -6092,7 +6092,7 @@ L’intégralité des crédits d’action sociale pour le périmètre du MAEE es
 <!-- tableau id=p180-t173 pages=180 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 329 349 374 |  |  | 329 755 198 |  |
 |  | 140 360 383 |  |  | 140 766 207 |  |
@@ -6459,7 +6459,7 @@ Instruction des demandes de visas
 <!-- tableau id=p191-t617 pages=191 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux Français à l’étranger | 184 550 488 |  | \+84 981 638 | 269 532 126 | 267 093 146 |
 | Accès des élèves français au réseau AEFE | 119 000 000 |  |  | 119 000 000 | 105 489 006 |
@@ -6610,7 +6610,7 @@ Il revient notamment au secrétariat général de la présidence française du G
 <!-- tableau id=p197-t254 pages=197 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Organisation du sommet du G8 | 20 000 000 |  |
 |  | (nouveau) |  |  |
@@ -6630,7 +6630,7 @@ Il revient notamment au secrétariat général de la présidence française du G
 <!-- tableau id=p197-t523 pages=197 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Organisation du sommet du G8 | 17 000 000 |  |
 |  | (nouveau) |  |  |
@@ -6835,7 +6835,7 @@ Le programme 332 ne comporte que des dépenses de titre 3. Il ne comprend pas de
 <!-- tableau id=p204-t173 pages=204 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * › (3) | AE LFI 2010 + reports 2009 vers 2010 › (1) › AE demandées pour 2011 › (4) | CP demandés sur AE antérieures à 2011 ** › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 › (6) | CP LFI 2010 + reports 2009 vers 2010 › (2) › Total des CP demandés pour 2011 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * (3) | AE LFI 2010 + reports 2009 vers 2010 (1) › AE demandées pour 2011 (4) | CP demandés sur AE antérieures à 2011 ** (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 (6) | CP LFI 2010 + reports 2009 vers 2010 (2) › Total des CP demandés pour 2011 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 60 000 000 | 10 000 000 | 40 000 000 | 50 000 000 | 20 000 000 |
 |  | 60 000 000 | 10 000 000 | 40 000 000 | 50 000 000 | 20 000 000 |

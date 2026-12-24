@@ -441,7 +441,7 @@ L’IS (-27,9 %) et la TICPE (- 18,2 %) sont les deux impôts qui reculent spont
 <!-- tableau id=p018-t243 pages=18 -->
 Tableau n° 4 :  croissance des principaux impôts en 2020 (en Md€ sauf indication contraire)
 
-|  | Exec. 2019 | Évolution › spontanée › Md€ | Évolution › spontanée › % | Mesures nouvelles | Exec 2020 |
+|  | Exec. 2019 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures nouvelles | Exec 2020 |
 | --- | --- | --- | --- | --- | --- |
 | IR | 71,7 | 1,0 | 1,4% | 1,3 | 74,0 |
 | IS | 33,5 | -9,3 | -27,9% | 12,2 | 36,3 |
@@ -829,7 +829,7 @@ D’autres impôts, de rendement plus modeste, que l’IS, la TVA et la TICPE on
 <!-- tableau id=p028-t214 pages=28 -->
 Tableau n° 9 :  impôts dont le produit brut a été touché par la crise sanitaire (en Md€ sauf indication contraire)
 
-| Libellé | 2019 | 2020 | Évolution › En › Md€ | Évolution › En % |
+| Libellé | 2019 | 2020 | Évolution › En Md€ | Évolution › En % |
 | --- | --- | --- | --- | --- |
 | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 | 0,8 | -0,3 | -26,7% |
 | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 4,7 | 3,2 | -1,4 | -30,9% |

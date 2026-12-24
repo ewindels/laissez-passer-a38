@@ -97,7 +97,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Environnement et prospective de la politique de défense | Ministre de la défense |  | 1 686 645 347 |  | 1 654 546 754 | 8 800 |  |
 | Préparation et emploi des forces |  | Ministre de la défense |  | 20 985 378 368 | 21 262 660 931 |  | 286 872 |
@@ -416,7 +416,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p018-t237 pages=18 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel | 487 638 819 | 536 797 234 | 498 411 666 | 487 638 819 | 536 797 234 | 498 411 666 |
 | › Rémunérations d’activité | 331 183 286 | 349 284 201 | 328 983 108 | 331 183 286 | 349 284 201 | 328 983 108 |
@@ -789,7 +789,7 @@ L'indicateur mesure les délais moyens de traitement des demandes d'agrément pr
 <!-- tableau id=p031-t529 pages=31 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 218 | 1 299 | 1 307 | \+8 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 942 | 958 | 948 | -10 |  |
@@ -1168,7 +1168,7 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action pour l
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 800 415 961 |  |  | 1 702 285 961 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -2475,7 +2475,7 @@ L’office national d'études et de recherches aérospatiales (ONERA) a fait l�
 <!-- tableau id=p072-t143 pages=72 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENSIETA - Ecole nationale supérieure des ingénieurs des études et techniques d’armement | 34 |  | 125 |  | 34 |  | 126 |  |
 | ENSTA - Ecole nationale supérieure de techniques avancées | 33 |  | 119 |  | 33 |  | 129 |  |
@@ -2560,7 +2560,7 @@ Diplomatie de défense
 <!-- tableau id=p074-t184 pages=74 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 3 700 000 | 0 | \+9 687 336 | \+13 387 336 | \+10 875 765 |
 | Prospective des systèmes de forces | 38 527 530 | 0 | \+5 223 867 | \+43 751 397 | \+44 926 072 |
@@ -3705,7 +3705,7 @@ La préparation opérationnelle est l'une des principales mission du responsable
 <!-- tableau id=p115-t388 pages=115 -->
 (du point de vue du citoyen)
 
-| Terre : Jours d’activité par homme (dont jours avec matériels organiques)(référence LPM:100(50)) | Unité › jours | 2005 Réalisation › 96 (40) | 2006 Réalisation › 96 (40) | 2007 Prévision PAP 2007 › 96 (46) | 2007 Prévision actualisée › 96 (46) | 2008 Prévision › 96 (46) | 2009 Cible › 96 (46) |
+| Terre : Jours d’activité par homme (dont jours avec matériels organiques)(référence LPM:100(50)) | Unité jours | 2005 Réalisation › 96 (40) | 2006 Réalisation › 96 (40) | 2007 Prévision PAP 2007 › 96 (46) | 2007 Prévision actualisée › 96 (46) | 2008 Prévision › 96 (46) | 2009 Cible › 96 (46) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Terre : Heures de vol par pilote d’hélicoptère (référence LPM:180) | Heures | 160 | 169 | 160 | 160 | 160 | 160 |
 | Air : Heures de vol par pilote de chasse | Heures | 171 | 175 | 180 | 178 | 180 | 180 |
@@ -3962,7 +3962,7 @@ Cet indicateur de qualité de service mesure la disponibilité globale des syst�
 <!-- tableau id=p123-t143 pages=123 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 2 456 | 3 114 | 2 594 | -520 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 6 587 | 6 607 | 6 811 | \+204 |  |
@@ -4567,7 +4567,7 @@ HLPM : Les paiements 2008 incluent 209,84 M€ de fonds de concours et attributi
 <!-- tableau id=p135-t173 pages=135 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 22 248 229 696 |  |  | 21 237 206 009 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -8588,7 +8588,7 @@ L’Académie de marine est le seul opérateur du programme. CONSOLIDATION DES E
 <!-- tableau id=p234-t564 pages=234 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Académie de marine - Académie de marine | 0 |  |  | 2 | 0 |  |  | 2 |
 | Totaux | 0 |  |  | 2 | 0 |  |  | 2 |
@@ -8677,7 +8677,7 @@ GENDARMERIE NATIONALE
 <!-- tableau id=p236-t184 pages=236 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 962 699 257 | \+38 389 411 | \+28 241 890 | \+1 029 330 558 | \+1 006 343 734 |
 | Préparation des forces terrestres | 9 167 083 796 | \+117 046 317 | \+1 349 284 747 | \+10 633 414 860 | \+10 366 544 550 |
@@ -8898,7 +8898,7 @@ Pour atteindre les objectifs stratégiques du programme, différents types d'ind
 <!-- tableau id=p244-t237 pages=244 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 1 726 249 504 | 1 757 996 323 |  | 1 726 249 504 | 1 757 996 323 |
 | › Rémunérations d’activité |  | 582 972 481 | 443 068 361 |  | 582 972 481 | 443 068 361 |
@@ -9223,7 +9223,7 @@ Précisions méthodologiques : Cet indicateur a pour but de mettre en évidence 
 <!-- tableau id=p255-t537 pages=255 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 1 302 | 1 313 | \+11 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 2 195 | 2 306 | \+111 |  |
@@ -9668,7 +9668,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2008
 <!-- tableau id=p267-t173 pages=267 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 846 950 036 |  |  | 3 221 041 304 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -11902,7 +11902,7 @@ PRÉPARATION ET EMPLOI DES FORCES
 <!-- tableau id=p318-t184 pages=318 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 60 456 296 | 0 | 0 | \+60 456 296 | \+51 560 557 |
 | Fonction de contrôle | 23 133 826 | 0 | 0 | \+23 133 826 | \+25 760 112 |
@@ -13149,7 +13149,7 @@ Source des données : cet indicateur est constitué à partir des informations f
 <!-- tableau id=p363-t143 pages=363 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 3 172 | 2 729 | -443 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 2 615 | 2 573 | -42 |  |
@@ -13641,7 +13641,7 @@ Le montant des engagements prévisionnels 2008 HLPM utilise 61,105 M€ de resso
 <!-- tableau id=p372-t173 pages=372 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 13 500 877 315 |  |  | 11 701 494 528 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -20900,7 +20900,7 @@ Parts étrangères et programmes civils
 <!-- tableau id=p523-t184 pages=523 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées (ancien) |  |  |  |  | 0 |
 | Équipement des forces terrestres (ancien) |  |  |  |  | 0 |

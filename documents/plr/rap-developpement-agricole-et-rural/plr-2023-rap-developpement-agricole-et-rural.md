@@ -759,7 +759,7 @@ En 2023 cette fonction support a été mobilisée à hauteur de :
 <!-- tableau id=p029-t199 pages=29 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 41 431 704 | 41 546 945 | 39 967 370 | 39 967 370 | 41 102 600 | 41 112 611 |
 | › Transferts | 41 431 704 | 41 546 945 | 39 967 370 | 39 967 370 | 41 102 600 | 41 112 611 |
@@ -1308,7 +1308,7 @@ L’exécution de 232 540 € en AE et de 140 257 € en CP couvre :
 <!-- tableau id=p048-t199 pages=48 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | FranceAgriMer (P149) | 20 663 629 | 19 782 796 | 16 593 000 | 14 104 000 | 29 178 944 | 26 935 518 |
 | › Transferts | 20 663 629 | 19 782 796 | 16 593 000 | 14 104 000 | 29 178 944 | 26 935 518 |

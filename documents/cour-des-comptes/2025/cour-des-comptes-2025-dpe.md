@@ -551,7 +551,7 @@ Or le rythme de rénovation des logements apparaît à ce stade insuffisant au r
 <!-- tableau id=p032-t208 pages=32 -->
 du parc de logements en France
 
-| Étiquette | Échéance › de la loi › Climat | Nombre de logements › en 2022 › Parc total | Nombre de logements › en 2022 › Dont locatif privé | Nombre de logements › en 2024 › Parc total | Nombre de logements › en 2024 › Dont locatif privé | Évolution 2022-2024 › Parc total | Évolution 2022-2024 › Dont locatif privé |
+| Étiquette | Échéance de la loi › Climat | Nombre de logements › en 2022 › Parc total | Nombre de logements › en 2022 › Dont locatif privé | Nombre de logements › en 2024 › Parc total | Nombre de logements › en 2024 › Dont locatif privé | Évolution 2022-2024 › Parc total | Évolution 2022-2024 › Dont locatif privé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | et résilience |  |  |  |  |  |  |
 | G | 1er janvier 2025 | 2 989 000 | 673 000 | 2 547 000 | 567 000 | - 442 000 | - 107 000 |
@@ -1158,7 +1158,7 @@ En 2023, les manquements constatés à la suite des opérations de surveillance 
 <!-- tableau id=p064-t210 pages=64 -->
 des diagnostiqueurs certifiés par les OCDI en 2023
 
-| Opérations › de surveillance › Surveillance documentaire | Opérations › de surveillance › Contrôle sur ouvrage | Suspensions de certification › Suite à une opération de surveillance | Suspensions de certification › Non réalisation des contrôles et/ou formations | Suspensions de certification › Cessation d’activité | Retraits de certification › Usage frauduleux de la certification | Retraits de certification › Suite à une sanction | Retraits de certification › Cessation d’activité |
+| Opérations de surveillance › Surveillance documentaire | Opérations de surveillance › Contrôle sur ouvrage | Suspensions de certification › Suite à une opération de surveillance | Suspensions de certification › Non réalisation des contrôles et/ou formations | Suspensions de certification › Cessation d’activité | Retraits de certification › Usage frauduleux de la certification | Retraits de certification › Suite à une sanction | Retraits de certification › Cessation d’activité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2882 | 937 | 120 | 875 | 54 | 7 | 177 | 508 |
 | Dont non validés initialement |  |  |  |  |  |  |  |

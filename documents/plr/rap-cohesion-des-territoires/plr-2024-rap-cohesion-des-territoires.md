@@ -1072,7 +1072,7 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- tableau id=p035-t136 pages=35 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  | 664 432 |  | 664 432 |  |  |  |  |
 | 28/11/2024 |  | 2 060 866 |  | 2 060 866 |  |  |  |  |
@@ -1704,7 +1704,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p056-t199 pages=56 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | EPIDE - Etablissement pour l'insertion dans l'emploi (P102) |  |  |  |  | 48 100 | 48 100 |
 | › Transferts |  |  |  |  | 48 100 | 48 100 |
@@ -3221,7 +3221,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p101-t407 pages=101 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/2024 |  | 3 000 |  | 3 000 |  |  |  |  |
 | 04/2024 |  | 429 817 113 |  |  |  |  |  |  |
@@ -3283,7 +3283,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p102-t421 pages=102 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  | 272 000 |  | 74 352 014 |  |  |  |  |
 | 28/11/2024 |  |  |  | 48 263 112 |  |  |  |  |
@@ -3457,7 +3457,7 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2
 <!-- tableau id=p111-t254 pages=111 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Construction locative et amélioration du parc | Prévision LFI |  | 414 988 760 | 956 659 140 |  | 74 788 760 | 358 866 817 |
 | + | Consommation |  | 606 023 245 | 606 023 245 |  | 308 396 750 | 308 396 750 |
@@ -4566,7 +4566,7 @@ Au total, 101,2 M€ de CP ont été consommés en 2024. Le reste des crédits n
 <!-- tableau id=p144-t199 pages=144-145 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) |  |  |  |  | 42 857 | 42 857 |
 | › Transferts |  |  |  |  | 42 857 | 42 857 |
@@ -4620,7 +4620,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 <!-- tableau id=p145-t334 pages=145 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANAH - Agence nationale de l'habitat | 0 | 214 | 10 | 0 | 6 | 0 |
 | + | 0 | 287 | 0 | 0 | 0 | 0 |
@@ -4724,7 +4724,7 @@ Les dépenses d’investissement s’élèvent à 29,9 M€ en AE et 25,4 M€ e
 <!-- tableau id=p149-t409 pages=149 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie |  | 541 000 |  |  |  |  |
 | › Transferts |  | 541 000 |  |  |  |  |
@@ -6051,7 +6051,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p182-t175 pages=182 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/2024 |  | 15 689 |  | 15 689 |  |  |  |  |
 | 07/2024 |  | 10 506 756 |  | 10 506 756 |  |  |  |  |
@@ -6333,7 +6333,7 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 <!-- /tableau -->
 
 <!-- tableau id=p190-t313 pages=190 unite="(en ETPT)" -->
-| Catégorie d'emplois | Mesures › de périmètre › en LFI › (6) | Mesures › de transfert › en LFI › (7) | Corrections › techniques › (8) | Impact des › schémas d'emplois › pour 2024 › (5-4)-(2-1)-(6+7+8) | dont extension en › année pleine du › schéma d'emplois › 2023 sur 2024 | dont impact du › schéma d'emplois › 2024 sur 2024 |
+| Catégorie d'emplois | Mesures › de périmètre en LFI (6) | Mesures › de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2024 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois › 2023 sur 2024 | dont impact du schéma d'emplois › 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1052 – Catégorie A | 0,00 | 0,00 | \+68,91 | 0,00 | 0,00 | 0,00 |
 | Total | 0,00 | 0,00 | \+68,91 | 0,00 | 0,00 | 0,00 |
@@ -6370,7 +6370,7 @@ Les chefs de projets « Villages d’Avenir » sont rémunérés directement sur
 <!-- tableau id=p191-t192 pages=191 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2024 | dont extension › en année pleine › du schéma › d'emplois › 2023 sur 2024 | dont impact › du schéma › d'emplois › 2024 sur 2024 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2024 | dont extension en année pleine du schéma d'emplois › 2023 sur 2024 | dont impact du schéma d'emplois › 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services départementaux | 100,00 | 61,91 | 0,00 | 0,00 | \+68,91 | 0,00 | 0,00 | 0,00 |
 | Total | 100,00 | 61,91 | 0,00 | 0,00 | \+68,91 | 0,00 | 0,00 | 0,00 |
@@ -7013,7 +7013,7 @@ Pacte État-métropoles (0,25 M€ en CP) Le Pacte État-métropoles a été sig
 <!-- tableau id=p209-t199 pages=209-210 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) | 68 427 768 | 68 427 768 | 85 261 442 | 85 261 442 | 86 655 710 | 86 655 710 |
 | › Subventions pour charges de service public | 62 597 768 | 62 597 768 | 81 461 442 | 81 461 442 | 77 205 710 | 77 205 710 |
@@ -7109,7 +7109,7 @@ Au total, un montant de 86,6 M€, dont 77,2 M€ au titre de la SCSP et 9,4 M�
 <!-- tableau id=p211-t232 pages=211 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires | 0 | 336 | 18 | 0 | 0 | 0 |
 | + | 0 | 371 | 8 | 0 | 0 | 0 |
@@ -7172,7 +7172,7 @@ L’action d’accompagnement de l’agence en matière d’ingénierie a pris p
 <!-- tableau id=p213-t230 pages=213 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P134 – Développement des entreprises et régulations | 39 700 | 10 500 |  |  |  | 14 200 |
 | › Transferts | 39 700 | 10 500 |  |  |  | 14 200 |
@@ -7880,7 +7880,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p230-t661 pages=230 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04/2024 |  | 20 000 |  | 20 000 |  |  |  |  |
 | 06/2024 |  | 500 000 |  | 500 000 |  |  |  |  |
@@ -8145,7 +8145,7 @@ Les délégués du préfet étant systématiquement mis à disposition par d’a
 <!-- tableau id=p238-t492 pages=238 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2024 | dont extension › en année pleine › du schéma › d'emplois › 2023 sur 2024 | dont impact › du schéma › d'emplois › 2024 sur 2024 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2024 | dont extension en année pleine du schéma d'emplois › 2023 sur 2024 | dont impact du schéma d'emplois › 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services départementaux | 291,00 | 0,47 | 0,00 | 0,00 | -6,41 | 0,00 | 0,00 | 0,00 |
 | Total | 291,00 | 0,47 | 0,00 | 0,00 | -6,41 | 0,00 | 0,00 | 0,00 |
@@ -8794,7 +8794,7 @@ Ce programme, pour lequel les 25 projets ont été conventionnés entre 2010 et 
 <!-- tableau id=p255-t199 pages=255-257 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) |  | 664 500 |  |  | 340 000 | 340 000 |
 | › Transferts |  | 664 500 |  |  | 340 000 | 340 000 |
@@ -9026,7 +9026,7 @@ L’ensemble de ces sous-indicateurs sont désormais remplacés par deux autres 
 <!-- tableau id=p263-t424 pages=263 -->
 (du point de vue du citoyen)
 
-| Tonnage de déchets éliminés en ISDND (installation de stockage des déchets non dangereux) | Unité › Nb | 2022 Réalisation › Sans objet | 2023 Réalisation › Sans objet | 2024 Cible › sans objet | 2024 Réalisation › Sans objet | Atteinte de la cible › donnée non renseignée | 2025 Cible › sans objet |
+| Tonnage de déchets éliminés en ISDND (installation de stockage des déchets non dangereux) | Unité › Nb | 2022 Réalisation › Sans objet | 2023 Réalisation › Sans objet | 2024 Cible sans objet | 2024 Réalisation › Sans objet | Atteinte de la cible donnée non renseignée | 2025 Cible sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de locaux raccordés à la fibre optique | Nb | 113 560 | 149 650 | Sans objet | Sans objet | donnée non renseignée | sans objet |
 | Nombre de passagers transportés par le téléporté d'Ajaccio | Nb | Sans objet | Sans objet | sans objet | Sans objet | donnée non renseignée | sans objet |
@@ -9305,7 +9305,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p270-t394 pages=270 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04/2024 |  | 33 988 650 |  |  |  |  |  |  |
 | 06/2024 |  |  |  | 38 840 000 |  |  |  |  |
@@ -9368,7 +9368,7 @@ DECRETS D'ANNULATION
 <!-- tableau id=p271-t393 pages=271 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  | 7 415 800 |  | 18 795 800 |  |  |  |  |
 | 28/11/2024 |  | 7 122 222 |  | 1 497 222 |  |  |  |  |
@@ -9422,7 +9422,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p273-t254 pages=273 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 1 885 122 | 1 885 122 |  | 1 866 265 | 1 866 265 |
 | + | Consommation |  | 5 872 702 | 5 872 702 |  | 6 382 171 | 6 382 171 |
@@ -10240,7 +10240,7 @@ En 2024, le ramassage des sargasses a été efficace sur les deux collectivités
 <!-- tableau id=p293-t199 pages=293 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 1 203 042 | 1 308 733 |  |  | 53 867 | 1 396 028 |
 | › Transferts | 1 203 042 | 1 308 733 |  |  | 53 867 | 1 396 028 |

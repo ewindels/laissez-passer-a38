@@ -2557,7 +2557,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p072-t114 pages=72 -->
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation2020 › Musée du Louvre | ETPT rémunérés par ce programme ou d'autres › programmes 0 0 0 | ETPT rémunérés par les opérateurs › sous plafond * › 1 976 1 984 1 898 | ETPT rémunérés par les opérateurs › hors plafond › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par les opérateurs › dont contrats aidés › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par les opérateurs › dont apprentis › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par d'autres collectivités › 0 0 3 |
+| Opérateur Réalisation 2019 Prévision 2020 Réalisation2020 › Musée du Louvre | ETPT rémunérés par ce programme ou d'autres programmes 0 0 0 | ETPT rémunérés par les opérateurs › sous plafond * › 1 976 1 984 1 898 | ETPT rémunérés par les opérateurs › hors plafond › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par les opérateurs › dont contrats aidés › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par les opérateurs › dont apprentis › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par d'autres collectivités › 0 0 3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Musée Guimet | 110 | 50 | 5 | 1 | 4 | 0 |
 | + | 118 | 47 | 8 | 0 | 3 | 0 |

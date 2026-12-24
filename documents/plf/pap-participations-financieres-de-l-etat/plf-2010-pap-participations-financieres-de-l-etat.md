@@ -275,7 +275,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p017-t254 pages=17 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 890 000 000 | 890 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |
@@ -290,7 +290,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p017-t489 pages=17 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 890 000 000 | 890 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |
@@ -310,7 +310,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p018-t255 pages=18 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 880 000 000 | 880 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |
@@ -325,7 +325,7 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- tableau id=p018-t489 pages=18 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 880 000 000 | 880 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |
@@ -522,7 +522,7 @@ Explication sur la construction de l’indicateur : le résultat opérationnel e
 Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques), aux normes IFRS. Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre.
 
 <!-- tableau id=p025-t386 pages=25 -->
-|  | Défense › 2008 | Défense › 2007 retraité *** | 2008 | Infrastructures › de transport | Infrastructures › de transport › 2008 hors impact RFF | Infrastructures › de transport › 2007 retraité *** | Opérateurs › de transport › 2008 | Opérateurs › de transport › 2007 retraité *** | Énergie › 2008 | Énergie › 2008 hors GDF Suez* | Énergie › 2007 retraité hors Gaz de France** | Énergie › 2007 retraité *** | Médias › 2008 | Médias › 2007 retraité *** | Services › 2008 | Services › 2007 retraité *** |
+|  | Défense › 2008 | Défense › 2007 retraité *** | 2008 | Infrastructures de transport | Infrastructures de transport › 2008 hors impact RFF | Infrastructures de transport › 2007 retraité *** | Opérateurs de transport › 2008 | Opérateurs de transport › 2007 retraité *** | Énergie › 2008 | Énergie › 2008 hors GDF Suez* | Énergie › 2007 retraité hors Gaz de France** | Énergie › 2007 retraité *** | Médias › 2008 | Médias › 2007 retraité *** | Services › 2008 | Services › 2007 retraité *** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rentabilité opérationnelle des capitaux employés | na | na |  | 30,9% | 1,1% | 3,9% | 5,2% | 9,4% | 27,4% | 20,6% | 15,3% | 15,5% | -21,2% | 4,3% | 13,1% | 19,2% |
 
@@ -582,7 +582,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 <!-- tableau id=p027-t143 pages=27 -->
 Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique supra).
 
-|  | Défense › 2008 | Défense › 2007 retraité *** | 2008 | Infrastructures › de transport | Infrastructures › de transport › 2008 hors impact RFF | Infrastructures › de transport › 2007 retraité *** | Opérateurs › de transport › 2008 | Opérateurs › de transport › 2007 retraité *** | Énergie › 2008 | Énergie › 2008 hors GDF Suez* | Énergie › 2007 retraité hors Gaz de France ** | Énergie › 2007 retraité *** | Médias › 2008 | Médias › 2007 retraité *** | Services › 2008 | Services › 2007 retraité *** |
+|  | Défense › 2008 | Défense › 2007 retraité *** | 2008 | Infrastructures de transport | Infrastructures de transport › 2008 hors impact RFF | Infrastructures de transport › 2007 retraité *** | Opérateurs de transport › 2008 | Opérateurs de transport › 2007 retraité *** | Énergie › 2008 | Énergie › 2008 hors GDF Suez* | Énergie › 2007 retraité hors Gaz de France ** | Énergie › 2007 retraité *** | Médias › 2008 | Médias › 2007 retraité *** | Services › 2008 | Services › 2007 retraité *** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Marge opérationnelle | 6,3% | 11,8% |  | 135,2% | 3,4% | 14,4% | 4,0% | 7,2% | 12,0% | 11,1% | 15,4% | 15,1% | -3,8% | 0,7% | 4,2% | 6,2% |
 <!-- /tableau -->
@@ -733,7 +733,7 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- tableau id=p032-t173 pages=32 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 838 207 265 |  |  | 4 839 178 525 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -927,7 +927,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p039-t254 pages=39 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -938,7 +938,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p039-t387 pages=39 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -954,7 +954,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p040-t255 pages=40 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -965,7 +965,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p040-t387 pages=40 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -1113,7 +1113,7 @@ Source des données : Bloomberg, Consensus Forecast et AFT. Pour information com
 <!-- tableau id=p048-t173 pages=48 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 162 688 297 |  |  | 4 162 688 297 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |

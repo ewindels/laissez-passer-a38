@@ -750,7 +750,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 <!-- tableau id=p024-t336 pages=24 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110211 | Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | 30 | 30 | 30 |
 |  | Impôt sur le revenu |  |  |  |
@@ -782,7 +782,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 58 540 081 | 56 187 162 | 81 256 527 | 57 303 964 | 80 089 849 |
 | 02 | Fiscalité des PME | 1 655 373 315 | 1 654 863 300 | 2 574 348 346 | 1 674 231 182 | 2 603 447 297 |
@@ -1258,7 +1258,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p038-t684 pages=38 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 1 921 | 1 953 |  | 2 512 | \+559 | 319 744 934 |
 | Catégorie A | 28 331 | 28 499 |  | 27 772 | -727 | 1 945 847 539 |
@@ -1495,7 +1495,7 @@ PROGRAMME HELIOS
 <!-- /tableau -->
 
 <!-- tableau id=p045-t290 pages=45 unite="(En millions d’euros)" -->
-| Consommations hors titre 2 | 2006 et › avant › (réalisé) * | 2007 * | 2008 * | 2009 * | 2010 * | 2011 et › après * | Total achevé |
+| Consommations hors titre 2 | 2006 et avant (réalisé) * | 2007 * | 2008 * | 2009 * | 2010 * | 2011 et après * | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE (prévision actualisée à mi-2007) | 92,89 | 5,46 | - | - | - | - | 98,35 |
 | AE (prévision exploitant l’exécution | 96,37 | 1,11 | 0,87 | - | - | - | 98,35 |
@@ -2474,7 +2474,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p066-t532 pages=66 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Fiscalité des grandes entreprises | 56 187 162 | \+22 994 361 | 79 181 523 | \+3 953 925 | -1 295 280 |
 | Fiscalité des PME | 1 654 863 300 | \+843 570 947 | 2 498 434 247 | \+5 047 894 | \+5 933 454 |
@@ -2502,7 +2502,7 @@ Elle concerne en premier lieu, les dépenses correspondant à des fonctions tran
 A l’analyse, il apparaît que la prévision effectuée en PLF 2007 après ventilation interne des dépenses polyvalentes et de soutien était pertinente puisque les écarts constatés en gestion ne sont pas significatifs. En outre, l’origine de ces écarts ne provient pas d’évolutions dans le dispositif de déversement mais est uniquement consécutive aux nécessaires ajustements liés à la gestion. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p067-t493 pages=67 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Fiscalité des grandes entreprises | 79 181 523 | \+2 075 004 | 81 256 527 | \+4 198 703 | -1 138 075 |
 | Fiscalité des PME | 2 498 434 247 | \+75 914 099 | 2 574 348 346 | -361 782 | \+11 471 228 |
@@ -2755,7 +2755,7 @@ Le programme « conduite et pilotage des politiques économique et financière �
 <!-- tableau id=p077-t255 pages=77 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | Prévision LFI 2006 | 161 978 097 | 144 795 064 | 5 954 325 |  |  | 312 727 486 | 312 727 486 |
 | + |  | Consommation 2006 | 158 232 709 | 135 645 597 | 4 575 922 | 1 092 439 | 451 935 |  | 299 998 602 |
@@ -2776,7 +2776,7 @@ Le programme « conduite et pilotage des politiques économique et financière �
 <!-- tableau id=p077-t488 pages=77 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | Prévision LFI 2006 | 161 978 097 | 144 795 064 | 8 534 325 |  |  | 315 307 486 | 315 307 486 |
 | + |  | Consommation 2006 | 158 232 709 | 129 968 461 | 4 858 665 | 1 092 439 | 623 290 |  | 294 775 564 |
@@ -3004,7 +3004,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p084-t236 pages=84 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 289 691 725 | 283 999 982 | 152 410 726 | 289 551 567 | 153 955 903 |
 | 02 | Expertise, audit, évaluation et contrôle | 65 260 898 | 65 260 898 | 81 010 965 | 65 074 031 | 81 038 931 |
@@ -3362,7 +3362,7 @@ Une opération de fongibilité asymétrique (non prise en compte dans les soldes
 <!-- tableau id=p096-t143 pages=96 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 729 | 723 |  | 714 | -9 | 96 686 952 |
 | Catégorie A | 1 124 | 1 014 |  | 1 128 | \+114 | 84 349 396 |
@@ -4181,7 +4181,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p118-t489 pages=118 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Etat-major, médiation et politiques transversales | 283 999 982 | \+46 537 868 | 330 537 850 | -23 687 808 | -9 832 649 |
 | Expertise, audit, évaluation et contrôle | 65 260 898 | \+15 750 067 | 81 010 965 | -468 735 | \+12 663 308 |
@@ -4203,7 +4203,7 @@ Avertissement : la comptabilité d’analyse du coût des actions est présenté
 La diminution constatée de 5,06 % (- 39 175 168 €) après ventilation interne entre dépenses exécutées et prévision 2007 du programme 218 résulte de l’évolution des ressources disponibles (mises en réserve effectuées tant en titre 2, qu’en hors titre 2, mouvements ayant affecté les dotations du programme en cours d’année), L’augmentation de 6,93 % (47 616 957 €) après ventilation interne entre dépenses exécutées 2007 et 2006 s’explique notamment par l’élargissement du périmètre des corps de contrôle de l’action 02 « Expertise, audit, évaluation et contrôle (SCOSA – CCCOP) et de l’intégration dans l’action 05 « Prestations d’appui et de support » de l’expérimentation des loyers budgétaires. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p119-t455 pages=119 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Etat-major, médiation et politiques transversales | 330 537 850 | -178 127 124 | 152 410 726 | -12 502 744 | -2 758 504 |
 | Expertise, audit, évaluation et contrôle | 81 010 965 | 0 | 81 010 965 | -468 735 | \+12 663 308 |

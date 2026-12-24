@@ -372,7 +372,7 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 <!-- tableau id=p020-t254 pages=20 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 251 704 541 | 35 000 000 | 286 704 541 |  |
 | 02 | Aide économique et financière bilatérale | 7 160 000 | 425 600 000 |  | 432 760 000 |  |
@@ -385,7 +385,7 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 <!-- tableau id=p020-t428 pages=20 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 123 779 757 | 511 619 144 | 635 398 901 |  |
 | 02 | Aide économique et financière bilatérale | 7 160 000 | 309 094 171 |  | 316 254 171 |  |
@@ -403,7 +403,7 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 <!-- tableau id=p021-t255 pages=21 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 25 757 576 | 1 555 416 696 | 1 581 174 272 |  |
 | 02 | Aide économique et financière bilatérale | 6 906 400 | 388 700 000 |  | 395 606 400 |  |
@@ -416,7 +416,7 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 <!-- tableau id=p021-t428 pages=21 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 97 848 294 | 538 017 755 | 635 866 049 |  |
 | 02 | Aide économique et financière bilatérale | 7 306 400 | 305 442 889 |  | 312 749 289 |  |
@@ -951,7 +951,7 @@ Le programme 110 « Aide économique et financière au développement » support
 <!-- tableau id=p044-t157 pages=44 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aide économique et financière multilatérale | 635 399 |  | \+1 213 | 636 612 | \+0,2 % |
 | 02 - Aide économique et financière bilatérale | 316 254 |  | \+2 116 | 318 370 | \+0,7 % |
@@ -1556,7 +1556,7 @@ Outre les subventions projets, l’AFD met également en œuvre, à partir de re
 <!-- tableau id=p064-t143 pages=64 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 214 |  |  | -15 | -7 | 192 | 10 484 015 |
@@ -1587,7 +1587,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 47 | 15 | 7,6 | 46 | 11 |  | 7,8 | -1 |
 | Titulaires et CDI dans le réseau | 24 |  | 7,9 | 23 |  |  | 7,9 | -1 |
@@ -1913,7 +1913,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p072-t313 pages=72 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 1 046 568 500 | 258 056 547 | 250 304 332 | 251 009 370 | 287 198 251 |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -1927,7 +1927,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p072-t535 pages=72 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 82,3 % | 3,9 % | 3,9 % | 9,9 % |
 <!-- /tableau -->
@@ -2349,7 +2349,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p088-t428 pages=88 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ESTHER - GIP - Ensemble pour une |  | 24 | 5 |  |  | 26 | 8 |  |  |  |  |  |
@@ -2530,7 +2530,7 @@ Le programme 209 reçoit des déversements des actions « support » du programm
 <!-- tableau id=p093-t157 pages=93 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Coopération bilatérale | 557 084 | \+181 613 | \+57 628 | 796 326 | \+42,9 % |
 | 05 - Coopération multilatérale | 293 923 | \+16 143 | \+17 969 | 328 036 | \+11,6 % |

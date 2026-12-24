@@ -1271,7 +1271,7 @@ La carte présentée ci-dessous met en évidence la répartition géographique d
 <!-- tableau id=p056-t089 pages=56 -->
 Tableau 1 : Communes du territoire hexagonal, par niveau de densité Insee
 
-| Niveau de densité Insee | Densité › moyenne › (hab / ha) | Communes › Nombre | Communes › Part du › total | Superficie › Total › (en Mha) | Superficie › Part du › total | Population › Nombre › (en M) | Population › Part du › total |
+| Niveau de densité Insee | Densité moyenne (hab / ha) | Communes › Nombre | Communes › Part du total | Superficie › Total › (en Mha) | Superficie › Part du total | Population › Nombre › (en M) | Population › Part du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Grands centres urbains | 26,9 | 767 | 2 % | 0,9 | 2 % | 25,2 | 39 % |
 | Centres urbains intermédiaires | 5,9 | 525 | 2 % | 1,4 | 3 % | 8,2 | 13 % |
@@ -1344,7 +1344,7 @@ Source : Direction générale de l’aménagement, du logement et de la nature (
 <!-- tableau id=p058-t546 pages=58 -->
 Tableau 2 : Communes du territoire hexagonal, par zonage « ABC » révisé en date du 5 juillet 2024
 
-| Zonage | Communes › Nombre | Communes › Part du › total | Population › Nombre › (en M) | Population › Part du › total | Superficie › Total › (en Mha) | Superficie › Part du › total |
+| Zonage | Communes › Nombre | Communes › Part du total | Population › Nombre › (en M) | Population › Part du total | Superficie › Total › (en Mha) | Superficie › Part du total |
 | --- | --- | --- | --- | --- | --- | --- |
 | A bis | 124 | < 1 % | 5,7 | 9 % | 0,1 | < 1 % |
 | A | 806 | 2 % | 14,3 | 22 % | 1,4 | 2 % |
@@ -2095,7 +2095,7 @@ Afin de mesurer la pertinence de ces anticipations, deux équipes de chercheurs 
 <!-- tableau id=p073-t364 pages=73 -->
 Tableau 6 : Les bases des nouveaux locaux en fonction de leur environnement géographique
 
-|  | Locaux d’habitation › Maisons | Locaux d’habitation › Immeubles | Locaux d’habitation › Ensemble | Locaux à › usage › d’activité | Total › général |
+|  | Locaux d’habitation › Maisons | Locaux d’habitation › Immeubles | Locaux d’habitation › Ensemble | Locaux à usage d’activité | Total général |
 | --- | --- | --- | --- | --- | --- |
 | Tissu urbain continu | 0,7 % | 10,7 % | 5,2 % | 9,1 % | 6,9 % |
 | › Tissu urbain discontinu | 56,1 % | 66,5 % | 60,8 % | 25,1 % | 45,5 % |
@@ -3081,7 +3081,7 @@ La TAM est assise sur la valeur, déterminée forfaitairement par mètre carré 
 <!-- tableau id=p096-t523 pages=96 -->
 Tableau 10 : Barème des principales valeurs forfaitaires au mètre carré de la TAM
 
-| Opérations | Abattement | Valeur forfaitaire › Hors Île- › de-France | Valeur forfaitaire › En Île-de- › France |
+| Opérations | Abattement | Valeur forfaitaire › Hors Île-de-France | Valeur forfaitaire › En Île-de-France |
 | --- | --- | --- | --- |
 | Régime général | N.A. | 885 € | 1 003 € |
 | › Construction de logements sociaux | 50 % | 442,5 € | 501,5 € |
@@ -3109,7 +3109,7 @@ Tableau 11 : Montant à recouvrer et nombre de titres pris en charge de taxe d�
 <!-- tableau id=p097-t209 pages=97 -->
 en 2023
 
-| Type de collectivité | Montant à › recouvrer (en M€) | Nombre de titres pris en › charge |
+| Type de collectivité | Montant à recouvrer (en M€) | Nombre de titres pris en charge |
 | --- | --- | --- |
 | Grands centres urbains | 238 | 29 088 |
 | Centres urbains intermédiaires | 128 | 37 856 |
@@ -3256,7 +3256,7 @@ Seule la taxation de la vacance, qu’elle s’applique aux logements (TLV/THLV)
 <!-- tableau id=p102-t112 pages=102 -->
 Tableau 13 : Catégorisation et qualification de l’effet incitatif ou non à l’artificialisation des prélèvements obligatoires considérés par la mission
 
-|  |  |  | Rendement › de l’impôt | Part dans › les recettes | Type d’effet et force estimée sur › l’artificialisation : neutre (N), incitatif (+ à › \+++) ou non-incitatif (- à ---) sur | Type d’effet et force estimée sur › l’artificialisation : neutre (N), incitatif (+ à › \+++) ou non-incitatif (- à ---) sur | Type d’effet et force estimée sur › l’artificialisation : neutre (N), incitatif (+ à › \+++) ou non-incitatif (- à ---) sur |
+|  |  |  | Rendement de l’impôt | Part dans les recettes | Type d’effet et force estimée sur l’artificialisation : neutre (N), incitatif (+ à +++) ou non-incitatif (- à ---) sur | Type d’effet et force estimée sur l’artificialisation : neutre (N), incitatif (+ à +++) ou non-incitatif (- à ---) sur | Type d’effet et force estimée sur l’artificialisation : neutre (N), incitatif (+ à +++) ou non-incitatif (- à ---) sur |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts et taxes |  |  |  |  |  |  |  |
 |  |  |  | (2023, | fiscales des | le | le | la collectivité |
@@ -4645,7 +4645,7 @@ Entre 2024 et 2025, l’enveloppe globale du fonds vert a été divisée par 2,3
 <!-- tableau id=p148-t549 pages=148 unite="(en M€)" -->
 Tableau 2 : Evolution des crédits affectés au recyclage des friches sur la période 2021-2025
 
-| Programme | Exécution › 2021 › AE | Exécution › 2021 › CP | Exécution › 2022 › AE | Exécution › 2022 › CP | Exécution › 2023 › AE | Exécution › 2023 › CP | Exécution › 2024 › AE | Exécution › 2024 › CP | Program- › mation 2025 › AE | Program- › mation 2025 › CP | Evolution › 2021-2025 › AE | Evolution › 2021-2025 › CP |
+| Programme | Exécution › 2021 › AE | Exécution › 2021 › CP | Exécution › 2022 › AE | Exécution › 2022 › CP | Exécution › 2023 › AE | Exécution › 2023 › CP | Exécution › 2024 › AE | Exécution › 2024 › CP | Program-mation 2025 › AE | Program-mation 2025 › CP | Evolution › 2021-2025 › AE | Evolution › 2021-2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P362 - Plan de |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 301 | 73 | 379 | 138 | -2 | 91 | -6 | 154 | 0 | 168 |  |  |

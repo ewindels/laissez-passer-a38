@@ -340,7 +340,7 @@ La trajectoire retenue traduit ainsi l’objectif de poursuivre, à moyen terme,
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p016-t169 pages=16 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 – Prévention, sécurité sanitaire et offre de soins | LFI 2026 | 426 503 278 |  |  | 429 833 258 |  |  |
 | + | PLF 2027 | 309 333 278 | -27,47 % |  | 310 733 258 | -27,71 % |  |
@@ -406,7 +406,7 @@ La trajectoire retenue traduit ainsi l’objectif de poursuivre, à moyen terme,
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p017-t565 pages=17 -->
-| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le › programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le › programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 – Prévention, sécurité sanitaire et offre de soins |  |  | 132 | 30 | 162 |  |  | 137 |  | 137 |
 | 183 – Protection maladie |  |  |  |  |  |  |  |  |  |  |
@@ -801,7 +801,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p030-t236 pages=30 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 700 000 |  | 700 000 |  |
 | + | PLF 2027 | 1 300 000 |  | 1 300 000 |  |
@@ -1713,7 +1713,7 @@ La DGRINES aura également la charge du financement des comités de protection d
 <!-- tableau id=p064-t199 pages=64 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (P206) | 23 305 339 | 23 305 339 | 23 835 339 | 23 835 339 |
 | › Subvention pour charges de service public | 23 305 339 | 23 305 339 | 23 835 339 | 23 835 339 |
@@ -1730,7 +1730,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p064-t454 pages=64 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INCa - Institut National du Cancer |  |  | 132 | 30 |  |  |  |  | 137 |  |  |
 | Total ETPT |  |  | 132 | 30 |  |  |  |  | 137 |  |  |
@@ -1854,7 +1854,7 @@ Parallèlement à la mise en œuvre de la stratégie décennale, l’Institut as
 <!-- tableau id=p068-t390 pages=68 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 68 000 | 68 000 | 73 150 | 73 150 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2103,7 +2103,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p079-t236 pages=79 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 | 1 216 300 000 |  | 1 216 300 000 |  |
 | + | PLF 2027 | 1 216 300 000 |  | 1 216 300 000 |  |
@@ -2688,7 +2688,7 @@ La cible de 600 établissements devrait ainsi être atteinte au 30 juin 2026 con
 <!-- tableau id=p100-t267 pages=100 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP › attendus |
+| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -2703,7 +2703,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p100-t398 pages=100 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP › attendus |
+| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -2721,7 +2721,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p101-t236 pages=101 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 242 000 000 |  | 242 000 000 |  |
 | + | PLF 2027 | 242 000 000 |  | 242 000 000 |  |

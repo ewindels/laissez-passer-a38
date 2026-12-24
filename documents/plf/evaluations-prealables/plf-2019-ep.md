@@ -4946,7 +4946,7 @@ Au total, le coût pour l’État est estimé à environ 130 M€ au titre des e
 <!-- tableau id=p114-t334 pages=114 -->
 L'actualisation du coût de la mesure en fonction de la trajectoire de baisse des taux de l'impôt sur les sociétés est la suivante :
 
-| Exercices ouverts à compter du › Taux d'IS applicable | 1er janvier 2019 › Taux de 28 % jusqu'à 500 000 € de bénéfices et 31 % au-delà | 1er janvier 2020 › Taux de 28 % | 1er janvier 2021 › Taux de 26,5 % | 1er janvier 2022 › Taux de 25 % |
+| Exercices ouverts à compter du Taux d'IS applicable | 1er janvier 2019 › Taux de 28 % jusqu'à 500 000 € de bénéfices et 31 % au-delà | 1er janvier 2020 › Taux de 28 % | 1er janvier 2021 › Taux de 26,5 % | 1er janvier 2022 › Taux de 25 % |
 | --- | --- | --- | --- | --- |
 | Coût statique de la mesure en fonction du taux applicable (en M€) | 130 | 120 | 115 | 110 |
 <!-- /tableau -->

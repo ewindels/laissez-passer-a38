@@ -2988,7 +2988,7 @@ de la valeur dans les entreprises de moins de 11 à 49 salariés
 <!-- entete-page: - 116 - -->
 
 <!-- tableau id=p116-t107 pages=116 -->
-| Auteur › rapporteur | N° | Objet | Sort de l’amendement |
+| Auteur rapporteur | N° | Objet | Sort de l’amendement |
 | --- | --- | --- | --- |
 | Mme PUISSAT, rapporteur | 22 | Application aux exercices ouverts après le 31 décembre 2024 de l’obligation faite aux employeurs de l’économie sociale et solidaire d’instituer au moins un dispositif de partage de la valeur | Adopté |
 <!-- /tableau -->

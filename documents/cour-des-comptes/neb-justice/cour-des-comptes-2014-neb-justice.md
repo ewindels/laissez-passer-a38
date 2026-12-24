@@ -315,7 +315,7 @@ CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS
 <!-- tableau id=p016-t207 pages=16 unite="(en millions d’euros)" -->
 DE JUSTICE DE PARIS
 
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 986,1 | -96,6 |  |  |  |  |  | 889,5 |
 | + |  |  |  |  | 6,3 | 719,3 |  | 725,5 |

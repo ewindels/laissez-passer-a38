@@ -1767,7 +1767,7 @@ dépenses fiscales dont le montant passe de 8 Md€ en 2021 à 4,5 Md€ en 2022
 <!-- tableau id=p068-t196 pages=68 -->
 Tableau n° 13 :  écarts de chiffrage des dépenses fiscales entre PLF
 
-| Document source |  | Dépenses › fiscales › année N | Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation | Écart › prévision/r › éalisation |
+| Document source |  | Dépenses fiscales année N | Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation | Écart prévision/r éalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2020 |  |  |  | 14 282 |  | 14 247 |  |  |
 | PLF 2021 | 2021 |  |  | 14 641 |  | 14 156 |  | 15 553 | 6 % |
@@ -2232,7 +2232,7 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 <!-- tableau id=p083-t138 pages=83 -->
 Tableau n° 17 :  évolution des recettes et des dépenses du Fnal 2022-2023 (en M€)
 
-|  |  |  | 2022 › (exécution) |  | 2023 |  | 2024 › (prévision) |
+|  |  |  | 2022 (exécution) |  | 2023 |  | 2024 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations | APL |  | 6 843 |  | 6 948 |  | 7 236 |
 |  | ALS |  | 5 196 |  | 5 335 |  | 5 672 |
@@ -2259,7 +2259,7 @@ La consommation des crédits budgétaires affectés au Fnal est en hausse de 1,6
 <!-- tableau id=p084-t138 pages=84 -->
 Tableau n° 18 :  focus sur la répartition des financeurs du FNAL 2022-2023
 
-| Financement des › différentes aides | 2022 › M€ | 2022 › % | 2023 (Provisoire) › M€ | 2023 (Provisoire) › % |
+| Financement des différentes aides | 2022 › M€ | 2022 › % | 2023 (Provisoire) › M€ | 2023 (Provisoire) › % |
 | --- | --- | --- | --- | --- |
 | Total de la part État | 13 070 | 82,6 | 13 282 | 82,1 |
 | Total de la part Employeurs | 2 682 | 17,0 | 2 820 | 17,4 |
@@ -2781,7 +2781,7 @@ ANNEXES
 <!-- entete-page: 106 COUR DES COMPTES -->
 
 <!-- tableau id=p106-t086 pages=106 -->
-| N° | Libellé de la recommandation | Observation de l'administration | Observation de la Cour › pourrait être mise en œuvre dans le PLF 2025. | Appréciation du degré de mise en œuvre |
+| N° | Libellé de la recommandation | Observation de l'administration | Observation de la Cour pourrait être mise en œuvre dans le PLF 2025. | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 4 | (DB, DGCL) : En application du principe de spécialité budgétaire, mettre fin à l’imputation sur le FNADT de dépenses sans lien avec l’aménagement du territoire (recommandation nouvelle). | DGCL : Le FNADT peut servir, à la marge, à financer des dispositifs/projets n'entrant pas dans le cadre juridique en vigueur (contournement d'Auxerre ou route de la Rochaille par exemple). Ces financements dérogatoires ont servi à financer des engagements politiques (suite à des bleues) mais ne sont à l’initiative des préfectures . Néanmoins, sauf erreur, toutes les dépenses imputées sur le FNADT ont un lien avec l'aménagement du territoire. L'instruction 2023 et son annexe apportent des précisions complémentaires sur les projets qui entrent dans les champs d'intervention du FNADT. | Toutes les dépenses financées ont, cette année, un lien avec l’aménagement du territoire. Néanmoins, la Cour constate que, contrairement à l’accord formulé l’an passé par la direction du budget, pour une refonte du FNADT et le ciblage sur des projets favorables à l’environnement, la refonte n’a pas été engagée et le lien entre les projets financés et l’environnement n’apparait pas explicite. La DGCL cite l’instruction de 2023 qui renforce la priorité au financement de projets en faveur de la résilience des territoires face au changement climatique et qui contribuent à l’atteinte des engagements internationaux de la France notamment à l’objectif de neutralité carbone à l’horizon 2050. Or, pour les projets financés en 2023, leur impact favorable pour l’environnement n’apparait pas flagrant. | Mise en œuvre partielle |
 | 5 | (Dmat) Finaliser l’exécution budgétaire des dernières opérations du PEI Corse et parvenir à | Dans le contexte de la relance de l’économie nationale impulsée par le Gouvernement au second semestre 2020, l’avancement des | Selon la DMAT, la couverture des restes à payer est prévue dans les limites de la deuxième prolongation du PEI, | Mise en œuvre partielle |
@@ -2794,7 +2794,7 @@ ANNEXES
 <!-- tableau id=p107-t096 pages=107 -->
 107
 
-| N° | Libellé de la recommandation › l’apurement total des restes à payer d’ici 2026 (recommandation reformulée). | Observation de l'administration › discussions entre l’État et la collectivité de Corse a permis de mener à son terme l’exercice de programmation du PEI dans le calendrier imparti. Et il n’a donc pas été nécessaire d’envisager un nouveau décalage de l’échéance de programmation. Après 19 ans de programmation, le PEI aura permis de soutenir 1,949 Mds d’euros d’opérations en coût total, soit 99,4 % de l’objectif initial de 1,960 Mds d’euros. L’engagement des dernières opérations s’est terminé fin 2022 Le cadencement ainsi envisagé demeure dans les limites de la deuxième prolongation du PEI, jusqu’en fin d’exercice 2026. | Observation de la Cour › jusqu’en fin d’exercice 2026 La Cour prend acte de ces engagements devant conduire à achever l’apurement des restes à payer en 2026. | Appréciation du degré de mise en œuvre |
+| N° | Libellé de la recommandation l’apurement total des restes à payer d’ici 2026 (recommandation reformulée). | Observation de l'administration discussions entre l’État et la collectivité de Corse a permis de mener à son terme l’exercice de programmation du PEI dans le calendrier imparti. Et il n’a donc pas été nécessaire d’envisager un nouveau décalage de l’échéance de programmation. Après 19 ans de programmation, le PEI aura permis de soutenir 1,949 Mds d’euros d’opérations en coût total, soit 99,4 % de l’objectif initial de 1,960 Mds d’euros. L’engagement des dernières opérations s’est terminé fin 2022 Le cadencement ainsi envisagé demeure dans les limites de la deuxième prolongation du PEI, jusqu’en fin d’exercice 2026. | Observation de la Cour jusqu’en fin d’exercice 2026 La Cour prend acte de ces engagements devant conduire à achever l’apurement des restes à payer en 2026. | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 6 | (Dihal) Poursuivre la recherche d’une meilleure efficience de la dépense sur l’action consacrée à l’hébergement d’urgence et au logement adapté (recommandation renouvelée). | La recherche d’une meilleure efficience de la dépense sur l’action consacrée à l’hébergement d’urgence est l’une des priorités de la Dihal. La mise sous tension de l’ensemble de la chaîne de la dépense, s’est traduit par des gains nets sur les coûts de l’hébergement. La maîtrise des coûts, au cœur des dialogues de gestion avec les services déconcentrés, doit également composer avec des réalités territoriales et conjoncturelles. L’exigence de contrôle des coûts est ainsi | La Dihal a mené avec volontarisme l’ensemble des chantiers permettant de constater dès l’année 2022 une rupture nette avec les anciens modes de gestion et un assainissement des pratiques budgétaires (dialogues de gestion stratégiques, dialogues budgétaires avec les directions régionales). Les travaux se poursuivent afin d’améliorer la connaissance fine du nombre de places consommées par dispositif et le coût des structures pour gagner | Totalement mise en œuvre |
 <!-- /tableau -->
@@ -2803,7 +2803,7 @@ ANNEXES
 <!-- entete-page: 108 COUR DES COMPTES -->
 
 <!-- tableau id=p108-t086 pages=108 -->
-| N° | Libellé de la recommandation | Observation de l'administration › systématiquement portée en dialogue de gestion. Pour autant, il n’existe pas de levier simple et systématique. La poursuite d’une inflation soutenue en 2024 réduit considérablement les marges de manœuvre sur la maîtrise des coûts moyens unitaires sur l’hébergement, au risque de voir des effets délétères se mettre en place sur le court, le moyen et le long terme. | Observation de la Cour › en performance en cherchant à maintenir une cohérence d’ensemble entre le volet hébergement d’urgence et l’accompagnement social. . | Appréciation du degré de mise en œuvre |
+| N° | Libellé de la recommandation | Observation de l'administration systématiquement portée en dialogue de gestion. Pour autant, il n’existe pas de levier simple et systématique. La poursuite d’une inflation soutenue en 2024 réduit considérablement les marges de manœuvre sur la maîtrise des coûts moyens unitaires sur l’hébergement, au risque de voir des effets délétères se mettre en place sur le court, le moyen et le long terme. | Observation de la Cour en performance en cherchant à maintenir une cohérence d’ensemble entre le volet hébergement d’urgence et l’accompagnement social. . | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 7 | (DHUP, DLF, DGFiP, DB) : Évaluer régulièrement les dépenses fiscales attachées à la mission et supprimer toutes celles dont l’efficacité et l’efficience apparaissent insuffisantes ou non démontrées (recommandation reformulée). | Avec le concours de la Direction de la législation fiscale et de la Direction du budget, que ce soit lors des conférences fiscales ou lors du projet de loi de finances, la DHUP participe à l’évaluation des dépenses fiscales des programmes dont elle a la charge et s’attache à porter des propositions d’évolution des dépenses fiscales en cohérence avec les objectifs de la politique du logement. Le programme d'évaluation des dépenses fiscales s’est traduit par plusieurs rapports et évaluations. | Au regard de l'analyse des éléments transmis, des évaluations existent mais le nombre et le cout des dépenses fiscales dont l'efficience et l'efficacité sont insuffisantes ou non démontrées restent encore trop élevées. | Mise en œuvre partielle |
 <!-- /tableau -->

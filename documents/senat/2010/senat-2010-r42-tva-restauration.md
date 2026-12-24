@@ -2425,7 +2425,7 @@ Tableau budget-1
 <!-- tableau id=p072-t144 pages=72 -->
 COEFFICIENT BUDGETAIRE SELON LE REVENU PAR UNITE DE CONSOMMATION : écart à l'ensemble des ménages (en points de pourcentage)
 
-|  |  |  | D1 | D2 | DECILE DE REVENU PAR › D3 | DECILE DE REVENU PAR › D4 | DECILE DE REVENU PAR › D5 | UNITE DE › D6 | CONSOMMATION › D7 | CONSOMMATION › D8 | D9 | D10 | ENSEMBLE |
+|  |  |  | D1 | D2 | DECILE DE REVENU PAR › D3 | DECILE DE REVENU PAR › D4 | DECILE DE REVENU PAR › D5 | UNITE DE D6 | CONSOMMATION › D7 | CONSOMMATION › D8 | D9 | D10 | ENSEMBLE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11111 |  | Restaurants | -1,0 | -0,9 | -0,7 | -0,6 | -0,4 | -0,3 | 0,1 | 0,3 | 0,6 | 1,0 | 0,0 |
 | 11112 |  | Cafés bars et assimilés (buffets, buvettes, salons de thé, restauration rapide…) | -0,2 | -0,2 | 0,3 | -0,1 | 0,0 | 0,1 | -0,1 | 0,0 | 0,1 | 0,0 | 0,0 |

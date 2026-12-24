@@ -549,7 +549,7 @@ La consommation quasi-totale des crédits ne laisse subsister que des reports ma
 <!-- tableau id=p024-t526 pages=24 -->
 Tableau n° 4 : taux d’exécution des programmes de la mission en 2023
 
-| Programmes | Taux de consommation › AE | Taux de consommation › CP | AE | Taux de consommation – Hors › reports AENE et fonds de concours › AE | Taux de consommation – Hors › reports AENE et fonds de concours › CP |
+| Programmes | Taux de consommation › AE | Taux de consommation › CP | AE | Taux de consommation – Hors reports AENE et fonds de concours › AE | Taux de consommation – Hors reports AENE et fonds de concours › CP |
 | --- | --- | --- | --- | --- | --- |
 | P131 Création | 99,8% | 99,9% |  | 99,9% | 99,9% |
 | › P175 Patrimoines | 88,9% | 91,4% |  | 99,8% | 99,9% |
@@ -919,7 +919,7 @@ Certes, parmi les grands travaux, le projet de reconversion des ateliers Berthie
 <!-- tableau id=p035-t212 pages=35 -->
 Tableau n° 16 : programmation des grands travaux (>20 M€ HT)
 
-| Opérations | Prog. | Début | fin | Coût global › en M€ | Coût MC (hors EP) | Exécuté avant › 31/12/2022 › AE | Exécuté avant › 31/12/2022 › CP | Exécuté 2023 › AE | Exécuté 2023 › CP | Crédits restant à mobiliser après 2023 › AE | Crédits restant à mobiliser après 2023 › CP |
+| Opérations | Prog. | Début | fin | Coût global en M€ | Coût MC (hors EP) | Exécuté avant › 31/12/2022 › AE | Exécuté avant › 31/12/2022 › CP | Exécuté 2023 › AE | Exécuté 2023 › CP | Crédits restant à mobiliser après 2023 › AE | Crédits restant à mobiliser après 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Schéma directeur du CNAC-GP | 175 | 2021 | 2028 | 261,20 | 261,00 | 28,2 | 28,00 | 4,00 | 5,00 | 228,80 | 228,00 |
 | Schéma directeur immobilier Versailles (phase 2.2) |  |  |  |  | 198,00 |  |  |  |  |  |  |
@@ -1736,7 +1736,7 @@ ANNEXES
 <!-- tableau id=p065-t161 pages=65 -->
 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
-| N° | Recommandation › formulée au sein de | Réponse de l’administration | Analyse de la Cour | Appréciation › par la Cour › du degré de |
+| N° | Recommandation formulée au sein de | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de |
 | --- | --- | --- | --- | --- |
 |  | la note d’exécution |  |  |  |
 |  |  |  |  | mise en |
@@ -2186,7 +2186,7 @@ ANNEXES
 <!-- tableau id=p081-t161 pages=81 -->
 Annexe n° 5 :  dépenses fiscales relevant à titre principal de la mission Culture
 
-| Numéro | Libellé législatif | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 › (M€) |  | Chiffrage › 2023 › PLF 2023 › (M€) | Chiffrage › 2024 › PLF 2023 › (M€) |
+| Numéro | Libellé législatif | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 (M€) |  | Chiffrage › 2023 › PLF 2023 (M€) | Chiffrage › 2024 › PLF 2023 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100102 |  | Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments | 15 |  | 18 |  |  |
 | + |  |  |  |  |  |  | 23 |
@@ -2246,7 +2246,7 @@ ANNEXES
 83
 
 <!-- tableau id=p083-t114 pages=83 -->
-| Numéro | Libellé législatif | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 › (M€) |  | Chiffrage › 2023 › PLF 2023 › (M€) | Chiffrage › 2024 › PLF 2023 › (M€) |
+| Numéro | Libellé législatif | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 (M€) |  | Chiffrage › 2023 › PLF 2023 (M€) | Chiffrage › 2024 › PLF 2023 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 730230 | Taux de 10 % applicable aux foires, salons, expositions autorisés, jeux et manèges forains et visites de parcs à décors. Intègre la DF 730229 depuis l’article 37 de la loi de finances pour 2020 : taux de 10 % sur les droits d’entrée pour la visite des parcs botaniques, musées, monuments, grottes, sites et expositions culturelles. |  | 290 |  | 200 |  |  |
 | + |  |  |  |  |  |  | 190 |

@@ -493,7 +493,7 @@ La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indica
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p017-t630 pages=17 -->
-| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le › programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le › programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 – Développement des entreprises et régulations | 4 574 | 16 | 2 714 | 48 | 2 762 | 4 548 | 16 | 2 655 | 111 | 2 766 |
 | 343 – Plan France Très haut débit |  |  |  |  |  |  |  |  |  |  |
@@ -2158,7 +2158,7 @@ Ces crédits sont provisionnés afin de s’acquitter des condamnations pécunia
 <!-- tableau id=p068-t199 pages=68 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Atout-France (P134) | 24 593 799 | 24 593 799 | 22 992 810 | 22 992 810 |
 | › Subvention pour charges de service public | 24 593 799 | 24 593 799 | 22 992 810 | 22 992 810 |
@@ -2177,7 +2177,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p068-t471 pages=68 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANFr - Agence nationale des fréquences | 1 |  | 292 | 5 |  | 5 | 1 |  | 287 | 5 |  | 5 |
 | Atout-France |  | 16 | 237 | 40 |  |  |  | 16 | 215 | 15 |  |  |
@@ -2284,7 +2284,7 @@ En vue de l’entrée en vigueur du règlement européen sur la cyberrésilience
 <!-- tableau id=p072-t411 pages=72 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P134 Développement des entreprises et régulations | 40 308 | 40 308 | 39 209 | 39 209 |
 | Subvention pour charges de service public | 40 308 | 40 308 | 39 209 | 39 209 |
@@ -2358,7 +2358,7 @@ Seront engagés des travaux de préfiguration d’un nouveau COP à la suite des
 <!-- tableau id=p075-t296 pages=75 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P134 Développement des entreprises et régulations | 24 594 | 24 594 | 22 993 | 22 993 |
 | Subvention pour charges de service public | 24 594 | 24 594 | 22 993 | 22 993 |
@@ -2430,7 +2430,7 @@ Pour 2026, il est prévu un montant de SCSP de 86,0 M€ et un schéma d’emplo
 <!-- tableau id=p077-t218 pages=77 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P149 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 3 710 | 3 710 | 2 417 | 2 417 |
 | Subvention pour charges de service public | 3 710 | 3 710 | 2 417 | 2 417 |
@@ -2530,7 +2530,7 @@ Parmi les orientations stratégiques fixées par le COP, le déploiement d’inf
 <!-- tableau id=p079-t405 pages=79 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Total | 0 | 0 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -2712,7 +2712,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p087-t152 pages=87 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2025 | 77 548 456 |  | 227 266 960 |  |
 | + | PLF 2026 | 16 132 323 |  | 286 521 071 |  |
@@ -3117,7 +3117,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p101-t152 pages=101 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 400 494 522 | 800 000 | 400 494 522 | 800 000 |
 | + | PLF 2026 | 411 473 058 | 800 000 | 411 473 058 | 800 000 |
@@ -4067,7 +4067,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p126-t152 pages=126 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 148 734 469 |  | 148 734 469 |  |
 | + | PLF 2026 | 149 139 453 |  | 149 139 453 |  |
@@ -4883,7 +4883,7 @@ Les versements pourront être réalisés progressivement, au fur et à mesure de
 <!-- tableau id=p149-t267 pages=149 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2025 |  |
 | PLF 2026 |  |
@@ -4896,7 +4896,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p149-t376 pages=149 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2025 |  |
 | PLF 2026 |  |
@@ -4928,7 +4928,7 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p150-t474 pages=150 -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | LFI 2025 |  |  |  |  |
 | PLF 2026 |  |  |  |  |

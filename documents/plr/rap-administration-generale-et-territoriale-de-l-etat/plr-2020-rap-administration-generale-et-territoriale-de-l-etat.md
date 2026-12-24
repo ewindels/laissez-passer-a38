@@ -2471,7 +2471,7 @@ La consommation crédits de titre 3 de l’action 05 s’élèvent à 234,13 M�
 <!-- tableau id=p060-t501 pages=60 -->
 Le tableau ci-dessous détaille l'exécution des crédits 2020 par poste de dépense:
 
-| LFI 2020 › AE | LFI 2020 › CP | Conso 2020 › AE | Conso 2020 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | Conso 2020 › AE | Conso 2020 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 16,01 | 15,97 | 14,96 | 14,28 | -1,69 |
 | 26,51 | 26,61 | 21,64 | 21,00 | -5,61 |

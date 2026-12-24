@@ -749,7 +749,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 3 545 956 | 3 154 972 | 35 353 205 | 3 708 969 | 39 143 617 |
 | 02 | Prospective des systèmes de forces | 38 702 279 | 39 300 410 | 44 098 281 | 40 358 318 | 47 391 026 |
@@ -1061,7 +1061,7 @@ Le contrôle des transferts des biens et des technologies est un enjeu essentiel
 <!-- tableau id=p033-t143 pages=33 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -1090,7 +1090,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p033-t497 pages=33 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 85 | 5 | 73 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 62 | 8 | 58 |  |
@@ -1629,7 +1629,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p045-t427 pages=45 -->
 BILAN FIN 2008
 
-|  |  | Reste à payer › fin 2007* | Engagement 2008 | Total |
+|  |  | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 0,0 | 0,0 | 0,0 |
 | › | RAP 2008 (b) | 0,8 | 0,3 | 1,1 |
@@ -1808,7 +1808,7 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p049-t300 pages=49 -->
 BILAN FIN 2008  (En M€)
 
-|  |  | Reste à payer › fin 2007* | Engagement › 2008 | Total |
+|  |  | Reste à payer fin 2007* | Engagement › 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 34,8 | 19,0 | 53,8 |
 | › | RAP 2008 (b) | 38,5 | 17,1 | 55,7 |
@@ -1893,7 +1893,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p050-t553 pages=50 -->
 BILAN FIN 2008   (en M€)
 
-| Engagements | Engagements | Reste à payer › fin 2007* | Engagement | 2008 | Total |  |  |  |  |  |
+| Engagements | Engagements | Reste à payer fin 2007* | Engagement | 2008 | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PAP 2008 (a) | 71,7 |  | 116,7 |  | 188,4 |  |  |  |  |
 | › LPM | RAP 2008 (b) | 41,4 |  | 160,5 |  | 201,9 |  |  |  |  |
@@ -2263,7 +2263,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p058-t722 pages=58 -->
 BILAN FIN 2008  (En M€)
 
-| Engagements | Engagements | Reste à payer › fin 2007* | Engagement 2008 | Total |
+| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 1 374,5 | 815,4 | 2 189,9 |
 | › | RAP 2008 (b) | 1 427,4 | 721,2 | 2 148,6 |
@@ -3007,7 +3007,7 @@ En 2008, concernant les emplois rémunérés par les opérateurs (hors plafond d
 <!-- tableau id=p076-t165 pages=76 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | ENSIETA - Ecole nationale supérieure des ingénieurs des études et techniques d’armement | 33 |  | 125 |  |  | 135 | 0 | 135 | 29 | 135 | 14 | 149 |
@@ -3186,7 +3186,7 @@ En l’absence de ventilation interne, l’analyse de l’écart entre la prévi
 <!-- tableau id=p079-t143 pages=79 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 3 154 972 | \+32 198 233 | 35 353 205 | \+21 977 118 | \+23 130 041 |
 | Prospective des systèmes de forces | 39 300 410 | \+4 797 871 | 44 098 281 | \+379 742 | -1 611 285 |
@@ -4140,7 +4140,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p105-t342 pages=105 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 800112 | Exonération de TIPP pour le ministère de la défense | 30 | 38 | 33 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -4170,7 +4170,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p106-t236 pages=106 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 007 055 672 | 986 499 599 | 1 031 487 665 | 1 017 938 324 | 1 077 215 951 |
 | 02 | Préparation des forces terrestres | 9 183 445 462 | 9 093 458 435 | 10 541 725 002 | 10 106 801 817 | 11 483 351 281 |
@@ -4892,7 +4892,7 @@ Les objectifs liés au soutien pétrolier sont atteints grâce à la mise en œu
 <!-- tableau id=p125-t221 pages=125-127 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 652 734 899 | 254 362 598 | 907 097 497 | 652 734 899 | 309 964 358 | 962 699 257 |
 | + |  | 691 208 689 | 315 846 983 | 1 007 055 672 | 691 208 689 | 295 290 910 | 986 499 599 |
@@ -5017,7 +5017,7 @@ Les objectifs liés au soutien pétrolier sont atteints grâce à la mise en œu
 <!-- tableau id=p127-t371 pages=127 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -5050,7 +5050,7 @@ Les objectifs liés au soutien pétrolier sont atteints grâce à la mise en œu
 <!-- tableau id=p128-t137 pages=128 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 386 | 67 | 360 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 898 | 169 | 561 |  |
@@ -5967,7 +5967,7 @@ Autres crédits de fonctionnement
 <!-- tableau id=p146-t383 pages=146 -->
 Les dépenses exécutées sur le titre 5 LPM de l’action 1 sous-action 10 et 13 du programme 178 s’élèvent à 22,45 M€. DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
-| Type d'opération › ou catégorie de coût | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
+| Type d'opération ou catégorie de coût | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Matériels RECAMP (Fabrication) | 5 170 000 | 3 351 150 | -1 818 850 | 5 170 000 | 10 441 397 | 5 271 397 |
 | Autres (fabrication) | 12 570 000 | 10 131 524 | -2 438 476 | 17 053 948 | 12 013 498 | - 5 040 450 |
@@ -8517,7 +8517,7 @@ Ces dépenses ont financé l’achat de licences informatiques.
 <!-- tableau id=p201-t674 pages=201 -->
 DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
-| C té i d ût › a gore e co s | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
+| C té i d ût a gore e co s | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fabrication SEA | 14 778 000 | 14 719 772 | -110 228 | 9 448 000 | 10 661 934 | 1 161 934 |
 | Fabrication SNOI | 1 430 000 | 1 287 321 | -142 679 | 1 410 000 | 1 252 732 | - 157 268 |
@@ -9235,7 +9235,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p216-t165 pages=216 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | Académie de marine - Académie de marine |  |  |  |  |  | 2 | 0 | 2 |  | 2 | 0 | 2 |
@@ -9412,7 +9412,7 @@ Le programme ''Préparation et emploi des forces'' comprend cinq actions de poli
 - 7,5 % sur l’action ''commandement, ressources humaines et logistiques'' du programme ''Gendarmerie nationale'' de la mission ''sécurité''. La dernière sous action, ''fonction santé'', est en revanche de politique publique, dans la mesure où le Service de santé des armées (SSA), lui aussi rattaché à l'EMA, est chargé d'une mission générale de santé publique et de recherche s'étendant bien au delà du seul support aux personnels militaires dans l'exercice de leurs fonctions, et dans la mesure où ses ressources sont majoritairement le fait de fonds de concours exogènes aux programmes du Ministère de la défense. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p219-t321 pages=219 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 1 041 191 740 | -9 704 075 | 1 031 487 665 | \+2 464 414 | \+40 339 547 |
 | Préparation des forces terrestres | 9 249 933 155 | \+1 291 791 847 | 10 541 725 002 | -84 158 205 | \+263 771 292 |
@@ -9914,7 +9914,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p234-t236 pages=234 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 64 112 878 | 62 491 969 | 62 491 969 | 63 013 179 | 63 013 179 |
 | 02 | Fonction de contrôle | 22 113 922 | 21 980 677 | 21 980 677 | 22 159 825 | 22 159 825 |
@@ -10277,7 +10277,7 @@ Le respect de cet objectif s'apprécie au moyen de deux indicateurs qui mesurent
 <!-- tableau id=p245-t143 pages=245 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -10306,7 +10306,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p245-t497 pages=245 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 133 | 39 | 183 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 143 | 37 | 121 |  |
@@ -10765,7 +10765,7 @@ En CP, les échéanciers comprennent dans les « ultérieurs » :
 <!-- tableau id=p255-t174 pages=255 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2008 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 3 742 411 158 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2008 |  |  |  |  |  |
@@ -10903,7 +10903,7 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 Les engagements 2008 (0,19 M€) du délégué à la sûreté nucléaire et à la radioprotection pour les études relatives aux activités et installations intéressant la défense (DSND) ont été couverts par le reliquat d’AE affectées non engagées fin 2007. Il s'agit essentiellement du financement d'études de faisabilité et de prestations d'expertises nucléaires, sur les systèmes d'armes, sur les sous-systèmes d'armes nucléaires et les sous-systèmes de munitions conventionnelles embarquées à bord d'un système nucléaire militaire, et expertises diverses relevant de ce domaine d'activité. SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 <!-- tableau id=p258-t238 pages=258 -->
-| Type d'opération ou catégorie de › coût | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
+| Type d'opération ou catégorie de coût | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Etudes – IRSN ( c) | 3 210 000 | 3 210 000 | 0 | 3 210 000 | 3 210 000 | 0 |
 <!-- /tableau -->
@@ -11336,7 +11336,7 @@ Subvention versée au SHOM : cette subvention est destinée au service hydrograp
 <!-- tableau id=p267-t510 pages=267 -->
 DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-| C té i d ût › a gore e co s | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
+| C té i d ût a gore e co s | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Etudes ( c) | 4 300 000 | 1 138 774 | - 3 161 226 | 3 000 000 | 394 059 | - 2 605 941 |
 <!-- /tableau -->
@@ -11766,7 +11766,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p276-t597 pages=276 -->
 DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
-| Catégorie de coûts | AE › Prévision LFI (a) | AE › Consommation › (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation › (b) | CP › Écart (b) – (a) |
+| Catégorie de coûts | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Logements civils et militaires | 108 216 000 | 55 565 877 | - 52 650 123 | 108 216 000 | 68 147 011 | - 40 068 989 |
 | Fonds de consolidation de la professionnalisation | 0 | -1 243 500 | - 1 243 500 | 0 | 1 462 325 | 1 462 325 |
@@ -12518,7 +12518,7 @@ contrôle des exportations des matériels sensibles (projet SIEX), la gestion de
 <!-- tableau id=p293-t386 pages=293 -->
 Sur la centaine d’opérations SIAG, la moitié représente 95% du BOP hors plan d’équipement.
 
-| Type d'opération ou catégorie de › coût | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
+| Type d'opération ou catégorie de coût | AE › Prévision LFI (a) | AE › Consommation (b) | AE › Écart (b) – (a) | CP › Prévision LFI (a) | CP › Consommation (b) | CP › Écart (b) – (a) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pilotage de la performance | 1 665 000 | 1 836 000 | 171 000 | 2 685 000 | 2 760 849 | 75 849 |
 | Ressources humaines | 16 093 230 | 34 253 500 | 18 160 270 | 26 717 240 | 27 786 438 | 1 069 198 |
@@ -13031,7 +13031,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p305-t409 pages=305 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | SHOM - Service hydrographique de la marine |  |  |  |  |  | 525 | 0 | 525 |  |  | 515 | 515 |
@@ -13045,7 +13045,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p305-t573 pages=305 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › Total |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | CEA - Commissariat à l’énergie atomique 172 Recherches scientifiques et technologiques pluridisciplinaires |  | 10 974 |  |  |  | 11 674 | 1 027 | 12 701 |  | 11 627 | 1 040 | 12 667 |
@@ -13213,7 +13213,7 @@ Assurant une fonction exclusive de soutien, le programme "Soutien de la politiqu
 <!-- tableau id=p308-t143 pages=308 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 62 491 969 |  | 62 491 969 | \+2 872 611 | \+5 055 201 |
 | Fonction de contrôle | 21 980 677 |  | 21 980 677 | -1 153 149 | -1 887 835 |
@@ -14482,7 +14482,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p340-t236 pages=340 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | 1 134 120 670 | 2 775 322 505 | 3 180 741 762 | 271 560 497 | 715 024 454 |
 | 07 | Commandement et maîtrise de l’information (nouveau) | 1 003 740 298 | 1 193 908 778 | 1 379 558 650 | 591 210 282 | 833 927 684 |
@@ -14930,7 +14930,7 @@ Les indicateurs présentent pour l'essentiel des niveaux très satisfaisants. Le
 <!-- tableau id=p351-t303 pages=351 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -14962,7 +14962,7 @@ Les indicateurs présentent pour l'essentiel des niveaux très satisfaisants. Le
 <!-- tableau id=p352-t137 pages=352 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 241 | 122 | 278 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 277 | 112 | 103 |  |
@@ -15585,7 +15585,7 @@ En AE, l’écart résulte principalement de l’engagement d’AE reportées de
 L’engagement comprend essentiellement une tranche conditionnelle du marché de réalisation du SNLE NG n°4 « Le Terrible ». Par ailleurs, jusqu’en 2006, la ressource destinée au CEA faisait l’objet d’une procédure particulière de transferts et les AE n’étaient pas pris en compte dans les outils comptables (reste à payer). Les engagements 2008 au profit du CEA comprennent, d’une part, les versements en AE 2008 et, d’autre part, l’achèvement de la régularisation comptable, amorcée en 2007, grâce à des AE ouvertes par la LFR 2008. Cette régularisation ne génère pas de dette supplémentaire pour l’État. En CP, l’augmentation des paiements 2008 est principalement due au paiement de reports de charges en raison de la limitation des paiements imposée fin 2007 au P146. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p363-t289 pages=363 -->
-| Engagements | Engagements | Reste à payer › fin 2007* | Engagement 2008 | Total |
+| Engagements | Engagements | Reste à payer fin 2007* | Engagement 2008 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PAP 2008 (a) | 615,5 | 109,2 | 724,7 |
 | › | RAP 2008 (b) | 554,8 | 126,4 | 681,2 |
@@ -16545,7 +16545,7 @@ Ensemble d'opérations apportant, en plus de la pérennisation des capacités, d
 Maîtrise d'œuvre système SCCOA 3 : groupement industriel (Thales, EADS, CS Communications, …). Consultation internationale pour les opérations réalisées dans le cadre de l'OTAN. IV – CALENDRIER – DATES CLÉS – ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p382-t426 pages=382 -->
-| Opération › SCCOA 3 | Événements › Début de déploiement des PAR › Livraison de la version logicielle V3 du SLPRM › Début déploiement du CLA 2000 | Dates › PLF › 19/09/2006 › 22/08/2006 › 26/09/2006 | Dates › PLR › Septembre 2006 › Août 2006 › Septembre 2006 | Dates › Ecart en mois |
+| Opération › SCCOA 3 | Événements › Début de déploiement des PAR Livraison de la version logicielle V3 du SLPRM › Début déploiement du CLA 2000 | Dates › PLF › 19/09/2006 › 22/08/2006 › 26/09/2006 | Dates › PLR › Septembre 2006 › Août 2006 › Septembre 2006 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Début déploiement SRSA | 7/12/2006 | Décembre 2006 |  |
 |  | Livraison de centres intégrés | 2007 | Décembre 2007 |  |
@@ -17779,7 +17779,7 @@ Les principales performances des drones DRAC sont les suivantes :
 <!-- tableau id=p410-t153 pages=410 -->
 4.1 – Calendrier
 
-| Opération › DRAC › C160 Gabriel - Rénovation | Événements › Notification du marché de réalisation › Réception du 160ème système et de rechanges initiaux › Livraison du 1er avion rénové OACI | Dates › PLF › 2004 › 2011 › 2008 | Dates › PLR › 2004 › 2010 › 2009 | Dates › Ecart en mois › (*) › 6 (**) |
+| Opération › DRAC › C160 Gabriel - Rénovation | Événements › Notification du marché de réalisation › Réception du 160ème système et de rechanges initiaux › Livraison du 1er avion rénové OACI | Dates › PLF › 2004 › 2011 › 2008 | Dates › PLR › 2004 › 2010 › 2009 | Dates › Ecart en mois (*) › 6 (**) |
 | --- | --- | --- | --- | --- |
 |  | Commande de la rénovation ELINT | 2008 | Juin 2008 | 3 |
 | › RAPSODIE | Notification contrat de réalisation | 2010 | Sans objet | Abandon |
@@ -22841,7 +22841,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p514-t272 pages=514 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Dissuasion (nouveau) | 2 775 322 505 | \+350 040 969 | 3 125 363 474 | -93 379 265 | -49 038 426 |
 | Commandement et maîtrise de l’information (nouveau) | 1 193 908 778 | \+160 270 103 | 1 354 178 881 | -143 482 665 | -215 225 430 |
@@ -22881,7 +22881,7 @@ elle est ventilée sur toutes les actions utilisant des moyens de la DGA, qu'ell
 <!-- tableau id=p515-t262 pages=515 -->
 L’écart à la prévision 2008 après ventilation interne est de -207,3 M€ et s’établit à -2%. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Dissuasion (nouveau) | 3 125 363 474 | \+55 378 288 | 3 180 741 762 | -111 906 243 | -49 801 705 |
 | Commandement et maîtrise de l’information (nouveau) | 1 354 178 881 | \+25 379 769 | 1 379 558 650 | -153 924 254 | -218 886 598 |

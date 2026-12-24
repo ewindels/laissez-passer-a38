@@ -265,7 +265,7 @@ configuration familiale et le type de parc (du point de vue du citoyen)
 <!-- tableau id=p011-t562 pages=11 -->
 Indicateur P135.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
-| .1.1 - Pression de la demande sur le ogement social | Unité | 2015 Réalisation › s.o. | 2016 Réalisation › s.o. | 2017 Prévision PAP 2017 › s.o. | 2017 Prévision actualisée › s.o. | 2018 Prévision › s.o. | 2020 Cible › s.o. |
+| .1.1 - Pression de la demande sur le ogement social | Unité | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée s.o. | 2018 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,4 | 7,6 | 6,8 | 7,4 | 7,2 | 6,8 |
 | En zone B1 | ratio | 3,3 | 3,2 | 2,9 | 3 | 2,8 | 2,4 |
@@ -472,7 +472,7 @@ La comptabilité d’analyse des coûts du MCT retient les effectifs comme princ
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p019-t179 pages=19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P109 – Aide à l'accès au logement | 13 556 200 |  | \+86 168 | 13 642 368 | \+0,6 % |
 | › P109_01 – Aides personnelles | 13 538 131 |  | \+1 523 | 13 539 654 | \+0 % |
@@ -2230,7 +2230,7 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 <!-- tableau id=p074-t675 pages=74-75 -->
 (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2015 Réalisation › s.o. | 2016 Réalisation › s.o. | 2017 Prévision PAP 2017 › s.o. | 2017 Prévision actualisée › s.o. | 2018 Prévision › s.o. | 2020 Cible › s.o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée s.o. | 2018 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,4 | 7,6 | 6,8 | 7,4 | 7,2 | 6,8 |
 | En zone B1 | ratio | 3,3 | 3,2 | 2,9 | 3 | 2,8 | 2,4 |

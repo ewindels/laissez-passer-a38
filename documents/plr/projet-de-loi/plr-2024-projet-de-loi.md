@@ -580,7 +580,7 @@ Les comptabilités budgétaire et nationale diffèrent également dans l’enreg
 <!-- tableau id=p024-t177 pages=24 -->
 3.1. Les recettes fiscales nettes s’établissent à 325,7 Md€
 
-| (en Md€) | 2023 › Exécution › définitive | LFI | 2024 › LFG | Exécution › définitive | Écarts à l'exécution 2024 › Exécution › 2023 | Écarts à l'exécution 2024 › LFI 2024 | Écarts à l'exécution 2024 › LFG 2024 |
+| (en Md€) | 2023 › Exécution définitive | LFI | 2024 › LFG | Exécution définitive | Écarts à l'exécution 2024 › Exécution › 2023 | Écarts à l'exécution 2024 › LFI 2024 | Écarts à l'exécution 2024 › LFG 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales nettes | 322,9 | 348,5 | 323,3 | 325,7 | 2,8 | -22,8 | 2,4 |
 | › Impôt net sur le revenu | 88,6 | 93,4 | 88,2 | 88,0 | -0,6 | -5,4 | -0,2 |
@@ -623,7 +623,7 @@ Par rapport à la prévision de la loi de finances de fin de gestion, elles prog
 <!-- tableau id=p025-t553 pages=25 -->
 3.2. Le niveau des recettes non fiscales s’établit à 23,2 Md€
 
-| (en Md€) | 2023 › Exécution définitive | LFI | 2024 › LFG | Exécution définitive | Écarts à › Exécution 2023 | l'exécution 2024 › LFI 2024 | l'exécution 2024 › LFG 2024 |
+| (en Md€) | 2023 › Exécution définitive | LFI | 2024 › LFG | Exécution définitive | Écarts à Exécution 2023 | l'exécution 2024 › LFI 2024 | l'exécution 2024 › LFG 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes non fiscales | 25,1 | 22,7 | 23,7 | 23,2 | -1,9 | 0,5 | -0,5 |
 | › Dividendes et recettes assimilées | 3,9 | 3,2 | 4,9 | 4,8 | 0,9 | 1,6 | -0,1 |
@@ -731,7 +731,7 @@ Enfin, la loi de finances de fin de gestion a procédé à des annulations nette
 Sur la base de ces mesures de pilotage, la dépense sur le PDE a in fine été exécutée 7,2 Md€ en-deçà de la LFI 2024, en s’établissant à 484,7 Md€, en baisse également de plus de 4 Md€ par rapport à l’exécuté 2023.
 
 <!-- tableau id=p030-t153 pages=30 -->
-| Dépenses de l'Etat en crédits de paiement (en Md€) | Exécution 2023 › (format 2023 › CP - en niveau | LFI 2024 › CP - en niveau | Exécution 2024 › (format 2024) › CP - en niveau |
+| Dépenses de l'Etat en crédits de paiement (en Md€) | Exécution 2023 (format 2023 › CP - en niveau | LFI 2024 › CP - en niveau | Exécution 2024 (format 2024) › CP - en niveau |
 | --- | --- | --- | --- |
 | Total Périmètre des dépenses de l'Etat (PDE) | 489 108 | 491 884 | 484 695 |
 | Crédits budgétaires des ministères | 335 800 | 335 038 | 327 038 |

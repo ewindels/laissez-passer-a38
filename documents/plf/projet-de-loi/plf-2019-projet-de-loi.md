@@ -8330,7 +8330,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 #### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2019 à ceux votés pour 2018 (hors fonds de concours)
 
 <!-- tableau id=p245-t252 pages=245-248 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Mission / Programme | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 424 000 000 | 503 000 000 | 124 000 000 | 203 000 000 |
@@ -8505,7 +8505,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- tableau id=p249-t212 pages=249 unite="(en euros)" -->
 \2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2019 à ceux votés pour 2018 (hors fonds de concours)
 
-| Titre 1. Dotations des pouvoirs publics › Mission / Programme | Titre 1. Dotations des pouvoirs publics › Autorisations d’engagement › LFI 2018 | Titre 1. Dotations des pouvoirs publics › Autorisations d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 1. Dotations des pouvoirs publics › Mission / Programme | Titre 1. Dotations des pouvoirs publics › Autorisations d’engagement › LFI 2018 | Titre 1. Dotations des pouvoirs publics › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Pouvoirs publics | 991 742 491 | 991 344 491 | 991 742 491 | 991 344 491 |
@@ -8521,7 +8521,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: 250 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
 <!-- tableau id=p250-t117 pages=250-251 unite="(en euros)" -->
-| Titre › Mission / Programme | 2. Dépenses de personnel › Autorisations › LFI 2018 | 2. Dépenses de personnel › d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre › Mission / Programme | 2. Dépenses de personnel › Autorisations › LFI 2018 | 2. Dépenses de personnel › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 0 | 79 000 000 | 0 | 79 000 000 |
@@ -8613,7 +8613,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: 252 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
 <!-- tableau id=p252-t117 pages=252-255 unite="(en euros)" -->
-| Titre 3. › Mission / Programme | Dépenses de fonctionnement › Autorisations › LFI 2018 | Dépenses de fonctionnement › d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 3. › Mission / Programme | Dépenses de fonctionnement › Autorisations › LFI 2018 | Dépenses de fonctionnement › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 424 000 000 | 424 000 000 | 124 000 000 | 124 000 000 |
@@ -8762,7 +8762,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: 256 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
 <!-- tableau id=p256-t117 pages=256 unite="(en euros)" -->
-| Titre 4. › Mission / Programme | Charges de la dette de l’État › Autorisations d’engagement › LFI 2018 | Charges de la dette de l’État › Autorisations d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 4. › Mission / Programme | Charges de la dette de l’État › Autorisations d’engagement › LFI 2018 | Charges de la dette de l’État › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions ministérielles |  |  |  |  |
 | Écologie, développement et mobilité durables |  |  |  | 91 000 000 |
@@ -8775,7 +8775,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 257 -->
 
 <!-- tableau id=p257-t129 pages=257 unite="(en euros)" -->
-| Titre 5. › Mission / Programme | Dépenses d’investissement › Autorisations › LFI 2018 | Dépenses d’investissement › d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 5. › Mission / Programme | Dépenses d’investissement › Autorisations › LFI 2018 | Dépenses d’investissement › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
 | Cohésion des territoires | 5 645 775 | 5 945 000 | 5 645 775 | 5 945 000 |
@@ -8828,7 +8828,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: 258 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
 <!-- tableau id=p258-t129 pages=258 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2018 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2018 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Paysages, eau et biodiversité | 3 039 841 | 3 363 387 | 3 101 373 | 3 435 577 |
 | Expertise, information géographique et météorologie | 440 000 | 90 000 | 440 000 | 90 000 |
@@ -8867,7 +8867,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 259 -->
 
 <!-- tableau id=p259-t117 pages=259-261 unite="(en euros)" -->
-| Titre › Mission / Programme | 6. Dépenses d’intervention › Autorisations › LFI 2018 | 6. Dépenses d’intervention › d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre › Mission / Programme | 6. Dépenses d’intervention › Autorisations › LFI 2018 | 6. Dépenses d’intervention › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
 | Aide publique au développement | 2 426 498 150 | 4 357 214 060 | 1 920 053 497 | 2 363 196 709 |
@@ -9012,7 +9012,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: 262 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
 <!-- tableau id=p262-t117 pages=262 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2018 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2018 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
 | Aide publique au développement | 50 000 000 | 0 | 567 319 771 | 566 681 778 |
@@ -9060,7 +9060,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 263 -->
 
 <!-- tableau id=p263-t129 pages=263 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2018 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2018 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Investissements d'avenir |  | 0 | 0 | 50 000 000 | 105 000 000 |
 | › Valorisation de la recherche |  | 0 |  | 0 | 24 000 000 |
@@ -9086,7 +9086,7 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- tableau id=p264-t212 pages=264 unite="(en euros)" -->
 \3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2019 à ceux votés pour 2018 (budget général ; hors fonds de concours)
 
-| Titre / Catégorie | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Titre / Catégorie | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 991 742 491 | 991 344 491 | 991 742 491 | 991 344 491 |
 | Titre. 2. Dépenses de personnel | 129 632 122 016 | 131 710 142 635 | 129 632 122 016 | 131 710 142 635 |
@@ -9256,7 +9256,7 @@ Missions interministérielles
 <!-- entete-page: 268 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
 <!-- tableau id=p268-t117 pages=268-269 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de › LFI 2018 | paiement › PLF 2019 |
+| Mission / Programme | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 5 174 000 | 4 796 000 | 5 174 000 | 4 796 000 |
 | › Conduite et pilotage des politiques de l'agriculture | 5 174 000 | 4 796 000 | 5 174 000 | 4 796 000 |

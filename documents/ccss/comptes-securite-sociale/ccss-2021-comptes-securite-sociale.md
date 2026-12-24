@@ -4844,7 +4844,7 @@ Au dernier trimestre 2020, marqué par la seconde vague épidémique, les baisse
 #### 3.1 • L’impact de la crise sanitaire sur l’activité hospitalière en 2020
 
 <!-- tableau id=p119-t396 pages=119 -->
-|  |  | Catégories d'activité |  | de | soins (CAS) | soins (CAS) | soins (CAS) |  |  | Nombre de › séjours (en miliers) | Nombre de › séjours (en miliers) › 2020 | Nombre de › séjours (en miliers) › 2020 | Evolution › nombre de séjours › 2019/2020 | Evolution nombre de › séjours - Hors prise en charge COVID | Evolution nombre de › séjours - Hors prise en charge COVID › 2019/2020 | Evolution nombre de › séjours - Hors prise en charge COVID | Evolution nombre de › séjours - Hors prise en charge COVID | Contribution › à la croissance | Contribution › à la croissance › 2019/2020 | Contribution › à la croissance › 2019/2020 |  |  |
+|  |  | Catégories d'activité |  | de | soins (CAS) | soins (CAS) | soins (CAS) |  |  | Nombre de séjours (en miliers) | Nombre de séjours (en miliers) › 2020 | Nombre de séjours (en miliers) › 2020 | Evolution nombre de séjours › 2019/2020 | Evolution nombre de séjours - Hors prise en charge COVID | Evolution nombre de séjours - Hors prise en charge COVID › 2019/2020 | Evolution nombre de séjours - Hors prise en charge COVID | Evolution nombre de séjours - Hors prise en charge COVID | Contribution à la croissance | Contribution à la croissance › 2019/2020 | Contribution à la croissance › 2019/2020 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Chirurgie ambulatoire |  |  |  |  |  |  |  |  |  | 2 724,1 | -15,4% |  |  | -15,4% |  |  |  | \+23% |  |  |
 |  |  | Chirurgie non ambulatoire |  |  |  |  |  |  |  |  |  | 2 194,2 | -16,0% |  |  | -16,1% |  |  |  | \+19% |  |  |
@@ -5875,7 +5875,7 @@ Encadré 2 • Méthodologie d’évaluation de la sous-déclaration Les dépens
 <!-- tableau id=p140-t072 pages=140 -->
 Tableau 1 ● Évaluation de la sous-déclaration des AT et MP en 2020
 
-| Pathologies professionnelles › TMS | Pathologies professionnelles › Canal carpien › Tendinopathies de l'épaule › Tendinopathies du coude › Tendinopathies main et doigts | Nombre de cas Coût moyen Coût de la sous-sous-déclarés annuel (€) déclaration (M€) › 4 100 à 15 600 3 280 13 à 51 › 14 100 à 32 400 11 030 155 à 357 › 8 300 à 24 000 5 550 46 à 133 › 5 000 à 7 600 3 950 20 à 30 | Explication de l'intervalle › Intervalle de confiance › des études › épidémiologiques |
+| Pathologies professionnelles › TMS | Pathologies professionnelles › Canal carpien › Tendinopathies de l'épaule › Tendinopathies du coude › Tendinopathies main et doigts | Nombre de cas Coût moyen Coût de la sous-sous-déclarés annuel (€) déclaration (M€) › 4 100 à 15 600 3 280 13 à 51 › 14 100 à 32 400 11 030 155 à 357 › 8 300 à 24 000 5 550 46 à 133 › 5 000 à 7 600 3 950 20 à 30 | Explication de l'intervalle › Intervalle de confiance des études épidémiologiques |
 | --- | --- | --- | --- |
 |  | Affections du rachis lombaire | 1 300 à 5 700 12 270 15 à 70 |  |
 | Cancers |  | 50 700 à 80 400 7 670 384 à 612 | Champ de l'estimation |
@@ -5930,7 +5930,7 @@ Encadré 3 ● Enquête sur les maladies à caractère professionnel (MCP) L’e
 <!-- tableau id=p141-t104 pages=141 -->
 Tableau 2 ● Coût estimé de la sous-déclaration dans les trois derniers rapports de la commission, par pathologie
 
-|  | Date | Effectifs, en › milliers › Bas | Effectifs, en › milliers › Haut | Coûts, en M€ › Bas Haut |
+|  | Date | Effectifs, en milliers › Bas | Effectifs, en milliers › Haut | Coûts, en M€ › Bas Haut |
 | --- | --- | --- | --- | --- |
 |  | 2021 | 33 | 85 | 250 641 |
 | TMS | 2017 | 31 | 36 | 162 213 |
@@ -10386,7 +10386,7 @@ Les régimes de base bénéficient également de 9,1 Md€ de transferts permett
 <!-- tableau id=p245-t077 pages=245 -->
 en milliards d'euros
 
-| Transferts | Régimes de base de sécurité sociale › versés reçus | Régimes de base de sécurité sociale › versés reçus | Régimes complémentaires › versés reçus | Fonds de solidarité vieillesse › versés reçus | CNSA › versés reçus |
+| Transferts | Régimes de base de sécurité sociale versés reçus | Régimes de base de sécurité sociale versés reçus | Régimes complémentaires versés reçus | Fonds de solidarité vieillesse versés reçus | CNSA versés reçus |
 | --- | --- | --- | --- | --- | --- |
 | Prise en charge de prestations | 5,4 | 10,5 | 0,0 0,0 | 3,9 |  |
 | Prise en charge de cotisations Transfert de solidarité démographique Transfert pour participation au financement Equilibrage régime général Contribution de l'Etat Transferts nets avec la CNSA Versement FRR de la soulte des IEG Divers transferts entre régimes vieillesse | 9,7 23,5 5,8 5,8 1,2 9,1 1,2 1,2 7,8 1,5 5,0 4,7 4,6 |  | 0,1 6,4 1,2 0,1 | 14,8 | 1,5 |
@@ -10722,7 +10722,7 @@ Encadré 2 ● Des transferts sensibles aux réformes récentes Bien que les tra
 #### 6.2 • La compensation généralisée vieillesse
 
 <!-- tableau id=p252-t526 pages=252 -->
-|  | Année chiffrée | en › Transfert versé | millions d’euros › Solde financier |
+|  | Année chiffrée | en Transfert versé | millions d’euros › Solde financier |
 | --- | --- | --- | --- |
 | Intégration des AE avec un CA non nul | 2016 | -294 | 27 |
 | Intégration des ACCRE | 2017 | -201 | 34 |
@@ -11594,7 +11594,7 @@ L’ensemble des comptes des régimes de base ainsi que le FSV sont désormais c
 <!-- tableau id=p279-t304 pages=279 -->
 Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 
-| 2009 › 2010 › 2011 | Régime général › RECOUVREMENT › certification avec réserves (5 réserves) › certification avec réserves (9 réserves) › certification avec réserves (8 réserves) | Régime général › MALADIE › certification avec réserves (6 réserves) › certification avec réserves (5 réserves) | Régime général › AT › certification avec réserves (3 réserves) › refus de certification | Régime général › RETRAITE › refus de certification › certification avec réserves (7 réserves) › certification avec réserves (6 réserves) | Régime général › FAMILLE › certification avec réserves (7 réserves) › certification avec réserves (5 réserves) › refus de certification (limites du contrôle | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve › autres régimes et FSV |
+| 2009 › 2010 › 2011 | Régime général › RECOUVREMENT certification avec réserves (5 réserves) certification avec réserves (9 réserves) certification avec réserves (8 réserves) | Régime général › MALADIE certification avec réserves (6 réserves) certification avec réserves (5 réserves) | Régime général › AT certification avec réserves (3 réserves) refus de certification | Régime général › RETRAITE refus de certification certification avec réserves (7 réserves) certification avec réserves (6 réserves) | Régime général › FAMILLE certification avec réserves (7 réserves) certification avec réserves (5 réserves) refus de certification (limites du contrôle | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve autres régimes et FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2012 | certification avec réserves (6 réserves) | certification avec réserves (4 réserves) | impossibilité de certifier | certfication avec réserves (6 réserves) | certfication avec réserves (4 réserves) | MSA, ENIM, CNAVPL | RSI, CANSSM | autres régimes et FSV |
 | 2013 | certification avec réserves (4 réserves) | certification avec réserves (4 réserves) | certification avec réserves (5 réserves) | certification avec réserves (4 réserves) | certification avec réserves (6 réserves) | MSA, ENIM, CNAVPL, CANSSM | RSI | autres régimes et FSV |

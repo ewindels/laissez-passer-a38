@@ -755,7 +755,7 @@ Formation du résultat 2010 de la branche maladie
 <!-- tableau id=p032-t195 pages=32 -->
 En Md€
 
-|  | 2010 | 2009 | Variation › en valeur |  | Variation › en % |
+|  | 2010 | 2009 | Variation en valeur |  | Variation en % |
 | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 154,7 | 150,3 | \+4,4 |  | \+2,9% |
 | Prestations | 142,1 | 138,0 | \+4,2 |  | \+3,0% |
@@ -858,7 +858,7 @@ Formation du résultat 2010 de la branche famille
 <!-- tableau id=p034-t328 pages=34 -->
 En Md€
 
-|  | 2010 |  | 2009 à › structure | Variation en valeur | Variation en % |
+|  | 2010 |  | 2009 à structure | Variation en valeur | Variation en % |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | 201020 |  |  |
 | CHARGES NETTES | 52,9 |  | 51,4 | \+1,5 | \+2,9% |
@@ -1780,7 +1780,7 @@ ONDAM 2010 : réalisations
 <!-- tableau id=p070-t315 pages=70 -->
 En Md€
 
-|  | Objectifs arrêtés |  | Réalisations › provisoires | Ecarts |
+|  | Objectifs arrêtés |  | Réalisations provisoires | Ecarts |
 | --- | --- | --- | --- | --- |
 | Dépenses de soins de ville | 75,2 |  | 75,0 | -0,3 |
 | Dépenses relatives aux établissements de santé tarifés à l’activité | 70,9 | 70,8 |  | -0,1 |
@@ -2229,7 +2229,7 @@ Dynamique de la dette sociale issue du régime général et du FSV
 <!-- tableau id=p088-t435 pages=88 -->
 En Md€
 
-| Année | CADES › Dette reprise cumulée (a) | CADES › Amortissement cumulé (b) | CADES › Dette résiduelle (c)=(a)-(b) | ACOSS › Endettement (d) | Dette totale › au 31/12 (e)=(c)+(d) |
+| Année | CADES › Dette reprise cumulée (a) | CADES › Amortissement cumulé (b) | CADES › Dette résiduelle (c)=(a)-(b) | ACOSS › Endettement (d) | Dette totale au 31/12 (e)=(c)+(d) |
 | --- | --- | --- | --- | --- | --- |
 | 2003 | 53,3 | -23,3 | 30,0 | 14,0 | 44,0 |
 | 2004 | 92,4 | -26,7 | 65,7 | -3,4 | 62,3 |
@@ -8162,7 +8162,7 @@ carrière complète pour les générations nées en 1930 et 1934
 <!-- tableau id=p349-t206 pages=349 -->
 En %
 
-| Montant mensuel du dernier salaire à temps › plein | Génération 1930 › Total | Génération 1934 › Total | Génération 1934 › Régime général | Génération 1934 › ARRCO | Génération 1934 › AGIRC |
+| Montant mensuel du dernier salaire à temps plein | Génération 1930 › Total | Génération 1934 › Total | Génération 1934 › Régime général | Génération 1934 › ARRCO | Génération 1934 › AGIRC |
 | --- | --- | --- | --- | --- | --- |
 | Moins de 1 000 € | 99 | 96 | 67 | 29 | 0 |
 | De 1 000 à 1 249 € | 93 | 92 | 62 | 29 | 1 |
@@ -8196,7 +8196,7 @@ liquidation à 65 ans pour les générations 1938, 1955 et 1985402
 <!-- tableau id=p350-t209 pages=350 -->
 En %
 
-|  |  |  | Génération 1938 › liquidation en 2003 › Hyp. 1 | Génération 1938 › liquidation en 2003 › Hyp. 2 |  | Génération 1955 › liquidation en 2020 › Hyp. 1 | Génération 1955 › liquidation en 2020 | Génération 1955 › liquidation en 2020 › Hyp. 2 |  | Génération 1985 › liquidation en 2050 › Hyp. 1 | Génération 1985 › liquidation en 2050 | Génération 1985 › liquidation en 2050 › Hyp. 2 |
+|  |  |  | Génération 1938 liquidation en 2003 › Hyp. 1 | Génération 1938 liquidation en 2003 › Hyp. 2 |  | Génération 1955 liquidation en 2020 › Hyp. 1 | Génération 1955 liquidation en 2020 | Génération 1955 liquidation en 2020 › Hyp. 2 |  | Génération 1985 liquidation en 2050 › Hyp. 1 | Génération 1985 liquidation en 2050 | Génération 1985 liquidation en 2050 › Hyp. 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Non-cadre du secteur privé | CNAVTS | 55,9 |  |  | 51,8 |  |  |  | 50,1 |  |  |  |
 | › | ARRCO | 27,6 |  |  | 23,8 |  | 25,0 |  | 14,3 |  | 23,3 |  |
@@ -8498,7 +8498,7 @@ Effectifs en ETP moyens annuels des différentes branches du régime
 <!-- tableau id=p364-t456 pages=364 -->
 général (CDI+CDD)
 
-|  | 2005 | 2009 | Variation des › effectifs entre 2005 et › 2009 | Variation entre 2005 et 2009 |
+|  | 2005 | 2009 | Variation des effectifs entre 2005 et 2009 | Variation entre 2005 et 2009 |
 | --- | --- | --- | --- | --- |
 | CNAMTS | 102 029 | 96 009 | -6 020 | -5,9 % |
 | CNAF | 30 859 | 31 044 | \+185 | \+0,6 % |

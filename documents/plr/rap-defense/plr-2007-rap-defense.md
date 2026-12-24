@@ -728,7 +728,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 3 497 599 | 3 242 332 | 12 175 018 | 3 540 074 | 12 060 975 |
 | 02 | Prospective des systèmes de forces | 44 447 007 | 40 842 595 | 45 719 110 | 40 893 943 | 45 567 125 |
@@ -995,7 +995,7 @@ En matière de prospective des systèmes de force, les crédits disponibles ont 
 <!-- tableau id=p036-t143 pages=36 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 218 | 1 299 |  | 1 134 | -165 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 942 | 958 |  | 930 | -28 |  |
@@ -1164,7 +1164,7 @@ En ce qui concerne le personnel militaire, le spectre de leur pyramide des âges
 <!-- tableau id=p039-t139 pages=39 -->
 1 – 3 : Flux de sorties et d’entrées.
 
-| Personnes › physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
+| Personnes physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
 | --- | --- | --- | --- | --- |
 | Civils | 501 | 734 | 435 | 686 |
 | › Catégorie A | 136 | 193 | 184 | 262 |
@@ -3389,7 +3389,7 @@ Par décret du 24 septembre 2007, l'institut supérieur de l'aéronautique et de
 <!-- tableau id=p086-t645 pages=86-87 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | ENSIETA - Ecole nationale supérieure des ingénieurs des études et techniques d’armement | 34 |  | 125 |  | 34 |  | 126 |  | 33 |  | 125 |  |
@@ -3502,7 +3502,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p089-t502 pages=89 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 3 242 332 | 0 | 3 242 332 | -500 047 | \+344 651 |
 | Prospective des systèmes de forces | 40 842 595 | 0 | 40 842 595 | \+943 002 | -8 979 004 |
@@ -3525,7 +3525,7 @@ L’écart avec la prévision 2007 après ventilation interne est de –24,9 mil
 <!-- tableau id=p090-t143 pages=90 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 3 242 332 | \+8 932 686 | 12 175 018 | \+1 292 961 | \+652 727 |
 | Prospective des systèmes de forces | 40 842 595 | \+4 876 515 | 45 719 110 | \+1 146 004 | -10 423 945 |
@@ -4410,7 +4410,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 <!-- tableau id=p115-t336 pages=115 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4440,7 +4440,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p116-t236 pages=116 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 949 689 514 | 923 871 375 | 967 428 360 | 987 838 964 | 1 035 940 071 |
 | 02 | Préparation des forces terrestres | 9 221 652 391 | 8 918 622 067 | 10 227 680 271 | 11 321 847 115 | 12 397 986 190 |
@@ -4842,7 +4842,7 @@ La capacité des armées à remplir ses missions dépend de la qualification et 
 <!-- tableau id=p129-t221 pages=129 -->
 (du point de vue du citoyen)
 
-| Terre : Jours d’activité par homme (dont jours avec matériels organiques) | Unité › jours | 2005 Réalisation › 96 (40) | 2006 Réalisation › 96 (40) | 2007 Prévision PAP 2007 › 96 (46) | 2007 Prévision mi 2007 › 96 (46) | 2007 Réalisation › 96 (46) | 2008 Cible PAP 2007 › 100 (50) |
+| Terre : Jours d’activité par homme (dont jours avec matériels organiques) | Unité jours | 2005 Réalisation › 96 (40) | 2006 Réalisation › 96 (40) | 2007 Prévision PAP 2007 › 96 (46) | 2007 Prévision mi 2007 › 96 (46) | 2007 Réalisation › 96 (46) | 2008 Cible PAP 2007 › 100 (50) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Terre : Heures de vol par pilote d’hélicoptère | Heures | 160 | 169 | 160 | 160 | 167 | 180 |
 | Air : Heures de vol par pilote de chasse | Heures | 171 | 175 | 180 | 178 | 181 | 180 |
@@ -5033,7 +5033,7 @@ Le soutien obéit à des logiques métiers propres :
 <!-- tableau id=p135-t221 pages=135-137 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 020 717 | 247 413 291 | 935 434 008 | 688 020 717 | 242 712 731 | 930 733 448 |
 | + |  | 599 426 434 | 350 263 080 | 949 689 514 | 599 426 434 | 324 444 941 | 923 871 375 |
@@ -5223,7 +5223,7 @@ Afin d’acquérir des matériels spécifiques de transport de carburant (camion
 - service de santé des armées (action 5/80) : ce service est en partie financé par des crédits issus de la loi de financement de la sécurité sociale. Ils sont rétablis sur des lignes budgétaires de titre 3 (directive du ministère de l’économie, de l’industrie et de l’emploi). Afin de couvrir les besoins des titres 5 LPM et HLPM, un transfert est effectué en gestion pour couvrir les besoins (26,1 M€ en LPM et 27,2 M€ en HLPM). DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p140-t529 pages=140 -->
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 2 456 | 3 114 |  | 2 534 | -580 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 6 587 | 6 607 |  | 6 326 | -281 |  |
@@ -5433,7 +5433,7 @@ Pour le personnel civil, l’âge moyen est plus élevé (45,2 ans), la tranche 
 <!-- tableau id=p143-t629 pages=143-144 -->
 1 – 3 : Flux de sorties et d’entrées
 
-| Personnes › physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
+| Personnes physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
 | --- | --- | --- | --- | --- |
 | Civils | 5 499 | 6 377 | 4 841 | 4 936 |
 | › Catégorie A | 640 | 801 | 780 | 984 |
@@ -5951,7 +5951,7 @@ REPARTITION DES CREDITS HLPM (HORS TITRE 2)
 <!-- tableau id=p155-t174 pages=155 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 23 062 914 057 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -9691,7 +9691,7 @@ Le versement de 3,15 M€ en titre 7, catégorie 72 correspond à une contributi
 <!-- tableau id=p242-t567 pages=242 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Académie de marine - Académie de marine | 0 |  |  | 2 | 0 |  |  | 2 |  |  |  | 2 |
@@ -9811,7 +9811,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p245-t506 pages=245 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 923 871 375 | \+29 838 136 | 953 709 511 | -8 543 241 | \+165 313 616 |
 | Préparation des forces terrestres | 8 918 622 067 | \+95 688 211 | 9 014 310 278 | -127 849 856 | -534 758 330 |
@@ -9857,7 +9857,7 @@ Au sein de l’action ''Logistique interarmées'' : La sous action ''Soutiens co
 L’écart à la prévision, peu significatif, après déversements internes représente 367,3 millions d’euros soit 1,71% du programme. Il résulte d’une augmentation des ressources intervenue en cours de gestion, notamment des reports de crédits pour 216,4 millions d’euros, des transferts de crédits (coopérative AIRSPACE initiative) pour 208 millions d’euros,  l’ouverture de crédits à titre d’avance (décret n°2007-1666 du 26/11/2007 pour un montant de 367,5 millions d’euros). DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p246-t514 pages=246 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 953 709 511 | \+13 718 849 | 967 428 360 | -38 381 172 | \+166 358 219 |
 | Préparation des forces terrestres | 9 014 310 278 | \+1 213 369 993 | 10 227 680 271 | -117 977 728 | -207 964 905 |
@@ -10340,7 +10340,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p263-t236 pages=263 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 71 341 443 | 68 891 629 | 68 891 629 | 70 673 299 | 70 673 299 |
 | 02 | Fonction de contrôle | 23 864 068 | 23 868 511 | 23 868 511 | 23 930 502 | 23 930 502 |
@@ -10733,7 +10733,7 @@ BILAN FIN 2007
 <!-- tableau id=p276-t358 pages=276 -->
 Les échéanciers présentés comprennent l’intégralité des besoins de paiements associés au reste à payer du CEA. DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 132 | 1 302 |  | 1 097 | -205 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) | 2 243 | 2 195 |  | 2 052 | -143 |  |
@@ -10886,7 +10886,7 @@ S’agissant du personnel civil, il représente 9,55% des effectifs civils du mi
 <!-- tableau id=p279-t131 pages=279 -->
 1 – 3 : Flux de sorties et d’entrées.
 
-| Personnes › physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
+| Personnes physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
 | --- | --- | --- | --- | --- |
 | Civils | 2 194 | 2 329 | 2 072 | 2 132 |
 | › Catégorie A | 634 | 660 | 650 | 714 |
@@ -11186,7 +11186,7 @@ Il s’agit de dépenses qui, n’étant pas directement liées aux effectifs en
 <!-- tableau id=p287-t174 pages=287 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 3 797 586 151 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -12588,7 +12588,7 @@ Le site de Phalsbourg sera équipé avant celui d’Etain.
 <!-- tableau id=p323-t328 pages=323 -->
 Sur le site de Pau, il y a eu une réalisation des bassins d’orages et un balisage de la piste. IV – Aspects financiers 4.1 - Autorisations d'engagement et crédits de paiement année 2007 (en € courant)
 
-|  | Libellé de l’opération | Prévision LFI (a) | Consommation › (b) | Écart (b)-(a) |
+|  | Libellé de l’opération | Prévision LFI (a) | Consommation (b) | Écart (b)-(a) |
 | --- | --- | --- | --- | --- |
 |  | Infra OPS TIGRE (c) | 2,50 | 0,88 | - 1,62 |
 | › | Total dépense constatée INDIA LOLF |  | 0,88 |  |
@@ -13788,7 +13788,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p353-t494 pages=353 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 68 891 629 | 0 | 68 891 629 | \+17 331 072 | -99 946 661 |
 | Fonction de contrôle | 23 868 511 | 0 | 23 868 511 | -1 891 601 | \+1 183 407 |
@@ -13809,7 +13809,7 @@ Il n’y a pas de ventilation interne.
 <!-- tableau id=p354-t143 pages=354 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 68 891 629 | 0 | 68 891 629 | \+17 331 072 | \+68 891 629 |
 | Fonction de contrôle | 23 868 511 | 0 | 23 868 511 | -1 891 601 | \+23 868 511 |
@@ -14983,7 +14983,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p386-t236 pages=386 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 1 819 714 811 | 1 877 813 119 | 2 148 536 729 | 345 698 602 | 594 446 256 |
 | 02 | Équipement des forces terrestres | 1 682 508 239 | 1 690 302 141 | 1 941 000 452 | 673 264 527 | 961 299 600 |
@@ -15613,7 +15613,7 @@ La pyramide des âges des personnels militaires présentée ci-dessus ne concern
 <!-- tableau id=p400-t152 pages=400 -->
 1 – 3 : Flux de sorties et d’entrées.
 
-| Personnes › physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
+| Personnes physiques | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
 | --- | --- | --- | --- | --- |
 | Civils | 1 340 | 1 629 | 990 | 1 198 |
 | › Catégorie A | 382 | 504 | 459 | 637 |
@@ -15969,7 +15969,7 @@ Les échéanciers présentés comprennent l’intégralité des besoins de paiem
 <!-- tableau id=p408-t174 pages=408 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 13 341 623 351 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -24882,7 +24882,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p572-t272 pages=572 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées | 1 877 813 119 | \+223 801 883 | 2 101 615 002 | \+52 963 226 | \+365 792 736 |
 | Équipement des forces terrestres | 1 690 302 141 | \+201 453 913 | 1 891 756 054 | -192 960 511 | \+22 254 660 |
@@ -24926,7 +24926,7 @@ L’écart à la prévision 2007 après ventilation interne est de -309,9 millio
 <!-- tableau id=p573-t143 pages=573 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées | 2 101 615 002 | \+46 921 727 | 2 148 536 729 | \+56 319 289 | \+130 693 049 |
 | Équipement des forces terrestres | 1 891 756 054 | \+49 244 398 | 1 941 000 452 | -194 649 999 | \+47 477 792 |
@@ -24958,7 +24958,7 @@ Avertissement
 La construction de coûts complets assis exclusivement sur des données de comptabilité générale (charges) a pour but de compléter l’information du Parlement en donnant une image plus fidèle de la consommation de l’ensemble des ressources, imputable à l’exercice, permettant l’atteinte des objectifs des politiques publiques. Il s’agit là d’un objectif à terme. En effet, la présentation des coûts complets revêt encore un aspect lacunaire, tant dans leur teneur que dans leur interprétation. La palette des données comptables à analyser est certes large en théorie : charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), rattachement de charges à l’exercice et charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). Toutefois, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. La non exhaustivité du bilan de l’État et les difficultés inhérentes à l’appropriation progressive de la comptabilité générale limitent encore de fait la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p574-t338 pages=574 -->
-| Intitulé de l’action |  |  | Exécution › 2007 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou › au sein du programme | Ventilation des coûts de pilotage, › de polyvalence › entre programmes | Exécution › 2007 › Coûts complets | Écart › à l’exécution 2006 › Coûts complets |
+| Intitulé de l’action |  |  | Exécution › 2007 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou au sein du programme | Ventilation des coûts de pilotage, › de polyvalence entre programmes | Exécution › 2007 › Coûts complets | Écart à l’exécution 2006 › Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées |  |  | 345 698 602 | \+207 221 503 | \+41 526 151 | 594 446 256 | \+594 446 256 |
 | Équipement des forces terrestres |  |  | 673 264 527 | \+234 162 044 | \+53 873 029 | 961 299 600 | \+961 299 600 |

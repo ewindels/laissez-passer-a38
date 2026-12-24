@@ -1746,7 +1746,7 @@ Tableau n° 16 : enveloppes et niveau d’exécution des FSPJ de la mission (en 
 <!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t114 pages=56 -->
-| Programme | Nom | AE | CP |  | Engagé › (au T3) | Décaissé (T4) |
+| Programme | Nom | AE | CP |  | Engagé (au T3) | Décaissé (T4) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Fonds national de venture industriel (2022) | 350 | 350 | 339 |  | 57 |
 |  | French tech souveraineté (2020) | 900 | 900 | 900 |  | 458 |

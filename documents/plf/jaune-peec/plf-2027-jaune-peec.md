@@ -517,7 +517,7 @@ Ainsi, sur l’ensemble du NPNRU, Action Logement s’engage à apporter 10,1 Md
 La convention quinquennale 2018-2022 et ses avenants prévoyaient le financement de la rénovation urbaine par Action Logement au titre du PNRU et du NPNRU. Les objectifs contractualisés ont été atteints.
 
 <!-- tableau id=p016-t544 pages=16 -->
-| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018- › 2022 |  | Avancement › vs. objectifs › (%) |
+| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018-2022 |  | Avancement vs. objectifs (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
 |  | Prêts (valeur nominale) | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |  |
@@ -534,7 +534,7 @@ Concernant le NPNRU uniquement, la convention 2023-2027 prévoit une contributio
 <!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t079 pages=17 -->
-| Engagements d'AL › (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
+| Engagements d'AL (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions |  | 324 |  | 400 |  | 400 |  | 530 |  | 546 | 2 200 |
 | Prêts |  | 350 |  | 450 |  | 280 |  | 260 |  | 260 | 1 600 |

@@ -8506,7 +8506,7 @@ La méthode d’évaluation de l’incidence budgétaire de la mesure proposée 
 <!-- tableau id=p265-t333 pages=265 -->
 Le tableau complet du coût, étalé sur 2011-2018, est le suivant :
 
-| Coût de la prorogation du dispositif actuel › (M€) et du doublement en 2010 | Coût de la prorogation du dispositif actuel › (M€) et du doublement en 2010 | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale |
+| Coût de la prorogation du dispositif actuel (M€) et du doublement en 2010 | Coût de la prorogation du dispositif actuel (M€) et du doublement en 2010 | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Génération | Dépense fiscale sur | 2 011 | 2 012 | 2 013 | 2 014 | 2 015 | 2 016 | 2 017 | 2 018 |
 | (année d'émission) | génération émise |  |  |  |  |  |  |  |  |

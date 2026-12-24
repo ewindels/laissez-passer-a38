@@ -282,7 +282,7 @@ Cette baisse plus rapide contribue à réduire la proportion d’affaires introd
 <!-- tableau id=p013-t482 pages=13 -->
 Tableau 1- Évolution des demandes au fond et en référé
 
-|  | Ensemble des demandes › (3) | Demandes introduites au fond › (1) | Demandes introduites en référé › (2) | Part des référés (en %) › (2)/(3) |
+|  | Ensemble des demandes (3) | Demandes introduites au fond (1) | Demandes introduites en référé (2) | Part des référés (en %) (2)/(3) |
 | --- | --- | --- | --- | --- |
 | 2004 | 207 770 | 163 798 | 43 972 | 21,2 |
 | 2005 | 201 225 | 158 433 | 42 792 | 21,3 |
@@ -313,7 +313,7 @@ Tableau 2 : Évolution des affaires introduites au fond selon l’autorité sais
 <!-- tableau id=p014-t159 pages=14 -->
 bureau du jugement
 
-|  | Ensemble des affaires au fond › 3=(1+2) | Saisine du bureau de conciliation › (1) | Saisine directe du bureau de jugment › (2) | Part des saisines directes du bureau de jugement (en %) › (2)/(3)*100 |
+|  | Ensemble des affaires au fond › 3=(1+2) | Saisine du bureau de conciliation (1) | Saisine directe du bureau de jugment (2) | Part des saisines directes du bureau de jugement (en %) (2)/(3)*100 |
 | --- | --- | --- | --- | --- |
 | 2004 | 163 798 | 133 335 | 30 463 | 18,6 |
 | 2005 | 158 433 | 128 469 | 29 964 | 18,9 |
@@ -577,7 +577,7 @@ Les demandes formées devant les conseils de prud’hommes sont liées dans plus
 <!-- tableau id=p025-t440 pages=25 -->
 Tableau 8 : Taux de recours sur l’ensemble des affaires nouvelles (fond et référé)
 
-|  | Inscriptions à pôle emploi › Inscrits après un licenciement économique (en milliers)* › (1) | Inscriptions à pôle emploi › Inscrits après un licenciement pour motif personnel (en milliers)* › (2) | Inscriptions à pôle emploi › Inscrits après une rupture conventionnelle (en milliers) * › (4) | Inscriptions à pôle emploi › Inscritsaprès la rupture d'un CDI "autres cas" (en milliers)* › (3) | Inscriptions à pôle emploi › Ensemble des inscrits après la rupture d'un CDI › (1)+(2)+(3)+(4) | Recours devant CPH › Ddes liées à la rupture d'un contrat de travail pour motif économique › (5) | Recours devant CPH › taux de recours sur les licenciements pour motif économique (en %) › (5)/(1) | Recours devant CPH › Ddes liées à la rupture d'un contrat de travail pour motif personnel › (6) | Recours devant CPH › taux de recours sur les licenciements pour motif personnel (en %) › (6)/(2) |
+|  | Inscriptions à pôle emploi › Inscrits après un licenciement économique (en milliers)* (1) | Inscriptions à pôle emploi › Inscrits après un licenciement pour motif personnel (en milliers)* (2) | Inscriptions à pôle emploi › Inscrits après une rupture conventionnelle (en milliers) * (4) | Inscriptions à pôle emploi › Inscritsaprès la rupture d'un CDI "autres cas" (en milliers)* (3) | Inscriptions à pôle emploi › Ensemble des inscrits après la rupture d'un CDI (1)+(2)+(3)+(4) | Recours devant CPH › Ddes liées à la rupture d'un contrat de travail pour motif économique (5) | Recours devant CPH › taux de recours sur les licenciements pour motif économique (en %) (5)/(1) | Recours devant CPH › Ddes liées à la rupture d'un contrat de travail pour motif personnel (6) | Recours devant CPH › taux de recours sur les licenciements pour motif personnel (en %) (6)/(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | 324,1 | 625,2 |  | 1 885,3 | 2 834,6 | 4 731 | 1,5 | 133 460 | 21,3 |
 | 2005 | 273,3 | 647,4 |  | 1 928,8 | 2 849,5 | 4 974 | 1,8 | 132 672 | 20,5 |
@@ -875,7 +875,7 @@ Tableau 15 : Influence des caractéristiques des personnes licenciées sur la pr
 <!-- tableau id=p036-t160 pages=36 -->
 régression logistique
 
-| sexe (ref=femmes) | odd-ratio* › sexe (ref=femmes) | écarts de confiance › sexe (ref=femmes) |
+| sexe (ref=femmes) | odd-ratio* sexe (ref=femmes) | écarts de confiance sexe (ref=femmes) |
 | --- | --- | --- |
 | femme | 1 |  |
 | homme âge (ref = "moins de 30 ans") | 1,48 | [1,46-1,50] |
@@ -970,7 +970,7 @@ Graphique 22 : Évolution des affaires nouvelles et des affaires terminées* (af
 <!-- tableau id=p041-t147 pages=41 -->
 Tableau 16 : Affaires au fond terminées selon la nature de la décision (hors jonction et interprétation)
 
-| Année de décision rendue | Total des affaires au fond terminées › (1) | Décisions statuant sur la demande › Total › (2) | Décisions statuant sur la demande › dont acceptation partielle ou totale › (3) | Décisions statuant sur la demande › % des acceptations totales ou partielles › (3)/(2)*100 | Décisions ne statuant pas sur la demande › Total › (4) | Décisions ne statuant pas sur la demande › dont impliquant un accord des parties › (5) | Décisions ne statuant pas sur la demande › % des décisions impliquant un accord* › (5)/(4)* 100 | Part des décisions statuant sur la demande (en %) › (2)/(1)*100 |
+| Année de décision rendue | Total des affaires au fond terminées (1) | Décisions statuant sur la demande › Total (2) | Décisions statuant sur la demande › dont acceptation partielle ou totale (3) | Décisions statuant sur la demande › % des acceptations totales ou partielles (3)/(2)*100 | Décisions ne statuant pas sur la demande › Total (4) | Décisions ne statuant pas sur la demande › dont impliquant un accord des parties (5) | Décisions ne statuant pas sur la demande › % des décisions impliquant un accord* (5)/(4)* 100 | Part des décisions statuant sur la demande (en %) (2)/(1)*100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | 151 367 | 83 424 | 59 961 | 71,9 | 67 943 | 35 203 | 51,8 | 55,1 |
 | 2005 | 147 268 | 82 534 | 59 819 | 72,5 | 64 734 | 34 824 | 53,8 | 56,0 |
@@ -998,7 +998,7 @@ Des résultats semblables s’observent dans les procédures de référés en ce
 <!-- tableau id=p041-t519 pages=41 -->
 Tableau 17 : Référés terminés selon la nature de la décision prononcée (hors jonction et interprétation)
 
-| Année de décision rendue | Ensemble des référés terminés › (1) | Décisions statuant sur la demande › Total › (2) | Décisions statuant sur la demande › dont acceptation partielle ou totale › (3) | Décisions statuant sur la demande › % des acceptations totales ou partielles › (3)/(2)* | Décisions ne statuant pas sur la demande › Total › (4) | Décisions ne statuant pas sur la demande › dont impliquant un accord des parties › (5) | Décisions ne statuant pas sur la demande › % des décisions impliquant un accord* › (5)/(4)* | Part des décisions statuant sur la demande (en %) › (2)/(1)*100 |
+| Année de décision rendue | Ensemble des référés terminés (1) | Décisions statuant sur la demande › Total (2) | Décisions statuant sur la demande › dont acceptation partielle ou totale (3) | Décisions statuant sur la demande › % des acceptations totales ou partielles (3)/(2)* | Décisions ne statuant pas sur la demande › Total (4) | Décisions ne statuant pas sur la demande › dont impliquant un accord des parties (5) | Décisions ne statuant pas sur la demande › % des décisions impliquant un accord* (5)/(4)* | Part des décisions statuant sur la demande (en %) (2)/(1)*100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | 40 791 | 18 034 | 14 577 | 80,8 | 22 757 | 9 160 | 40,3 | 44,2 |
 | 2005 | 39 652 | 18 028 | 14 644 | 81,2 | 21 624 | 8 886 | 41,1 | 45,5 |
@@ -1294,7 +1294,7 @@ Tableau 24 : Appel des décisions rendues au fond par les conseils de prud’hom
 <!-- tableau id=p051-t478 pages=51 -->
 rendu la décision (formation paritaire, formation de départage)
 
-| année de la décision devant le CPH | Affaires sans départage › Décisions prononcées par les CPH › Total des décisions** | Affaires sans départage › Décisions prononcées par les CPH › dont décisions statuant sur la demande | Affaires sans départage › Décisions prononcées par les CPH › dont en premier ressort › (1) | Affaires sans départage › Appels interjetés* › Nbre d'appels › (2) | Affaires sans départage › Appels interjetés* › Taux d'appel (en %) › (2)/(1)*100 | Affaires avec départage › Décisions prononcées par les CPH › Total des décisions** | Affaires avec départage › Décisions prononcées par les CPH › dont décisions statuant sur la demande | Affaires avec départage › Décisions prononcées par les CPH › dont en premier ressort › (3) | Affaires avec départage › Appels interjetés* › Nbre d'appels › (4) | Affaires avec départage › Appels interjetés* › Taux d'appel (en %) › (4)/(3)*100 |
+| année de la décision devant le CPH | Affaires sans départage › Décisions prononcées par les CPH › Total des décisions** | Affaires sans départage › Décisions prononcées par les CPH › dont décisions statuant sur la demande | Affaires sans départage › Décisions prononcées par les CPH › dont en premier ressort (1) | Affaires sans départage › Appels interjetés* › Nbre d'appels (2) | Affaires sans départage › Appels interjetés* › Taux d'appel (en %) (2)/(1)*100 | Affaires avec départage › Décisions prononcées par les CPH › Total des décisions** | Affaires avec départage › Décisions prononcées par les CPH › dont décisions statuant sur la demande | Affaires avec départage › Décisions prononcées par les CPH › dont en premier ressort (3) | Affaires avec départage › Appels interjetés* › Nbre d'appels (4) | Affaires avec départage › Appels interjetés* › Taux d'appel (en %) (4)/(3)*100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2009 | 117 074 | 58 574 | 51 525 | 36 082 | 70,0 | 14 508 | 12 532 | 11 696 | 2 958 | 25,3 |
 | 2010 | 135 904 | 72 125 | 62 712 | 41 338 | 65,9 | 15 357 | 13 720 | 11 937 | 5 333 | 44,7 |

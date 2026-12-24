@@ -4174,7 +4174,7 @@ Les derniers engagements sur cette génération de contrats ont été effectués
 <!-- tableau id=p114-t220 pages=114 -->
 \2. Contrat plan État-Région – CPER 2007 – 2014
 
-| Montant initial › prévu au contrat | Montant après › révision à mi-parcours | Exécution 2022 › AE | Exécution 2022 › CP | Exécution cumulée 2007-2022 › AE | Exécution cumulée 2007-2022 › CP | Taux › d’engageme nt |
+| Montant initial prévu au contrat | Montant après révision à mi-parcours | Exécution 2022 › AE | Exécution 2022 › CP | Exécution cumulée 2007-2022 › AE | Exécution cumulée 2007-2022 › CP | Taux d’engageme nt |
 | --- | --- | --- | --- | --- | --- | --- |
 | 68,60 | 63,00 |  | 0,00 | 58,10 | 51,32 | 92 % |
 | 54,60 | 54,60 |  | 0,08 | 50,70 | 56,85 | 93 % |

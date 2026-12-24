@@ -1886,7 +1886,7 @@ Pour mettre en œuvre un accueil rapide de plusieurs dizaines de milliers de mé
 <!-- tableau id=p058-t199 pages=58 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | EPPD - Etablissement public du palais de la porte Dorée (P175) |  |  |  |  | 55 000 | 55 000 |
 | › Transferts |  |  |  |  | 55 000 | 55 000 |
@@ -3257,7 +3257,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p098-t407 pages=98 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2025 |  | 64 824 |  | 64 824 |  |  |  |  |
 | 04/2025 |  | 36 796 |  | 36 796 |  |  |  |  |
@@ -3323,7 +3323,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p099-t522 pages=99 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 |  | 50 000 |  | 39 763 865 |  |  |  |  |
 | 03/12/2025 |  | 4 500 000 |  | 49 110 192 |  |  |  |  |
@@ -4512,7 +4512,7 @@ Au total, 68,9 M€ de CP ont été consommés en 2025.
 <!-- tableau id=p138-t199 pages=138-139 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) | 42 857 | 42 857 |  |  | 42 857 | 42 857 |
 | › Transferts | 42 857 | 42 857 |  |  | 42 857 | 42 857 |
@@ -4565,7 +4565,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- tableau id=p139-t326 pages=139 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANAH - Agence nationale de l'habitat | 0 | 253 | 27 | 0 | 0 | 0 |
 | + | 0 | 285 | 0 | 0 | 0 | 0 |
@@ -4656,7 +4656,7 @@ Concernant son action aux côtés des territoires, l’Agence poursuit la mise e
 <!-- tableau id=p142-t307 pages=142 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P174 – Énergie, climat et après-mines | 1 168 000 | 692 018 |  |  |  |  |
 | › Transferts | 1 168 000 | 692 018 |  |  |  |  |
@@ -6002,7 +6002,7 @@ DECRETS D'ANNULATION
 <!-- tableau id=p174-t655 pages=174 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 |  | 12 137 925 |  | 12 057 925 | 224 075 |  | 224 075 |  |
 | 03/12/2025 |  | 3 593 000 |  | 3 593 000 | 263 250 |  | 263 250 |  |
@@ -6273,7 +6273,7 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 <!-- /tableau -->
 
 <!-- tableau id=p184-t678 pages=184 unite="(en ETPT)" -->
-| Catégorie d'emplois | Mesures › de périmètre › en LFI › (6) | Mesures › de transfert › en LFI › (7) | Corrections › techniques › (8) | Impact des › schémas d'emplois › pour 2025 › (5-4)-(2-1)-(6+7+8) | dont extension en › année pleine du › schéma d'emplois › 2024 sur 2025 | dont impact du › schéma d'emplois › 2025 sur 2025 |
+| Catégorie d'emplois | Mesures › de périmètre en LFI (6) | Mesures › de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2025 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1535 – Catégorie A | 0,00 | 0,00 | \+10,75 | 0,00 | 0,00 | 0,00 |
 | Total | 0,00 | 0,00 | \+10,75 | 0,00 | 0,00 | 0,00 |
@@ -6303,7 +6303,7 @@ La compensation des programmes budgétaires est plafonnée à 80 000 €, confor
 <!-- tableau id=p185-t451 pages=185 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services départementaux | 100,00 | 73,24 | 0,00 | 0,00 | \+10,75 | 0,00 | 0,00 | 0,00 |
 | Total | 100,00 | 73,24 | 0,00 | 0,00 | \+10,75 | 0,00 | 0,00 | 0,00 |
@@ -7053,7 +7053,7 @@ Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont é
 <!-- tableau id=p204-t199 pages=204-205 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) | 86 655 710 | 86 655 710 | 67 261 442 | 67 261 442 | 66 261 442 | 68 629 277 |
 | › Subventions pour charges de service public | 77 205 710 | 77 205 710 | 64 261 442 | 64 261 442 | 63 426 442 | 63 426 442 |
@@ -7143,7 +7143,7 @@ Au total, un montant de 66,2 M€, dont 63,4 M€ au titre de la SCSP et 2,8 M�
 <!-- tableau id=p206-t180 pages=206 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires | 0 | 358 | 21 | 0 | 0 | 0 |
 | + | 0 | 350 | 8 | 0 | 0 | 0 |
@@ -7197,7 +7197,7 @@ L’année 2025 a constitué une étape importante pour l’ANCT, marquée par u
 <!-- tableau id=p207-t700 pages=207-208 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P146 – Équipement des forces |  |  |  |  | 40 |  |
 | › Transferts |  |  |  |  | 40 |  |
@@ -8095,7 +8095,7 @@ La compensation des programmes budgétaires est forfaitaire (60 000 € pour un 
 <!-- tableau id=p232-t490 pages=232 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services départementaux | 291,00 | 0,00 | 0,00 | 0,00 | -3,36 | 0,00 | 0,00 | 0,00 |
 | Total | 291,00 | 0,00 | 0,00 | 0,00 | -3,36 | 0,00 | 0,00 | 0,00 |
@@ -8581,7 +8581,7 @@ En termes d’exécution financière au 31 décembre 2025 :
 <!-- tableau id=p245-t199 pages=245-247 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) | 340 000 | 340 000 |  |  |  |  |
 | › Transferts | 340 000 | 340 000 |  |  |  |  |
@@ -8823,7 +8823,7 @@ Puis, la remise à niveau des équipements structurants a été par la suite app
 <!-- tableau id=p253-t333 pages=253 -->
 (du point de vue du citoyen)
 
-| Tonnage de déchets éliminés en ISDND (installation de stockage des déchets non dangereux) | Unité › Nb | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2026 Cible › sans objet |
+| Tonnage de déchets éliminés en ISDND (installation de stockage des déchets non dangereux) | Unité › Nb | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2026 Cible sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de locaux raccordés à la fibre optique | Nb | 149 650 | Sans objet | Sans objet | Sans objet | donnée non retenue | sans objet |
 | Nombre de passagers transportés par le téléporté d'Ajaccio | Nb | Sans objet | Sans objet | sans objet | Sans objet | donnée non retenue | 15500 |
@@ -9087,7 +9087,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p259-t175 pages=259 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04/2025 |  |  |  | 2 500 000 |  |  |  |  |
 | 07/2025 |  | 2 085 000 |  |  |  |  |  |  |
@@ -9838,7 +9838,7 @@ En 2025, 550 660 euros ont été alloués aux Îles du Nord pour la collecte des
 <!-- tableau id=p277-t199 pages=277 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 53 867 | 1 396 028 |  |  | 400 281 | 539 457 |
 | › Transferts | 53 867 | 1 396 028 |  |  | 400 281 | 539 457 |

@@ -224,7 +224,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- tableau id=p015-t254 pages=15 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre |  |  |
 | 02 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit | 309 000 000 |  |
@@ -237,7 +237,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- tableau id=p015-t457 pages=15 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | 123 500 000 |  |
 | 02 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit | 309 000 000 |  |
@@ -255,7 +255,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- tableau id=p016-t255 pages=16 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre |  |  |
 | 02 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit | 399 000 000 |  |
@@ -268,7 +268,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- tableau id=p016-t464 pages=16 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | 101 800 000 |  |
 | 02 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit | 399 000 000 |  |
@@ -529,7 +529,7 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- tableau id=p025-t254 pages=25 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |
@@ -541,7 +541,7 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- tableau id=p025-t387 pages=25 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |
@@ -558,7 +558,7 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- tableau id=p026-t255 pages=26 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |
@@ -570,7 +570,7 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- tableau id=p026-t387 pages=26 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |

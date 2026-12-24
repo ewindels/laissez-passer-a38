@@ -637,7 +637,7 @@ La part de l’aide bilatérale baisse en 2018 du fait de la nouvelle méthode d
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 27 -->
 
 <!-- tableau id=p027-t129 pages=27 -->
-| 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › Dons (hors annulations de dette) › Prêts bilatéraux | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › (i) Total des dons dont subventions de la mission APD › (ii) Prêts nets (hors rééchelonnement de dette) Pour information: prêts bruts | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › 3 566 3 718 3 718 456 447 447 › 1 744 2 363 1 438 3 014 - - | Prévisions (nouvelle méthode) 2 018 2 019 › 3 960 3 996 506 666 › 1 700 2 250 |
+| 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › Dons (hors annulations de dette) › Prêts bilatéraux | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › (i) Total des dons dont subventions de la mission APD (ii) Prêts nets (hors rééchelonnement de dette) Pour information: prêts bruts | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › 3 566 3 718 3 718 456 447 447 › 1 744 2 363 1 438 3 014 - - | Prévisions (nouvelle méthode) 2 018 2 019 › 3 960 3 996 506 666 › 1 700 2 250 |
 | --- | --- | --- | --- |
 | (iii) Annulations de dette et rééchelonnements nets (yc remboursements C2d) - 208 - 183 92 |  |  | 115 379 |
 | Aide bilatérale nette totale (i) + (ii) + (iii) 5 101 5 898 5 248 |  |  | 5 775 6 624 |

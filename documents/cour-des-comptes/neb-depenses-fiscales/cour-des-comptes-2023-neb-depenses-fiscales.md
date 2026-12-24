@@ -1027,7 +1027,7 @@ ANNEXES
 <!-- tableau id=p053-t096 pages=53 -->
 53
 
-| - Intitulé › physiques accédant directement à la propriété à titre de résidence principale et qui concourent à la production ou à la livraison d'immeubles au sens du I de l'article 257 du CGI. › - Taux réduit dans les DOM (2,1%) sur les ventes de logements évolutifs sociaux mentionnés au a du 296 ter et qui entrent dans le champ d'application du I de l'article 257, lorsque l'acquéreur bénéficie pour cette acquisition des aides de l'État dans les conditions prévues par l'arrêté | - Coût 2023 (M€) › - nc |
+| - Intitulé physiques accédant directement à la propriété à titre de résidence principale et qui concourent à la production ou à la livraison d'immeubles au sens du I de l'article 257 du CGI. › - Taux réduit dans les DOM (2,1%) sur les ventes de logements évolutifs sociaux mentionnés au a du 296 ter et qui entrent dans le champ d'application du I de l'article 257, lorsque l'acquéreur bénéficie pour cette acquisition des aides de l'État dans les conditions prévues par l'arrêté | - Coût 2023 (M€) › - nc |
 | --- | --- |
 | - Taux réduit à 5,5 % sur les livres | - 612 |
 | - Taux réduit à 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privé d'enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | - 562 |

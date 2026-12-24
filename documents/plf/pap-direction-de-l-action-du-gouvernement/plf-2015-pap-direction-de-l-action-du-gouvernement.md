@@ -460,7 +460,7 @@ Ministère des Affaires sociales et de la Santé
 3 3
 
 <!-- tableau id=p019-t196 pages=19 -->
-| Ministères | Avant échéance | Retard compris › entre 0 et 6 mois | Retard compris › entre 6 et 12 mois | Retard supérieur › à 12 mois | Total |
+| Ministères | Avant échéance | Retard compris › entre 0 et 6 mois | Retard compris › entre 6 et 12 mois | Retard supérieur à 12 mois | Total |
 | --- | --- | --- | --- | --- | --- |
 | Ministère de l’intérieur | 4 | 1 |  |  | 5 |
 | Ministère de l'Agriculture, de l'Agroalimentaire et de la Forêt | 3 | 3 |  |  | 6 |
@@ -1306,7 +1306,7 @@ En 2015, les dotations de plusieurs structures figurant sur le programme 129 « 
 - +2 ETPT et +0,1 M€ de crédits de titre 2 (y compris la dotation au CAS « Pensions ») sont transférés depuis le programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » au titre de la mutualisation des fonctions support. Par ailleurs, à l’occasion de la négociation de la nouvelle convention de l’État avec l’Agence France-Presse (AFP), l’ensemble des abonnements des administrations à l’AFP sont regroupés sur le 180 « Presse », soit 0,2 M€ en AE et CP pour le programme 129. Le solde des transferts pour le programme 129 présente un solde positif de +208 ETPT, +15 M€ de crédits de titre 2 dont +6,1 M€ au titre du CAS « Pensions » et 0,6 M€ de crédits hors titre 2. Enfin, le programme 129 bénéficie d’une mesure de périmètre de 1,4 M€ afin de permettre à l’Ordre de la Légion d’honneur et au Conseil national des communes « Compagnon de la Libération » d’acquitter la taxe sur les salaires à laquelle ils sont assujettis. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p043-t654 pages=43 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A + | 177 |  | 5 | -3 | \+5 | 184 | 23 052 134 |
@@ -1672,7 +1672,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p052-t313 pages=52 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 461 223 358 | 63 653 063 | 19 995 334 | 24 186 642 | 353 388 319 |
 |  | 0 |  |  |  |
@@ -1684,7 +1684,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p052-t513 pages=52 -->
-| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 › CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 › CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 › CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 › CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 › CP 2016 sur AE nouvelles en 2015 / AE 2015 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015 › CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- | --- |
 |  | 92,6 % | 5,9 % | 1,1 % | 0,4 % |
 <!-- /tableau -->
@@ -2581,7 +2581,7 @@ Crédits de paiement
 <!-- tableau id=p079-t410 pages=79 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › CIFAD - Centre Interministériel de Formation Anti Drogue |  | 0 0 | 0 |  |  | 0 | 0 |  |  |  |  |  |
@@ -3302,7 +3302,7 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 Les dotations de l’action 10 « Soutien » ont vocation à être intégralement  déversés sur les programmes et actions portants les politiques publiques soutenues  par la direction des services administratifs et financiers (DSAF) du Premier ministre. Il s’agit en effet des crédits permettant de financer les différentes actions de soutien de la DSAF : ressources humaines, programmation budgétaire, gestion financière et commande publique, systèmes d‘information et de télécommunications, patrimoine et la logistique. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p098-t250 pages=98 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination du travail gouvernemental | 139 282 | \+72 842 | \+807 | 212 930 | \+52,9 % |
 | 02 - Coordination de la sécurité et de la défense | 293 302 |  | \+1 240 | 294 543 | \+0,4 % |
@@ -4341,7 +4341,7 @@ CREDITS DE PAIEMENT  (CP)
 La transformation du Conseil supérieur de l’audiovisuel (CSA) en autorité publique indépendante (API) par l’article 1er de la loi 2013-1028 du 15 novembre 2013 relative à l’indépendance de l’audiovisuel public modifie la présentation du programme 308, en PLF 2015. En effet, en tant qu’API bénéficiant de l’autonomie juridique, le CSA dispose d’un budget propre, alimenté par une subvention inscrite sur le titre 6. Les dotations de titres 2 et 3 qui lui étaient précédemment allouées ont été fusionnées en une enveloppe unique, faisant ainsi évoluer sensiblement la répartition entre crédits de titre 2 et hors titre 2. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p132-t307 pages=132 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A + | 59 | -12 | 0 | 0 | -1 | 46 | 5 052 839 |
@@ -5156,7 +5156,7 @@ Le programme 308 bénéficie d’une partie des déversements des différentes a
 <!-- tableau id=p152-t157 pages=152 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Commission nationale de l’informatique et des libertés | 18 907 |  |  | 18 907 | 0 % |
 | 03 - Conseil supérieur de l’audiovisuel | 38 035 |  |  | 38 035 | 0 % |
@@ -5421,7 +5421,7 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- tableau id=p162-t254 pages=162 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles |  | 77 690 716 | 12 200 000 | 89 890 716 | 1 600 000 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées |  | 403 904 686 |  | 403 904 686 | 200 000 |
@@ -5434,7 +5434,7 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- tableau id=p162-t429 pages=162 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles |  | 77 690 716 | 12 200 000 | 89 890 716 | 1 600 000 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées |  | 348 984 000 |  | 348 984 000 | 200 000 |
@@ -5452,7 +5452,7 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- tableau id=p163-t255 pages=163 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles |  | 79 500 000 | 12 000 000 | 91 500 000 | 2 400 000 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées |  | 395 810 726 |  | 395 810 726 | 250 000 |
@@ -5465,7 +5465,7 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- tableau id=p163-t429 pages=163 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles |  | 79 500 000 | 12 000 000 | 91 500 000 | 2 400 000 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées |  | 350 510 191 |  | 350 510 191 | 250 000 |
@@ -5521,7 +5521,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 La relative stabilité des crédits correspond d’une part aux économies induites par le schéma d’emploi et d’autre part aux facteurs d’évolution des déterminants de la masse salariale. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p165-t519 pages=165 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A + | 599 |  |  |  | 0 | 599 | 61 987 581 |
@@ -5563,7 +5563,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p166-t441 pages=166 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + | 81 | 15 | 6 | 81 |  |  | 6 | 0 |
 | Catégorie A | 40 | 2 | 6 | 40 |  |  | 6 | 0 |
@@ -5810,7 +5810,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2014
 <!-- tableau id=p171-t313 pages=171 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 419 235 400 | 80 167 750 | 47 048 917 | 40 828 199 | 251 190 534 |
 |  | 0 |  |  |  |
@@ -6111,7 +6111,7 @@ Le programme 333 est un programme de soutien des administrations déconcentrées
 <!-- tableau id=p179-t157 pages=179 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Fonctionnement courant des directions départementales interministérielles | 91 491 | \+84 | -91 575 | 0 | -100 % |
 | 02 - Loyers et charges immobilières des administrations déconcentrées | 349 184 | \+3 006 | -352 190 | 0 | -100 % |

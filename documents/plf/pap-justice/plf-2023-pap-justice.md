@@ -4482,7 +4482,7 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 <!-- tableau id=p120-t419 pages=120 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | ( ETP) |  | 44 583 |
 | Effectifs gérants | 998 | 2,24 % |
@@ -7206,7 +7206,7 @@ Les crédits rattachés à cette action comprennent le financement d’établi
 <!-- tableau id=p189-t457 pages=189 -->
 Les crédits hors titre 2 de l’action 1 sont répartis par titre et par brique de budgétisation comme suit :
 
-| Titres et briques de budgétisation | AE › demandés en 2023 | CP › demandés en 2023 |
+| Titres et briques de budgétisation | AE demandés en 2023 | CP demandés en 2023 |
 | --- | --- | --- |
 | T3 | 77 654 392 | 67 810 142 |
 | dont immobilier dépenses de l’occupant | 40 610 977 | 31 203 947 |
@@ -7296,7 +7296,7 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 - Par jeune effectivement suivi pour les services d’investigation.
 
 <!-- tableau id=p191-t556 pages=191 -->
-| LFI 2022 | Coût budgétaire ( par place et par jour) › Volume › places | Coût budgétaire ( par place et par jour) › Charge › AE | Coût budgétaire ( par place et par jour) › Charge › CP | Coût budgétaire ( par place et par jour) › Coût › € |
+| LFI 2022 | Coût budgétaire ( par place et par jour) › Volume places | Coût budgétaire ( par place et par jour) › Charge › AE | Coût budgétaire ( par place et par jour) › Charge › CP | Coût budgétaire ( par place et par jour) › Coût › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 460 | 80 685 130 | 80 685 130 | 481 |
 | Centres éducatifs renforcés | 328 | 44 805 517 | 44 805 517 | 374 |
@@ -7312,7 +7312,7 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 <!-- /tableau -->
 
 <!-- tableau id=p191-t556-x058 pages=191 -->
-| LFI 2022 | Coût budgétaire ( par place et par jour) › Volume › places | Coût budgétaire ( par place et par jour) › Charge › AE | Coût budgétaire ( par place et par jour) › Charge › CP | Coût budgétaire ( par place et par jour) › Coût › € |
+| LFI 2022 | Coût budgétaire ( par place et par jour) › Volume places | Coût budgétaire ( par place et par jour) › Charge › AE | Coût budgétaire ( par place et par jour) › Charge › CP | Coût budgétaire ( par place et par jour) › Coût › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 460 | 80 685 130 | 80 685 130 | 481 |
 | Centres éducatifs renforcés | 328 | 44 805 517 | 44 805 517 | 374 |
@@ -7331,7 +7331,7 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 <!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p192-t126 pages=192 -->
-| Prévision des charges rattachées à l’exercice 2023 | Prévision des charges rattachées à l’exercice 2023 › Coût budgétaire (par place et par jour) › Volume › places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
+| Prévision des charges rattachées à l’exercice 2023 | Prévision des charges rattachées à l’exercice 2023 › Coût budgétaire (par place et par jour) › Volume places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 460 | 83 745 211 | 83 745 211 | 499 |
 | Centres éducatifs renforcés | 335 | 53 519 120 | 53 519 120 | 438 |
@@ -7490,7 +7490,7 @@ L’enveloppe de crédits demandée pour 2023 est inférieure de 5,4 M€ en AE
 <!-- tableau id=p196-t368 pages=196 -->
 Le tableau ci-dessous détaille les crédits hors titre 2 de l’action 3 par titre et par brique de budgétisation :
 
-| Titres et briques de budgétisation | AE › demandés en 2023 | CP › demandés en 2023 |
+| Titres et briques de budgétisation | AE demandés en 2023 | CP demandés en 2023 |
 | --- | --- | --- |
 | T3 | 17 693 452 | 18 721 042 |
 | dont immobilier dépenses de l’occupant | 10 387 533 | 11 501 352 |
@@ -7632,7 +7632,7 @@ L’ENPJJ assure enfin une politique éditoriale avec plusieurs revues spéciali
 <!-- tableau id=p199-t382 pages=199 -->
 Le tableau ci-dessous détaille les crédits hors titre 2 de l’action 4 par titre et par brique de budgétisation :
 
-| Titres et briques de budgétisation | AE › demandés en 2023 | CP › demandés en 2023 |
+| Titres et briques de budgétisation | AE demandés en 2023 | CP demandés en 2023 |
 | --- | --- | --- |
 | T3 | 11 080 482 | 11 500 979 |
 | dont immobilier dépenses de l’occupant | 2 724 374 | 3 243 498 |

@@ -1593,7 +1593,7 @@ Tableau n° 17 :  Nature des décisions en appel selon l'année de décision CPH
 <!-- tableau id=p067-t158 pages=67 -->
 rendu la décision (%)
 
-|  |  |  | 2010 › % | 2010 › % › sur › les › DSD | 2011 › % | 2011 › % › sur › les › DSD | 2012 › % | 2012 › % › sur › les › DSD | 2013 › % | 2013 › % › sur › les › DSD | 2014 › % | 2014 › % › sur › les › DSD | 2015 › % | 2015 › % › sur › les › DSD | 2016 › % | 2016 › % › sur › les › DSD | moyenne › % | moyenne › % › sur › les › DSD |
+|  |  |  | 2010 › % | 2010 › % › sur les DSD | 2011 › % | 2011 › % › sur les DSD | 2012 › % | 2012 › % › sur les DSD | 2013 › % | 2013 › % › sur les DSD | 2014 › % | 2014 › % › sur les DSD | 2015 › % | 2015 › % › sur les DSD | 2016 › % | 2016 › % › sur les DSD | moyenne › % | moyenne › % › sur les DSD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | * |  | * |  | * |  | * |  | * |  | * |  | * |  | * |
 | › Décisions sur les décisions de formation paritaire (A) | Décisions ne statuant pas sur la demande** |  | 32,6 | - | 29,4 | - | 23,7 | - | 27,5 | - | 28,5 | - | 29,7 | - | 30,8 | - | 29,4 | - |

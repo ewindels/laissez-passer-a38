@@ -470,7 +470,7 @@ Comme rappelé supra et hors PIA, l’année 2014 se caractérise pour la missio
 <!-- tableau id=p023-t205 pages=23 -->
 Tableau n°3 :    Consommation des CP : comparaison 2013/2014 par titre à périmètre constant
 
-| Mission Economie retraitée | Exé 2013 | LFI 2014 | Exé 2014 |  | Variation › 2013 - 2014 › (%) |  | Variation Exé › 2014 / LFI 2014 › ( %) |
+| Mission Economie retraitée | Exé 2013 | LFI 2014 | Exé 2014 |  | Variation › 2013 - 2014 (%) |  | Variation Exé › 2014 / LFI 2014 ( %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 912,92 | 949,05 | 917,35 | 0,5% |  | -3,3% |  |
 | Titre 3 | 600,7 | 607,58 | 586,08 | -2,4% |  | -3,6% |  |
@@ -651,7 +651,7 @@ L’écart entre l’exécution 2014 et la LFI 2014 (31,7 M€) est dû pour 42%
 <!-- tableau id=p030-t271 pages=30 -->
 Tableau n°10 :  Evolution des crédits de T2 entre 2013 et 2014
 
-| LFI | LFI › programme | 2014 › T2 hors CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2014 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2014 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › T2 hors CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › T2 › hors › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% |
+| LFI | LFI › programme | 2014 › T2 hors CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2014 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2014 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › T2 hors CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › T2 hors › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 134 |  |  |  |  |  |  |  |  |  |  |
 |  | programme | 278,91 | 103,67 | 382,58 | 279,82 | 104,45 | 384,27 | -0,3% |  | -0,7% | -0,4% |
@@ -989,7 +989,7 @@ Les prévisions de créances théoriques 2013 ont été revues de la manière su
 <!-- tableau id=p046-t440 pages=46 -->
 Tableau n°16 : Evolution des estimations de la créance théorique totale pour l’année 2013
 
-| Md€ | Md€ |  | Montant de la créance › théorique CICE | Données | Données |
+| Md€ | Md€ |  | Montant de la créance théorique CICE | Données | Données |
 | --- | --- | --- | --- | --- | --- |
 | Prévisions initiales (2012/2013) |  | 13 |  |  | Estimations à partir de la masse salariale |
 |  |  |  |  |  | 2011 |
@@ -1078,7 +1078,7 @@ Conformément aux principes du PIA, l’intégralité des fonds ouverts en loi d
 <!-- tableau id=p050-t428 pages=50 -->
 Tableau n°19 : Répartition des crédits par opérateur
 
-| M€ | M€ | Montants prévus en PLF | Montants prévus en PLF | Montant réellement transférés aux › opérateurs |
+| M€ | M€ | Montants prévus en PLF | Montants prévus en PLF | Montant réellement transférés aux opérateurs |
 | --- | --- | --- | --- | --- |
 |  | CDC |  | 215 | 609 |
 |  | BPI |  | 1 460 | 1 228 |
@@ -1129,7 +1129,7 @@ o Par ailleurs, la convention signée entre la CDC et le CGI a acté le fait que
 <!-- tableau id=p052-t543 pages=52 -->
 Tableau n°20 : Répartition des crédits entre les différentes formes de financement
 
-| M€ | M€ | Subventions | Subventions | Avances › remboursables | Prises de › participation |
+| M€ | M€ | Subventions | Subventions | Avances remboursables | Prises de participation |
 | --- | --- | --- | --- | --- | --- |
 |  | Prévisions initiales |  | 450 | 400 | 825 |
 |  | « Consommation » |  | 742 | 270 | 825 |

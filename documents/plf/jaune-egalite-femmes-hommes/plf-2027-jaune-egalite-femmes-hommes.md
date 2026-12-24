@@ -606,7 +606,7 @@ L’enseignement agricole accueille environ 219 000 apprenants, dont 171 000 él
 <!-- pied-page: 29 -->
 
 <!-- tableau id=p029-t014 pages=29 -->
-| Axe / mesure | Pilote | Program › me › budgétai › re | Objectif › d’égalité | Indicateur › de suivi | Calendri › er | Cible du › plan | Cible › année N | Atteinte de la cible › année N | Trajectoire › pluriannuelle |
+| Axe / mesure | Pilote | Program me budgétai re | Objectif d’égalité | Indicateur de suivi | Calendri er | Cible du plan | Cible année N | Atteinte de la cible année N | Trajectoire pluriannuelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Axe 2 6. Formation des personnels éducatifs à l’orientation et aux stéréotypes | DGER | Program me 143 – Enseigne ment techniq ue agricole | Inscrire l’égalité dans les pratiques professionn elles des équipes éducatives. | Nombre d’enseigna nts et CPE stagiaires formés. | Rentrée scolaire 2026. | 100 % des enseignan ts stagiaires et CPE stagiaires prenant leur fonction formés. | Préparat ion des contenu s et modules ; cible 100 % pour la cohorte entrant en fonction . | Travaux engagés avec l’ENSFEA ; module ChloroFil et vadémécum en préparation. | Déploiement à la rentrée 2026 ; suivi annuel du nombre de personnels formés. |
 |  |  |  |  |  |  |  |  |  | Déploiement |
@@ -1155,7 +1155,7 @@ les CRIT et les DRAAF
 <!-- tableau id=p035-t200 pages=35 -->
 4.3 Plan d’action
 
-| Axe / | Pilote | Programm › e | Objectif | Indicateur | Calen | Cible du | Cible › année | Atteinte › de la | Trajectoir › e |
+| Axe / | Pilote | Programm e | Objectif | Indicateur | Calen | Cible du | Cible année | Atteinte de la | Trajectoir e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | mesure |  |  | d’égalité | de suivi | drier | plan |  | cible | pluriannu |
 | › |  | budgétaire |  |  |  |  | N |  |  |
@@ -1189,7 +1189,7 @@ les CRIT et les DRAAF
 <!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t072 pages=36-37 -->
-| Axe 4 |  |  | l’entrepren euriat féminin. | accompag nement dédiés. |  |  | Banque Populai re et Crédit Mutuel. | des finance ments ; campag ne transmis sion exposée à 90 % des 25-59 ans. › FSA en › préparat › ion ; | à des critères d’entrepre neuriat féminin. › Mise en |
+| Axe 4 |  |  | l’entrepren euriat féminin. | accompag nement dédiés. |  |  | Banque Populai re et Crédit Mutuel. | des finance ments ; campag ne transmis sion exposée à 90 % des 25-59 ans. › FSA en préparat ion ; | à des critères d’entrepre neuriat féminin. › Mise en |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | indicate |  |
 | › |  | Programm | Améliorer |  |  |  |  |  |  |
@@ -1282,7 +1282,7 @@ La sécurisation du statut professionnel conditionne l’autonomie économique e
 <!-- tableau id=p039-t104 pages=39 -->
 5.3 Plan d’action
 
-| Axe / | Pilote | Program › me | Object › if | Indicat › eur de | Cale ndrie r | Cible du | Cible | Atteinte › de la cible | Trajectoi › re |
+| Axe / | Pilote | Program me | Object if | Indicat eur de | Cale ndrie r | Cible du | Cible | Atteinte de la cible | Trajectoi re |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | mesure |  | budgétai | d’égali |  |  | plan | année N |  | pluriannu |
 |  |  |  |  | suivi |  |  |  | année N |  |

@@ -1618,7 +1618,7 @@ Le taux d’utilisation du plafond d’emplois ouvert en 2023 (503,3 ETPT) est d
 <!-- tableau id=p056-t494 pages=56 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 503,33 | 478,72 | \+8,50 | 0,00 | \+0,64 | -11,51 | -6,60 | -4,91 |
 | Total | 503,33 | 478,72 | \+8,50 | 0,00 | \+0,64 | -11,51 | -6,60 | -4,91 |

@@ -11467,7 +11467,7 @@ En 2023, l’indicateur des grands projets informatiques intégrait le seul proj
 <!-- tableau id=p308-t288 pages=308 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€)** › a | Coût révisé du projet (M€)** › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€)** a | Coût révisé du projet (M€)** b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 18 | 16,5 | 40 | 23,5 |
 | Site de regroupement de l’administration centrale | 2024 | 5 | 5 | NC | NC | NC |

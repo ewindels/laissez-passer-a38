@@ -569,7 +569,7 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2009 | 59 157 137 | 42 617 947 |  | 2 991 603 |  | 104 766 687 | 104 766 687 |
 | + |  | Consommation 2009 | 60 080 290 | 39 510 240 | 18 307 | 3 394 245 |  |  | 103 003 082 |
@@ -592,7 +592,7 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 <!-- tableau id=p026-t510 pages=26 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2009 | 59 157 137 | 42 197 947 |  | 2 991 603 |  | 104 346 687 | 104 346 687 |
 | + |  | Consommation 2009 | 60 080 290 | 36 444 570 | 18 307 | 3 394 245 |  |  | 99 937 412 |
@@ -829,7 +829,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p032-t236 pages=32 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 90 479 661 | 95 185 160 | 160 704 589 | 59 888 580 | 129 551 682 |
 | 02 | Action européenne | 55 114 714 | 48 652 394 | 50 963 482 | 52 703 367 | 55 160 450 |
@@ -1708,7 +1708,7 @@ Il a permis de fixer un objectif  de généralisation de la démarche de pilotag
 <!-- tableau id=p060-t569 pages=60 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) |  |  |
 |  | 1 |  | 3 |  | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -1737,7 +1737,7 @@ Il a permis de fixer un objectif  de généralisation de la démarche de pilotag
 <!-- tableau id=p061-t241 pages=61 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 137 | 171 | 7,5 | 152 | 137 | 0 | 9 | 15 |
 | Titulaires et CDI dans le réseau | 82 |  | 10 | 28 |  | 0 | 8,5 | -54 |
@@ -1955,7 +1955,7 @@ Toutes les données sont exprimées en ETP, et supposent que la proportion de ch
 <!-- tableau id=p066-t412 pages=66 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 460,8 |
 | › | Exécution 2009 hors CAS Pensions | 458,8 |
@@ -2054,7 +2054,7 @@ Le montant de la contribution du programme 105 au CAS Pensions s’élève à 91
 <!-- tableau id=p068-t367 pages=68 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  | 39 | 396 042 | 407 847 |
 | Accidents de service, de travail et maladies professionnelles |  | 197 | 1 257 395 | 1 411 960 |
@@ -2145,7 +2145,7 @@ L'entretien lourd est financé  sur les  produits de cessions. Les crédits ment
 <!-- tableau id=p071-t184 pages=71 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 989 455 096 |  |  |  |  |  |  |
 |  | 1 431 042 299 |  |  |  |  |  |  |
@@ -3452,7 +3452,7 @@ Par ailleurs, les dépenses d’animation du réseau logées dans l’action « 
 L’écart total de 105,6 M€ entre la LFI 2010 (1 710 M€) et l’exécution 2010 (1 815,6 M€) après ventilation interne, est dû, notamment, à l’augmentation des dépenses des contributions internationales. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p096-t512 pages=96 -->
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de l’action diplomatique | 160 704 589 |  | 160 704 589 | \+11 526 931 | \+13 321 538 |
 | Action européenne | 50 963 482 |  | 50 963 482 | \+992 446 | -1 585 909 |
@@ -3812,7 +3812,7 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- tableau id=p108-t255 pages=108 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2009 | 36 338 104 | 29 526 716 | 7 500 | 65 872 320 | 65 872 320 |
 | + |  | Consommation 2009 | 33 246 500 | 33 398 720 | 111 000 |  | 66 756 220 |
@@ -3831,7 +3831,7 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- tableau id=p108-t464 pages=108 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2009 | 36 338 104 | 29 526 716 | 7 500 | 65 872 320 | 65 872 320 |
 | + |  | Consommation 2009 | 33 246 500 | 33 031 336 | 111 000 |  | 66 388 836 |
@@ -4004,7 +4004,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p113-t236 pages=113 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 59 404 942 | 60 104 437 | 0 | 137 594 984 | 0 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 60 965 659 | 61 440 135 | 140 543 123 | 54 978 188 | 188 002 403 |
@@ -4604,7 +4604,7 @@ La Direction Générale de la Mondialisation, du Développement et des Partenari
 <!-- tableau id=p129-t507 pages=129 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) |  |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -4728,7 +4728,7 @@ Les effectifs consacrés aux conditions de travail sont ceux de la Mission pour 
 <!-- tableau id=p132-t388 pages=132 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 74,6 |
 | › | Exécution 2009 hors CAS Pensions | 74,6 |
@@ -4819,7 +4819,7 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement a �
 <!-- tableau id=p134-t352 pages=134 -->
 PRESTATIONS SOCIALES
 
-| Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+| Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | Congés de longue durée | 5 | 34 737 | 32 062 |
 | Accidents de service, de travail et maladies professionnelles |  | 0 | 698 |
@@ -5010,7 +5010,7 @@ Gouvernance - Droits de l'homme
 <!-- tableau id=p138-t184 pages=138 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 597 524 510 |  |  |  |  |  |  |
 |  | 509 687 604 |  |  |  |  |  |  |
@@ -5561,7 +5561,7 @@ Les 15 604 305 € de crédits de transferts concernent CulturesFrance pour 259 
 <!-- tableau id=p150-t456 pages=150 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -6054,7 +6054,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p161-t259 pages=161 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Animation du réseau | 60 104 437 | -60 104 437 | 0 | 0 | 0 |
 | Langue et culture française, diversité linguistique et culturelle | 61 440 135 | \+41 173 011 | 102 613 146 | \+2 379 561 | -8 899 342 |
@@ -6068,7 +6068,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Au global sur le programme 185 « Rayonnement culturel et scientifique », l’écart entre la prévision de la LFI 2010 (597 M€) et l’exécution 2010 (594,5 M€) après ventilation interne, est de -2,5 M€. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p161-t513 pages=161 -->
-| Intitulé de l’action |  | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action |  | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Animation du réseau |  | 0 |  | 0 | 0 | 0 |
 | Langue et culture française, diversité linguistique et culturelle |  | 102 613 146 | \+37 929 977 | 140 543 123 | \+6 025 830 | -3 243 904 |
@@ -6286,7 +6286,7 @@ passeports biométriques à l’étranger. Aux termes du décret n°2010-926 du 
 <!-- tableau id=p169-t255 pages=169 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2009 | 149 581 452 | 16 205 949 |  | 19 702 500 | 185 489 901 | 185 659 901 |
 | + |  | Consommation 2009 | 152 466 696 | 15 264 321 | 139 768 | 19 082 892 |  | 186 953 677 |
@@ -6303,7 +6303,7 @@ passeports biométriques à l’étranger. Aux termes du décret n°2010-926 du 
 <!-- tableau id=p169-t441 pages=169 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2009 | 149 581 452 | 16 205 949 |  | 19 702 500 | 185 489 901 | 185 659 901 |
 | + |  | Consommation 2009 | 152 466 696 | 14 710 472 | 139 768 | 54 065 194 |  | 221 382 130 |
@@ -6479,7 +6479,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p174-t236 pages=174 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 188 428 034 | 188 726 520 | 319 448 243 | 184 020 574 | 314 495 767 |
 | 02 | Accès des élèves français au réseau AEFE | 107 921 615 | 107 921 615 | 107 921 615 | 124 497 067 | 124 497 067 |
@@ -6733,7 +6733,7 @@ En administration centrale, le nombre de documents délivrés par ETPT en exploi
 <!-- tableau id=p182-t478 pages=182 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) |  |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -6762,7 +6762,7 @@ En administration centrale, le nombre de documents délivrés par ETPT en exploi
 <!-- tableau id=p183-t137 pages=183 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 21 | 31 | 7,5 | 36 | 33 |  | 9 | 15 |
 | Titulaires et CDI dans le réseau | 19 |  | 10 | 7 |  |  | 8,5 | -13 |
@@ -6860,7 +6860,7 @@ Les ETP organisant la formation sont ceux du Département de la formation et de 
 <!-- tableau id=p185-t375 pages=185 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 170,2 |
 | › | Exécution 2009 hors CAS Pensions | 171,1 |
@@ -6983,7 +6983,7 @@ La rubrique « Autres » comprend l’ensemble des dépenses non listées dans l
 <!-- tableau id=p188-t184 pages=188 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 345 074 761 |  |  |  |  |  |  |
 |  | 146 311 516 |  |  |  |  |  |  |
@@ -7507,7 +7507,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p203-t259 pages=203 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux Français à l’étranger | 188 726 520 |  | 188 726 520 | \+6 883 075 | -32 655 610 |
 | Accès des élèves français au réseau AEFE | 107 921 615 |  | 107 921 615 | \+2 432 609 | \+56 821 615 |
@@ -7520,7 +7520,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p203-t411 pages=203 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux Français à l’étranger | 188 726 520 | \+130 721 723 | 319 448 243 | \+21 875 735 | -5 871 628 |
 | Accès des élèves français au réseau AEFE | 107 921 615 |  | 107 921 615 | \+2 432 609 | \+56 821 615 |
@@ -7597,7 +7597,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p205-t297 pages=205 -->
-| Intitulé de l’action | Exécution 2010 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | Exécution 2010 › Coûts complets | Écart à l’exécution 2009 › Coûts complets |
+| Intitulé de l’action | Exécution 2010 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | Exécution 2010 › Coûts complets | Écart à l’exécution 2009 › Coûts complets |
 | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux Français à l’étranger | 184 020 574 | \+130 475 193 | 314 495 767 | -57 514 226 |
 | Accès des élèves français au réseau AEFE | 124 497 067 |  | 124 497 067 | \+91 267 067 |

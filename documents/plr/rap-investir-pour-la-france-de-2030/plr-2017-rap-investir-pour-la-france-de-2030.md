@@ -1834,7 +1834,7 @@ Source des données : digital score board de la CE, sous composante integration 
 <!-- tableau id=p055-t254 pages=55 -->
 (du point de vue du citoyen)
 
-| Ecart entre le taux de croissance de la | Unité › points | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 › sans objet | 2017 Prévision actualisée PAP 2018 › sans objet | 2017 Réalisation › sans objet | 2020 Cible PAP 2017 › supérieur à |
+| Ecart entre le taux de croissance de la | Unité points | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 sans objet | 2017 Prévision actualisée PAP 2018 sans objet | 2017 Réalisation sans objet | 2020 Cible PAP 2017 supérieur à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | valeur ajoutée des éco-activités soutenues par le PIA et le taux de croissance de la valeur ajoutée des éco-activités des entreprises françaises |  |  |  |  |  |  | 0,5% |
 <!-- /tableau -->

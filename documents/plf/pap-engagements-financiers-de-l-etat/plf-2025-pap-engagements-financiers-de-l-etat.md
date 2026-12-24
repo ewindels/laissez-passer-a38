@@ -274,7 +274,7 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p012-t169 pages=12-13 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2024 | 51 375 000 000 |  |  | 51 375 000 000 |  |  |
 | + | PLF 2025 | 54 207 000 000 | \+5,51 % |  | 54 207 000 000 | \+5,51 % |  |
@@ -727,7 +727,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p024-t628 pages=24 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 4 - Charges de la dette de l’État | LFI 2024 | 51 375 000 000 |  | 51 375 000 000 |  |
 | + | PLF 2025 | 54 207 000 000 |  | 54 207 000 000 |  |
@@ -1461,7 +1461,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p050-t157 pages=50 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2024 | 1 902 436 463 |  | 1 902 436 463 |  |
 | + | PLF 2025 | 985 272 597 |  | 985 272 597 |  |
@@ -2086,7 +2086,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p071-t157 pages=71 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 1 200 000 |  | 1 200 000 |  |
 | + | PLF 2025 | 1 320 000 |  | 1 320 000 |  |
@@ -2250,7 +2250,7 @@ SGFGAS - DG Trésor - Banque de France - Caisse des dépôts et consignations - 
 - Évolution de la répartition de l’épargne des ménages
 
 <!-- tableau id=p078-t385 pages=78 -->
-|  | Unité | 2020 › définitif | 2020 › définitif | 2021 › semi-définitif | 2021 › semi-définitif | 2022 › semi-définitif | 2022 › semi-définitif | 2023 › provisoire | 2023 › provisoire |
+|  | Unité | 2020 définitif | 2020 définitif | 2021 semi-définitif | 2021 semi-définitif | 2022 semi-définitif | 2022 semi-définitif | 2023 provisoire | 2023 provisoire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Liquidités et épargne contractuelle | Md€ (%) | 1818,0 | 32,1 % | 1937,7 | 31,5 % | 2027,0 | 34,7 % | 2082,1 | 33,7 % |
 | Obligations | Md€ (%) | 37,0 | 0,7 % | 36,2 | 0,6 % | 38,8 | 0,7 % | 45,4 | 0,7 % |
@@ -2468,7 +2468,7 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 <!-- tableau id=p087-t266 pages=87 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP › attendus |
+| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2024 |  |  |
 | PLF 2025 |  |  |
@@ -2483,7 +2483,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p087-t398 pages=87 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP › attendus |
+| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2024 |  |  |
 | PLF 2025 |  |  |
@@ -2498,7 +2498,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p087-t599 pages=87 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 4 - Charges de la dette de l’État | LFI 2024 | 807 000 000 |  | 807 000 000 |  |
 | + | PLF 2025 | 692 000 000 |  | 692 000 000 |  |
@@ -2745,7 +2745,7 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 <!-- tableau id=p097-t266 pages=97 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |
@@ -2758,7 +2758,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p097-t376 pages=97 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |
@@ -2907,7 +2907,7 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- tableau id=p106-t266 pages=106 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |
@@ -2920,7 +2920,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p106-t376 pages=106 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |
@@ -3149,7 +3149,7 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- tableau id=p116-t266 pages=116 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2025 |  |  |  |  |
 | 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 0 | 11 500 000 |
@@ -3163,7 +3163,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p116-t398 pages=116 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2025 |  |  |  |  |
 | 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
@@ -3177,7 +3177,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p116-t599 pages=116 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 |  |  | 90 000 |  |
 | + | PLF 2025 |  |  | 90 000 |  |
@@ -3445,7 +3445,7 @@ Les échéances prévues pour 2022, 2023 et 2024 ont été versées à la CDP qu
 <!-- tableau id=p128-t266 pages=128 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2024 | Titre 7 › Dépenses d’opérations › financières | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2024 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- |
 | PLF 2025 |  |  |
 | 01 – Amortissement de la dette de l’État liée à la covid-19 | 0 | 0 |
@@ -3459,7 +3459,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p128-t398 pages=128 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 7 › Dépenses d’opérations › financières | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2024 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- |
 | PLF 2025 |  |  |
 | 01 – Amortissement de la dette de l’État liée à la covid-19 | 6 474 951 599 | 0 |
@@ -3473,7 +3473,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p128-t599 pages=128 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2024 |  |  | 6 474 951 599 |  |
 | + | PLF 2025 |  |  | 5 153 480 084 |  |

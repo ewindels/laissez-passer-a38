@@ -2263,7 +2263,7 @@ Remarque sur le tableau 5 :
 <!-- tableau id=p111-t307 pages=111 -->
 Tableau 6 – Taux de recours au pass Culture selon la génération et le type de crédit au 30 août 2023
 
-| Génération | A activé les crédits de type… (source : données SAS pass Culture) (a) › 15-17 ans | A activé les crédits de type… (source : données SAS pass Culture) (a) › 18 ans | A activé les crédits de type… (source : données SAS pass Culture) (a) › 15-17 et/ou 18 ans | Nombre de naissance dans l’année (source : RP 2020, Insee) (b) | Nombre de naissance corrigé par le nombre de personnes réellement éligibles › (b’)69 | Taux de bénéficiaire de type… En % (a / b) › 15-17 ans | Taux de bénéficiaire de type… En % (a / b) › 18 ans | Taux de bénéficiaire de type… En % (a / b) › 15-17 et/ou 18 ans |
+| Génération | A activé les crédits de type… (source : données SAS pass Culture) (a) › 15-17 ans | A activé les crédits de type… (source : données SAS pass Culture) (a) › 18 ans | A activé les crédits de type… (source : données SAS pass Culture) (a) › 15-17 et/ou 18 ans | Nombre de naissance dans l’année (source : RP 2020, Insee) (b) | Nombre de naissance corrigé par le nombre de personnes réellement éligibles (b’)69 | Taux de bénéficiaire de type… En % (a / b) › 15-17 ans | Taux de bénéficiaire de type… En % (a / b) › 18 ans | Taux de bénéficiaire de type… En % (a / b) › 15-17 et/ou 18 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2002 | Non concernés | 265 242 | 265 242 | 823 140 | 508 647 | Non concernés | 32 % (52 % c) | 32 % (52 % c) |
 | 2003 | Non concernés | 599 013 | 599 013 | 820 170 | 820 170 | Non concernés | 73 % | 73 % |

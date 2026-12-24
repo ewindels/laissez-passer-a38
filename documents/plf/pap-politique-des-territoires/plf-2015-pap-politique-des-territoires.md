@@ -796,7 +796,7 @@ Le projet de loi de finances pour 2015 consacre le regroupement sur le programme
 <!-- tableau id=p037-t143 pages=37 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A + | 18 |  |  |  | 0 | 18 | 3 670 335 |
@@ -1448,7 +1448,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p056-t428 pages=56 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | › AFII - Agence française pour les investissements internationaux / 134 |  | 145 |  |  |  | 150 |  |  |  |  |  |  |
@@ -1508,7 +1508,7 @@ Le schéma de déversement du programme 112 présente des modifications par rapp
 <!-- tableau id=p060-t157 pages=60 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Attractivité économique et compétitivité des territoires | 95 576 | \+9 817 |  | 105 394 | \+10,3 % |
 | 02 - Développement solidaire et équilibré des territoires | 130 893 | \+10 502 |  | 141 395 | \+8 % |
@@ -2669,7 +2669,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p100-t439 pages=100 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A | 248 |  |  |  | -4 | 244 | 12 056 984 |
@@ -3262,7 +3262,7 @@ Crédits de paiement
 <!-- tableau id=p119-t428 pages=119 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › ANRU - Agence nationale pour la rénovation urbaine |  | 83 85 | 5 |  |  | 81 81 | 4 |  |  |  |  |  |
@@ -3512,7 +3512,7 @@ Le programme 147 a été transféré au PLF 2015 de la mission « Egalité des t
 Le programme 147 ne déverse dans aucun programme et reçoit des déversements du programme 112 «  impulsion et coordination de la politique d’aménagement du territoire » (masse salariale et dépenses de fonctionnement du CGET), du programme 124 «  Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (rémunération du personnel du ministère des affaires sociales contribuant à la politique de la ville), du programme 135 « Urbanisme, territoires et amélioration de l’habitat), du programme 217 « conduite et pilotage des politiques de l’écologie, du développement, et de la mobilité durable » (crédits de soutien hors rémunération) et du programme 337 « conduite et pilotage des politiques de l’égalité des territoires et du logement » (rémunération du personnel œuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat). PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p127-t264 pages=127 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 332 400 | \+1 987 | \+15 931 | 350 318 | \+5,4 % |
 | 02 - Revitalisation économique et emploi | 90 155 | \+375 | \+1 033 | 91 563 | \+1,6 % |

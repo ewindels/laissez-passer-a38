@@ -327,7 +327,7 @@ Enfin, comme précédemment mentionné, l’impôt sur les sociétés sur avis d
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
 <!-- tableau id=p012-t200 pages=12 unite="(en milliers d’euros)" -->
-|  | Mesure de › périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
+|  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 651 684 | -51 281 | -1 351 697 |  | -751 294 |
 | Autres impôts directs perçus par voie d’émission de rôles  Rattachement de l’impôt sur les sociétés sur avis de mise en recouvrement à l’impôt brut sur les sociétés | -2 676 000 |  |  |  | -2 676 000 |
@@ -370,7 +370,7 @@ Enfin, comme précédemment mentionné, l’impôt sur les sociétés sur avis d
 <!-- entete-page: PLF 2013 TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT Voies et Moyens I Évaluation des recettes du budget général 13 -->
 
 <!-- tableau id=p013-t125 pages=13 unite="(en milliers d’euros)" -->
-|  |  | Mesure de › périmètre | Mesure de transfert › Collectivités › territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
+|  |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État |  |  | -3 337 |  |  | -3 337 |
 |  | Prélèvement sur les recettes de l’État au titre de la dotation globale de |  |  |  |  |  |
@@ -451,7 +451,7 @@ Enfin, comme précédemment mentionné, l’impôt sur les sociétés sur avis d
 <!-- tableau id=p016-t154 pages=16 unite="(en millions d’euros)" -->
 ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 339 413 | 358 043 | 361 954 | 13 505 | 6 157 | 13 678 | -751 | 394 543 |
 | › 1 Impôt sur le revenu | 58 545 | 66 206 | 65 281 | 2 511 | 3 484 | 6 657 | 0 | 77 933 |
@@ -495,7 +495,7 @@ Enfin, comme précédemment mentionné, l’impôt sur les sociétés sur avis d
 ### IMPÔT NET SUR LE REVENU
 
 <!-- tableau id=p019-t198 pages=19 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu | 51 472 544 | 59 998 518 | 58 988 500 | 2 683 588 | 4 227 562 | 6 657 000 | 0 | 72 556 650 |
 | 1101 Impôt sur le revenu Remboursements et dégrèvements Impôt sur le revenu | 58 544 776 | 66 206 118 | 65 280 500 | 2 510 783 | 3 484 367 | 6 657 000 | 0 | 77 932 650 |
@@ -777,7 +777,7 @@ Impôt sur le revenu : 02
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
 <!-- tableau id=p029-t198 pages=29 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés | 39 074 078 | 40 699 999 | 40 334 919 | 2 384 953 | -1 084 872 | 8 000 000 | 2 676 000 | 52 311 000 |
 | 1301 Impôt sur les sociétés Remboursements et dégrèvements Impôt sur les sociétés | 52 974 816 | 55 070 919 | 55 070 919 | 3 467 953 | -1 288 872 | 8 000 000 | 2 676 000 | 67 926 000 |
@@ -1019,7 +1019,7 @@ Mesures de la loi de finances pour 2005
 ### CONTRIBUTION SOCIALE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
 <!-- tableau id=p038-t198 pages=38 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1302 Contribution sociale sur les bénéfices des sociétés | 0 | 156 000 | 156 000 | 0 | 976 000 |  |  | 1 132 000 |
 <!-- /tableau -->
@@ -1061,7 +1061,7 @@ La LFR 2 pour 2012 prévoyait, à compter du 1er janvier 2013, la réaffectation
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
 <!-- tableau id=p039-t212 pages=39 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques | 14 260 509 | 14 072 760 | 13 602 468 | -95 315 | 390 577 | 0 | -52 222 | 13 845 508 |
 | 1501 Taxe intérieure de consommation sur les produits énergétiques | 14 260 509 | 14 072 760 | 13 602 468 | -95 315 | 390 577 | 0 | -52 222 | 13 845 508 |
@@ -1187,7 +1187,7 @@ TOTAL État 13,6 Md€ 13,8 Md€
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
 <!-- tableau id=p042-t198 pages=42 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe nette sur la valeur ajoutée | 131 879 462 | 135 705 009 | 136 744 524 | 3 148 976 | 2 227 500 | 0 | -686 072 | 141 434 928 |
 | 1601 Taxe sur la valeur ajoutée Remboursements et dégrèvements Taxe sur la valeur ajoutée | 178 751 790 | 184 407 728 | 188 179 789 | 6 213 711 | 2 227 500 | 0 | -686 072 | 195 934 928 |
@@ -1289,7 +1289,7 @@ Cette prévision repose sur les hypothèses suivantes :
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
 <!-- tableau id=p045-t198 pages=45 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d’émission de rôles | 5 668 028 | 5 598 358 | 6 672 000 | 205 514 | -9 492 | 0 | -2 676 000 | 4 192 022 |
 | 1201 Autres impôts directs perçus par voie d’émission de rôles | 5 668 028 | 5 598 358 | 6 672 000 | 205 514 | -9 492 | 0 | -2 676 000 | 4 192 022 |
@@ -1344,7 +1344,7 @@ La prévision tient également compte de l’impact, désormais très faible, de
 ### AUTRES RECETTES FISCALES NETTES
 
 <!-- tableau id=p047-t198 pages=47 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres recettes fiscales nettes | 12 889 273 | 15 220 682 | 15 178 726 | 695 828 | -2 037 000 | -968 000 | 0 | 12 869 554 |
 | 1401 Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu | 557 198 | 749 269 | 659 667 | -10 217 | 25 000 |  |  | 674 450 |
@@ -1649,7 +1649,7 @@ Il convient enfin de noter que les contributions exceptionnelles sur les entrepr
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
 <!-- tableau id=p054-t212 pages=54-55 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 16 323 795 | 17 310 412 | 17 813 375 | 506 830 | 2 413 900 | -10 960 | -13 000 | 20 710 145 |
 | 1701 Mutations à titre onéreux de créances, rentes, prix d’offices | 497 204 | 698 355 | 698 355 | 38 148 | 0 |  |  | 736 503 |
@@ -2249,7 +2249,7 @@ du produit à la caisse nationale de l’assurance maladie des travailleurs sala
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 <!-- tableau id=p069-t198 pages=69-70 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 Remboursements et dégrèvements d’impôts d’État | 72 915 091 | 75 374 981 | 80 301 857 | 4 916 649 | -93 195 | 47 000 | 0 | 85 172 311 |
 | 11 Remboursements et restitutions liés à la mécanique de l’impôt | 56 776 126 | 58 890 362 | 61 461 176 | 3 701 824 | -113 000 |  |  | 65 050 000 |
@@ -2698,7 +2698,7 @@ Taxe d’habitation
 <!-- tableau id=p079-t186 pages=79 unite="(en milliers d’euros)" -->
 TABLEAU RÉCAPITULATIF
 
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées | 7 768 996 | 5 731 086 | 4 403 543 | 2 596 457 |  |  | 7 000 000 |
 | 2 Produits du domaine de l’État | 1 721 685 | 3 266 408 | 3 341 000 | -1 389 000 |  |  | 1 952 000 |
@@ -2777,7 +2777,7 @@ Ces évolutions à la hausse se trouvent toutefois partiellement compensées, d�
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
 <!-- tableau id=p082-t198 pages=82 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 7 768 996 | 5 731 086 | 4 403 543 | 2 596 457 |  |  | 7 000 000 |
 | 2110 Produits des participations de l’État dans des entreprises financières | 2 808 305 | 1 059 486 | 1 120 604 | 1 211 396 |  |  | 2 332 000 |
@@ -2835,7 +2835,7 @@ Effet de l'évolution spontanée 1 186 061
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
 <!-- tableau id=p084-t198 pages=84 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l’État | 1 721 685 | 3 266 408 | 3 341 000 | -1 389 000 |  |  | 1 952 000 |
 | 2201 Revenus du domaine public non militaire | 187 966 | 230 000 | 230 000 | 0 |  |  | 230 000 |
@@ -2963,7 +2963,7 @@ Le montant des recettes attendues au titre de 2012 est maintenu au niveau de la 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
 <!-- tableau id=p088-t198 pages=88 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 1 190 804 | 1 238 702 | 1 174 000 | 22 200 | 18 000 | 0 | 1 214 200 |
 | 2301 Remboursement par l’Union européenne des frais d’assiette et de perception des impôts et taxes perçus au profit de son budget | 518 927 | 581 000 | 514 000 | 19 600 |  |  | 533 600 |
@@ -3061,7 +3061,7 @@ Le niveau pour 2013 s’établit ainsi à 33 M€ en tenant compte de cette frac
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
 <!-- tableau id=p091-t212 pages=91 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 1 223 343 | 933 185 | 625 997 | 22 503 |  |  | 648 500 |
 | 2401 Intérêts des prêts à des banques et à des Etats étrangers | 531 759 | 690 855 | 360 040 | 24 960 |  |  | 385 000 |
@@ -3177,7 +3177,7 @@ La prévision pour 2012 est maintenue au montant de 30 M€ prévu en LFR-II et 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
 <!-- tableau id=p095-t198 pages=95 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 048 188 | 1 464 699 | 1 521 364 | -155 171 |  |  | 1 366 193 |
 | 2501 Produits des amendes de la police de la circulation et du stationnement routiers | 362 192 | 506 699 | 481 364 | -18 171 |  |  | 463 193 |
@@ -3291,7 +3291,7 @@ En raison du faible niveau de l’exécution constaté depuis le début de l’a
 ### DIVERS
 
 <!-- tableau id=p098-t198 pages=98 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 3 426 408 | 2 787 129 | 2 983 708 | -789 908 | 337 000 | -572 000 | 1 958 800 |
 | 2601 Reversements de Natixis | 220 000 | 0 | 100 000 | -50 000 |  |  | 50 000 |
@@ -3601,7 +3601,7 @@ En l’absence de recette exceptionnelle connue, le produit de cette ligne est m
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
 <!-- tableau id=p109-t212 pages=109-110 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 56 425 445 | 55 579 196 | 55 510 414 | 170 498 |  | 0 | -3 337 | 55 677 575 |
 | 3101 Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement | 41 379 857 | 41 389 752 | 41 389 752 | 119 000 |  | 0 | -3 337 | 41 505 415 |
@@ -3976,7 +3976,7 @@ En PLF 2013, le montant de la DCPSF s’élève à 26,800 M€.
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE
 
 <!-- tableau id=p120-t212 pages=120 unite="(en milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée › pour 2012 | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2012 › et proposées pour 2013 › Mesures de › périmètre et › de transfert | Évaluation › proposée › pour 2013 |
+| Désignation des recettes | Exécution › 2011 | Évaluation › de la LFR 2 › 2012 | Évaluation › révisée pour 2012 | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2012 et proposées pour 2013 › Mesures de périmètre et de transfert | Évaluation proposée pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit de l’Union européenne | 17 597 645 | 18 878 273 | 19 047 727 | 550 260 |  |  |  | 19 597 987 |
 | 3201 Prélèvement sur les recettes de l’État au profit du budget de l’Union européenne | 17 597 645 | 18 878 273 | 19 047 727 | 550 260 |  |  |  | 19 597 987 |
@@ -5470,7 +5470,7 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 <!-- tableau id=p195-t255 pages=195 unite="(Montants en millions €)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2008 à 2011.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › 2011 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › 2011 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2008 | 2 815 | 196 | 2 619 | a) 940 | 180 | 42 | 28 | 1 190 |  |  |
@@ -5494,7 +5494,7 @@ A la fin 2011, les sommes prises en charge au cours de cette même année sont r
 <!-- tableau id=p195-t568 pages=195 unite="(Montants en millions €)" -->
 Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2008 à 2011.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › 2011 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › 2011 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2008 | 2 752 | 211 | 2 541 | a) 1 512 | 127 | 30 | 120 | 1 789 |  |  |

@@ -1233,7 +1233,7 @@ In fine, le montant exécuté s’établit à environ 0,2 Md€.
 <!-- entete-page: PLR 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 <!-- tableau id=p035-t114 pages=35 -->
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 108 651 801 205 338 595 |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 108 651 801 205 338 595 |
 | --- | --- | --- | --- | --- |
 | 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État |  | 108 638 415 |  |  |
 | 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions |  | 205 338 595 |  |  |

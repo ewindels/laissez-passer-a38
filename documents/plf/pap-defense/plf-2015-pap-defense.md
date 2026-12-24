@@ -906,7 +906,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t313 pages=32 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 1 533 682 944 | 737 797 381 | 381 223 200 | 173 089 191 | 241 573 172 |
 |  | 0 |  |  |  |
@@ -922,7 +922,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p032-t535 pages=32 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 44,2 % | 24,9 % | 17,3 % | 13,6 % |
 <!-- /tableau -->
@@ -1756,7 +1756,7 @@ Les crédits de subventions pour charges de service public sont destinés à l�
 <!-- tableau id=p056-t526 pages=56 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › ENSTA Bretagne - Ecole nationale supérieure de techniques avancées |  | 168 | 43 |  |  | 168 | 45 |  |  |  |  |  |
@@ -2287,7 +2287,7 @@ soutien interne fourni (déversement interne) au sein du programme observé.
 <!-- tableau id=p071-t157 pages=71 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 268 528 |  | \+516 496 | 785 023 | \+192,3 % |
 | 07 - Prospective de défense | 1 030 024 |  | \+171 328 | 1 201 352 | \+16,6 % |
@@ -5712,7 +5712,7 @@ L’opération stratégique « équipements d’accompagnement » regroupe les �
 <!-- tableau id=p161-t243 pages=161 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC - AFAA | 87 597 439 | 85 460 916 | ND | ND | ND |
 |  | Total |  |  |  |  |  |
@@ -6005,7 +6005,7 @@ Cette opération stratégique ne comporte qu’une seule opération budgétaire 
 <!-- tableau id=p168-t246 pages=168 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien santé - Equipement | 57 005 785 | 55 615 400 | ND |  |  |
 <!-- /tableau -->
@@ -6111,7 +6111,7 @@ Cette OS est constituée exclusivement de l’OB « soutien pétrolier-équipeme
 <!-- tableau id=p170-t754 pages=170 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien pétrolier - Equipement | 22 340 298 | 21 795 413 | ND |  |  |
 <!-- /tableau -->
@@ -6173,7 +6173,7 @@ La ressource globale prévue pour 2015 (854,2 M€ en AE et 748,7 M€ en CP, do
 \1. Description : L’opération stratégique AOP regroupe les crédits relatifs aux déplacements et transports : le transport des permissionnaires de formations isolées, les circuits de ramassage pour les entités excentrées, les frais de péage des véhicules non tactiques, les frais de déplacements temporaires du personnel affecté en GSBdD ou encore le transport de matériels lors des déménagements intra BdD. Les crédits relevant de l’opération stratégique FAS destinés à financer les dépenses d’administration générale et des soutiens communs (AGSC) des bases de défense, représentent la proportion la plus importante de l’enveloppe allouée à la sous-action 82 (96 %). 2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p172-t675 pages=172-173 -->
-| OS | OB | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| OS | OB | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | AOP | Déplacements et transports | 11 009 551 | 16 594 956 | Effectif soutenant | 24 430 | 679 |
 | Sous-total AOP |  | 11 009 551 | 16 594 956 |  |  |  |
@@ -6470,7 +6470,7 @@ Comme en 2014, l’OS EPP recouvre les dépenses relatives aux acquisitions de g
 <!-- tableau id=p181-t166 pages=181 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien collectif | 27 008 000 | 27 008 000 | ND |  |  |
 | OB | Soutien individuel | 140 495 585 | 136 202 978 | ND |  |  |
@@ -6593,7 +6593,7 @@ L’ensemble des crédits de l’action 6 relève de la seule opération straté
 <!-- tableau id=p183-t671 pages=183-184 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Externalisation | 35 000 000 | 35 000 000 | Nombres de militaires | 3000 | 1 000 € homme/mois |
 | OB | Soutien aux forces | 70 400 000 | 70 400 000 | ND | ND | ND |
@@ -6745,7 +6745,7 @@ soutien interne fourni (déversement interne) au sein du programme observé.
 <!-- tableau id=p188-t349 pages=188 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 446 590 | \+160 598 | \+1 267 961 | 1 875 150 | \+319,9 % |
 | 02 - Préparation des forces terrestres | 1 287 170 | \+1 533 186 | \+7 413 694 | 10 234 049 | \+695,1 % |
@@ -7513,7 +7513,7 @@ Le ministère devrait maintenir la part des bénéficiaires de l'obligation d'em
 <!-- tableau id=p212-t255 pages=212-214 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 | Politique immobilière | 317 415 177 | 318 846 116 | 1 143 477 250 | 8 000 000 |  | 1 787 738 543 | 12 945 000 |
 | 05 | Systèmes d’information, d’administration et de gestion |  | 92 613 794 | 39 691 626 |  |  | 132 305 420 |  |
@@ -8086,7 +8086,7 @@ En application des orientations fixées par la loi de programmation militaire 20
 En conséquence, les programmes 144 « Environnement et prospective de la politique de défense », 146 « Équipement des forces », 178 « Préparation et emploi des forces » et 167 « Liens entre la Nation et son armée » ne présentent plus, à compter de 2015, de crédits de personnel (titre 2) et d’effectifs associés. Il n’en demeure pas moins que leurs responsables de programme (par ailleurs chef d’état-major des armées, délégué général pour l’armement ou directeur général des relations internationales et de la stratégie) sont associés à la gouvernance du titre 2 et des effectifs. Dans le cadre de cette nouvelle architecture budgétaire, l’information de la représentation nationale est préservée grâce à une architecture-miroir T2/HT2. Le référentiel action sous-action (ASA) assure la visibilité nécessaire en termes de coût en crédits de titre 2 des politiques publiques DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p230-t306 pages=230 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A (personnels civils titulaires et non titulaires) | 10 599 | -2 | -9 | 142 | \+45 | 10 775 | 1 095 225 652 |
@@ -8671,7 +8671,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p244-t313 pages=244 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 3 109 237 789 | 1 142 434 695 | 475 076 243 | 162 310 919 | 1 329 415 932 |
 |  | 0 |  |  |  |
@@ -10936,7 +10936,7 @@ Crédits de paiement
 <!-- tableau id=p297-t465 pages=297 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | › ECPAD - Etablissement de communication et de production |  | 256 | 0 |  |  | 283 | 1 |  |  |  |  |  |
@@ -10964,7 +10964,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p298-t150 pages=298 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | › CEA - Commissariat à l’énergie atomique et aux énergies |  | 11 449 | 2 042 |  |  | 11 630 | 1 706 |  |  |  |  |  |
@@ -11619,7 +11619,7 @@ soutien interne fourni (déversement interne) au sein du programme observé.
 <!-- tableau id=p313-t292 pages=313-314 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 04 - Politique immobilière | 1 064 881 | \+13 781 | -1 078 661 | 0 | -100 % |
 | 05 - Systèmes d’information, d’administration et de gestion | 113 449 | -41 976 | -71 473 | 0 | -100 % |
@@ -12513,7 +12513,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p342-t313 pages=342 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 37 077 919 314 | 6 005 335 563 | 5 198 384 186 | 3 938 580 684 | 21 935 618 881 |
 |  | 0 |  |  |  |
@@ -17723,7 +17723,7 @@ soutien interne fourni (déversement interne) au sein du programme observé.
 <!-- tableau id=p458-t309 pages=458 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 2 587 400 | \+383 879 | \+31 098 | 3 002 377 | \+16 % |
 | 07 - Commandement et maîtrise de l’information | 587 377 | \+87 110 | \+11 610 | 686 098 | \+16,8 % |

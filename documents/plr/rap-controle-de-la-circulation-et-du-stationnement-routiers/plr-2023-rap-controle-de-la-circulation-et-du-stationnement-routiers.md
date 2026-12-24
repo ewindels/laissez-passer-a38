@@ -630,7 +630,7 @@ La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une h
 <!-- tableau id=p023-t223 pages=23 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d'engagement › Consommées* › en 2022 | Autorisations d'engagement › Ouvertes › en 2023 | Autorisations d'engagement › Consommées* › en 2023 | Crédits de paiement › Consommés* › en 2022 | Crédits de paiement › Ouverts › en 2023 | Crédits de paiement › Consommés* › en 2023 |
+| Titre et catégorie | Autorisations d'engagement › Consommées* en 2022 | Autorisations d'engagement › Ouvertes en 2023 | Autorisations d'engagement › Consommées* en 2023 | Crédits de paiement › Consommés* en 2022 | Crédits de paiement › Ouverts en 2023 | Crédits de paiement › Consommés* en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3 – Dépenses de fonctionnement | 287 702 152 | 265 200 000 | 275 113 485 | 274 250 532 | 265 200 000 | 295 281 060 |
 | Dépenses de fonctionnement autres que celles de personnel | 219 890 259 | 190 388 107 | 200 301 592 | 206 438 639 | 190 388 107 | 220 469 167 |
@@ -1222,7 +1222,7 @@ Gestion des droits à conduire Le chantier d’investissement le plus important 
 <!-- tableau id=p038-t199 pages=38 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (P159) | 1 422 395 | 1 229 955 |  |  | 24 644 | 97 662 |
 | › Transferts | 1 422 395 | 1 229 955 |  |  | 24 644 | 97 662 |
@@ -1589,7 +1589,7 @@ Le fait qu’une dotation en fonds propres (DFP) apparaisse dans ce tableau dans
 <!-- tableau id=p050-t563 pages=50 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions | 0 | 45 | 9 | 0 | 2 | 0 |
 | + | 0 | 54 | 12 | 0 | 2 | 0 |
@@ -1683,7 +1683,7 @@ Conformément aux règles applicables aux opérateurs de l’État en matière d
 <!-- tableau id=p053-t678 pages=53-54 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P203 – Infrastructures et services de transports | 8 000 | 5 000 |  |  |  |  |
 | › Transferts | 8 000 | 5 000 |  |  |  |  |

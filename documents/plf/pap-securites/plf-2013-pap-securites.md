@@ -1008,7 +1008,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p034-t446 pages=34 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)-(4)-(0) |  |
 | Personnels administratifs | 12 651 | 12 641 |  | 6 |  | -16 | 603 945 965 |
@@ -1376,7 +1376,7 @@ DIALOGUE est le système d’information en ressources humaines (SIRH) de la Pol
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 16,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
 <!-- tableau id=p043-t562 pages=43 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 5 |
 | + | 0 | 0 | 5 | 5 |
@@ -1394,7 +1394,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 <!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p044-t113 pages=44 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 |  | 5 |
 | + | 0 | 0 | 5 |  | 5 |
@@ -1409,7 +1409,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p044-t321 pages=44 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 34 | 0 | 0 |  | 34 |
 | + | 6 | 1 | 27 |  | 34 |
@@ -1427,7 +1427,7 @@ L’opération de Montereau, dont le coût global est de 19 M€ TTC, correspond
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 45 -->
 
 <!-- tableau id=p045-t113 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 41 | 0 | 0 | 41 |
 | + | 6 | 2 | 33 | 41 |
@@ -1442,7 +1442,7 @@ L’opération de Montereau, dont le coût global est de 19 M€ TTC, correspond
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p045-t346 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 9 | 0 | 0 | 9 |
 | + | 2 | 0 | 7 | 9 |
@@ -1457,7 +1457,7 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
 <!-- tableau id=p045-t566 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 24 | 0 | 0 | 24 |
 | + | 0 | 0 | 24 | 24 |
@@ -1870,7 +1870,7 @@ Le montant des subventions portées par le programme « Police nationale » est 
 <!-- tableau id=p059-t506 pages=59 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -2235,7 +2235,7 @@ P161 Intervention des services opérationnels
 <!-- tableau id=p070-t147 pages=70 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre public et protection de la souveraineté | 1 106 168 779 | \+246 442 846 | \+49 828 430 | 1 402 440 055 | 1 411 671 735 |
 | 02 - Sécurité et paix publiques | 3 032 880 439 | \+675 812 025 | \+82 847 790 | 3 791 540 254 | 3 605 308 930 |
@@ -3163,7 +3163,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 Conformément à la volonté gouvernementale de renforcer les effectifs des forces de sécurité intérieure, le programme « Gendarmerie nationale » bénéficiera en 2013 d’un schéma d’emplois positif, avec la création de 192 ETP. En outre, par rapport à 2012, le plafond d’emplois fait l’objet d’une mesure technique. L’intégration sous plafond des effectifs mis à disposition de divers organismes (Banque de France, EDF…), qui ne participent pas directement à la performance du programme « Gendarmerie nationale », entraîne une augmentation du plafond d’emplois de 1045 ETPT. Les mises à disposition donnent lieu à remboursement par ces organismes des prestations fournies par la gendarmerie, sous forme d’attributions de produits. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p099-t564 pages=99 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -3193,7 +3193,7 @@ Conformément à la volonté gouvernementale de renforcer les effectifs des forc
 <!-- tableau id=p100-t236 pages=100 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs | 80 | 15 | 7,1 | 132 |  |  | 6,2 | 52 |
 | Personnels techniques | 40 | 15 | 7,1 | 80 |  |  | 6,2 | 40 |
@@ -3464,7 +3464,7 @@ Date de signature des documents contractuels : 19 décembre 2007. Durée du cont
 <!-- entete-page: 106 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p106-t113 pages=106 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 36 | 1 | 19 |  | 56 |
 | + | 2 | 1 | 54 |  | 57 |
@@ -3481,7 +3481,7 @@ L’AOT concerne le groupement de gendarmerie départementale et ses unités sub
 Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 12 janvier 2010.
 
 <!-- tableau id=p106-t370 pages=106 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 37 | 0 | 2 |  | 39 |
 | + | 2 | 1 | 36 |  | 39 |
@@ -3498,7 +3498,7 @@ L’AOT concerne un ensemble immobilier à usage de locaux de service et techniq
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 140 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011.
 
 <!-- tableau id=p106-t625 pages=106 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 68 | 0 | 5 |  | 73 |
 | + | 2 | 1 | 70 |  | 73 |
@@ -3518,7 +3518,7 @@ Date de signature des documents contractuels : 18 juillet 2008. Durée du contra
 L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de la gendarmerie sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Cet ensemble comprend des zones de bureaux, de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), des logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et des locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 412 M€ courants. Mise à disposition du bien immobilier : 27 juillet 2012.
 
 <!-- tableau id=p107-t277 pages=107 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 185 | 0 | 48 | 233 |
 | + | 1 | 5 | 227 | 233 |
@@ -3533,7 +3533,7 @@ L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de 
 L’AOT concerne une caserne comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), des zones de bureaux et de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil). Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 60 M€ courants. Mise à disposition du bien immobilier : Mai 2012
 
 <!-- tableau id=p107-t565 pages=107 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 21 | 0 | 7 | 28 |
 | + | 0 | 1 | 27 | 28 |
@@ -3551,7 +3551,7 @@ L’AOT concerne une caserne comprenant notamment le groupe de commandement de l
 L’AOT concerne une caserne de la gendarmerie nationale comprenant notamment le commandement du groupement de gendarmerie départementale du Var et ses unités subordonnées (brigade de recherches, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires, brigade de prévention de la délinquance juvénile, escadron départementale de sécurité routière). Les locaux de service et techniques correspondants ainsi que 120 logements y seront construits. Date de signature des documents contractuels : septembre 2012. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 133 M€ courants. Mise à disposition du bien immobilier : 2015
 
 <!-- tableau id=p108-t253 pages=108 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 48 | 0 | 18 |  | 66 |
 | + | 0 | 0 | 66 |  | 66 |
@@ -3945,7 +3945,7 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- tableau id=p120-t147 pages=120 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre et sécurité publics | 3 219 547 904 | \+1 116 184 158 | \+92 304 939 | 4 428 037 001 | 4 350 968 008 |
 | 02 - Sécurité routière | 817 399 809 | \+290 150 303 | \+24 505 071 | 1 132 055 183 | 1 126 298 211 |
@@ -4410,7 +4410,7 @@ A compter de l’exercice 2013, deux modifications de maquette concernent le pro
 Les autres personnels œuvrant pour le programme 207 affectés dans les services déconcentrés ainsi que les agents affectés dans le réseau scientifique et technique (RST) restent inscrits au programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » de la mission « Écologie, développement et aménagement durables ». A l’exception des agents affectés dans les centres d’études techniques de l’équipement, ils restent rattachés à l’action miroir n° 09  « Personnels œuvrant pour les politiques du programme sécurité et éducation routières » du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » et représenteront 732 ETPT en 2013. Le responsable du programme « Sécurité et éducation routières » effectuera la répartition de ces moyens entre les différents services centraux et déconcentrés qui concourent à sa politique, dans le cadre de son dialogue de gestion. Une expertise approfondie permettra d’identifier dans les services déconcentrés les personnels œuvrant pour la sécurité routière (hors IPCSR et DPCSR) en vue d’envisager le transfert des effectifs concernés. Enfin, les personnels des centres d’études techniques de l’équipement œuvrant pour le compte de la sécurité routière sont inscrits dans l’action miroir n° 14 « Personnels œuvrant dans le domaine de la recherche et de l’action scientifique et technique » du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » et représenteront 227 ETPT en 2013. Le commissaire général au développement durable en charge du pilotage des centres d’études techniques de l’équipement effectuera la répartition de ces moyens entre les différents services en relation avec le responsable de programme 207 « Sécurité et éducation routières ». DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p133-t403 pages=133 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -4441,7 +4441,7 @@ Sont pris en compte, dans la catégorie d’emplois des hauts fonctionnaires, le
 <!-- tableau id=p134-t137 pages=134 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs |  |  |  |  |  |  |  | -36 |
 | Total |  |  |  |  |  |  |  | -36 |
@@ -5316,7 +5316,7 @@ durable et de la mer
 <!-- tableau id=p153-t147 pages=153 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 81 445 081 | -75 284 649 | \+73 957 285 | 80 117 717 | 75 800 711 |
 | 02 - Démarches interministérielles et communication | 23 580 000 | \+3 257 824 | \+22 099 112 | 48 936 936 | 48 953 536 |

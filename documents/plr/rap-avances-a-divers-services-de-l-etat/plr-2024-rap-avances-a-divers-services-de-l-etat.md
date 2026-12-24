@@ -274,7 +274,7 @@ Les résultats de l’indicateur de respect de la règle de neutralité budgéta
 <!-- tableau id=p010-t667 pages=10 -->
 Indicateur 1.2 : Respect des conditions de durée des prêts et avances du Trésor
 
-| Prêts et avances ayant donné lieu, au cours de l'année, à renouvellement | Unité › Nb | 2022 Réalisation › 0 (a) | 2023 Réalisation › 0 (a) | 2024 Cible › 0 (a) | 2024 Réalisation › 0 (a) | Atteinte de la cible › cible atteinte | 2025 Cible › 0 (a) |
+| Prêts et avances ayant donné lieu, au cours de l'année, à renouvellement | Unité › Nb | 2022 Réalisation › 0 (a) | 2023 Réalisation › 0 (a) | 2024 Cible › 0 (a) | 2024 Réalisation › 0 (a) | Atteinte de la cible cible atteinte | 2025 Cible › 0 (a) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prêts et avances ayant donné lieu, au cours de l'année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nb | 0 | 0 | 0 | 0 | cible atteinte | 0 |
 | Prêts et avances ayant donné lieu, au cours de l'année, à rééchelonnement | Nb | 0 | 1 (b) | 0 (c) | 13 (d) | absence amélioration | 0 |
@@ -2853,7 +2853,7 @@ Les conditions de recours à un prêt du Trésor tiennent :
 <!-- tableau id=p097-t722 pages=97 -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
 | Prévision LFI 2023 |  |  |  |  |
 | Consommation 2023 |  |  |  |  |
@@ -2866,7 +2866,7 @@ Les conditions de recours à un prêt du Trésor tiennent :
 <!-- entete-page: 98 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p098-t113 pages=98 -->
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- |
 | Prévision LFI 2023 |  |  |  |
 | Consommation 2023 |  |  |  |

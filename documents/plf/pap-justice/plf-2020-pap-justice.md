@@ -1725,7 +1725,7 @@ L’intérêt de cet indicateur est d’illustrer la part des justiciables d’o
 <!-- tableau id=p051-t499 pages=51 -->
 Part des conciliations réussies (du point de vue de l'usager)
 
-| Taux de conciliations réussies | Unité › % | 2017 Réalisation › null | 2018 Réalisation › null | 2019 Prévision PAP 2019 › null | 2019 Prévision actualisée › null | 2020 Prévision › null | Cible › null |
+| Taux de conciliations réussies | Unité › % | 2017 Réalisation null | 2018 Réalisation null | 2019 Prévision PAP 2019 null | 2019 Prévision actualisée null | 2020 Prévision null | Cible null |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur de contexte : nombre de saisines soumises à conciliation | Nb | ND | 50,9 | ND | 51,5 | 52 | 52 |
 <!-- /tableau -->

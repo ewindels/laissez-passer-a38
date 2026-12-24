@@ -732,7 +732,7 @@ Les pathologies prises en compte couvrent la morbidité de l’ensemble des orga
 <!-- pied-page: 20 -->
 
 <!-- tableau id=p020-t071 pages=20 -->
-| Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des › adultes consommants de soins, en 2024 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des › adultes consommants de soins, en 2024 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des › adultes consommants de soins, en 2024 › N | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des › adultes consommants de soins, en 2024 › % |
+| Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › N | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › % |
 | --- | --- | --- | --- |
 |  | Population de 18 ans et plus en 2024 (cartographie version G13) | 54 095 987 | 100 |
 | Pathologies regroupées en domaines (32 pathologies regroupées en 6 domaines) |  |  |  |
@@ -1336,7 +1336,7 @@ Les évolutions des dépenses réaffectées varient selon les pathologies et les
 <!-- tableau id=p032-t456 pages=32 -->
 Tableau 8 : Dépenses remboursées par pathologie à horizon 2035, selon scénario
 
-| Dépenses remboursées en euros courants (en Md€ et en % de la dépense totale) › libellé | Dépenses remboursées 2024 › Total | Dépenses remboursées 2024 › en % | Dépenses remboursées 2035 Scénario SQT › Total | Dépenses remboursées 2035 Scénario SQT › en % | Dépenses remboursées 2035 Scénario SRF › Total | Dépenses remboursées 2035 Scénario SRF › en % | Dépenses remboursées 2035 Scénario SVPRF › Total | Dépenses remboursées 2035 Scénario SVPRF › en % |
+| Dépenses remboursées en euros courants (en Md€ et en % de la dépense totale) libellé | Dépenses remboursées 2024 › Total | Dépenses remboursées 2024 › en % | Dépenses remboursées 2035 Scénario SQT › Total | Dépenses remboursées 2035 Scénario SQT › en % | Dépenses remboursées 2035 Scénario SRF › Total | Dépenses remboursées 2035 Scénario SRF › en % | Dépenses remboursées 2035 Scénario SVPRF › Total | Dépenses remboursées 2035 Scénario SVPRF › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total maladies chroniques | 134,2 | 65,1% | 228,1 | 69,6% | 199,6 | 67,2% | 184,0 | 66,1% |
 | Maladies cardioneurovasculaires | 23,5 | 11,4% | 35,5 | 10,8% | 33,6 | 11,3% | 33,6 | 12,1% |
@@ -4344,7 +4344,7 @@ Tableau 27 : Caractéristiques de l’ensemble des établissement d’hébergeme
 <!-- tableau id=p123-t090 pages=123 -->
 et 2024
 
-|  |  | Total | Tous Ehpad › Total | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des › Ehpad avec › un recours › médian | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) |
+|  |  | Total | Tous Ehpad › Total | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec un recours médian | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (entre |  |  |
 |  |  |  |  |  |  | 26,7 % et |  |  |
@@ -4625,7 +4625,7 @@ Finalement, l’augmentation de l’activité par lit, et qui n’est pas en lie
 <!-- tableau id=p130-t187 pages=130 -->
 Tableau 30 : Décomposition de l’écart moyen d’activité par lit observée entre 2017 et 2023
 
-| Nombre d'hôpitaux Différence d'activité par lit observée entre 2017 et 2023 à expliquer › par les ressources Lits Médecins Personnel infirmier Aide-soignants Autre personnel Plateau technique Total expliqué par les ressources (a) › par les caractéristiques des patients Indice de comorbidité Taux de C2S APL au MG Indice de défavorisation (5e quintile) Total expliqué par les caractéristiques des patients (b) › par les caractéristiques de l'activité Durée moyenne de séjour (>1) Taux de chirurgie Taux d'ACE Taux de passages aux urgences Taux de séjours en réanimation Taux de séances Taux de décès | (1) Hôpitaux avec une baisse d'activité par lit observée (groupe "baisse") 266 -13,8% Différence expliquée Effet marginal (en %) › -0,241 0,3% 0,033 -2,2% 0,065 0,4% 0,017 ns -0,010 ns -0,002 ns -1,5% › 0,032 -1,4% -0,468 -1,5% 0,117 0,6% -0,009 ns -2,3% › -0,036 20,5% 0,210 ns 0,000 ns -0,026 -0,1% 0,152 ns 0,035 ns -0,368 1,9% | (2) Hôpitaux avec une hausse d'activité par lit observée (groupe "hausse") 288 11,0% Différence expliquée Effet marginal (en %) › -0,080 6,8% 0,067 20,5% 0,124 24,6% -0,021 ns 0,048 12,2% 0,018 2,4% 66,6% › 0,029 2,5% -0,710 6,8% 0,078 -0,7% -0,288 1,0% 9,6% › -0,027 2,8% 0,246 1,1% -0,008 -4,4% -0,013 1,1% 1,093 -4,2% -0,079 -3,0% 0,192 ns |
+| Nombre d'hôpitaux Différence d'activité par lit observée entre 2017 et 2023 à expliquer par les ressources Lits Médecins Personnel infirmier Aide-soignants Autre personnel Plateau technique Total expliqué par les ressources (a) par les caractéristiques des patients Indice de comorbidité Taux de C2S APL au MG Indice de défavorisation (5e quintile) Total expliqué par les caractéristiques des patients (b) par les caractéristiques de l'activité Durée moyenne de séjour (>1) Taux de chirurgie Taux d'ACE Taux de passages aux urgences Taux de séjours en réanimation Taux de séances Taux de décès | (1) Hôpitaux avec une baisse d'activité par lit observée (groupe "baisse") 266 -13,8% Différence expliquée Effet marginal (en %) › -0,241 0,3% 0,033 -2,2% 0,065 0,4% 0,017 ns -0,010 ns -0,002 ns -1,5% › 0,032 -1,4% -0,468 -1,5% 0,117 0,6% -0,009 ns -2,3% › -0,036 20,5% 0,210 ns 0,000 ns -0,026 -0,1% 0,152 ns 0,035 ns -0,368 1,9% | (2) Hôpitaux avec une hausse d'activité par lit observée (groupe "hausse") 288 11,0% Différence expliquée Effet marginal (en %) › -0,080 6,8% 0,067 20,5% 0,124 24,6% -0,021 ns 0,048 12,2% 0,018 2,4% 66,6% › 0,029 2,5% -0,710 6,8% 0,078 -0,7% -0,288 1,0% 9,6% › -0,027 2,8% 0,246 1,1% -0,008 -4,4% -0,013 1,1% 1,093 -4,2% -0,079 -3,0% 0,192 ns |
 | --- | --- | --- |
 | Total expliqué par les caractéristiques de l'activité (c) | 22,3% | -6,6% |
 | › par une variation toutes choses égales par ailleurs (d) | 82,4% | 34,1% |
@@ -5872,7 +5872,7 @@ Les patients avec un traitement anticancéreux correspondent à des cancers acti
 <!-- tableau id=p170-t602 pages=170 -->
 Tableau 42 : Effectifs de cancers actifs ou surveillés en 2024
 
-|  | Nombre de › patients | Cancers actifs › Âge moyen › (années) | Dont › nouveaux patients(a) | Cancers › Nombre de › patients | Cancers surveillés › Âge moyen › (années) |
+|  | Nombre de patients | Cancers actifs › Âge moyen (années) | Dont nouveaux patients(a) | Cancers › Nombre de patients | Cancers surveillés › Âge moyen (années) |
 | --- | --- | --- | --- | --- | --- |
 | Cancer du sein | 264 293 | 64,5 | 92 631 | 464 688 | 70,8 |
 | Cancer de la prostate | 275 287 | 74,0 | 96 686 | 307 717 | 77,2 |
@@ -7785,7 +7785,7 @@ Tableau 56 : Évolution des principales composantes des indemnités journalière
 <!-- tableau id=p230-t568 pages=230 -->
 professionnelles
 
-|  | Année de remboursement › 2020 | Année de remboursement › 2021 | Année de remboursement › 2022 | Année de remboursement › 2023 | Année de remboursement › 2024 | Evolution par rapport à l'année › précédente › 2020 / › 2019 | Evolution par rapport à l'année › précédente › 2021 / › 2020 | Evolution par rapport à l'année › précédente › 2022 / › 2021 | Evolution par rapport à l'année › précédente › 2023 / › 2022 | Evolution par rapport à l'année › précédente › 2024 / › 2023 |
+|  | Année de remboursement › 2020 | Année de remboursement › 2021 | Année de remboursement › 2022 | Année de remboursement › 2023 | Année de remboursement › 2024 | Evolution par rapport à l'année précédente › 2020 / › 2019 | Evolution par rapport à l'année précédente › 2021 / › 2020 | Evolution par rapport à l'année précédente › 2022 / › 2021 | Evolution par rapport à l'année précédente › 2023 / › 2022 | Evolution par rapport à l'année précédente › 2024 / › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant d'IJ (M€) | 3650 M€ | 3 846 M€ | 4 084 M€ | 4422 M€ | 4 901 M€ | 5,9% | 5,4% | 6,2% | 8,3% | 10,8% |
 | Nombre de sinistres avec paiement ou régularisation IJ | 922 611 | 1002 500 | 982 160 | 1014 666 | 1 035 133 | -12,3% | 8,7% | -2,0% | 3,3% | 2,0% |
@@ -7870,7 +7870,7 @@ Tableau 57 : Montants (en millions d’euros) des indemnités journalières au t
 <!-- tableau id=p232-t095 pages=232 -->
 professionnelles, par risque, et évolution annuelle, de 2019 à 2024
 
-| Année | AT Montant % d'évo en M€ › Montant en M€ | AT Montant % d'évo en M€ | AT Montant % d'évo en M€ | TRAJET % d'évo Montant en M€ 364 | % d'évo | % d'évo | MP | Montant › en M€ |  |  |  | Risque non défini/ régularisations % d'évo Montant › en M€ | % d'évo | % d'évo | TOTAL Montant en M€ 3 446 | TOTAL Montant en M€ 3 446 |
+| Année | AT Montant % d'évo en M€ › Montant en M€ | AT Montant % d'évo en M€ | AT Montant % d'évo en M€ | TRAJET % d'évo Montant en M€ 364 | % d'évo | % d'évo | MP | Montant en M€ |  |  |  | Risque non défini/ régularisations % d'évo Montant en M€ | % d'évo | % d'évo | TOTAL Montant en M€ 3 446 | TOTAL Montant en M€ 3 446 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | 2 351 |  | 6,7% |  |  | 6,5% |  | 752 |  | 14,9% |  | -21 |  | 125,4% |  |  |
 | 2020 | 2 475 | 5,2% |  | 378 377 | 3,9% |  | 821 |  | 9,2% |  | -23 |  | 13,3% |  | 3 650 3 846 |  |
@@ -8179,7 +8179,7 @@ La lutte contre la fraude dans les Drom présente des résultats similaires à c
 <!-- tableau id=p244-t159 pages=244 -->
 Tableau 59 : Montants des préjudices subis et évités dans les caisses d’outre-mer depuis 2023, en millions d’euros
 
-|  | Résultat préjudice › subi | Résultat préjudice › évité | Résultat préjudice › financier total | Taux › d’évolution |
+|  | Résultat préjudice › subi | Résultat préjudice › évité | Résultat préjudice › financier total | Taux d’évolution |
 | --- | --- | --- | --- | --- |
 | 2023 | 13,1 M€ | 2,2 M€ | 15,3 M€ |  |
 | 2024 | 26,1 M€ | 4,7 M€ | 30,8 M€ | 102 % |
@@ -10758,7 +10758,7 @@ Le rôle de l’Assurance Maladie dans le sujet prévention doit également s’
 <!-- tableau id=p329-t248 pages=329 -->
 Il faut rappeler les enjeux avec le rapport triennal de la commission instituée par l’article L. 176-2 du code de la sécurité sociale :
 
-| Indicateur |  | Cas sous- › déclarés | Coût › moyen › annuel | Coût de la sous- › déclaration, en › M€ |
+| Indicateur |  | Cas sous-déclarés | Coût moyen annuel | Coût de la sous-déclaration, en M€ |
 | --- | --- | --- | --- | --- |
 |  | Canal carpien | 11600 à 32300 | 3 750 | 43 à 121 |
 | Principales |  |  |  |  |

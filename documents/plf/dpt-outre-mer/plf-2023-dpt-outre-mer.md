@@ -7494,7 +7494,7 @@ Le dispositif a été modifié, en vue de sa mise en extinction, par l’article
 <!-- tableau id=p231-t140 pages=231 -->
 Tableau G : Pensions de retraite versées en 2021 (exécution) : 2 195 157 510 Euros
 
-| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint-Martin Saint-Barthélémy | 975 897 757 | 0 | 3 212 906 | 0 | 1 645 653 | 4 858 559 | 980 756 316 |
 | Guadeloupe |  |  |  |  |  |  |  |
@@ -7518,7 +7518,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible
 <!-- tableau id=p231-t439 pages=231 -->
 Tableau H : Pensions de retraite versées en 2022 (Prévision) : 2 291 990 000 euros
 
-| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint-Martin Saint-Barthélémy | 1 030 480 000 | 0 | 3 290 000 | 0 | 1 540 000 | 4 830 000 | 1 035 310 000 |
 | Guadeloupe |  |  |  |  |  |  |  |
@@ -7545,7 +7545,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible
 <!-- tableau id=p232-t140 pages=232 -->
 Tableau I : Pensions de retraite versées en 2023 (Prévision) : 2 327 680 000 euros
 
-| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint-Martin Saint-Barthélémy | 1 056 520 000 | 0 | 3 180 000 | 0 | 1 520 000 | 4 710 000 | 1 061 230 000 |
 | Guadeloupe |  |  |  |  |  |  |  |

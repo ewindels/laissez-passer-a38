@@ -474,7 +474,7 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- tableau id=p021-t254 pages=21 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 502 800 000 | 502 800 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 387 200 000 | 387 200 000 |  |
@@ -491,7 +491,7 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- tableau id=p021-t509 pages=21 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 502 800 000 | 502 800 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 387 200 000 | 387 200 000 |  |
@@ -513,7 +513,7 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- tableau id=p022-t255 pages=22 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 4 762 000 000 | 4 762 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 378 000 000 | 378 000 000 |  |
@@ -530,7 +530,7 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- tableau id=p022-t510 pages=22 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 4 762 000 000 | 4 762 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 378 000 000 | 378 000 000 |  |
@@ -888,7 +888,7 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- tableau id=p035-t254 pages=35 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -899,7 +899,7 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- tableau id=p035-t387 pages=35 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -915,7 +915,7 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- tableau id=p036-t255 pages=36 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 1 500 000 000 |  |
 | Total |  | 1 500 000 000 |  |
@@ -926,7 +926,7 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- tableau id=p036-t387 pages=36 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 1 500 000 000 |  |
 | Total |  | 1 500 000 000 |  |

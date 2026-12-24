@@ -114,7 +114,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Stratégie économique et financière et |  | Ministre de l’économie, des finances | 522.823.522 |  | 412.103.522 |  | 1.528 |  |
 |  | réforme de l’État |  | et de l’industrie |  |  |  |  |  |  |
@@ -131,7 +131,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 221 | Stratégie économique et financière et réforme |  |  |  |  |  |  |
 |  |  | 442.148.131 | 522.823.522 |  | 369.148.131 | 412.103.522 |  |
@@ -158,7 +158,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 221 | Stratégie économique et financière et réforme |  |  |  |  |  |  |
 | › |  | 442.148.131 | 522.823.522 |  | 369.148.131 | 412.103.522 |  |
@@ -203,7 +203,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
 |  | international et européen | 46.041.282 | 154.000.000 |  | 200.041.282 |  |
@@ -221,7 +221,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t454 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
 |  | international et européen | 46.041.282 | 154.000.000 |  | 200.041.282 |  |
@@ -245,7 +245,7 @@ Crédits de paiement
 <!-- tableau id=p011-t174 pages=11 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
 |  | international et européen | 40.955.016 | 152.300.000 |  | 193.255.016 |  |
@@ -263,7 +263,7 @@ Autorisations d’engagement
 <!-- tableau id=p011-t384 pages=11 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
 |  | international et européen | 40.955.016 | 152.300.000 |  | 193.255.016 |  |
@@ -782,7 +782,7 @@ Le second sous-indicateur retient le pourcentage de textes d’application publi
 <!-- tableau id=p024-t097 pages=24 -->
 Indicateur n° 1 : Délais de codification et de production des textes d’application.
 
-| Unités › date | 2003 › Réalisation › 2 avril 2003 | 2004 › Prévision | 2004 › Réalisation › 30 mars 2004 | 2005 › Réalisation › 8 avril 2005 | 2006 › Prévision › 1er avril 2006 | 2007 › cible › 1er avril 2007 |
+| Unités date | 2003 › Réalisation › 2 avril 2003 | 2004 › Prévision | 2004 › Réalisation › 30 mars 2004 | 2005 › Réalisation › 8 avril 2005 | 2006 › Prévision › 1er avril 2006 | 2007 cible › 1er avril 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND |  | ND | 45 | 55 | 55 |
 <!-- /tableau -->
@@ -816,7 +816,7 @@ Le premier indicateur mesure la réduction du flux de directives non transposée
 <!-- tableau id=p025-t107 pages=25 -->
 Indicateur n° 1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 7 |  | 7 | 3 | 1 | 0 |
 | % | 100 |  | 100 | 60 | 25 | 0 |
@@ -835,7 +835,7 @@ L’indicateur est construit à partir d’un tableau de bord des textes de tran
 <!-- tableau id=p025-t410 pages=25 -->
 Indicateur n° 2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 9 |  | 8 | 3 | 1 | 0 |
 | % | 81 |  | 50 | 23 | 14 | 0 |
@@ -928,7 +928,7 @@ L’observatoire de l’administration électronique a pour objectifs :
 <!-- tableau id=p027-t355 pages=27 -->
 Indicateur n° 2 : Taux de dématérialisation des échanges avec les usagers.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 40 |  | 60 | 65 | 70 | 80 |
 | % | 20 | 25 | 25 | 30 | 45 | 66 |
@@ -1436,7 +1436,7 @@ La cible attendue de ce dispositif est la mise en œuvre opérationnelle d’un 
 <!-- tableau id=p038-t601 pages=38 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 522.823.522 |  | 338.233.522 |  | 184.590.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 174.922.000 |  | 73.870.000 |  | 101.052.000 |
@@ -1500,7 +1500,7 @@ Enfin, il est précisé que les dépenses de personnel (titre 2) ont été budg�
 <!-- tableau id=p040-t241 pages=40 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  |  |  |  |  |
 | › Transferts ou dotations |  |  |  | 0 | 0 | 0 | 0 |
@@ -1596,7 +1596,7 @@ DÉVELOPPEMENT
 <!-- tableau id=p042-t136 pages=42 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen |  |  | 200.041.282 | 0 | \+9.564.478 |  | 209.605.760 |
 | Politique des finances publiques et analyse de la performance des politiques publiques |  |  | 28.658.035 | 0 | \+8.752.796 |  | 37.410.831 |
@@ -1742,7 +1742,7 @@ Soit :
 <!-- tableau id=p046-t244 pages=46 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113.930.254 | 21.474.820 |  | 17.933.604 | 153.338.678 | 9.800.000 |
 | 02 | Information sur les entreprises et |  |  |  |  |  |  |
@@ -1758,7 +1758,7 @@ Autorisations d’engagement
 <!-- tableau id=p046-t413 pages=46 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113.930.254 | 19.313.820 |  | 17.933.604 | 151.177.678 | 9.800.000 |
 | 02 | Information sur les entreprises et |  |  |  |  |  |  |
@@ -2161,7 +2161,7 @@ Sources des données :
 <!-- tableau id=p055-t503 pages=55 -->
 Indicateur n° 2 : Ecart (retards cumulés en jours) entre les délais de fourniture des résultats sectoriels et ceux prévus dans les engagements européens de la France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jours | 7 | ND | 2 | 2 | 0 | 0 |
 | Jours | 0 | ND | 0 | 0 | 0 | 0 |
@@ -2314,7 +2314,7 @@ L’enquête « premier emploi » réalisée dans le cadre de la Conférence des
 <!-- tableau id=p058-t471 pages=58 -->
 Indicateur n° 1 : Indice du salaire moyen des jeunes diplômés (employés hors administration) ramené à celui des diplômés des autres grandes écoles comparables
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indice | 1,19 | ND | 1,24 | 1,25 | 1,25 | 1,25 |
 | Indice | 1,02 | ND | 1,03 | 1,03 | 1,03 | 1,03 |
@@ -2882,7 +2882,7 @@ Les dépenses immobilières du programme s’élèvent à 2,89 M€ en AE et 2,5
 <!-- tableau id=p070-t125 pages=70 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 461.137.916 |  | 444.759.916 |  | 16.378.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 14.788.800 |  | 8.190.000 |  | 6.598.800 |
@@ -2972,7 +2972,7 @@ Soutien
 <!-- tableau id=p072-t130 pages=72 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Infrastructure statistique |  |  | 151.177.678 | \+43.672.393 | \+13.001.690 |  | 207.851.761 |
 | Information sur les entreprises et synthèses économiques |  |  | 79.697.120 | \+23.785.549 | \+13.684.985 |  | 117.167.654 |

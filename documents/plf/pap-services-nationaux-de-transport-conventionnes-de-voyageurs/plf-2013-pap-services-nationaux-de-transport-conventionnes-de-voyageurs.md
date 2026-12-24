@@ -335,7 +335,7 @@ Source des données : SNCF.
 <!-- tableau id=p018-t254 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés |  | 217 200 000 | 217 200 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | 200 000 |  | 200 000 |  |
@@ -347,7 +347,7 @@ Source des données : SNCF.
 <!-- tableau id=p018-t424 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés |  | 217 200 000 | 217 200 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | 200 000 |  | 200 000 |  |
@@ -364,7 +364,7 @@ Source des données : SNCF.
 <!-- tableau id=p019-t255 pages=19 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés |  | 187 500 000 | 187 500 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | 200 000 |  | 200 000 |  |
@@ -376,7 +376,7 @@ Source des données : SNCF.
 <!-- tableau id=p019-t425 pages=19 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés |  | 187 500 000 | 187 500 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | 200 000 |  | 200 000 |  |
@@ -435,7 +435,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p022-t303 pages=22 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures › à 2013 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
 | 31/12/2012 |  |  |  |  |
 | › 0 | 0 | 0 | 0 |  |
@@ -662,7 +662,7 @@ Source des données : SNCF.
 <!-- tableau id=p030-t254 pages=30 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés |  | 107 300 000 | 107 300 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | 300 000 |  | 300 000 |  |
@@ -674,7 +674,7 @@ Source des données : SNCF.
 <!-- tableau id=p030-t424 pages=30 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés |  | 107 300 000 | 107 300 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | 300 000 |  | 300 000 |  |
@@ -691,7 +691,7 @@ Source des données : SNCF.
 <!-- tableau id=p031-t255 pages=31 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés |  | 92 000 000 | 92 000 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | 300 000 |  | 300 000 |  |
@@ -703,7 +703,7 @@ Source des données : SNCF.
 <!-- tableau id=p031-t425 pages=31 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés |  | 92 000 000 | 92 000 000 |  |
 | 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | 300 000 |  | 300 000 |  |

@@ -6310,7 +6310,7 @@ Les autres dispositifs :sont également pris en charge par l’Etat (4ème et 5�
 <!-- tableau id=p180-t559 pages=180 -->
 Par département, l’exécution 2017 se décline de la façon suivante (en €) :
 
-|  | AME de droit commun › (A) | SOINS URGENTS › (B) | PART DES SOINS URGENTS FINANCES PAR L’ETAT › (C) | AUTRES DISPOSITIFS › (D) | PROGRAMME 183 › (A)+(C)+(D) |
+|  | AME de droit commun (A) | SOINS URGENTS (B) | PART DES SOINS URGENTS FINANCES PAR L’ETAT (C) | AUTRES DISPOSITIFS (D) | PROGRAMME 183 (A)+(C)+(D) |
 | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | 9 818 818,99 | 2 109 612,68 | 1 296 681,72 | 0 | 11 115 500,71 |
 | Guyane | 42 377 445,85 | 18 183 950,51 | 11 176 836,59 | 0 | 53 554 282,44 |

@@ -470,7 +470,7 @@ Comme le montre le tableau ci-après, les déficits totaux du régime général 
 <!-- tableau id=p028-t195 pages=28 -->
 En Md€
 
-|  | Résultat › 2011 | Résultat 2012 › LFSS › 2012 | Résultat 2012 › CCSS › juillet | Résultat 2012 › LFSS › 2013 | Résultat 2012 › Effectif › (3) | Écart › (3) – (2) | Écart › (3) – (1) |
+|  | Résultat › 2011 | Résultat 2012 › LFSS › 2012 | Résultat 2012 › CCSS juillet | Résultat 2012 › LFSS › 2013 | Résultat 2012 › Effectif (3) | Écart › (3) – (2) | Écart › (3) – (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (effectif) | (1) | 2012 | (2) |  |  |  |
 | Maladie | -8,6 | -5,9 | -6,8 | -5,5 | -5,9 | -0,4 | - |
@@ -2206,7 +2206,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 <!-- tableau id=p103-t209 pages=103 -->
 en Md€
 
-|  |  | B › ase | Objectif | Objectif › Taux | Objectif | Objectif › Montant | Exécution | Exécution › Taux | Exécution | Exécution › Montant | Écart | Écart › Taux | Écart | Écart › Montant |
+|  |  | B ase | Objectif | Objectif › Taux | Objectif | Objectif › Montant | Exécution | Exécution › Taux | Exécution | Exécution › Montant | Écart | Écart › Taux | Écart | Écart › Montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base estimée |  | 166,96 |  | 2,5 % |  | 171,14 |  |  |  |  |  |  |  |  |
 | › Base actualisée | H.1 | 166,75 | 2,6 % |  | 171,14 |  |  |  |  |  |  |  |  |  |
@@ -2231,7 +2231,7 @@ Afin de permettre de respecter le taux d’évolution de l’ONDAM 2012, fixé �
 <!-- tableau id=p104-t212 pages=104 -->
 En M€
 
-|  | Économies › directes / indirectes | Économies › directes / indirectes | Économies › directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
+|  | Économies directes / indirectes | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | soins de ville |  | directes | Baisse de tarifs de certains professionnels de santé | 260 |  | 217 |  | 200 |  | 202 |  | 240 |  | 188 |  |
 | › |  |  | Baisse de prix (médicaments et produits de santé) | 980 |  | 974 |  | 500 |  | 525 |  | 600 |  | 673 |  |
@@ -2645,7 +2645,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 <!-- tableau id=p117-t201 pages=117 -->
 En M€
 
-|  | OGD › Montants fixé par arrêtés | Personnes âgées › Montants fixé par arrêtés | Personnes handicapées › Montants fixé par arrêtés | Sous- › consommation |
+|  | OGD › Montants fixé par arrêtés | Personnes âgées › Montants fixé par arrêtés | Personnes handicapées › Montants fixé par arrêtés | Sous-consommation |
 | --- | --- | --- | --- | --- |
 | 2009 | 15 602 | 7 592 | 8 010 | 430 |
 | 2010 | 16 386 | 8 182 | 8 204 | 38 |
@@ -2874,7 +2874,7 @@ Conçue d’emblée comme un prélèvement à rendement élevé du fait de son a
 <!-- tableau id=p128-t195 pages=128 -->
 Tableau n° 40 : les principales évolutions de la CSG (1991-2013)
 
-|  | Date › 1991 |  | Mesure › Création de la CSG |  | Nature |  | Bénéficiaire › Branche famille |  | Taux |  | Déducti- › bilité |  |  | Taux › cumulé |  |
+|  | Date › 1991 |  | Mesure › Création de la CSG |  | Nature |  | Bénéficiaire › Branche famille |  | Taux |  | Déducti-bilité |  |  | Taux cumulé |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | - revenus d’activité |  | Substitution |  |  |  | 1,1 % |  | Non |  |  | 1,1 % |  |
 |  |  |  | - revenus de remplacement |  | Augmentation |  |  |  | 1,1 % |  | Non |  |  | 1,1 % |  |
@@ -3091,7 +3091,7 @@ La CSG, qui avait à l’origine un taux unique, compte aujourd’hui six taux p
 <!-- tableau id=p136-t203 pages=136 -->
 Tableau n° 42 :  l’évolution des taux d’imposition sur les composantes de la CSG
 
-| des jeux | CSG sur les revenus › d’activité | CSG sur les revenus | CSG sur les revenus › de remplacement › taux normal | CSG sur les revenus › de remplacement › taux réduit | CSG sur les revenus › de patrimoine et › de placement | CSG sur les revenus › des jeux |  |
+| des jeux | CSG sur les revenus › d’activité | CSG sur les revenus | CSG sur les revenus › de remplacement › taux normal | CSG sur les revenus › de remplacement › taux réduit | CSG sur les revenus › de patrimoine et de placement | CSG sur les revenus › des jeux |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Février 1991 | 1,1 |  | 1,1 | - | 1,1 |  | - |
 | Juillet 1993 | 2,4 |  | 2,4 | - | 2,4 |  | - |
@@ -3232,7 +3232,7 @@ Si, historiquement, la CSG a été conçue comme non déductible, les évolution
 <!-- tableau id=p141-t382 pages=141 -->
 En Md€
 
-|  | Déductible › CSG | Déductible › Taux | Déductible › Montant ** ** | Non déductible › CSG | Non déductible › CRDS | Non déductible › CSA et CASA CSA et CASA | Non déductible › Autres | Non déductible › Taux | Non déductible › Montant ** ** | Part › déductible CSG seule | Part déductible › CSG + déclinaisons |
+|  | Déductible › CSG | Déductible › Taux | Déductible › Montant ** ** | Non déductible › CSG | Non déductible › CRDS | Non déductible › CSA et CASA CSA et CASA | Non déductible › Autres | Non déductible › Taux | Non déductible › Montant ** ** | Part déductible CSG seule | Part déductible › CSG + déclinaisons |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenus d’activité | 5,1 points | 5,1 points | 43,1 | 2,4 points | 0,5 point | - |  | 2,9 points | 24,9 | 68 % | 63 % |
 | Revenus de remplacement* | 4,2 points | 4,2 points | 10,7 | 2,4 points | 0,5 point | 0,3 point |  | 3,2 points | 8,2 | 64 % | 57 % |
@@ -3556,7 +3556,7 @@ Toutes les mesures répertoriées ne font pas l’objet d’un chiffrage, comme 
 <!-- tableau id=p159-t511 pages=159 -->
 En M€
 
-|  | Mesures | Dont chiffrées › nombre | Dont chiffrées › montant | Dont non › chiffrées › nombre |
+|  | Mesures | Dont chiffrées › nombre | Dont chiffrées › montant | Dont non chiffrées nombre |
 | --- | --- | --- | --- | --- |
 | Allègements généraux | 2 | 2 | 20 773 | - |
 | Prélèvements sur les revenus d’activité avec compensation | 38 | 37 | 6 099 | 1 |
@@ -4362,7 +4362,7 @@ La base de construction de l’enveloppe hospitalière peut être, dans le silen
 <!-- tableau id=p193-t509 pages=193 -->
 En M€
 
-|  | ONDAM 2011 › objectif N-1 | ONDAM 2011 › réalisé N-1 | ONDAM 2011 › effet base | ONDAM 2012 › objectif N-1 | ONDAM 2012 › réalisé N-1 | ONDAM 2012 › effet base | Total › effet base |
+|  | ONDAM 2011 › objectif N-1 | ONDAM 2011 › réalisé N-1 | ONDAM 2011 › effet base | ONDAM 2012 › objectif N-1 | ONDAM 2012 › réalisé N-1 | ONDAM 2012 › effet base | Total effet base |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | établissements financés à l’activité | 52 441 | 52 677 | 236 | 53 890 | 53 907 | 17 | 253 |
 | autres dépenses des établissements | 18 474 | 18 157 | - 317 | 18 962 | 18 757 | - 206 | - 523 |
@@ -4511,7 +4511,7 @@ Surtout, la direction générale de l’offre de soins, en estimant que l’alou
 <!-- tableau id=p200-t283 pages=200 -->
 En %
 
-|  | prévision › MCO part tarifs | prévision › dont valeur des séjours dans le secteur public › total | prévision › dont valeur des séjours dans le secteur public › dont « effet effectif » | prévision › dont valeur des séjours dans le secteur public › dont « effet structure » | réalisation › MCO › part tarifs | réalisation › dont valeur des séjours dans le secteur public › total | réalisation › dont valeur des séjours dans le secteur public › dont « effet effectif » | réalisation › dont valeur des séjours dans le secteur public › dont « effet structure » |
+|  | prévision › MCO part tarifs | prévision › dont valeur des séjours dans le secteur public › total | prévision › dont valeur des séjours dans le secteur public › dont « effet effectif » | prévision › dont valeur des séjours dans le secteur public › dont « effet structure » | réalisation › MCO part tarifs | réalisation › dont valeur des séjours dans le secteur public › total | réalisation › dont valeur des séjours dans le secteur public › dont « effet effectif » | réalisation › dont valeur des séjours dans le secteur public › dont « effet structure » |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2009 | 2,1 | 2,1 | 1,6 | 0,5 | 4,2 | 3,8 | 1,6 | 2,1 |
 | 2010 | 1,7 | 1,7 | 1,7 | 0 | 3,4 | 3,1 | 1,7 | 1,4 |
@@ -6493,7 +6493,7 @@ LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 <!-- tableau id=p295-t195 pages=295 -->
 Tableau n° 65 :  part des ESPIC dans l’offre de soins
 
-|  |  | Entités |  | Lits | Lits |  | Places | Places |  | % lits et › places |
+|  |  | Entités |  | Lits | Lits |  | Places | Places |  | % lits et places |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etablissements public de santé | 956 |  | 260 642 |  | 63 % |  | 37 761 | 60 % |  | 62 % |
 | ESPIC (hors centres de lutte contre le cancer) Centres de lutte contre le cancer | 688 |  | 55 518 |  | 13 % | 10 622 |  | 17 % | 14 % |  |
@@ -9915,7 +9915,7 @@ Malgré l’existence d’une caisse nationale, la CNAVPL, et le renforcement de
 <!-- tableau id=p462-t406 pages=462 -->
 Tableau n° 91 : les dix sections professionnelles de retraite (2012)
 
-|  |  | Caisses › (sections professionnelles) |  | Professions (définies par › l'article L. 622-5 du CSS) |  | Affiliés* › Cotisants | Affiliés* | Affiliés* › Allocataires |
+|  |  | Caisses (sections professionnelles) |  | Professions (définies par l'article L. 622-5 du CSS) |  | Affiliés* › Cotisants | Affiliés* | Affiliés* › Allocataires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | autonome de retraite et de prévoyance des infirmiers, masseurs - kinésithérapeutes, pédicures - podologues, orthophonistes et orthoptistes |  | infirmiers, masseurs kinésithérapeutes, pédicures podologues, orthophonistes,orthoptistes |  | 154 943 |  | 37 590 |  |
 | CARPIMKO |  |  |  |  |  |  |  |  |
@@ -9942,7 +9942,7 @@ LES RETRAITES DES PROFESSIONS LIBÉRALES
 <!-- tableau id=p463-t174 pages=463 -->
 455
 
-|  |  | Caisses › (sections professionnelles) |  | Professions (définies par › l'article L. 622-5 du CSS) |  | Affiliés* › Cotisants | Affiliés* | Affiliés* › Allocataires |
+|  |  | Caisses (sections professionnelles) |  | Professions (définies par l'article L. 622-5 du CSS) |  | Affiliés* › Cotisants | Affiliés* | Affiliés* › Allocataires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | d'assurance vieillesse des officiers ministériels, officiers publics et des compagnies judiciaires |  | huissiers de justice, commissaires-priseurs, administrateurs et mandataires judiciaires, greffiers et arbitres près les tribunaux de commerce (avoués près les cours d'appel jusqu’en 2011) |  | 4 609 |  | 2 007 |  |
 | CAVOM |  |  |  |  |  |  |  |  |
@@ -10713,7 +10713,7 @@ Au total, 13 processus de gestion font l’objet d’un audit par la CNAMTS. Le 
 <!-- tableau id=p499-t576 pages=499 -->
 Indicateur de moyen de maîtrise calculé par la CNAMTS
 
-| Résultats des trois processus remboursements › Paiement des factures dématérialisées | Résultats des trois processus remboursements › Remboursements des factures papier | Résultats des trois processus remboursements › Règlement aux cliniques privées | Résultats moyens › des 13 processus |
+| Résultats des trois processus remboursements › Paiement des factures dématérialisées | Résultats des trois processus remboursements › Remboursements des factures papier | Résultats des trois processus remboursements › Règlement aux cliniques privées | Résultats moyens des 13 processus |
 | --- | --- | --- | --- |
 | 71,88 % | 82,64 % | 73,84 % | 83,79 % |
 <!-- /tableau -->

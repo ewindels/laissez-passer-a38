@@ -1862,7 +1862,7 @@ En conséquence, si la prévision de dépenses avait baissé en LFI entre 2017 e
 <!-- tableau id=p085-t388 pages=85 -->
 Tableau n° 23 : Les ressources budgétaires des opérateurs de la mission Économie
 
-| Mission Économie › (M€) | Budget (SCSP hors transferts) › LFI 2017 | Budget (SCSP hors transferts) › Exéc 2017 | Budget (SCSP hors transferts) › LFI 2018 | Budget (SCSP hors transferts) › Exéc 2018 | Budget (SCSP hors transferts) › LFI 2017/ LFI 2018 en % | Budget (SCSP hors transferts) › Exéc 2017 / Exéc 2018 en % |
+| Mission Économie (M€) | Budget (SCSP hors transferts) › LFI 2017 | Budget (SCSP hors transferts) › Exéc 2017 | Budget (SCSP hors transferts) › LFI 2018 | Budget (SCSP hors transferts) › Exéc 2018 | Budget (SCSP hors transferts) › LFI 2017/ LFI 2018 en % | Budget (SCSP hors transferts) › Exéc 2017 / Exéc 2018 en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | EPARECA | 5,98 | 5,73 | 5,98 | 5,81 | = | \+1,4 |
 | ANFr | 31,3 | 30,6 | 32 | 31,5 | \+2,2 | \+2,9 |
@@ -2320,7 +2320,7 @@ COUR DES COMPTES
 <!-- tableau id=p106-t220 pages=106 -->
 Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
-| N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation par › la Cour du degré › de mise en › œuvre* |
+| N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Formaliser, dans le cadre du processus budgétaire et de la démarche de transformation « Action publique 2022 », la réflexion sur les orientations stratégiques de la mission et la simplification de son architecture en s’appuyant sur le responsable de mission et les responsables de programme | Les responsables de programme ont précisé que : - pour le programme 134, ’une trajectoire budgétaire 2018-2022 a été bâtie « en s’appuyant sur une revue de l’ensemble des mesures et dispositifs existants ». En particulier, les aides dispensées aux entreprises auraient fait l’objet d’un « examen systématique », de même que les taxes à faible rendement. L’architecture du programme 134 a été simplifié par « la réduction du nombre d’actions et de BOP » ; - pour le programme 305, le plan « Action publique 2022 » comporte une mesure de rationalisation des réseaux de l’État à l’étranger, prenant notamment la forme d’un regroupement auprès du ministère chargé des affaires étrangères des fonctions support et des | Mise en œuvre en cours |  |
 <!-- /tableau -->

@@ -1143,7 +1143,7 @@ Les taux d’exécution s’élèvent, pour la mission, à 78 % pour les autoris
 <!-- tableau id=p054-t300 pages=54 -->
 Tableau 27 : Exécution des crédits d’investissement
 
-| En M€ | Exécution 2015 › AE | Exécution 2015 › CP | LFI pour 2016 › AE | LFI pour 2016 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Taux d’exécution › des CP ouverts en LFI |
+| En M€ | Exécution 2015 › AE | Exécution 2015 › CP | LFI pour 2016 › AE | LFI pour 2016 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 102,0 | 101,30 | 179,29 | 149,94 | 183,46 | 156,8 | 104,6% |
 | P 176 | 185,76 | 168,17 | 257,03 | 310,28 | 147,11 | 234,15 | 75,5% |
@@ -1427,7 +1427,7 @@ Données : RAP 2015, PAP 2016 et responsables de programme
 <!-- tableau id=p066-t255 pages=66 -->
 Tableau 36 : Indicateurs de qualité de service représentatifs de la mission dont l’objectif n’est pas atteint
 
-| Prog. | N° | Nature |  | Réalisé › en 2015 |  | Objectif › 2016 |  | Réalisé › en 2016 |
+| Prog. | N° | Nature |  | Réalisé en 2015 |  | Objectif › 2016 |  | Réalisé en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 152 | 2.1 | Taux d’élucidation des vols avec violences | 25,4% |  | ↑ |  | 22% |  |
 | › |  | Taux d’élucidation des cambriolages | 15% |  | ↑ |  | 14% |  |

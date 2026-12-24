@@ -319,7 +319,7 @@ Ce schéma de financement est présenté dans le tableau n° 1 ci-après.
 <!-- tableau id=p018-t218 pages=18 -->
 Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de financements additionnels OPEX-MISSINT en 2018
 
-| Nature des redéploiements ou ouvertures de crédits | Nature des redéploiements ou ouvertures de crédits |  | Montant › (M€ de CP) |
+| Nature des redéploiements ou ouvertures de crédits | Nature des redéploiements ou ouvertures de crédits |  | Montant (M€ de CP) |
 | --- | --- | --- | --- |
 | Redéploiements de crédits de titre 2 | Virement de crédits de titre 2 (P212) au profit du P178 (HT2) | 111 |  |
 |  | Redéploiement interne de crédits de titre 2 (P212) pour couvrir les surcoûts OPEX en matière de dépenses de personnel | 37 |  |
@@ -1089,7 +1089,7 @@ Le montant et le nombre des bénéficiaires de ces mesures sont présentés dans
 <!-- tableau id=p048-t245 pages=48 -->
 Tableau n° 8 : Dépenses fiscales de la mission Défense
 
-| Numéro de la › dépense fiscale et programme concerné | 2016 › Montant ( M€) | 2016 › Nombre de bénéficiaires | 2017 › Montant ( M€) | 2017 › Nombre de bénéficiaires | 2018 › Montant ( M€) | 2018 › Nombre de bénéficiaires |
+| Numéro de la dépense fiscale et programme concerné | 2016 › Montant ( M€) | 2016 › Nombre de bénéficiaires | 2017 › Montant ( M€) | 2017 › Nombre de bénéficiaires | 2018 › Montant ( M€) | 2018 › Nombre de bénéficiaires |
 | --- | --- | --- | --- | --- | --- | --- |
 | 120127 (P178) | 47 | nd | 62 | nd | 74 | nd |
 | 120140 (P212) | 13 | nd | 10 | nd | 6 | nd |
@@ -1576,7 +1576,7 @@ MISSION DÉFENSE 77
 <!-- tableau id=p077-t233 pages=77 -->
 Les recommandations qui figurent dans le référé adressé le 19 juillet 2017 au ministre de l’action et des comptes publics sont signalées par un astérisque (*).
 
-| N° |  | Recommandation formulée au › sein de la note d’exécution › budgétaire 2017 | Réponse de l’administration |  | Degré de › mise en › œuvre* |
+| N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Destinataires : ministère des armées, ministère en charge du budget Poursuivre l’amélioration de la programmation et de la gestion des financements OPEX-MISSINT afin d’assurer une couverture sincère des surcoûts associés. (*) |  | Réponse du ministère des armées : Les dépenses OPEX-MISSINT résultent de décisions, par nature imprévisibles, d’engagement des forces prises par le Président de la République et sont par définition susceptibles de connaître des évolutions en cours d’exercice par rapport à la programmation initiale. • Financement : la programmation du financement des OPEX repose sur une dotation prévisionnelle annuelle inscrite sur le budget de la mission Défense. Cette dernière est complétée des éventuels remboursements issus d’autres départements interministériels ou d’organismes internationaux. Un financement complémentaire en cours d’année destiné à couvrir les surcoûts nets constatés sur le périmètre OPEX est mis en œuvre le cas échéant. Ce surcoût est préfinancé par le ministère des armées. À titre d’exemple, en 2018, les OPEX ont représenté près de 1,4 Md€. Le financement du titre 2 des MISSINT fait l’objet d’une ouverture de crédits spécifique en loi de finances initiale. • Loi de finances initiale 2018 : alors que, pour l’annuité 2018, la LPM 2014-2019 prévoyait une provision OPEX de 450 M€ (170 M€ de T2 et 280 M€ de HT2), identique à la LFI 2017, la LPFP 2018-2022 a décidé de sécuriser le financement des opérations en augmentant progressivement le montant de la provision. Ainsi, la LFI 2018 a porté la provision OPEX à 650 M€ (245 M€ de T2 et 405 M€ de HT2). Le financement du T2 des MISSINT était prévu à hauteur de 41 M€ en LFI 2018. Il a été porté en entrée de gestion à 100 M€ suite aux RIM des 21 et 22 décembre 2017. | Mise en œuvre incomplète |  |
 <!-- /tableau -->

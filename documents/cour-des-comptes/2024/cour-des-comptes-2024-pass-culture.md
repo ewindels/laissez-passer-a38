@@ -1317,7 +1317,7 @@ UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUE
 <!-- tableau id=p069-t210 pages=69 -->
 Tableau n° 9 :  données clés du déploiement de la part collective du pass Culture
 
-| Tous › ministères › confondus | Nombre › d’élèves › ayant | % d’élèves › par rapport › au nombre | Nombre d’établissements ayant pré-réservé au moins une offre | Part › d’établissements par |
+| Tous ministères confondus | Nombre d’élèves ayant | % d’élèves par rapport au nombre | Nombre d’établissements ayant pré-réservé au moins une offre | Part d’établissements par |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | ra ortaunombre |
 | Année scolaire | bénéficié | total d’élèves |  | pp total de collèges et |

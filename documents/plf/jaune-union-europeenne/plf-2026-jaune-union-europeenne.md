@@ -235,7 +235,7 @@ Les principales modifications par rapport aux conclusions du Conseil européen d
 <!-- pied-page: 11 -->
 
 <!-- tableau id=p011-t089 pages=11 -->
-|  | modifient pas formellement les plafonds précédemment agréés par le Conseil, sont répartis comme › suit : › o 4 Md€ pour Horizon Europe (dont 3 Md€ au titre des « top-up » et 0,5 Md€ provenant de › dégagements) ; › o 3,4 Md€ pour le programme Santé (dont 2,9 Md€ au titre des « top-up ») ; |
+|  | modifient pas formellement les plafonds précédemment agréés par le Conseil, sont répartis comme suit : o 4 Md€ pour Horizon Europe (dont 3 Md€ au titre des « top-up » et 0,5 Md€ provenant de dégagements) ; o 3,4 Md€ pour le programme Santé (dont 2,9 Md€ au titre des « top-up ») ; |
 | --- | --- |
 |  | o 2,2 Md€ pour Erasmus (dont 1,7 Md€ au titre des « top-up ») ; |
 |  | o 1 Md€ pour InvestEU ; |
@@ -748,7 +748,7 @@ Un taux élevé de retenue des droits de douane au titre des frais de perception
 <!-- tableau id=p031-t433 pages=31 -->
 Tableau comparatif des rabais accordés selon la DRP 2014-2020 et la DRP 2021-2027
 
-| Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Correction britannique et "rabais › sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  | DRP 2014-2020 › Version négociée pour 2000-2006 › inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB | DRP 2021-2027 › Départ du Royaume-Uni : disparition du › mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB |
+| Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Correction britannique et "rabais sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  | DRP 2014-2020 › Version négociée pour 2000-2006 inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB | DRP 2021-2027 › Départ du Royaume-Uni : disparition du mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | Suède : 185 M€ |  |  |
 |  |  |  | 2 autres États membres obtiennent un rabais : |  |  |
@@ -3217,7 +3217,7 @@ La rubrique 7 du CFP 2021-2027 ne retrace pas la totalité des dépenses adminis
 <!-- tableau id=p117-t154 pages=117 -->
 Évolution des plafonds d’emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2026
 
-|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | DB2026 | Evolution 2012-2026 › en % en ETP |
+|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | DB2026 | Evolution 2012-2026 en % en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Commission | 24 573 | 24 310 | 24 058 | 23 756 | 23 671 | 23 613 | 23 578 | 23 526 | 23 474 | 23 415 | 23 377 | 23 356 | 23 316 | -7% -1 757 |
 | Parlement européen | 5 566 | 5 519 | 5 501 | 6 743 | 6 683 | 6 633 | 6 722 | 6 720 | 6 773 | 6 923 | 6 923 | 6 823 | 6 823 | 22% 1 220 |
@@ -5457,7 +5457,7 @@ Il existe trois types d’apurement :
 <!-- tableau id=p194-t139 pages=194 -->
 Corrections financières pour la France pour la période 2002-2023 (exercice financier agricole)
 
-| en › M€courants | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | TOTAL › 2001- › 2009 | Moyenne › 1999- › 2012 |
+| en M€courants | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | TOTAL › 2001-2009 | Moyenne › 1999-2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Apurement de conformité | -8 | 43 | 202 | 119 | 126 | 23 | 78 | 45 | 90 | 22 | 64 | 629 | 73 |
 | Apurement comptable | 31 | 10 | 6 | 9 | 1 | 16 | 5 | 21 | 9 | 12 | 4 | 99 | 12 |
@@ -5651,7 +5651,7 @@ Source : rapport financier 2024.
 <!-- tableau id=p200-t126 pages=200 -->
 Définition comptable
 
-| 2014 › en M€ | 2014 › Solde net | 2014 › en % du RNB | Rang | Solde net | 2015 › en % du RNB | Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Solde net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › en % du RNB | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Solde net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › en % du RNB | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Solde net | 2018 › en % du RNB | Rang | Solde net | 2019 › en % du RNB | Rang | Solde net | 2020 › en % du RNB | 2020 › Rang |
+| 2014 › en M€ | 2014 › Solde net | 2014 › en % du RNB | Rang | Solde net | 2015 en % du RNB | Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Solde net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › en % du RNB | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Solde net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › en % du RNB | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 › Solde net | 2018 en % du RNB | Rang | Solde net | 2019 en % du RNB | Rang | Solde net | 2020 › en % du RNB | 2020 › Rang |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne | - 16 707 | -0,56% | 28 | - 16 067 | -0,52% | 28 | - 17 341 | -0,54% | 28 | - 12 756 | -0,38% | 28 | - 17 213 | -0,50% | 28 | - 17 698 | -0,50% | 28 | - 19 369 | -0,57% | 28 |
 | Autriche | - 1 384 | -0,42% | 22 | - 1 032 | -0,31% | 22 | - 1 037 | -0,30% | 21 | - 907 | -0,25% | 22 | - 1 534 | -0,40% | 22 | - 1 346 | -0,34% | 22 | - 1 644 | -0,44% | 22 |
@@ -5733,7 +5733,7 @@ Source : Commission européenne, rapports financiers 2014 à 2020.
 <!-- tableau id=p201-t139 pages=201 -->
 Définition comptable
 
-| Solde net en % du RNB Rang Solde net en % du RNB Rang Solde net en % du RNB Rang Solde net en % du RNB Rang - 25 572 -0,70% - 21 545 -0,56% - 19 753 -0,46% - 18 761 -0,42% - 1 540 -0,38% - 1 314 -0,29% - 1 321 -0,28% - 1 195 -0,25% 2 950 0,58% 3 445 0,63% 4 764 0,80% 4 622 0,74% 1 727 2,63% 1 489 1,76% 1 928 2,16% 1 207 1,22% 172 0,79% 239 0,89% 134 0,50% 66 0,22% 1 746 3,04% 1 450 2,17% 2 388 3,12% 1 049 1,22% - 1 766 -0,51% - 1 048 -0,28% - 1 248 -0,33% - 915 -0,22% 1 945 0,16% 454 0,03% - 1 463 -0,10% - 645 -0,04% 729 2,40% 879 2,43% 839 2,28% 587 1,53% - 1 109 -0,43% - 756 -0,28% - 807 -0,29% - 545 -0,20% Solde net par État membre 2021-2024 (définition comptable) 2021 2022 2023 2024 › en › Allemagne |  |  | 27 21 6 11 17 10 22 9 15 20 |  |  | 27 22 4 11 16 12 20 15 14 19 |  |  | 27 21 3 11 17 8 19 22 14 18 |  |  | 27 22 1 8 17 10 20 19 14 18 |
+| Solde net en % du RNB Rang Solde net en % du RNB Rang Solde net en % du RNB Rang Solde net en % du RNB Rang - 25 572 -0,70% - 21 545 -0,56% - 19 753 -0,46% - 18 761 -0,42% - 1 540 -0,38% - 1 314 -0,29% - 1 321 -0,28% - 1 195 -0,25% 2 950 0,58% 3 445 0,63% 4 764 0,80% 4 622 0,74% 1 727 2,63% 1 489 1,76% 1 928 2,16% 1 207 1,22% 172 0,79% 239 0,89% 134 0,50% 66 0,22% 1 746 3,04% 1 450 2,17% 2 388 3,12% 1 049 1,22% - 1 766 -0,51% - 1 048 -0,28% - 1 248 -0,33% - 915 -0,22% 1 945 0,16% 454 0,03% - 1 463 -0,10% - 645 -0,04% 729 2,40% 879 2,43% 839 2,28% 587 1,53% - 1 109 -0,43% - 756 -0,28% - 807 -0,29% - 545 -0,20% Solde net par État membre 2021-2024 (définition comptable) 2021 2022 2023 2024 en Allemagne |  |  | 27 21 6 11 17 10 22 9 15 20 |  |  | 27 22 4 11 16 12 20 15 14 19 |  |  | 27 21 3 11 17 8 19 22 14 18 |  |  | 27 22 1 8 17 10 20 19 14 18 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autriche |  |  |  |  |  |  |  |  |  |  |  |  |
 | Belgique |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5767,7 +5767,7 @@ Définition comptable
 <!-- tableau id=p201-t494 pages=201 -->
 Définition opérationnelle, dite de la Commission
 
-| Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › M€ › en | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2021 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2021 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2021 › Rang | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2022 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2022 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2022 › Rang | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2023 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2023 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2023 › Rang | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2024 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2024 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2024 › Rang |
+| Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › M€ en | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2021 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2021 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2021 › Rang | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2022 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2022 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2022 › Rang | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2023 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2023 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2023 › Rang | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2024 › Solde net | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2024 › en % du RNB | Solde net par État membre 2021-2024 (définition opérationnelle, dite de la Commission) › 2024 › Rang |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne | - 23 778 | -0,65% | 27 | - 18 734 | -0,48% | 27 | - 17 494 | -0,41% | 27 | - 17 136 | -0,38% | 27 |
 | Autriche | - 1 719 | -0,43% | 23 | - 1 429 | -0,32% | 23 | - 1 499 | -0,32% | 22 | - 1 452 | -0,30% | 22 |
@@ -5944,7 +5944,7 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- tableau id=p207-t125 pages=207-210 -->
 Estimation des crédits européens contribuant à chaque politique publique, ventilés au niveau de l’Union européenne
 
-| Engagements, M€ | Part du programme européen consacrée à la politique publique financée par la i i › msson | 2024 Budget Final › CE | 2024 Budget Final › CP | 2025 Budget initial (CE) | 2026 Prévision (CE) | 2027 Prévision (CE) |
+| Engagements, M€ | Part du programme européen consacrée à la politique publique financée par la i i msson | 2024 Budget Final › CE | 2024 Budget Final › CP | 2025 Budget initial (CE) | 2026 Prévision (CE) | 2027 Prévision (CE) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État |  | 3 161 | 2 879 | 3 732 | 3 796 | 3 736 |
 | Soutien à la communauté chypriote turque | 100% | 34 | 37 | 35 | 36 | 36 |

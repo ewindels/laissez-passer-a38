@@ -487,7 +487,7 @@ Sur le programme 161 « Sécurité civile » les résultats reflètent la mise e
 <!-- tableau id=p019-t163 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 152 – Gendarmerie nationale | 8 653 632 | 0 | \+235 155 | 8 888 787 | \+2,7 % | 8 964 233 | -0,8 % |
 | › 152_01 – Ordre et sécurité publics | 3 409 939 | \+1 252 292 | \+120 176 | 4 782 408 | \+40,2 % | 4 800 591 | -0,4 % |

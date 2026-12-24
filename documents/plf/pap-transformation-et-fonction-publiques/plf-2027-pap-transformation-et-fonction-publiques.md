@@ -607,7 +607,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p028-t236 pages=28 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 6 000 000 |  | 8 831 521 |  |
 | + | PLF 2027 | 8 000 000 |  | 8 000 000 |  |
@@ -783,7 +783,7 @@ ACTION 14 – Résilience
 <!-- tableau id=p034-t199 pages=34 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Ecoles d'architecture - Ecoles nationales supérieures d'architecture (P361) | 0 | 0 | 0 | 1 598 000 |
 | › Subvention pour charges d'investissement | 0 | 0 | 0 | 1 598 000 |
@@ -1265,7 +1265,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p047-t236 pages=47 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 1 500 000 |  | 1 500 000 |  |
 | + | PLF 2027 | 22 886 031 |  | 22 886 031 |  |
@@ -1444,7 +1444,7 @@ Il est construit sur les hypothèses suivantes :
 <!-- tableau id=p051-t730 pages=51 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2027 | dont extension › en année pleine › du schéma › d'emplois › 2026 sur 2027 | dont impact › du schéma › d'emplois › 2027 sur 2027 |
+| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois › 2026 sur 2027 | dont impact du schéma d'emplois › 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 0,00 | 239,00 | \+245,00 | 0,00 | 0,00 | -5,99 | -2,00 | -3,99 |
 | Total | 0,00 | 239,00 | \+245,00 | 0,00 | 0,00 | -5,99 | -2,00 | -3,99 |
@@ -2131,7 +2131,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p074-t236 pages=74 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 290 000 |  | 290 000 |  |
 | + | PLF 2027 | 290 000 |  | 290 000 |  |
@@ -2258,7 +2258,7 @@ L’adhésion d’établissements publics à l’action sociale interministérie
 <!-- tableau id=p077-t337 pages=77 unite="(en ETPT)" -->
 EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2026 › (1) | Effet des › mesures de › périmètre › pour 2027 › (2) | Effet des › mesures de › transfert › pour 2027 › (3) | Effet des › corrections › techniques › pour 2027 › (4) | Impact des › schémas › d’emplois › pour 2027 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2026 sur 2027 | dont impact › des schémas › d'emplois › 2027 sur 2027 | Plafond › demandé › pour 2027 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des › mesures de › périmètre pour 2027 (2) | Effet des › mesures de › transfert pour 2027 (3) | Effet des › corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2026 sur 2027 | dont impact des schémas d'emplois › 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
@@ -2414,7 +2414,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p082-t314 pages=82 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |
 | › 44 700 000 | 40 100 000 | 4 600 000 | 0 | 0 |
@@ -2764,7 +2764,7 @@ Les travaux liés à ces applications nécessiteront 3,7 M€ en AE et en CP.
 <!-- tableau id=p094-t199 pages=94 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | G-ISP - Groupe des instituts du service public (P148) | 50 315 304 | 50 315 304 | 55 165 804 | 55 165 804 |
 | › Subvention pour charges de service public | 50 315 304 | 50 315 304 | 52 315 304 | 52 315 304 |
@@ -2785,7 +2785,7 @@ Le montant des transferts à hauteur de 2,9 M€ correspond aux versements prév
 <!-- tableau id=p094-t522 pages=94 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | G-ISP - Groupe des instituts du service public |  |  | 749 | 3 |  | 3 |  |  | 749 | 4 |  | 4 |
 | Total ETPT |  |  | 749 | 3 |  | 3 |  |  | 749 | 4 |  | 4 |
@@ -2867,7 +2867,7 @@ La fusion des IRA au sein d’un établissement unique est l’aboutissement d�
 <!-- tableau id=p097-t282 pages=97 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P148 Fonction publique | 50 315 | 50 315 | 55 166 | 55 166 |
 | Subvention pour charges de service public | 50 315 | 50 315 | 52 315 | 52 315 |

@@ -1716,7 +1716,7 @@ La part du budget issue du programme 172 a été versée par le MESRI à l’ANR
 <!-- tableau id=p088-t343 pages=88 -->
 Tableau n° 20 : financements alloués aux projets de recherche validés par CAPNET en 2021 (P172 et ONDAM°
 
-| Budget max disponible Projets priorité nationale de recherche | MESRI programme 172 › Nbre projets › financés 16 | MESRI programme 172 › Nbre Etudes ancillaires/exten sions de projets 4 | MESRI programme 172 › Montant AE M€ 31 26,014 | MSS[1] ONDAM › Nbre projets › financés 20 | MSS[1] ONDAM › Montant AE M€ 20 13,3 | Nombre total projets PNR 63 |
+| Budget max disponible Projets priorité nationale de recherche | MESRI programme 172 › Nbre projets financés 16 | MESRI programme 172 › Nbre Etudes ancillaires/exten sions de projets 4 | MESRI programme 172 › Montant AE M€ 31 26,014 | MSS[1] ONDAM › Nbre projets financés 20 | MSS[1] ONDAM › Montant AE M€ 20 13,3 | Nombre total projets PNR 63 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AAP COVID Long |  |  | 5 |  | 5 |  |
 | dont projets sélectionnés en 1ere vague | 4 |  | 1,67 | 3 | 0,6 | 8 |

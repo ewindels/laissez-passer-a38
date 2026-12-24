@@ -2087,7 +2087,7 @@ P309 Entretien des bâtiments de l’État
 <!-- tableau id=p057-t619 pages=57 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Fonction juridictionnelle : Conseil d'État | 25 486 | \+9 690 |  | 35 176 | \+38 % |
 | 02 - Fonction juridictionnelle : Cours administratives d'appel | 49 388 | \+17 009 |  | 66 397 | \+34,4 % |
@@ -2109,7 +2109,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p058-t249 pages=58 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Fonction juridictionnelle : Conseil d'État | 27 016 | \+7 028 | \+57 | 34 101 | \+26,2 % |
 | 02 - Fonction juridictionnelle : Cours administratives d'appel | 48 796 | \+14 641 | \+178 | 63 615 | \+30,4 % |
@@ -2730,7 +2730,7 @@ La réserve de précaution n’a pas été constituée en début d’exercice su
 <!-- tableau id=p074-t336 pages=74 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts › de gestion 2014 |  | Réalisation › 2014 | Réalisation › 2014 | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation › 2014 | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |  |
 | Catégorie A + |  |  |  |  |  |  | 13 |  | 13 |  |  |  |  | 13 |  | 0 |  | 2 065 680 |
@@ -4705,7 +4705,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p121-t627 pages=121 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 21 - Examen des comptes publics | 40 512 | \+12 526 | \+307 | 53 345 | \+31,7 % |
 | 22 - Contrôle des finances publiques | 15 877 | \+5 478 | \+134 | 21 490 | \+35,3 % |
@@ -4729,7 +4729,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p122-t236 pages=122 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 21 - Examen des comptes publics | 38 492 | \+12 744 | \+255 | 51 491 | \+33,8 % |
 | 22 - Contrôle des finances publiques | 14 817 | \+5 384 | \+108 | 20 309 | \+37,1 % |
@@ -5096,7 +5096,7 @@ Le programme 340 n'a pas été impacté par la réserve de précaution. Par aill
 <!-- tableau id=p133-t148 pages=133 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 |  |  | LFI › 2014 |  | Transferts › de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 |  |  | LFI › 2014 |  | Transferts de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 1 |  |  |  | 2 |  |  | 3 |  | 4 |  |  |  |  | 5 |  | 5 | - (3 + 4) |  |
 | Catégorie A + |  |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  |  |  |  | 2 |  | -1 | 311 674 |

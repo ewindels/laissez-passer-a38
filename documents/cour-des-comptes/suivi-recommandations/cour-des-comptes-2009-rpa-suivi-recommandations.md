@@ -3577,7 +3577,7 @@ BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 217
 <!-- tableau id=p198-t191 pages=198 -->
 Les EPCI au 1er janvier 2008
 
-| Type d’EPCI | Nombre d’EPCI | Nombre de › communes › regroupées | Population en › millions › d’habitants |
+| Type d’EPCI | Nombre d’EPCI | Nombre de communes regroupées | Population en millions d’habitants |
 | --- | --- | --- | --- |
 | Communautés urbaines | 14 | 360 | 6,3 |
 | Communautés d’agglomération | 171 | 3 003 | 21,4 |

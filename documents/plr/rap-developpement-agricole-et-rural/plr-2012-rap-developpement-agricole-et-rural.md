@@ -119,7 +119,7 @@ Ce compte d’affectation spéciale retrace :
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Développement et transfert en agriculture | Prévision LFI |  | 54 953 250 | 54 953 250 |  |
 | + | Exécution |  | 55 501 813 | 57 995 372 |  |
@@ -328,7 +328,7 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert | Prévision LFI 2011 |  | 54 853 250 | 54 853 250 | 54 853 250 |
 | + |  | Consommation 2011 | 21 833 | 54 780 878 |  | 54 802 711 |
@@ -343,7 +343,7 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 <!-- tableau id=p020-t418 pages=20 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert | Prévision LFI 2011 |  | 54 853 250 | 54 853 250 | 54 853 250 |
 | + |  | Consommation 2011 | 21 833 | 53 795 085 |  | 53 816 918 |
@@ -830,7 +830,7 @@ La part des financements portant principalement sur des problématiques de déve
 <!-- tableau id=p035-t255 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation | Prévision LFI 2011 |  | 55 146 750 | 55 146 750 | 55 146 750 |
 | + |  | Consommation 2011 |  | 56 192 403 |  | 56 192 403 |
@@ -845,7 +845,7 @@ La part des financements portant principalement sur des problématiques de déve
 <!-- tableau id=p035-t418 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation | Prévision LFI 2011 |  | 55 146 750 | 55 146 750 | 55 146 750 |
 | + |  | Consommation 2011 |  | 54 314 465 |  | 54 314 465 |

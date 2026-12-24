@@ -285,7 +285,7 @@ Le projet de budget de l’Assemblée nationale tient compte de la contrainte de
 - le prélèvement sur les disponibilités serait de 26 237 595 € en très forte augmentation de 197,75 % par rapport au budget 2011. Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
 <!-- tableau id=p019-t443 pages=19 -->
-|  |  | Budget › 2010 |  | Exécuté › 2010 |  | Taux › d’exécution |  | Budget › 2011 |  | Budget › 2012 | Variations 2012 / 2011 | Variations 2012 / 2011 › en valeur › absolue | Variations 2012 / 2011 › en % |
+|  |  | Budget › 2010 |  | Exécuté › 2010 |  | Taux d’exécution |  | Budget › 2011 |  | Budget › 2012 | Variations 2012 / 2011 | Variations 2012 / 2011 › en valeur absolue | Variations 2012 / 2011 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | I – Section de fonctionnement | 521 520 200 |  | 507 551 569 |  | 97,3% |  | 521 520 200 |  | 542 271 296 |  | 20 771 096 |  | \+ 3,98% |

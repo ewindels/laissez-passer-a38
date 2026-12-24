@@ -1580,7 +1580,7 @@ la rénovation énergétique qui permet d’accompagner les syndicats de copropr
 <!-- tableau id=p069-t423 pages=69 -->
 Aides aux travaux en copropriété par typologie de copropriétés aidées
 
-|  |  | Copropriétés en difficulté * | Copropriétés fragiles ** | Copropriétés de droit commun ** | Copropriétés de droit › commun pour l’accessibilité |
+|  |  | Copropriétés en difficulté * | Copropriétés fragiles ** | Copropriétés de droit commun ** | Copropriétés de droit commun pour l’accessibilité |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de logements | 2025 | 28 965 | 22 019 | 30 619 | 532 |
 | + | 2024 | 21 073 | 15 452 | 17 978 | 734 |
@@ -1636,7 +1636,7 @@ La mobilisation des collectivités locales pour intervenir sur l’habitat dégr
 RHI-THIRORI permet, par ailleurs, une fluidification de l’instruction et ainsi une accélération dans le déroulement d’une opération.
 
 <!-- tableau id=p071-t183 pages=71 -->
-|  | Nombre de réunions de la commission › nationale › de lutte contre l’habitat indigne (CNLHI) | Demandes de vérification de l’éligibilité | Demandes de subventions des études de › calibrage | Demandes de subventions du relogement › et d’accompagne- › ment social | Demandes de subventions › du déficit | Montant total de subventions › engagées › en M€ |
+|  | Nombre de réunions de la commission nationale de lutte contre l’habitat indigne (CNLHI) | Demandes de vérification de l’éligibilité | Demandes de subventions des études de calibrage | Demandes de subventions du relogement et d’accompagne-ment social | Demandes de subventions du déficit | Montant total de subventions engagées en M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | 3 | 44 | 32 | 3 | 27 | 24,1 |
 | › 2024 | 3 | 27 | 20 | 4 | 21 | 24,7 |
@@ -1838,7 +1838,7 @@ La répartition des aides en milieux rural et urbain
 <!-- tableau id=p079-t104 pages=79 -->
 Les résultats régionaux
 
-| Régions |  | TOTAL des aides en M€ (ingénierie › comprise) | Montant des aides aux travaux de › l’Anah * en M€ | Nombre de logements aidés | dont logements propriétaires › occupants | dont logements propriétaires › bailleurs |
+| Régions |  | TOTAL des aides en M€ (ingénierie comprise) | Montant des aides aux travaux de l’Anah * en M€ | Nombre de logements aidés | dont logements propriétaires › occupants | dont logements propriétaires › bailleurs |
 | --- | --- | --- | --- | --- | --- | --- |
 | AUVERGNE-RHÔNE-ALPES | 2025 | 462,8 | 427,0 | 25 662 | 12 413 | 831 |
 | + | 2024 | 325,2 | 302,3 | 20 483 | 11 352 | 676 |
@@ -1908,7 +1908,7 @@ Les aides versées dans le cadre des aides à la pierre par région entre secteu
 <!-- tableau id=p081-t223 pages=81 -->
 Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2025
 
-| Régions | Nombre de PO éligibles * › (Filocom 2022) | Nombre de programmes ** |
+| Régions | Nombre de PO éligibles * (Filocom 2022) | Nombre de programmes ** |
 | --- | --- | --- |
 | AUVERGNE-RHÔNE-ALPES | 586 990 | 193 |
 | BOURGOGNE-FRANCHE-COMTÉ | 277 060 | 41 |
@@ -1978,7 +1978,7 @@ Les aides accordées par public en secteurs programmé et diffus
 <!-- tableau id=p083-t104 pages=83 -->
 Nombre et montant des aides par type de programme
 
-| Programmes |  | Nombre de › programmes *** | Nombre de › programmes *** | Nombre de › logements aidés | Montant des › aides en M€ |
+| Programmes |  | Nombre de › programmes *** | Nombre de › programmes *** | Nombre de › logements aidés | Montant des aides en M€ |
 | --- | --- | --- | --- | --- | --- |
 |  | 2025 |  | 267 | 12 663 | 297,6 |
 | Opah | 2024 |  | 298 | 15 907 | 337,7 |

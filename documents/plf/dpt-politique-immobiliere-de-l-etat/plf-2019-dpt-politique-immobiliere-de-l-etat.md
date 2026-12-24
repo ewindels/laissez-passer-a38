@@ -3555,7 +3555,7 @@ Le taux d’écart calendaire agrégé correspond au différentiel de durée ent
 <!-- tableau id=p155-t174 pages=155 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé du projet (M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MEN | 2008 | 6 | 9 | 27,8 | 28,1 | 0,3 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 13 | 16,5 | 24,4 | 7,9 |

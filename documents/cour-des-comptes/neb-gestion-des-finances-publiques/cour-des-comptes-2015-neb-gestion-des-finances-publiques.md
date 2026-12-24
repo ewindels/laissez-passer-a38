@@ -507,7 +507,7 @@ Concernant les crédits de personnel, la loi de programmation pluriannuelle du 2
 <!-- tableau id=p021-t438 pages=21 -->
 Tableau n° 5 :  Gestion des crédits mis en réserve (titre 2)
 
-| M€ › missions/programmes | Titre 2 | Titre 2 › Mission | Titre 2 › P 156 | Titre 2 › P 218 | Titre 2 › P 302 | Titre 2 › P 148 |
+| M€ missions/programmes | Titre 2 | Titre 2 › Mission | Titre 2 › P 156 | Titre 2 › P 218 | Titre 2 › P 302 | Titre 2 › P 148 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réserve initiale CP |  | 43,6 | 35,4 | 2,6 | 5,7 | 0,0 |
 | Surgels |  |  |  |  |  |  |
@@ -527,7 +527,7 @@ Les autres crédits HT2 ont fait l’objet d’une mise en réserve initiale à 
 <!-- tableau id=p022-t233 pages=22 -->
 Tableau n° 6 :  Gestion des crédits mis en réserve (HT2)
 
-| M€ › missions/programmes | Hors titre 2 | Hors titre 2 › Mission | Hors titre 2 › P 156 | Hors titre 2 › P 218 | Hors titre 2 › P 302 | Hors titre 2 › P 309 | Hors titre 2 › P 148 |
+| M€ missions/programmes | Hors titre 2 | Hors titre 2 › Mission | Hors titre 2 › P 156 | Hors titre 2 › P 218 | Hors titre 2 › P 302 | Hors titre 2 › P 309 | Hors titre 2 › P 148 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réserve initiale CP |  | 199,4 | 90,7 | 43,5 | 36,1 | 12,8 | 16,3 |
 | Surgels |  | 25,1 | 15,7 | 5,6 |  | 1,8 | 2,0 |
@@ -732,7 +732,7 @@ Les dépenses d’intervention de la mission GFPRH (244,3 M€ en AE et CP en 20
 <!-- tableau id=p030-t385 pages=30 -->
 Tableau n° 13 :  Dépenses d’intervention par programme
 
-| Montants › en M€ | Autorisations d'engagement › 2012 | Autorisations d'engagement › 2013 | Autorisations d'engagement › 2014 | Autorisations d'engagement › 2015 | Crédits de paiement › 2012 | Crédits de paiement › 2013 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| Montants en M€ | Autorisations d'engagement › 2012 | Autorisations d'engagement › 2013 | Autorisations d'engagement › 2014 | Autorisations d'engagement › 2015 | Crédits de paiement › 2012 | Crédits de paiement › 2013 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prog. 156 | 0,8 | 0,8 | 0,7 | 0,6 | 0,8 | 0,8 | 0,7 | 0,8 |
 | Prog. 218 | 17,3 | 14,1 | 10,4 | 12,8 | 12,2 | 19,5 | 16,6 | 15,7 |

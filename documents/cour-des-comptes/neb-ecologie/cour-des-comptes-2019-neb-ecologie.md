@@ -489,7 +489,7 @@ Tableau n° 6 : Évolution des crédits consommés à périmètre courant
 <!-- tableau id=p027-t299 pages=27 -->
 et à périmètre constant
 
-| Crédits de paiement (en M€) | Crédits consommés 2019 | Crédits consommés 2018 | % évol 2018-2019 | % évol 2018-2019 › Périmètre › courant | % évol 2018-2019 › Périmètre › constant | Valeur évol 2018- › 2019 › Périmètre › courant | Valeur évol 2018- › 2019 › Périmètre › constant |
+| Crédits de paiement (en M€) | Crédits consommés 2019 | Crédits consommés 2018 | % évol 2018-2019 | % évol 2018-2019 › Périmètre › courant | % évol 2018-2019 › Périmètre › constant | Valeur évol 2018-2019 › Périmètre › courant | Valeur évol 2018-2019 › Périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 113 | 159,39 | 150,83 |  | 5,7% | 5,7% | 8,56 | 8,56 |
 | Programme 159 | 507,94 | 507,42 |  | 0,1% | 0,1% | 0,52 | 0,72 |
@@ -872,7 +872,7 @@ Tableau n° 13 : Montant total des charges à payer automatiques,
 <!-- tableau id=p045-t184 pages=45 -->
 complémentaires et supplémentaires 2018 -2019
 
-| En M€ | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | 2019 › CAP auto. | 2019 › CAP compl. +suppl. | 2019 › Total CAP | % des › CAP totales 2019 | Évol. › 2018-2019 en % |
+| En M€ | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | 2019 › CAP auto. | 2019 › CAP compl. +suppl. | 2019 › Total CAP | % des CAP totales 2019 | Évol. › 2018-2019 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P.113 | 2,72 | 0,35 | 3,07 | 3,83 | 0,05 | 3,88 | 0,68% | 26,15% |
 | P 159 | 0,46 | 0,11 | 0,57 | 0,32 | 0,10 | 0,42 | 0,07% | -26,07% |
@@ -2193,7 +2193,7 @@ Février 2015, Rapport public annuel, tome 1 : Les agences de l’eau et la poli
 <!-- tableau id=p119-t176 pages=119 -->
 MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 119 Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
-| N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par › la Cour du degré › de mise en › œuvre* |
+| N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Poursuivre l’amélioration du suivi des fonds de concours en utilisant les outils prévus dans Chorus et en mettant en conformité avec les principes budgétaires, les relations entre le programme 203 et l’AFITF.** | La DGITM considère que le suivi des fonds de concours (FDC) réalisé, tant en recette qu’en dépense, est déjà satisfaisant et conforme aux principes budgétaires. Au niveau des recettes, la codification par numéro de FDC et par le référentiel des recettes permet de réaliser le suivi des FDC encaissés par l’État et rattachés ultérieurement au P203. Au niveau des dépenses, le référentiel de la dépense par destination du P203 a été adopté, en accord avec la direction du budget et le CBCM du ministère, afin que chaque sous-action soit le reflet d'activités financées soit par crédits budgétaires (LFI), soit par des crédits FDC. Ce référentiel permet donc de déterminer directement à partir des données d'exécution Chorus par sous-action le suivi des dépenses par type de FDC. Par ailleurs, afin de répondre à un besoin spécifique exprimé par le gestionnaire des crédits d’entretien du réseau routier, un BOP central dédié à la partie FDC des dépenses de régénération du réseau routier a été créé en 2015 pour l’isoler de la partie LFI des dépenses d’entretien courant. Il est enfin à signaler que la DGITM ne peut se contenter de Chorus pour suivre les opérations cofinancées d’investissement routier. Un | En dépit des améliorations apportées par le responsable de programme depuis plusieurs années (clarification de la nomenclature budgétaire, dont aucune brique ne peut recueillir à la fois des ressources budgétaires et des ressources de fonds de concours ; création d’un BOP spécifique en 2015 notamment), les mouvements entre le programme et l’agence d’une part, et la consommation des crédits de fonds de concours d’autre part, ne sont toujours pas aisés à suivre sous Chorus. D’après le ministère, Chorus ne suffit pas pour suivre les opérations cofinancées d’investissement routier. Des travaux de clarification des tranches fonctionnelles et d’homogénéisation des règles sont en cours mais cela reste insuffisant pour considérer que la recommandation est mise en œuvre. | Mise en œuvre incomplète |  |
 <!-- /tableau -->

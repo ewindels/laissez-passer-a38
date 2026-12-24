@@ -959,7 +959,7 @@ Précisions méthodologiques sur l'indicateur : Les plans de coopération des AD
 <!-- tableau id=p041-t529 pages=41 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 261 | 1 358 | \+97 | 109 993 585 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 962 | 979 | \+17 | 50 922 429 |
@@ -1232,7 +1232,7 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p047-t135 pages=47 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  |  | 10 000 |  |
 |  | Mesures statutaires |  |  | 3 111 310 | 3 111 310 |
@@ -1459,7 +1459,7 @@ Total 489,08 325,17 190,72 216,80 1 221,77
 <!-- tableau id=p052-t173 pages=52 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 951 895 178 |  |  | 1 771 753 921 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1558,7 +1558,7 @@ Les crédits de l’action 1 sont supportés par l’opération stratégique « 
 - Recherche stratégique. Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p054-t703 pages=54 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPS | 5 091 820 | 3 530 670 | Nombre d’études | ND | ND |
 | OB | Programmes personnalités d'avenir et post-doctorat | 400 000 | 400 000 | ND | ND | ND |
@@ -2812,7 +2812,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p082-t165 pages=82 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2903,7 +2903,7 @@ Diplomatie de défense
 <!-- tableau id=p084-t184 pages=84 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 4 130 670 |  | \+12 002 019 | \+16 132 689 | \+14 814 562 |
 | Prospective des systèmes de forces | 34 189 207 |  | \+4 732 824 | \+38 922 031 | \+43 894 798 |
@@ -4302,7 +4302,7 @@ En attendant la mise en place d’une analyse fine des coûts, en cours, un ordr
 <!-- tableau id=p127-t143 pages=127 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés › pour 2010 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 2 585 | 2 753 | \+168 | 164 281 504 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 6 873 | 6 833 | -40 | 305 363 795 |
@@ -4886,7 +4886,7 @@ PRÉSENTATION DES DÉPENSES DE FONCTIONNEMENT CARACTÉRISTIQUES DU P 178
 <!-- tableau id=p141-t173 pages=141 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 22 820 475 414 |  |  | 22 025 263 549 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -6486,7 +6486,7 @@ L’opération stratégique « activités et fonctionnement des armées » regro
 <!-- tableau id=p177-t179 pages=177 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 35 200 000 | 32 800 000 | ND | ND | ND |
 | OB | Carburants opérationnels hors carburéacteur et combustibles de navigation | 5 836 517 | 5 836 517 | Volume (m3) | ND | ND |
@@ -6570,7 +6570,7 @@ Ces crédits concernent le maintien en condition opérationnelle des matériels 
 <!-- tableau id=p179-t429 pages=179 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM de la flotte navale | 338 335 510 | 169 998 000 | ND | ND | ND |
 | › |  | 338 335 510 | 169 998 000 | ND | ND | ND |
@@ -7160,7 +7160,7 @@ Voir commentaire ci-après.
 <!-- tableau id=p193-t599 pages=193 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM des flottes aéronautiques | 120 780 853 | 98 102 317 | ND | ND | ND |
 |  | Total | 120 780 853 | 98 102 317 |  |  |  |
@@ -7488,7 +7488,7 @@ L’ensemble des crédits du service relève de la seule opération stratégique
 <!-- tableau id=p200-t432 pages=200 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 3 338 659 | 3 338 659 | ND | ND | ND |
 | OB | Fonctionnement courant | 14 972 203 | 14 972 203 | effectifs | 16 390 | 913,50 |
@@ -7757,7 +7757,7 @@ OPERATION STRATEGIQUE : ACTIVITÉS ET FONCTIONNEMENT DES ARMÉES
 <!-- tableau id=p208-t202 pages=208 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 1 064 486 | 1 109 244 | ND | ND | ND |
 | OB | Fonctionnement courant | 12 773 827 | 13 310 934 | ND | ND | ND |
@@ -7852,7 +7852,7 @@ OPERATION STRATEGIQUE : AFA (ACTIVITÉS ET FONCTIONNEMENT DES ARMÉES)
 <!-- tableau id=p210-t202 pages=210 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 2 423 576 | 2 426 421 | Effectifs soutenus | 2 117 | 1 146,16 |
 | OB | Communication et prestations | 3 215 812 | 3 219 587 | ND | ND |  |
@@ -7902,7 +7902,7 @@ Les équipements d’accompagnement de la sous-action comprennent principalement
 <!-- tableau id=p211-t316 pages=211 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC - AFAIA | 6 588 707 | 5 148 304 | Nombre d’OIA de la SA 83 | 15 | 343 220,26 |
 <!-- /tableau -->
@@ -7922,7 +7922,7 @@ L’entretien programmé du matériel de cette sous-action est constitué du mai
 <!-- tableau id=p211-t611 pages=211 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Achat EPM informatique, SIOC et SIL | 0 | 1 448 136 | ND | ND | ND |
 <!-- /tableau -->
@@ -7955,7 +7955,7 @@ Cette opération stratégique regroupe les crédits de fonctionnement du SIMu.
 <!-- tableau id=p212-t454 pages=212 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 1 500 000 | 1 500 000 | ND | ND | ND |
 | OB | Soutien courant des structures | 700 000 | 700 000 | ND | ND | ND |
@@ -7990,7 +7990,7 @@ Cette opération stratégique regroupe les dépenses de fonctionnement général
 <!-- tableau id=p213-t366 pages=213 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 438 300 | 438 300 | ND | ND | ND |
 | OB | Externalisation | 3 916 400 | 3 916 400 | ND | ND | ND |
@@ -8038,7 +8038,7 @@ Il s’agit des dépenses, au profit de l’armée de terre, destinées :
 <!-- tableau id=p214-t280 pages=214 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Habillement et protection des individus | 40 000 | 40 000 | ND | ND | ND |
 | OB | Matériels divers liés au soutien de l'homme | 380 000 | 380 000 | ND | ND | ND |
@@ -8139,7 +8139,7 @@ Pour 2010, les crédits de fonctionnement de l’action 6 financeront intégrale
 <!-- tableau id=p217-t166 pages=217 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité doeuvre | Volume (1) | Ratio (en CP) (2) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité doeuvre | Volume (1) | Ratio (en CP) (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Externalisation | 58 000 000 | 58 000 000 | Nb de militaires déployés | 6 013 | 793 € par homme et par mois |
 | OB | Soutien aux forces | 73 000 000 | 73 000 000 | Volume (m3) Carburant : | 65 000 | 647€/m3 |
@@ -8266,7 +8266,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p220-t637 pages=220 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -8356,7 +8356,7 @@ GENDARMERIE NATIONALE
 <!-- tableau id=p221-t648 pages=221 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 1 339 357 614 | \+49 226 481 | \+68 894 787 | \+1 457 478 882 | \+1 366 344 705 |
 | Préparation des forces terrestres | 8 934 701 745 | \+276 267 835 | \+1 425 229 708 | \+10 636 199 288 | \+10 364 065 824 |
@@ -9185,7 +9185,7 @@ Commentaires techniques : Nouvel indicateur au PLF 2010 Source des données : Le
 <!-- tableau id=p251-t143 pages=251 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés › pour 2010 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 435 | 1 523 | \+88 | 103 625 453 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 2 351 | 2 482 | \+131 | 128 747 503 |
@@ -10039,7 +10039,7 @@ AU TITRE DES EXERCICES ANTÉRIEURS À 2010
 <!-- tableau id=p271-t173 pages=271 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 724 044 693 |  |  | 1 730 739 157 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -10115,7 +10115,7 @@ Cette opération « Autres dépenses du ministre » comprend les crédits destin
 <!-- tableau id=p273-t257 pages=273 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 1 390 000 | 1 390 000 | ND | ND | ND |
 | OB | Subventions et transferts | 5 570 000 | 5 570 000 | ND | ND | ND |
@@ -10143,7 +10143,7 @@ L’opération stratégique « Dissuasion » comprend les crédits relatifs aux 
 <!-- tableau id=p273-t735 pages=273 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Etudes du DSND | 400 000 | 400 000 | NB études | 10 | 40 000 |
 | OB | Subventions IRSN | 3 399 362 | 3 399 362 | ND | ND | ND |
@@ -10247,7 +10247,7 @@ L’action 2 comprend les crédits destinés au soutien du contrôle général d
 <!-- tableau id=p275-t744 pages=275 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 250 000 | 250 000 | ND | ND | ND |
 | OB | Fonctionnement courant | 254 622 | 254 622 | Nombre de missions | 960 | 265 |
@@ -10257,7 +10257,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 <!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p276-t114 pages=276 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien courant des structures | 630 000 | 630 000 | ND | ND | ND |
 | OB | Formation et instruction | 100 000 | 100 000 | Nombre de journées de formation | 313 | 320 |
@@ -10390,7 +10390,7 @@ Le montant total des transferts entrants est de 29,25 M€ en AE et de 24,95 M�
 <!-- tableau id=p279-t542 pages=279 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 62 912 813 | 117 957 541 | ND | ND | ND |
 | OB | Soutien courant des structures | 48 890 002 | 41 765 274 | ND | ND | ND |
@@ -10692,7 +10692,7 @@ Cette opération stratégique recouvre les dépenses consacrées à la force oc�
 <!-- tableau id=p288-t265 pages=288 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
 | OP | Entretien des infrastructures | 13 775 854 | 13 207 815 |
 | OP | Réalisation d'infrastructure hors projets majeurs | 19 934 696 | 16 730 506 |
@@ -10730,7 +10730,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 289 -->
 
 <!-- tableau id=p289-t114 pages=289 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Rénovation et adaptation d'infrastructures de soutien de site | 78 240 273 | 11 491 793 |  |  |  |
 | OB | Rénovation et adaptation d'infrastructures de vie et de travail | 55 410 894 | 8 284 745 |  |  |  |
@@ -11438,7 +11438,7 @@ Les principales mesures de l’année ont pour objectifs : de poursuivre la réa
 <!-- tableau id=p306-t675 pages=306-307 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
 | OP | Systèmes de messagerie | 832 600 | 832 600 |
 | ACT | Achat public | 1 974 000 | 1 268 000 |
@@ -12361,7 +12361,7 @@ Le financement demandé sur le programme 212 représente l’essentiel de la dé
 <!-- tableau id=p333-t377 pages=333 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
 | OB | Réalisation d'infrastructures non techniques | 134 289 308 | 65 794 396 |
 | OB | Réalisation d'infrastructures technico-opérationnelles | 181 496 223 | 88 923 195 |
@@ -12446,7 +12446,7 @@ Cette opération stratégique comprend les crédits relatifs au volet accompagne
 <!-- tableau id=p335-t677 pages=335 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
 | OB | Accompagnement des restructurations | 55 700 000 | 16 432 850 |
 <!-- /tableau -->
@@ -12535,7 +12535,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p338-t165 pages=338 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -12554,7 +12554,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p338-t458 pages=338 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs (3) › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés › par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés › par les opérateurs (3) › contrats |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -12704,7 +12704,7 @@ GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p340-t171 pages=340 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 66 850 341 |  | \+894 293 | \+67 744 634 | \+70 327 817 |
 | Fonction de contrôle | 28 574 468 |  |  | \+28 574 468 | \+28 914 930 |
@@ -13746,7 +13746,7 @@ Explications sur la construction de l'indicateur : l’indicateur permet d'ident
 <!-- tableau id=p377-t532 pages=377 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 2 675 | 2 970 | \+295 | 210 879 996 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 2 474 | 2 004 | -470 | 109 993 853 |
@@ -14039,7 +14039,7 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p383-t518 pages=383 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  | 5 849 218 | 5 849 218 |
 | › | Mesures pour le personnel militaire |  | 01 | 5 849 218 | 5 849 218 |
@@ -14227,7 +14227,7 @@ AU TITRE DE L’EXERCICE 2010
 <!-- tableau id=p388-t173 pages=388 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 22 370 851 776 |  |  | 13 071 697 594 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -21106,7 +21106,7 @@ Cette sous-action recouvre les crédits de fonctionnement de la délégation gé
 <!-- tableau id=p534-t633 pages=534 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 4 048 450 | 3 548 450 | ND | ND | ND |
 | OB | Fonctionnement courant | 47 687 955 | 45 187 955 | Effectifs | 11 544 | 3 914,41 |
@@ -21313,7 +21313,7 @@ Les charges structurelles de soutien du groupement aéromobilité de Valence son
 <!-- tableau id=p539-t641 pages=539 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 1 640 700 | 1 640 700 | Effectifs | 590 | 2 780,8 |
 | OB | Carburéacteur | 670 000 | 670 000 | m3 | 593 | 1 130 |
@@ -21386,7 +21386,7 @@ Description de l’activité du CEPA en 2010 : Le centre d’expérimentation pr
 <!-- tableau id=p541-t606 pages=541 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 142 799 | 142 799 | Effectifs | 262 | 3 008,81 |
 | OB | Carburéacteur | 645 509 | 645 509 | Volume (m3) | 1 310 | 492 |
@@ -21437,7 +21437,7 @@ Le centre d'expériences aériennes militaires (CEAM) est un organisme extérieu
 <!-- tableau id=p542-t726 pages=542 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 974 508 | 974 508 | Effectifs | 824 | 1 182,65 |
 | OB | Formation et instruction | 45 000 | 45 000 | Effectifs | 824 | 54,61 |
@@ -21654,7 +21654,7 @@ DU MONDE COMBATTANT
 <!-- tableau id=p547-t184 pages=547 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Dissuasion | 3 053 163 748 | \+416 081 221 | \+20 587 480 | \+3 489 832 449 | \+3 724 273 551 |
 | Commandement et maîtrise de l’information | 774 743 370 | \+114 119 265 | \+5 218 564 | \+894 081 199 | \+1 005 294 920 |

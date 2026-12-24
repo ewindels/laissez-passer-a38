@@ -641,7 +641,7 @@ Source : Banque de France, enquêtes trimestrielles auprès des entreprises sur 
 <!-- tableau id=p025-t348 pages=25 -->
 Encours de crédits aux entreprises résidentes
 
-|  | Nombre d'entreprises › mai-2020 | Encours (Md€) › mai-2020 | Taux de croissance annuel des crédits mobilisés (%) › mai 20/mai 19 | Taux de croissance annuel des crédits mobilisés (%) › avr. 20/avr. 19 |
+|  | Nombre d'entreprises mai-2020 | Encours (Md€) mai-2020 | Taux de croissance annuel des crédits mobilisés (%) › mai 20/mai 19 | Taux de croissance annuel des crédits mobilisés (%) › avr. 20/avr. 19 |
 | --- | --- | --- | --- | --- |
 | PME | 1 216 526 | 482,1 | 13,3 | 9,1 |
 | ETI | 6 319 | 301,3 | 6,6 | 3,8 |
@@ -1614,7 +1614,7 @@ Les moyens des CCI sont ventilés au sein de quatre missions, selon des clés de
 <!-- entete-page: 64 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
-| Missions / année | Missions / année | Effectif en ETP | TFC affectée |  | Autres › ressources › publiques › (taxe › d'apprent.et | Chiffre d'Affaires et autres produits d’exploitation |  | Total produits |  | Dépen-dance à la TFC |  | Frais de personnel permanents, CDD et mis à disposition |  | Total charges |  |
+| Missions / année | Missions / année | Effectif en ETP | TFC affectée |  | Autres ressources publiques (taxe d'apprent.et | Chiffre d'Affaires et autres produits d’exploitation |  | Total produits |  | Dépen-dance à la TFC |  | Frais de personnel permanents, CDD et mis à disposition |  | Total charges |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | subventions) |  |  |  |  |  |  |  |  |  |  |
 | A. APPUI AUX ENTREPRISES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

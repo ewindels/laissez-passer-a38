@@ -1658,7 +1658,7 @@ Evolution des dépenses de soins de ville
 <!-- tableau id=p060-t488 pages=60 -->
 En M€
 
-|  | Montant des › dépenses 2008 | Montant des › dépenses 2009 | Taux › d’évolution |
+|  | Montant des › dépenses 2008 | Montant des › dépenses 2009 | Taux d’évolution |
 | --- | --- | --- | --- |
 | Honoraires | 29 622 | 30 637 | \+3,43 % |
 | › Médicaux | 15 690 | 15 993 | \+1,93 % |
@@ -3103,7 +3103,7 @@ Si, fin 2009, il y avait encore en métropole 127 CPAM, il n’y en a plus que 1
 <!-- tableau id=p116-t201 pages=116 -->
 Les organismes de sécurité sociale au 31 décembre 2009
 
-|  |  |  |  | Organismes de › sécurité sociale › Fin › 2008 | Organismes de › sécurité sociale | Organismes de › sécurité sociale › Fin › 2009 |  | Organismes de › regroupement › Fin › 2008 | Organismes de › regroupement | Organismes de › regroupement › Fin › 2009 |  | Organismes › conventionnés › Fin › 2008 | Organismes › conventionnés | Organismes › conventionnés › Fin › 2009 |
+|  |  |  |  | Organismes de sécurité sociale › Fin › 2008 | Organismes de sécurité sociale | Organismes de sécurité sociale › Fin › 2009 |  | Organismes de regroupement › Fin › 2008 | Organismes de regroupement | Organismes de regroupement › Fin › 2009 |  | Organismes conventionnés › Fin › 2008 | Organismes conventionnés | Organismes conventionnés › Fin › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Régime général | UCANSS | 1 |  | 1 |  |  |  |  |  |  |  |  |  |
 | › |  | Têtes de réseau* | 4 |  | 4 |  |  |  |  |  |  |  |  |  |
@@ -4178,7 +4178,7 @@ Comparaisons disponibles en matière d’absentéisme selon le critère
 <!-- tableau id=p165-t304 pages=165 -->
 institutionnel
 
-|  |  |  | Mesures de › l'absentéisme |  | Surcroît › d’absentéisme OSS |
+|  |  |  | Mesures de l'absentéisme |  | Surcroît d’absentéisme OSS |
 | --- | --- | --- | --- | --- | --- |
 | 2006-2008 Source CNAMTS | Employés de la SS | 7,94 arrêts |  | 129 % |  |
 | › | CTN H | 3,46 arrêts |  |  |  |
@@ -7952,7 +7952,7 @@ Le tableau ci-dessous récapitule les taux applicables et les évolutions observ
 <!-- tableau id=p348-t240 pages=348 -->
 Évolution du taux de surcote par trimestre
 
-|  | Régime général et régimes alignés › De 1 à 4 › trimestres | Régime général et régimes alignés › A partir de 5 › trimestres | Régime général et régimes alignés › A partir de › 65 ans | Régimes de la fonction publique |
+|  | Régime général et régimes alignés › De 1 à 4 trimestres | Régime général et régimes alignés › A partir de 5 trimestres | Régime général et régimes alignés › A partir de 65 ans | Régimes de la fonction publique |
 | --- | --- | --- | --- | --- |
 | Avant 2004 |  | 0 % |  | 0 % |
 | › 2004-2006 |  | 0,75 % |  | 0,75 % |

@@ -835,7 +835,7 @@ La répartition de ce montant par type d’opérateur est présentée dans le Ta
 <!-- tableau id=p030-t116 pages=30 -->
 Tableau 10 : Montant des charges de service public de l’énergie à compenser en 2026
 
-|  | M€ | Charges prévisionnel les au titre de 2026 (annexe 1) | Mise à jour de la prévision au titre de 2025 (annexe 2) | Charges intégrées au calcul du CP25 (1) |  | Écart de › recouvreme › nt › prévisionnel | Charges constatées au titre de 2024 (annexe 3) | Charges intégrées au calcul du CP25 (1) |  | Écart de recouvreme nt 2024 (2) | Reliquats antérieurs à 2024 (annexe 4) | Frais financiers 2024 (annexe 6) | Frais financiers 2024 (annexe 6) | Charges prévisionnel les 2026 |
+|  | M€ | Charges prévisionnel les au titre de 2026 (annexe 1) | Mise à jour de la prévision au titre de 2025 (annexe 2) | Charges intégrées au calcul du CP25 (1) |  | Écart de recouvreme nt prévisionnel | Charges constatées au titre de 2024 (annexe 3) | Charges intégrées au calcul du CP25 (1) |  | Écart de recouvreme nt 2024 (2) | Reliquats antérieurs à 2024 (annexe 4) | Frais financiers 2024 (annexe 6) | Frais financiers 2024 (annexe 6) | Charges prévisionnel les 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | 2025 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | (annexe 5) |  |  |  |  |  |  |  |  |

@@ -2595,7 +2595,7 @@ SGFGAS - DG Trésor - Banque de France - Caisse des dépôts et consignations - 
 <!-- tableau id=p082-t440 pages=82 -->
 \2. Évolution de la répartition de l’épargne des ménages
 
-|  | Unité | 2018 › définitif | 2018 › définitif | 2019 › semi-définitif | 2019 › semi-définitif | 2020 › semi-définitif | 2020 › semi-définitif | 2021 › provisoire | 2021 › provisoire |
+|  | Unité | 2018 définitif | 2018 définitif | 2019 semi-définitif | 2019 semi-définitif | 2020 semi-définitif | 2020 semi-définitif | 2021 provisoire | 2021 provisoire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Liquidités et épargne contractuelle | Md€ ( %) | 1 563,6 | 32 % | 1653,2 | 31 % | 1 817,4 | 32 % | 1 934,5 | 32 % |
 | Obligations | Md€ ( %) | 41,6 | 1 % | 40,5 | 1 % | 39,5 | 1 % | 38,2 | 1 % |
@@ -3514,7 +3514,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 <!-- tableau id=p117-t420 pages=117 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements › non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés › sur AE antérieures à 2023 › CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 › sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 › sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP › au-delà de 2025 › sur AE antérieures à 2023 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 › CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
 | 1 188 182 974 | 185 850 311 | 200 466 533 | 200 466 533 | 601 399 597 |
 |  | 0 |  |  |  |

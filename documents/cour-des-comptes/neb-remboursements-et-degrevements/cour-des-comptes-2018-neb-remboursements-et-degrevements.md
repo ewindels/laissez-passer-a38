@@ -313,7 +313,7 @@ Les R&D d’impôts d’État sont supérieurs de 5,3 Md€ à la LFI et de 1,4 
 <!-- tableau id=p015-t245 pages=15 -->
 Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, CP)
 
-|  | Action › Sous-action | Intitulé |  | LFI 2018 | LFR |  | Exécution › 2018 |  | Écart à la › LFI | en % | en % |
+|  | Action › Sous-action | Intitulé |  | LFI 2018 | LFR |  | Exécution › 2018 |  | Écart à la LFI | en % | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200-11 |  |  | Mécanique de l'impôt | 67,76 | 70,18 | 70,21 |  | 2,45 |  | 3,6% |  |
 | › 200-11-01 |  | REIS |  | 16,1 | 17,95 |  | 17,45 |  | 1,35 |  | 8,4% |
@@ -1134,7 +1134,7 @@ Enfin, le seul indicateur du programme 201, le « Taux net de réclamations cont
 <!-- tableau id=p039-t206 pages=39 -->
 Tableau n° 18 : Suivi des indicateurs de performance de la mission « Remboursements et dégrèvements »
 
-|  | Programme 200 | 2015 |  | 2016 | 2017 | Exécution 2018 |  | Cible › fixée › en › 2018 | Prévision 2019 |
+|  | Programme 200 | 2015 |  | 2016 | 2017 | Exécution 2018 |  | Cible fixée en 2018 | Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôt sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours |  |  | 88,5% | 88,9% | 89,9% | 88,3% |  | 80,0% | 80,0% |
 | › INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours |  | 57,4 j |  | 58 j | 62,2 j | 61,3 j | 60 j |  | 60j |

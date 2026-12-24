@@ -716,7 +716,7 @@ Sur les bases programmatiques reprises ci-dessus, une maquette financière optim
 <!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 33 -->
 
 <!-- tableau id=p033-t114 pages=33 -->
-| Maquette optimisée, k€ HT › valeur octobre 2016 › Dépenses | Maquette optimisée, k€ HT › valeur octobre 2016 › Recettes Privées et recettes hors Jeux Olympiques | Maquette optimisée, k€ HT › valeur octobre 2016 › Besoin en Financement Public | Maquette optimisée, k€ HT › valeur octobre 2016 › Besoin en Financement Public |  |  |
+| Maquette optimisée, k€ HT valeur octobre 2016 › Dépenses | Maquette optimisée, k€ HT valeur octobre 2016 › Recettes Privées et recettes hors Jeux Olympiques | Maquette optimisée, k€ HT valeur octobre 2016 › Besoin en Financement Public | Maquette optimisée, k€ HT valeur octobre 2016 › Besoin en Financement Public |  |  |
 | --- | --- | --- | --- | --- | --- |
 | 15 000 |  |  | 15 000 | Héritage Aquatique |  |
 | 102 808 |  |  | 102 808 |  | Grand Paris - Aménagements divers |

@@ -1679,7 +1679,7 @@ La DLF explique les principales évolutions 2024/2025 de la façon suivante :
 <!-- tableau id=p071-t451 pages=71 -->
 Tableau n° 22 :  explication des trois principales variations financières entre 2024 et 2025
 
-| Numéro | Libellé abrégé | Coût 2024 | Coût 2025 | Évolution (M€) | Explications › hausse du nombre de |
+| Numéro | Libellé abrégé | Coût 2024 | Coût 2025 | Évolution (M€) | Explications hausse du nombre de |
 | --- | --- | --- | --- | --- | --- |
 | 210321 | Crédit d’impôt « Eco PTZ » | 102 | 178 | \+76 | ménages bénéficiaires du dispositif. |
 |  | Exonération des organismes d'HLM et des offices publics |  |  |  | diminution du nombre |
@@ -2208,7 +2208,7 @@ Le Fonds national d’aide au logement (FNAL) est un fonds sans personnalité mo
 <!-- tableau id=p088-t412 pages=88 -->
 Tableau n° 32 :  évolution des recettes et des dépenses du FNAL 2024-2025 (en M€)
 
-|  |  | 2024 › (exécution) |  | 2025 › (provisoire)194 |
+|  |  | 2024 (exécution) |  | 2025 (provisoire)194 |
 | --- | --- | --- | --- | --- |
 |  | APL | 7 109 |  | 7 520 |
 |  | ALS | 5 513 |  | 5 611 |
@@ -2347,7 +2347,7 @@ COUR DES COMPTES
 <!-- tableau id=p096-t161 pages=96 -->
 Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
-| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation › du degré de › mise en › œuvre › (totalement |
+| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation du degré de mise en œuvre (totalement |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandat ion devenue sans objet) |
 | 1 | Appliquer le taux de réserve de 0,5 % aux crédits du programme 177 et affecter dès la LFI les crédits nécessaires à l’ouverture des places dédiées à l’hébergement d’urgence (recommandatio n reformulée) (DB, DIHAL) | La Dihal formule cette demande depuis 4 ans auprès de la DB, sans retour favorable. La demande a été renouvelée pour 2026. La DB considère que les dépenses du programme 177 sont des dépenses discrétionnaires dès lors que le pilotage est fondé sur un objectif de nombre de places à ouvrir dans l'année. Ainsi, les gestionnaires disposent des leviers suivants : composition du parc d’hébergement d’urgence, priorisation ou recentrage des interventions, mobilisation de ressources existantes en dehors du budget de l’État, amélioration de la productivité des structures financées par l’État. En outre, l’accès à l’hébergement d’urgence est soumis à des événements imprévisibles (crises migratoires et des chocs sanitaires) rendant indispensable de conserver des marges de précaution en gestion. Il apparaît pertinent de conserver une réserve de précaution pour y faire face. | Les positions de la DB et de la DIHAL restent inchangées. Néanmoins, depuis l'an passé, une revue de dépenses inter-inspection a été réalisée sur l'hébergement d'urgence, qui soutient la position de la Cour, les rapporteurs estimant que le gel des crédits et l'application d'un taux de mise en réserve classique se révèle "inefficace" dans la mesure où chaque année les crédits sont systématiqueme nt dégelés en totalité. La première recommandatio n formulée par la mission est de | Non mise en œuvre |  |
@@ -2372,7 +2372,7 @@ ANNEXES
 COUR DES COMPTES
 
 <!-- tableau id=p098-t114 pages=98 -->
-| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation › du degré de › mise en › œuvre › (totalement |
+| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation du degré de mise en œuvre (totalement |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandat ion devenue sans objet) |
 | 2 | Procéder à une refonte du FNADT pour en préciser la vocation, la doctrine d’emploi et les ambitions environnementa les (recommandatio n renouvelée) (DGCL, DB) | La direction du budget partage cette recommandation et souhaite réaliser un bilan sur ce sujet en lien avec la DGCL à l’occasion du rapport annuel de performance de l’exercice 2025. La DB souhaite poursuivre l’effort de verdissement du FNADT afin de réorienter les projets de ce dispositif sur des projets « verts » en lien avec l’aménagement du territoire. Ces travaux pourront utilement s'appuyer sur les conclusions du contrôle mené par la Cour au deuxième semestre 2025 sur le sujet. La DGCL rappelle que l’instruction annuelle inter-fonds du programme 112 précise la doctrine d'emploi du FNADT et les actions éligibles. Il est également précisé dans cette instruction que le FNADT devra être employé au profit de projets favorables à la transition écologique à hauteur de 15 % des crédits au minimum. Les orientations par circulaire seront maintenues en 2026. La création envisagée d'un fonds d'intervention territorial (FIT) n'englobe pas le FNADT en raison de ses spécificités, notamment s'agissant de son niveau d'intervention régional | La doctrine d'emploi est souple et imprécise, la vocation du FNADT reste de financer ce que les autres dotations de l'État ne financent pas. Ses ambitions environnementa les restent inchangées en 2025 par rapport à 2024. Par ailleurs, la Cour a lancé un contrôle portant sur le FNADT qui fera l'objet d'une publication au premier semestre 2026. | Non mise en œuvre |  |
@@ -2385,7 +2385,7 @@ ANNEXES
 99
 
 <!-- tableau id=p099-t114 pages=99 -->
-| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation › du degré de › mise en › œuvre › (totalement |
+| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation du degré de mise en œuvre (totalement |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandat ion devenue sans objet) |
 |  |  | en raison de la compétence aménagement du territoire mise en œuvre à ce niveau. |  |  |  |
@@ -2399,7 +2399,7 @@ ANNEXES
 COUR DES COMPTES
 
 <!-- tableau id=p100-t114 pages=100 -->
-| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation › du degré de › mise en › œuvre › (totalement |
+| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation du degré de mise en œuvre (totalement |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandat ion devenue sans objet) |
 |  |  |  | consolidée et pluriannuelle. Les programmes animés par l'ANCT font l'objet d'une présentation succincte ne détaillant pas l'ensemble des moyens financiers mobilisés pour leur mise en œuvre. |  |  |
@@ -2425,7 +2425,7 @@ ANNEXES
 COUR DES COMPTES
 
 <!-- tableau id=p102-t114 pages=102 -->
-| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation › du degré de › mise en › œuvre › (totalement |
+| n° de recommanda tion | Libellé de la recommandatio n | Observation de l'administration | Observation de la Cour |  | Appréciation du degré de mise en œuvre (totalement |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandat ion devenue sans objet) |
 |  |  | rapport à 2025 (+300 M€), viendrait en complément des majorations des prélèvements SRU (dont l’estimation du produit, qui sera affinée d’ici au budget initial pour 2026, est à ce stade d’environ 30 M€ pour 2026) et de la trésorerie du FNAP, dont le niveau est estimé à 107 M€ à fin 2025 (cf. budget rectificatif n°1 2025). De telles ressources garantiraient au FNAP de pouvoir maintenir un niveau d’engagement (et donc de programmation) similaire à celui de 2025 (soit environ 500 M€ d’AE). |  |  |  |
@@ -2482,7 +2482,7 @@ ANNEXES
 105
 
 <!-- tableau id=p105-t114 pages=105 -->
-| Catégorie DF | Numéro | Libellé législatif › conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire | Programme budgétaire | Réalisation 2024 | Prévision 2025 | Prévision 2026 |
+| Catégorie DF | Numéro | Libellé législatif conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire | Programme budgétaire | Réalisation 2024 | Prévision 2025 | Prévision 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Exonérations compensées par l'Etat | 050106 | Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) | 135 | 126 | 141 | 141 |
 | Exonérations des prestations familiales et sociales | 120203 | Exonération des allocations, indemnités et prestations d'assistance et d'assurance et de la prime d'activité | 147 | 139 | 140 | 140 |
@@ -2522,7 +2522,7 @@ ANNEXES
 107
 
 <!-- tableau id=p107-t114 pages=107 -->
-| Numéro | Libellé législatif › de droits immobiliers pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété | progr. | Création (année) | Fin du fait générateur | Fin d'incidence budgétaire |
+| Numéro | Libellé législatif de droits immobiliers pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété | progr. | Création (année) | Fin du fait générateur | Fin d'incidence budgétaire |
 | --- | --- | --- | --- | --- | --- |
 | 520403 | Déduction de la valeur déclarée d'immeubles ou de droits immobiliers transmis par donation, des frais de reconstitution des titres de propriété y afférents engagés dans les vingt-quatre mois précédant la donation et mis à la charge du donateur par le notaire, sous condition de reconstitution des titres de propriété. | 112 | 2014 | Non borné | Non borné |
 | 530101 | Application d’un droit fixe de 125 € pour les transferts de biens de toute nature opérés entre organismes HLM, sociétés de crédit immobilier ou leurs unions, sociétés d’économie mixte exerçant une activité de construction ou de gestion dans le secteur du logement social au sens de l’article L. 411-1 du code de la construction et de l’habitation et organismes bénéficiant de l’agrément maîtrise d’ouvrage (article L. 365-2 du code de la construction et de l’habitation) | 135 | 1963 | Non borné | Non borné |

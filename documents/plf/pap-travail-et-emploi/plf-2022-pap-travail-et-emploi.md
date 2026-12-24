@@ -1942,7 +1942,7 @@ Les montants unitaires d’aides au poste seront adaptés à l’évolution du S
 <!-- tableau id=p056-t321 pages=56 -->
 AI
 
-| Effectifs ETP › (1) | Montant aide au poste › (2) | Modulation › moyenne › (3) | Montant des allocations › (4) = (1) x [(2) x (1+(3)] |
+| Effectifs ETP (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x [(2) x (1+(3)] |
 | --- | --- | --- | --- |
 | 21000 | 1 415 € | 5% | 31,20 M€ |
 <!-- /tableau -->
@@ -1960,7 +1960,7 @@ Ce sont 39 255 aides au poste qui sont financées dans le PLF 2022.
 <!-- tableau id=p056-t506 pages=56 -->
 ACI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 39 255 | 20 904 € | 5% | 861,61 M€ |
 <!-- /tableau -->
@@ -1976,7 +1976,7 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 <!-- tableau id=p056-t671 pages=56 -->
 EI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 18 275 | 10 887 € | 5% | 208,92 M€ |
 <!-- /tableau -->
@@ -1993,7 +1993,7 @@ Les entreprises de travail temporaire d’insertion bénéficient d’une aide a
 <!-- tableau id=p057-t158 pages=57 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 19 000 | 4 165€ | 5% | 83,09 M€ |
 <!-- /tableau -->
@@ -2009,7 +2009,7 @@ La loi n° 2018-771du 5 septembre 2018 pour la liberté de choisir son avenir pr
 <!-- tableau id=p057-t345 pages=57 -->
 EITI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 000 | 5 742 € | 0% | 5,74 M€ |
 <!-- /tableau -->
@@ -2023,7 +2023,7 @@ Le Pacte d’ambition pour l’IAE prévoit également des innovations permettan
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d'une aide État/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
 <!-- tableau id=p057-t560 pages=57 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 000 | 4 000 € | 0% | 4,00 M€ |
 <!-- /tableau -->
@@ -2033,7 +2033,7 @@ Les contrats de professionnalisation inclusion sont des dispositifs expérimenta
 Les personnes de plus de 57 ans en parcours en ACI et en EI bénéficient avec ce contrat d’une dérogation à la limitation de durée de l’agrément IAE à 24 mois, afin de leur proposer une activité professionnelle jusqu’à leur départ en retraite. Ce « CDI inclusion pour les publics seniors », fait l’objet d’une aide au poste équivalent à 70% de l’aide au poste classique, ce qui aboutit à un effet prix de 30%. Cette mesure aura également pour effet de garantir que les postes d’insertion financés à 100% soient intégralement utilisés pour un effet « tremplin vers l’emploi ».
 
 <!-- tableau id=p057-t721 pages=57 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 2 000 | 12 930 € | 0 % | 25,86 M€ |
 <!-- /tableau -->
@@ -2046,7 +2046,7 @@ Les personnes de plus de 57 ans en parcours en ACI et en EI bénéficient avec c
 Ces contrats reposent sur la mise à disposition, par un ACI ou une EI, de salariés en insertion en fin de parcours au sein d’entreprises de droit commun et pour six mois maximum. Le maintien d’un accompagnement par la SIAE tout au long de la mise à disposition en entreprise sera un élément sécurisant pour les recruteurs et pour le salarié en fin de parcours. Les personnes restant actuellement en moyenne onze mois en SIAE pourraient non seulement sortir plus tôt, grâce à cette sécurité supplémentaire pour l’employeur, mais également sortir définitivement d’un dispositif d’insertion, grâce à l’accompagnement dans l’emploi réalisé par la SIAE. Cette personne sera donc toujours accompagnée mais à un coût adapté, plus faible que le montant de l’aide au poste socle.
 
 <!-- tableau id=p058-t219 pages=58 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 800 | 4 100 € | 0 % | 3,28 M€ |
 <!-- /tableau -->
@@ -2056,7 +2056,7 @@ Ces contrats reposent sur la mise à disposition, par un ACI ou une EI, de salar
 Cette aide financière est destinée à l’accompagnement des créateurs d’entreprise. Elle consiste à financer 50% du coût annuel de l’accompagnement par des réseaux spécialisés dans l’accompagnement à l’entrepreneuriat et à la création d’activité des demandeurs d’emplois, de jeunes travailleurs indépendants à compter de 2020. Cette mesure complétera le programme d’accélérateur « entrepreneuriat pour tous » 2019-2022 porté par la Banque publique d’investissement (BPI)et financé par le PIC qui vise à soutenir les structures d’aide à la création d’activité des résidents des QPV.
 
 <!-- tableau id=p058-t380 pages=58 -->
-| Effectifs › (1) | Montant de l’aide › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant de l’aide (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 15 000 | 1 000 € | 0,00 % | 15,0 M€ |
 <!-- /tableau -->
@@ -2135,7 +2135,7 @@ Les montants d’aide au poste déterminés pour l’année 2022 sont les suivan
 <!-- tableau id=p059-t712 pages=59 -->
 Aide au poste classique
 
-| Effectifs › (1) | Montant moyen aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant moyen aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 27 331 | 15 291 € | 417,92 M€ |
 <!-- /tableau -->
@@ -2150,7 +2150,7 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 <!-- tableau id=p060-t170 pages=60 -->
 Mises à disposition (MAD)
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 820 | 4 243 € | 3,48 M€ |
 <!-- /tableau -->
@@ -2162,7 +2162,7 @@ Mises à disposition (MAD)
 <!-- tableau id=p060-t357 pages=60 -->
 CDD Tremplins
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 3 200 | 10 887 € | 34,84 M€ |
 <!-- /tableau -->
@@ -2174,7 +2174,7 @@ CDD Tremplins
 <!-- tableau id=p060-t496 pages=60 -->
 EA TT
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 1 200 | 4 628 € | 5,55 M€ |
 <!-- /tableau -->
@@ -2186,7 +2186,7 @@ EA TT
 <!-- tableau id=p060-t646 pages=60 -->
 EA pénitentiaires
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 150 | 15 291 € | 2,29 M€ |
 <!-- /tableau -->

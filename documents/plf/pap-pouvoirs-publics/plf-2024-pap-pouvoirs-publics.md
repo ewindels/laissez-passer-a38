@@ -723,7 +723,7 @@ Les crédits pour des opérations « non identifiées » (travaux urgents, tra
 <!-- tableau id=p027-t292 pages=27 -->
 Programmation pluriannuelle des travaux immobiliers (PPTI) actualisée (arrondis en M€)
 
-|  | 2022 › PPTI › janv-202 1 | 2022 › PPTI › mars-2022 | 2022 › Estimation 2022 | 2023 › Schéma d’orientations des travaux immobiliers › mars-2022 | 2023 › Orientations PPTI* › mars-2023 | 2023 › Estimation 2023* | 2024 › Orientations PPTI › mars-2023 | 2024 › Budget 2024 |
+|  | 2022 › PPTI › janv-202 1 | 2022 › PPTI › mars-2022 | 2022 › Estimation 2022 | 2023 › Schéma d’orientations des travaux immobiliers mars-2022 | 2023 › Orientations PPTI* mars-2023 | 2023 › Estimation 2023* | 2024 › Orientations PPTI mars-2023 | 2024 › Budget 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opérations identifiées | 25,7 | 30 | 31,2 | 18,2 | 23,2 | 23,8 | 22,6 | 21,3 |
 | Investissements hors opérations identifiées | 0,9 | 0,9 | 2,1 | 1 | 0,7 | 0,7 | 0,4 | 0,4 |

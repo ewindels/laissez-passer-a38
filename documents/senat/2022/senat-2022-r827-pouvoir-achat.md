@@ -518,7 +518,7 @@ Selon les données relatives aux secteurs d’activité transmises au rapporteur
 <!-- tableau id=p025-t138 pages=25 -->
 Le tableau suivant montre la répartition de la prime en fonction de la taille des entreprises distributrices.
 
-| Tranche taille | Montant Nombre Montant prime issu des établissement (en M€) DI (1) verseurs › (en M€) (en milliers) | Nombre bénéficiaires (2) › (en milliers) | Montant Total Part des moyen par établissements établissements indiv actifs › verseurs (3) = (1) / (2) (en milliers) |
+| Tranche taille | Montant Nombre Montant prime issu des établissement (en M€) DI (1) verseurs (en M€) (en milliers) | Nombre bénéficiaires (2) › (en milliers) | Montant Total Part des moyen par établissements établissements indiv actifs verseurs (3) = (1) / (2) (en milliers) |
 | --- | --- | --- | --- |
 | 0 à 9 | 550 535 241 | 682 | 786 1 530 16% |
 | 10 à 19 | 249 242 36 | 344 | 703 160 23% |

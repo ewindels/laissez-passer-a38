@@ -1035,7 +1035,7 @@ Ecart avec l’exécution du budget triennal 2011-2013
 <!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t173 pages=40 -->
-| Mission Anciens combattants, mémoires et liens avec la nation › fonds de concours) | Crédits de paiement (CP) |
+| Mission Anciens combattants, mémoires et liens avec la nation fonds de concours) | Crédits de paiement (CP) |
 | --- | --- |
 | Ecart 2011 - crédits disponibles et budget | -26 065 867 |
 | Dépenses de la mission (hors fonds de concours) | 3 148 949 062 |

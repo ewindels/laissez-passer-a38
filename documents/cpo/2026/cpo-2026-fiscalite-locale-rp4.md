@@ -2971,7 +2971,7 @@ L’enjeu est dès lors moins de restaurer un modèle ancien que de clarifier le
 <!-- tableau id=p130-t131 pages=130 -->
 Etude de cas n°1 : Allemagne
 
-|  | Part des › recettes › locales › dans les | Poids des recettes locales dans le PIB (%) | Dotations | Décomposition des ressources des collectivités territoriales | Décomposition des ressources des collectivités territoriales › Impôts locaux | Décomposition des ressources des collectivités territoriales › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales › Autres | Décomposition des ressources des collectivités territoriales › Part de la péréquation dans les recettes totales (%) |
+|  | Part des recettes locales dans les | Poids des recettes locales dans le PIB (%) | Dotations | Décomposition des ressources des collectivités territoriales | Décomposition des ressources des collectivités territoriales › Impôts locaux | Décomposition des ressources des collectivités territoriales › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales › Autres | Décomposition des ressources des collectivités territoriales › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | recettes publiques totales |  |  |  |  |  |  |  |
 |  | (%) |  |  |  |  |  |  |  |
@@ -3055,7 +3055,7 @@ Ce modèle comporte toutefois plusieurs limites. La cyclicité de la Gewerbesteu
 <!-- tableau id=p135-t109 pages=135 -->
 Etude de cas n°2 : Italie
 
-| Part des › recettes › locales › dans les › recettes | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales › Dotations et transferts (%) | Décomposition des ressources des collectivités territoriales › Impôts locaux (%) | Décomposition des ressources des collectivités territoriales › Part d'impôts nationaux partagés (%) | Décomposition des ressources des collectivités territoriales › Autres (redevances, patrimoine) (%) | Décomposition des ressources des collectivités territoriales › Part de la péréquation dans les recettes totales (%) |
+| Part des recettes locales dans les recettes | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales › Dotations et transferts (%) | Décomposition des ressources des collectivités territoriales › Impôts locaux (%) | Décomposition des ressources des collectivités territoriales › Part d'impôts nationaux partagés (%) | Décomposition des ressources des collectivités territoriales › Autres (redevances, patrimoine) (%) | Décomposition des ressources des collectivités territoriales › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | publiques totales |  |  |  |  |  |  |
 | (%) |  |  |  |  |  |  |
@@ -3179,7 +3179,7 @@ Le cas italien met en évidence une autonomie financière locale qui n’est ni 
 <!-- tableau id=p142-t090 pages=142 -->
 Etude de cas n°3 : Royaume-Uni (Angleterre)
 
-|  | Part des › recettes › locales › dans les | Poids des recettes locales dans le PIB (%) | Dotations | Décomposition des ressources des collectivités › territoriales203 | Décomposition des ressources des collectivités › territoriales203 › Impôts locaux | Décomposition des ressources des collectivités › territoriales203 › Part d’impôts nationaux | Décomposition des ressources des collectivités › territoriales203 › Autres | Décomposition des ressources des collectivités › territoriales203 › Part de la péréquation dans les recettes totales (%) |
+|  | Part des recettes locales dans les | Poids des recettes locales dans le PIB (%) | Dotations | Décomposition des ressources des collectivités territoriales203 | Décomposition des ressources des collectivités territoriales203 › Impôts locaux | Décomposition des ressources des collectivités territoriales203 › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales203 › Autres | Décomposition des ressources des collectivités territoriales203 › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | recettes publiques totales |  |  |  |  |  |  |  |
 | › | (%) |  |  |  |  |  |  |  |
@@ -3279,7 +3279,7 @@ Le cas anglais combine une autonomie de gestion réelle, un levier fiscal local 
 <!-- tableau id=p148-t090 pages=148 -->
 Etude de cas n°4 : Pologne
 
-| Part des › recettes locales dans les recettes publiques totales (%) | Poids › des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales* › Dotations | Décomposition des ressources des collectivités territoriales* › Impôts locaux | Décomposition des ressources des collectivités territoriales* › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales* › Autres | Décomposition des ressources des collectivités territoriales* › Part de la péréquation dans les recettes totales (%) |
+| Part des recettes locales dans les recettes publiques totales (%) | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales* › Dotations | Décomposition des ressources des collectivités territoriales* › Impôts locaux | Décomposition des ressources des collectivités territoriales* › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales* › Autres | Décomposition des ressources des collectivités territoriales* › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 34,85 (2024, GUS - Office des statistiques) | 15,00 (2024, GUS) | 31,8% (148,8 Mds PLN) | 9,7% (45,63 Mds PLN) | 43,3% (202,7 Mds PLN) | 15,2% (71,07 Mds PLN) | NC |
 
@@ -3397,7 +3397,7 @@ Toutefois, l’autonomie financière des collectivités territoriales polonaises
 <!-- tableau id=p154-t090 pages=154 -->
 Etude de cas n°5 : Espagne
 
-| Part des recettes › locales dans les recettes publiques totales (%)231 | Poids des › recettes locales dans le PIB (%)232 | Décomposition des ressources des collectivités territoriales (2023)233 › Dotations | Décomposition des ressources des collectivités territoriales (2023)233 › Part Impôts d’impôts locaux nationaux | Décomposition des ressources des collectivités territoriales (2023)233 › Autres | Décomposition des ressources des collectivités territoriales (2023)233 › Part de la péréquation dans les recettes totales (%) |
+| Part des recettes locales dans les recettes publiques totales (%)231 | Poids des recettes locales dans le PIB (%)232 | Décomposition des ressources des collectivités territoriales (2023)233 › Dotations | Décomposition des ressources des collectivités territoriales (2023)233 › Part Impôts d’impôts locaux nationaux | Décomposition des ressources des collectivités territoriales (2023)233 › Autres | Décomposition des ressources des collectivités territoriales (2023)233 › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- |
 | 12,2% (2023) 11,6% (2024) | 2,88% (2023) 2,76% (2024) | 42,9% (municipalités) 38,3% (ensemble des collectivités locales) | 51,0% (municipalités) 56,5% (ensemble des collectivités locales) | 6,1% (municipalités) 5,2% (ensemble des collectivités locales) | - |
 <!-- /tableau -->
@@ -3511,7 +3511,7 @@ L’exemple de la plusvalía illustre enfin le rôle des juridictions constituti
 <!-- tableau id=p161-t090 pages=161 -->
 Etude de cas n°6 : Suède
 
-| Part des recettes › locales dans les recettes publiques totales (%) | Poids des › recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales (en %) › Transferts/dotations générales et péréquations | Décomposition des ressources des collectivités territoriales (en %) › Impôts locaux | Décomposition des ressources des collectivités territoriales (en %) › Recettes d’exploitation (incluant transferts/dotations spécifiques) | Décomposition des ressources des collectivités territoriales (en %) › Part d’impôts nationaux |
+| Part des recettes locales dans les recettes publiques totales (%) | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales (en %) › Transferts/dotations générales et péréquations | Décomposition des ressources des collectivités territoriales (en %) › Impôts locaux | Décomposition des ressources des collectivités territoriales (en %) › Recettes d’exploitation (incluant transferts/dotations spécifiques) | Décomposition des ressources des collectivités territoriales (en %) › Part d’impôts nationaux |
 | --- | --- | --- | --- | --- | --- |
 | 48,6% | 22,5%248 | 16% | 65,2% | 18,8% | 0% |
 <!-- /tableau -->

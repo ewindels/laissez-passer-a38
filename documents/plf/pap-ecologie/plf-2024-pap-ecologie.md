@@ -2666,7 +2666,7 @@ Le coût final est celui de l’opération à la mise en service, intégrant une
 <!-- tableau id=p075-t342 pages=75 -->
 Principales mises en service prévues en 2023 :
 
-| Voie | Libellé opération | Longueur (Km) | Estimation de l’avant-projet détaillé › ou de la déclaration d’utilité publique (DUP) en M€ valeur › fév. 2014 | Coût final (réel › ou prévisionnel) en M€ valeur › fév. 2014) |
+| Voie | Libellé opération | Longueur (Km) | Estimation de l’avant-projet détaillé ou de la déclaration d’utilité publique (DUP) en M€ valeur fév. 2014 | Coût final (réel ou prévisionnel) en M€ valeur fév. 2014) |
 | --- | --- | --- | --- | --- |
 | RN122 | Déviation de Sansac de Marmiesse | 13 | 49,2 | 63,97 |
 | A104 | Contournement Est de Roissy | 16 | 224 | 231,2 |
@@ -10682,7 +10682,7 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 <!-- tableau id=p304-t541 pages=304 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs partiellement gérés › (inclus dans le plafond d’emplois) |
+| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs partiellement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (ETP ou effectifs physiques) |  | 463,00 |
 | Effectifs gérants | 9,00 | 1,94 % |

@@ -227,7 +227,7 @@ Par convention, les prévisions pluriannuelles 2026 et 2027 reposent sur une hyp
 ##### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p013-t239 pages=13 lignes=2025|2026|2027 -->
-| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Section : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 2025 | 64 036 580 716 | 65 143 656 244 | 65 143 656 244 | -1 107 075 528 |
 | + | 2026 | 64 825 320 165 | 66 392 999 026 | 66 392 999 026 | -1 567 678 861 |

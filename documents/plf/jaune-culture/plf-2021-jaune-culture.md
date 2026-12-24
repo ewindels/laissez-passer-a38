@@ -470,7 +470,7 @@ culturelles, sur celles de l'origine sociale ou de l'âge. Par ailleurs, une gra
 <!-- tableau id=p013-t162 pages=13 -->
 Chapitre 3. Le ministère des Armées
 
-| (en millions d'euros) | 2019 › (crédits exécutés) › AE | 2019 › (crédits exécutés) › CP | (crédits › AE | 2020 › ouverts en LFI) | 2020 › ouverts en LFI) › CP | 2021 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2019 (crédits exécutés) › AE | 2019 (crédits exécutés) › CP | (crédits › AE | 2020 ouverts en LFI) | 2020 ouverts en LFI) › CP | 2021 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Armées | 86,95 | 97,10 | 101,68 |  | 102,49 | 87,63 | 92,98 |
 | Patrimoines | 82,89 | 93,07 | 97,76 |  | 98,56 | 83,57 | 88,98 |
@@ -1301,7 +1301,7 @@ La politique publique en faveur de la filière musicale se déploiera au travers
 ## Chapitre 6. Le ministère de l’Économie et des Finances
 
 <!-- tableau id=p043-t170 pages=43 -->
-| (en millions d'euros) | 2019 › (crédits exécutés) › AE | 2019 › (crédits exécutés) › CP | (crédits › AE | 2020 › ouverts en LFI) | 2020 › ouverts en LFI) › CP | 2021 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2019 (crédits exécutés) › AE | 2019 (crédits exécutés) › CP | (crédits › AE | 2020 ouverts en LFI) | 2020 ouverts en LFI) › CP | 2021 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Économie et des Finances | 107,80 | 107,86 | 97,70 |  | 97,70 | 90,45 | 90,45 |
 | Patrimoines |  |  |  |  |  |  |  |
@@ -2032,7 +2032,7 @@ o 800 000 € sont alloués en 2020 aux délégués régionaux à la recherche e
 <!-- tableau id=p065-t160 pages=65 -->
 Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
-| (en millions d'euros) | 2019 › (crédits exécutés) › AE | 2019 › (crédits exécutés) › CP | (crédits › AE | 2020 › ouverts en LFI) | 2020 › ouverts en LFI) › CP | 2021 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2019 (crédits exécutés) › AE | 2019 (crédits exécutés) › CP | (crédits › AE | 2020 ouverts en LFI) | 2020 ouverts en LFI) › CP | 2021 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Europe et des Affaires étrangères | 727,96 | 727,96 | 761,07 |  | 761,07 | 764,76 | 764,76 |
 | Patrimoines | 0,24 | 0,24 | 0,26 |  | 0,26 | 0,28 | 0,28 |
@@ -2231,7 +2231,7 @@ Au titre du PLF 2021, le Département a inscrit une demande budgétaire de 7 620
 <!-- tableau id=p071-t144 pages=71 -->
 Chapitre 10. Le ministère de l’Intérieur
 
-| (en millions d'euros) | 2019 › (crédits exécutés) › AE | 2019 › (crédits exécutés) › CP | (crédits › AE | 2020 › ouverts | en LFI) › CP | 2021 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2019 (crédits exécutés) › AE | 2019 (crédits exécutés) › CP | (crédits › AE | 2020 ouverts | en LFI) › CP | 2021 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Intérieur | 5,75 | 5,51 | 6,21 |  | 6,58 | 12,79 | 8,80 |
 | › Patrimoines | 5,75 | 5,51 | 6,21 |  | 6,58 | 12,79 | 8,80 |
@@ -2322,7 +2322,7 @@ La dotation budgétaire est exclusivement utilisée à des travaux de pérennisa
 <!-- tableau id=p073-t156 pages=73 -->
 Chapitre 11. Le ministère de la Justice
 
-| (en millions d'euros) | 2019 › (crédits exécutés) › AE | 2019 › (crédits exécutés) › CP | (crédits › AE | 2020 › ouverts en LFI) | 2020 › ouverts en LFI) › CP | 2021 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2019 (crédits exécutés) › AE | 2019 (crédits exécutés) › CP | (crédits › AE | 2020 ouverts en LFI) | 2020 ouverts en LFI) › CP | 2021 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de la Justice | 11,76 | 9,24 | 13,13 |  | 11,98 | 17,51 | 21,02 |
 | › Patrimoines | 4,44 | 2,12 | 6,10 |  | 4,95 | 10,48 | 13,99 |
@@ -2798,7 +2798,7 @@ En 2019, le montant des crédits consacrés au financement de projets à vocatio
 <!-- tableau id=p088-t144 pages=88 -->
 Chapitre 13. Les services du Premier ministre
 
-| (en millions d'euros) | 2019 › (crédits exécutés) › AE | 2019 › (crédits exécutés) › CP | (crédits › AE | 2020 › ouverts | en LFI) › CP | 2021 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2019 (crédits exécutés) › AE | 2019 (crédits exécutés) › CP | (crédits › AE | 2020 ouverts | en LFI) › CP | 2021 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services du Premier ministre | 0,93 | 1,55 | 1,89 |  | 1,58 | 0,71 | 4,85 |
 | › Patrimoines | 0,80 | 1,42 | 1,75 |  | 1,44 | 0,52 | 4,66 |
@@ -3397,7 +3397,7 @@ Ressources provenant de la perception de la taxe fiscale. Évolutions 2015-2019
 <!-- tableau id=p115-t139 pages=115 -->
 Chapitre 2. Les dépenses fiscales
 
-|  | Libellé | Libellé | Mission | Programme |  | Chiffrage › pour 2018 |  | Chiffrage › pour 2019 | Chiffrage › pour 2020 |
+|  | Libellé | Libellé | Mission | Programme |  | Chiffrage pour 2018 |  | Chiffrage › pour 2019 | Chiffrage › pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100102 |  | Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine et non productifs de revenus | Culture | Patrimoines | 32 |  | 32 |  | 32 |
 | 110248 |  | Réduction d’impôt sur le revenu au titre des travaux de conservation ou de restauration d’objets mobiliers classés monuments historiques | Culture | Patrimoines | 0 |  | 0 |  | 0 |

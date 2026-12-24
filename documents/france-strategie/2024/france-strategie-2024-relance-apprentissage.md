@@ -475,7 +475,7 @@ Tableau 2 – Caractéristiques sociodémographiques des entrants dans les dispo
 <!-- tableau id=p015-t141 pages=15 -->
 du plan « 1 jeune 1 solution » relatifs à l’entrée sur le marché du travail
 
-| Dispositif | Caractéristiques › sociodémographiques | 2019 | 2020 | 2021 | 2022 |
+| Dispositif | Caractéristiques sociodémographiques | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Homme Moins de 20 ans PEC Inférieur au baccalauréat Travailleur handicapé Résident d’un QPV |  | 32 % | 33 % | 35 % | 36 % |
 | › |  | 10 % | 11 % | 14 % | 12 % |
@@ -583,7 +583,7 @@ Tableau 3 – Caractéristiques socio-démographiques des bénéficiaires des di
 <!-- tableau id=p018-t515 pages=18-19 -->
 relatifs à l’aide des jeunes éloignés de l’emploi du plan « 1 jeune 1 solution »
 
-| Dispositif | Caractéristiques › socio-démographiques | 2019 | 2020 | 2021 | 2022 |
+| Dispositif | Caractéristiques socio-démographiques | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Homme Moins de 20 ans Garantie jeunes Inférieur au baccalauréat Travailleur handicapé Résident d’un QPV |  | 53 % | 53 % | 54 % | 54 % |
 | › |  | 53 % | 49 % | 50 % | 49 % |

@@ -302,7 +302,7 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p013-t169 pages=13 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 – Prévention, sécurité sanitaire et offre de soins | LFI 2024 | 267 281 268 |  |  | 270 581 268 |  |  |
 | + | PLF 2025 | 229 499 664 | -14,14 % |  | 221 729 644 | -18,05 % |  |
@@ -368,7 +368,7 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t495 pages=14 -->
-| Programme | LFI 2024 › ETPT | LFI 2024 › dont ETPT opérateurs rémunérés par le › programme | LFI 2024 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › Total | PLF 2025 › ETPT | PLF 2025 › dont ETPT opérateurs rémunérés par le › programme | PLF 2025 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2024 › ETPT | LFI 2024 › dont ETPT opérateurs rémunérés par le programme | LFI 2024 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › Total | PLF 2025 › ETPT | PLF 2025 › dont ETPT opérateurs rémunérés par le programme | PLF 2025 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 – Prévention, sécurité sanitaire et offre de soins |  |  | 131 | 30 | 161 |  |  | 131 | 30 | 161 |
 | 183 – Protection maladie |  |  |  |  |  |  |  |  |  |  |
@@ -757,7 +757,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p027-t157 pages=27 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 1 300 000 |  | 1 300 000 |  |
 | + | PLF 2025 | 700 000 |  | 700 000 |  |
@@ -1706,7 +1706,7 @@ Le principe d’une budgétisation distincte de ces dépenses a été actée en 
 <!-- tableau id=p058-t199 pages=58 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (P206) | 25 003 046 | 25 003 046 | 25 003 046 | 25 003 046 |
 | › Subvention pour charges de service public | 25 003 046 | 25 003 046 | 25 003 046 | 25 003 046 |
@@ -1723,7 +1723,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p058-t454 pages=58 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INCa - Institut National du Cancer |  |  | 131 | 30 |  |  |  |  | 131 | 30 |  |
 | Total ETPT |  |  | 131 | 30 |  |  |  |  | 131 | 30 |  |
@@ -1854,7 +1854,7 @@ Parallèlement à la mise en œuvre de la stratégie décennale, l’Institut as
 <!-- tableau id=p062-t309 pages=62 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P204 Prévention, sécurité sanitaire et offre de soins | 34 518 | 34 518 | 34 518 | 34 518 |
 | Subvention pour charges de service public | 34 518 | 34 518 | 34 518 | 34 518 |
@@ -2090,7 +2090,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p069-t642 pages=69 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2024 | 1 216 300 000 |  | 1 216 300 000 |  |
 | + | PLF 2025 | 1 327 592 126 |  | 1 327 592 126 |  |
@@ -2695,7 +2695,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p091-t642 pages=91 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 1 248 900 000 |  | 1 248 900 000 |  |
 | + | PLF 2025 | 94 000 000 |  | 94 000 000 |  |

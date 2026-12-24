@@ -1927,7 +1927,7 @@ Le CIR est une mesure très accessible aux petites et moyennes entreprises puisq
 <!-- tableau id=p099-t463 pages=99 -->
 recherche en 2020
 
-| CIR RECHERCHE | Entreprise bénéficiaire du CIR › recherche | Dépense de recherche déclarée | Créance recherche | Cérance moyenne › (k€) | Taux moyen de CIR recherche › (%) |
+| CIR RECHERCHE | Entreprise bénéficiaire du CIR recherche | Dépense de recherche déclarée | Créance recherche | Cérance moyenne (k€) | Taux moyen de CIR recherche (%) |
 | --- | --- | --- | --- | --- | --- |
 | 1 à 249 salariés | 14 008 89% | 7 352 32% | 2 210 34% | 158 | 30 |
 | 250 à 4 999 salariés | 1 586 10% | 6 565 29% | 1 967 30% | 1 240 | 30 |
@@ -5376,7 +5376,7 @@ En 2020, 77 % des entreprises qui exécutent des travaux de R&D en interne emplo
 <!-- tableau id=p266-t661 pages=266 -->
 Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs (en ETP)  en 2020
 
-| Nombre de chercheurs › en ETP | Nombre d'entreprises › en % du total | Effectif de chercheurs › en ETP | Effectif de chercheurs › en % du total | Dépenses intérieures › en M€ | Dépenses intérieures › en % du total | Financements publics › en M€ | Financements publics › en % du total |
+| Nombre de chercheurs en ETP | Nombre d'entreprises en % du total | Effectif de chercheurs › en ETP | Effectif de chercheurs › en % du total | Dépenses intérieures › en M€ | Dépenses intérieures › en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | moins de 5 chercheurs | 77 | 23 448 | 12 | 3 567 | 10 | 263 | 8 |
 | de 5 à 9 chercheurs | 11 | 16 069 | 8 | 2 097 | 6 | 141 | 5 |
@@ -5751,7 +5751,7 @@ Concernant les dépenses extérieures des entreprises, les données de 2014 int�
 <!-- tableau id=p276-t178 pages=276 -->
 Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2020
 
-|  | Dépenses intérieures › de R&D › en % en M€ du total | Dépenses extérieures › de R&D › en M€ | Dépenses extérieures › de R&D › en % du total | Financements › publics › en M€ | Financements › publics › en % du total |
+|  | Dépenses intérieures de R&D en % en M€ du total | Dépenses extérieures de R&D › en M€ | Dépenses extérieures de R&D › en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- | --- |
 | Agriculture, sylviculture et pêche | 577 1,6 | 178 | 1,5 | 51 | 1,6 |
 | Industries extractives | 219 0,6 | s | s | 2 | 0,1 |

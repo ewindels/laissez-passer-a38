@@ -99,7 +99,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concours financiers aux communes et |  | Ministre de l’intérieur, de l’outre-mer et des | 745 685 888 |  | 694 762 698 |  |  |
 | groupements de communes |  | collectivités territoriales |  |  |  |  |  |
@@ -296,7 +296,7 @@ Avertissement
 L'indication dans ce tableau d'une consommation d'AE en 2006 sur le titre 3 résulte d'une erreur d'imputation comptable liée notamment au caractère inédit de la gestion en mode LOLF en 2006. En réalité, ces AE ont été intégralement utilisées au titre des dépenses d'intervention (titre 6) en faveur des collectivités territoriales, conformément à ce que prévoit le programme. Ainsi, l’indication, au sein du titre 6, de montants correspondant à des transferts en faveur des ménages et d’autres collectivités constitue également une erreur d’imputation.
 
 <!-- tableau id=p016-t299 pages=16 -->
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3. Dépenses de fonctionnement | 3 436 277 |  |  |  |  |  |
 | › Dépenses de fonctionnement autres que celles de personnel | 2 532 490 |  |  |  |  |  |
@@ -470,7 +470,7 @@ A compter de 2008, l’ensemble des effectifs et des crédits du titre 2 de la m
 <!-- tableau id=p023-t173 pages=23 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 733 150 916 |  |  | 664 613 318 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -731,7 +731,7 @@ Avertissement
 L'indication dans ce tableau d'une consommation d'AE en 2006 sur le titre 3 résulte d'une erreur d'imputation comptable liée notamment au caractère inédit de la gestion en mode LOLF en 2006. En réalité, ces AE ont été intégralement utilisées au titre des dépenses d'intervention (titre 6) en faveur des collectivités territoriales, conformément à ce que prévoit le programme. Ainsi, l’indication, au sein du titre 6, de montants correspondant à des transferts en faveur des ménages et d’autres collectivités constitue également une erreur d’imputation.
 
 <!-- tableau id=p034-t299 pages=34 -->
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3. Dépenses de fonctionnement | 17 181 041 |  |  |  |  |  |
 | › Dépenses de fonctionnement autres que celles de personnel | 11 181 734 |  |  |  |  |  |
@@ -1069,7 +1069,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p050-t237 pages=50 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3. Dépenses de fonctionnement | 75 903 193 |  |  |  |  |  |
 | › Dépenses de fonctionnement autres que celles de personnel | 33 390 386 |  |  |  |  |  |
@@ -1152,7 +1152,7 @@ L’ensemble des effectifs et des crédits de titre 2 de la mission « relations
 <!-- tableau id=p056-t173 pages=56 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 490 171 023 |  |  | 1 461 384 288 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -1370,7 +1370,7 @@ Avertissement
 L’indication, au sein du titre 6, de montants correspondant à des transferts en faveur des ménages et d’autres collectivités constitue une erreur d’imputation comptable liée notamment au caractère inédit de la gestion en mode LOLF en 2006.
 
 <!-- tableau id=p066-t281 pages=66 -->
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel | 7 797 008 | 8 405 610 | 0 | 7 797 008 | 8 405 610 | 0 |
 | › Rémunérations d’activité | 5 268 284 | 5 421 960 | 0 | 5 268 284 | 5 421 960 | 0 |
@@ -1672,7 +1672,7 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 <!-- tableau id=p076-t411 pages=76 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés pour 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs |  | 150 | 168 | 0 | -168 |  |
 | Personnels techniques |  | 5 | 5 | 0 | -5 |  |
@@ -2028,7 +2028,7 @@ DE L’INTÉRIEUR
 <!-- tableau id=p087-t171 pages=87 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales | 2 950 000 |  |  | \+2 950 000 | \+127 523 400 |
 | Administration des relations avec les collectivités territoriales | 1 990 295 |  | \+8 745 898 | \+10 736 193 | \+12 339 997 |
@@ -2351,7 +2351,7 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 <!-- tableau id=p103-t169 pages=103 -->
 Crédits de paiement (en milliers d’euros)
 
-|  | Prévision › d’exécution 2007 | PLF › pour 2008 |
+|  | Prévision d’exécution 2007 | PLF pour 2008 |
 | --- | --- | --- |
 | Fiscalité transférée (pour mémoire) |  |  |
 | › Loi n°83-8 du 7 janvier 1983 | 9.505 | 9.878 |

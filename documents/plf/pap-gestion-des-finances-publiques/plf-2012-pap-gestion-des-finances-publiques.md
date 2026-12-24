@@ -1589,7 +1589,7 @@ AE = CP
 <!-- tableau id=p063-t137 pages=63 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 212 | 150 | 6 | 30 | 4 |  | 5,7 | -182 |
 | Catégorie A | 1 239 | 624 | 6,4 | 929 | 526 |  | 8,1 | -310 |
@@ -2017,7 +2017,7 @@ Le ratio moyen d'efficience bureautique pour la DGFiP rapporte la somme de dépe
 <!-- tableau id=p072-t173 pages=72 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 8 564 541 250 |  |  | 8 512 126 816 |  |
 |  | 1 574 245 014 |  |  | 1 521 830 580 |  |
@@ -3337,7 +3337,7 @@ STRATEGIE ECONOMIQUE ET FISCALE
 <!-- tableau id=p099-t627 pages=99 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Fiscalité des grandes entreprises | 74 322 678 | \+6 561 449 | \+3 915 606 | 84 799 733 | 96 858 713 |
 | Fiscalité des PME | 2 034 270 339 | \+695 048 855 | \+112 507 491 | 2 841 826 685 | 2 858 677 949 |
@@ -4158,7 +4158,7 @@ L'ARJEL doit rendre un avis préalable à la signature des contrats devant être
 <!-- tableau id=p129-t454 pages=129 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 252 | 254 | \+2 | 29 934 985 |
 | Catégorie A | 664 | 679 | \+15 | 53 391 276 |
@@ -4606,7 +4606,7 @@ Pour ce qui concerne la dimension quantitative des gains attendus à l’issue d
 <!-- tableau id=p140-t173 pages=140 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 381 990 661 |  |  | 395 350 809 |  |
 |  | 287 876 545 |  |  | 301 236 693 |  |
@@ -5228,7 +5228,7 @@ Régulation des jeux en ligne FONCTION PUBLIQUE
 <!-- tableau id=p156-t600 pages=156 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Politique des finances publiques et analyse de la performance des politiques publiques | 37 629 736 |  | \+13 828 699 | 51 458 435 | 51 573 765 |
 | Modernisation de l’Etat | 54 177 829 |  | \+6 282 996 | 60 460 825 | 63 167 144 |
@@ -5406,7 +5406,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p164-t255 pages=164 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 171 157 281 | 179 568 461 | 4 712 950 |  | 300 000 | 355 738 692 | 75 000 |
 | 02 | Expertise, audit, évaluation et contrôle | 63 187 776 | 812 166 |  | 10 000 |  | 64 009 942 |  |
@@ -5421,7 +5421,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p164-t463 pages=164 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 171 157 281 | 178 450 265 | 4 712 950 |  | 300 000 | 354 620 496 | 75 000 |
 | 02 | Expertise, audit, évaluation et contrôle | 63 187 776 | 812 080 |  | 10 000 |  | 64 009 856 |  |
@@ -6058,7 +6058,7 @@ L’entretien lourd est de la responsabilité de l’Etat propriétaire. Il corr
 <!-- tableau id=p187-t436 pages=187 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi |  | Emplois (ETPT) › Plafond › autorisé › pour 2011 | Demandés › pour 2012 | Variation › 2012/ 2011 | Crédits › Demandés › pour 2012 › (y.c. charges sociales) |
+| Catégorie d’emploi |  | Emplois (ETPT) › Plafond autorisé pour 2011 | Demandés pour 2012 | Variation › 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 642 | 622 | -20 | 106 903 523 |
 | Catégorie A |  | 1 465 | 1 464 | -1 | 125 082 275 |
@@ -6282,7 +6282,7 @@ Les principales dépenses reprises dans la rubrique « Autres » sont les suivan
 <!-- tableau id=p191-t214 pages=191 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée › (1) | Coût de sortie (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Catégorie A+ | 100 443 | 99 348 |
 | Catégorie A | 54 846 | 51 395 |
@@ -6457,7 +6457,7 @@ Conformément aux principes retenus pour l’établissement de cet indicateur fi
 <!-- tableau id=p196-t173 pages=196 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 038 040 776 |  |  | 913 581 144 |  |
 |  | 614 122 051 |  |  | 489 662 419 |  |
@@ -7235,7 +7235,7 @@ TRAVAIL, EMPLOI ET SANTÉ
 <!-- tableau id=p212-t147 pages=212 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Etat-major, médiation et politiques transversales | 358 361 735 | \+81 315 853 | -234 026 799 | 205 650 789 | 211 471 818 |
 | Expertise, audit, évaluation et contrôle | 64 795 190 | \+16 405 492 |  | 81 200 682 | 80 341 739 |
@@ -7439,7 +7439,7 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- tableau id=p221-t254 pages=221 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 402 287 367 | 33 231 318 | 10 800 000 |  | 446 318 685 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 127 329 314 | 20 917 613 | 17 700 000 |  | 165 946 927 | 70 000 |
@@ -7455,7 +7455,7 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- tableau id=p221-t499 pages=221 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 402 287 367 | 33 231 318 | 12 305 000 |  | 447 823 685 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 127 329 314 | 20 917 613 | 25 111 006 |  | 173 357 933 | 70 000 |
@@ -7476,7 +7476,7 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- tableau id=p222-t255 pages=222 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 398 665 360 | 33 862 389 | 6 194 993 |  | 438 722 742 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 124 947 844 | 20 900 721 | 24 353 532 |  | 170 202 097 | 70 000 |
@@ -7492,7 +7492,7 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- tableau id=p222-t499 pages=222 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 398 665 360 | 33 859 867 | 7 031 793 |  | 439 557 020 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 124 947 844 | 20 899 164 | 27 986 449 |  | 173 833 457 | 70 000 |
@@ -7989,7 +7989,7 @@ Mode de calcul : L’indicateur comporte :
 <!-- tableau id=p242-t489 pages=242 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi |  | Emplois (ETPT) › Plafond › autorisé › pour 2011 | Demandés › pour 2012 | Variation › 2012/ 2011 | Crédits › Demandés › pour 2012 › (y.c. charges sociales) |
+| Catégorie d’emploi |  | Emplois (ETPT) › Plafond autorisé pour 2011 | Demandés pour 2012 | Variation › 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 315 | 314 | -1 | 52 742 590 |
 | Catégorie A |  | 4 037 | 4 057 | \+20 | 340 840 307 |
@@ -8011,7 +8011,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p243-t137 pages=243 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 202 | 132 | 5,9 | 148 | 71 | 0 | 5,9 | -54 |
 | Catégorie B | 373 | 258 | 5,9 | 272 | 117 | 0 | 5,9 | -101 |
@@ -8438,7 +8438,7 @@ Sur la base de l’estimation précise de ces besoins et en fonction du calendri
 <!-- tableau id=p251-t552 pages=251 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité | Administration › centrale (*) | Services déconcentrés | Total |
+| Nature | Repère | Libellé | Unité | Administration centrale (*) | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indicateurs et ratios de surface (1) | 1 | SHON du parc (1) | m2 | s.o. | 539 210 | 539 210 |
 | + | 2 | SHON du parc domanial | m2 | s.o. | 326 441 | 326 441 |
@@ -8560,7 +8560,7 @@ Les rattachements de crédits prévus au titre des fonds de concours ont été a
 <!-- tableau id=p255-t173 pages=255 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 625 824 501 |  |  | 1 613 970 512 |  |
 |  | 529 237 717 |  |  | 517 383 728 |  |
@@ -9289,7 +9289,7 @@ ECONOMIE ET DÉVELOPPEMENT DURABLE DE L’AGRICULTURE, DE LA PECHE ET DES TERRIT
 <!-- tableau id=p273-t168 pages=273 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 448 169 685 | \+130 559 131 | \+27 693 681 | 606 422 497 | 591 959 185 |
 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 173 427 933 | \+40 643 727 | \+8 607 992 | 222 679 652 | 222 963 197 |
@@ -9723,7 +9723,7 @@ Le recensement des audits est effectué par la cellule nationale de suivi de l�
 <!-- tableau id=p291-t173 pages=291 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 331 128 863 |  |  | 343 764 211 |  |
 |  | 331 128 863 |  |  | 343 764 211 |  |
@@ -9896,7 +9896,7 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- tableau id=p296-t607 pages=296 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Contrôles réglementaires (ancien) (libellé modifié) |  |  |  |  | 0 |
 | Contrôles réglementaires (nouveau) | 10 000 000 |  | -10 000 000 | 0 |  |
@@ -10510,7 +10510,7 @@ La dotation de titre 2 prévue au PLF 2012 est fixée à 250 000 €. Cette enve
 <!-- tableau id=p319-t173 pages=319 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 230 717 216 |  |  | 225 116 808 |  |
 |  | 230 467 216 |  |  | 224 866 808 |  |
@@ -10770,7 +10770,7 @@ La subvention pour charges de service public des instituts régionaux d’admini
 <!-- tableau id=p326-t511 pages=326 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -11050,7 +11050,7 @@ Action sociale interministérielle
 <!-- tableau id=p332-t586 pages=332 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires | 81 588 263 |  | \+3 493 060 | 85 081 323 | 85 664 682 |
 | Action sociale interministérielle | 148 966 649 |  | \+2 770 614 | 151 737 263 | 141 165 567 |

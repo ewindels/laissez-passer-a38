@@ -2599,7 +2599,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- /tableau -->
 
 <!-- tableau id=p069-t308 pages=69 -->
-| 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée PAP 2019 › s.o. | 2018 Réalisation | 2020 Cible PAP 2018 › s.o. |
+| 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée PAP 2019 s.o. | 2018 Réalisation | 2020 Cible PAP 2018 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.2 - Départementales 2015 | €/électeur inscrit | 3,42 | s.o. | s.o. | s.o. |  | s.o. |
 | Part du coût de la propagande par électeur - Élections départementales | €/électeur inscrit | 1,84 | s.o. | s.o. | s.o. |  | s.o. |

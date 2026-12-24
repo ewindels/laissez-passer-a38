@@ -463,7 +463,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures et équipements civils (nouveau) | 909 000 000 | 496 000 000 | 496 000 000 |  |  |
 | 02 | Enseignement supérieur et recherche (nouveau) | 212 340 000 | 173 264 000 | 173 264 000 |  |  |
@@ -3301,7 +3301,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p092-t236 pages=92 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises (nouveau) | 850 000 000 | 850 000 000 | 850 000 000 |  |  |
 | 02 | Avances versées sur les marchés publics de l’Etat (nouveau) |  |  |  |  |  |
@@ -4041,7 +4041,7 @@ Depuis sa création et avant le 31 décembre 2009, le FSI a acquis des participa
 <!-- tableau id=p110-t184 pages=110 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 6 004 700 000 |  |  |  |  |  |  |
 |  | 6 004 700 000 |  |  |  |  |  |  |
@@ -5304,7 +5304,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p142-t236 pages=142 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale (nouveau) |  |  |  |  |  |
 | 02 | Accélération de la rénovation urbaine (nouveau) | 350 000 000 | 200 000 000 | 200 000 000 |  |  |
@@ -5875,7 +5875,7 @@ L’ANRU a intégralement affecté les 350 M€ apportés par le plan de relance
 <!-- tableau id=p158-t184 pages=158 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2 379 000 000 |  |  |  |  |  |  |
 |  | 2 379 000 000 |  |  |  |  |  |  |

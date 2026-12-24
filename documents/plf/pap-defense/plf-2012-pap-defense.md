@@ -1045,7 +1045,7 @@ AE = CP
 <!-- tableau id=p041-t137 pages=41 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 25 | 14 | 5,5 | 127 | 38 |  | 7,3 | 53 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 19 | 6 | 4,8 | 28 | 3 |  | 5,1 | -4 |
@@ -1100,7 +1100,7 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 <!-- tableau id=p042-t436 pages=42 -->
 1 - Prévisions de sorties en 2012
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2011 | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 44 | 49 | 28 | 34 | 63,6 % | 69,4 % | 117 | 66 | 161 | 115 |
 | › Catégorie A | 14 | 20 | 9 | 14 | 64,3 % | 70,0 % | 16 | 5 | 30 | 25 |
@@ -1131,7 +1131,7 @@ S'agissant du personnel civil, le volume des départs à la retraite correspond 
 <!-- tableau id=p043-t139 pages=43 -->
 2 - Prévisions d’entrées en 2012
 
-| Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Dont changement de › programmes › PAP 2011 | Autres entrées (1) › Dont changement de › programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2011 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 155 | 48 | 67 | 160 | 46 | 0 | 222 | 208 |
 | › Catégorie A | 140 | 38 | 13 | 89 | 11 | 0 | 153 | 127 |
@@ -1527,7 +1527,7 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- tableau id=p053-t173 pages=53 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 889 391 435 |  |  | 1 807 783 339 |  |
 |  | 1 320 303 784 |  |  | 1 238 695 688 |  |
@@ -1642,7 +1642,7 @@ Pour l’année 2012, la politique de mise en œuvre des EPS conforte l’action
 - Recherche stratégique. 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p056-t315 pages=56 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPS | 4 933 792 | 4 500 536 | Nombre d’études | ND | ND |
 | OB | Programmes personnalités d’avenir et post-doctorat | 150 000 | 150 000 | Nombre d’invités | 15 * | 10 000 |
@@ -1741,7 +1741,7 @@ Les EOTO prévues d'être engagées en 2012 correspondent aux orientations qui r
 <!-- tableau id=p059-t140 pages=59 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions et transferts | 4 200 000 | 4 200 000 | ND | ND | ND |
 | OB | Communication et prestations | 133 840 | 133 840 | ND | ND | ND |
@@ -1781,7 +1781,7 @@ Ces crédits couvrent notamment les formations techniques spécifiques destinée
 <!-- tableau id=p060-t166 pages=60 -->
 \2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Dissuasion | 2 995 011 | 2 995 011 | Nombre d’études | ND | ND |
 | Total |  | 2 995 011 | 2 995 011 |  |  |  |
@@ -1792,7 +1792,7 @@ Ces crédits couvrent notamment les formations techniques spécifiques destinée
 \1. Description : La part de l’action 2 supportée par l’opération stratégique « Prospective et préparation de l’avenir » correspond aux EOTO hors dissuasion. 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p060-t404 pages=60 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Commandement et maîtrise de l’information | 4 524 548 | 5 646 384 | Nombre d’études | ND | ND |
 | OB | Engagement – combat | 5 886 305 | 5 288 615 | Nombre d’études | ND | ND |
@@ -1904,7 +1904,7 @@ Conformément aux conclusions du Livre blanc sur la défense et la sécurité na
 <!-- tableau id=p063-t165 pages=63 -->
 \2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant |  | 11 125 822 | 11 125 822 | 11 125 822 | Effectifs (ETPT) | 4 898 | 2 272 |
 | OB | Soutien courant des structures |  | 26 181 850 | 26 181 850 | 26 181 850 | M2 de SHON | 156 289 | 168 |
@@ -1979,7 +1979,7 @@ Les opérations liées au « cœur de métier » de la DPSD seront poursuivies e
 \1. Description : La DPSD participe étroitement aux activités de la communauté nationale du renseignement dans son domaine de compétence, qui s’étend aux forces armées, à la direction générale de l’armement, aux services de la Défense et aux sociétés industrielles liées à la Défense au titre d’un contrat. Service de prévention, la DPSD conjugue ainsi deux métiers distincts, le renseignement et la protection. Une part importante de l’activité de la DPSD est dédiée à la lutte anti-terroriste, au contre-espionnage, à la protection du personnel, ainsi qu’à la sécurité des installations et des systèmes d’information et de communication. Agissant au profit de l’industrie de défense, tout en s’inscrivant dans la démarche nationale d’intelligence économique, la DPSD s’attache à prévenir les menaces pouvant atteindre le patrimoine industriel français et participe à la surveillance du commerce des armements. 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p065-t583 pages=65 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | Ratio › (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 360 750 | 360 750 | ND | ND | ND |
 | OB | Equipement du personnel et matériels de soutien de l’homme | 50 000 | 50 000 | Effectifs | 100 | 500 |
@@ -2349,7 +2349,7 @@ Depuis 2010, les dépenses indivises de fonctionnement (entretien et maintenance
 <!-- tableau id=p074-t415 pages=74 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 1 430 578 | 1 518 647 | ND | ND | ND |
 | OB | Relations internationales | 802 640 | 802 640 | Effectifs | 57 | 14 081 |
@@ -2387,7 +2387,7 @@ Le montant de cette OB (0,02 M€) diminue de 0,12 M€ par rapport au PAP 2011 
 <!-- tableau id=p075-t342 pages=75 -->
 \2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | Subventions et transferts | 265 546 401 | 265 546 401 | ND | ND | ND |
 | OB | Divers | 2 200 000 | 2 200 000 | ND | ND | ND |
@@ -2515,7 +2515,7 @@ Dans le cadre de la construction budgétaire 2012, l’action 5 a bénéficié d
 - des dépenses de fonctionnement courant de la DI hors dépenses mutualisées, prises en charge par le SPAC. 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p078-t536 pages=78 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Promotion des exportations | 5 479 353 | 5 922 191 | ND | ND | ND |
 | OB | Relations internationales | 570 000 | 570 000 | Postes à l'étranger | 17 | 33 529 |
@@ -2644,7 +2644,7 @@ L'année 2012 est marquée par divers transferts en construction budgétaire tel
 - le montant de l’indemnité compensatrice SNCF (0,21 M€). 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p081-t340 pages=81 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Relations internationales | 30 593 904 | 30 593 904 | ND | ND | ND |
 | OB | Fonctionnement courant | 1 652 882 | 1 652 882 | ND | ND | ND |
@@ -2687,7 +2687,7 @@ Cette nouvelle opération budgétaire est dotée de 1,65 M€ et supporte les d�
 \1. Description : Les crédits de l’action 6 « Diplomatie de défense » supportés par l’opération stratégique « Prospective et préparation de l’avenir » correspondent à la contribution du ministère de la défense et des anciens combattants au programme PMG8 de lutte contre la prolifération. 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p082-t272 pages=82 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Accords internationaux | 5 742 000 | 5 742 000 | Nombre de bénéficiaires | 1 | 5 742 000 |
 |  | Total | 5 742 000 | 5 742 000 |  |  |  |
@@ -2752,7 +2752,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p084-t423 pages=84 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -3267,7 +3267,7 @@ Diplomatie de défense
 <!-- tableau id=p095-t562 pages=95 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 4 920 536 |  | \+10 281 000 | 15 201 536 | 15 330 881 |
 | Prospective des systèmes de forces | 34 153 845 |  | \+5 884 142 | 40 037 987 | 38 823 601 |
@@ -4973,7 +4973,7 @@ Si les prévisions du PAP 2012 témoignent d'une augmentation globale du nombre 
 <!-- tableau id=p147-t135 pages=147 -->
 1 - Prévisions de sorties en 2012
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2011 | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 2 061 | 2 287 | 1 185 | 1 488 | 57,5 % | 65,1 % | 2 132 | 1 993 | 4 193 | 4 280 |
 | › Catégorie A | 98 | 157 | 60 | 114 | 61,2 % | 72,6 % | 171 | 112 | 269 | 269 |
@@ -4999,7 +4999,7 @@ Pour le personnel civil, l’évolution s’explique par l'augmentation du nombr
 La hausse du nombre de sorties militaires concerne essentiellement les « autres sorties » du fait de l'importance des mesures de transferts vers les autres programmes du ministère. 2 - Prévisions d’entrées en 2012
 
 <!-- tableau id=p147-t506 pages=147 -->
-| Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › dont changement de › programmes › PAP 2011 | Autres entrées (1) › dont changement de › programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › dont changement de programmes › PAP 2011 | Autres entrées (1) › dont changement de programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 707 | 1072 | 1 613 | 1 662 | 254 | - | 2 320 | 2 734 |
 | › Catégorie A | 129 | 204 | 114 | 729 | 11 | - | 243 | 933 |
@@ -5534,7 +5534,7 @@ En 2012, tous les programmes de la mission « Défense » contribuent au verseme
 <!-- tableau id=p160-t173 pages=160 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 24 271 773 745 |  |  | 22 477 315 211 |  |
 |  | 8 485 450 885 |  |  | 6 690 992 351 |  |
@@ -5752,7 +5752,7 @@ Les crédits d’activité et de fonctionnement de la sous-action 10 financent p
 <!-- tableau id=p163-t612 pages=163 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 14 896 000 | 14 896 000 | ND | ND | ND |
 | OB | Communication et relations publiques | 2 373 000 | 2 373 000 | ND | ND | ND |
@@ -5809,7 +5809,7 @@ Les crédits d’équipements d’accompagnement de la sous-action 10 correspond
 <!-- tableau id=p165-t162 pages=165 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC-AFAIA | 112 633 000 | 112 633 000 | ND | ND | ND |
 <!-- /tableau -->
@@ -5874,7 +5874,7 @@ L’ensemble des crédits de la DRM relève de la seule opération stratégique 
 <!-- tableau id=p166-t398 pages=166 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 1 662 000 | 1 662 000 | ND | ND | ND |
 | OB | Communication et relations publiques | 289 000 | 289 000 | ND | ND | ND |
@@ -5992,7 +5992,7 @@ L’opération stratégique AFA de la DIRISI est recentrée sur sa mission liée
 <!-- tableau id=p168-t639 pages=168 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 793 000 | 793 000 | ND | ND | ND |
 | OB | Déplacements et transports | 4 107 000 | 4 107 000 | ND | ND | ND |
@@ -6536,7 +6536,7 @@ L’opération stratégique « Activités et fonctionnement des armées » regro
 <!-- tableau id=p180-t348 pages=180 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | Ratio › (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 79 054 000 | 79 054 000 | ND | ND | ND |
 | OB | Carburants opérationnels hors carburéacteur et combustibles de navigation | 39 229 000 | 39 229 000 | m3 | 28 680 | ND10 |
@@ -6661,7 +6661,7 @@ Cette répartition correspond à une moyenne de 160 heures de vol par pilote d�
 <!-- tableau id=p183-t626 pages=183 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | Descri tion › p | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité › d’œuvre | Volume | Ratio(enCP) |
+| Niveau | Descri tion p | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio(enCP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu terrestre | 0 | 6 706 000 | 6 706 000 | 4 864 000 | ND | ND | ND |
 | OB | EPM matériel terrestre* | 0 | 287 689 000 | 287 689 000 | 254 243 000 | Matériels majeurs | 31 754 | 8 006 |
@@ -6740,7 +6740,7 @@ Les crédits destinés à cette sous-action font l’objet d’une attention par
 <!-- tableau id=p185-t668 pages=185 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien collectif | 11 500 000 | 12 110 000 | Effectifs militaires | 119 622 11 | 101,14 |
 | OB | Soutien individuel | 125 746 000 | 125 136 000 | Effectifs militaires | 119 622 | 1 046,10 |
@@ -6795,7 +6795,7 @@ Le périmètre des équipements d’accompagnement et de cohérence (EAC) recouv
 <!-- tableau id=p187-t153 pages=187 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AEengagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AEengagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC-AFAT | 0 | 205 801 000 | 205 801 000 | 214 301 000 | ND | ND | ND |
 |  | Total | 0 | 205 801 000 | 205 801 000 | 214 301 000 |  |  |  |
@@ -7259,7 +7259,7 @@ L’opération stratégique « Activités et fonctionnement des armées » regro
 <!-- tableau id=p197-t521 pages=197 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 55 264 000 | 56 664 000 | ND | ND | ND |
 | OB | Carburants opérationnels hors carburéacteurs et combustibles de navigation | 6 689 000 | 6 689 000 | Volume (m3) | ND | ND |
@@ -7350,7 +7350,7 @@ L’opération stratégique « dissuasion » regroupe les ressources destinées 
 <!-- tableau id=p199-t663 pages=199 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM flotte navale | 481 947 000 | 338 947 000 | ND | ND | ND |
 | › |  | 481 947 000 | 338 947 000 |  |  |  |
@@ -7374,7 +7374,7 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 <!-- tableau id=p200-t329 pages=200 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu naval |  | 17 300 000 | 17 300 000 | 9 400 000 | ND | ND | ND |
 | OB | EPM flotte navale* |  | 522 560 000 | 522 560 000 | 468 183 000 | ND | ND | ND |
@@ -7510,7 +7510,7 @@ Météo-France.
 <!-- tableau id=p203-t150 pages=203 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC – AFAM | 105 953 000 | 105 953 000 | ND | ND | ND |
 |  | Total |  |  |  |  |  |
@@ -7974,7 +7974,7 @@ L’opération stratégique « Activités et fonctionnement des armées » regro
 <!-- tableau id=p215-t179 pages=215 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 40 867 000 | 40 867 000 | ND | ND | ND |
 | OB | Carburants opérationnels hors carburéacteur et combustibles de navigation | 18 126 000 | 18 126 000 | ND | ND | ND |
@@ -8057,7 +8057,7 @@ Cette opération stratégique regroupe les crédits consacrés à l’entretien 
 <!-- tableau id=p217-t409 pages=217 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM des flottes aéronautiques | 106 233 000 | 106 233 000 | ND | ND | ND |
 |  | Total | 106 233 000 | 106 233 000 |  |  |  |
@@ -8076,7 +8076,7 @@ Voir commentaires ci-après. 2- ASPECTS FINANCIERS
 <!-- tableau id=p217-t655 pages=217 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AEengagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité › d’œuvre | Volume | Ratio › (en CP) |
+| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AEengagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu aérien | 0 | 1 250 000 | 1 250 000 | 1 312 000 | ND | ND | ND |
 | OB | EPM flottes aériennes* | 313 600 000 | 536 758 000 | 850 358 000 | 847 956 000 | ND | ND | ND |
@@ -8145,7 +8145,7 @@ Voir commentaires ci-après.
 <!-- tableau id=p219-t253 pages=219 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Habillement et protection des individus | 9 000 000 | 9 000 000 | Effectifs militaires | 39 655 | 226,96 |
 | OB | Soutien collectif | 5 937 000 | 5 937 000 | Effectifs militaires | 39 655 | 149,72 |
@@ -8172,7 +8172,7 @@ Voir commentaires ci-après.
 <!-- tableau id=p219-t746 pages=219 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC - AFAA | 87 914 000 | 96 614 000 | ND | ND | ND |
 |  | Total | 87 914 000 | 96 614 000 |  |  |  |
@@ -8510,7 +8510,7 @@ OPERATION STRATEGIQUE: ADM (AUTRES DÉPENSES DU MINISTÈRE)
 <!-- tableau id=p229-t627 pages=229 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Alimentation | 0 | 900 000 | 900 000 | 900 000 | Effectifs militaires | 1 511 | 595,63 |
 | OB | Compensatrice SNCF | 0 | 849 000 | 849 000 | 849 000 | ND | ND | ND |
@@ -8631,7 +8631,7 @@ L’ensemble des crédits de l’action 5, sous-action 82 s’inscrit dans le ca
 <!-- tableau id=p232-t616 pages=232 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 1 632 000 | 1 632 000 | ND | ND | ND |
 | OB | Compensatrice SNCF | 2 437 000 | 2 437 000 | ND | ND | ND |
@@ -8754,7 +8754,7 @@ L’action 5, sous-action 83, permet de couvrir les besoins liés au fonctionnem
 <!-- tableau id=p236-t158 pages=236 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 27 000 | 27 000 | ND | ND | ND |
 | OB | Fonctionnement courant | 20 337 000 | 17 404 000 | Effectif soutenu | 174 | 100 023 |
@@ -8808,7 +8808,7 @@ Depuis la gestion 2011, la bureautique de l’ensemble du ministère de la défe
 <!-- tableau id=p237-t507 pages=237 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC - AFAIA | 40 000 000 | 40 000 000 | ND | ND | ND |
 <!-- /tableau -->
@@ -8847,7 +8847,7 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 <!-- tableau id=p238-t530 pages=238 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien munitions - activités | 8 183 000 | 8 183 000 | ND | ND | ND |
 | OB | Compensatrice SNCF | 333 000 | 333 000 | ND | ND | ND |
@@ -9198,7 +9198,7 @@ GENDARMERIE NATIONALE
 <!-- tableau id=p247-t642 pages=247 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 1 524 231 809 | \+131 340 830 | \+191 692 190 | 1 847 264 829 | 1 727 904 155 |
 | Préparation des forces terrestres | 7 594 854 913 | \+1 456 032 208 | \+1 479 771 316 | 10 530 658 437 | 10 802 914 814 |
@@ -10207,7 +10207,7 @@ Commentaires techniques : Indicateur introduit au PLF 2011, complété au PLF 20
 <!-- tableau id=p283-t143 pages=283 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 720 | 1 958 | \+238 | 151 841 750 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 2 630 | 2 629 | -1 | 139 114 530 |
@@ -10234,7 +10234,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p283-t450 pages=283 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 116 | 48 | 4,8 | 354 | 82 |  | 4,3 | -4 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 198 | 60 | 6 | 197 | 79 |  | 4,3 | -129 |
@@ -10330,7 +10330,7 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 <!-- tableau id=p285-t492 pages=285 -->
 1 - Prévisions de sorties en 2012.
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2011 | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 328 | 393 | 223 | 256 | 68,0 % | 65,1 % | 597 | 246 | 925 | 639 |
 | › Catégorie A | 57 | 68 | 47 | 48 | 82,5 % | 70,6 % | 84 | 48 | 141 | 116 |
@@ -10361,7 +10361,7 @@ Au global, les prévisions de sorties sont inférieures à celles du PAP 2011. C
 <!-- tableau id=p286-t267 pages=286 -->
 2 - Prévisions d’entrées en 2012.
 
-| Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Dont changement › de programmes › PAP 2011 | Autres entrées (1) › Dont changement › de programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2011 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 199 | 250 | 1 463 | 908 | 1 111 | 0 | 1 662 | 1 158 |
 | › Catégorie A | 74 | 82 | 206 | 272 | 114 | 0 | 280 | 354 |
@@ -10585,7 +10585,7 @@ Ce tableau correspond au PMEA 2012.
 <!-- tableau id=p291-t159 pages=291 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée › (1) | Coût de sortie › (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 52 708 | 57 384 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 30 300 | 36 323 |
@@ -11165,7 +11165,7 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- tableau id=p306-t173 pages=306 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 607 442 914 |  |  | 3 184 974 902 |  |
 |  | 3 575 725 679 |  |  | 2 153 257 667 |  |
@@ -11246,7 +11246,7 @@ Un montant de 1,46 M€ sera versé au CEA à compter de 2012, en contrepartie d
 <!-- tableau id=p308-t198 pages=308 -->
 L’opération stratégique « Autres dépenses du ministère » comprend les crédits destinés au soutien des cabinets et organismes rattachés. Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et prestations | 1 100 000 | 1 100 000 | ND | ND | ND |
 | OB | Subventions et transferts | 7 239 175 | 7 239 175 | Nb de subventions | 2 | NP |
@@ -11275,7 +11275,7 @@ L’opération stratégique « Dissuasion » comprend les crédits relatifs aux 
 <!-- tableau id=p309-t152 pages=309 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Etudes du DSND | 425 589 | 425 589 | Nb d’études | 12 | 35 466 |
 | OB | Subventions IRSN | 3 502 115 | 3 502 115 | Nb de subventions | 1 | 3 502 115 |
@@ -11509,7 +11509,7 @@ précédemment soutenus par le SPAC, regroupés au Fort d’Issy-les-Moulineaux.
 <!-- tableau id=p314-t334 pages=314 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 86 236 716 | 141 404 007 | ND | ND | ND |
 | OB | Soutien courant des structures | 42 671 479 | 426 29 687 | ND | ND | ND |
@@ -11606,7 +11606,7 @@ Ces crédits ont pour finalité le financement des dépenses de fonctionnement d
 <!-- tableau id=p317-t161 pages=317 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien cœur de métier des CMG | 610 501 | 610 501 |  |  |  |
 | Total |  | 610 501 | 610 501 |  |  |  |
@@ -11705,7 +11705,7 @@ L’opération stratégique « Logement familial », recouvre l’intégralité 
 Dans le cadre du contrat de bail entre l'État et la société nationale immobilière (SNI), en date du 12 février 2009, celle-ci verse à l'État un loyer au titre des sommes perçues auprès des occupants des logements domaniaux déduction faite des charges assumées par la SNI pour ses frais de gestion et pour les travaux d'entretien relevant de sa responsabilité ; le loyer a été payé d'avance par la SNI sur les dix ans du bail en considérant que les occupants versent tous le loyer d'occupation dans son intégralité. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p319-t574 pages=319 -->
-| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
+| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
 | OB | Garanties d’occupation |  | 4 000 000 | 4 000 000 | 4 000 000 |
 | OB | Loyers outre-mer |  | 35 300 000 | 35 300 000 | 35 300 000 |
@@ -11926,7 +11926,7 @@ Enfin, en ce qui concerne l'acquisition des matériels techniques spécifiques a
 Cette opération stratégique recouvre les dépenses consacrées à la force océanique stratégique (FOST), composante « marine » de la force de dissuasion, et en particulier aux installations de la base opérationnelle de l'Ile Longue. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p325-t377 pages=325 -->
-| Niveau | Libellé | Prévision de crédits 2012 › AE › affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
+| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
 | OB | Autres opérations d'adaptation de capacités TO / NTO de dissuasion | 43 720 000 |  | 43 720 000 | 43 720 000 |
 | ACT | Entretien des infrastructures de dissuasion | 12 600 000 |  | 12 600 000 | 12 600 000 |
@@ -11965,7 +11965,7 @@ L’opération stratégique « Infrastructures de défense » comprend les créd
 <!-- tableau id=p326-t150 pages=326 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | CP |
+| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | CP |
 | --- | --- | --- | --- | --- | --- |
 | OB | Location d'infrastructures |  | 230 000 000 | 230 000 000 | 230 000 000 |
 | OB | Maintenance lourde - ML | 119 698 929 |  | 119 698 929 | 32 450 000 |
@@ -12443,7 +12443,7 @@ Pour la BA 118 de Mont-de-Marsan :
 - Maître d’œuvre : ESID de Bordeaux. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 <!-- tableau id=p336-t243 pages=336 -->
-| Opérations › Accueil RAFALE | Événements › construction bâtiment pour la maintenance des sièges éjectables (BAN de Landivisiau) › adaptation bâtiment pour équipements "armement" (BAN de Landivisiau) › remise en état cabines de peintures (BAN de Landivisiau) › adaptation et rénovation de trois hangars et de bâtiments satellites pour l'escadron de soutien aéronautique (BA 113 de Saint-Dizier) | Dates › janvier 2012 › septembre 2011 › décembre 2010 › mars 2012 | Références initiales › juillet 2011 › mars 2011 › novembre 2010 › mars 2012 |
+| Opérations › Accueil RAFALE | Événements construction bâtiment pour la maintenance des sièges éjectables (BAN de Landivisiau) adaptation bâtiment pour équipements "armement" (BAN de Landivisiau) remise en état cabines de peintures (BAN de Landivisiau) adaptation et rénovation de trois hangars et de bâtiments satellites pour l'escadron de soutien aéronautique (BA 113 de Saint-Dizier) | Dates janvier 2012 septembre 2011 décembre 2010 mars 2012 | Références initiales juillet 2011 mars 2011 novembre 2010 mars 2012 |
 | --- | --- | --- | --- |
 |  | adaptation du centre de formation pour l'accueil de l'escadron de transformation Rafale (BA 113 de Saint-Dizier) | décembre 2012 | - |
 |  | reconstruction de dalles d'un parking (BA 118 de Mont-de-Marsan) | décembre 2010 | décembre 2010 |
@@ -12814,7 +12814,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- tableau id=p344-t346 pages=344 -->
 5.3 – Tableau des engagements et des paiements (en M€)
 
-| Niveau › ACT | Libellé › Rénovation des › réseaux | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
+| Niveau › ACT | Libellé › Rénovation des réseaux | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | électriques |  |  | 1,10 |  | 0,57 | 0,53 |  |  | 1,10 |
 |  | Total |  |  | 1,10 |  | 0,57 | 0,53 |  |  | 1,10 |
@@ -12906,7 +12906,7 @@ Description du physique associé aux principaux engagements 2012 : travaux de se
 Quatre grandes catégories d'opérations ont été retenues en 2009, qui concernent l’entretien des infrastructures, le déblocage de tranches conditionnelles sur des marchés existants, la conduite d’un plan de rénovation et de présentation au public des nécropoles nationales, et un programme à contenu environnemental portant sur la dépollution de sites militaires appelés à être cédés et la rénovation énergétique des bâtiments par la pose de compteurs de consommation d’énergie. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p346-t674 pages=346 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP |
+| Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- |
 | OP | Plan de relance | 0 | 0 |
 <!-- /tableau -->
@@ -13400,7 +13400,7 @@ L'année 2012 est marquée par un transfert sortant de crédits au profit du pro
 <!-- tableau id=p359-t271 pages=359 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau › OB | D i ti › escrp on › Action RH pour l’insertion des personnes handicapées (*) | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
+| Ni veau › OB | D i ti escrp on › Action RH pour l’insertion des personnes handicapées (*) | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Formation et instruction | 9 033 157 | 9 033 157 | Nombre de jours de formation | 139 467 | 64,77 |
 | OB | Frais de gestion pour prestation administrative | 730 650 | 730 650 | ND |  |  |
@@ -13654,7 +13654,7 @@ En 2011, en partenariat avec les archives nationales et l'association des Amis d
 - Subventions de fonctionnement et d’investissement En 2012, les trois musées poursuivront les efforts entrepris les années précédentes pour améliorer l'efficience de leur fonctionnement. Les dépenses de fonctionnement courant et de personnel devront ainsi permettre de développer la qualité de l'offre culturelle en faveur des visiteurs, améliorer la diffusion de l'esprit et renforcer les liens entre l'armée et la nation. Dans cette perspective, les établissements réaliseront des travaux de maintenance des équipements et des espaces, enrichiront leurs collections et contribueront à la politique culturelle et mémorielle du ministère de la défense et des anciens combattants en mettant en œuvre une programmation culturelle diversifiée. La poursuite des actions en faveur de la consolidation de la politique scientifique et culturelle conduit à augmenter en 2012 la subvention globale versée aux musées de 1,6 M€ par rapport au PAP 2011. Par ailleurs, le périmètre des subventions de fonctionnement et d’investissement est réajusté, l’investissement courant est présenté dans les subventions de fonctionnement, ce qui explique les écarts avec le PAP 2011. Les montants versés à chaque musée sont les suivants :
 
 <!-- tableau id=p365-t659 pages=365 -->
-| Niveau | Description | AE | CP | Unité › d’œuvre | Volume | Ratio › (en CP) |
+| Niveau | Description | AE | CP | Unité d’œuvre | Volume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subvention de fonctionnement versée au musée de l'armée | 6 219 270 | 6 219 270 | ND | ND | ND |
 | OB | Subvention d'investissement courant versée au musée de l'armée | 1 250 000 | 1 250 000 | ND | ND | ND |
@@ -14064,7 +14064,7 @@ Dans le cadre du plan d'accompagnement des restructurations, l'ARD dispose d'un 
 <!-- tableau id=p375-t624 pages=375 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U iéd’ › nt œuvre | V l › oume | Ratio › (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U iéd’ nt œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Accompagnement de la reconversion | 3 119 529 | 3 119 529 | Nb de stagiaires | 1 500 | 2 079,69 |
 | OB | Action sociale - Prestations ministérielles | 3 751 354 | 3 751 354 | Nombre de bénéficiaires | 469 | 7 998,62 |
@@ -14114,7 +14114,7 @@ OPERATION STRATEGIQUE : INFRASTRUCTURE DE DEFENSE
 L’opération stratégique, qui recouvre l’intégralité de cette sous-action, comprend les crédits destinés à la mise en œuvre du nouveau plan de stationnement. Le financement demandé sur le programme 212 représente l'essentiel de la dépense identifiée pour la réalisation du plan de stationnement. Toutefois, le financement en 2012 des dépenses résultant d’engagements effectués antérieurement pourrait être en partie réalisé sur le compte d’affectation spécial (CAS) « Gestion et patrimoine immobilier de l’Etat ». 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p377-t418 pages=377 -->
-| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées › hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
+| Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
 | OB | Restructurations - créations d'infrastructures | 143 670 000 |  | 143 670 000 | 157 200 000 |
 | OB | Restructurations - modification d'infrastructures | 215 510 000 |  | 215 510 000 | 235 800 000 |
@@ -14323,7 +14323,7 @@ Les crédits de subvention pour charges de service public comprennent le finance
 <!-- tableau id=p382-t531 pages=382 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -14345,7 +14345,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p383-t150 pages=383 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés › par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés › par les opérateurs (3) › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés › par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés › par les opérateurs (3) › dont |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés par les opérateurs (3) › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés par les opérateurs (3) › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -15031,7 +15031,7 @@ GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p400-t147 pages=400 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 66 996 018 | \+696 617 | \+145 781 | 67 838 416 | 68 476 016 |
 | Fonction de contrôle | 27 409 476 | \+676 774 | \+510 232 | 28 596 482 | 29 518 584 |
@@ -16342,7 +16342,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p439-t236 pages=439 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 160 | 100 | 4,9 | 512 | 205 |  | 6 | 22 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 507 | 69 | 4,6 | 98 | 66 |  | 5,9 | 4 |
@@ -16428,7 +16428,7 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 <!-- tableau id=p441-t131 pages=441 -->
 1 - Prévisions de sorties en 2012
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2011 | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 452 | 584 | 288 | 408 | 63,7% | 69,9 % | 188 | 586 | 640 | 1 170 |
 | › Catégorie A | 90 | 119 | 64 | 100 | 71,1% | 84,0 % | 31 | 41 | 121 | 160 |
@@ -16675,7 +16675,7 @@ Ce tableau correspond au PMEA 2012.
 <!-- tableau id=p447-t135 pages=447 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie › (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 40 789 | 55 101 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 30 108 | 38 409 |
@@ -16877,7 +16877,7 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- tableau id=p452-t173 pages=452 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 16 821 782 314 |  |  | 10 746 808 801 |  |
 |  | 14 952 089 641 |  |  | 8 877 116 128 |  |
@@ -23777,7 +23777,7 @@ LIENS ENTRE LA NATION ET SON ARMÉE
 <!-- tableau id=p607-t168 pages=607 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Dissuasion | 2 666 579 021 | \+363 521 412 | \+27 671 806 | 3 057 772 239 | 3 089 356 944 |
 | Commandement et maîtrise de l’information | 465 955 454 | \+64 029 620 | \+4 796 574 | 534 781 648 | 717 546 402 |

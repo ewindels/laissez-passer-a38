@@ -3065,7 +3065,7 @@ L’emploi scientifique en France ayant progressé de 1,6 % en rythme annuel ent
 <!-- tableau id=p158-t139 pages=158 -->
 en ETP recherche en %
 
-|  | Ensemble = › Chercheurs Personnels effectif total * de soutien de R&D | Ensemble = › Chercheurs Personnels effectif total * de soutien de R&D | Ensemble = › Chercheurs Personnels effectif total * de soutien de R&D | Répartition des chercheurs en % › dans l'ensemble | Répartition des chercheurs en % › dans le public et dans le privé | Répartition de ' › lensemble du personnel de recherche |
+|  | Ensemble = › Chercheurs Personnels effectif total * de soutien de R&D | Ensemble = › Chercheurs Personnels effectif total * de soutien de R&D | Ensemble = › Chercheurs Personnels effectif total * de soutien de R&D | Répartition des chercheurs en % › dans l'ensemble | Répartition des chercheurs en % › dans le public et dans le privé | Répartition de ' lensemble du personnel de recherche |
 | --- | --- | --- | --- | --- | --- | --- |
 | SECTEUR DES ENTREPRISES |  |  |  |  |  |  |
 | › Industrie manufacturière | 113 527 | 62 649 | 176 176 | 37,2 | 60,1 | 38,9 |

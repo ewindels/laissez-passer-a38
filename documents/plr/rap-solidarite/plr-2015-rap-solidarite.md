@@ -491,7 +491,7 @@ Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler 
 <!-- tableau id=p021-t280 pages=21-22 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 304 - Inclusion sociale, protection des personnes et économie sociale et solidaire | 2 846 636 |  | \+61 981 | 2 908 617 | \+2,2 | 2 698 322 | \+7,8 |
 | › 304_11 - Revenu de solidarité active | 2 525 332 |  | \+1 122 | 2 526 455 | \+0 | 2 330 213 | \+8,4 |
@@ -3254,7 +3254,7 @@ Cela peut également s’expliquer par le recul de l’âge légal de départ à
 Le nombre de bénéficiaires, au 31 décembre 2015, est estimé à 1 062 900 (note de prévision DREES du 22 février 2016). On comptait 1 057 727 allocataires au 30 septembre 2015 contre 1 035 047 foyers bénéficiaires 12 mois plus tôt (source CNAF/CCMSA). L’évolution du nombre de bénéficiaires de l’AAH reste quasi constante, avec une augmentation de 2,5% entre juin 2013 et juin 2014 puis de 2,1% entre juin 2014 et juin 2015 et enfin de 2,2% entre juin 2014 et juin 2015. Il est cependant à noter une plus forte augmentation du nombre d’allocataires bénéficiant de l’AAH au titre de l’article L. 821-2 du code de la sécurité sociale, (c'est-à-dire les bénéficiaires de l’AAH présentant un taux d’incapacité permanente supérieur à 50 % et inférieur à 80 % ainsi qu’une restriction substantielle et durable d’accès à l’emploi (RSDAE)) alors que le nombre d’allocataires bénéficiant de l’AAH au titre de l’article L. 821-1 du même code (personnes présentant un taux d’incapacité permanente égal ou supérieur à 80 %) est resté stable sur la période. Plus précisément, l’augmentation de l'AAH1 est de 1,15% entre juin 2013 et juin 2014 et de 0,51% entre 2014 et juin 2015. Pour l’AAH2, l'augmentation est de 4,78% entre juin 2013 et juin 2014 et de 4,61% entre juin 2014 et juin 2015. Le tableau ci-dessous détaille l’évolution du nombre d’allocataires en moyenne annuelle, ainsi que le montant moyen d’AAH versée :
 
 <!-- tableau id=p110-t376 pages=110 -->
-| Déterminants de dépenses | 2010 › (constaté) | 2011 › (constaté) | 2012 › (constaté) | 2013 › (constaté) | 2014 › (constaté) | 2015 › (prévision DREES - 22/02/2016) | 2016 › (prévision DREES - 22/02/2016) |
+| Déterminants de dépenses | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (prévision DREES - 22/02/2016) | 2016 (prévision DREES - 22/02/2016) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au 31/12 | 915 000 | 956 589 | 996 957 | 1 023 300 | 1 041 775 | 1 062 900 | 1 080 900 |
 | Montant moyen mensuel de l'allocation | 619 | 596 | 622 | 640 | 653 | 693 | 706 |
@@ -5446,7 +5446,7 @@ Le solde résiduel de la réserve de précaution (0,09 M€ en AE et 0,11M€ en
 <!-- tableau id=p175-t148 pages=175 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) › Transferts › de gestion 2014 | Réalisation LFI + LFR › 2014 2015 | Transferts › de | Transferts › gestion 2015 |  |  | Réalisation Écart à › LFI + LFR 2015 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) › Transferts de gestion 2014 | Réalisation LFI + LFR › 2014 2015 | Transferts › de | Transferts › gestion 2015 |  |  | Réalisation Écart à LFI + LFR 2015 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 3 |  | 4 |  |  | 5 5 - (3 + 4) |  |
 | Emplois fonctionnels |  |  |  | 139 146 |  |  |  |  | 142 -4 | 23 299 462 |

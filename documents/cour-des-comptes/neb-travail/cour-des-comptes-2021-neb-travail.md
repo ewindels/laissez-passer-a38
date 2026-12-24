@@ -1270,7 +1270,7 @@ Le nombre d’ETP conventionnés en 2021 s’élève à 94 645, pour une prévis
 <!-- tableau id=p063-t215 pages=63 -->
 Tableau n° 6 :  Évolution entre 2016 et 2021 des dispositifs d’insertion par l’activité économique
 
-| Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales 126,5 18,4 10,8 14,0 13,5 Coût budgétaire pour l'Etat (CP en M€) au titre des aides au poste 624,2 634,4 568,0 773,7 700,99 Nombre d'ETP conventionnés 29369 31024 33066 35800 38281 Nombre d'ETP réalisés 26504 27872 25611 32210 Taux d’insertion dans l’emploi à la sortie n.d. n.d 38% 30% 12% Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales 87,8 18,4 0,0 0,0 0,0 Ateliers et chantiers d'insertion (ACI) Associations intermédiaires (AI) | 2018 › réalisé | 2019 › réalisé | 2020 › réalisé | 2021 › LFI | 2021 › réalisé |
+| Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales 126,5 18,4 10,8 14,0 13,5 Coût budgétaire pour l'Etat (CP en M€) au titre des aides au poste 624,2 634,4 568,0 773,7 700,99 Nombre d'ETP conventionnés 29369 31024 33066 35800 38281 Nombre d'ETP réalisés 26504 27872 25611 32210 Taux d’insertion dans l’emploi à la sortie n.d. n.d 38% 30% 12% Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales 87,8 18,4 0,0 0,0 0,0 Ateliers et chantiers d'insertion (ACI) Associations intermédiaires (AI) | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 › LFI | 2021 › réalisé |
 | --- | --- | --- | --- | --- | --- |
 | Coût budgétaire pour l'Etat (CP en M€) au titre des aides au poste Nombre d'ETP conventionnés Nombre d'ETP réalisés | 23,9 17 038 18 167 | 634,4 17 554 17 928 | 21,6 17 204 15 265 | 30,0 | 25,1 |
 | + |  |  |  | 20 500 | 18 494 |
@@ -1395,7 +1395,7 @@ Enfin, l’enveloppe de financement des missions locales (fonctionnement) s’es
 <!-- tableau id=p069-t214 pages=69 -->
 Tableau n° 7 :  Évolution des financements de l’État alloués aux missions locales entre 2016 et 2021
 
-| En CP (M€) |  | 2017 › réalisé |  | 2018 › réalisé |  | 2019 › réalisé |  | 2020 › réalisé | 2021 › LFI | 2021 | 2021 › réalisé |
+| En CP (M€) |  | 2017 réalisé |  | 2018 réalisé |  | 2019 réalisé |  | 2020 réalisé | 2021 › LFI | 2021 | 2021 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits alloués aux missions locales |  | 323,3 |  | 322,8 |  | 396,4 |  | 344,1 | 511,8 |  | 500,3 |
 | Subvention de fonctionnement |  | 208,3 |  | 199,4 |  | 198,4 |  | 189,9 | 351,8 |  | 345,2 |

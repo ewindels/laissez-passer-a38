@@ -1654,7 +1654,7 @@ Tableau 7 : Comparaison des hospitalisations en médecine, chirurgie, obstétriq
 <!-- tableau id=p051-t164 pages=51 -->
 traitant (MT) et des patients avec ou sans affection de longue durée (ALD), en 2023
 
-|  | Patients NON ALD ac MT › (n=5 264 015 patients) | Patients NON ALD ss MT › (n=564 450 patients) | Patients ALD ac MT › (n=4 491 978 patients) | Patients ALD ss MT › (n=193 177 patients) |
+|  | Patients NON ALD ac MT (n=5 264 015 patients) | Patients NON ALD ss MT (n=564 450 patients) | Patients ALD ac MT (n=4 491 978 patients) | Patients ALD ss MT (n=193 177 patients) |
 | --- | --- | --- | --- | --- |
 | Age moyen | 49,6 | 42,5 | 66,2 | 62,9 |
 | Age médian | 49 | 38 | 69 | 66 |
@@ -1685,7 +1685,7 @@ Tableau 8 : Comparaison des hospitalisations en psychiatrie des patients avec ou
 <!-- tableau id=p051-t521 pages=51 -->
 avec ou sans affection de longue durée (ALD), en 2023
 
-|  | Patients NON ALD ac MT › (n=89 507 patients) | Patients NON ALD ss MT › (n=16 660 patients) | Patients ALD ac MT › (n=218 145 patients) | Patients ALD ss MT › (n=22 647 patients) |
+|  | Patients NON ALD ac MT (n=89 507 patients) | Patients NON ALD ss MT (n=16 660 patients) | Patients ALD ac MT (n=218 145 patients) | Patients ALD ss MT (n=22 647 patients) |
 | --- | --- | --- | --- | --- |
 | Age moyen | 40,6 | 34,8 | 48,8 | 43,1 |
 | Age médian | 39 | 31 | 50 | 43 |
@@ -4558,7 +4558,7 @@ Nous étudierons successivement, pour les secteurs analysés : le nombre d’ent
 <!-- tableau id=p152-t112 pages=152 -->
 Tableau 21 : Nombre d’entreprises analysées par secteur, en 2018 et 2022
 
-| Secteur | Année | Entreprises actives › (1) Nombre de Siren | Entreprises analysées › (2) Nombre de Siren | Entreprises analysées › (3) Nombre de structures |
+| Secteur | Année | Entreprises actives (1) Nombre de Siren | Entreprises analysées › (2) Nombre de Siren | Entreprises analysées › (3) Nombre de structures |
 | --- | --- | --- | --- | --- |
 |  | 2018 | 217 | 121 | 576 |
 | Anatomopathologie |  |  |  |  |

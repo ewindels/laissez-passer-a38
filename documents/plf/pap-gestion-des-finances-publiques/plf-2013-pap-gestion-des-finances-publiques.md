@@ -1188,7 +1188,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p040-t224 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-|  | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › de personnel | Autorisations d’engagement › Autres titres |  | Total | Crédits de paiement › de personnel | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement | Crédits de paiement › Autres titres | Total |
+|  | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › de personnel | Autorisations d’engagement › Autres titres |  | Total | Crédits de paiement › de personnel | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement | Crédits de paiement › Autres titres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  | 91 940 | 175 | 9 000 000 |  | 100 940 175 |  | 91 940 175 |  | 9 000 000 | 100 940 175 |
 | 02 | Fiscalité des PME |  |  | 1 737 342 | 227 | 64 150 000 |  | 1 801 492 227 |  | 1 737 342 227 |  | 65 130 000 | 1 802 472 227 |
@@ -3182,7 +3182,7 @@ P305 Stratégie économique et fiscale
 <!-- tableau id=p085-t184 pages=85 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Fiscalité des grandes entreprises | 100 940 175 | \+6 133 891 | \+3 725 569 | 110 799 635 | 84 665 893 |
 | 02 - Fiscalité des PME | 1 804 353 227 | \+529 896 870 | \+85 329 532 | 2 419 579 629 | 2 829 569 781 |
@@ -3698,7 +3698,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p102-t462 pages=102 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -4792,7 +4792,7 @@ FONCTION PUBLIQUE
 <!-- tableau id=p126-t171 pages=126 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Politique des finances publiques et analyse de la performance des politiques publiques | 36 951 074 |  | \+15 545 550 | 52 496 624 | 50 462 525 |
 | 04 - Modernisation de l’Etat | 47 643 456 |  | \+5 339 305 | 52 982 761 | 57 380 599 |
@@ -5392,7 +5392,7 @@ Les transferts affectant le programme 218 minorent les crédits hors titre 2 de 
 (ANSSI) sur le programme 129 « coordination du travail gouvernemental ». Concernant les dépenses de personnel, l’impact des différents transferts, notamment ceux relatifs aux programmes 155, 217 et 129, est de -0,61 M€ en AE=CP et de -10 ETPT. En outre, le programme 218 reçoit 14 ETPT en provenance des opérateurs Agence de services et de paiement (+13 ETPT) et France Agrimer (+1 ETPT), soit un solde net de +4 ETPT au titre des transferts. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p147-t617 pages=147 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -5424,7 +5424,7 @@ L’écart de 12,2 M€ entre le montant total des crédits ouverts et le montan
 <!-- tableau id=p148-t399 pages=148 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 74 | 27 | 6 | 113 | 39 |  | 6 | 39 |
 | Catégorie A | 205 | 44 | 6 | 195 | 104 |  | 6 | -10 |
@@ -6536,7 +6536,7 @@ matière économique et industrielle
 <!-- tableau id=p176-t158 pages=176 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Etat-major, médiation et politiques transversales | 346 883 367 | \+91 873 176 | -241 658 989 | 197 097 554 | 193 007 039 |
 | 02 - Expertise, audit, évaluation et contrôle | 67 751 208 | \+13 644 537 | 0 | 81 395 745 | 79 459 164 |
@@ -6961,7 +6961,7 @@ Mode de calcul : L'indicateur correspond à l’addition des droits et taxes red
 <!-- tableau id=p191-t254 pages=191 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 409 396 603 | 34 797 230 | 6 300 000 |  | 450 493 833 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 129 528 589 | 24 380 254 | 41 360 000 |  | 195 268 843 | 5 030 000 |
@@ -6976,7 +6976,7 @@ Mode de calcul : L'indicateur correspond à l’addition des droits et taxes red
 <!-- tableau id=p191-t486 pages=191 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 409 396 603 | 34 797 230 | 8 300 000 |  | 452 493 833 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 129 528 589 | 24 380 254 | 33 095 172 |  | 187 004 015 | 5 030 000 |
@@ -6996,7 +6996,7 @@ Mode de calcul : L'indicateur correspond à l’addition des droits et taxes red
 <!-- tableau id=p192-t255 pages=192 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 402 287 367 | 33 231 318 | 10 800 000 |  | 446 318 685 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 127 329 314 | 20 917 613 | 17 700 000 |  | 165 946 927 | 70 000 |
@@ -7012,7 +7012,7 @@ Mode de calcul : L'indicateur correspond à l’addition des droits et taxes red
 <!-- tableau id=p192-t499 pages=192 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 402 287 367 | 33 231 318 | 12 305 000 |  | 447 823 685 | 346 000 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 127 329 314 | 20 917 613 | 25 111 006 |  | 173 357 933 | 70 000 |
@@ -7075,7 +7075,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p194-t474 pages=194 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)-(4)-(0) |  |
 | Catégorie A+ | 314 | 180 |  | 0 | -131 | -3 | 32 461 043 |
@@ -7588,7 +7588,7 @@ Le tableau ci-dessous a pour objet de compléter la présentation des crédits p
 Les rattachements de crédits prévus au titre des fonds de concours ont été appréciés sur la base des rattachements de crédits constatés au cours des années antérieures ou sur la base des crédits attendus au titre de cofinancement communautaires. Ils sont les suivants :
 
 <!-- tableau id=p206-t183 pages=206 -->
-| Libellé |  | Action de › rattachement |  | Titre de › rattachement | PLF 2013 |
+| Libellé |  | Action de rattachement |  | Titre de rattachement | PLF 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Participation de gouvernements étrangers à la construction et au fonctionnement de bureaux de douanes à contrôles juxtaposés |  | 01 |  | 3 | 20 000 |
 | Participation de l'Union Européenne aux moyens de fonctionnement destinés à la lutte contre la fraude | 01 |  | 3 |  | 326 000 |
@@ -8329,7 +8329,7 @@ P205 Sécurité et affaires maritimes, pêche et aquaculture
 <!-- tableau id=p228-t184 pages=228 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 452 839 833 | \+138 516 726 | \+28 311 707 | 619 668 266 | 606 047 684 |
 | 03 - Préservation de la sécurité et de la sûreté de l’espace national et européen | 192 034 015 | \+43 471 575 | \+7 143 390 | 242 648 980 | 222 563 510 |
@@ -9079,7 +9079,7 @@ P166 JUSTICE JUDICIAIRE
 <!-- tableau id=p249-t158 pages=249 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Contrôles réglementaires | 20 500 000 |  | -20 500 000 | 0 | 0 |
 | 03 - Audits, expertises, diagnostics | 2 050 000 |  | -2 050 000 | 0 | 0 |
@@ -9926,7 +9926,7 @@ ENA : la subvention pour charges de service public de l’école nationale d’a
 <!-- tableau id=p274-t469 pages=274 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -10216,7 +10216,7 @@ financière
 <!-- tableau id=p280-t583 pages=280 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Formation des fonctionnaires | 78 878 796 |  | \+3 587 030 | 82 465 826 | 82 423 503 |
 | 02 - Action sociale interministérielle | 139 499 187 |  | \+2 452 778 | 141 951 965 | 149 867 139 |

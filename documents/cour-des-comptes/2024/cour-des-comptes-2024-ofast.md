@@ -1439,7 +1439,7 @@ L’appréciation du temps dévolu à la lutte contre les stupéfiants par l’O
 <!-- tableau id=p063-t101 pages=63 -->
 Tableau n° 5 : Estimation de la part d’activité « stupéfiants » des forces de sécurité intérieure
 
-| Service | Service |  | Effectifs consacrés › aux stupéfiants |
+| Service | Service |  | Effectifs consacrés aux stupéfiants |
 | --- | --- | --- | --- |
 | OFAST et CROSS |  |  |  |
 | OFAST central |  |  | 200 |

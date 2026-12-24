@@ -730,7 +730,7 @@ A - ... une augmentation uniforme de la valeur maximale de 10 %
 <!-- tableau id=p020-t106 pages=20 -->
 B - ... un relèvement du taux d’apport personnel minimal de 20 à 25 %
 
-|  | Ensemble de l’échantillon | Moins de › 30 ans | De 30 à › 34 ans | Classe d’âge De 35 à › 39 ans | De 40 à › 49 ans | De 50 ans et › plus |
+|  | Ensemble de l’échantillon | Moins de 30 ans | De 30 à 34 ans | Classe d’âge De 35 à 39 ans | De 40 à 49 ans | De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ménages non mobiles |  |  |  |  |  |  |
 | › Effectif simulé | 42 800 | 11 800 | 9 900 | 6 500 | 8 900 | 5 600 |
@@ -757,7 +757,7 @@ B - ... un relèvement du taux d’apport personnel minimal de 20 à 25 %
 <!-- tableau id=p020-t449 pages=20 -->
 C - ... un relèvement du taux d’effort maximal de 30 à 35 %
 
-|  | Ensemble de l’échantillon | Moins de › 30 ans | De 30 à › 34 ans | Classe d’âge De 35 à › 39 ans | De 40 à › 49 ans | De 50 ans et › plus |
+|  | Ensemble de l’échantillon | Moins de 30 ans | De 30 à 34 ans | Classe d’âge De 35 à 39 ans | De 40 à 49 ans | De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ménages non mobiles |  |  |  |  |  |  |
 | › Effectif simulé | - 7 200 | - 1 600 | - 1 500 | - 900 | - 1 200 | - 2 000 |

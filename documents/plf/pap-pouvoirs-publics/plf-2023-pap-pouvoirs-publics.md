@@ -1164,7 +1164,7 @@ Les principales dépenses sont la dotation versée à l’association pour la ge
 <!-- tableau id=p040-t132 pages=40 -->
 Contribution à l’évolution des aides à l’exercice du mandat parlementaire
 
-|  | Projet de budget 2023 › en € | Augmentation par rapport au budget réparti 2022 › en € | Contribution à l’évolution entre le budget réparti 2022 et le projet de budget 2023 › en points |
+|  | Projet de budget 2023 en € | Augmentation par rapport au budget réparti 2022 en € | Contribution à l’évolution entre le budget réparti 2022 et le projet de budget 2023 en points |
 | --- | --- | --- | --- |
 | 658110 - Fonctionnement des groupes politiques | 12 420 000 | 420 000 | 0,41 |
 | 658200 - Subvention AGAS | 71 000 000 | 6 140 000 | 5,93 |

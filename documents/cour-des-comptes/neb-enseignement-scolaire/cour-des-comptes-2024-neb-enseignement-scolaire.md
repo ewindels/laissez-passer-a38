@@ -1077,7 +1077,7 @@ La dépense en heures supplémentaires44 du MEN s’est élevée à 1 537,36 M�
 <!-- tableau id=p043-t105 pages=43 -->
 Tableau n° 19 :  les heures supplémentaires au MEN
 
-| Heures | 2022* › Dépenses en M€ | 2022* › Évaluation des contingents | 2023 › Dépenses en M€ | 2023 › Évaluation des contingents | 2024 › Dépenses en M€ | 2024 › Évaluation des contingents | Évolution › des dépenses 2022/2024 |
+| Heures | 2022* › Dépenses en M€ | 2022* › Évaluation des contingents | 2023 › Dépenses en M€ | 2023 › Évaluation des contingents | 2024 › Dépenses en M€ | 2024 › Évaluation des contingents | Évolution des dépenses 2022/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | HSA | 1 087,22 | 753 036 | 1 144,79 | 771 314 | 1 178,17 | 786 022 | 8,4 % |
 | HSE | 326,15 | 7 470 307 | 337,19 | 7 581 902 | 257,67 | 5 670 526 | -21,0 % |
@@ -2468,7 +2468,7 @@ COUR DES COMPTES
 <!-- tableau id=p104-t146 pages=104 -->
 Annexe n° 7 : la gestion des crédits mis en réserve
 
-| Prog. | AE › Prog. | Crédits LFI | Titre 2 | Titre 2 › Réserve initiale | Titre 2 › Surgels | Titre 2 › Dégels | Titre 2 | Titre 2 › Annulations › de crédits › gelés | Titre 2 | Titre 2 › Réserve › en fin de › gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres | Autres titres › Annulations › de crédits › gelés | Autres titres | Autres titres › Réserve › en fin de › gestion |
+| Prog. | AE › Prog. | Crédits LFI | Titre 2 | Titre 2 › Réserve initiale | Titre 2 › Surgels | Titre 2 › Dégels | Titre 2 | Titre 2 › Annulations de crédits gelés | Titre 2 | Titre 2 › Réserve en fin de gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres | Autres titres › Annulations de crédits gelés | Autres titres | Autres titres › Réserve en fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P 140 |  | 26 774,2 | 133,9 | 94,2 | 96,9 |  | 131,2 |  | 0,0 | 99,6 | 5,1 | 1,9 | 0,0 |  | 7,1 |  | 0,0 |
 |  | P 141 |  | 37 957,5 | 189,8 | 27,3 | 164,8 |  | 52,3 |  | 0,0 | 467,1 | 25,4 | 10,8 | 0,0 |  | 36,2 |  | 0,0 |

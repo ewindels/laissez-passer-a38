@@ -432,7 +432,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p018-t237 pages=18 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 569 633 640 | 487 638 819 |  | 569 633 640 | 487 638 819 |
 | › Rémunérations d’activité |  | 342 221 645 | 331 183 286 |  | 342 221 645 | 331 183 286 |
@@ -477,7 +477,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p019-t274 pages=19 -->
 DÉCRETS DE TRANSFERT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/05/2006 |  |  |  |  |  | 122 200 |  | 122 200 |
 | 28/11/2006 |  |  |  |  |  | 1 219 156 |  | 1 219 156 |
@@ -491,7 +491,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p019-t417 pages=19 -->
 DÉCRETS DE VIREMENT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 |  |  |  |  | 11 392 672 |  | 11 392 672 |  |
 <!-- /tableau -->
@@ -501,7 +501,7 @@ DÉCRETS DE VIREMENT
 <!-- tableau id=p019-t513 pages=19 -->
 DÉCRETS D’AVANCE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 1 500 167 |  | 1 500 167 |
 | 02/08/2006 |  |  |  |  |  |  |  |  |
@@ -514,7 +514,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p019-t644 pages=19 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 17 004 |  | 17 004 | 0 | 0 | 0 | 0 |
 | 31/03/2006 |  | 1 955 133 |  | 52 155 648 | 0 | 0 | 0 | 0 |
@@ -528,7 +528,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p020-t137 pages=20 -->
 OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/10/2006 | 0 | 130 105 | 0 | 130 105 |  |  |  |  |
 | 03/11/2006 | 0 | 87 | 0 | 87 |  |  |  |  |
@@ -547,7 +547,7 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- tableau id=p020-t341 pages=20 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 137 127 367 |  | 23 000 000 |  |  |  |  |
 <!-- /tableau -->
@@ -2127,7 +2127,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p061-t530 pages=61 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Prévision › Rémunérés par › le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par › le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ONERA |  |  | 1 882 |  |  |  | 1 879 |  |
 | Polytechnique |  |  | 805 |  |  |  | 780 |  |
@@ -2797,7 +2797,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p084-t274 pages=84 -->
 DÉCRETS DE TRANSFERT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/06/2006 |  |  |  |  |  | 38 040 000 |  | 28 560 000 |
 | 09/09/2006 |  | 16 000 000 |  | 16 000 000 |  |  |  |  |
@@ -2811,7 +2811,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p084-t417 pages=84 -->
 DÉCRETS DE VIREMENT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 |  |  |  |  | 10 300 000 |  | 10 300 000 |  |
 <!-- /tableau -->
@@ -2821,7 +2821,7 @@ DÉCRETS DE VIREMENT
 <!-- tableau id=p084-t513 pages=84 -->
 DÉCRETS D’AVANCE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 5 000 557 |  | 5 000 557 |
 | 02/08/2006 |  |  |  |  |  | 1 500 000 |  | 1 500 000 |
@@ -2834,7 +2834,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p084-t644 pages=84 -->
 DÉCRETS D’ANNULATION
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/03/2007 |  |  |  |  | 10 106 686 | 16 490 216 | 10 106 686 | 16 490 216 |
 <!-- /tableau -->
@@ -2844,7 +2844,7 @@ DÉCRETS D’ANNULATION
 <!-- tableau id=p084-t740 pages=84-85 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 23 891 840 |  | 23 891 840 | 0 | 0 | 0 | 0 |
 | 31/03/2006 |  | 75 675 799 |  | 328 515 142 | 0 | 0 | 0 | 0 |
@@ -2858,7 +2858,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p085-t209 pages=85-86 -->
 OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18/05/2006 | 0 | 31 856 | 0 | 31 856 |  |  |  |  |
 | 18/05/2006 | 0 | 1 216 | 0 | 1 216 |  |  |  |  |
@@ -2919,7 +2919,7 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- tableau id=p086-t233 pages=86 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 1 457 540 502 |  | 15 000 000 |  |  |  |  |
 <!-- /tableau -->
@@ -2934,7 +2934,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p087-t331 pages=87 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation › définitive › pour 2005 | Évaluation › initiale › pour 2006 › (PLF) | Évaluation › actualisée › pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120125 | Exonération du pécule d’incitation au départ anticipé versé au personnel militaire | 0 | 0 | suppression |
 |  | Nombre de bénéficiaires non déterminé |  |  |  |
@@ -3435,7 +3435,7 @@ Indicateur 5.3 : Taux de fidélisation du personnel militaire Les résultats son
 <!-- /tableau -->
 
 <!-- tableau id=p101-t345 pages=101 -->
-| Unité › jours | 2004 Réalisation › 90 (40) | 2005 Réalisation › 96 (40) | 2006 Prévision PAP 2006 › 96 (46) | 2006 Prévision PAP 2007 › 96 (46) | 2006 Réalisation › 96 (40) |
+| Unité jours | 2004 Réalisation › 90 (40) | 2005 Réalisation › 96 (40) | 2006 Prévision PAP 2006 › 96 (46) | 2006 Prévision PAP 2007 › 96 (46) | 2006 Réalisation › 96 (40) |
 | --- | --- | --- | --- | --- | --- |
 | Heures | 147 | 160 | 160 | 160 | 169 |
 | Heures | 168 | 171 | 180 | 180 | 175 |
@@ -6340,7 +6340,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p173-t530 pages=173 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Prévision › Rémunérés par › le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par › le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Académie de marine |  |  | 2 |  |  |  | 2 |  |
 | Totaux |  |  | 2 |  |  |  | 2 |  |
@@ -6741,7 +6741,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p186-t237 pages=186 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 894 984 951 | 794 669 866 |  | 894 984 951 | 794 669 866 |
 | › Rémunérations d’activité |  | 496 499 343 | 359 951 187 |  | 496 499 343 | 359 951 187 |
@@ -6788,7 +6788,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p187-t274 pages=187 -->
 DÉCRETS DE TRANSFERT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/06/2006 |  |  |  |  | 0 | 16 100 000 | 0 | 5 511 000 |
 | 30/06/2006 |  |  |  |  |  | 2 303 000 |  | 1 900 000 |
@@ -6804,7 +6804,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p187-t441 pages=187 -->
 DÉCRETS DE VIREMENT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 | 10 000 000 |  | 10 000 000 |  |  |  |  |  |
 <!-- /tableau -->
@@ -6814,7 +6814,7 @@ DÉCRETS DE VIREMENT
 <!-- tableau id=p187-t537 pages=187 -->
 DÉCRETS D’AVANCE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 2 000 223 |  | 2 000 223 |
 | 02/08/2006 |  |  |  |  |  | 1 500 000 |  | 1 500 000 |
@@ -6827,7 +6827,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p187-t668 pages=187 -->
 DÉCRETS D’ANNULATION
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/03/2007 |  |  |  |  |  | 202 742 |  | 202 742 |
 <!-- /tableau -->
@@ -6840,7 +6840,7 @@ DÉCRETS D’ANNULATION
 <!-- tableau id=p188-t137 pages=188 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 521 935 |  | 521 935 | 0 | 0 | 0 | 0 |
 | 31/03/2006 |  | 7 753 299 |  | 318 560 066 | 0 | 0 | 0 | 0 |
@@ -6851,7 +6851,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p188-t245 pages=188 -->
 OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18/05/2006 | 0 | 5 000 | 0 | 5 000 |  |  |  |  |
 | 18/05/2006 | 0 | 15 965 | 0 | 15 965 |  |  |  |  |
@@ -6882,7 +6882,7 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- tableau id=p188-t592 pages=188 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 817 212 257 |  |  |  |  |  | 97 000 000 |
 <!-- /tableau -->
@@ -7650,7 +7650,7 @@ Prévus en subvention de charges pour service public en construction budgétaire
 <!-- tableau id=p210-t270 pages=210 -->
 DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-|  | Opérations ou › Catégories de coût | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
+|  | Opérations ou Catégories de coût | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 2,939 | 2,939 | 2,777 |  |
 |  | Subvention à l'IRSN |  |  |  |  |
@@ -7884,7 +7884,7 @@ Les dépenses d'indemnisation des accidents du travail et maladies professionnel
 <!-- tableau id=p216-t526 pages=216 -->
 DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-|  | Rubrique | PLF | Prévision LFI | Consommation | Écart › consommation/LFI |
+|  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  | EPMES : SGA et organismes rattachés | 0,000 | 0,000 | -0,023 |  |
 | › AE (en M€) | Études de faisabilité | 0,203 | 0,203 | 0.490 |  |
@@ -8105,7 +8105,7 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- tableau id=p220-t628 pages=220 -->
 DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
-|  | Rubrique | PLF | Prévision LFI | Consommation | Écart › consommation/LFI |
+|  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  | Infrastructure – Logements civils et militaires |  | 78,887 | 83,760 |  |
 | › | Infrastructure - Fonds de consolidation |  | 8,171 | 6,981 |  |
@@ -8218,7 +8218,7 @@ L’exécution de dépenses en investissement s'explique de la façon suivante :
 <!-- tableau id=p223-t249 pages=223 -->
 DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
 
-|  | Rubrique | PLF | Prévision LFI | Consommation | Écart › consommation/LFI |
+|  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  | Fabrication |  | 0,000 | 0,000 |  |
 |  | Infrastructure |  | 833,010 | 771,629 |  |
@@ -8257,7 +8257,7 @@ CALENDRIER – DATES CLES
 <!-- tableau id=p224-t165 pages=224 -->
 Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programme | PLF | Prévision LFI | Consommation | Écart › consommation/LFI |
+|  | Programme | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  | PSP INFRA | 24,99 | 24,99 | 9,11 |  |
 | › AE | Transfert EMAT | 0,00 | 0,00 | 7,94 |  |
@@ -9500,7 +9500,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p258-t237 pages=258 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 1 011 997 530 | 1 020 533 708 |  | 1 011 997 530 | 1 020 533 708 |
 | › Rémunérations d’activité |  | 601 657 157 | 582 002 343 |  | 601 657 157 | 582 002 343 |
@@ -9544,7 +9544,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p259-t274 pages=259 -->
 DÉCRETS DE TRANSFERT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/06/2006 |  |  |  |  |  | 677 337 000 |  | 693 181 000 |
 | 09/09/2006 |  |  |  | 31 150 000 |  |  |  |  |
@@ -9560,7 +9560,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p259-t441 pages=259 -->
 DÉCRETS DE VIREMENT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 | 11 692 672 |  | 11 692 672 |  |  |  |  |  |
 <!-- /tableau -->
@@ -9570,7 +9570,7 @@ DÉCRETS DE VIREMENT
 <!-- tableau id=p259-t537 pages=259 -->
 DÉCRETS D’AVANCE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 27 103 018 |  | 27 103 018 |
 | 02/08/2006 |  |  |  |  |  | 500 000 |  | 500 000 |
@@ -9582,7 +9582,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p259-t656 pages=259 -->
 DÉCRETS D’ANNULATION
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/03/2007 |  |  |  |  |  | 392 048 |  | 392 048 |
 <!-- /tableau -->
@@ -9595,7 +9595,7 @@ DÉCRETS D’ANNULATION
 <!-- tableau id=p260-t137 pages=260 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 4 352 902 |  | 4 352 902 | 0 | 0 | 0 | 0 |
 | 31/03/2006 |  | 4 616 198 |  | 1 300 136 143 | 0 | 0 | 0 | 0 |
@@ -9606,7 +9606,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p260-t245 pages=260-261 -->
 OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18/05/2006 | 0 | 20 335 | 0 | 20 335 |  |  |  |  |
 | 18/05/2006 | 0 | 117 415 | 0 | 117 415 |  |  |  |  |
@@ -9663,7 +9663,7 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- tableau id=p261-t221 pages=261 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 14 930 741 996 |  | 284 630 000 |  |  |  |  |
 <!-- /tableau -->
@@ -10221,7 +10221,7 @@ Ainsi, par rapport à la LFI, la ressource du titre 2 HLPM du programme 146 « �
 <!-- tableau id=p277-t230 pages=277 -->
 EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
 
-| Numéro et intitulé de l'action/sous-action | Militaires › Officiers | Militaires › Sous-officiers | Militaires › Militaires du rang | Militaires › Volontaires | Militaires › Total militaires | Civils › Cat. A | Civils › Cat. B | Civils › Cat. C | Civils › Ouvriers d'État | Civils › Total civils | Total › général |
+| Numéro et intitulé de l'action/sous-action | Militaires › Officiers | Militaires › Sous-officiers | Militaires › Militaires du rang | Militaires › Volontaires | Militaires › Total militaires | Civils › Cat. A | Civils › Cat. B | Civils › Cat. C | Civils › Ouvriers d'État | Civils › Total civils | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Équipement de la composante interarmées | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 02 Équipement des forces terrestres | 175 | 271 | 33 | 1 | 480 | 13 | 30 | 73 | 157 | 273 | 753 |
@@ -10895,7 +10895,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- tableau id=p292-t165 pages=292 -->
 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 | AE | SOCRATE | 19,92 | 19,92 | 20,60 |  |
 | › | Autres | 27,88 | 27,88 | 35,23 |  |
@@ -15311,7 +15311,7 @@ CASA 235
 <!-- tableau id=p380-t291 pages=380 -->
 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  | CASA 235 | 0 | 0 | -0,46 |  |
 |  | AIRBUS | 4,77 | 4,77 | 1,53 |  |
@@ -15411,7 +15411,7 @@ Commentaire : la mise en service opérationnel du premier escadron air est inter
 Commentaires : Cf. § II. La livraison d’un avion prévue initialement en 2005 est intervenue en 2006. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 <!-- tableau id=p382-t338 pages=382 -->
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  | RAFALE | 576,42 | 576,41 | 659,72 |  |
 | › AE | RAFALE Post F3 | 9,17 | 9,16 | 22,77 |  |
@@ -15766,7 +15766,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- tableau id=p389-t220 pages=389 -->
 . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 0,00 | 0 | 0,05 | 0,05 |
 |  | PDL |  |  |  |  |
@@ -15966,7 +15966,7 @@ Néant. V – ASPECTS FINANCIERS
 <!-- tableau id=p393-t139 pages=393 -->
 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 0,51 | 0,51 | 5,24 | 4,73 |
 |  | SCCOA 1 |  |  |  |  |
@@ -16190,7 +16190,7 @@ Evénements Dates Programmes Jalons 2006 PAP RAP SDCA Livraison du 4
 <!-- tableau id=p397-t468 pages=397 -->
 . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 11,62 | 11,62 | 7,32 |  |
 |  | SDCA |  |  |  |  |
@@ -16412,7 +16412,7 @@ Commentaires : Le report de cinq mois de la qualification fonctionnelle de la na
 <!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p402-t113 pages=402 -->
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 4,87 | 4,87 | -1,96 |  |
 |  | RECO NG |  |  |  |  |
@@ -16495,7 +16495,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- tableau id=p404-t152 pages=404 -->
 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
-|  | Programmes | PLF | Prévision LFI | Consommation | Ecart › consommation/LFI |
+|  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 26,84 | 26,84 | 15,58 |  |
 |  | Matériels électroniques sol |  |  |  |  |

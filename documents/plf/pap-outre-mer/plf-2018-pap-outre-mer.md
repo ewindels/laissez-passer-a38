@@ -355,7 +355,7 @@ Les crédits indirects versés par le programme 216 au profit de la mission outr
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p016-t504 pages=16 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P123 – Conditions de vie outre-mer | 734 864 |  | \+9 905 | 744 770 | \+1,3 % |
 | › P123_01 – Logement | 228 115 |  | \+1 148 | 229 264 | \+0,5 % |
@@ -849,7 +849,7 @@ Le plafond d’emplois ministériel indiqué pour le programme 138 « Emploi Out
 <!-- tableau id=p033-t188 pages=33 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés › (ETPT ou effectifs physiques | Ratios effectifs gestionnaires / effectifs gérés › (ETPT ou effectifs physiques | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › ) 5 525 |
+| Ratios effectifs gestionnaires / effectifs gérés (ETPT ou effectifs physiques | Ratios effectifs gestionnaires / effectifs gérés (ETPT ou effectifs physiques | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › ) 5 525 |
 | --- | --- | --- |
 | Effectifs gérant | 93 | 1,68% |
 | administrant et gérant | 48 | 0,87% |

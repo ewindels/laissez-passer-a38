@@ -446,7 +446,7 @@ L'écart entre les crédits complets de la LFI et les dépenses complètes du RA
 <!-- tableau id=p018-t253 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 - Aide économique et financière au développement | 890 985 |  | \+4 581 | 895 565 | \+0,5 | 942 473 | -5 |
 | › 110_01 - Aide économique et financière multilatérale | 631 969 |  | \+1 242 | 633 211 | \+0,2 | 599 083 | \+5,7 |

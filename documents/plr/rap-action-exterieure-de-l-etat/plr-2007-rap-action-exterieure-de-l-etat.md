@@ -426,7 +426,7 @@ France.
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2006 | 265 662 599 | 145 988 523 | 1 090 000 | 3 703 437 | 416 444 559 | 418 752 059 |
 | + |  | Consommation 2006 | 237 024 529 | 116 551 826 | 2 244 950 | 4 413 887 |  | 360 235 192 |
@@ -449,7 +449,7 @@ France.
 <!-- tableau id=p018-t511 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2006 | 265 662 599 | 145 603 523 | 1 090 000 | 3 703 437 | 416 059 559 | 418 367 059 |
 | + |  | Consommation 2006 | 237 024 529 | 113 471 589 | 2 072 925 | 4 358 876 |  | 356 927 919 |
@@ -652,7 +652,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 108 868 832 | 104 153 351 | 115 412 232 | 106 452 169 | 123 612 867 |
 | 02 | Action européenne | 66 433 573 | 54 811 638 | 56 333 236 | 54 850 480 | 56 626 058 |
@@ -1168,7 +1168,7 @@ Ces crédits ont été pour partie annulés et pour partie dégelés en cours d�
 <!-- tableau id=p044-t156 pages=44 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 2 387 | 2 389 |  | 2 230 | -159 | 138 467 812 |
 | Titulaires et CDI dans le réseau | 1 562 | 1 709 |  | 1 564 | -145 | 205 810 472 |
@@ -1196,7 +1196,7 @@ Le rapport entre la consommation et la répartition initiale du plafond d’empl
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
-| EFFECTIF › corps | tranche d'âge › 20-25 | tranche d'âge › 25-30 | tranche d'âge › 30-35 | tranche d'âge › 35-40 | tranche d'âge › 40-45 | tranche d'âge › 45-50 | tranche d'âge › 50-55 | tranche d'âge › 55-60 | tranche d'âge › 60-65 | tranche d'âge › 65-70 | Total |
+| EFFECTIF corps | tranche d'âge › 20-25 | tranche d'âge › 25-30 | tranche d'âge › 30-35 | tranche d'âge › 35-40 | tranche d'âge › 40-45 | tranche d'âge › 45-50 | tranche d'âge › 50-55 | tranche d'âge › 55-60 | tranche d'âge › 60-65 | tranche d'âge › 65-70 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MP |  |  |  |  |  | 3 | 45 | 66 | 73 | 8 | 195 |
 | CAE |  | 32 | 78 | 97 | 129 | 150 | 123 | 117 | 59 | 6 | 791 |
@@ -2517,7 +2517,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p078-t462 pages=78 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de l’action diplomatique | 104 153 351 | \+11 258 881 | 115 412 232 | \+19 543 868 | -245 623 681 |
 | Action européenne | 54 811 638 | \+1 521 598 | 56 333 236 | \+1 004 577 | -24 248 993 |
@@ -2578,7 +2578,7 @@ L’écart total de +102,7 M€ entre la LFI 2007 (1 457 M€) et l’exécution
 <!-- tableau id=p080-t143 pages=80 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de l’action diplomatique | 115 412 232 |  | 115 412 232 | \+19 543 868 | -56 202 682 |
 | Action européenne | 56 333 236 |  | 56 333 236 | \+1 004 577 | -24 248 993 |
@@ -2800,7 +2800,7 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 <!-- tableau id=p090-t255 pages=90 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2006 | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
 | + |  | Consommation 2006 | 24 268 233 | 4 941 731 | 450 | 29 757 160 |  | 58 967 574 |
@@ -2819,7 +2819,7 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 <!-- tableau id=p090-t470 pages=90 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2006 | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
 | + |  | Consommation 2006 | 24 268 233 | 4 696 088 |  | 29 750 633 |  | 58 714 954 |
@@ -3012,7 +3012,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p095-t236 pages=95 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 28 180 220 | 27 964 543 | 0 | 19 479 010 | -1 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 103 230 254 | 103 961 966 | 141 571 537 | 76 179 863 | 114 770 243 |
@@ -3299,7 +3299,7 @@ Le nombre d’élèves scolarisés dans les établissements d’enseignement fra
 <!-- tableau id=p110-t224 pages=110 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action |  |  | Autorisations d’engagement | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) |  | y.c. FDC et ADP | Total › y.c. FDC et ADP | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › de personnel | Crédits de paiement › Autres titres › (*) | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action |  |  | Autorisations d’engagement | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) |  | y.c. FDC et ADP | Total y.c. FDC et ADP | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › de personnel | Crédits de paiement › Autres titres (*) | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Animation du réseau |  | Prévision LFI |  |  | 19 371 663 | 2 743 948 |  |  | 22 115 611 |  | 19 371 | 663 | 2 743 948 | 22 115 611 |
 | + |  | Consommation |  |  | 24 859 283 | 3 320 937 |  |  | 28 180 220 |  | 24 859 | 283 | 3 105 260 | 27 964 543 |
@@ -4016,7 +4016,7 @@ Précisions méthodologiques : En prévisions 2007 : 6 638 dont 6 514 décompté
 <!-- tableau id=p126-t587 pages=126 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Edufrance - Agence de promotion des formations et des échanges éducatifs et scientifiques (EDUFRANCE) | 15 | 22 |  |  | 13 | 22 |  |  | 11 | 27 |  |  |
@@ -4373,7 +4373,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p134-t453 pages=134 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Animation du réseau | 27 964 543 | -27 664 543 | 300 000 | 0 | -14 907 764 |
 | Langue et culture française, diversité linguistique et culturelle | 103 961 966 | \+19 976 712 | 123 938 678 | -2 417 752 | \+14 805 994 |
@@ -4395,7 +4395,7 @@ Au global sur le programme « Rayonnement culturel et scientifique », l’écar
 - un transfert de 1M€ vers le programme 151 au titre des bourses Major. Au niveau des dépenses par action, notamment leur lien avec l’activité et la performance font l’objet de commentaires détaillés par grand dispositif dans la partie « Justification au Premier Euro » (JPE) du présent document. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p135-t220 pages=135 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Animation du réseau | 300 000 | -300 000 | 0 | 0 | 0 |
 | Langue et culture française, diversité linguistique et culturelle | 123 938 678 | \+17 632 859 | 141 571 537 | -3 384 150 | -8 440 397 |
@@ -4587,7 +4587,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p146-t255 pages=146 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2006 | 144 948 470 | 15 269 374 |  | 20 430 626 | 180 648 470 | 180 813 470 |
 | + |  | Consommation 2006 | 138 618 828 | 32 040 757 | 4 153 928 | 10 376 242 |  | 185 189 755 |
@@ -4604,7 +4604,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p146-t441 pages=146 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2006 | 144 948 470 | 15 269 374 |  | 20 430 626 | 180 648 470 | 180 813 470 |
 | + |  | Consommation 2006 | 138 618 828 | 31 028 553 | 3 851 037 | 10 091 646 |  | 183 590 064 |
@@ -4795,7 +4795,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p151-t236 pages=151 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 239 509 546 | 236 669 931 | 280 321 009 | 210 932 362 | 272 239 005 |
 | 03 | Instruction des demandes de visa | 49 499 022 | 49 502 286 | 65 722 404 | 46 421 471 | 69 205 203 |
@@ -5436,7 +5436,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p173-t538 pages=173 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | OFPRA - Office français de protection des réfugiés et apatrides | 31 |  | 618 |  | 31 |  | 591 |  | 31 |  | 610 |  |
@@ -5584,7 +5584,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p177-t259 pages=177 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux Français à l’étranger | 236 669 931 |  | 236 669 931 | \+14 497 934 | \+53 079 867 |
 | Service public d’enseignement à l’étranger (ancien) |  |  |  |  |  |
@@ -5598,7 +5598,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 L’analyse des dépenses par action, notamment leur lien avec l’activité et la performance, fait l’objet de commentaires dans la partie « Justification au Premier Euro » (JPE) du présent document. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p177-t514 pages=177 -->
-| Intitulé de l’action |  | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action |  | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Offre d’un service public de qualité aux Français à l’étranger |  | 236 669 931 | \+43 651 078 | 280 321 009 | \+12 098 177 | \+408 835 |
 | Service public d’enseignement à l’étranger (ancien) |  |  |  |  |  |  |

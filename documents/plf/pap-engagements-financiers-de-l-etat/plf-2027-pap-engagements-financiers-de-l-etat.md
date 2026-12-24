@@ -270,7 +270,7 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p015-t169 pages=15-16 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2026 | 58 615 000 000 |  |  | 58 615 000 000 |  |  |
 | + | PLF 2027 | 72 373 000 000 | \+23,47 % |  | 72 373 000 000 | \+23,47 % |  |
@@ -730,7 +730,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p030-t236 pages=30 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 4 - Charges de la dette de l’État | LFI 2026 | 58 615 000 000 |  | 58 615 000 000 |  |
 | + | PLF 2027 | 72 373 000 000 |  | 72 373 000 000 |  |
@@ -1088,7 +1088,7 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 <!-- tableau id=p047-t267 pages=47 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP › attendus |
+| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -1103,7 +1103,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p047-t398 pages=47 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP › attendus |
+| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -1121,7 +1121,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p048-t236 pages=48 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 4 - Charges de la dette de l’État | LFI 2026 | 661 000 000 |  | 661 000 000 |  |
 | + | PLF 2027 | 561 000 000 |  | 561 000 000 |  |
@@ -1647,7 +1647,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p064-t236 pages=64 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 | 790 362 961 |  | 790 362 961 |  |
 | + | PLF 2027 | 1 120 547 282 |  | 1 120 547 282 |  |
@@ -1828,7 +1828,7 @@ Les appels en garantie au titre des prêts garantis par l’État (PGE) : L’É
 <!-- tableau id=p069-t141 pages=69 -->
 À fin mai 2026, l’encours des PGE octroyés est de 145,1 Md€. La répartition par taille d’entreprises était la suivante :
 
-| Taille | Nombre de bénéficiaires › Nombre | Nombre de bénéficiaires › Part dans le › total | Montants accordés › Encours › (Md€) | Montants accordés › Part dans le › total |
+| Taille | Nombre de bénéficiaires › Nombre | Nombre de bénéficiaires › Part dans le total | Montants accordés › Encours (Md€) | Montants accordés › Part dans le total |
 | --- | --- | --- | --- | --- |
 | Grandes entreprises (GE) | 59 | 0,01 % | 16,214 | 11,17 % |
 | Entreprises de taille intermédiaires (ETI) | 1 701 | 0,25 % | 20,364 | 14,03 % |
@@ -1841,7 +1841,7 @@ Les appels en garantie au titre des prêts garantis par l’État (PGE) : L’É
 <!-- tableau id=p069-t303 pages=69 -->
 La répartition par secteur d’activité était la suivante :
 
-| Secteur d’activité | Nombre de bénéficiaires › Nombre | Nombre de bénéficiaires › Part dans le › total | Montants accordés › Encours › (Md€) | Montants accordés › Part dans le › total |
+| Secteur d’activité | Nombre de bénéficiaires › Nombre | Nombre de bénéficiaires › Part dans le total | Montants accordés › Encours (Md€) | Montants accordés › Part dans le total |
 | --- | --- | --- | --- | --- |
 | AGRICULTURE SYLVICULTURE ET PÊCHE | 24 617 | 3,59 % | 1,89 | 1,30 % |
 | INDUSTRIES EXTRACTIVES | 268 | 0,04 % | 0,19 | 0,13 % |
@@ -2304,7 +2304,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p086-t236 pages=86 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 1 324 000 |  | 1 324 000 |  |
 | + | PLF 2027 | 1 331 200 |  | 1 331 200 |  |
@@ -2774,7 +2774,7 @@ Quelles que soient les prévisions concernant le nombre de virements, l’object
 <!-- tableau id=p106-t267 pages=106 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2027 |  |  |  |  |
 | 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 0 | 11 500 000 |
@@ -2788,7 +2788,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p106-t398 pages=106 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2027 |  |  |  |  |
 | 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 90 000 | 178 589 630 | 178 679 630 | 11 500 000 |
@@ -2805,7 +2805,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p107-t236 pages=107 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 |  |  | 90 000 |  |
 | + | PLF 2027 |  |  | 90 000 |  |
@@ -3045,7 +3045,7 @@ Le dispositif d’aide envisagé comprend également un mécanisme de préventio
 <!-- tableau id=p120-t267 pages=120 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -3060,7 +3060,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p120-t398 pages=120 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -3078,7 +3078,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p121-t236 pages=121 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | LFI 2026 |  |  |  |  |
 | PLF 2027 |  |  |  |  |
@@ -3486,7 +3486,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 <!-- tableau id=p139-t474 pages=139 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | LFI 2026 |  |  |  |  |
 | PLF 2027 |  |  |  |  |

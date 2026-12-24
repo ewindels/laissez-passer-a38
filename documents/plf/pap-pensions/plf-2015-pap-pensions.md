@@ -1220,7 +1220,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p039-t254 pages=39 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 582 500 000 | 300 000 | 42 582 800 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 062 400 000 | 100 000 | 10 062 500 000 |  |
@@ -1233,7 +1233,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p039-t429 pages=39 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 582 500 000 | 300 000 | 42 582 800 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 062 400 000 | 100 000 | 10 062 500 000 |  |
@@ -1251,7 +1251,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p040-t255 pages=40 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 050 700 000 | 400 000 | 42 051 100 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 119 300 000 | 100 000 | 10 119 400 000 |  |
@@ -1264,7 +1264,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p040-t429 pages=40 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 050 700 000 | 400 000 | 42 051 100 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 119 300 000 | 100 000 | 10 119 400 000 |  |
@@ -1445,7 +1445,7 @@ Les dépenses de pensions civiles, y compris pensionnés du secteur de l’ex-PT
 - effets cumulés de la réforme des retraites de 2010 et du décret du 2 juillet 2012 sur l’extension de l’accès à la retraite anticipée pour carrières longues : - 262 M€.
 
 <!-- tableau id=p044-t540 pages=44 -->
-| en M€ | en M€ | N = 2013 (RAP) | N = 2013 (RAP) | N = 2014 › (prévision › actualisée) | N = 2015 (PAP) | N = 2015 (PAP) |
+| en M€ | en M€ | N = 2013 (RAP) | N = 2013 (RAP) | N = 2014 (prévision actualisée) | N = 2015 (PAP) | N = 2015 (PAP) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Dépenses N-1 |  | 39 328 | 40 501 |  | 41 300 |
 |  | Dépenses non reconduites : sortants N-1 et rappels au titre des révisions N-1 |  | - 552 | - 550 |  | - 593 |
@@ -2315,7 +2315,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p070-t313 pages=70 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -2329,7 +2329,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p070-t535 pages=70 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->

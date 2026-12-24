@@ -1721,7 +1721,7 @@ Construction de l’indicateur : le pourcentage d’AFS (resp. de CP) accordés 
 Finalité : la convention d’objectifs et de gestion (COG) conclue entre l’État et l’assurance maladie pour la période 2014-2017 a défini des plans d’action nationaux pour renforcer la prévention de trois risques : les troubles musculo-squelettiques (TMS), l’exposition à certains facteurs cancérigènes, le risque de chute dans la construction Ces plans définissent un socle d’actions communes, au niveau régional. Leur mise en œuvre s’appuie sur des partenariats renforcés avec les autres acteurs de la prévention.
 
 <!-- tableau id=p045-t184 pages=45 -->
-| P › rogramme | I di t › n ca eur | I di t › n ca eur | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2015* | Valeur de l’indicateur › 2016* | Valeur de l’indicateur › 2017* | Ob tif › Objectif |
+| P rogramme | I di t n ca eur | I di t n ca eur | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2015* | Valeur de l’indicateur › 2016* | Valeur de l’indicateur › 2017* | Ob tif › Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduire les troubles musculo-squelettiques (TMS) | % d’établissements inscrits |  | 30 | 75 | 90 |  |  |
 | › | % d’établissements dont l’étape 1 (risques identifiés) est validée |  | 25 | 70 | 85 |  |  |

@@ -1223,7 +1223,7 @@ Au 31 décembre 2017 :
 <!-- tableau id=p039-t592 pages=39 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 13 SATT 2 expérimentations | 859,8 | 859,8 | 519,2 |
 | 5 CVT | 49,4 | 49,4 | 20,9 |
@@ -1314,7 +1314,7 @@ Suite à ce bilan, le 16 septembre 2016, le financement de la deuxième période
 <!-- tableau id=p043-t154 pages=43 -->
 INDICATEURS DE RESULTAT ET DE REALISATION DES CVT (HORS CVT VALORISATION SUD) EN 2017
 
-| Indicateurs d'activités | Valeur › mesurée › année 2017 |
+| Indicateurs d'activités | Valeur mesurée année 2017 |
 | --- | --- |
 | Nombre d'études menées par les CVT | 28 |
 | Nombre d'évènements organisés par le CVT (en propre ou avec d'autres structures) | 27 |
@@ -1376,7 +1376,7 @@ Le programme NFC, valorisant notamment la propriété intellectuelle développé
 <!-- tableau id=p044-t700 pages=44 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | France Brevets et FSPI | 149,9 | 50,0 | 50,0 |
 <!-- /tableau -->
@@ -2219,7 +2219,7 @@ Les conventions de préfinancement des 4 premiers lauréats ont été signées e
 <!-- tableau id=p065-t419 pages=65 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | RHU - 24 projets | 185,4 | 110,3 | 52,6 |
 <!-- /tableau -->
@@ -2250,7 +2250,7 @@ Un quatrième avenant à la convention IHU a a permis à l’ANR de confier les 
 <!-- tableau id=p066-t381 pages=66 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUlN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | FABS - 5 projets | 340,0 | 50,2 | 26,0 |
 <!-- /tableau -->
@@ -2304,7 +2304,7 @@ Campus
 <!-- tableau id=p067-t400 pages=67 -->
 Saclay
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 49 opérations | 988,1 | 859,9 | 599,5 |
 <!-- /tableau -->
@@ -2538,7 +2538,7 @@ Dans le domaine des satellites :
 <!-- tableau id=p073-t495 pages=73 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Satellites - 4 projets | 266,0 | 241,9 | 196,8 |
 | Lanceurs - 4 projets | 272,5 | 271,2 | 267,7 |
@@ -2682,7 +2682,7 @@ Les projets se déroulent conformément à ce qui avait été envisagé, à l’
 <!-- tableau id=p078-t345 pages=78 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | Aéronef du futur | 1 | 215,0 | 215,0 | 133,3 |
 | Démonstrateurs technologiques aéronautiques (PIA 1 et 2) | 15 | 2 143,4 | 2 134,9 | 1 826,7 |
@@ -2731,7 +2731,7 @@ Débuté en 2010, le projet a mobilisé jusqu’à 600 personnes au sein du CEA 
 <!-- tableau id=p079-t485 pages=79 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | ASTRID | 626,6 | 626,6 | 512,8 |
 <!-- /tableau -->
@@ -2758,7 +2758,7 @@ Les indicateurs du programme « Réacteur de 4e génération ASTRID » ont été
 <!-- tableau id=p080-t362 pages=80 -->
 INDICATEURS DE SUIVI DE L’ACTION (2016)
 
-| Type › d’indicateur | Indicateur | Indicateur | Valeur mesurée | Valeur cible |
+| Type d’indicateur | Indicateur | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- | --- |
 |  |  | AVP1 | 100 % | 100 % |
 | › Réalisation | Respect de l’échéancier des études | AVP2 | 100 % | 100 % |
@@ -2803,7 +2803,7 @@ La divergence du réacteur est désormais fixée à 2022.
 <!-- tableau id=p081-t458 pages=81 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Réacteur Jules Horow itz | 248,4 | 248,4 | 209,0 |
 <!-- /tableau -->
@@ -2832,7 +2832,7 @@ La quasi-totalité de la réalisation est contractualisée (≥ 97 %). Les trava
 <!-- tableau id=p082-t565 pages=82 -->
 INDICATEURS DE SUIVI DE L’ACTION ( 2016)
 
-| Type › d’indicateur | Indicateur | Valeur mesurée › 2010 : mise en service de la clôture du chantier, | Valeur cible |
+| Type d’indicateur | Indicateur | Valeur mesurée › 2010 : mise en service de la clôture du chantier, | Valeur cible |
 | --- | --- | --- | --- |
 |  |  | contractualisation des derniers lots, réalisation du radier supérieur de l’unité nucléaire | 90 % |
 | › |  | 2011 : mise en place de la pièce de supportage du | Reporté à 2012 |
@@ -2895,7 +2895,7 @@ L’appel à projets a également permis de soutenir des projets de recherche fo
 <!-- tableau id=p084-t182 pages=84 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 32 projets | 62,6 | 61,9 | 23,7 |
 <!-- /tableau -->
@@ -2952,7 +2952,7 @@ L’opérateur de cette action est l’agence nationale de la recherche (ANR).
 <!-- tableau id=p085-t499 pages=85 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 22 projets | 65,5 | 59,5 | 39,3 |
 <!-- /tableau -->
@@ -3015,7 +3015,7 @@ Compte tenu de ces résultats, la convention État-CEA a été amendée, afin d�
 <!-- tableau id=p087-t504 pages=87 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 1 projet | 63,0 | 63,0 | 63,0 |
 <!-- /tableau -->
@@ -3088,7 +3088,7 @@ Concernant l’action PIA 2 « Internats de la réussite », l’appel à projet
 <!-- tableau id=p090-t251 pages=90 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Internats d'excellence | 407,4 | 381,9 | 267,2 |
 | Internats de la réussite | 14,0 | 12,6 | 0,0 |
@@ -3174,7 +3174,7 @@ Ce processus qualitatif permet de porter un regard critique régulier sur les pr
 <!-- tableau id=p092-t182 pages=92 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant attribué engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant attribué engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 46 projets | 90,3 | 88,7 | 58,2 |
 <!-- /tableau -->
@@ -3190,7 +3190,7 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 <!-- tableau id=p092-t568 pages=92 -->
 INDICATEURS DE SUIVI DE L’ACTION (2015 et 2016)
 
-| Indicateur de réalisation › Projets lauréats répondant principalement à l’objectif | Valeur › mesurée | Valeur cible › 50 % - la moitié de la sélection en nombre de |
+| Indicateur de réalisation › Projets lauréats répondant principalement à l’objectif | Valeur mesurée | Valeur cible › 50 % - la moitié de la sélection en nombre de |
 | --- | --- | --- |
 |  | 60 % |  |
 | de dynamique territoriale |  | projets |
@@ -3263,7 +3263,7 @@ Le Gestionnaire d’Accès aux Ressources (GAR) est en phase de déploiement, av
 <!-- tableau id=p095-t551 pages=95 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | AAP e-FRAN | 23 | 20,1 | 12,2 | 12,2 |
 | INEE - autres volets | 7 | 229,7 | 224,9 | 216,7 |
@@ -3367,7 +3367,7 @@ Au 30 juin 2018, plus de 39 projets ont été livrés et 34 sont en cours de fin
 <!-- tableau id=p099-t182 pages=99 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | Hébergement | 85 | 179,5 | 179,1 | 117,8 |
 | Modernisation de l'appareil de formation | 79 | 244,7 | 239,7 | 148,2 |
@@ -3438,7 +3438,7 @@ Au total, sur les 33 projets sélectionnés pour l’action PFPE, la grande majo
 <!-- tableau id=p101-t194 pages=101 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 33 projets | 106,5 | 93,6 | 20,8 |
 <!-- /tableau -->
@@ -3497,7 +3497,7 @@ L’appel à projets soutient le développement d’initiatives exemplaires ayan
 <!-- tableau id=p102-t664 pages=102 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 19 projets | 92,2 | 92,2 | 43,3 |
 <!-- /tableau -->
@@ -3734,7 +3734,7 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€) Démonstrateurs (y comp
 <!-- tableau id=p108-t682 pages=108 -->
 Fonds Ecotechnologie
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | Fonds Ecotech | 14 | 150,0 | 93,6 | 92,1 |
 <!-- /tableau -->
@@ -3747,7 +3747,7 @@ Fonds Ecotechnologie
 <!-- tableau id=p109-t136 pages=109 -->
 Smart grids
 
-| M€ | PIA | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | PIA | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- |
 | Systèmes électriques intelligents | 1 | 25 | 113,9 | 113,9 | 67,6 |
 | Eranet Smart Grid Plus - spécificités françaises | 2 | 1 | 0,7 | 0,7 | 0,1 |
@@ -3945,7 +3945,7 @@ Concernant les fonds propres, le Fonds « Ville de demain », fonds d’amorçag
 <!-- tableau id=p115-t240 pages=115 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Ville de demain | 512,0 | 460,7 | 230,0 |
 <!-- /tableau -->
@@ -4009,7 +4009,7 @@ L’action s’est déployée principalement au travers de 3 AAP thématiques : 
 <!-- tableau id=p117-t344 pages=117 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | Aide aux investissements pour les ferries propres | 4 | 15,2 | 15,2 | 15,2 |
 | Construction automobile allègement et structure | 4 | 16,3 | 16,3 | 10,9 |
@@ -4173,7 +4173,7 @@ Ce dispositif de prêts a permis d’accompagner plusieurs projets de PME, mais 
 <!-- tableau id=p122-t300 pages=122 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 4 projets | 15,7 | 15,6 | 14,3 |
 <!-- /tableau -->
@@ -4273,7 +4273,7 @@ Cette action, dont l’EPIC Bpifrance est à la fois opérateur et bénéficiair
 <!-- tableau id=p125-t182 pages=125 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Recapitalisation | 140,0 | 140,0 | 140,0 |
 | Oseo industrie | 365,3 | 365,3 | 365,3 |
@@ -4293,7 +4293,7 @@ Cette action, gérée par OSEO (Bpifrance Financement), est entièrement décais
 <!-- tableau id=p125-t402 pages=125 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Refinancement | 1 000 | 1 000 | 1 000 |
 <!-- /tableau -->
@@ -4337,7 +4337,7 @@ L’engagement total représente 508 M€ de dotations consommables, pour les pr
 <!-- tableau id=p126-t205 pages=126 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Prêts verts PIA 1 | 326,8 | 326,8 | 326,8 |
 | Garanties PIA 1 | 53,0 | 53,0 | 49,0 |
@@ -4391,7 +4391,7 @@ Au total, le dispositif ARI a accompagné à hauteur de 300 M€ depuis sa créa
 <!-- tableau id=p127-t194 pages=127 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 129 projets | 299,3 | 299,3 | 254,8 |
 <!-- /tableau -->
@@ -4438,7 +4438,7 @@ S’agissant du volet « Filières stratégiques » 37 projets ont été sélect
 <!-- tableau id=p128-t344 pages=128 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Filières | 115,9 | 91,8 | 59,4 |
 | Garanties | 451,0 | 451,0 | 451,0 |
@@ -4495,7 +4495,7 @@ Le Fonds national d’amorçage (FNA) est opérationnel (règlement signé et so
 <!-- tableau id=p129-t586 pages=129 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant souscrit › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant souscrit consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 29 fonds sélectionnés | 600 | 556,5 | 291,4 |
 <!-- /tableau -->
@@ -4590,7 +4590,7 @@ Au 30 juin 2018, 67 projets ont été sélectionnés. Le programme « PSPC » a 
 <!-- tableau id=p132-t582 pages=132 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | PSPC PIA 1 | 266,7 | 232,4 | 158,5 |
 | PSPC PIA 2 | 285,7 | 320,1 | 129,8 |
@@ -4654,7 +4654,7 @@ Les prêts PCA sont distribués par Bpifrance depuis 2016.
 <!-- tableau id=p134-t484 pages=134 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Garanties | 10,5 | 10,5 | 10,5 |
 | Subventions | 0,4 | 0,4 | 0,4 |
@@ -4693,7 +4693,7 @@ L’action « PFMI » a permis de sélectionner 3 projets de plateformes. Le fin
 <!-- tableau id=p135-t619 pages=135 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | PFMI | 14,4 | 14,4 | 9,6 |
 <!-- /tableau -->
@@ -4764,7 +4764,7 @@ L’engagement total représente 80,1 M€ essentiellement engagés sous forme d
 <!-- tableau id=p137-t342 pages=137 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 148 projets | 80,1 | 79,9 | 79,8 |
 <!-- /tableau -->
@@ -4839,7 +4839,7 @@ Cette action comporte deux volets :
 <!-- tableau id=p139-t374 pages=139 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 20 fonds sélectionnés | 650 | 577 | 195,2 |
 <!-- /tableau -->
@@ -4915,7 +4915,7 @@ L’engagement total pour l’ensemble des projets est de 970 M€ de dotations 
 <!-- tableau id=p141-t414 pages=141 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | THD | 970,0 | 868,2 | 309,5 |
 <!-- /tableau -->
@@ -5024,7 +5024,7 @@ Le programme TSN a ainsi permis la mise en place de nouvelles organisations opé
 <!-- tableau id=p145-t501 pages=145 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | FCPR FSN PME | 46 | 300,0 | 197,7 | 194,6 |
 | Territoires de soin numérique | 5 | 78,0 | 78,0 | 72,2 |
@@ -5035,7 +5035,7 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 <!-- tableau id=p145-t625 pages=145 -->
 Partie des appels à projets « Usages Subventions et avances remboursables » transférée à la Bpifrance :
 
-| M€ | Montant attribué (décidé) › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant attribué (décidé) consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Usages et technologies du numérique (342 projets) | 874,7 | 874,7 | 569,1 |
 <!-- /tableau -->
@@ -5158,7 +5158,7 @@ Ces prêts sont d’un montant compris entre 0,2 M€ et 3 M€ remboursables su
 <!-- tableau id=p149-t461 pages=149 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Prêts numériques | 26,8 | 26,8 | 26,8 |
 | Garanties | 34,5 | 34,5 | 34,5 |
@@ -5233,7 +5233,7 @@ Un appel à projets a été lancé le 23 décembre 2014 et clos le 27 février 2
 <!-- tableau id=p151-t676 pages=151 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Nombre de projets | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
 | 18 projets | 18 | 19,2 | 19,2 | 11,4 |
 <!-- /tableau -->
@@ -5307,7 +5307,7 @@ En 2015, les appels à projets de l’action FISO ont été ouverts pour 6 régi
 <!-- tableau id=p154-t287 pages=154 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 31/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 31/06/2018 |
 | --- | --- | --- | --- |
 | 440 projets (PRI et FISO) | 49,5 | 48,2 | 40,7 |
 <!-- /tableau -->
@@ -5344,7 +5344,7 @@ L’action « Projets industriels d’avenir » (PIAVE) a vocation à permettre 
 <!-- tableau id=p155-t374 pages=155 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | PIAVE fonds SPI - 11 projets | 700,0 | 234,6 | 161,7 |
 | PIAVE aides d'Etat - 99 projets | 272,5 | 265,0 | 85,1 |
@@ -5385,7 +5385,7 @@ C’est un dispositif apprécié des entreprises et qui a trouvé sa cible avec 
 <!-- tableau id=p156-t404 pages=156 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Prêts pour la compétitivité industrielle | 179,3 | 179,3 | 179,3 |
 | Garanties | 48,6 | 48,6 | 48,6 |
@@ -5438,7 +5438,7 @@ Afin d’encourager les investissements des PME et des ETI dans des projets d’
 <!-- tableau id=p158-t171 pages=158 -->
 Financements engagés ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Prêts robotiques | 299,5 | 299,5 | 299,5 |
 | Garanties | 34,5 | 34,5 | 34,5 |
@@ -5483,7 +5483,7 @@ L’action « French Tech » (initialement, « quartiers numériques ») vise à
 <!-- tableau id=p159-t194 pages=159 -->
 ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 29 projets | 209,7 | 91,1 | 55,4 |
 <!-- /tableau -->
@@ -5573,7 +5573,7 @@ Le cluster de Crolles - Grenoble, associant notamment le site de STMicroelectron
 <!-- tableau id=p161-t652 pages=161 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Nano 2017 | 273,8 | 273,8 | 273,8 |
 <!-- /tableau -->
@@ -5590,7 +5590,7 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 <!-- tableau id=p162-t196 pages=162 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant souscrit › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant souscrit consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 3 fonds sélectionnés | 75 | 20,0 | 2,1 |
 <!-- /tableau -->
@@ -5673,7 +5673,7 @@ Lors du comité de pilotage d’avril 2018, il a été décidé d’employer les
 <!-- tableau id=p164-t379 pages=164 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 135 projets | 101,6 | 97,2 | 78,9 |
 <!-- /tableau -->
@@ -5753,7 +5753,7 @@ S’agissant du volet « Maîtrise des technologies nucléaires », doté de 1 6
 <!-- tableau id=p167-t638 pages=167 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | Maîtrise des technologies nucléaires | 1 696,1 | 1 696,1 | 1 696,1 |
 <!-- /tableau -->
@@ -5776,7 +5776,7 @@ S’agissant du volet « Maîtrise des technologies spatiale », doté de 172 M�
 <!-- tableau id=p168-t293 pages=168 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 1 projet | 171,9 | 171,9 | 171,9 |
 <!-- /tableau -->
@@ -5794,7 +5794,7 @@ S’agissant du volet « Maîtrise des technologies duales d’intérêt pour la
 <!-- tableau id=p168-t518 pages=168 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | CEA | 22,5 | 22,5 | 22,5 |
 | CNES | 109,5 | 109,5 | 109,5 |
@@ -5835,7 +5835,7 @@ Au 30 juin 2017, dans le cadre des appels à projets lancés depuis 2015 :
 <!-- tableau id=p169-t610 pages=169 -->
 AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
-| M€ | Montant engagé › consommable | Montant contractualisé › consommable | Décaissement au 30/06/2018 |
+| M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | 247 projets | 119,6 | 116,8 | 42,2 |
 <!-- /tableau -->

@@ -2856,7 +2856,7 @@ organisations suivant 3 axes principaux :
 <!-- tableau id=p124-t130 pages=124 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en millions d'euros) | Exécution 2024 › (AE=CP) | LFI 2025 › (AE = CP) | PLF 2026 › (AE = CP) |
+| Organisations internationales › (en millions d'euros) | Exécution 2024 (AE=CP) | LFI 2025 (AE = CP) | PLF 2026 (AE = CP) |
 | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |
 | › International Holocaust Remembrance Alliance (IHRA) | 0,060 | 0,060 | 0,060 |
@@ -2891,7 +2891,7 @@ A ce stade de l’année 2025, 633 820€ ont été alloués à 15 projets cultu
 <!-- tableau id=p126-t132 pages=126 -->
 Détail des subventions dans le domaine culturel
 
-| Associations › (en millions d'euros) | Associations › (en millions d'euros) | Exécution 2024 › (AE=CP) | Exécution 2024 › (AE=CP) | Prévision 2025 › (AE=CP) | Prévision 2025 › (AE=CP) |
+| Associations › (en millions d'euros) | Associations › (en millions d'euros) | Exécution 2024 (AE=CP) | Exécution 2024 (AE=CP) | Prévision 2025 (AE=CP) | Prévision 2025 (AE=CP) |
 | --- | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |
 | › EVEIL - Atelier "Identité et diversité culturelle en Europe" |  |  | 0,005 |  | 0,005 |
@@ -4568,7 +4568,7 @@ septdecies du code général des impôts.
 <!-- tableau id=p187-t157 pages=187 -->
 Chapitre 2. Les dépenses fiscales
 
-| N° | Dispositif |  |  | 2024 › (données › PAP › 2026) |  | 2025 › (données › PAP › 2026) |  | 2026 › (données › PAP › 2026) |
+| N° | Dispositif |  |  | 2024 (données › PAP › 2026) |  | 2025 (données › PAP › 2026) |  | 2026 (données › PAP › 2026) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DIRECTION GENERALE DU PATRIMOINE |  |  | 258 |  | 288 |  | 283 |  |
 | 175 - Patrimoines |  |  | 258 |  | 288 |  | 283 |  |

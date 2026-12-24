@@ -11302,7 +11302,7 @@ Précisions méthodologiques
 Ci-dessus : émissions de gaz à effet de serre par habitant incluant le bilan net des puits et sources d’émissions induites par les changements d’usage des terres (en tonnes équivalent carbone/habitant (tCO2eq/hab)). Pour les émissions « Réalisation 2017 », ce sont les chiffres de l’inventaire provisoire dit « Proxy 2017 » du Citepa de juillet 2018 qui ont été utilisés. Pour les émissions 2018, 2019, et pour la cible 2020, ce sont les projections des émissions réalisées dans le cadre de la mise à jour de la Stratégie Nationale Bas Carbone et les projections démographiques de l’INSEE qui ont été utilisées. Cet indicateur peut être utilement complété par les deux indicateurs suivants :
 
 <!-- tableau id=p332-t550 pages=332 -->
-|  | Unité › tCO2eq/hab | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Prévision |
+|  | Unité tCO2eq/hab | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Émissions de gaz à effet de serre par habitant (hors usage des terres, leurs changements et la foresterie) non couvertes par le système communautaire d’échange de quotas d’émissions (ESD). |  | 5,36 | 5,37 | 4,88 | 5,17 | 5,07 | 4,98 |
 | b) Émissions de gaz à effet de serre par habitant (hors usage des terres, leurs changements et la foresterie : ESD + ETS). |  | 6,88 | 6,96 | 6,25 | 6,70 | 6,58 | 6,45 |

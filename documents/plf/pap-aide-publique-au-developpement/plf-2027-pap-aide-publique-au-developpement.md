@@ -249,7 +249,7 @@ Cet indicateur se mesure selon la moyenne des frais généraux consolidés au p�
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 – Aide économique et financière au développement | LFI 2026 | 1 301 608 758 |  |  | 1 238 281 282 |  |  |
 | + | PLF 2027 | 678 408 758 | -47,88 % |  | 1 090 913 775 | -11,90 % |  |
@@ -446,7 +446,7 @@ Par ailleurs, l’Afrique subsaharienne reste la priorité géographique premiè
 <!-- tableau id=p024-t136 pages=24 -->
 Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2025)
 
-| Institutions | Année | Pays les moins avancés › (PMA) | Afrique subsaharienne › (ASS) |
+| Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
 | Association internationale de développement (Banque Mondiale) | 2025 | 64,5 % | 71,3 % |
 | + | 2024 | 58 % | 60,4 % |
@@ -733,7 +733,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p031-t236 pages=31 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 7 430 000 |  | 7 430 000 |  |
 | + | PLF 2027 | 4 930 000 |  | 4 930 000 |  |
@@ -1355,7 +1355,7 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 <!-- tableau id=p059-t267 pages=59 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 › PLF 2027 | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2026 › PLF 2027 | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | 01 – Renforcement des fonds propres de l'Agence française de développement | 0 | 100 000 000 | 100 000 000 | 0 |
 |  | 0 | 115 000 000 | 115 000 000 | 0 |
@@ -1368,7 +1368,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p059-t400 pages=59 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 › PLF 2027 | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2026 › PLF 2027 | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | 01 – Renforcement des fonds propres de l'Agence française de développement | 0 | 100 000 000 | 100 000 000 | 0 |
 |  | 0 | 115 000 000 | 115 000 000 | 0 |
@@ -1384,7 +1384,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p060-t236 pages=60 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement |  |  |  |  |  |
 | 7 - Dépenses d’opérations financières | LFI 2026 | 100 000 000 |  | 100 000 000 |  |
@@ -1975,7 +1975,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p078-t236 pages=78 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 3 496 972 |  | 11 107 659 |  |
 | + | PLF 2027 | 16 637 710 |  | 23 425 036 |  |
@@ -2865,7 +2865,7 @@ Une lettre d’intention, à cet égard, a été signée lors du déplacement du
 <!-- tableau id=p114-t267 pages=114 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -2880,7 +2880,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p114-t398 pages=114 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -2898,7 +2898,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p115-t236 pages=115 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | LFI 2026 |  |  |  |  |
 | PLF 2027 |  |  |  |  |
@@ -3077,7 +3077,7 @@ Eu égard aux conséquences environnementales majeures associées, ce programme 
 <!-- tableau id=p124-t267 pages=124 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -3092,7 +3092,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p124-t398 pages=124 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2026 |  |  |
 | PLF 2027 |  |  |
@@ -3110,7 +3110,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p125-t236 pages=125 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 | 1 843 685 704 |  | 738 000 000 |  |
 | + | PLF 2027 | 887 151 885 |  | 738 000 000 |  |

@@ -793,7 +793,7 @@ Précisions méthodologiques Les données proviennent, pour la France, du Centre
 <!-- tableau id=p025-t116 pages=25 -->
 Taux standardisés* de mortalité prématurée (décès avant 65 ans pour 100 000 personnes)
 
-|  |  |  | Taux |  | standardisés | standardisés | standardisés |  |  | Hommes | Hommes | Hommes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  |  |  | Taux |  | standardisés | standardisés | standardisés |  | standardisés |  | Femmes | Femmes | Femmes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  | Taux | standardisés | Total › standardisés | Total › standardisés | standardisés |
+|  |  |  | Taux |  | standardisés | standardisés | standardisés |  |  | Hommes | Hommes | Hommes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  |  |  | Taux |  | standardisés | standardisés | standardisés |  | standardisés |  | Femmes | Femmes | Femmes |  | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) | dont 15-24 ans** (taux bruts) |  | Taux | standardisés | Total standardisés | Total standardisés | standardisés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2003 |  |  |  |  |  | 349,2 |  |  |  |  |  |  |  |  |  | 75,1 |  |  |  |  |  |  |  |  |  | 151,3 |  |  |  |  |  |  |  |  |  |  | 25,2 |  |  |  |  | 248,6 |  |
 | 2004 |  |  |  |  |  | 327,7 |  |  |  |  |  |  |  |  |  | 70,3 |  |  |  |  |  |  |  |  |  | 146,1 |  |  |  |  |  |  |  |  |  |  | 24,7 |  |  |  |  | 235,3 |  |
@@ -1679,7 +1679,7 @@ Précisions méthodologiques Le taux de recours annuel aux soins (ville ou hôpi
 <!-- tableau id=p043-t112 pages=43 -->
 Honoraires totaux des médecins libéraux (issue de l’activité libérale)
 
-|  | 2010 | Honoraires totaux (en euros courants) | Honoraires totaux (en euros courants) › 2011 | Honoraires totaux (en euros courants) › 2012 | Honoraires totaux (en euros courants) › 2013 | Honoraires totaux (en euros courants) › 2014 | Honoraires totaux (en euros courants) › 2015 | Évolution › annuelle › moyenne › 2010-2015 | Effectifs et structure en 2015 | Part des dépassements en 2015 |
+|  | 2010 | Honoraires totaux (en euros courants) | Honoraires totaux (en euros courants) › 2011 | Honoraires totaux (en euros courants) › 2012 | Honoraires totaux (en euros courants) › 2013 | Honoraires totaux (en euros courants) › 2014 | Honoraires totaux (en euros courants) › 2015 | Évolution annuelle moyenne › 2010-2015 | Effectifs et structure en 2015 | Part des dépassements en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Omnipraticien |  | 131 277 | 138 473 | 137 691 | 143 620 | 146 207 | 150 500 | 2,8 % | 58 763 | 3 % |
 | secteur 1 |  | 132 484 | 139 990 | 139 082 | 145 272 | 147 900 | 152 314 | 2,8 % | 90 % | 0 % |
@@ -2459,7 +2459,7 @@ Les évolutions comparées des périodes 2008 à 2010 (+2,5 %,+4,9 %,+8,3 %) et 
 <!-- tableau id=p059-t255 pages=59 -->
 Taux d’évolution annuel des admissions de 2006 à 2015
 
-| Nature de l’affection | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Évolution › annuelle › moyenne › 2006/ › 2011 | Évolution › annuelle › moyenne › 2011/ › 2015 |
+| Nature de l’affection | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Évolution annuelle moyenne › 2006/ › 2011 | Évolution annuelle moyenne › 2011/ › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30 Tumeur maligne | -0,2 % | 5,7 % | 1,1 % | 1,4 % | 3,7 % | 4,4 % | -1,6 % | 1,3 % | 3,1 % | 5,7 % | 3,3 % | 2,1 % |
 | › 8 Diabète | 5,5 % | 14,8 % | 4,0 % | 2,4 % | 10,4 % | -1,8 % | 1,9 % | 1,1 % | -0,3 % | 5,0 % | 5,8 % | 1,9 % |
@@ -2645,7 +2645,7 @@ Pour les autres pathologies, traitements ou états de santé identifiés le coû
 <!-- tableau id=p065-t279 pages=65 -->
 Effectifs et couts moyens annuels, décomposés par grands postes de dépenses, en 2014 pour différentes pathologies et évolution sur la période 2012-2014
 
-|  | Effectifs | Coût total moyen en 2014 | Structure des coûts moyens › soins de ville | Structure des coûts moyens › Hospitali -sations | Structure des coûts moyens › prestations en espèces | Évolution › annuelle mo enneducoût › y moyen 2012-2014 |
+|  | Effectifs | Coût total moyen en 2014 | Structure des coûts moyens › soins de ville | Structure des coûts moyens › Hospitali -sations | Structure des coûts moyens › prestations en espèces | Évolution annuelle mo enneducoût y moyen 2012-2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pathologies cardio-neurovasculaires | 3 641 133 | 3 684 € | 41 % | 52 % | 7 % | 0,5 % |
 | dont pathologies cardiovasculaires aigues | 318 814 | 10 383 € | 13 % | 84 % | 3 % | 1,7 % |
@@ -3718,7 +3718,7 @@ Résultats : d’après les enquêtes nationales de santé réalisées en milieu
 <!-- tableau id=p101-t437 pages=101 -->
 Prévalences de la surcharge pondérale et de l’obésité chez l’enfant et l’adolescent1
 
-|  | Année de l'enquête |  | Surcharge › pondérale (a+b) | Surpoids (a) | Obésité (b) | Objectif |
+|  | Année de l'enquête |  | Surcharge pondérale (a+b) | Surpoids (a) | Obésité (b) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enfants de grande section de maternelle (GSM) | 1999-2000 | 14,4 |  | 10,5 | 3,9 | Stabilisation voire réduction |
 | › | 2005-2006 | 12,4 |  | 9,2 | 3,2 |  |
@@ -4416,7 +4416,7 @@ Si globalement la part des patients infectés est restée stable (5 %), des évo
 <!-- pied-page: Programme "Maladie" • 123 -->
 
 <!-- tableau id=p123-t055 pages=123 -->
-| Catégorie d'établissement de santé | Patients | 2006 › Effectif | 2006 › Infectés › (toutes IN) › Effectif | 2006 › Infectés › (toutes IN) › En % | Patients | 2012 › Effectif | 2012 › Infectés › (toutes IN) › Effectif | 2012 › Infectés › (toutes IN) › En % | Évolution* (%) | Objectif |
+| Catégorie d'établissement de santé | Patients | 2006 › Effectif | 2006 › Infectés (toutes IN) › Effectif | 2006 › Infectés (toutes IN) › En % | Patients | 2012 › Effectif | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) › En % | Évolution* (%) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR/CHU |  | 52 129 | 3 424 | 6,6 |  | 49 534 | 3 716 | 7,5 | 14,2 |  |
 | CH/CHG |  | 114 172 | 5 776 | 5,1 |  | 103 613 | 5 238 | 5,1 | -0,1 |  |
@@ -4921,7 +4921,7 @@ Actualisation des dispositifs pour 2016 : le 22 décembre 2015 ont été signés
 <!-- tableau id=p137-t465 pages=137 -->
 Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
-| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 › juin-07 › 31 déc. | 2008 › juin-08 › 31 déc. | 2009 › juin-09 › 31 déc. | 2010 › juin-09 › 31 déc. | 2011 › juin-10 › 31 déc. | 2012 › juin-11 › 31 déc. | 2013 › juin-12 › 31 déc. | 2014 › juin-13 › 31 déc. | 2015 › juin-14 › 31 déc. |
+| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 juin-07 › 31 déc. | 2008 juin-08 › 31 déc. | 2009 juin-09 › 31 déc. | 2010 juin-09 › 31 déc. | 2011 juin-10 › 31 déc. | 2012 juin-11 › 31 déc. | 2013 juin-12 › 31 déc. | 2014 juin-13 › 31 déc. | 2015 juin-14 › 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif de substitution conventionnel | 80,0 %* | 82,9 % | 82,0 % | 80,0 % | 80,0 % | 85,0 % | 85,0 % | 85,0 % | 85,0 % |
 | › Part des génériques dans le répertoire | 81,7 % | 82,0 % | 77,2 % | 78,9 % | 76,3 % | 83,4 % | 81,8 % | 83,2 % | 83,2 % |
@@ -5509,7 +5509,7 @@ Il s’agit là, de mettre en perspective la diversité des prises en charge pou
 <!-- tableau id=p155-t345 pages=155 -->
 Évolution entre 2010 et 2015 des sorties vers les autres services hospitaliers ou médico-sociaux des patients hospitalisés soins aigus
 
-|  | Sorties vers : | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Évolution annuelle › 2011- › 2010 | Évolution annuelle › 2012- › 2011 | Évolution annuelle › 2013- › 2012 | Évolution annuelle › 2014- › 2013 | Évolution annuelle › 2014- › 2015 |
+|  | Sorties vers : | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Évolution annuelle › 2011-2010 | Évolution annuelle › 2012-2011 | Évolution annuelle › 2013-2012 | Évolution annuelle › 2014- › 2013 | Évolution annuelle › 2014- › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | SSR | 441 007 | 447 377 | 459 026 | 466 443 | 472 422 | 483 156 | 1 % | 3 % | 2 % | 1 % | 2 % |
 |  | SLD | 39 462 | 37 815 | 39 306 | 39 661 | 37 807 | 37 815 | -4 % | 4 % | 1 % | -5 % | 0 % |
@@ -5677,7 +5677,7 @@ Finalité : une des composantes de l’efficience du système de santé est sa p
 Résultats : le niveau du résultat comptable observé sur le compte de résultat principal, en pourcentage des produits, des établissements publics de santé (hors syndicats interhospitaliers et groupements de coopération sanitaires) pour la période 2008-2015, des établissements privés à but non lucratif et à but lucratif pour la période 2008-2014 (NB : pour les cliniques privées (ex-OQN), l’indicateur utilisé est la rentabilité économique – voir le paragraphe « Construction de l’indicateur »).
 
 <!-- tableau id=p160-t290 pages=160 -->
-| Résultat comptable en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH ex-hôpitaux-locaux CHS dont privés non lucratif Centre de lutte contre le cancer Autres EBNL | 2008 › -0,9 -1,0 -1,8 -0,6 2,0 0,4 -0,2 0,2 -0,2 | 2009 › -0,7 -0,8 -1,8 -0,3 2,2 0,5 -0,2 0 -0,3 | 2010 › -0,8 -0,8 -1,4 -0,6 1,5 0,3 -0,7 -0,3 -0,8 | 2011 › -0,8 -0,9 -1,3 -0,8 0,9 0,4 -0,4 -0,3 -0,4 | 2012 › -0,2 -0,2 -0,5 -0,2 1,1 0,3 -0,3 -0,5 -0,2 | 2013 › -0,4 -0,5 -0,7 -0,4 0,5 -0,2 -0,2 -0,8 0 | 2014 › -0,6 -0,6 -0,7 -0,6 0,6 0,0 -0,7 -0,5 -0,7 | 2015* › n.d. -0,9 -1,2 -0,8 -0,6 0,2 n.d. n.d. n.d. | Objectif › >0 |
+| Résultat comptable en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH ex-hôpitaux-locaux CHS dont privés non lucratif Centre de lutte contre le cancer Autres EBNL | 2008 › -0,9 -1,0 -1,8 -0,6 2,0 0,4 -0,2 0,2 -0,2 | 2009 › -0,7 -0,8 -1,8 -0,3 2,2 0,5 -0,2 0 -0,3 | 2010 › -0,8 -0,8 -1,4 -0,6 1,5 0,3 -0,7 -0,3 -0,8 | 2011 › -0,8 -0,9 -1,3 -0,8 0,9 0,4 -0,4 -0,3 -0,4 | 2012 › -0,2 -0,2 -0,5 -0,2 1,1 0,3 -0,3 -0,5 -0,2 | 2013 › -0,4 -0,5 -0,7 -0,4 0,5 -0,2 -0,2 -0,8 0 | 2014 › -0,6 -0,6 -0,7 -0,6 0,6 0,0 -0,7 -0,5 -0,7 | 2015* n.d. -0,9 -1,2 -0,8 -0,6 0,2 n.d. n.d. n.d. | Objectif › >0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cliniques privées (ex-OQN) | 2,1 | 2,1 | 2 | 2,6 | 1,8 | 2,2 | 3,6 | n.d. |  |
 
@@ -5733,7 +5733,7 @@ Finalité : la marge brute permet de mesurer l’excédent dégagé par l’expl
 Résultats : le tableau ci-dessous donne l’évolution de la marge brute d’exploitation, en pourcentage des produits courants, des établissements publics de santé (hors syndicats interhospitaliers et groupements de coopération sanitaires) pour la période 2008-2015, des établissements privés à but non lucratif et des cliniques privées (approché par le taux d’excédent brut d’exploitation) pour la période 2008-2015.
 
 <!-- tableau id=p162-t290 pages=162 -->
-| Marge brute d'exploitation en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH Ex-Hôpitaux-locaux CHS dont privés non lucratif Centres de lutte contre le cancer Autre EBNL | 2008 › 6,3 6,4 5,2 7,1 9,8 5,6 5,4 7,4 5,0 | 2009 › 6,8 7,0 5,8 7,9 10,3 6,2 5,3 7,1 4,9 | 2010 › 6,7 7,0 6,2 7,5 10,3 6,4 4,8 6,8 4,3 | 2011 › 7,1 7,4 7,2 7,6 9,6 6,4 5,0 7,2 4,5 | 2012* › 7,2 7,5 7,7 7,5 8,9 5,9 5,3 6,5 5,0 | 2013 › 6,6 7,0 7,1 7,1 8,2 5,5 4,5 6,2 4,2 | 2014 › 6,2 6,5 6,2 6,7 8,0 5,5 4,5 7,0 4,0 | 2015** › n.d. 6,1 5,8 6,2 7,9 5,9 n.d. n.d. n.d. | Objectif › Progression |
+| Marge brute d'exploitation en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH Ex-Hôpitaux-locaux CHS dont privés non lucratif Centres de lutte contre le cancer Autre EBNL | 2008 › 6,3 6,4 5,2 7,1 9,8 5,6 5,4 7,4 5,0 | 2009 › 6,8 7,0 5,8 7,9 10,3 6,2 5,3 7,1 4,9 | 2010 › 6,7 7,0 6,2 7,5 10,3 6,4 4,8 6,8 4,3 | 2011 › 7,1 7,4 7,2 7,6 9,6 6,4 5,0 7,2 4,5 | 2012* › 7,2 7,5 7,7 7,5 8,9 5,9 5,3 6,5 5,0 | 2013 › 6,6 7,0 7,1 7,1 8,2 5,5 4,5 6,2 4,2 | 2014 › 6,2 6,5 6,2 6,7 8,0 5,5 4,5 7,0 4,0 | 2015** n.d. 6,1 5,8 6,2 7,9 5,9 n.d. n.d. n.d. | Objectif › Progression |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cliniques privées (ex-OQN) | 5,9 | 6,1 | 6,1 | 5,7 | 5,6 | 6,5 | 7,1 | n.d. |  |
 
@@ -5950,7 +5950,7 @@ L’objectif pertinent en matière de recours contre tiers serait une hausse des
 <!-- tableau id=p171-t241 pages=171 -->
 Résultats : l’évolution des montants récupérés au titre des recours contre tiers est la suivante (en millions d’euros) :
 
-| M€ courants | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Part des régimes 2015 |  | Taux moyen de › recouvrement › 2015* | Objectif | Objectif |
+| M€ courants | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Part des régimes 2015 |  | Taux moyen de recouvrement › 2015* | Objectif | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAMTS | 643 | 508 | 466 | 677 | 565 | 671 | 86,4 % |  | 0,4 % |  |  |
 | MSA - salariés | 17,3 | 12,3 | 17,8 | 16,0 | 18,1 | 18,6 | 2,4 % |  | 0,4 % |  |  |

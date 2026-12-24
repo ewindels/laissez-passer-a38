@@ -680,7 +680,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p031-t254 pages=31 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale (nouveau) | 42 800 000 | 7 200 000 | 50 000 000 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 30 000 000 |  | 30 000 000 |  |
@@ -694,7 +694,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p031-t461 pages=31 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale (nouveau) | 42 800 000 | 7 200 000 | 50 000 000 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 30 000 000 |  | 30 000 000 |  |

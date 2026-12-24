@@ -157,7 +157,7 @@ personnalisée au logement) 8
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
 <!-- tableau id=p009-t206 pages=9 -->
-| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables › administratifs › portant les › politiques à › titre principal | Page |
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables administratifs portant les politiques à titre principal | Page |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |  |  |
 | › | 1-1 - Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale | Réduction des écarts de niveau de vie | DREES | DSS |  | 46 |
@@ -819,7 +819,7 @@ Indicateur n° 1-1 : Niveau de vie des ménages avant et après impôt sur le re
 Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la configuration familiale ainsi que l’importance de la compensation financière des coûts liés à la présence d’enfants dans le ménage induite par le quotient familial, les prestations familiales, les aides au logement et les minima sociaux. Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2009 comme suit :
 
 <!-- tableau id=p046-t262 pages=46 -->
-|  | Niveau de › vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation › avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen-taire du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › impact supplémen-taire de la PPE et de la TH | Niveau de vie de › référence médian après impôts | Impact des prestations › impact des prestations familiales | Impact des prestations › impact supplémen-taire du rSa « activité » et de la prime de solidarité active | Impact des prestations › impact supplémen-taire des aides au logement et des minima sociaux | Niveau › de vie final médian | Objectif |
+|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation › avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen-taire du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › impact supplémen-taire de la PPE et de la TH | Niveau de vie de référence médian après impôts | Impact des prestations › impact des prestations familiales | Impact des prestations › impact supplémen-taire du rSa « activité » et de la prime de solidarité active | Impact des prestations › impact supplémen-taire des aides au logement et des minima sociaux | Niveau de vie final médian | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Couples |  |  |  |  |  |  |  |  |  |  |
 | sans enfant | 100 |  |  |  | 95,4 |  |  |  | 95,5 |  |
@@ -880,7 +880,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p050-t378 pages=50 -->
 Rapport inter-déciles des distributions de niveaux de vie avant et après transferts
 
-|  | avec 1 enfant | couples › avec 2 enfants | avec 3 enfants ou plus | parent › isolé avec un enfant | Objectif |
+|  | avec 1 enfant | couples avec 2 enfants | avec 3 enfants ou plus | parent isolé avec un enfant | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Niveau de vie de référence | 3,7 | 4,1 | 6,5 | 18,3 |  |
 | Niveau de vie après IR sans quotient familial | 3,4 | 3,7 | 5,8 | 16,7 |  |
@@ -1014,7 +1014,7 @@ Source : CNAF - FILEAS. Champ : ménages du parc locatif ou en accession à la p
 Indicateur n° 3-1 : Indicateur sur l’offre en modes de garde 1er sous-indicateur : évolution de la capacité théorique d'accueil par les modes de garde formels pour 100 enfants de moins de 6 ans Finalité : l’indicateur cherche à mesurer la capacité théorique d’accueil (ou offre d’accueil) en modes de garde « formels » (c'est-à-dire réalisée par des personnes extérieures à l’entourage : accueil collectif, crèches familiales, crèches parentales, assistants maternels, salariés à domicile, écoles préélémentaires) pour les enfants âgés de moins de six ans. L’un des objectifs européens des lignes directrices intégrées pour la croissance et l’emploi est de permettre à davantage de femmes de rejoindre le marché du travail. Afin de permettre cette conciliation entre vie familiale et vie professionnelle, l’Union européenne affiche l’ambition de rendre les structures de garde disponibles pour au moins 90 % des enfants âgés de trois à six ans à l’âge de la scolarité obligatoire, et pour au moins un tiers des enfants de moins de trois ans. Résultats : les indicateurs sont présentés pour des enfants âgés de moins de 3 ans et pour des enfants âgés de 3 à 6 ans (âge de la scolarisation obligatoire en France) dans le tableau suivant :
 
 <!-- tableau id=p058-t352 pages=58 -->
-| Nombre de places d'accueil pour 100 enfants | Ancienne série › 2002 | Ancienne série › 2003 | Ancienne série › 2004 | Ancienne série › 2005 | Ancienne série › 2006 | Nouvelle série › 2006 | Nouvelle série › 2007 | Nouvelle série › 2008 | Objectif 2010 › (Union | Objectif 2011 › (France) |
+| Nombre de places d'accueil pour 100 enfants | Ancienne série › 2002 | Ancienne série › 2003 | Ancienne série › 2004 | Ancienne série › 2005 | Ancienne série › 2006 | Nouvelle série › 2006 | Nouvelle série › 2007 | Nouvelle série › 2008 | Objectif 2010 (Union | Objectif 2011 (France) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | européenne) * |  |
 | de moins de 3 ans (hors jardins d'enfants) | 41,0 | 41,6 | 43,0 | 44,6 |  |  |  |  |  |  |

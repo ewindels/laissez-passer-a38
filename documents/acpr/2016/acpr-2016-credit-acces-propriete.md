@@ -265,7 +265,7 @@ Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobili
 <!-- entete-page: Effet sur la sélection -->
 
 <!-- tableau id=p021-t060 pages=21 -->
-| PTZ › LTV | (1) › Income diff. › -0.128*** › (0.008) | (2) › Income diff. › 0.025*** › (0.015) | (3) › LTI › 0.111*** › (0.018) | (4) › LTI › -0.027*** › (0.035) | (5) › LTV › 0.686*** › (0.002) |
+| PTZ › LTV | (1) › Income diff. › -0.128*** (0.008) | (2) › Income diff. › 0.025*** (0.015) | (3) › LTI › 0.111*** (0.018) | (4) › LTI › -0.027*** (0.035) | (5) › LTV › 0.686*** (0.002) |
 | --- | --- | --- | --- | --- | --- |
 | Observations | 117 614 | 117 614 | 117 614 | 117 614 | 117 614 |
 | R-squared | 0.336 | 0.656 | 0.280 | 0.375 | 0.444 |
@@ -293,7 +293,7 @@ Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobili
 <!-- tableau id=p022-t190 pages=22 -->
 ′′          (3)
 
-| LTV | (1) › Income diff. › -0.186*** › (6.993) | (2) › LTI › 0.162** › (6.729) |
+| LTV | (1) › Income diff. › -0.186*** (6.993) | (2) › LTI › 0.162** (6.729) |
 | --- | --- | --- |
 | Observations | 117 614 | 117 614 |
 | ZIP-code FE | yes | yes |
@@ -331,7 +331,7 @@ Niveau du code postal pour calculer des taux de croissance 1. Du PTZ à l’acti
 <!-- pied-page: 25 -->
 
 <!-- tableau id=p025-t081 pages=25 -->
-| PTZ | (1) › Credit volume › 0.131*** › (0.042) | (2) › Number of loans › 0.068* › (0.038) | (3) › Average credit size › 0.052*** › (0.020) |
+| PTZ | (1) › Credit volume › 0.131*** (0.042) | (2) › Number of loans › 0.068* (0.038) | (3) › Average credit size › 0.052*** (0.020) |
 | --- | --- | --- | --- |
 | Observations | 7 242 | 7 242 | 7 242 |
 | ZIP-code FE | yes | yes | yes |
@@ -374,7 +374,7 @@ Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit -
 <!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t075 pages=27 -->
-| Average credit size › Credit volume | (1) › House prices › 0.754*** › (0.205) | (2) › House prices › 0.299** › (0.134) | (3) › House prices |
+| Average credit size › Credit volume | (1) › House prices › 0.754*** (0.205) | (2) › House prices › 0.299** (0.134) | (3) › House prices |
 | --- | --- | --- | --- |
 | Number of loans |  |  | 0.575 |
 |  |  |  | (0.423) |

@@ -205,7 +205,7 @@ Le présent projet de loi de finances pour 2016 prend par ailleurs en compte, su
 <!-- tableau id=p009-t630 pages=9 -->
 La hausse du coût des contentieux (hors recettes) est détaillée dans le tableau ci-dessous :
 
-| Dépenses en niveau › (Md€) › OPCVM | 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2014 › Exécution › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2015 › LFI Révisé du PLF › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 1,75 0,1 0,2 0,3 | 2016 › PLF › 1,75 0,1 0,2 0,3 |
+| Dépenses en niveau (Md€) › OPCVM | 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2014 › Exécution › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2015 › LFI Révisé du PLF › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 1,75 0,1 0,2 0,3 | 2016 › PLF › 1,75 0,1 0,2 0,3 |
 | --- | --- | --- | --- | --- | --- |
 | Précompte |  |  |  |  |  |
 | De Ruyter |  |  |  |  |  |
@@ -2659,7 +2659,7 @@ Dans le présent PLF, l’évaluation pour 2015 des remboursements et dégrèvem
 - 0,4 Md€ pour les remboursements à opérer au titre du précompte). Au total, les prévisions de dépenses s’établissent comme suit :
 
 <!-- tableau id=p076-t297 pages=76 -->
-| Dépenses en niveau › (Md€) › OPCVM | 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2014 › Exécution › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2015 › LFI Révisé du PLF › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 1,75 0,1 0,2 0,3 | 2016 › PLF › 1,75 0,1 0,2 0,3 |
+| Dépenses en niveau (Md€) › OPCVM | 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2014 › Exécution › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2015 › LFI Révisé du PLF › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 1,75 0,1 0,2 0,3 | 2016 › PLF › 1,75 0,1 0,2 0,3 |
 | --- | --- | --- | --- | --- | --- |
 | Précompte |  |  |  |  |  |
 | De Ruyter |  |  |  |  |  |
@@ -6078,7 +6078,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 A la fin 2014, les sommes à recouvrer sont encaissées à hauteur de 18,5 % pour les créances mises en recouvrement au cours de cette même année. Par ailleurs, 26,7 % des rappels de 2013 sont recouvrés au 31 décembre 2014. Quant aux créances plus anciennes, elles sont, au 31 décembre 2014, recouvrées à concurrence de 30,8 % pour les prises en charge de 2011 et 26,0 % pour celles de 2012.
 
 <!-- tableau id=p202-t334 pages=202 -->
-| Année de mise Sommes mises en en recouvrement recouvrement | Année de mise Sommes mises en en recouvrement recouvrement | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Apurement : a) encaissements b) admissions en non-valeurs › 2011 | Apurement : a) encaissements b) admissions en non-valeurs › 2012 | Apurement : a) encaissements b) admissions en non-valeurs › 2013 | Apurement : a) encaissements b) admissions en non-valeurs › 2014 | Apurement : a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise Sommes mises en en recouvrement recouvrement | Année de mise Sommes mises en en recouvrement recouvrement | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Apurement : a) encaissements b) admissions en non-valeurs › 2011 | Apurement : a) encaissements b) admissions en non-valeurs › 2012 | Apurement : a) encaissements b) admissions en non-valeurs › 2013 | Apurement : a) encaissements b) admissions en non-valeurs › 2014 | Apurement : a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2011 | 3057 | 163 | 2894 | a) 606 b) 119 | a) 174 b) 169 | a) 82 b) 269 | a) 30 b) 243 | 892 800 | 30,8 | 1203 |
@@ -6094,7 +6094,7 @@ A la fin 2014, les sommes à recouvrer sont encaissées à hauteur de 18,5 % pou
 <!-- tableau id=p202-t548 pages=202 -->
 Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2011 à 2014.
 
-| Année de mise Sommes mises en en recouvrement recouvrement | Année de mise Sommes mises en en recouvrement recouvrement | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Apurement : a) encaissements b) admissions en non-valeurs › 2011 | Apurement : a) encaissements b) admissions en non-valeurs › 2012 | Apurement : a) encaissements b) admissions en non-valeurs › 2013 | Apurement : a) encaissements b) admissions en non-valeurs › 2014 | Apurement : a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise Sommes mises en en recouvrement recouvrement | Année de mise Sommes mises en en recouvrement recouvrement | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Apurement : a) encaissements b) admissions en non-valeurs › 2011 | Apurement : a) encaissements b) admissions en non-valeurs › 2012 | Apurement : a) encaissements b) admissions en non-valeurs › 2013 | Apurement : a) encaissements b) admissions en non-valeurs › 2014 | Apurement : a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2011 | 5368 | 399 | 4969 | a) 1325 b) 39 | a) 350 b) 55 | a) 1 976 b) 70 | a) 54 b) 55 | 3705 219 | 74,6 | 1045 |

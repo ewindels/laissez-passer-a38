@@ -3220,7 +3220,7 @@ Le compte de résultat analytique 2016 de France Médias Monde se présente comm
 <!-- tableau id=p098-t190 pages=98 -->
 France Médias Monde Compte de résultat analytique - réel 2016 (Conseil d'administration du 25 avril 2017)
 
-| (montants en millions d'euros) › fav/(défav) | 2016 2016 budget budget › CA 15.12.15 retraité (*) | (A) › 2015 réel › retraité (*) | (B) › 2016 réel | (B) - › Evolution R2015 - R2016 › M€ › fav/(défav) | (A) › Evolution R2015 - R2016 › % › fav/(défav) |
+| (montants en millions d'euros) › fav/(défav) | 2016 2016 budget budget › CA 15.12.15 retraité (*) | (A) › 2015 réel retraité (*) | (B) › 2016 réel | (B) - › Evolution R2015 - R2016 › M€ fav/(défav) | (A) › Evolution R2015 - R2016 › % fav/(défav) |
 | --- | --- | --- | --- | --- | --- |
 | PRODUITS | 254,60 253,21 | 250,68 | 252,95 | 2,27 | 0,9% |
 | Dotations publiques | 244,00 244,00 | 242,00 | 244,04 | 2,04 | 0,8% |

@@ -436,7 +436,7 @@ Source des données : cours de bourse, données budgétaires pour les dividendes
 <!-- tableau id=p020-t475 pages=20 -->
 Dividendes perçus par l'État actionnaire (en Md€ par exercice budgétaire) :
 
-| Exercice budgétaire | 2005 | 2006 | 2007 › (*) | 2008 › (*) | 2009 › (*) | 2010 › (*) | 2011 › (*) | 2012 › (*) | 2013 › (*) | 2014 › (*) | 2015 › Prév |
+| Exercice budgétaire | 2005 | 2006 | 2007 (*) | 2008 (*) | 2009 (*) | 2010 (*) | 2011 (*) | 2012 (*) | 2013 (*) | 2014 (*) | 2015 › Prév |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes en numéraire ** | 1,4 | 2,9 | 4,8 | 5,6 | 3,3 | 4,3 | 4,4 | 3,2 | 4,2 | 4,1 | 3,7 |
 | Dividendes en actions | - | - | - | - | 2,2 | 0,1 | - | 1,4 | 0,2 | - | - |

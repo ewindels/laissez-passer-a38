@@ -2846,7 +2846,7 @@ En 2021, les allègements généraux rebondiraient sous l’effet de la reprise,
 <!-- tableau id=p065-t071 pages=65 -->
 Tableau 1 ● Synthèse
 
-|  | 2018 | 2019 | % | 2020 (p) | en › % | millions d’euros › 2021 (p) | millions d’euros › % |
+|  | 2018 | 2019 | % | 2020 (p) | en % | millions d’euros › 2021 (p) | millions d’euros › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MALADIE | 14 726 | 32 583 | \++ | 30 807 | -5,5 | 31 920 | 3,6 |
 | Allègements généraux | 11 599 | 30 133 | \++ | 27 064 | -10,2 | 29 431 | 8,7 |
@@ -4827,7 +4827,7 @@ Source : EU-SILC, 2018
 Encadré 1 ● Focus sur le coût de la garde pour les familles monoparentales des pays de l’OCDE La garde des enfants en bas âge est l’une des difficultés auxquelles les familles monoparentales sont particulièrement confrontées. En effet, par définition, les parents isolés n’ont pas l’opportunité de distribuer les tâches de la vie quotidienne et de l’éducation de l’enfant. Dans une perspective de conservation de l’emploi des parents isolés, la mise en place de solutions de garde peu onéreuses est donc nécessaire.  En moyenne au sein des pays de l’OCDE, le coût net d’une garde à temps plein (40 heures par semaine) pour une famille monoparentale avec deux enfants à charge ayant des revenus égaux à 50% du revenu moyen représente 15,5% des revenus de la famille. Ce chiffre est significativement plus bas dans 3 des 4 pays étudiés : l’Allemagne, la Suède et la France. Dans ces pays, le coût net de la garde se situe en deçà de 3,5% des revenus de la famille monoparentale. Pour ces pays, le coût de la garde peut demeurer relativement bas soit en raison d’une compensation financière (via les prestations familiales et les crédits d’impôts notamment) à destination des familles qui équivaut quasiment au coût réel de la garde, soit du fait de l’existence d’une offre d’accueil gratuite ou très largement subventionnée. A l’inverse, le coût de la garde au Royaume-Uni est supérieur à la moyenne de l’OCDE et égal à 23% des revenus nets de la famille soit 20 points de pourcentage de plus qu’en France et en Suède. Le Royaume-Uni prévoit en revanche la possibilité d’accueillir gratuitement les enfants qui n’ont pas encore l’âge d’être scolarisés. Les estimations de coût présentées ici ne couvrent pas ces modalités d’accueil, ce qui peut expliquer le cout particulièrement élevé de la garde au Royaume Uni traduit dans cet indicateur de l’OCDE.
 
 <!-- tableau id=p121-t667 pages=121 -->
-| Coût de la garde | En % du salaire moyen › Prestations familiales | En % du salaire moyen › Crédit d'impôt Autres prestations | Crédit d'impôt Autres prestations | Coût net | Coût net, % des revenus › de la famille |
+| Coût de la garde | En % du salaire moyen › Prestations familiales | En % du salaire moyen › Crédit d'impôt Autres prestations | Crédit d'impôt Autres prestations | Coût net | Coût net, % des revenus de la famille |
 | --- | --- | --- | --- | --- | --- |
 | France 20,1 | -15,2 | -2,4 | 0,0 | 2,4 | 3,2 |
 | Allemagne 10,5 | -9,6 | -0,1 | 0,0 | 0,7 | 1,2 |
@@ -7730,7 +7730,7 @@ Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
 Instauré par l’article 59 de la loi de finances pour 2010, le transfert de décentralisation vise à neutraliser financièrement le coût lié au transfert du personnel de l’Etat vers la fonction publique territoriale. A ce titre, la CNRACL reverse à l’Etat les cotisations perçues pour les agents transférés dans les services des collectivités locales. En contrepartie, l’Etat rembourse à la CNRACL les pensions versées aux personnels décentralisés partis à la retraite ainsi que les charges de compensation démographique supplémentaires engendrées par l’intégration de ces agents. Le dispositif de neutralisation financière de la décentralisation pèse à court terme sur le régime de la CNRACL, les reversements de cotisations par la CNRACL étant supérieurs aux remboursements des pensions par l’Etat. A plus long terme, à compter de 2023, ce transfert deviendrait un produit net pour la CNRACL à mesure que les agents décentralisés atteindront l’âge de la retraite.
 
 <!-- tableau id=p185-t557 pages=185 -->
-|  | 2018 | en › 2019 2020 (p) | millions d’euros › 2019 2020 (p) | millions d’euros › 2021 (p) |
+|  | 2018 | en 2019 2020 (p) | millions d’euros › 2019 2020 (p) | millions d’euros › 2021 (p) |
 | --- | --- | --- | --- | --- |
 | Charges nettes de décentralisation (au titre des cotisations) | 566 | 540 | 512 | 488 |
 | › Montant réellement versé ou prévu au titre de N | 559 | 540 | 512 | 488 |
@@ -9813,7 +9813,7 @@ Les régimes de base bénéficient également de 9,1 Md€ de transferts permett
 <!-- tableau id=p229-t077 pages=229 -->
 en milliards d'euros
 
-| Transferts | Régimes de base de sécurité sociale › versés reçus | Régimes complémentaires › versés reçus | Fonds de solidarité vieillesse › versés reçus | CNSA › versés reçus |
+| Transferts | Régimes de base de sécurité sociale versés reçus | Régimes complémentaires versés reçus | Fonds de solidarité vieillesse versés reçus | CNSA versés reçus |
 | --- | --- | --- | --- | --- |
 | Prise en charge de prestations Prise en charge de cotisations Transfert de solidarité démographique Transfert pour participation au financement Equilibrage régime général Contribution de l'Etat Transferts nets avec la CNSA Divers transferts entre régimes vieillesse Divers autres transferts | 5,4 11,1 10,2 22,8 5,9 5,9 1,4 9,1 1,4 1,4 7,7 1,4 4,8 4,8 9,2 1,0 | 0,0 0,0 0,0 5,7 1,2 0,0 0,0 0,1 | 4,6 13,7 0,3 | 1,4 |
 | Total Montant des transferts internes Montant des transferts externes Part des transferts externes dans les agrégats de charges et produits | 36,7 56,1 27,5 27,5 9,3 28,6 1,8% 5,6% | 1,2 5,8 1,2 0,0 0,0 5,8 0,0% 5,6% | 18,6 0,0 - - 18,6 0,0 99,2% 0,0% | 1,4 0,0 - - 1,4 0,0 5,3% 0,0% |
@@ -10083,7 +10083,7 @@ Encadré 2 ● Des transferts sensibles aux réformes récentes Bien que les tra
 #### 6.2 • La compensation généralisée vieillesse
 
 <!-- tableau id=p236-t533 pages=236 -->
-|  | Année chiffrée | en › Transfert versé | millions d’euros › Solde financier |
+|  | Année chiffrée | en Transfert versé | millions d’euros › Solde financier |
 | --- | --- | --- | --- |
 | Intégration des AE avec un CA non nul | 2016 | -294 | 27 |
 | Intégration des ACCRE | 2017 | -201 | 34 |
@@ -10914,7 +10914,7 @@ Plusieurs régimes de base voient leurs comptes certifiés sans réserve de long
 <!-- tableau id=p263-t270 pages=263 -->
 Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 
-| 2009 › 2010 › 2011 | Régime général › RECOUVREMENT › certification avec réserves (5 réserves) › certification avec réserves (9 réserves) › certification avec réserves (8 réserves) | Régime général › MALADIE › certification avec réserves (6 réserves) › certification avec réserves (5 réserves) | Régime général › AT › certification avec réserves (3 réserves) › refus de certification | Régime général › RETRAITE › refus de certification › certification avec réserves (7 réserves) › certification avec réserves (6 réserves) | Régime général › FAMILLE › certification avec réserves (7 réserves) › certification avec réserves (5 réserves) › refus de certification (limites du contrôle | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve › autres régimes et FSV |
+| 2009 › 2010 › 2011 | Régime général › RECOUVREMENT certification avec réserves (5 réserves) certification avec réserves (9 réserves) certification avec réserves (8 réserves) | Régime général › MALADIE certification avec réserves (6 réserves) certification avec réserves (5 réserves) | Régime général › AT certification avec réserves (3 réserves) refus de certification | Régime général › RETRAITE refus de certification certification avec réserves (7 réserves) certification avec réserves (6 réserves) | Régime général › FAMILLE certification avec réserves (7 réserves) certification avec réserves (5 réserves) refus de certification (limites du contrôle | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve autres régimes et FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2012 | certification avec réserves (6 réserves) | certification avec réserves (4 réserves) | impossibilité de certifier | certfication avec réserves (6 réserves) | certfication avec réserves (4 réserves) | MSA, ENIM, CNAVPL | RSI, CANSSM | autres régimes et FSV |
 | 2013 | certification avec réserves (4 réserves) | certification avec réserves (4 réserves) | certification avec réserves (5 réserves) | certification avec réserves (4 réserves) | certification avec réserves (6 réserves) | MSA, ENIM, CNAVPL, CANSSM | RSI | autres régimes et FSV |

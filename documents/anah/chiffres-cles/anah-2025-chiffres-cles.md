@@ -211,7 +211,7 @@ Plus de 90 ans 70-79 ans
 <!-- tableau id=p004-t505 pages=4 -->
 79,2 M € d’aides (+2,6 % vs 2024) 3 278 logements conventionnés sans travaux. Depuis 2020, 49 671 logements conventionnés, dont 24 875 rénovés.
 
-|  | Loc 1 › (loyer › intermédiaire) | Loc 2 › (loyer › social) | Loc 3 › (loyer › très social) | TOTAL |
+|  | Loc 1 (loyer intermédiaire) | Loc 2 (loyer social) | Loc 3 (loyer très social) | TOTAL |
 | --- | --- | --- | --- | --- |
 | Nombre de logements rénovés * | 1 795 | 1 251 | 209 | 3 255 |
 | Montants des aides (en M €) | 40,1 | 28,6 | 10,5 | 79,2 |

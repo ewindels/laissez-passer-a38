@@ -1399,7 +1399,7 @@ L’aide à l’autonomie des personnes âgées ou en situation de handicap ne f
 <!-- tableau id=p051-t421 pages=51 -->
 En ETP
 
-| Nombre Nombre d'ETP de professionnelles intervenant… › auprès des personnes âgées… | Statut |  |
+| Nombre Nombre d'ETP de professionnelles intervenant… auprès des personnes âgées… | Statut |  |
 | --- | --- | --- |
 | ...à domicile ...en établissement | Privé lucratif | 161 000 |
 | › | Privé non-lucratif | 75 000 |
@@ -2001,7 +2001,7 @@ Note : afin de permettre une meilleure comparabilité avec le domicile, les mont
 <!-- tableau id=p074-t644 pages=74 -->
 Tableau 2 ● Montant plafond des plans d’aide d’APA à domicile, par GIR , taux de saturation et taux participation moyen observés en 2017
 
-| Plafonds | 2015 › (avant réforme) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Taux de saturation* | Taux de participation* |
+| Plafonds | 2015 (avant réforme) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Taux de saturation* | Taux de participation* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | GIR 1 | 1 312,67€ | 1 713,08€ | 1 714,79€ | 1 719,93€ | 1 737,14 € | 1 742,34 € | 1 747,58 € | 28% | 18% |
 | › GIR 2 | 1 125,14€ | 1 375,54€ | 1 376,91€ | 1 381,04€ | 1 394,86 € | 1 399,03 € | 1 403,24 € | 23% | 21% |

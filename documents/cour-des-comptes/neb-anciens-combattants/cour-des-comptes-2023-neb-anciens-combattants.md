@@ -769,7 +769,7 @@ Source : Cour des comptes
 <!-- tableau id=p038-t151 pages=38 -->
 Tableau n° 8 :  les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
 
-| Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif › Déduction des versements effectués en vue de la retraite mutualiste du combattant | Prog. | Prévision 2023 › (M€) | Nombre de ménages bénéficiaires | Création | Dernière › modification | Échéance | Catégorie › Impôt sur le | Fiabilité du réalisé | Méthode de chiffrage › Reconstitution de |
+| Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif › Déduction des versements effectués en vue de la retraite mutualiste du combattant | Prog. | Prévision 2023 (M€) | Nombre de ménages bénéficiaires | Création | Dernière modification | Échéance | Catégorie › Impôt sur le | Fiabilité du réalisé | Méthode de chiffrage › Reconstitution de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100101 |  | 169 | 27 | 124 000 | 1941 | 2001 | Non bornée | revenu (déductions) | Bonne | base taxable à partir de données autres que fiscales |
 |  | Finalité : aider les anciens combattants |  |  |  |  |  |  |  |  |  |

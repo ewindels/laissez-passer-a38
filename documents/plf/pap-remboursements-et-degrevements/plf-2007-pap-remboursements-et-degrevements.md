@@ -75,7 +75,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement |  | Crédits › de paiement |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Remboursements et dégrèvements |  | Ministre de l’économie, des finances et de | 62 393 000 000 |  | 62 393 000 000 |  |
 |  | d’impôts d’État (crédits évaluatifs) |  | l’industrie |  |  |  |  |
@@ -90,7 +90,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et ’ ’ dégrèvements dimpôts dÉtat | 55 048 000 000 | 62 393 000 000 |  | 55 048 000 000 | 62 393 000 000 |  |
 |  | (crédits évaluatifs) |  |  |  |  |  |  |
@@ -113,7 +113,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p010-t170 pages=10 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 200 / Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 55 048 000 000 | 62 393 000 000 |  | 55 048 000 000 | 62 393 000 000 |  |
 | › Titre 6. Dépenses d’intervention | 55 048 000 000 | 62 393 000 000 |  | 55 048 000 000 | 62 393 000 000 |  |
@@ -461,7 +461,7 @@ Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pource
 <!-- tableau id=p027-t221 pages=27-28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prime pour l’emploi |  | 3 284 000 000 | 3 284 000 000 |  | 3 284 000 000 | 3 284 000 000 |
 | 02 | Impôt sur le revenu |  | 2 200 000 000 | 2 200 000 000 |  | 2 200 000 000 | 2 200 000 000 |

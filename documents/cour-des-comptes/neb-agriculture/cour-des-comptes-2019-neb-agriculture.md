@@ -1069,7 +1069,7 @@ Source : Cour des comptes
 <!-- tableau id=p057-t213 pages=57 -->
 Décisions imputées sur le budget 2019
 
-|  | Décision ad › hoc | Fonds | Mesure | Mesure |  | Exercice(s) › d’origine |  | Type › d'anomalie |  | Type de › correction |  | Montant › (en M€) |
+|  | Décision ad hoc | Fonds | Mesure | Mesure |  | Exercice(s) d’origine |  | Type d'anomalie |  | Type de correction |  | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ad hoc 58 C(2018)7424 du 16.11.2018 |  | FEAGA | Conditionnalité |  | 2013-2014 |  |  | Déficiences |  | Forfaitaire | 16,0 |  |
 |  |  |  |  |  |  |  |  | du contrôle |  | (2%) |  |  |

@@ -1070,7 +1070,7 @@ PROGRAMME N° 122 : CONCOURS SPECIFIQUES ET ADMINISTRATION
 <!-- tableau id=p055-t177 pages=55 -->
 MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 55
 
-| 122-04 Dotation Outre-mer | 122-04 Dotation Outre-mer | LFI 2019 | Crédits consommés au › 31/12/2019 |
+| 122-04 Dotation Outre-mer | 122-04 Dotation Outre-mer | LFI 2019 | Crédits consommés au 31/12/2019 |
 | --- | --- | --- | --- |
 |  | 122-04-01 Dotation globale de fonction des provinces de Nouvelle Calédonie | 82 747 941,00 | 82 747 940,99 |
 |  | 122-04-02 Dotation globale de compensation Nouvelle Calédonie | 53 031 679,00 | 53 025 890,00 |

@@ -224,7 +224,7 @@ Indicateur 109-1.1 Taux d'effort net moyen des ménages en locatif (avec charges
 <!-- tableau id=p011-t592 pages=11 -->
 Indicateur 135-1.1 Fluidité du parc de logements sociaux
 
-| Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n°135 ) › 1.1.1 - Pression de la demande sur le logement social | Unité | Réalisation 2014 › s.o. |
+| Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n°135 ) › 1.1.1 - Pression de la demande sur le logement social | Unité | Réalisation 2014 s.o. |
 | --- | --- | --- |
 | En zone A | ratio | 7,5 |
 | En zone B1 | ratio | 3,7 |
@@ -1514,7 +1514,7 @@ P124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la je
 <!-- tableau id=p058-t608 pages=58 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention de l'exclusion | 56 257 |  | \+2 457 | 58 713 | \+4,4 % |
 | 12 - Hébergement et logement adapté | 1 242 455 |  | \+35 867 | 1 278 323 | \+2,9 % |
@@ -1532,7 +1532,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p059-t223 pages=59 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention de l'exclusion | 65 310 |  | \+2 616 | 67 926 | \+4 % |
 | 12 - Hébergement et logement adapté | 1 386 198 |  | \+33 494 | 1 419 692 | \+2,4 % |
@@ -2336,7 +2336,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p081-t704 pages=81 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aides personnelles | 5 087 688 |  | \+2 148 | 5 089 836 | \+0 % |
 | 02 - Information relative au logement et accompagnement des publics en difficulté | 8 095 |  | \+53 614 | 61 709 | \+662,4 % |
@@ -2354,7 +2354,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p082-t262 pages=82 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aides personnelles | 5 176 724 |  | \+1 267 | 5 177 991 | \+0 % |
 | 02 - Information relative au logement et accompagnement des publics en difficulté | 7 546 |  | \+63 530 | 71 075 | \+842 % |
@@ -2538,7 +2538,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- /tableau -->
 
 <!-- tableau id=p091-t320 pages=91 -->
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation › s. o. | 2013 Réalisation › s. o. | 2014 Prévision PAP 2014 › s. o. | 2014 Prévision actualisée PAP 2015 › s. o. | 2014 Réalisation › s.o. | 2015 Cible PAP 2014 › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation s. o. | 2013 Réalisation s. o. | 2014 Prévision PAP 2014 s. o. | 2014 Prévision actualisée PAP 2015 s. o. | 2014 Réalisation s.o. | 2015 Cible PAP 2014 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 12,1 | 7,3 | 8 | 8 | 7,5 | 7 |
 | En zone B1 | ratio | 6 | 4,4 | 4 | 4 | 3,7 | 3,5 |
@@ -4804,7 +4804,7 @@ déconcentrées
 <!-- tableau id=p159-t186 pages=159 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Construction locative et amélioration du parc | 457 830 | \+1 642 | \+148 343 | 607 814 | \+32,8 % |
 | 02 - Soutien à l'accession à la propriété | 4 100 | \+234 | \+5 758 | 10 091 | \+146,1 % |
@@ -4823,7 +4823,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p159-t479 pages=159 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Construction locative et amélioration du parc | 413 110 | \+2 320 | \+149 426 | 564 856 | \+36,7 % |
 | 02 - Soutien à l'accession à la propriété | 4 076 | \+117 | \+964 | 5 157 | \+26,5 % |
@@ -5624,7 +5624,7 @@ La mise en réserve initiale est de 32 258 585 euros en crédits de paiement. El
 <!-- tableau id=p184-t512 pages=184 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts › de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  | 3 |  | 4 |  |  |  | 5 |  | 5 - (3 + 4) |  |
 | Catégorie A |  |  |  |  |  |  | 248 |  | -217 |  |  |  | 25 | -6 | 1 061 462 |
@@ -6615,7 +6615,7 @@ déconcentrées
 <!-- tableau id=p210-t159 pages=210 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 332 610 | \+31 898 | \+14 469 | 378 978 | \+13,9 % |
 | 02 - Revitalisation économique et emploi | 118 500 | \+587 | \+1 315 | 120 401 | \+1,6 % |
@@ -6631,7 +6631,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p210-t422 pages=210 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 300 608 | \+12 982 | \+13 044 | 326 634 | \+8,7 % |
 | 02 - Revitalisation économique et emploi | 113 699 | \+554 | \+738 | 114 991 | \+1,1 % |
@@ -7108,7 +7108,7 @@ P147 Politique de la ville
 <!-- tableau id=p224-t677 pages=224 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat | 689 341 |  | -689 341 | 0 | -100 % |
 | 02 - Personnels oeuvrant au soutien du programme Conduite et pilotage de l'égalité des territoires, du logement et de la ville | 114 746 |  | -114 746 | 0 | -100 % |

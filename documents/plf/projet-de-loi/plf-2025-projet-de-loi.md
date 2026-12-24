@@ -584,7 +584,7 @@ Le projet de loi de finances pour 2025 prévoit deux nouveaux plafonnements pour
 ## Évaluation des Recettes du budget général
 
 <!-- tableau id=p024-t191 pages=24 unite="(en millions d'euros)" -->
-| Désignation des recettes | Évaluations › initiales (LFI) › pour 2024 | Évaluations › révisées › pour 2024 | Évaluations › pour 2025 |
+| Désignation des recettes | Évaluations › initiales (LFI) pour 2024 | Évaluations › révisées pour 2024 | Évaluations › pour 2025 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 484 671 | 467 588 | 500 349 |
 | 1. Impôt sur le revenu | 117 075 | 113 694 | 120 191 |
@@ -7161,7 +7161,7 @@ Enfin, et à titre de coordination légistique, cet article modifie les articles
 <!-- tableau id=p224-t251 pages=224-225 unite="(en euros)" -->
 BUDGET GÉNÉRAL
 
-| Intitulé de la recette › pour 2025 | Évaluation › pour 2025 |
+| Intitulé de la recette pour 2025 | Évaluation pour 2025 |
 | --- | --- |
 | Recettes fiscales |  |
 | 1. Impôt net sur le revenu | 93 797 255 283 |
@@ -7228,7 +7228,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: 226 Projet de loi de finances -->
 
 <!-- tableau id=p226-t120 pages=226 unite="(en euros)" -->
-| Intitulé de la recette | Évaluation › pour 2025 |
+| Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- |
 | 1721 Timbre unique | 519 574 167 |
 | 1722 Taxe sur les véhicules de société | 0 |
@@ -7271,7 +7271,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: Projet de loi de finances 227 -->
 
 <!-- tableau id=p227-t120 pages=227 unite="(en euros)" -->
-| Intitulé de la recette › pour 2025 | Évaluation › pour 2025 |
+| Intitulé de la recette pour 2025 | Évaluation pour 2025 |
 | --- | --- |
 | 8. Autres remboursements et dégrèvements d'impôts d'État | -7 584 018 197 |
 | › Remboursements et dégrèvements d'impôts d'État, autres que ceux s'appliquant à l'impôt sur le revenu, l'impôt sur les sociétés, la taxe intérieure de consommation sur les produits énergétiques et la taxe sur la valeur ajoutée | -7 584 018 197 |
@@ -7317,7 +7317,7 @@ Recettes non fiscales
 <!-- entete-page: 228 Projet de loi de finances -->
 
 <!-- tableau id=p228-t120 pages=228 unite="(en euros)" -->
-| Intitulé de la recette | Évaluation › pour 2025 |
+| Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- |
 | 2499 Autres remboursements d'avances, de prêts et d'autres créances immobilisées | 566 800 000 |
 | 5. Amendes, sanctions, pénalités et frais de poursuites | 2 737 663 409 |
@@ -7357,7 +7357,7 @@ Recettes non fiscales
 <!-- entete-page: Projet de loi de finances 229 -->
 
 <!-- tableau id=p229-t120 pages=229 unite="(en euros)" -->
-|  |  | Intitulé de la recette | Évaluation › pour 2025 |
+|  |  | Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- | --- | --- |
 | 2697 | Recettes accidentelles |  | 412 162 094 |
 | 2698 | Produits divers |  | 497 741 018 |
@@ -7401,7 +7401,7 @@ Prélèvements sur les recettes de l'État
 <!-- entete-page: 230 Projet de loi de finances -->
 
 <!-- tableau id=p230-t120 pages=230 unite="(en euros)" -->
-| Intitulé de la recette | Évaluation › pour 2025 |
+| Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- |
 | 3138 Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la | 90 552 000 |
 | Polynésie française |  |
@@ -7427,7 +7427,7 @@ Prélèvements sur les recettes de l'État
 <!-- tableau id=p231-t180 pages=231 unite="(en euros)" -->
 Récapitulation des recettes du budget général
 
-| Intitulé de la recette | Évaluation › pour 2025 |
+| Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- |
 | Recettes fiscales | 357 607 482 625 |
 | › Impôt net sur le revenu | 93 797 255 283 |
@@ -7463,7 +7463,7 @@ Récapitulation des recettes du budget général
 <!-- tableau id=p232-t180 pages=232 unite="(en euros)" -->
 BUDGETS ANNEXES
 
-| Intitulé de la recette | Évaluation › pour 2025 |
+| Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- |
 | Contrôle et exploitation aériens | 2 675 744 821 |
 | Redevances de route | 1 741 033 840 |
@@ -7498,7 +7498,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p233-t180 pages=233-237 unite="(en euros)" -->
 COMPTES D'AFFECTATION SPÉCIALE
 
-| Numéro › de ligne | Intitulé de la recette | Évaluation › pour 2025 |
+| Numéro de ligne | Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- | --- |
 |  | Contrôle de la circulation et du stationnement routiers | 1 864 195 831 |
 |  | Contrôle automatisé | 336 340 107 |
@@ -7623,7 +7623,7 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- tableau id=p238-t180 pages=238-240 unite="(en euros)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Numéro › de ligne | Intitulé de la recette | Évaluation › pour 2025 |
+| Numéro de ligne | Intitulé de la recette | Évaluation pour 2025 |
 | --- | --- | --- |
 |  | Accords monétaires internationaux | 0 |
 | 01 | Remboursements des appels en garantie de convertibilité concernant l'Union monétaire ouest-africaine |  |
@@ -7705,7 +7705,7 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- tableau id=p241-t287 pages=241-247 unite="(en euros)" -->
 BUDGET GÉNÉRAL
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Action extérieure de l'État | 3 527 537 701 | 3 532 510 413 |
 | › Action de la France en Europe et dans le monde | 2 695 075 107 | 2 699 644 119 |
@@ -7940,7 +7940,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: 248 Projet de loi de finances -->
 
 <!-- tableau id=p248-t120 pages=248 unite="(en euros)" -->
-|  | Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+|  | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | dont titre 2 |  | 1 072 069 934 | 1 072 069 934 |
 | Total |  | 618 649 427 052 | 594 036 403 592 |
@@ -7956,7 +7956,7 @@ BUDGET GÉNÉRAL
 <!-- tableau id=p249-t287 pages=249 unite="(en euros)" -->
 BUDGETS ANNEXES
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Contrôle et exploitation aériens | 2 396 133 867 | 2 364 118 242 |
 | › Soutien aux prestations de l'aviation civile | 1 715 884 679 | 1 635 908 782 |
@@ -7980,7 +7980,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p250-t288 pages=250-251 unite="(en euros)" -->
 COMPTES D'AFFECTATION SPÉCIALE
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Contrôle de la circulation et du stationnement routiers | 1 864 195 831 | 1 864 195 831 |
 | › Structures et dispositifs de sécurité routière | 336 340 107 | 336 340 107 |
@@ -8020,7 +8020,7 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- tableau id=p252-t180 pages=252-253 unite="(en euros)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Accords monétaires internationaux | 0 | 0 |
 | › Relations avec l'Union monétaire ouest-africaine | 0 | 0 |
@@ -8077,7 +8077,7 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- tableau id=p254-t252 pages=254 unite="(en euros)" -->
 COMPTES DE COMMERCE
 
-| Numéro › du › compte | Intitulé du compte | Autorisation › de découvert |
+| Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
 | 901 | Approvisionnement de l'État et des forces armées en produits pétroliers et énergies alternatives, biens et services complémentaires | 125 000 000 |
 | 912 | Cantine et travail des détenus dans le cadre pénitentiaire | 23 000 000 |
@@ -8098,7 +8098,7 @@ COMPTES DE COMMERCE
 <!-- tableau id=p254-t602 pages=254 unite="(en euros)" -->
 COMPTES D'OPÉRATIONS MONÉTAIRES
 
-| Numéro › du › compte | Intitulé du compte | Autorisation › de découvert |
+| Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
 | 951 | Émission des monnaies métalliques | 0 |
 | 952 | Opérations avec le Fonds monétaire international | 0 |
@@ -12114,7 +12114,7 @@ Présentation des recettes et dépenses budgétaires pour 2025 en une section de
 <!-- tableau id=p316-t242 pages=316 unite="(en euros)" -->
 \1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2025 à ceux votés pour 2024 (hors fonds de concours)
 
-| Mission / Programme | Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Mission / Programme | Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |
 | Crédits non répartis | 810 526 298 495 000 000 | 510 526 298 | 195 000 000 |
@@ -12141,7 +12141,7 @@ Présentation des recettes et dépenses budgétaires pour 2025 en une section de
 <!-- entete-page: Projet de loi de finances 317 -->
 
 <!-- tableau id=p317-t120 pages=317 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Mission / Programme | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage de la transformation et de la fonction publiques | 48 365 748 | 53 928 654 | 48 365 748 | 53 928 654 |
 | Aide publique au développement | 6 123 166 601 | 5 673 705 220 | 5 759 474 418 | 5 153 965 943 |
@@ -12171,7 +12171,7 @@ Présentation des recettes et dépenses budgétaires pour 2025 en une section de
 <!-- entete-page: 318 Projet de loi de finances -->
 
 <!-- tableau id=p318-t120 pages=318 unite="(en euros)" -->
-| Mission / Programme | Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Mission / Programme | Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- |
 | Prévention des risques | 1 356 945 490 1 311 727 135 | 1 358 583 701 | 1 308 665 346 |
 | Énergie, climat et après-mines | 5 817 177 062 2 393 423 297 | 5 435 154 925 | 2 108 014 491 |
@@ -12204,7 +12204,7 @@ Présentation des recettes et dépenses budgétaires pour 2025 en une section de
 <!-- entete-page: Projet de loi de finances 319 -->
 
 <!-- tableau id=p319-t120 pages=319-323 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Mission / Programme | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Régimes de retraite et de sécurité sociale des marins | 787 337 160 | 778 862 981 | 787 337 160 | 778 862 981 |
 | Régimes de retraite des mines, de la | 25 075 156 | 1 034 139 621 | 25 075 156 | 1 034 139 621 |
@@ -12369,7 +12369,7 @@ Missions constituées de dotations
 <!-- entete-page: Projet de loi de finances 325 -->
 
 <!-- tableau id=p325-t150 pages=325-328 unite="(en euros)" -->
-| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2024 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2024 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 285 526 298 | 70 000 000 | 285 526 298 | 70 000 000 |
@@ -12463,7 +12463,7 @@ Missions constituées de dotations
 <!-- entete-page: Projet de loi de finances 329 -->
 
 <!-- tableau id=p329-t150 pages=329 unite="(en euros)" -->
-| Titre 3. Dépenses de › Mission / Programme | Titre 3. Dépenses de › Autorisations › LFI 2024 | fonctionnement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 3. Dépenses de › Mission / Programme | Titre 3. Dépenses de › Autorisations › LFI 2024 | fonctionnement d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 525 000 000 | 425 000 000 | 225 000 000 | 125 000 000 |
@@ -12494,7 +12494,7 @@ Missions constituées de dotations
 <!-- entete-page: 330 Projet de loi de finances -->
 
 <!-- tableau id=p330-t136 pages=330 unite="(en euros)" -->
-| Titre › Mission / Programme | 3. Dépenses de › Autorisations › LFI 2024 | fonctionnement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2024 | fonctionnement d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Écologie, développement et mobilité durables | 2 779 293 940 | 2 974 917 891 | 2 771 162 035 | 3 000 337 922 |
 | › Infrastructures et services de transports | 554 864 913 | 567 637 122 | 565 514 913 | 567 901 065 |
@@ -12527,7 +12527,7 @@ Missions constituées de dotations
 <!-- entete-page: Projet de loi de finances 331 -->
 
 <!-- tableau id=p331-t136 pages=331 unite="(en euros)" -->
-| Titre 3. Dépenses de › Mission / Programme Autorisations › LFI 2024 | fonctionnement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 3. Dépenses de Mission / Programme Autorisations › LFI 2024 | fonctionnement d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- |
 | Recherche duale (civile et militaire) 137 249 053 | 137 249 053 | 137 249 053 | 137 249 053 |
 | Enseignement supérieur et recherche 79 481 491 agricoles | 77 310 787 | 79 481 491 | 77 310 787 |
@@ -12559,7 +12559,7 @@ Missions constituées de dotations
 <!-- entete-page: 332 Projet de loi de finances -->
 
 <!-- tableau id=p332-t136 pages=332 unite="(en euros)" -->
-| Mission / Programme | Titre 3. Dépenses de | Titre 3. Dépenses de › Autorisations › LFI 2024 | fonctionnement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Mission / Programme | Titre 3. Dépenses de | Titre 3. Dépenses de › Autorisations › LFI 2024 | fonctionnement d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Vie politique |  | 156 633 708 | 23 858 884 | 156 410 296 | 25 778 576 |
 | Conduite et pilotage des politiques de l'intérieur |  | 503 502 656 | 572 657 495 | 538 720 509 | 523 083 482 |
@@ -12592,7 +12592,7 @@ Missions constituées de dotations
 <!-- entete-page: Projet de loi de finances 333 -->
 
 <!-- tableau id=p333-t120 pages=333 unite="(en euros)" -->
-| Titre › Mission / Programme | 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre › Mission / Programme | 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- |
 | Statistiques et études économiques | 67 870 044 50 748 386 | 55 681 658 | 51 530 417 |
 | Stratégies économiques | 518 020 000 267 733 684 | 519 123 000 | 269 118 842 |
@@ -12629,7 +12629,7 @@ Missions constituées de dotations
 <!-- entete-page: 334 Projet de loi de finances -->
 
 <!-- tableau id=p334-t136 pages=334 unite="(en euros)" -->
-| Titre › Mission / Programme | 3. Dépenses de › Autorisations › LFI 2024 | fonctionnement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2024 | fonctionnement d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Santé | 1 426 512 995 | 220 838 967 | 1 428 512 995 | 220 868 947 |
 | › Prévention, sécurité sanitaire et offre de soins | 177 612 995 | 126 838 967 | 179 612 995 | 126 868 947 |
@@ -12723,7 +12723,7 @@ Missions interministérielles
 <!-- entete-page: Projet de loi de finances 337 -->
 
 <!-- tableau id=p337-t136 pages=337 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2024 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2024 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Recherche et enseignement supérieur | 800 802 921 | 642 577 321 | 526 471 032 | 601 320 246 |
 | › Formations supérieures et recherche universitaire | 370 173 000 | 204 364 340 | 225 117 680 | 248 721 995 |
@@ -12760,7 +12760,7 @@ Missions interministérielles
 <!-- entete-page: 338 Projet de loi de finances -->
 
 <!-- tableau id=p338-t136 pages=338-339 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2024 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2024 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'agriculture | 59 223 607 | 89 562 615 | 32 479 169 | 25 514 979 |
 | Conseil et contrôle de l'État | 13 103 463 | 5 697 770 | 60 776 081 | 65 798 437 |
@@ -12857,7 +12857,7 @@ Missions interministérielles
 <!-- entete-page: Projet de loi de finances 341 -->
 
 <!-- tableau id=p341-t136 pages=341-342 unite="(en euros)" -->
-| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2024 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2024 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Écologie, développement et mobilité durables | 18 238 732 330 | 15 474 830 236 | 15 793 036 663 | 14 173 134 859 |
 | › Infrastructures et services de transports | 3 741 932 590 | 4 349 760 862 | 3 754 300 826 | 3 857 918 844 |
@@ -12923,7 +12923,7 @@ Missions ministérielles
 <!-- entete-page: Projet de loi de finances 343 -->
 
 <!-- tableau id=p343-t136 pages=343-346 unite="(en euros)" -->
-| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2024 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2024 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Soutien des ministères sociaux | 193 306 | 3 250 000 | 193 280 | 3 250 000 |
 | Action extérieure de l'État | 1 295 615 641 | 1 144 204 556 | 1 295 615 641 | 1 144 262 756 |
@@ -13075,7 +13075,7 @@ Missions ministérielles
 <!-- entete-page: 348 Projet de loi de finances -->
 
 <!-- tableau id=p348-t120 pages=348 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2024 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2024 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Engagements financiers de l'État | 0 | 0 | 6 474 951 599 | 5 153 480 084 |
 | › Amortissement de la dette de l'État liée à la covid- | 0 | 0 | 6 474 951 599 | 5 153 480 084 |
@@ -13096,7 +13096,7 @@ Missions ministérielles
 <!-- tableau id=p349-t215 pages=349 unite="(en euros)" -->
 \3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2025 à ceux votés pour 2024 (budget général ; hors fonds de concours)
 
-| Titre / Catégorie | Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre / Catégorie | Autorisations d’engagement › LFI 2024 PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 1 137 842 143 1 156 506 686 | 1 137 842 143 | 1 156 506 686 |
 | Titre. 2. Dépenses de personnel | 153 542 204 077 157 101 042 332 | 153 542 204 077 | 157 101 042 332 |
@@ -13125,7 +13125,7 @@ Missions ministérielles
 <!-- entete-page: 350 Projet de loi de finances -->
 
 <!-- tableau id=p350-t120 pages=350 unite="(en euros)" -->
-| Titre / Catégorie | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Titre / Catégorie | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Titre. 7. Dépenses d’opérations financières | 378 061 267 | 1 455 246 669 | 7 670 007 656 | 6 193 659 584 |
 | › Prêts et avances | 160 965 227 | 161 985 806 | 169 950 227 | 205 380 798 |
@@ -13273,7 +13273,7 @@ Missions interministérielles
 <!-- entete-page: Projet de loi de finances 355 -->
 
 <!-- tableau id=p355-t120 pages=355-357 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de › LFI 2024 | paiement › PLF 2025 |
+| Mission / Programme | Autorisations › LFI 2024 | d’engagement › PLF 2025 | Crédits de LFI 2024 | paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire public du second degré | 3 560 000 | 1 730 000 | 3 560 000 | 1 730 000 |
 | Vie de l'élève | 2 020 000 | 1 500 000 | 2 020 000 | 1 500 000 |
@@ -13356,7 +13356,7 @@ Missions interministérielles
 <!-- tableau id=p358-t202 pages=358-362 unite="(en euros)" -->
 \6. Présentation, regroupée par ministère, des crédits proposés pour 2025 par programme du budget général
 
-| Ministère / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Agriculture, souveraineté alimentaire et forêt | 6 786 100 946 | 6 598 224 680 |
 | › Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 2 511 950 264 | 2 458 472 665 |

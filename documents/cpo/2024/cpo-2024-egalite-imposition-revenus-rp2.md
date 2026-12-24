@@ -3634,7 +3634,7 @@ Défini comme le revenu issu de la différence entre le prix de vente et le prix
 <!-- tableau id=p108-t107 pages=108 -->
 Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières élevées imposables
 
-| Montant de la plus- › value imposable | Montant de base de l'IR + › Prélèvements sociaux | Montant de la surtaxe | Montant de la surtaxe |
+| Montant de la plus-value imposable | Montant de base de l'IR + › Prélèvements sociaux | Montant de la surtaxe | Montant de la surtaxe |
 | --- | --- | --- | --- |
 | De 0 à 50 000€ | 36,2% * PV |  | 0 |
 | De 50 001€ à 60 000€ | 36,2% * PV |  | 2% PV - (60 000 - PV) * 1/20 |

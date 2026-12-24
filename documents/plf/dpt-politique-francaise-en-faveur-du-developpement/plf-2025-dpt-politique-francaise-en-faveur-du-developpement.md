@@ -1231,7 +1231,7 @@ Le calcul de l’indicateur intègre les dons et comptabilise l’élément conc
 <!-- tableau id=p052-t533 pages=52 -->
 Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2023)
 
-| Institutions | Année | Pays les moins avancés › (PMA) | Afrique subsaharienne › (ASS) |
+| Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
 | Association internationale de développement (Banque Mondiale) | 2023 | 52,7 % | 76,4 % |
 | + | 2022 | ND | ND |
@@ -2293,7 +2293,7 @@ Les orientations du programme se déclinent selon les axes stratégiques suivant
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 <!-- tableau id=p089-t127 pages=89 -->
-|  | Exécution 2023 › AE=CP | % APD par › rapport à conso 2023 | LFI 2024 › AE=CP | PLF 2025 › AE=CP |
+|  | Exécution 2023 › AE=CP | % APD par rapport à conso 2023 | LFI 2024 › AE=CP | PLF 2025 › AE=CP |
 | --- | --- | --- | --- | --- |
 | Action 2 - Coopération culturelle et promotion du français | 14 996 936 | 21 % | 17 995 149 | 15 750 188 |
 | Action 3 - Enjeux globaux | 429 117 | 27 % | 624 133 | 469 852 |

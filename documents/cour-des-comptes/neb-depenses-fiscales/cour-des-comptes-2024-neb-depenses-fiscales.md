@@ -600,7 +600,7 @@ Enfin, l’augmentation des dons faits par les entreprises à des œuvres ou org
 <!-- tableau id=p026-t300 pages=26 -->
 dépenses fiscales connaissant la plus forte augmentation de leur coût entre 2023 et 2024
 
-| N° DF | Impôt | Dispositif › Exonération pour les véhicules dont la source | 2023 › (M€) | 2024 › (M€) | Écart › (M€) |  | Écart › (%) |
+| N° DF | Impôt | Dispositif › Exonération pour les véhicules dont la source | 2023 (M€) | 2024 (M€) | Écart (M€) |  | Écart (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 940102 | Autres | d’énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux | 298 | 986 | 688 |  | 231% |
 |  |  | Exonération pour les véhicules de tourisme pour les |  |  |  |  |  |
@@ -1909,7 +1909,7 @@ ANNEXES
 71
 
 <!-- tableau id=p071-t113 pages=71-72 -->
-| Numéro | Libellé législatif › relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain | Évolution spontanée |
+| Numéro | Libellé législatif relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain | Évolution spontanée |
 | --- | --- | --- |
 | 730218 | Taux de 5,5% pour la fourniture par réseaux d'énergie calorifique d'origine renouvelable | 18 |
 | 730221 | Taux de 10% pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate) | 479 |
@@ -1973,7 +1973,7 @@ ANNEXES
 <!-- tableau id=p073-t189 pages=73-74 -->
 (représentées dans le graphique page 34)
 
-| Numéro | Intitulé | Chiffrage › 2023 | Nombre de › bénéficiaires | Gain annuel par › bénéficiaire |
+| Numéro | Intitulé | Chiffrage › 2023 | Nombre de bénéficiaires | Gain annuel par bénéficiaire |
 | --- | --- | --- | --- | --- |
 | 120201 | Exonération de l'aide personnalisée au logement, de l'allocation de logement familiale et de l'allocation de logement sociale | 63 M€ | 5 980 000 | 11 € |
 |  | Exonération de la contribution patronale et de la |  |  |  |
@@ -2120,7 +2120,7 @@ ANNEXES
 <!-- tableau id=p077-t161 pages=77-78 -->
 l’exécution budgétaire 2023
 
-| N ° |  | Recommandat › ion formulée › au sein de la › note › d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |
+| N ° |  | Recommandat ion formulée au sein de la note d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
 |  |  | budgétaire |  |  |  |
 |  |  | 2023 |  |  |  |

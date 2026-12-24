@@ -344,7 +344,7 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 – Action de la France en Europe et dans le monde | LFI 2024 | 2 791 478 363 |  | 5 304 795 | 2 789 672 576 |  | 5 304 795 |
 | + | PLF 2025 | 2 695 075 107 | -3,45 % | 5 260 000 | 2 699 644 119 | -3,23 % | 5 260 000 |
@@ -1038,7 +1038,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p032-t396 pages=32 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 1 315 124 734 |  | 1 315 124 734 |  |
 | + | PLF 2025 | 1 343 764 707 |  | 1 343 764 707 |  |
@@ -3437,7 +3437,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p096-t157 pages=96 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 536 447 532 | 2 000 000 | 536 447 532 | 2 000 000 |
 | + | PLF 2025 | 520 325 488 | 2 000 000 | 520 325 488 | 2 000 000 |
@@ -3875,7 +3875,7 @@ Les chiffres ci-dessous sont susceptibles de modifications (présentation de bud
 - COMPTES DE PROVISION
 
 <!-- tableau id=p106-t142 pages=106 -->
-|  |  | 2023 › Valeur conso - › Débit | 2023 › Valeur conso - › Crédit | 2023 › SOLDE | 2024 › Valeur › conso - | 2024 › Valeur conso - › Crédit | 2024 › SOLDE |
+|  |  | 2023 › Valeur conso - › Débit | 2023 › Valeur conso - › Crédit | 2023 › SOLDE | 2024 › Valeur conso - | 2024 › Valeur conso - › Crédit | 2024 › SOLDE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | Débit |  |  |
 |  | Provisions pour |  |  |  |  |  |  |
@@ -4491,7 +4491,7 @@ Par ailleurs, le ministère renouvellera les contributions récurrentes suivante
 <!-- tableau id=p126-t199 pages=126 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 454 928 726 | 454 928 726 | 444 778 726 | 444 778 726 |
 | › Subvention pour charges de service public | 454 928 726 | 454 928 726 | 440 828 726 | 440 828 726 |
@@ -4519,7 +4519,7 @@ En titre 6 (dépenses d’intervention), on note :
 <!-- tableau id=p126-t585 pages=126 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger |  |  | 5 594 |  |  |  |  |  | 5 579 | 5 161 |  |
 | CAMPUS France |  |  | 228 | 25 |  |  |  |  | 233 | 25 |  |
@@ -4673,7 +4673,7 @@ Afin d’améliorer l’articulation entre l’enseignement français à l’ét
 <!-- tableau id=p132-t151 pages=132 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P185 Diplomatie culturelle et d'influence | 454 929 | 454 929 | 444 779 | 444 779 |
 | Subvention pour charges de service public | 454 929 | 454 929 | 440 829 | 440 829 |
@@ -4791,7 +4791,7 @@ Les chantiers principaux concerneront ainsi :
 <!-- tableau id=p135-t544 pages=135-136 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P185 Diplomatie culturelle et d'influence | 77 120 | 77 120 | 73 883 | 73 883 |
 | Subvention pour charges de service public | 3 470 | 3 470 | 3 383 | 3 383 |
@@ -4887,7 +4887,7 @@ L’appui et la formation du réseau culturel demeureront prioritaires pour l’
 <!-- tableau id=p139-t151 pages=139 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P185 Diplomatie culturelle et d'influence | 28 267 | 28 267 | 26 522 | 26 522 |
 | Subvention pour charges de service public | 28 267 | 28 267 | 26 522 | 26 522 |
@@ -5231,7 +5231,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p150-t157 pages=150 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 23 106 747 |  | 22 706 747 |  |
 | + | PLF 2025 | 22 607 100 |  | 22 952 600 |  |
@@ -5752,7 +5752,7 @@ A ce stade, aucune élection n’est prévue en 2025 (des élections législativ
 <!-- tableau id=p164-t439 pages=164 -->
 DÉPENSES D’INTERVENTION
 
-| Activité | Volume | Dotation 2025 AE=CP › (titre 6) |
+| Activité | Volume | Dotation 2025 AE=CP (titre 6) |
 | --- | --- | --- |
 | Adoption internationale | 5 OAA, AFA, FFOAA, | 358 200 € |
 |  | 4 associations de personnes adoptées, 1 ONG | 220 000 € |
@@ -5901,7 +5901,7 @@ Le PLF 2025 porte la dotation des frais de justice à 3,8 M€, soit une augment
 <!-- tableau id=p169-t199 pages=169 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 0 | 0 | 113 500 000 | 113 500 000 |
 | › Subvention pour charges de service public | 0 | 0 | 113 500 000 | 113 500 000 |

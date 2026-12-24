@@ -2010,7 +2010,7 @@ Note de lecture : Les montants positifs désignent une dette de l’État, les m
 <!-- tableau id=p054-t145 pages=54-56 -->
 Tableau 21 ● Situation arrêtée au 31 décembre 2022 au titre des exercices 2022 et antérieurs, par dispositif (en €)
 
-| DISPOSITIFS | r o g r a m m e | Situation nette au 31/12/2021 actualisée au 30/06/2022 › (a) | Versements pour 2021 et antérieurs › (b) | Coût total de la mesure en 2022 › [c] | Versements de l'Etat pour 2022 comptabilisés entre le 1er janvier et le 31 décembre 2022 › (d) | Situation nette au 31 décembre 2022 › [e]=(a-b)+(c-d) |
+| DISPOSITIFS | r o g r a m m e | Situation nette au 31/12/2021 actualisée au 30/06/2022 (a) | Versements pour 2021 et antérieurs (b) | Coût total de la mesure en 2022 › [c] | Versements de l'Etat pour 2022 comptabilisés entre le 1er janvier et le 31 décembre 2022 (d) | Situation nette au 31 décembre 2022 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | -2 266 778 822,78 € | 572 457 680,10 € | 44 946 460 742,91 € | 42 117 679 844,56 € | -10 455 604,52 € |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | -455 264 582,96 € | 212 151 416,94 € | 7 701 637 975,74 € | 7 006 393 106,68 € | 27 828 869,16 € |

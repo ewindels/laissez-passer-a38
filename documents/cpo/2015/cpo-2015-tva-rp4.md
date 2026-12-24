@@ -2379,7 +2379,7 @@ Tableau 27 : Dépenses fiscales associées à des taux réduits de TVA classées
 <!-- pied-page: 101 -->
 
 <!-- tableau id=p101-t085 pages=101 -->
-|  | Mesure de taux réduit | Objectif selon le rapport Voies et Moyens | Nature de l'objectif principal | Date de création | Bénéficiaires › en 2013 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
+|  | Mesure de taux réduit | Objectif selon le rapport Voies et Moyens | Nature de l'objectif principal | Date de création | Bénéficiaires en 2013 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21 | Taux de 2,10 % applicable | Aider le secteur de la presse | Économique | 1976 | 1 800 | 200 |  |  |  |  |  |  |
 | + |  |  |  |  |  |  | 190 | 195 | 180 | 250 | 165 | 165 |

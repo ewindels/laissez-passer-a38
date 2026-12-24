@@ -345,7 +345,7 @@ Les programmes de la mission ont été concernés par plusieurs décrets de tran
 <!-- tableau id=p018-t444 pages=18 -->
 Tableau n° 4 : Annulations et ouvertures par programme en LFR
 
-|  | Annulation ou ouverture › (HT2) en M€ › AE | Annulation ou ouverture › (HT2) en M€ › CP | Taux d'annulation ou › d'ouverture / LFI (HT2) › AE | Taux d'annulation ou › d'ouverture / LFI (HT2) › CP | Taux d’annulation ou d’ouverture › / crédits disponibles (HT2) › AE | Taux d’annulation ou d’ouverture › / crédits disponibles (HT2) › CP |
+|  | Annulation ou ouverture (HT2) en M€ › AE | Annulation ou ouverture (HT2) en M€ › CP | Taux d'annulation ou d'ouverture / LFI (HT2) › AE | Taux d'annulation ou d'ouverture / LFI (HT2) › CP | Taux d’annulation ou d’ouverture › / crédits disponibles (HT2) › AE | Taux d’annulation ou d’ouverture › / crédits disponibles (HT2) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | P 113 | -2,92 | -13,48 | -1,27 % | -5,88 % | -1,19 % | -5,20 % |
 | P 159 | -6,05 | -6,05 | -1,26 % | -1,26 % | -1,26 % | -1,26 % |

@@ -1258,7 +1258,7 @@ Source : Cour des comptes
 <!-- tableau id=p069-t221 pages=69 -->
 Annexe n° 5 : Plan de relance portant sur la politique agricole (en LFI)
 
-| Mesures |  | Montant › (M€) |
+| Mesures |  | Montant (M€) |
 | --- | --- | --- |
 | Accélération de la transformation du secteur agricole (bio, haute valeur environnementale, circuits courts, projets alimentaires territoriaux) |  | 400 |
 | Plan en faveur de l’indépendance protéinique |  | 100 |

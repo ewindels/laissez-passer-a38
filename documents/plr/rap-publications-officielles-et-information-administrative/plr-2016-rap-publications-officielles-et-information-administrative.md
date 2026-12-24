@@ -438,7 +438,7 @@ Compte tenu de ces éléments, les dépenses complètes sont inférieures de 8,2
 <!-- tableau id=p019-t619 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 623 - Édition et diffusion | 52 682 | 0 | \+90 192 | 142 874 | \+171,2 | 156 567 | -8,7 |
 | › 623_01 - Diffusion légale | 6 034 | \+7 791 | \+23 369 | 37 194 | \+516,4 | 36 285 | \+2,5 |

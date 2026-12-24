@@ -5700,7 +5700,7 @@ Par ailleurs, pour limiter les effets d’une augmentation de TIC sur les secteu
 <!-- tableau id=p157-t140 pages=157 -->
 Tableau 5 –  effet des aménagements de TIC sur les secteurs soumis à ETS
 
-| Secteurs soumis à l’ETS › Industriels énergo-intensifs | Secteur concerné par l’augmentation de la TIC › non | Emissions 2012 - périmètre ETS (Mt) › 53 à 55 |
+| Secteurs soumis à l’ETS › Industriels énergo-intensifs | Secteur concerné par l’augmentation de la TIC non | Emissions 2012 - périmètre ETS (Mt) › 53 à 55 |
 | --- | --- | --- |
 | Production d'électricité | non | 26 |
 | Raffinage | non | 12 |

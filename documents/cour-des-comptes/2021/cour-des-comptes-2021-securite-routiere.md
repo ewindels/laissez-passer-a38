@@ -4749,7 +4749,7 @@ ln (𝑌)𝑖,𝑘= 𝛼+ 𝛽 ln (𝐹𝑖,𝑘) + 𝜖𝑖,𝑘  (Modèle 2)
 <!-- tableau id=p249-t198 pages=249 -->
 Tableau n° 35 : résultats de l’estimation des modèles 1 et 2
 
-| β | Modèle 1 (effets fixes) › -9.0179 *** › (0.1738) | Modèle 2 › -0.2381 *** › (0.0057) |
+| β | Modèle 1 (effets fixes) › -9.0179 *** (0.1738) | Modèle 2 › -0.2381 *** (0.0057) |
 | --- | --- | --- |
 | # observations | 3666 | 3666 |
 | R squared | 0.4299 | 0.3295 |
@@ -4793,7 +4793,7 @@ On pose maintenant un modèle pour expliquer les excès de vitesse moyens sur l�
 <!-- tableau id=p251-t198 pages=251 -->
 Tableau n° 36 : analyse économétrique, modèles 3 et 4
 
-| α › β | Modèle 3 › 26.3597 *** › (2.5370) › -20.6708 *** › (3.7398) | Modèle 4 › 20.5050 *** › (0.2780) › -11.11837 *** › (0.2827) |
+| α β | Modèle 3 › 26.3597 *** (2.5370) › -20.6708 *** (3.7398) | Modèle 4 › 20.5050 *** (0.2780) › -11.11837 *** (0.2827) |
 | --- | --- | --- |
 | δ | -5.6809 (°) | -2.45081 *** |
 |  | (2.9132) | (0.2254) |
@@ -5025,7 +5025,7 @@ Les résultats de l’estimation des modèles 3.0 et 3.1 sont présentés dans l
 <!-- tableau id=p264-t275 pages=264 -->
 Tableau n° 37 : résultats du modèle 3.0 et 3.1
 
-| α | Modèle 3.0 › 13.7693 *** › (0.5118) | Modèle 3.1 › 624.990 *** › (106.978) |
+| α | Modèle 3.0 › 13.7693 *** (0.5118) | Modèle 3.1 › 624.990 *** (106.978) |
 | --- | --- | --- |
 | γ (témoins/test) | 0.0984 | -97.8417 |
 |  | (0.6208) | (126.165) |
@@ -5187,7 +5187,7 @@ L’analyse de la causalité met en évidence un lien positif entre ces excès e
 <!-- tableau id=p271-t194 pages=271 -->
 Tableau n° 39 : analyse économétrique, modèles 5.1 et 5.2
 
-| α › β | Model 5.1 › 0.8737 ** › (0.2963) › 0.1967 *** › (0.0198) | Model 5.2 (log) › -1.1713 *** › (0.2026) › 0.8552 *** › (0.0764) |
+| α β | Model 5.1 › 0.8737 ** (0.2963) › 0.1967 *** (0.0198) | Model 5.2 (log) › -1.1713 *** (0.2026) › 0.8552 *** (0.0764) |
 | --- | --- | --- |
 | # observations | 2974 | 2974 |
 | R squared | 0.0603 | 0.0616 |
@@ -5245,7 +5245,7 @@ On tente cependant une modélisation économétrique de la relation destruction 
 <!-- tableau id=p273-t198 pages=273 -->
 Tableau n° 41 : analyse économétrique, modèles 7.0 et 7.1
 
-| α | Modèle 7.0 › 3.0117 *** › (0.3550) | Modèle 7.1 › 136.6278 *** › (34.4171) |
+| α | Modèle 7.0 › 3.0117 *** (0.3550) | Modèle 7.1 › 136.6278 *** (34.4171) |
 | --- | --- | --- |
 | γ (témoins/test) | 0.7823 | -11.6794 |
 |  | (0.5021) | (48.6732) |
@@ -5454,7 +5454,7 @@ Les modèles 3.0’ et 3.1’ sont également entachés d’hétéroscédasticit
 Les résultats du modèle 3.0’ sont en ligne avec ceux du modèle 3.0, l’estimateur θ montrant quant à lui que cette accélération a été plus nette encore dans les départements où les radars avaient été détruits. On notera ici un excellent R2 corrigé au voisinage de 30 %.
 
 <!-- tableau id=p282-t279 pages=282 -->
-| α | Modèle 3.0’ › 12.8554 *** › (0.4163) | Modèle 3.1’ › 495.4119 *** › (62.9478) |
+| α | Modèle 3.0’ › 12.8554 *** (0.4163) | Modèle 3.1’ › 495.4119 *** (62.9478) |
 | --- | --- | --- |
 | γ (témoins/test) | -0.0218 | -94.1314 |
 |  | (0.5002) | (73.3036) |

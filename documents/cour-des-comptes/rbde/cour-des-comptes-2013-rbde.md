@@ -3700,7 +3700,7 @@ Les dépenses d’intervention de l’État (crédits de titre 6) s’élèvent 
 <!-- tableau id=p158-t198 pages=158 -->
 Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
 
-| Programmes | Programmes |  | Principal › dispositif | Mission | Mission |  | Exéc. › 2012 |  | Exéc. › 2013 |  | 2013/2012 › en % |
+| Programmes | Programmes |  | Principal dispositif | Mission | Mission |  | Exéc. › 2012 |  | Exéc. › 2013 |  | 2013/2012 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Handicap et dépendance |  | AAH |  |  | Solidarité, insertion et égalité des chances | 10,80 |  | 11,24 |  | 4,1 % |  |
 | Aide à l’accès au logement |  | APL |  |  | Égalité des territoires, ville et logement | 5,75 |  | 5,16 |  | -10,2 % |  |

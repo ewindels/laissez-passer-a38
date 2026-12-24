@@ -941,7 +941,7 @@ Un focus sur les impositions individuelles les plus élevées met en lumière le
 <!-- tableau id=p046-t461 pages=46 -->
 Tableau n° 6 : focus sur les impositions individuelles les plus élevées
 
-| Part dans les plus-values individuelles › classées par ordre décroissant | Part dans le produit › IR |
+| Part dans les plus-values individuelles classées par ordre décroissant | Part dans le produit › IR |
 | --- | --- |
 | 1% | 21% |
 | 2% | 28% |

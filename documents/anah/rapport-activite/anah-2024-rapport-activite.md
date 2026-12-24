@@ -1374,7 +1374,7 @@ portée par la rénovation énergétique qui permet d’accompagner les syndicat
 <!-- tableau id=p077-t423 pages=77 -->
 Aides aux travaux en copropriété par typologie de copropriétés aidées
 
-|  |  | Copropriétés en difficulté * | Copropriétés fragiles ** | Copropriétés de droit commun ** | Copropriétés de droit › commun pour l’accessibilité |
+|  |  | Copropriétés en difficulté * | Copropriétés fragiles ** | Copropriétés de droit commun ** | Copropriétés de droit commun pour l’accessibilité |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de logements | 2024 | 21 073 | 15 452 | 17 978 | 734 |
 | + | 2023 | 23 301 | 11 757 | 15 649 | 852 |
@@ -1619,7 +1619,7 @@ La répartition des aides en milieux rural et urbain
 <!-- tableau id=p087-t104 pages=87 -->
 Les résultats régionaux
 
-| Régions |  | TOTAL des aides en M€ (ingénierie › comprise) | Montant des aides aux travaux de › l’Anah * en M€ | Nombre de logements aidés | dont logements propriétaires › occupants | dont logements propriétaires › bailleurs |
+| Régions |  | TOTAL des aides en M€ (ingénierie comprise) | Montant des aides aux travaux de l’Anah * en M€ | Nombre de logements aidés | dont logements propriétaires › occupants | dont logements propriétaires › bailleurs |
 | --- | --- | --- | --- | --- | --- | --- |
 | AUVERGNE RHÔNE-ALPES | 2024 | 325,2 | 302,3 | 20 483 | 11 352 | 676 |
 | + | 2023 | 154, 8 | 120,5 | 16 021 | 8 460 | 605 |
@@ -1689,7 +1689,7 @@ Les aides versées dans le cadre des aides à la pierre par région entre secteu
 <!-- tableau id=p089-t223 pages=89 -->
 Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2024
 
-| Régions | Nombre de PO éligibles * › (Filocom 2022) | Nombre de programmes ** |
+| Régions | Nombre de PO éligibles * (Filocom 2022) | Nombre de programmes ** |
 | --- | --- | --- |
 | AUVERGNE-RHÔNE-ALPES | 586 990 | 176 |
 | BOURGOGNE-FRANCHE-COMTÉ | 277 060 | 46 |

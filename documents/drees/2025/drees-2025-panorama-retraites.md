@@ -506,7 +506,7 @@ Il est cependant moins soutenu qu’entre 2005 et 2010 (+2,6 % en moyenne annue
 <!-- tableau id=p022-t079 pages=22 -->
 Tableau 1  Effectifs de retraités de droit direct tous régimes
 
-|  | Effectifs de retraités › tous régimes (en milliers) Femmes Hommes Ensemble |  |  | Effectifs › dans au moins un régime de base (en milliers) | Effectifs de retraités › résidant en France (en milliers) Tous régimes Régimes de droit de base direct |  | Nombre moyen de pensions › par retraité Ensemble (régimes de base et complémentaires) | Nombre moyen de pensions › Régimes de base | Nombre moyen de pensions › Nombre de pensions servies (en milliers) |
+|  | Effectifs de retraités tous régimes (en milliers) Femmes Hommes Ensemble |  |  | Effectifs dans au moins un régime de base (en milliers) | Effectifs de retraités résidant en France (en milliers) Tous régimes Régimes de droit de base direct |  | Nombre moyen de pensions › par retraité Ensemble (régimes de base et complémentaires) | Nombre moyen de pensions › Régimes de base | Nombre moyen de pensions › Nombre de pensions servies (en milliers) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | 6 581 | 6 379 | 12 961 | 12 763 | 12 066 | 11 943 | 2,33 | 1,38 | 30 182 |
 | 2005 | 6 731 | 6 532 | 13 263 | 13 069 | 12 346 | 12 225 | 2,34 | 1,38 | 31 099 |
@@ -9013,7 +9013,7 @@ leurs, avant la réforme de 2014, seul un cumul dit « intégral » était pos
 <!-- tableau id=p195-t410 pages=195 -->
 Tableau 2  Effectifs de bénéficiaires de la retraite progressive, en 2023
 
-|  | Effectifs › 2015 | Effectifs › Ensemble 2022 | Effectifs › 2023 | Effectifs › Femmes | Hommes 2023 | Part des › femmes (en %) | Part parmi les retraités de l’année ayant entre 60 et 69 ans (en %) › Ensemble Femmes 2023 | Part parmi les retraités de l’année ayant entre 60 et 69 ans (en %) › Ensemble Femmes 2023 | Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes |
+|  | Effectifs › 2015 | Effectifs › Ensemble 2022 | Effectifs › 2023 | Effectifs › Femmes | Hommes 2023 | Part des femmes (en %) | Part parmi les retraités de l’année ayant entre 60 et 69 ans (en %) › Ensemble Femmes 2023 | Part parmi les retraités de l’année ayant entre 60 et 69 ans (en %) › Ensemble Femmes 2023 | Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime général | 5 210 | 24 240 | 26 820 | 18 260 | 8 570 | 68 | 4,0 | 5,2 | 2,7 | 61,9 | 61,8 | 62,2 |
 | MSA salariés | 540 | 780 | 820 | 480 | 350 | 58 | 1,9 | 2,8 | 1,4 | 63,9 | 63,4 | 64,6 |

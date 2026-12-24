@@ -103,7 +103,7 @@ Le détail par opérateur figure à l’annexe 1.
 <!-- tableau id=p003-t217 pages=3 -->
 Tableau 2 : Montant des charges de service public de l’énergie à compenser en 2024
 
-|  | M€ | Mise à jour de la prévisi on au titre de 2024 | Charges constatées au titre de 2023 | Charges constatées au titre de 2023 | Mise à jour de la prévision au titre de 2023 (1) | Mise à jour de la prévision au titre de 2023 (1) | Écart de recouvrem ent 2023 | Écart de recouvrem ent 2023 | Charges constaté es au titre de 2022 (2) | Charges constaté es au titre de 2022 (2) |  | Charge › s › intégré › es au › calcul | Écart de recouvrem ent 2022 (2) | Écart de recouvrem ent 2022 (2) | Reliquat s antérieu rs à 2022 (2) | Frais financie rs 2022 (2) | Frais financie rs 2022 (2) | Charges à compens er en 2024 | Charges à compens er en 2024 |
+|  | M€ | Mise à jour de la prévisi on au titre de 2024 | Charges constatées au titre de 2023 | Charges constatées au titre de 2023 | Mise à jour de la prévision au titre de 2023 (1) | Mise à jour de la prévision au titre de 2023 (1) | Écart de recouvrem ent 2023 | Écart de recouvrem ent 2023 | Charges constaté es au titre de 2022 (2) | Charges constaté es au titre de 2022 (2) |  | Charge s intégré es au calcul | Écart de recouvrem ent 2022 (2) | Écart de recouvrem ent 2022 (2) | Reliquat s antérieu rs à 2022 (2) | Frais financie rs 2022 (2) | Frais financie rs 2022 (2) | Charges à compens er en 2024 | Charges à compens er en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  | du |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  | CP23 |  |  |  |  |  |  |  |

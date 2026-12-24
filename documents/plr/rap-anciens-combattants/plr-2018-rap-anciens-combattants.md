@@ -1867,7 +1867,7 @@ Le nombre de bénéficiaires prévisionnel s'établit à  206 676 au 31 décembr
 <!-- tableau id=p060-t287 pages=60 -->
 Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
 
-| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés › (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre › (2) | Évolution effectifs (en %) | Ratio › (3) |
+| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 1 787 972 598 | -2,90 % | 1 766 641 879 | -4,80 % | 308 940 | -8,20 % | 5 476 |
 | 2011 | 1 709 250 000 | -4,40 % | 1 679 177 940 | -4,95 % | 295 073 | -4,49 % | 5 560 |
@@ -1936,7 +1936,7 @@ Les dépenses exécutées correspondent aux dotations versées au CAS « Pension
 <!-- tableau id=p061-t689 pages=61 -->
 SYNTHESE ACTION 01
 
-| Niveau | Description | AE CP › Prévision LFI › (1) | AE CP › Prévision FdC/ADP du PLF › (2) | AE CP › Engagement hors TF › (3 | AE CP › Ecart Utilisation / Prévision LFI › ((4) = (3) - (1) - (2) | AE CP › Prévision LFI › (1) | AE CP › Prévision FdC/ADP du PLF › (2) | AE CP › Consommation › (3) | AE CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE CP › Prévision LFI (1) | AE CP › Prévision FdC/ADP du PLF (2) | AE CP › Engagement hors TF (3 | AE CP › Ecart Utilisation / Prévision LFI ((4) = (3) - (1) - (2) | AE CP › Prévision LFI (1) | AE CP › Prévision FdC/ADP du PLF (2) | AE CP › Consommation (3) | AE CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 1 817 743 717 | 0 | 1 807 788 960 | -9 954 757 | 1 817 743 717 | 0 | 1 807 788 960 | -9 954 757 |
 | Total |  | 1 817 743 717 | 0 | 1 807 788 960 | -9 954 757 | 1 817 743 717 | 0 | 1 807 788 960 | -9 954 757 |
@@ -2163,7 +2163,7 @@ Evolution des effectifs et des crédits consacrés au remboursement des prestati
 <!-- tableau id=p067-t352 pages=67 -->
 SYNTHESE ACTION 02
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectat ion sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectat ion sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissanc e et réparation | 136 000 000 | 230 000 | 0 | 135 415 061 | -814 939 | 136 000 000 | 230 000 | 135 422 301 | -807 699 |
 <!-- /tableau -->
@@ -2293,7 +2293,7 @@ Cette sous-action retrace le financement des subventions de fonctionnement vers�
 <!-- tableau id=p070-t140 pages=70 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévis ion FDC/ ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévisi on FDC/A DP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consomma tion / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuv re | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévis ion FDC/ ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévisi on FDC/A DP du PAP (2) | CP › Consommation (3) | CP › Ecart Consomma tion / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Subventions aux associations | 260 000 | 0 | 1 700 758 | 1 440 758 | 260 000 | 0 | 1 769 358 | 1 509 358 | 37 | Nb subve ntions | 47 820 |
 | Total |  | 260 000 | 0 | 1 700 758 | 1 440 758 | 260 000 | 0 | 1 769 358 | 1 509 358 |  |  |  |
@@ -2337,7 +2337,7 @@ Les crédits de la sous-action financent le dispositif de prise en charge par l�
 <!-- tableau id=p071-t140 pages=71 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › Prévisi on LFI › (1) | AE › Prévisio n FdC/AD P du PLF › (2) | AE › Engagemen t hors TF › (3) | AE › Ecart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévisio n FdC/AD P du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consomm ation / Prévision LFI › (4) = (3) - (1) - (2) | Volu me | Unité d'œuvre | Ratio |
+| Nivea u | Description | AE › Prévisi on LFI (1) | AE › Prévisio n FdC/AD P du PLF (2) | AE › Engagemen t hors TF (3) | AE › Ecart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévisio n FdC/AD P du PLF (2) | CP › Consommation (3) | CP › Ecart Consomm ation / Prévision LFI (4) = (3) - (1) - (2) | Volu me | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Indemnité pécules frais de voyage sur les tombes | 50 000 | 0 | 0 | -50 000 | 50 000 | 0 | 0 | -50 000 | 0 | Nb subvent ions | 110 000 |
 | Total |  | 50 000 | 0 | 0 | -50 000 | 50 000 | 0 | 0 | -50 000 |  |  |  |
@@ -2364,7 +2364,7 @@ Les crédits d’action sociale financent :
 <!-- tableau id=p071-t552 pages=71 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévisi on FdC/A DP du PLF › (2) | AE › Engagemen t hors TF › (3) | AE › Ecart Utilisatio n / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévisio n FdC/AD P du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consomm ation / Prévision LFI › (4) = (3) - (1) - (2) | Volum e | Unité d'œu vre | Ratio |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévisi on FdC/A DP du PLF (2) | AE › Engagemen t hors TF (3) | AE › Ecart Utilisatio n / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévisio n FdC/AD P du PLF (2) | CP › Consommation (3) | CP › Ecart Consomm ation / Prévision LFI (4) = (3) - (1) - (2) | Volum e | Unité d'œu vre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Subvention s œuvres sociales - ONAC-VG | 26 400 000 | 0 | 26 400 000 | 0 | 26 400 000 | 0 | 26 400 000 | 0 | 1 | Nb subv entio ns | 26 400 000 |
 | Total |  | 26 400 000 | 0 | 26 400 000 | 0 | 26 400 000 | 0 | 26 400 000 | 0 |  |  |  |
@@ -2408,7 +2408,7 @@ L’ONAC-VG perçoit une subvention pour charges de service public (SCSP) afin d
 <!-- tableau id=p072-t575 pages=72 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévisi on FdC/A DP du PLF › (2) | AE › Engageme nt hors TF › (3) | AE › Ecart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévis ion FdC/A DP du PLF › (2) | CP › Consommati on › (3) | CP › Ecart Consomma tion / Prévision LFI › (4) = (3) - (1) - (2) | Volu me | Unité d'œuv re | Ratio |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévisi on FdC/A DP du PLF (2) | AE › Engageme nt hors TF (3) | AE › Ecart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévis ion FdC/A DP du PLF (2) | CP › Consommati on (3) | CP › Ecart Consomma tion / Prévision LFI (4) = (3) - (1) - (2) | Volu me | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions fonctionnem ent | 58 027 168 | 0 | 57 423 643 | -603 525 | 58 027 168 | 0 | 57 423 643 | -603 525 | 1 | SCSP | 57 423 643 |
 | OB | Subventions d'investisse ment | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | SCSP | Sans objet |
@@ -2429,7 +2429,7 @@ Cette sous-action finance la subvention pour charge de service public allouée �
 <!-- tableau id=p073-t227 pages=73 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévi sion FDC/ ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Ecart Utilisa tion / Prévis ions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévis ion FDC/ ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Ecart Consom mation / Prévision s › (4) = (3) - (1) -(2) | Volume | Unité d'œuv re | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévi sion FDC/ ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Ecart Utilisa tion / Prévis ions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévis ion FDC/ ADP du PAP (2) | CP › Consommatio n (3) | CP › Ecart Consom mation / Prévision s (4) = (3) - (1) -(2) | Volume | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions de fonctionnement | 12 089 143 | 0 | 12 089 143 | 0 | 12 089 143 | 0 | 12 089 143 | 0 | 1 | SCSP | 12 089 143 |
 | OB | Subventions d'investissemen t | 0 | 0 | 0 | 0 | 800 000 | 0 | 800 000 | 0 | 1 | DFP | 800 000 |
@@ -2448,7 +2448,7 @@ La subvention pour charge de service public (SCSP) de l’Ordre de la libératio
 Cette sous-action retrace les crédits versés à l’Ordre de la Libération - CNCCL, qui regroupe les cinq communes titulaires de la Croix de la Libération : Nantes, Grenoble, Paris, Vassieux-en-Vercors et Ile-de-Sein.
 
 <!-- tableau id=p073-t616 pages=73 -->
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévi sion FdC/ ADP du PLF › (2) | AE › Engagem ent hors TF › (3) | AE › Ecart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévi sion FdC/ ADP du PLF › (2) | CP › Consommat ion › (3) | CP › Ecart Consommati on / Prévision LFI › (4) = (3) - (1) - (2) | Volume | Unité d'œuv re | Ratio |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévi sion FdC/ ADP du PLF (2) | AE › Engagem ent hors TF (3) | AE › Ecart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévi sion FdC/ ADP du PLF (2) | CP › Consommat ion (3) | CP › Ecart Consommati on / Prévision LFI (4) = (3) - (1) - (2) | Volume | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions fonctionnement | 1 334 634 | 0 | 1 634 634 | 300 000 | 1 334 634 | 0 | 1 634 634 | 300 000 | 1 | SCSP | 1 634 634 |
 | Total |  | 1 334 634 | 0 | 1 634 634 | 300 000 | 1 334 634 | 0 | 1 634 634 | 300 000 |  |  |  |
@@ -2462,7 +2462,7 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération - 
 <!-- tableau id=p074-t136 pages=74 -->
 SYNTHESE ACTION 03
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévi sion FdC/ ADP du PLF › (2) | AE › Affectati on sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévi sion FdC/ ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommati on / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévi sion FdC/ ADP du PLF (2) | AE › Affectati on sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévi sion FdC/ ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 345 560 945 | 0 | 0 | 336 272 853 | -9 288 092 | 346 360 945 |  | 337 141 452 | -9 219 493 |
 <!-- /tableau -->

@@ -2663,7 +2663,7 @@ Pour les autres pathologies, traitements ou états de santé identifiés le coû
 <!-- tableau id=p065-t280 pages=65 -->
 Effectifs et couts moyens annuels, décomposés par grands postes de dépenses, en 2015 pour différentes pathologies et évolution sur la période 2012-2015
 
-|  | Effectifs | Coût total › moyen en › 2015 | Structure des coûts moyens › soins de › ville | Structure des coûts moyens › Hospitali- › sations | Structure des coûts moyens › prestations › en espèces | Évolution annuelle › moyenne du coût › moyen 2012-2015 |
+|  | Effectifs | Coût total moyen en 2015 | Structure des coûts moyens › soins de ville | Structure des coûts moyens › Hospitali-sations | Structure des coûts moyens › prestations en espèces | Évolution annuelle moyenne du coût moyen 2012-2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pathologies cardio-neurovasculaires | 3 766 400 | 3 493 € | 43% | 50% | 7% | 0,1% |
 | dont pathologies cardiovasculaires aigues | 331 000 | 9 815 € | 15% | 82% | 3% | 1,5% |
@@ -3681,7 +3681,7 @@ Les résultats présentés ci-dessus peuvent être complétés par ceux issus de
 <!-- tableau id=p099-t252 pages=99 -->
 Renoncement aux soins pour raisons financières par type de couverture complémentaire
 
-| Taux de renoncement aux soins pour raisons financières (en %) |  | 2012 › Ensemble › des soins |  | 2014 › Ensemble › des soins | 2014 | 2014 › Soins › dentaires | 2014 | 2014 › Soins › d’optique | 2014 | 2014 › Consultation › médicale | 2014 | 2014 › Autres › soins ou › examens | Objectif |
+| Taux de renoncement aux soins pour raisons financières (en %) |  | 2012 › Ensemble des soins |  | 2014 › Ensemble des soins | 2014 | 2014 › Soins dentaires | 2014 | 2014 › Soins d’optique | 2014 | 2014 › Consultation médicale | 2014 | 2014 › Autres soins ou examens | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble de la population | 26,7 % |  | 26,3 % |  | 17,5 % |  | 10,5 % |  | 6,3 % |  | 5,1 % |  | Réduction |
 | › - des bénéficiaires de la CMU-C | 32,8 % |  | 34,3 % |  | 22,8 % |  | 17,2 % |  | 7,0 % |  | 7,4 % |  |  |
@@ -3844,7 +3844,7 @@ Résultats : d’après les enquêtes nationales de santé réalisées en milieu
 <!-- tableau id=p103-t437 pages=103 -->
 Prévalences de la surcharge pondérale et de l’obésité chez l’enfant et l’adolescent1
 
-|  | Année de l'enquête |  | Surcharge pondérale › (a+b) | Surpoids (a) | Obésité (b) | Objectif |
+|  | Année de l'enquête |  | Surcharge pondérale (a+b) | Surpoids (a) | Obésité (b) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enfants de grande section de maternelle (GSM) | 1999-2000 | 14,4 |  | 10,5 | 3,9 | Stabilisation voire réduction |
 | › | 2005-2006 | 12,4 |  | 9,2 | 3,2 |  |
@@ -4308,7 +4308,7 @@ Le suivi du diabète inclut le dosage de l’hémoglobine glyquée (HbA1c) au mo
 <!-- tableau id=p118-t361 pages=118 -->
 Résultats : l’évolution de la proportion de personnes diabétiques traitées pharmacologiquement, ayant bénéficié dans l’année des examens recommandés, est présentée dans le tableau suivant :
 
-| Part des patients diabétiques (en %) ayant effectué, › en libéral, au cours de l’année : | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
+| Part des patients diabétiques (en %) ayant effectué, en libéral, au cours de l’année : | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | au moins 3 dosages de l’hémoglobine glyquée (Hb1Ac) | 47,8% | 50,6% | 52,1% | 53,2% | 54,3% |  |
 | au moins un dosage de la créatinine | 83,1% | 84,4% | 84,9% | 85,7% | 86,7% |  |
@@ -4532,7 +4532,7 @@ Si globalement la part des patients infectés est restée stable (5 %), des évo
 <!-- pied-page: Programme "Maladie" • 125 -->
 
 <!-- tableau id=p125-t082 pages=125 -->
-| Catégorie d'établissement de santé | Patients | 2006 › Effectif | 2006 › Infectés › (toutes IN) › Effectif | 2006 › Infectés › (toutes IN) › En % | Patients | 2012 › Effectif | 2012 › Infectés › (toutes IN) › Effectif | 2012 › Infectés › (toutes IN) › En % | Évolution* (%) | Objectif |
+| Catégorie d'établissement de santé | Patients | 2006 › Effectif | 2006 › Infectés (toutes IN) › Effectif | 2006 › Infectés (toutes IN) › En % | Patients | 2012 › Effectif | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) › En % | Évolution* (%) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR/CHU |  | 52 129 | 3 424 | 6,6 |  | 49 534 | 3 716 | 7,5 | 14,2 |  |
 | CH/CHG |  | 114 172 | 5 776 | 5,1 |  | 103 613 | 5 238 | 5,1 | -0,1 |  |
@@ -4595,7 +4595,7 @@ Résultats : l’objectif visé par les éditions précédentes du PQE était d�
 <!-- tableau id=p126-t300 pages=126 -->
 Répartition des établissements selon les classes de performance
 
-| Résultats ICATB.2 | Recueil 2012 › (données 2011) | Recueil 2014 › (données 2013) | Recueil 2016 › (données 2015) | Objectif 2015 |  |
+| Résultats ICATB.2 | Recueil 2012 (données 2011) | Recueil 2014 (données 2013) | Recueil 2016 (données 2015) | Objectif 2015 |  |
 | --- | --- | --- | --- | --- | --- |
 | Classe A | 20 % | 42 % | 60 % |  | 100 % des établissements |
 | Classe B | 20 % | 26 % | 22 % |  | en classe A ou B |
@@ -5233,7 +5233,7 @@ Actualisation des dispositifs pour 2017 : le 22 février 2017 ont été signés 
 <!-- tableau id=p143-t453 pages=143 -->
 Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
-| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 › juin-07 › 31 déc. | 2008 › juin-08 › 31 déc. | 2009 › juin-09 › 31 déc. | 2010 › juin-09 › 31 déc. | 2011 › juin-10 › 31 déc. | 2012 › juin-11 › 31 déc. | 2013 › juin-12 › 31 déc. | 2014 › juin-13 › 31 déc. | 2015 › juin-14 › 31 déc. | 2016 › Juin 15 › 31 déc. |
+| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 juin-07 › 31 déc. | 2008 juin-08 › 31 déc. | 2009 juin-09 › 31 déc. | 2010 juin-09 › 31 déc. | 2011 juin-10 › 31 déc. | 2012 juin-11 › 31 déc. | 2013 juin-12 › 31 déc. | 2014 juin-13 › 31 déc. | 2015 juin-14 › 31 déc. | 2016 › Juin 15 › 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif de substitution conventionnel | 80,0 % | 82,9 % | 82,0 % | 80,0 % | 80,0 % | 85,0 % | 85,0 % | 85,0 % | 85,0 % | 86,0 % |
 | › Part des génériques dans le répertoire | 81,7 % | 82,0 % | 77,2 % | 78,9 % | 76,3 % | 83,4 % | 81,8 % | 83,2 % | 83,2 % | 84,3 %* |
@@ -5785,7 +5785,7 @@ Il s’agit là, de mettre en perspective la diversité des prises en charge pou
 <!-- tableau id=p161-t396 pages=161 -->
 Évolution entre 2011 et 2015 des sorties vers les autres services hospitaliers ou médico-sociaux des patients hospitalisés en soins aigus
 
-|  | Sorties vers : | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Evolution annuelle | Evolution annuelle › 2012- › 2011 | Evolution annuelle › 2013- › 2012 | Evolution annuelle › 2014- › 2013 | Evolution annuelle › 2014- › 2015 | Evolution annuelle › 2015- › 2016 |
+|  | Sorties vers : | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Evolution annuelle | Evolution annuelle › 2012-2011 | Evolution annuelle › 2013-2012 | Evolution annuelle › 2014- › 2013 | Evolution annuelle › 2014- › 2015 | Evolution annuelle › 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | SSR | 447 377 | 459 026 | 466 443 | 472 422 | 483 156 | 489 812 |  | 3% | 2% | 1% | 2% | 1% |
 |  | SLD | 37 815 | 39 306 | 39 661 | 37 807 | 37 815 | 35 660 |  | 4% | 1% | -5% | 0% | -6% |
@@ -5951,7 +5951,7 @@ Finalité : une des composantes de l’efficience du système de santé est sa p
 Résultats : le niveau du résultat comptable observé sur le compte de résultat principal, en pourcentage des produits, des établissements publics de santé (hors syndicats interhospitaliers et groupements de coopération sanitaires) pour la période 2008-2016, des établissements privés à but non lucratif et à but lucratif pour la période 2008-2015.
 
 <!-- tableau id=p166-t266 pages=166 -->
-| Résultat comptable en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH ex-hôpitaux-locaux CHS dont privés non lucratif Centre de lutte contre le cancer Autres EBNL | 2008 › -0,9 -1,0 -1,8 -0,6 2,0 0,4 -0,2 0,2 -0,2 | 2009 › -0,7 -0,8 -1,8 -0,3 2,2 0,5 -0,2 0 -0,3 | 2010 › -0,8 -0,8 -1,4 -0,6 1,5 0,3 -0,7 -0,3 -0,8 | 2011 › -0,8 -0,9 -1,3 -0,8 0,9 0,4 -0,4 -0,3 -0,4 | 2012 › -0,2 -0,2 -0,5 -0,2 1,1 0,3 -0,3 -0,5 -0,2 | 2013 › -0,4 -0,5 -0,7 -0,4 0,5 -0,2 -0,2 -0,8 0 | 2014 › -0,6 -0,6 -0,7 -0,6 0,6 0,0 -0,7 -0,5 -0,7 | 2015 › -0,8 -0,9 -1,1 -0,9 0,0 0,2 -0,2 0,4 -0,4 | 2016* › n.d. -0,6 -0,7 -0,8 0,0 1,0 n.d. n.d. n.d. | Objectif › >0 |
+| Résultat comptable en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH ex-hôpitaux-locaux CHS dont privés non lucratif Centre de lutte contre le cancer Autres EBNL | 2008 › -0,9 -1,0 -1,8 -0,6 2,0 0,4 -0,2 0,2 -0,2 | 2009 › -0,7 -0,8 -1,8 -0,3 2,2 0,5 -0,2 0 -0,3 | 2010 › -0,8 -0,8 -1,4 -0,6 1,5 0,3 -0,7 -0,3 -0,8 | 2011 › -0,8 -0,9 -1,3 -0,8 0,9 0,4 -0,4 -0,3 -0,4 | 2012 › -0,2 -0,2 -0,5 -0,2 1,1 0,3 -0,3 -0,5 -0,2 | 2013 › -0,4 -0,5 -0,7 -0,4 0,5 -0,2 -0,2 -0,8 0 | 2014 › -0,6 -0,6 -0,7 -0,6 0,6 0,0 -0,7 -0,5 -0,7 | 2015 › -0,8 -0,9 -1,1 -0,9 0,0 0,2 -0,2 0,4 -0,4 | 2016* n.d. -0,6 -0,7 -0,8 0,0 1,0 n.d. n.d. n.d. | Objectif › >0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cliniques privées (ex-OQN) | 2,1 | 2,1 | 2,0 | 2,6 | 1,8 | 2,2 | 3,6 | 3,0 | n.d. |  |
 
@@ -6007,7 +6007,7 @@ Finalité : la marge brute permet de mesurer l’excédent dégagé par l’expl
 Résultats : le tableau ci-dessous donne l’évolution de la marge brute d’exploitation, en pourcentage des produits courants, des établissements publics de santé (hors syndicats interhospitaliers et groupements de coopération sanitaires) pour la période 2008-2016, des établissements privés à but non lucratif et des cliniques privées (approché par l’excédent brut d’exploitation) pour la période 2008-2016.
 
 <!-- tableau id=p168-t318 pages=168 -->
-| Marge brute d'exploitation en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH Ex-Hôpitaux-locaux CHS dont privés non lucratif Centres de lutte contre le cancer Autre EBNL | 2008 › 6,3 6,4 5,2 7,1 9,8 5,6 5,4 7,4 5,0 | 2009 › 6,8 7,0 5,8 7,9 10,3 6,2 5,3 7,1 4,9 | 2010 › 6,7 7,0 6,2 7,5 10,3 6,4 4,8 6,8 4,3 | 2011 › 7,1 7,4 7,2 7,6 9,6 6,4 5,0 7,2 4,5 | 2012* › 7,2 7,5 7,7 7,5 8,9 5,9 5,5 6,5 5,3 | 2013 › 6,7 7,0 7,1 7,1 8,2 5,5 4,7 6,3 4,4 | 2014 › 6,2 6,5 6,2 6,7 8,0 5,5 4,5 6,1 4,2 | 2015 › 5,9 6,1 5,8 6,2 7,9 5,9 4,8 6,3 4,4 | 2016** › n.d. 5,9 5,7 5,8 8,4 6,5 n.d. n.d. n.d. | Objectif › Progression |
+| Marge brute d'exploitation en % des produits › Établissements publics et privés non lucratifs (ex-DG) dont publics CHR/U CH CH Ex-Hôpitaux-locaux CHS dont privés non lucratif Centres de lutte contre le cancer Autre EBNL | 2008 › 6,3 6,4 5,2 7,1 9,8 5,6 5,4 7,4 5,0 | 2009 › 6,8 7,0 5,8 7,9 10,3 6,2 5,3 7,1 4,9 | 2010 › 6,7 7,0 6,2 7,5 10,3 6,4 4,8 6,8 4,3 | 2011 › 7,1 7,4 7,2 7,6 9,6 6,4 5,0 7,2 4,5 | 2012* › 7,2 7,5 7,7 7,5 8,9 5,9 5,5 6,5 5,3 | 2013 › 6,7 7,0 7,1 7,1 8,2 5,5 4,7 6,3 4,4 | 2014 › 6,2 6,5 6,2 6,7 8,0 5,5 4,5 6,1 4,2 | 2015 › 5,9 6,1 5,8 6,2 7,9 5,9 4,8 6,3 4,4 | 2016** n.d. 5,9 5,7 5,8 8,4 6,5 n.d. n.d. n.d. | Objectif › Progression |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cliniques privées (ex-OQN) | 5,9 | 6,1 | 6,1 | 5,7 | 5,6 | 6,5 | 7,1 | 7,2 | n.d. |  |
 
@@ -6277,7 +6277,7 @@ L’objectif pertinent en matière de recours contre tiers serait une hausse des
 <!-- tableau id=p179-t227 pages=179 -->
 Résultats : la part des montants nets récupérés dans le total des prestations légales évolue comme suit :
 
-| Part des montants nets récupérés (en M€ courants) › CNAMTS MSA - salariés MSA - exploitants CNMSS CANSSM SNCF ENIM Banque de France, CRPCEN, CAVIMAC, RATP RSI | 2011 › 0,4% 0,3% 0,1% 0,6% 0,2% 0,3% 0,0% 0,1% 0,4% | 2012 › 0,3% 0,4% 0,2% 0,6% 0,1% 0,3% 0,0% 0,2% 0,5% | 2013 › 0,5% 0,4% 0,1% 0,6% 0,1% 0,4% 0,3% 0,1% 0,5% | 2014 › 0,4% 0,4% 0,2% 0,7% 0,1% 0,3% 0,1% 0,2% 0,6% | 2015 › 0,4% 0,4% 0,2% 0,6% 0,1% 0,2% 1,1% 0,1% 0,7% | 2016 › 0,5% 0,3% 0,2% 0,5% 0,2% 0,2% 0,3% 0,3% 0,4% | 760,4 14,6 10,7 8,1 1,8 2,7 1,2 2,4 32,9 | Montant › des produits › en 2016* › 760,4 14,6 10,7 8,1 1,8 2,7 1,2 2,4 32,9 | 91,1% 1,7% 1,3% 1,0% 0,2% 0,3% 0,1% 0,3% 3,9% | Part 2016 › de chacun › des régimes › 91,1% 1,7% 1,3% 1,0% 0,2% 0,3% 0,1% 0,3% 3,9% | Objectif |
+| Part des montants nets récupérés (en M€ courants) › CNAMTS MSA - salariés MSA - exploitants CNMSS CANSSM SNCF ENIM Banque de France, CRPCEN, CAVIMAC, RATP RSI | 2011 › 0,4% 0,3% 0,1% 0,6% 0,2% 0,3% 0,0% 0,1% 0,4% | 2012 › 0,3% 0,4% 0,2% 0,6% 0,1% 0,3% 0,0% 0,2% 0,5% | 2013 › 0,5% 0,4% 0,1% 0,6% 0,1% 0,4% 0,3% 0,1% 0,5% | 2014 › 0,4% 0,4% 0,2% 0,7% 0,1% 0,3% 0,1% 0,2% 0,6% | 2015 › 0,4% 0,4% 0,2% 0,6% 0,1% 0,2% 1,1% 0,1% 0,7% | 2016 › 0,5% 0,3% 0,2% 0,5% 0,2% 0,2% 0,3% 0,3% 0,4% | 760,4 14,6 10,7 8,1 1,8 2,7 1,2 2,4 32,9 | Montant des produits en 2016* › 760,4 14,6 10,7 8,1 1,8 2,7 1,2 2,4 32,9 | 91,1% 1,7% 1,3% 1,0% 0,2% 0,3% 0,1% 0,3% 3,9% | Part 2016 de chacun des régimes › 91,1% 1,7% 1,3% 1,0% 0,2% 0,3% 0,1% 0,3% 3,9% | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tous régimes de base | 0,3% | 0,3% | 0,4% | 0,4% | 0,4% | 0,4% | 834,8 |  | 100,0% |  | Augmentation |
 <!-- /tableau -->

@@ -2180,7 +2180,7 @@ Enfin, les dotations aux établissements de psychiatrie (PSY) et de soins de sui
 <!-- tableau id=p089-t282 pages=89 -->
 Tableau n° 34 : évolution de l’« ONDAM hospitalier » de 2016 à 2017 (en M€)
 
-|  |  |  | Exécuté › 2016 › (à périmètre › 2017) | Exécuté 2017 | Exécuté 2017 | Variation 2017/2016 (en M€) | Variation 2017/2016 (en M€) | Variation 2017/2016 (en %) | Variation 2017/2016 (en %) | Variation* 2016/2015 (en %) | Variation* 2016/2015 (en %) |
+|  |  |  | Exécuté › 2016 (à périmètre › 2017) | Exécuté 2017 | Exécuté 2017 | Variation 2017/2016 (en M€) | Variation 2017/2016 (en M€) | Variation 2017/2016 (en %) | Variation 2017/2016 (en %) | Variation* 2016/2015 (en %) | Variation* 2016/2015 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Établissements de santé |  |  | 77 190 |  | 78 612 |  | \+1 422 |  | \+1,8 % |  | \+1,6 % |
 |  | Établissements publics et privés non lucratifs (a) + (b) + (c) | 63 047 |  | 64 010 |  | \+963 |  | \+1,5 % |  | \+1,8 % |  |
@@ -7913,7 +7913,7 @@ De 2013 à 2017, les effectifs des CGSS ont baissé de 116 ETP (-5,3 %). Ceux de
 <!-- tableau id=p371-t296 pages=371 -->
 et des CAF (2012-2017)495
 
-|  | Base 2012 › (CAF) › et 2013 › (CGSS) | 2017 | En ETP | Variation par rapport à la › base › En ETP | Variation par rapport à la › base › En % | En % | Moyenne › réseau › En % |
+|  | Base 2012 (CAF) et 2013 (CGSS) | 2017 | En ETP | Variation par rapport à la base › En ETP | Variation par rapport à la base › En % | En % | Moyenne réseau › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CGSS |  |  |  |  |  |  |  |
 | Recouvrement (CDI) | 452,8 | 419,1 |  | -33,7 | -7,4 % |  | -5,6 % |

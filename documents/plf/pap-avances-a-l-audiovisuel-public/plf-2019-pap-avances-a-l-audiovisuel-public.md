@@ -2070,7 +2070,7 @@ Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique
 <!-- tableau id=p070-t333 pages=70 -->
 Indicateur de suivi 2-2-2 : audiences numériques
 
-| Fréquentation des environnements nouveaux médias | Unité › visite/mois | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
+| Fréquentation des environnements nouveaux médias | Unité visite/mois | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | millions/mois | 16,5 | 16,5 | Légère hausse | Légère hausse. | nd. | nd. |
 | RFI | millions/mois | 13,7 | 14,6 | Hausse | Légère hausse. | nd. | nd. |
@@ -2099,7 +2099,7 @@ Les indicateurs du nombre de visites et du nombre de démarrages ne tiennent don
 <!-- tableau id=p071-t134 pages=71 -->
 Indicateur de suivi 2-2-3 : Evolution de la notoriété de France 24 et RFI
 
-| Notoriété totale – Populations leaders › d’opinion France 24 | Unité | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2017 |
+| Notoriété totale – Populations leaders d’opinion France 24 | Unité | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2013 Réalisation 2014 Réalisation 2015 Réalisation 2016 | Réalisation 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Afrique francophone (TNS Sofres – | % | 99 | 100 | 98 | 99 | 98 |
 | Africascope – Cadres & Dirigeants) |  |  |  |  |  |  |
@@ -2391,7 +2391,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 <!-- tableau id=p082-t308 pages=82 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 › sur AE antérieures à 2019 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2019 | CP demandés sur AE nouvelles en 2019 | Estimation des CP 2020 sur AE nouvelles en 2019 | Estimation des CP 2021 sur AE nouvelles en 2019 | Estimation des CP au-delà de 2021 |

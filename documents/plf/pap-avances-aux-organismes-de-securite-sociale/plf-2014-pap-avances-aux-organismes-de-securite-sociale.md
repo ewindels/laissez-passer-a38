@@ -250,7 +250,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t254 pages=16 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 11 962 400 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -263,7 +263,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t395 pages=16 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 11 962 400 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -281,7 +281,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p017-t255 pages=17 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -294,7 +294,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p017-t395 pages=17 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -351,7 +351,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p020-t311 pages=20 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 |  | 0 |
 | + | 0 |  |  |  |
@@ -363,7 +363,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p020-t511 pages=20 -->
-| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2015 sur AE nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- | --- |
 |  | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -470,7 +470,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p026-t254 pages=26 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 516 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -482,7 +482,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p026-t411 pages=26 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 516 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -499,7 +499,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p027-t255 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -511,7 +511,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p027-t411 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -567,7 +567,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t311 pages=30 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -583,7 +583,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t533 pages=30 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -690,7 +690,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p036-t254 pages=36 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 212 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -702,7 +702,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p036-t419 pages=36 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 212 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -719,7 +719,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p037-t255 pages=37 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 190 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -731,7 +731,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p037-t419 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 190 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -787,7 +787,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p040-t311 pages=40 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -799,7 +799,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p040-t511 pages=40 -->
-| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2015 sur AE nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- | --- |
 |  | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->

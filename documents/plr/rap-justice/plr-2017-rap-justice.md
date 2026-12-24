@@ -609,7 +609,7 @@ Pour le programme 310 « Conduite et pilotage de la politique de la justice », 
 <!-- tableau id=p022-t214 pages=22 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 – Accès au droit et à la justice | 379 306 |  | \+19 067 | 398 373 | \+5 % | 432 657 | -7,9 % |
 | › 101_01 – Aide juridictionnelle | 342 422 |  | \+15 446 | 357 868 | \+4,5 % | 385 091 | -7,1 % |
@@ -7144,7 +7144,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p187-t464 pages=187 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés |  |  | Effectifs gérés en physiques › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés |  |  | Effectifs gérés en physiques (inclus dans le plafond d'emplois) |
 | --- | --- | --- | --- |
 |  |  | ETP | 9 276 |
 | › Effectifs gérants |  | 284,04 | 3,06% |
@@ -7612,7 +7612,7 @@ S’agissant des mesures de réparation pénale, la baisse de l’activité est 
 <!-- tableau id=p199-t266 pages=199 -->
 Exécution des crédits de paiement 2017
 
-| En CP | Estimation des charges 2017 (1) | Activité 2017 › payée sur 2017 (2) | Report de charge 2016 sur 2017 (3) | Dépenses mandatées (4) | Estimation Report de charge 2017 sur 2018 (5) |
+| En CP | Estimation des charges 2017 (1) | Activité 2017 payée sur 2017 (2) | Report de charge 2016 sur 2017 (3) | Dépenses mandatées (4) | Estimation Report de charge 2017 sur 2018 (5) |
 | --- | --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | 68 335 836 | 68 335 836 | 0 | 68 335 836 | 0 |
 | Centres Éducatifs Renforcés | 43 735 756 | 43 297 232 | 258 186 | 43 555 418 | 438 524 |

@@ -1153,7 +1153,7 @@ N’étant plus alimentée par des émissions nouvelles depuis 1999, l’encours
 <!-- tableau id=p046-t179 pages=46 -->
 ACTION 03 – TRÉSORERIE
 
-| en millions d’euros | Exécution 2006 | Exécution 2007 | Exécution 2008 | Exécution 2009 | Loi de › finances pour 2010 › (1) | PLF 2011 |
+| en millions d’euros | Exécution 2006 | Exécution 2007 | Exécution 2008 | Exécution 2009 | Loi de finances pour 2010 (1) | PLF 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Trésorerie (charge nette) | -275 | -80 | 14 | 204 | 623 | 661 |
 | Rémunération des fonds non consommables déposés au Trésor * | – | – | – | – | 500 | 569 |
@@ -1261,7 +1261,7 @@ Rémunération des appels de marge sur swaps – 10 10
 <!-- tableau id=p049-t173 pages=49 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 42 450 000 000 |  |  | 42 450 000 000 |  |
 |  | 42 450 000 000 |  |  | 42 450 000 000 |  |
@@ -1350,7 +1350,7 @@ MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES Trésorerie de
 <!-- tableau id=p050-t611 pages=50 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Dette négociable | 44 718 000 000 |  | \+2 219 601 | 44 720 219 601 | 42 329 345 019 |
 | Dette non négociable | 3 000 000 |  |  | 3 000 000 | 3 000 000 |
@@ -1921,7 +1921,7 @@ En application de l’article 10 de la loi organique, le programme supporte les 
 <!-- tableau id=p074-t173 pages=74 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 247 800 000 |  |  | 247 800 000 |  |
 |  | 247 800 000 |  |  | 247 800 000 |  |
@@ -2208,7 +2208,7 @@ Autres garanties
 <!-- tableau id=p081-t171 pages=81 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Agriculture et environnement | 1 100 000 |  |  | 1 100 000 | 1 100 000 |
 | Soutien au domaine social, logement, santé | 28 800 000 |  |  | 28 800 000 | 26 200 000 |
@@ -2893,7 +2893,7 @@ Sources des données : Les statistiques sont extraites  du rapport de la Fédér
 <!-- tableau id=p106-t173 pages=106 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 254 400 000 |  |  | 1 254 400 000 |  |
 |  | 1 254 400 000 |  |  | 1 254 400 000 |  |
@@ -3219,7 +3219,7 @@ Instruments de financement du logement
 <!-- tableau id=p114-t613 pages=114 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Épargne logement | 1 116 535 993 |  | \+1 374 974 | 1 117 910 967 | 1 253 311 074 |
 | Instruments de financement du logement | 4 977 790 |  |  | 4 977 790 | 4 400 000 |
@@ -3442,7 +3442,7 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 <!-- tableau id=p126-t173 pages=126 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 204 014 291 |  |  | 204 337 636 |  |
 |  | 204 014 291 |  |  | 204 337 636 |  |

@@ -861,7 +861,7 @@ Une analyse plus fine par action montre des écarts significatifs, tant en AE qu
 <!-- tableau id=p033-t323 pages=33 -->
 Tableau n° 18 : écart à la LFI par action en M€
 
-| Action/brique | LFI 2025 › AE | LFI 2025 › CP | AE | Consommés en › 2025 › AE | Consommés en › 2025 › CP | Écart en M€ / LFI › AE | Écart en M€ / LFI › CP |
+| Action/brique | LFI 2025 › AE | LFI 2025 › CP | AE | Consommés en 2025 › AE | Consommés en 2025 › CP | Écart en M€ / LFI › AE | Écart en M€ / LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Fonds pour la transformation de l'action publique | 47,1 | 79,2 |  | 27,5 | 41,4 | - 19,6 | - 37,8 |
 | 02 - Accompagnement du changement de l'action publique | 22,5 | 22,5 |  | 11,1 | 11,4 | - 11,4 | - 11,1 |
@@ -1094,7 +1094,7 @@ La mission bénéficie depuis 2022 d’une hausse régulière de son plafond d�
 <!-- tableau id=p039-t488 pages=39-40 -->
 Tableau n° 26 :  évolution du plafond d’emplois 2022-2025 (ETPT)
 
-|  | 2022 | 2023 | 2024 | 2025 | Evol 2022- › 2025 |
+|  | 2022 | 2023 | 2024 | 2025 | Evol 2022-2025 |
 | --- | --- | --- | --- | --- | --- |
 | LFI+LFFG + mouvements en gestion | 433,0 | 470,0 | 514,0 | 537,0 | 24 % |
 | Emplois du programme exécuté | 394,6 | 432,3 | 474,8 | 515,3 | 31 % |
@@ -1379,7 +1379,7 @@ Quatre dispositifs collectifs complètent les prestations de l’action sociale 
 <!-- tableau id=p050-t174 pages=50 -->
 Tableau n° 32 :  prestations d’actions sociales interministérielles
 
-| Prestation | Aide |  | Dépenses 2024 › (M€) |  | Dépenses 2025 › (M€) |  | Bénéficiaires › 2025 |
+| Prestation | Aide |  | Dépenses 2024 (M€) |  | Dépenses 2025 (M€) |  | Bénéficiaires › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Individuelle | Chèque-vacances | 25,2 |  | 20,3 |  | 65 000 |  |
 | › | CESU | 31,4 |  | 26,7 |  | 56 000 |  |

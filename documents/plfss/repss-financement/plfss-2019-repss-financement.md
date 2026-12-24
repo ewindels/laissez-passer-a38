@@ -2762,7 +2762,7 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 <!-- pied-page: 72 • Programme "Financement" -->
 
 <!-- tableau id=p072-t060 pages=72 -->
-| Objectif › 3 - Concilier le financement de la Sécurité sociale avec la politique de l’emploi | Indicateurs › rapporté à la masse salariale › Allégement du coût du travail | pour la Sécurité sociale › Allégement du coût du travail | Cibles › pour la Sécurité sociale › Allégement du coût du travail | Producteurs techniques › Allégement du coût du travail | Responsables administratifs portant les politiques à titre principal › Allégement du coût du travail |
+| Objectif › 3 - Concilier le financement de la Sécurité sociale avec la politique de l’emploi | Indicateurs rapporté à la masse salariale › Allégement du coût du travail | pour la Sécurité sociale › Allégement du coût du travail | Cibles pour la Sécurité sociale › Allégement du coût du travail | Producteurs techniques › Allégement du coût du travail | Responsables administratifs portant les politiques à titre principal › Allégement du coût du travail |
 | --- | --- | --- | --- | --- | --- |
 |  |  | Limitation |  | DSS | DSS |
 | › | 2-8 - Taux de prélèvement effectif à la charge de l'employeur pour un salarié non-cadre rémunéré au SMIC et pour un salarié rémunéré au niveau du plafond de la Sécurité sociale |  |  |  |  |
@@ -3702,7 +3702,7 @@ Il vise à mesurer le poids réel des prélèvements à la charge de l’employe
 <!-- tableau id=p099-t292 pages=99 -->
 Résultats Les valeurs de l’indicateur sont présentées ci-dessous :
 
-| Au niveau du SMIC, en % du salaire brut › Taux de prélèvement effectif global, avant CICE dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF Autres | 2017 › < 11 salariés › 12,73% 1,42% 11,31% 4,05% 5,85% 1,41% | 2017 › 11 à 20 salariés › 16,13% 1,42% 14,71% 4,05% 5,85% 4,81% | 2017 › > 20 salariés › 16,58% 1,42% 15,16% 4,05% 5,85% 5,26% | 2018 › < 11 salariés › 12,68% 1,38% 11,30% 4,05% 5,85% 1,40% | 2018 › 11 à 20 salariés › 16,08% 1,38% 14,70% 4,05% 5,85% 4,80% | 2018 › > 20 salariés › 16,53% 1,38% 15,15% 4,05% 5,85% 5,25% | Objectif › Li it ti › m a on |
+| Au niveau du SMIC, en % du salaire brut › Taux de prélèvement effectif global, avant CICE dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF Autres | 2017 › < 11 salariés › 12,73% 1,42% 11,31% 4,05% 5,85% 1,41% | 2017 › 11 à 20 salariés › 16,13% 1,42% 14,71% 4,05% 5,85% 4,81% | 2017 › > 20 salariés › 16,58% 1,42% 15,16% 4,05% 5,85% 5,26% | 2018 › < 11 salariés › 12,68% 1,38% 11,30% 4,05% 5,85% 1,40% | 2018 › 11 à 20 salariés › 16,08% 1,38% 14,70% 4,05% 5,85% 4,80% | 2018 › > 20 salariés › 16,53% 1,38% 15,15% 4,05% 5,85% 5,25% | Objectif › Li it ti m a on |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de prélèvement global, net du CICE | 5,73% | 9,13% | 9,58% | 6,68% | 10,08% | 10,53% |  |
 | Part du régime général de la Sécurité sociale dans les prélèvements sociaux (avant CICE), en% | 11,16% | 8,81% | 8,57% | 10,89% | 8,58% | 8,35% |  |

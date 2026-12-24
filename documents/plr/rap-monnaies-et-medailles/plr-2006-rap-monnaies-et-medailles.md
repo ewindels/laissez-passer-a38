@@ -516,7 +516,7 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- tableau id=p024-t252 pages=24 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Nature de dépenses | Autorisations d’engagement › Consommées › en 2005 | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › pour 2006 | Crédits de paiement › Consommés › en 2005 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats |  | 12 271 564 | 7 162 909 |  | 12 271 564 | 7 076 767 |
 | Variations des stocks |  | 2 500 000 | -145 528 |  | 2 500 000 | -145 528 |
@@ -537,7 +537,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p024-t515 pages=24 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Nature de dépenses | Autorisations d’engagement › Consommées › en 2005 | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › pour 2006 | Crédits de paiement › Consommés › en 2005 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations |  | 1 205 000 | 2 390 486 |  | 1 205 000 | 2 390 486 |
 | Augmentation de stocks constatée en gestion |  | 6 500 000 | 1 246 703 |  | 6 500 000 | 1 246 703 |
@@ -571,7 +571,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p026-t274 pages=26 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  |  |  | 88 230 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->

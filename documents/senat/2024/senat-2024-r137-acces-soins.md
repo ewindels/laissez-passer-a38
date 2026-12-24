@@ -3510,7 +3510,7 @@ TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
 <!-- entete-page: - 185 - -->
 
 <!-- tableau id=p185-t100 pages=185 -->
-| N° de la › proposition | Proposition | Acteurs concernés › Ministère | Calendrier prévisionnel › 2026 | Support |
+| N° de la proposition | Proposition | Acteurs concernés › Ministère | Calendrier prévisionnel › 2026 | Support |
 | --- | --- | --- | --- | --- |
 |  | Accélérer et amplifier les objectifs de |  |  |  |
 | 14 |  | chargé de la |  | Loi, règlement |
@@ -3723,7 +3723,7 @@ TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
 <!-- entete-page: - 188 - -->
 
 <!-- tableau id=p188-t100 pages=188 -->
-| N° de la › proposition | Proposition › Appliquer la loi en ce qui concerne les | Acteurs concernés | Calendrier › prévisionnel › Septembre 2026 | Support |
+| N° de la proposition | Proposition › Appliquer la loi en ce qui concerne les | Acteurs concernés | Calendrier prévisionnel › Septembre 2026 | Support |
 | --- | --- | --- | --- | --- |
 |  |  | Ministères |  |  |
 |  | stages des internes en 4e année de |  |  |  |

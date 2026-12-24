@@ -875,7 +875,7 @@ S’agissant des fonds d’investissements, fonds directs et fonds de fonds, il 
 <!-- tableau id=p028-t120 pages=28 -->
 RETOURS FINANCIERS RÉALISÉS ET ESTIMÉS AU 30 JUIN 2020
 
-| Montants en M€ › Nature | Montants en M€ › Actions | Montants en M€ › Opérateur | ROI réalisés › 2011 | ROI réalisés › 2012 | ROI réalisés › 2013 | ROI réalisés › 2014 | ROI réalisés › 2015 | ROI réalisés › 2016 | ROI réalisés › 2017 | ROI réalisés › 2018 | ROI réalisés › 2019 | ROI prévisionnels › 2020 | ROI prévisionnels › 2021 | ROI prévisionnels › 2022 | ROI prévisionnels › 2023 | ROI prévisionnels › à partir de 2024 | Tt l é é l › oa g n ra |
+| Montants en M€ › Nature | Montants en M€ › Actions | Montants en M€ › Opérateur | ROI réalisés › 2011 | ROI réalisés › 2012 | ROI réalisés › 2013 | ROI réalisés › 2014 | ROI réalisés › 2015 | ROI réalisés › 2016 | ROI réalisés › 2017 | ROI réalisés › 2018 | ROI réalisés › 2019 | ROI prévisionnels › 2020 | ROI prévisionnels › 2021 | ROI prévisionnels › 2022 | ROI prévisionnels › 2023 | ROI prévisionnels › à partir de 2024 | Tt l é é l oa g n ra |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et produits assimilés | Démonstrateurs (y compris Economie circulaire et Systèmes électriques intelligent | ADEME | - | - | 0,1 | - | - | - | - | 0,4 | - | 76,2 | - | - | - | - | 76,7 |
 | › | Fonds Ecotechnologies | ADEME | - | - | - | - | - | - | - | - | 8 | - | - | - | - | - | 8 |
@@ -2563,7 +2563,7 @@ L’ANR et le SGPI ont défini des indicateurs de suivi pour chaque type de proj
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 81 -->
 
 <!-- tableau id=p081-t113 pages=81 -->
-| publications |  | Brevets déposés | Brevets déposés | Nombre de › publications |
+| publications |  | Brevets déposés | Brevets déposés | Nombre de publications |
 | --- | --- | --- | --- | --- |
 |  | Cohortes |  | / | 629 |
 |  | INBS |  | 279 | 2066 |

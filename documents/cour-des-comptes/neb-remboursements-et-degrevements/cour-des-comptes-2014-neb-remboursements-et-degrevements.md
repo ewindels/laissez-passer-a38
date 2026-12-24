@@ -610,7 +610,7 @@ Les autres écarts sont de moindre importance :
 <!-- tableau id=p024-t378 pages=24 -->
 Dépenses détaillées de l’action 201-01 – TP CET
 
-|  | LFI 2014 | LFR I 2014 | LFR II 2014 | Exéc. 2014 | Ecart › exéc. › - LFI |
+|  | LFI 2014 | LFR I 2014 | LFR II 2014 | Exéc. 2014 | Ecart exéc. › - LFI |
 | --- | --- | --- | --- | --- | --- |
 | Plafonnement à la valeur ajoutée TP | 25 | 25 | 25 | 12 | -13 |
 | Plafonnement à la valeur ajoutée CET | 900 | 900 | 957 | 1 068 | 168 |

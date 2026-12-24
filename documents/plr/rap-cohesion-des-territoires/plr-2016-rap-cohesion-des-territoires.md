@@ -220,7 +220,7 @@ configuration familiale et le type de parc (du point de vue du citoyen)
 <!-- tableau id=p011-t176 pages=11 -->
 Indicateur P135.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation › s.o. | 2015 Réalisation › s.o. | 2016 Prévision PAP 2016 › s.o. | 2016 Prévision actualisée PAP › s.o. | 2016 Réalisation › s.o. | 2017 Cible PAP 2016 › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation s.o. | 2015 Réalisation s.o. | 2016 Prévision PAP 2016 s.o. | 2016 Prévision actualisée PAP s.o. | 2016 Réalisation s.o. | 2017 Cible PAP 2016 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,5 | 7,4 | 7 | 7,1 | 7,6 | 6,5 |
 | En zone B1 | ratio | 3,9 | 3,3 | 3,7 | 3,1 | 3,2 | 3,7 |
@@ -432,7 +432,7 @@ Les écarts significatifs entre les dépenses complètes du RAP et les crédits 
 <!-- tableau id=p017-t406 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 109 - Aide à l'accès au logement | 15 356 993 |  | \+89 808 | 15 446 800 | \+0,6 | 15 502 029 | -0,4 |
 | › 109_01 - Aides personnelles | 15 338 271 |  | \+1 566 | 15 339 837 | \+0 | 15 424 086 | -0,5 |
@@ -2363,7 +2363,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- /tableau -->
 
 <!-- tableau id=p082-t320 pages=82 -->
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation › s.o. | 2015 Réalisation › s.o. | 2016 Prévision PAP 2016 › s.o. | 2016 Prévision actualisée PAP 2017 › s.o. | 2016 Réalisation › s.o. | 2017 Cible PAP 2016 › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation s.o. | 2015 Réalisation s.o. | 2016 Prévision PAP 2016 s.o. | 2016 Prévision actualisée PAP 2017 s.o. | 2016 Réalisation s.o. | 2017 Cible PAP 2016 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,5 | 7,4 | 7 | 7,1 | 7,6 | 6,5 |
 | En zone B1 | ratio | 3,9 | 3,3 | 3,7 | 3,1 | 3,2 | 3,7 |

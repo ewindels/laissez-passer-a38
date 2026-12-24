@@ -225,6 +225,8 @@ guillemet).
   au plus précis, séparés par ` › `. Les cellules fusionnées sont les préfixes communs : rien ne se perd.
 - Le libellé d'une colonne est son chemin entier. Un libellé imprimé au-dessus de deux colonnes est dans le
   chemin des deux.
+- Un intitulé que la largeur de la cellule coupe sur plusieurs lignes imprimées est **un seul niveau** :
+  `Autorisations d'engagement`, pas `Autorisations › d'engagement`. ` › ` ne sépare que des cellules distinctes.
 - Une cellule d'en-tête qui coiffe toutes les colonnes n'est pas un en-tête : c'est la légende.
 - Un tableau sans en-tête imprimé a une rangée d'en-tête vide.
 - La légende qui dit le sens des lignes d'une rangée (« Prévision LFI / Consommation » des PAP et RAP,

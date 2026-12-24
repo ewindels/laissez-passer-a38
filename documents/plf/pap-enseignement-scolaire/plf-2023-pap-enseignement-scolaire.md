@@ -13007,7 +13007,7 @@ A partir de 2023, l’indicateur des grands projets informatiques n’intègre p
 <!-- tableau id=p333-t342 pages=333 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 15 | 16,5 | 58 | 41,5 |
 | Rectorat de Créteil | 2019 | 6 | 6 | 80,5 | 85,5 | 5 |

@@ -1968,7 +1968,7 @@ Bénéficiaires
 <!-- tableau id=p005-t001 feuille=Méthodologie plage=A1:H477 -->
 Méthodologie
 
-| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Fiabilité du réalisé | Méthode › de chiffrage | Changement de méthode de chiffrage |
+| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Fiabilité du réalisé | Méthode de chiffrage | Changement de méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales |  |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040105 | Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 1996 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales |  |
@@ -2452,7 +2452,7 @@ Méthodologie
 <!-- tableau id=p006-t001 feuille="Références juridiques" plage=A1:H477 -->
 Références juridiques
 
-| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Norme fiscale › de référence | Référence juridique › Code | Référence juridique › Référence |
+| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Norme fiscale de référence | Référence juridique › Code | Référence juridique › Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Absence d'exonération | code général des impôts | 1465 A, 1586 nonies III |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040105 | Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 1996 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Absence d'exonération | code général des impôts | 1466 A-I quater, 1586 nonies III, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2. |

@@ -229,7 +229,7 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 – Emploi outre-mer | LFI 2026 | 2 173 502 659 |  | 52 000 000 | 2 136 442 391 |  | 52 000 000 |
 | + | PLF 2027 | 2 284 077 387 | \+5,09 % | 55 300 000 | 2 264 741 612 | \+6,01 % | 55 300 000 |
@@ -318,7 +318,7 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p015-t541 pages=15 -->
-| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le › programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le › programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 – Emploi outre-mer | 5 589 |  | 134 | 15 | 149 | 5 588 |  | 124 | 15 | 139 |
 | 123 – Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
@@ -577,7 +577,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p025-t236 pages=25 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 213 051 761 |  | 213 051 761 |  |
 | + | PLF 2027 | 210 157 849 | 300 000 | 210 157 849 | 300 000 |
@@ -1002,7 +1002,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p037-t314 pages=37 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 91 972 215 | 26 759 881 |  | 25 076 032 | 9 588 365 | 30 547 937 |
@@ -1471,7 +1471,7 @@ Le ministère des outre-mer accompagne le développement de l’innovation dans 
 <!-- tableau id=p054-t199 pages=54 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | LADOM - L'agence de l'Outre-mer pour la mobilité (P138) | 17 050 237 | 14 261 346 | 19 415 492 | 18 288 922 |
 | › Subvention pour charges de service public | 7 745 583 | 7 745 583 | 11 666 973 | 11 666 973 |
@@ -1488,7 +1488,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p054-t444 pages=54 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LADOM - L'agence de l'Outre-mer pour la mobilité |  |  | 134 | 15 | 11 | 4 |  |  | 124 | 15 | 11 | 4 |
 | Total ETPT |  |  | 134 | 15 | 11 | 4 |  |  | 124 | 15 | 11 | 4 |
@@ -1601,7 +1601,7 @@ Non concerné.
 <!-- tableau id=p058-t151 pages=58 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P138 Emploi outre-mer | 17 050 | 14 261 | 19 415 | 18 289 |
 | Subvention pour charges de service public | 7 746 | 7 746 | 11 667 | 11 667 |
@@ -1623,7 +1623,7 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
 <!-- tableau id=p058-t499 pages=58 unite="(en ETPT)" -->
-|  | LFI 2026 › (1) | PLF 2027 |
+|  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 149 | 139 |
 | › – sous plafond | 134 | 124 |
@@ -1945,7 +1945,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p067-t236 pages=67 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 9 782 101 | 331 500 | 9 782 101 | 331 500 |
 | + | PLF 2027 | 3 398 708 | 331 500 | 4 491 822 | 331 500 |
@@ -2293,7 +2293,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p081-t314 pages=81 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 2 495 448 403 | 804 746 025 |  | 413 708 705 | 271 866 541 | 1 005 127 132 |
@@ -3117,7 +3117,7 @@ Depuis les émeutes de 2024 en Nouvelle Calédonie, la SOGEFOM a renforcé son o
 <!-- tableau id=p108-t199 pages=108 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Atout-France (P134) | 200 000 | 200 000 | 200 000 | 200 000 |
 | › Transferts | 200 000 | 200 000 | 200 000 | 200 000 |
@@ -3353,7 +3353,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p118-t236 pages=118 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 3 452 564 |  | 3 635 606 | 15 769 903 |
 | + | PLF 2027 | 1 542 064 | 750 000 | 1 843 062 | 750 000 |
@@ -3512,7 +3512,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p123-t314 pages=123 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 › sur AE antérieures à 2027 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2026 |  |  |  |  |  |
 | › 363 240 641 | 156 278 072 |  | 125 683 877 | 63 188 411 | 18 090 281 |

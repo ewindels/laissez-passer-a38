@@ -166,7 +166,7 @@ SUIVI DES RECOMMANDATIONS FORMULEES AU TITRE DE L’EXERCICE 2017
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 11 -->
 
 <!-- tableau id=p011-t177 pages=11 -->
-| N° 2017 |  | Recommandation › formulée au sein › de la note › d’exécution › budgétaire 2017 | Réponse de l’administration/Observations de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| N° 2017 |  | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration/Observations de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 |  |  |  | La budgétisation des moyens alloués à l’ANR au PLF 2019 en AE≠CP ont été établis à partir d’une remontée des prévisions de décaissement de l’agence intégrant ceux consacrés à l’achèvement du plan d’apurement. Ainsi, la mise en œuvre du plan d’apurement n’a pas d’impact sur le rythme de couverture des engagements les plus récents. |  |
 | 7 | (2013*) assurer la traçabilité de l’utilisation des crédits extrabudgétaires et des bénéficiaires finaux de ces crédits. |  | Synthèse de la réponse : Le Ministère rappelle les règles de transparence des conventions ANR (envoi aux commissions parlementaires concernées, publication aux JO). Il rappelle aussi que les crédits extrabudgétaires du PIA sont pilotés par le SGPI qui a délégué la gestion des actions ESR à l’ANR et l’existence du jaune budgétaire sur les investissements d’avenir (modalités financières des projets et leur état d’avancement, le rôle de l’ANR et des universités et établissements bénéficiaires finaux des DNC...) Concernant le rôle du Ministère : - l’opération Campus : un pilotage et un suivi internalisés y compris financier au ministère avec un service spécifique - Saclay - instruction préalable par le COPIL Saclay puis décision Premier ministre. Un comité de suivi PIA sur les opérations parisiennes a été mis en place (chancellerie, ANR, SGPI, MESRI, CBLA….). Au sein du Ministère, la sous-direction de l'immobilier élabore le cadre national de la stratégie patrimoniale ESR , en lien avec France Domaine. Elle assure le pilotage des grands projets immobiliers et la programmation et la gestion des crédits dédiés à la sécurité et aux CPER et inclue la mission opérations campus (5 personnes). En déconcentré, les rectorats instruisent les dossiers d’expertise des différentes opérations réalisées par les porteurs de projets et ce quel que soit l’outil de commande publique utilisé (PPP, MOP, MPGP). Cette décision d’agrément est préalable à la conclusion de la convention de financement qui institue le porteur de projet en tant que pouvoir adjudicateur. Le suivi des décisions s’effectue via des Comités interadministratifs de suivi locaux (CISL) des services de l’Etat déconcentré. Le rôle des ingénieurs régionaux de l’équipement auprès des recteurs et des porteurs de l’opération Campus est déterminant. L’administration centrale s’assure à l’occasion des tirages d’emprunt lorsque les sites y ont recours que la soutenabilité des opérations est bien toujours constatée. Le ministère a développé des outils afin d’intégrer les crédits extrabudgétaires des programmes du PIA dans le pilotage global de l’enseignement supérieur | Mise en œuvre en cours |
@@ -2559,7 +2559,7 @@ Certaines TGIR, dites « internationales »85 (ESRF, ILL, ESS, CTA et IRAM86), d
 <!-- tableau id=p132-t211 pages=132 -->
 Tableau n° 10 : L’évolution des imputations budgétaires principales des TGIR
 
-| STRUCTURE | IMPUTATION BUDGETAIRE INITIALE › Programme | IMPUTATION BUDGETAIRE INITIALE › Action | IMPUTATION BUDGETAIRE INITIALE › Période concernée | Modalités de › versement | IMPUTATION BUDGETAIRE › Programme | IMPUTATION BUDGETAIRE › Action | IMPUTATION BUDGETAIRE › Période concernée | Modalités de versement |
+| STRUCTURE | IMPUTATION BUDGETAIRE INITIALE › Programme | IMPUTATION BUDGETAIRE INITIALE › Action | IMPUTATION BUDGETAIRE INITIALE › Période concernée | Modalités de versement | IMPUTATION BUDGETAIRE › Programme | IMPUTATION BUDGETAIRE › Action | IMPUTATION BUDGETAIRE › Période concernée | Modalités de versement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TGIR internationale IRAM | 172 | 13 | 2008‐2016 | SCSP (t3) | 172 | 13 | depuis 2017 | subvention flêchée (t6) |
 | › TGIR CERN‐LHC | 172 | 13 | depuis 2010 | SCSP (t3) | 172 | 13 | depuis 2010 | SCSP (t3) |
@@ -2951,7 +2951,7 @@ Tableau n° 15 :  Ouvertures de crédits au titre des reports et fonds de concou
 <!-- /tableau -->
 
 <!-- tableau id=p143-t298 pages=143 -->
-| Date de › publication au JO | Montant ouvert (€) › AE | Montant ouvert (€) › CP | N° FDC | Description FDC |
+| Date de publication au JO | Montant ouvert (€) › AE | Montant ouvert (€) › CP | N° FDC | Description FDC |
 | --- | --- | --- | --- | --- |
 |  | 12 013 | 12 013 | 1‐1‐00962 | Participation de la Commission européenne à la diffusion de la culture scientifique et technique auprès du public et au soutien de la recherche culturelle. |
 | 12/09/2018 |  |  |  |  |

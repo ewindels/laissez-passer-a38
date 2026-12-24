@@ -6994,7 +6994,7 @@ DÉPENSES D’INTERVENTION SUR CRÉDITS CENTRAUX
 <!-- tableau id=p183-t216 pages=183 -->
 Le tableau ci-dessous retrace la répartition des crédits par domaine d’intervention :
 
-|  | LFI 2018 › (AE=CP) | Exécution 2018 › AE | Exécution 2018 › CP |
+|  | LFI 2018 (AE=CP) | Exécution 2018 › AE | Exécution 2018 › CP |
 | --- | --- | --- | --- |
 | Structuration des professions et de l'économie du secteur des arts plastiques | 840 000 | 779 701 | 779 701 |
 | › Association professionnelles et structures de ressources | 840 000 | 779 701 | 779 701 |

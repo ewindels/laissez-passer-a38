@@ -662,7 +662,7 @@ Les écarts significatifs entre les dépenses complètes du RAP et les crédits 
 <!-- tableau id=p024-t572 pages=24-26 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 203 - Infrastructures et services de transports | 4 810 612 | 0 | \+1 060 367 | 5 870 980 | \+22 | 6 266 641 | -6,3 |
 | › 203_01 - Développement des infrastructures routières | 1 132 935 | \+3 003 | \+207 658 | 1 343 596 | \+18,6 | 1 467 867 | -8,5 |
@@ -14332,7 +14332,7 @@ Toutefois elle indique également qu’une accélération des réductions des é
 <!-- tableau id=p386-t480 pages=386 -->
 Une estimation de l’ampleur de certains facteurs conjoncturels permet de mettre en perspective ces résultats.
 
-| Estimation préliminaire › Facteur › Faiblesse du prix du pétrole | Mt eq. CO2 › Impact sur les émissions 2015 / 2014 › (+2 à) +5 | Mt eq. CO2 › Précision méthodologique › Hypothèse d’élasticité prix : -0,3 pour les transports ; -0,1 pour le fioul domestique (test de sensibilité : -0,1 pour toutes les émissions) | Mt eq. CO2 › Impact sur les émissions 2015 / hypothèses de modélisation › (+3 à) +9 | Mt eq. CO2 › Précision méthodologique › Hypothèse d’élasticité prix : -0,3 pour les transports ; -0,1 pour le fioul domestique (test de sensibilité : -0,1 pour toutes les émissions) |
+| Estimation préliminaire › Facteur › Faiblesse du prix du pétrole | Mt eq. CO2 › Impact sur les émissions 2015 / 2014 (+2 à) +5 | Mt eq. CO2 › Précision méthodologique › Hypothèse d’élasticité prix : -0,3 pour les transports ; -0,1 pour le fioul domestique (test de sensibilité : -0,1 pour toutes les émissions) | Mt eq. CO2 › Impact sur les émissions 2015 / hypothèses de modélisation (+3 à) +9 | Mt eq. CO2 › Précision méthodologique › Hypothèse d’élasticité prix : -0,3 pour les transports ; -0,1 pour le fioul domestique (test de sensibilité : -0,1 pour toutes les émissions) |
 | --- | --- | --- | --- | --- |
 | Rigueur climatique hivernale | \+6 |  | -7 | Hypothèse de modélisation : rigueur de l’hiver comparable au climat moyen 1981-2010 |
 | Fluctuation de la production hydroélectrique en fonction de la pluviosité | (+0,5 à)+3,5 | Hypothèse (de substitution) : mix marginal hors hydro : 1/3 pétrole, 1/3 gaz, 1/3 imports ou moyens décarbonés (test des sensibilités : mix moyen ) | (+0,7 à)+4,3 | Hypothèse (de substitution) : mix marginal hors hydro : 1/3 pétrole, 1/3 gaz, 1/3 imports ou moyens décarbonés (test de sensibilité : mix moyen) |
@@ -17018,7 +17018,7 @@ Une annulation de la réserve à hauteur de 1,52 M€ en AE et CP a été réali
 <!-- tableau id=p455-t360 pages=455 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) › Réalisation › 2014 | LFI + LFR › 2015 | LFI + LFR | Transferts › de gestion 2015 |  | Réalisation › 2015 | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) › Réalisation › 2014 | LFI + LFR › 2015 | LFI + LFR | Transferts de gestion 2015 |  | Réalisation › 2015 | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 | 2 | 3 |  | 4 |  | 5 | 5 - (3 + 4) |  |
 | Catégorie A |  | \+2 764 11 647 8 |  |  | 732 | \+2 695 |  | 11 318 | -109 | 1 025 775 542 |

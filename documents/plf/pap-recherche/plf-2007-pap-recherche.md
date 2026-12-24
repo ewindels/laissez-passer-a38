@@ -187,7 +187,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formations supérieures et recherche universitaire |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 10 514 808 924 |  | 10 664 507 723 |  | 146 129 |  |
 | Vie étudiante |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 1 846 786 704 |  | 1 846 786 704 |  | 1 507 |  |
@@ -213,7 +213,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-14 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherche universitaire | 9 907 409 423 | 10 514 808 924 | 31 400 000 | 10 096 579 230 | 10 664 507 723 | 50 400 000 |
 | › 01 | Formation initiale et continue du baccalauréat à la licence | 2 067 705 931 | 2 217 429 503 | 860 000 | 2 067 705 931 | 2 217 429 503 | 860 000 |
@@ -313,7 +313,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p015-t170 pages=15-16 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 150 / Formations supérieures et recherche universitaire | 9 907 409 423 | 10 514 808 924 | 31 400 000 | 10 096 579 230 | 10 664 507 723 | 50 400 000 |
 | Titre 2. Dépenses de personnel | 7 660 151 491 | 8 092 355 625 |  | 7 660 151 491 | 8 092 355 625 |  |
@@ -1147,7 +1147,7 @@ Plusieurs facteurs se conjuguent pour faire de la formation tout au long de la v
 <!-- tableau id=p047-t498 pages=47 -->
 INDICATEUR 4.1 : Pourcentage de diplômés en formation continue par rapport au nombre total de diplômés.
 
-| numérateur › dénominateur | Unité › Effectifs | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision › so | 2010 Cible › so |
+| numérateur dénominateur | Unité › Effectifs | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision so | 2010 Cible so |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ratio | % | 6,6 |  |  | 7 | 7,75 | 10 |
 <!-- /tableau -->
@@ -1570,7 +1570,7 @@ Précisions méthodologiques : L’indicateur est en cours de définition dans l
 <!-- tableau id=p059-t143 pages=59 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  | 447 | 438 | -9 | 24 179 790 |
 | Enseignants du 2nd degré |  | 13 467 | 13 524 | \+57 | 879 519 816 |
@@ -3182,7 +3182,7 @@ La loi du 26 janvier 1984 sur l’enseignement supérieur prévoit en son articl
 <!-- tableau id=p108-t541 pages=108 unite="(En milliers  d’euros)" -->
 FINANCEMENT DE L’ÉTAT
 
-| Actions | Exécution 2005 | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits › de paiement | LFI 2006 | LFI 2006 › Autorisations › d’engagement | LFI 2006 | LFI 2006 › Crédits › de paiement | PLF 2007 | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits › de paiement |
+| Actions | Exécution 2005 | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 | LFI 2006 › Autorisations d’engagement | LFI 2006 | LFI 2006 › Crédits de paiement | PLF 2007 | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P150 - Recherche universitaire en sciences de l’homme et de la société |  |  |  | 17 739 |  | 17 739 |  |  |  |  |
 | P150 - Recherche universitaire interdisciplinaire et transversale |  |  |  | 8 222 |  | 8 222 |  |  |  |  |
@@ -3830,7 +3830,7 @@ DU PREMIER DEGRÉ
 <!-- tableau id=p125-t147 pages=125 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation initiale et continue du baccalauréat à la licence | 2 218 289 503 |  | \+1 065 471 485 |  | \+2 503 774 041 |  | \+5 787 535 029 |  | \+5 548 938 573 |  |
 | Formation initiale et continue de niveau master | 1 925 329 478 |  | \+977 284 310 |  | -37 237 662 |  | \+2 865 376 126 |  | \+2 685 542 190 |  |
@@ -4430,7 +4430,7 @@ Précisions méthodologiques : (1) Les élections ont lieu tous les deux ans mai
 <!-- tableau id=p147-t221 pages=147 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 1 441 276 892 | 1 441 276 892 |  | 1 441 276 892 | 1 441 276 892 |
 | 02 | Aides indirectes |  | 228 958 239 | 228 958 239 |  | 228 958 239 | 228 958 239 |
@@ -4444,7 +4444,7 @@ Précisions méthodologiques : (1) Les élections ont lieu tous les deux ans mai
 <!-- tableau id=p147-t420 pages=147 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants du 2nd degré |  | 381 | 531 | \+150 | 24 162 624 |
 | Personnels d’accompagnement et de suivi des élèves et étudiants |  | 426 | 426 | 0 | 12 522 696 |
@@ -4992,7 +4992,7 @@ Pilotage et animation du programme
 <!-- tableau id=p164-t147 pages=164 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aides directes | 1 446 276 892 |  | \+1 069 429 |  | \+2 077 642 |  | \+1 449 423 963 |  | \+1 384 435 680 |  |
 | Aides indirectes | 228 958 239 |  | \+63 509 637 |  | \+39 622 566 |  | \+332 090 442 |  | \+286 129 356 |  |
@@ -5553,7 +5553,7 @@ Les chiffres de l’année 2004 sont provisoires car basés sur des données inc
 <!-- tableau id=p189-t221 pages=189 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé |  | 1 089 570 218 | 1 089 570 218 |  | 1 089 570 218 | 1 089 570 218 |
 | 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies |  | 449 653 073 | 449 653 073 |  | 449 653 073 | 449 653 073 |
@@ -6734,7 +6734,7 @@ L’ÉDUCATION NATIONALE
 <!-- tableau id=p229-t168 pages=229 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 089 570 218 |  | \+179 275 379 |  | \+15 208 418 |  | \+1 284 054 015 |  | \+1 265 213 899 |
 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 449 653 073 |  | \+171 223 878 |  | \+6 741 097 |  | \+627 618 048 |  | \+621 659 423 |
@@ -7249,7 +7249,7 @@ Précisions méthodologiques : La communauté scientifique est fortement interco
 <!-- tableau id=p253-t221 pages=253 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité |  | 250 050 372 | 250 050 372 |  | 250 050 372 | 250 050 372 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés |  | 243 022 351 | 243 022 351 |  | 243 022 351 | 243 022 351 |
@@ -8450,7 +8450,7 @@ SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE
 <!-- tableau id=p293-t147 pages=293 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 250 050 372 |  | \+104 630 037 |  | \+3 288 233 |  | \+357 968 642 |  | \+302 537 321 |  |
 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 243 022 351 |  | \+70 510 299 |  | \+3 684 816 |  | \+317 217 466 |  | \+296 858 506 |  |
@@ -9525,7 +9525,7 @@ SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE
 <!-- tableau id=p330-t168 pages=330 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement de la technologie spatiale au service de la science | 127 544 962 |  | \+12 221 185 |  | \+747 759 |  | \+140 513 906 |  | \+172 566 493 |  |
 | Développement de la technologie spatiale au service de l’observation de la terre | 207 946 202 |  | \+28 194 487 |  | \+541 308 |  | \+236 681 997 |  | \+136 351 110 |  |
@@ -10747,7 +10747,7 @@ ENSEIGNEMENT SUPERIEUR ET RECHERCHE AGRICOLE
 <!-- tableau id=p371-t147 pages=371 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pilotage et animation du programme et de la mission | 15 986 770 |  |  |  | -15 986 770 |  | 0 |  | 0 |  |
 | Actions incitatives et soutien à l’innovation | 24 378 000 |  |  |  | -24 378 000 |  | 0 |  | 0 |  |
@@ -11395,7 +11395,7 @@ Précisions méthodologiques : L’indicateur est exprimé par le montant des d�
 <!-- tableau id=p397-t221 pages=397 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions |  | 4 900 000 | 4 900 000 |  | 4 900 000 | 4 900 000 |
 | 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
@@ -11879,7 +11879,7 @@ ORIENTATION ET PILOTAGE DE LA RECHERCHE
 <!-- tableau id=p411-t168 pages=411 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4 900 000 |  |  |  | \+8 000 |  | \+4 908 000 |  | \+4 900 000 |  |
 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1 100 000 |  |  |  | \+1 600 |  | \+1 101 600 |  | \+1 100 000 |  |
@@ -12291,7 +12291,7 @@ Précisions méthodologiques : Mode de calcul : Les brevets représentent les br
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 188 Recherche dans le domaine de l’énergie 431 -->
 
 <!-- tableau id=p431-t135 pages=431 -->
-|  | Unités | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2010 › cible |
+|  | Unités | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de brevets CEA déposés dans l’année dans le domaine des NTE | Nombre | 29 | 31 | 39 | 40 | 45 | 60 |
 | Nombre de brevets CEA dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession | Nombre | 0 | 0 | 0 | 1 | 2 | 6 |
@@ -12414,7 +12414,7 @@ Comme pour l’indicateur précédent, la réalisation 2005, supérieure aux pr�
 <!-- tableau id=p435-t221 pages=435 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Compétitivité, sécurité et développement de l’énergie nucléaire |  | 439 600 000 | 439 600 000 |  | 439 600 000 | 439 600 000 |
 | 02 | Nouvelles technologies de l’énergie |  | 76 251 459 | 76 251 459 |  | 76 251 459 | 76 251 459 |
@@ -12767,7 +12767,7 @@ Dans le domaine aval, ses recherches ont pour principaux objectifs la mise à di
 <!-- tableau id=p448-t138 pages=448 unite="(En milliers d’euros)" -->
 FINANCEMENT DE L’ÉTAT
 
-|  | Action intéressée / nature de la › dépense | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations › d’engagement | LFI 2006 › Crédits de › paiement | PLF 2007 | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°2 : nouvelles technologies de l’énergie |  |  |  | 16 154 | 16 154 |  | 38 100 | 38 100 |
 | Subventions pour charges de service public |  |  |  | 16 154 | 16 154 |  | 38 100 | 38 100 |
@@ -12876,7 +12876,7 @@ ORIENTATION ET PILOTAGE DE LA RECHERCHE
 <!-- tableau id=p451-t168 pages=451 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétitivité, sécurité et développement de l’énergie nucléaire | 439 600 000 |  |  |  | \+1 180 714 |  | \+440 780 714 |  | \+416 461 236 |  |
 | Nouvelles technologies de l’énergie | 76 251 459 |  |  |  | \+668 504 |  | \+76 919 963 |  | \+57 668 651 |  |
@@ -13557,7 +13557,7 @@ Précisions méthodologiques : L’effet de levier moyen est calculé en rapport
 <!-- tableau id=p477-t221 pages=477 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche publique sur les technologies de base |  | 85 418 950 | 85 418 950 |  | 85 418 950 | 85 418 950 |
 | 02 | Soutien et diffusion de l’innovation technologique |  | 167 150 000 | 167 150 000 |  | 167 150 000 | 167 150 000 |
@@ -13986,7 +13986,7 @@ ORIENTATION ET PILOTAGE DE LA RECHERCHE
 <!-- tableau id=p489-t171 pages=489 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherche publique sur les technologies de base | 85 418 950 |  |  |  | \+520 348 |  | \+85 939 298 |  | \+83 425 224 |  |
 | Soutien et diffusion de l’innovation technologique | 167 150 000 |  |  |  | \+14 836 694 |  | \+181 986 694 |  | \+244 198 780 |  |
@@ -15130,7 +15130,7 @@ ORIENTATION ET PILOTAGE DE LA RECHERCHE
 <!-- tableau id=p531-t184 pages=531 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 45 652 764 |  | 0 |  | \+2 456 432 |  | \+48 109 196 |  | \+46 157 079 |  |
 | Recherche et développement dans le domaine de l’aéronautique civile | 258 415 000 |  | 0 |  | \+3 500 000 |  | \+261 915 000 |  | \+276 071 316 |  |
@@ -15813,7 +15813,7 @@ Autres recherches et développement technologiques duaux
 <!-- tableau id=p554-t184 pages=554 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherche duale en sciences du vivant | 20 000 000 |  | 0 |  | \+32 000 |  | \+20 032 000 |  | \+20 000 000 |  |
 | Recherche duale en sciences et techniques de l’information et de la communication | 5 000 000 |  | 0 |  | \+8 000 |  | \+5 008 000 |  | \+5 000 000 |  |
@@ -16219,7 +16219,7 @@ Précisions méthodologiques : Le périmètre des ressources prises en compte re
 <!-- tableau id=p572-t430 pages=572 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative |  | 30 |  | 19 |  | -11 | 482 894 |
 | Filière scientifique |  | 586 |  | 588 |  | \+2 | 33 790 259 |
@@ -16783,7 +16783,7 @@ Recherche transversale et pilotage du programme
 <!-- tableau id=p587-t184 pages=587 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherche en faveur des patrimoines | 7 005 396 |  | \+28 678 532 |  | \+140 142 |  | \+35 824 070 |  | \+35 733 125 |  |
 | Recherche en faveur de la création | 2 027 148 |  | \+8 346 349 |  | \+40 786 |  | \+10 414 283 |  | \+3 901 693 |  |
@@ -17223,7 +17223,7 @@ Précisions méthodologiques : (indicateur en cours de construction)
 <!-- tableau id=p607-t221 pages=607 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 156 657 779 | 74 304 71 | 8 230 962 497 | 156 657 779 | 75 904 718 | 232 562 497 |
 | 02 | Recherche, développement et transfert de technologie | 2 277 253 | 39 930 22 | 9 42 207 482 | 2 277 253 | 41 775 229 | 44 052 482 |
@@ -17235,7 +17235,7 @@ Précisions méthodologiques : (indicateur en cours de construction)
 <!-- tableau id=p607-t381 pages=607 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs |  | 85 |  | 86 |  | \+1 | 7 008 622 |
 | A techniques |  | 505 |  | 433 |  | -72 | 30 588 749 |
@@ -17832,7 +17832,7 @@ RECHERCHE
 <!-- tableau id=p626-t168 pages=626 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement supérieur | 232 562 497 |  |  |  | \+7 162 634 |  | \+239 725 131 |  | \+227 957 590 |  |
 | Recherche, développement et transfert de technologie | 44 052 482 |  |  |  | \+2 275 338 |  | \+46 327 820 |  | \+45 091 920 |  |

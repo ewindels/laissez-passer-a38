@@ -198,7 +198,7 @@ Les comptes d’opérations monétaires présentent un solde excédentaire de 0,
 <!-- tableau id=p011-t169 pages=11 unite="(En millions €)" -->
 RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
 
-| Désignation des recettes | Désignation des recettes | Loi de finances initiale | Loi de finances initiale | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 |  | Loide › finances › rectificativen° › 2009-1674du › 30décembre | Total des prévisions au 31-12-2009 | Total des prévisions au 31-12-2009 | Projet de loi de règlement | Projet de loi de règlement | Écart PLR-loi de finances initiale rectifiée | Écart PLR-loi de finances initiale rectifiée |
+| Désignation des recettes | Désignation des recettes | Loi de finances initiale | Loi de finances initiale | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 |  | Loide finances rectificativen° › 2009-1674du › 30décembre | Total des prévisions au 31-12-2009 | Total des prévisions au 31-12-2009 | Projet de loi de règlement | Projet de loi de règlement | Écart PLR-loi de finances initiale rectifiée | Écart PLR-loi de finances initiale rectifiée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | 2009 |  | [I+II+III+IV] |  |  |  | [VI-V] |
 |  |  | (I) |  | (II) |  | (III) |  | (IV) |  | (V ) |  | (VI) |  | (VII) |  |
@@ -501,7 +501,7 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p018-t129 pages=18 unite="(En millions €)" -->
-|  | Loi de finances › initiale | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Annulations | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Ouvertures | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Total net |
+|  | Loi de finances initiale | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Annulations | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Ouvertures | Loi de finances rectificative n° 2009-122 du 4 février 2009 › Total net |
 | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |
 | › Dépenses |  |  |  |  |  |
@@ -548,7 +548,7 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 19 -->
 
 <!-- tableau id=p019-t135 pages=19 unite="(En millions €)" -->
-| Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Annulations › -266 -266 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Ouvertures › 2 549 2 549 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Total net › 2 283 2 283 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Décrets d'avances et d'annulations › -65 -65 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Annulations › -6 510 -6 510 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Ouvertures › 16 360 11 087 5 273 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Total net › 9 785 11 087 -1 302 | Total des › prévisions pour 2009 › 402 473 114 152 288 321 3 316 |
+| Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Annulations › -266 -266 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Ouvertures › 2 549 2 549 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 › Total net › 2 283 2 283 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Décrets d'avances et d'annulations › -65 -65 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Annulations › -6 510 -6 510 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Ouvertures › 16 360 11 087 5 273 | Loi de finances rectificative n° 2009-1674 du 30 décembre 2009 › Total net › 9 785 11 087 -1 302 | Total des prévisions pour 2009 › 402 473 114 152 288 321 3 316 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | -266 | 2 549 | 2 283 | -65 | -6 510 | 5 273 | -1 302 | 291 637 |
 |  |  |  | -7 366 -7 366 -1 089 -8 455 |  |  |  | -22 151 11 087 -33 238 -2 067 2 517 -37 822 | 325 931 114 152 211 779 19 522 76 166 155 135 3 316 |
@@ -684,7 +684,7 @@ MISSION, POUR L’ANNEE 2009 (en euros)
 <!-- tableau id=p024-t162 pages=24 -->
 REPORTS DE CRÉDITS, PAR MISSION,
 
-| Désignation | Désignation › A. Budget général | Autorisations d'engagement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Autorisations d'engagement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Crédits de paiement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Crédits de paiement |
+| Désignation | Désignation › A. Budget général | Autorisations d'engagement | Reports 2008 à 2009 (Ouvertures sur 2009) › Autorisations d'engagement | Reports 2008 à 2009 (Ouvertures sur 2009) › Crédits de paiement | Reports 2008 à 2009 (Ouvertures sur 2009) › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 237 529 377 |  | 9 885 261 |
 |  | Administration générale et territoriale de l'État |  | 87 518 520 |  | 53 453 494 |
@@ -824,7 +824,7 @@ DE 2008 A 2009 ET DE 2009 A 2010 (en euros)
 <!-- tableau id=p028-t182 pages=28 -->
 MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
-| Désignation | Prévisions › des lois de finances initiale et rectificative (a) | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
+| Désignation | Prévisions des lois de finances initiale et rectificative (a) | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
 | I. Autorisations d’engagement Budget général : Dépenses brutes A déduire : Remboursements et dégrèvements d’impôts | 416 204 - 114 152 | 8 390 | 146 | - 146 | 4 470 | - 4 470 |
 | › Dépenses nettes | 302 052 | 8 390 | 146 | - 146 | 4 470 | - 4 470 |
@@ -856,7 +856,7 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 (En millions €)
 
 <!-- tableau id=p029-t184 pages=29 -->
-| Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications › de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation › avant l’intervention du projet de loi de règlement |
+| Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation avant l’intervention du projet de loi de règlement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 190 | - 190 | 4 149 |  |  | 428 743 | - 9 148 | 419 595 |
 | + |  |  |  |  | - 114 152 |  | - 114 152 |
@@ -965,7 +965,7 @@ L’exercice 2009 s’achève sur un déficit budgétaire de 138 milliards €, 
 Les recettes fiscales, hors R&D, s'établissent à 214,3 milliards € contre 259,9 milliards € en 2008 (- 17,5 %). Elles se composent de 325,9 milliards € de recettes brutes desquelles il faut déduire 111,7 milliards € de remboursements et dégrèvements.
 
 <!-- tableau id=p033-t171 pages=33 -->
-|  | LFI | LFRIII | Niveau à la fin › décembre | Niveau à la fin › décembre | Variations en % › Exécution › 2009 | Variations en % › Exécution › 2009 |
+|  | LFI | LFRIII | Niveau à la fin décembre | Niveau à la fin décembre | Variations en % › Exécution › 2009 | Variations en % › Exécution › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | en milliards € |  |  |  |  | / | / |
 |  | 2009 | 2009 | 2008 | 2009 | exécution | exécution |
@@ -1629,7 +1629,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 2
 
 <!-- tableau id=p059-t254 pages=59-63 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations › d'engagement › complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 713 270 354,80 |  |  | 10 762 420,20 |
 | › | - Action de la France en Europe et dans le monde |  | 1 806 198 856,49 |  |  | 9 804 027,51 |
@@ -1817,7 +1817,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- tableau id=p064-t180 pages=64-68 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non › consommés et non › reportés › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 625 207 417,74 |  |  |  | 2 012 354,26 |
 | › | - Action de la France en Europe et dans le monde |  | 1 720 042 200,50 |  |  |  | 1,50 |

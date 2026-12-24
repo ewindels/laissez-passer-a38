@@ -120,7 +120,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Prévention des risques et lutte contre |  | Ministre de l’écologie et du | 178.103.497 |  | 173.995.997 |  |  |  |
 |  | les pollutions |  | développement durable |  |  |  |  |  |  |
@@ -138,7 +138,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 181 | Prévention des risques et lutte contre les |  |  |  |  |  |  |
 |  |  | 400.482.172 | 178.103.497 | 4.290.000 | 201.989.479 | 173.995.997 | 8.290.000 |
@@ -176,7 +176,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 181 | Prévention des risques et lutte contre les |  |  |  |  |  |  |
 | › |  | 400.482.172 | 178.103.497 | 4.290.000 | 201.989.479 | 173.995.997 | 8.290.000 |
@@ -226,7 +226,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques |  |  |  |  |  |
 |  | et des pollutions | 58.388.216 | 7.175.747 | 5.697.229 | 71.261.192 |  |
@@ -245,7 +245,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t442 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques |  |  |  |  |  |
 |  | et des pollutions | 62.842.085 | 2.634.672 | 2.553.270 | 68.030.027 |  |
@@ -862,7 +862,7 @@ Le coût moyen des projets de prévention des inondations est estimé à 1000 �
 <!-- tableau id=p024-t622 pages=24 -->
 Indicateur n° 1 : Sécurité et prévention : taux de conformité des barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 100 | 100 | 100 | 100 | 100 | 100 |
 | % | ns | nd | 60 | 60 | 62 | 100 |
@@ -904,7 +904,7 @@ La valeur de l’indicateur en 2003 n’est pas significative car la base de don
 <!-- tableau id=p025-t404 pages=25 -->
 Indicateur n° 2 : Sécurité et entretien : mesure de l’impact d’un projet subventionné
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € / hab |  |  |  |  |  |  |
 | › % | nd | nd | 1,5 | 3,1 | 4,2 | 33 |
@@ -1126,7 +1126,7 @@ Cependant, afin d’assurer la résorption des retards constatés dans les meill
 <!-- tableau id=p029-t555 pages=29 -->
 Indicateur n° 1 : Taux de conformité aux normes européennes en équipement des stations d’épuration
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 67 | nd | 76 | 86 | 94 | 100 |
 | % | 83 | nd | 86 | 93 | 96 | 100 |
@@ -1162,7 +1162,7 @@ Les données seront mises à jour tous les ans jusqu’en 2005 et environ tous l
 <!-- tableau id=p030-t225 pages=30 -->
 Indicateur n° 2 : Diminution de la pollution de l’eau par les nitrates
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 17 | 17 | 17 | nd | nd | 0 |
 | % | 2 | 2 | 2 | nd | nd | 0 |
@@ -1265,7 +1265,7 @@ Il permettra d'évaluer l'efficience des moyens mobilisés et d'illustrer la qua
 <!-- tableau id=p032-t348 pages=32 -->
 Indicateur n° 1 : Coût moyen de la tonne de CO2 évitée grâce aux aides à la décision dans les entreprises et grâce au solaire thermique dans les logements collectifs
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007URE 2010SoTh › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007URE 2010SoTh cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € / tep évitée | 23 | 16 | 16 | 16 | 16 | 16 |
 | € / tCO2 évitée | 229 | 270 | 270 | 255 | 245 | 200 |
@@ -2149,7 +2149,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p050-t125 pages=50 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 178.103.497 |  | 98.627.547 |  | 79.475.950 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 212.242.971 |  | 75.368.450 |  | 136.874.521 |
@@ -2171,7 +2171,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p051-t241 pages=51 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 87.029.649 | 85.505.155 | 81.706.842 | 106.566.182 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -2280,7 +2280,7 @@ Au titre du programme « Prévention des risques et lutte contre les pollutions 
 <!-- tableau id=p053-t180 pages=53 -->
 Financements de l’État *
 
-|  | Programme ou action intéressé / › nature de la dépense |  | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement |
+|  | Programme ou action intéressé / nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : Prévention des risques technologiques et des pollutions |  |  | 26.147.000 |  | 26.341.000 |  | 48.000.000 |  | 15.000.000 |  | 7.000.000 |  | 18 500 000 |
 | › Subventions pour charges de service public |  |  | 26.147.000 |  | 26.341.000 |  | 48.000.000 |  | 15.000.000 |  | 7.000.000 |  | 18 500 000 |
@@ -2393,7 +2393,7 @@ Les modalités de pilotage de l'INERIS actuellement en vigueur sont les suivante
 <!-- tableau id=p055-t398 pages=55 -->
 Financements de l’État
 
-|  | Programme ou action intéressé / › nature de la dépense |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement |
+|  | Programme ou action intéressé / nature de la dépense |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : Prévention des risques technologiques et des pollutions |  |  | 24.810.000 |  | 23.144.000 |  | 25.144.000 |  | 18.097.869 |
 | › Subventions pour charges de service public |  |  | 24.810.000 |  | 23.144.000 |  | 25.144.000 |  | 18.097.869 |
@@ -2506,7 +2506,7 @@ L’agence bénéficie également de financements au titre du programme « reche
 <!-- tableau id=p058-t131 pages=58 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense › Action n° 01 : Prévention des risques technologiques et des pollutions › Subventions pour charges de service public | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | 1.780.000 1.780.000 | LFI 2005 › Autorisations › d’engagement › 1.780.000 1.780.000 | LFI 2005 › 1.780.000 1.780.000 | LFI 2005 › Crédits de › paiement › 1.780.000 1.780.000 | 1.780.000 1.780.000 | PLF 2006 › Autorisations › d’engagement › 1.780.000 1.780.000 | PLF 2006 › 1.780.000 1.780.000 | PLF 2006 › Crédits de › paiement › 1.780.000 1.780.000 |
+| Programme ou action intéressé / nature de la dépense › Action n° 01 : Prévention des risques technologiques et des pollutions › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | 1.780.000 1.780.000 | LFI 2005 › Autorisations d’engagement › 1.780.000 1.780.000 | LFI 2005 › 1.780.000 1.780.000 | LFI 2005 › Crédits de paiement › 1.780.000 1.780.000 | 1.780.000 1.780.000 | PLF 2006 › Autorisations d’engagement › 1.780.000 1.780.000 | PLF 2006 › 1.780.000 1.780.000 | PLF 2006 › Crédits de paiement › 1.780.000 1.780.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 04 : Gestion des déchets et évaluation des produits |  |  | 1.430.000 1.430.000 |  |  |  | 1.430.000 1.430.000 |  |  |  |
 | › Subventions pour charges de service public |  |  | 1.430.000 1.430.000 |  |  |  | 1.430.000 1.430.000 |  |  |  |
@@ -2687,7 +2687,7 @@ DÉVELOPPEMENT INDUSTRIEL
 <!-- tableau id=p061-t106 pages=61 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévention des risques technologiques et des pollutions |  |  | 68.030.027 |  | \+114.206.748 |  | 182.236.775 |
 | Prévention des risques naturels |  |  | 6.413.499 |  | \+7.325.621 |  | 13.739.120 |
@@ -2816,7 +2816,7 @@ RAP : rapport annuel de performance
 <!-- tableau id=p064-t244 pages=64 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préservation du bon état écologique de |  |  |  |  |  |
 |  | l’eau et des milieux aquatiques | 30.098.040 | 1.957.000 | 1.351.000 | 33.406.040 | 1.560.000 |
@@ -2833,7 +2833,7 @@ Autorisations d’engagement
 <!-- tableau id=p064-t424 pages=64 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préservation du bon état écologique de |  |  |  |  |  |
 |  | l’eau et des milieux aquatiques | 29.502.040 | 3.257.000 | 3.905.383 | 36.664.423 | 1.560.000 |
@@ -3126,7 +3126,7 @@ L’indicateur est en cours de construction. Les premières données, relatives 
 <!-- tableau id=p072-t165 pages=72 -->
 Indicateur n° 2 : Evolution de l’efficacité de la police de l’eau
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | nd | nd | 14 | 14 | 10 | 15 |
 | % | nd | nd | 73 | 90 | 100 | 100 |
@@ -3248,7 +3248,7 @@ C’est donc l’originalité et la complexité de mise en œuvre de la démarch
 <!-- tableau id=p074-t234 pages=74 -->
 approuvés et délai moyen d’approbation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | nd | nd | 17 | 25 | 35 | 100 |
 | Nombre d’années | 5,9 | nd | 5,9 | 5,5 | 5 | 3 |
@@ -4069,7 +4069,7 @@ Hormis Natura 2000, les subventions pour charges de service public sont dédiée
 Les dépenses d’intervention comprises dans la présente action, hormis celles destinées à la constitution du réseau Natura 2000, visent à soutenir la gestion et les investissements des dispositifs de gestion des espaces naturels, de diffusion de la connaissance, de conduites d’inventaires et d’expertises sur les espèces animales et végétales.
 
 <!-- tableau id=p091-t345 pages=91 -->
-| Intitulé du dispositif | Autorisations de › programme | Crédits de paiement | Commentaires |
+| Intitulé du dispositif | Autorisations de programme | Crédits de paiement | Commentaires |
 | --- | --- | --- | --- |
 | Parcs naturels régionaux et réserves de biosphère | 6 875 000 | 7 475 000 | Æ Soutien au fonctionnement des organismes gestionnaires des 44 PNR afin de conforter les capacités d'animation nécessaires à la mise en œuvre partenariale de leur charte Æ soutien aux investissements dans les PNR Æ soutien à l’association fédérant les gestionnaires de PNR et comité Man and Biosphère Crédits d’intervention majoritairement constitués de transferts aux collectivités territoriales (catégorie 6-3 : 90%) et aux autres collectivités, principalement aux associations (catégorie 6-4 : 10%). AE=CP=6 M€ AE≠CP : AE=0,9 M€ et CP=1,5 M€ |
 | Conservatoires régionaux des espaces naturels | 1 180 000 | 1 110 000 | Æ Participation au fonctionnement et aux investissements des 21 CREN qui ont pour objectif de préserver les milieux naturels en intervenant par la maîtrise foncière ou la maîtrise d'ouvrage (1 350 sites sont gérés par les CREN, 40 000 ha de surface protégée), Æ Participation au fonctionnement de la Fédération Nationale des Conservatoires d'Espaces Naturels. Crédits d’intervention constitués de transferts aux autres collectivités, principalement aux associations (catégorie 6-4) AE=CP=0,9 M€ AE≠CP : AE=0,3 M€ CP= 0,2 M€ |
@@ -4083,7 +4083,7 @@ Les dépenses d’intervention comprises dans la présente action, hormis celles
 <!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t078 pages=92 -->
-| Intitulé du dispositif | Autorisations de programme | Crédits de paiement | Commentaires › notamment les conservatoires botaniques nationaux (catégorie 6-4) AE=CP=1,4 M€ AE≠CP : AE=0,4 M€, CP=0,4 M€ |
+| Intitulé du dispositif | Autorisations de programme | Crédits de paiement | Commentaires notamment les conservatoires botaniques nationaux (catégorie 6-4) AE=CP=1,4 M€ AE≠CP : AE=0,4 M€, CP=0,4 M€ |
 | --- | --- | --- | --- |
 | Préservation des espèces animales et végétales, | 3 568 831 | 3 370 000 | Contribution à divers partenaires (collectivités, associations, établissements publics) pour des actions de réintroduction, de restauration ou de préservation d’espèces, aides aux actions de prévention et de lutte contre les espèces de faune et de flore invasives, indemnisation des dégâts des grands prédateurs auprès des éleveurs et bergers (Catégories : 6-2, 6-3, 6-4) AE=CP= 2,87 M€ AE≠CP : AE = 0,7 M€, CP=0,5 M€ |
 | Sauvegarde de l’espace |  |  | Soutien aux fédérations de gestionnaires de sites sur l’espace littoral ; gestion des terrains du |
@@ -4136,7 +4136,7 @@ Répartition par titre des crédits Natura 2000 pour l’action 4:
 <!-- tableau id=p093-t424 pages=93 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 167.353.543 |  | 137.796.639 |  | 29.556.904 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 75.822.186 |  | 16.345.383 |  | 59.476.803 |
@@ -4158,7 +4158,7 @@ Répartition par titre des crédits Natura 2000 pour l’action 4:
 <!-- tableau id=p094-t241 pages=94 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 85.075.245 | 82.185.245 | 78.923.053 | 76.963.800 |
 | Transferts ou dotations |  |  |  | 2.940.000 | 2.940.000 | 19.819.800 | 19.223.800 |
@@ -4375,7 +4375,7 @@ En ce qui concerne l’activité de soutien, et plus particulièrement la gestio
 <!-- tableau id=p098-t103 pages=98 -->
 Financements de l’État
 
-| Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 › Crédits de › paiement |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 1 « Préservation du bon état écologique de l’eau et des milieux aquatiques » |  | 13 890 000 | 13 890 000 |  | 10.500.000 |  |  | 10.500.000 |  | 10 500 000 | 10 500 000 |
 | › Subventions pour charges de service public |  | 13 890 000 | 13 890 000 |  | 10.500.000 |  |  | 10.500.000 |  | 10 500 000 | 10 500 000 |
@@ -4514,7 +4514,7 @@ Par ailleurs, l’ensemble des terrains acquis par le Conservatoire et les moyen
 <!-- tableau id=p100-t103 pages=100 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 04 : Incitation à la gestion durable du patrimoine naturel |  |  |  | 20.555.000 | 18.850.000 |  | 7 400 000 | 7 400 000 |
 | Subventions pour charges de service public |  |  |  | 20.555.000 18.850.000 |  | 7 400 000 7 400 000 |  |  |
@@ -4620,7 +4620,7 @@ mis en évidence, dans le cadre de l’action « Développement du réseau des e
 <!-- tableau id=p101-t560 pages=101 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 03 : Développement du réseau des espaces réglementés au titre de la nature et des paysages |  |  |  |  | 31.560.000 | 30.375.000 | 31.013.000 | 29.800.000 |
 | › Subventions pour charges de service public |  |  |  |  | 31.560.000 | 30.375.000 | 31.013.000 | 29.800.000 |
@@ -4732,7 +4732,7 @@ Il permettra de mieux suivre l’accomplissement  des missions sur les activité
 <!-- tableau id=p103-t338 pages=103 -->
 Financements de l’État
 
-| Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 04 : Incitation à la gestion durable du patrimoine naturel |  | 3.144.645 |  | 3.144.645 | 5.800.000 |  |  | 5.800.000 | 15.070.000 |  | 15.070.000 |  |
 | › Subventions pour charges de service public |  | 2.521.485 |  | 2.521.485 | 5.000.000 |  |  | 5.000.000 | 14.000.000 |  | 14.000.000 |  |
@@ -4839,7 +4839,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’AGRICULTURE
 <!-- tableau id=p106-t106 pages=106 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Préservation du bon état écologique de l’eau et des milieux aquatiques |  |  | 36.664.423 |  | \+79.381.928 |  | 116.046.351 |
 | Gouvernance dans le domaine de l’eau |  |  | 7.016.000 |  | \+14.113.364 |  | 21.129.364 |
@@ -4975,7 +4975,7 @@ RAP : rapport annuel de performance
 <!-- tableau id=p110-t244 pages=110 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement durable |  | 1.646.759 |  | 8.161.080 | 9.807.839 |  |
 | 02 | Connaissance environnementale |  | 2.446.000 | 400.000 |  | 2.846.000 |  |
@@ -4994,7 +4994,7 @@ Autorisations d’engagement
 <!-- tableau id=p110-t461 pages=110 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement durable |  | 1.651.759 |  | 7.509.562 | 9.161.321 |  |
 | 02 | Connaissance environnementale |  | 2.446.000 | 400.000 |  | 2.846.000 |  |
@@ -6418,7 +6418,7 @@ La CNDP loue également un box archives pour un montant de 6 000 € (AE=CP).
 <!-- tableau id=p142-t125 pages=142 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 287.516.333 |  | 281.684.612 |  | 5.831.721 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 32.513.010 |  | 5.771.538 |  | 26.741.472 |
@@ -6488,7 +6488,7 @@ POLLUTIONS
 <!-- tableau id=p144-t106 pages=144 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement durable |  |  | 9.161.321 | \+16.065.337 | -3.432.041 |  | 21.794.617 |
 | Connaissance environnementale |  |  | 2.846.000 | \+11.368.872 |  |  | 14.214.872 |

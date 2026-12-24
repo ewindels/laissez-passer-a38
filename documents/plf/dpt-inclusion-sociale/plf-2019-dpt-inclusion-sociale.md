@@ -430,7 +430,7 @@ Satisfaire dans les meilleurs délais la demande de logements locatifs, en parti
 <!-- /tableau -->
 
 <!-- tableau id=p018-t616 pages=18 -->
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée › s.o. | 2019 Prévision › s.o. | 2020 Cible › s.o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée s.o. | 2019 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 7,2 | 6,8 |
 | En zone B1 | ratio | 3,2 | 3,35 | 2,8 | 3 | 2,8 | 2,4 |
@@ -6457,7 +6457,7 @@ effectifs %
 <!-- tableau id=p179-t537 pages=179 -->
 effectifs 28 789 42 178 52 056 60 380 70 080 79 878 89 142 97 595 108 529 118 935 128 628 140 318 111 529 387%
 
-| Mode de scolarisation › pu + pr | r2006 | r2007 | r2008 | r2009 | r2010 | r2011 | r2012 | 2013 | r2014 | r2015 | r2016 | r2017 | évolution 2006-2017 › Effectifs | évolution 2006-2017 › % |
+| Mode de scolarisation pu + pr | r2006 | r2007 | r2008 | r2009 | r2010 | r2011 | r2012 | 2013 | r2014 | r2015 | r2016 | r2017 | évolution 2006-2017 › Effectifs | évolution 2006-2017 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | classe ordinaire | 20 222 | 30 667 | 37 587 | 43 216 | 49 896 | 56 719 | 63 261 | 68 473 | 75 941 | 82 875 | 90 062 | 98 445 | 78 223 | 387% |
 | ULIS | 8 567 | 11 511 | 14 469 | 17 164 | 20 184 | 23 159 | 25 881 | 29 122 | 32 588 | 36 060 | 38 566 | 41 873 | 33 306 | 389% |

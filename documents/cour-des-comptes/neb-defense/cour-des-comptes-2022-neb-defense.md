@@ -242,7 +242,7 @@ La hausse de la dotation de crédits de paiement entre la LFI 2021 et la LFI 202
 <!-- tableau id=p014-t171 pages=14 -->
 Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2021 et la LFI 2022
 
-|  | Opérations stratégiques et autres types de › dépenses, tous programmes confondus |  | Variation LFI 2021-2022 › (CP, en M€) |
+|  | Opérations stratégiques et autres types de dépenses, tous programmes confondus |  | Variation LFI 2021-2022 (CP, en M€) |
 | --- | --- | --- | --- |
 | DIS-Dissuasion* |  |  | 327 |
 | RENS-Renseignement* |  |  | 0 |
@@ -944,7 +944,7 @@ Comme chaque année, les autorisations d’engagement affectées et non engagée
 <!-- tableau id=p042-t212 pages=42 -->
 Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autorisations d’engagement affectées et non engagées (AEANE) et programme d’armement associé du P 146 au 31 décembre 2022
 
-| Programmes d’armement | Programmes d’armement | AE affectées et non engagées › au 31/12/2021 › (en M€) |
+| Programmes d’armement | Programmes d’armement | AE affectées et non engagées au 31/12/2021 › (en M€) |
 | --- | --- | --- |
 |  | SNLE 3G | 1 096 |
 |  | HIL | 1 034 |

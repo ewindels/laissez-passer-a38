@@ -564,7 +564,7 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- entete-page: 20 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 <!-- tableau id=p020-t114 pages=20 -->
-| Part dans l’espace France-Allemagne-Royaume-Uni › intégrantes et adaptatives | Unité | 2002 réalisation | 2007 Réalisation | 2012 réalisation | 2016 réalisation | 2017 réalisation provisoire | 2018 Prévision Réactualisée › (valeur provisoire) | 2019 Prévision | 2020 Prévision |
+| Part dans l’espace France-Allemagne-Royaume-Uni intégrantes et adaptatives | Unité | 2002 réalisation | 2007 Réalisation | 2012 réalisation | 2016 réalisation | 2017 réalisation provisoire | 2018 Prévision Réactualisée (valeur provisoire) | 2019 Prévision | 2020 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Une ambition spatiale pour l’Europe | % | * | * | * | * | * | * |  | - |
 | Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents | % | 18,9 | 21,0 | 21,6 | 21,2 | 21,1 | 20,8 (valeur provisoire) | 20,0 | 20,2 |

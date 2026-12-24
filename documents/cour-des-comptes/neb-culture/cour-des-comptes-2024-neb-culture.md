@@ -661,7 +661,7 @@ En 2024, si les crédits votés en LFI ont progressé de 5 %, passant de 3 718 M
 <!-- tableau id=p026-t506 pages=26 -->
 Tableau n° 4 : crédits votés en LFI et crédits disponibles (en M€)
 
-|  |  |  | LFI 2023 | CP › LFI 2023 | CP › Crédits › disponibles › 2023 | LFI 2024 | AE › LFI 2024 | LFI 2024 | CP › LFI 2024 | AE › Crédits › disponibles › 2024 | CP › Crédits › disponibles › 2024 |
+|  |  |  | LFI 2023 | CP › LFI 2023 | CP › Crédits disponibles › 2023 | LFI 2024 | AE › LFI 2024 | LFI 2024 | CP › LFI 2024 | AE › Crédits disponibles › 2024 | CP › Crédits disponibles › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mission Culture | Total |  | 3718 | 3 995 |  | 4 188 |  | 3 905 | 4 318 | 3 956 |
 | Création |  | 131 |  | 1006 | 1 012 |  | 1 033 |  | 1 043 | 964 | 975 |
@@ -1152,7 +1152,7 @@ La capacité à réaliser ce programme de grands travaux dans les années à ven
 <!-- tableau id=p040-t201 pages=40-41 -->
 Tableau n° 17 : programmation non exhaustive et prévisionnelle des grands travaux (>20 M€ HT)
 
-| Opérations | Prog. | Début | Coût global en M€ | Coût MC (hors EP) | Exécuté avant 31/12/2023 › AE | Exécuté avant 31/12/2023 › CP | Exécuté 2024 › AE | Exécuté 2024 › CP | AE | Crédits restants › à mobiliser › après 2024 › AE | Crédits restants › à mobiliser › après 2024 › CP |
+| Opérations | Prog. | Début | Coût global en M€ | Coût MC (hors EP) | Exécuté avant 31/12/2023 › AE | Exécuté avant 31/12/2023 › CP | Exécuté 2024 › AE | Exécuté 2024 › CP | AE | Crédits restants à mobiliser après 2024 › AE | Crédits restants à mobiliser après 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Schéma directeur du CNAC-GPompidou | 175 | 2021 | 262 | 262 | 32,2 | 33 | 212,95 | 9,85 |  | 16,85 | 219,15 |
 | Schéma directeur immobilier Versailles (phase 2.2) | 175 | 2011 | 198 | 198 | 58,65 | 37,25 | 16,72 | 17,34 |  | 122,63 | 143,41 |
@@ -1843,7 +1843,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA CULTURE
 <!-- tableau id=p065-t134 pages=65 -->
 Tableau n° 31 : équilibre financier des principaux opérateurs soutenus durant la crise
 
-|  | Aides exceptionnelles › octroyées (2020-2022) | Variation du solde › budgétaire (2019- › 2023) | Capacité › d’autofinancement › 2019 | Capacité › d’autofinancement › 2024 |
+|  | Aides exceptionnelles octroyées (2020-2022) | Variation du solde budgétaire (2019-2023) | Capacité d’autofinancement › 2019 | Capacité d’autofinancement › 2024 |
 | --- | --- | --- | --- | --- |
 | Cité de la musique – Philharmonie de Paris | 18 M€ | \+ 13 M€ | \+ 2,4 M€ | - 3,0 M€ |
 | › Opéra national Paris | 106 M€ | \+ 2,8 M€ | - 1,2 M€ | \+ 12,3 M€ |
@@ -1994,7 +1994,7 @@ ANNEXES
 <!-- tableau id=p073-t143 pages=73 -->
 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Mettre en place sans tarder les outils efficients de pilotage des emplois ministériels et des opérateurs de la Culture (ministère de la culture) | Depuis plusieurs années, la Cour enjoint le ministère de mettre en place des outils efficients de pilotage des emplois ministériels et des opérateurs de la Culture. Conformément à cette recommandation, le ministère s’est attaché à renforcer son suivi des emplois ministériels, et en particulier du schéma d’emplois et de l’exécution du plafond d’emplois de ses opérateurs. Ainsi, le suivi des emplois ministériels et des opérateurs est réalisé à partir de différents outils : - pour les emplois ministériels (T2), le ministère dispose d’un système d’information spécifique RenoirRH permettant de suivre les mouvements et affectations d’emplois T2 ; - pour les emplois des opérateurs (T3), le ministère dispose non seulement des données indiquées par les opérateurs dans le tableau 1 de la liasse budgétaire, mais également des données issues des documents prévisionnels de gestion des emplois et des crédits de personnel (DPGECP), que les opérateurs doivent transmettre aux services de contrôle et aux ministères de tutelles. S’agissant du titre 2, une nouvelle procédure de pilotage des emplois sera déployée en 2025 afin de sécuriser les données de consommations d’emplois et le respect du schéma d’emplois et permettant de responsabiliser les autorités d’emplois (AE). Un dialogue de gestion avec ces entités responsables des recrutements sera renforcé avec le développement notamment d’un outil prévisionnel des flux d’entrées et de sorties. Cette nouvelle procédure a été présentée au contrôleur budgétaire et comptable ministériel. | La Cour prend acte des actions mises en œuvre à destination de ses opérateurs et relève la difficulté de transmission de l’exécution des emplois des opérateurs en raison du calendrier du vote des comptes de ceux-ci (mars de l’année N+1). Pour autant, une exécution prévisionnelle pourrait être consolidée en fin d’année, a minima sur la base des budgets initiaux des opérateurs. Cette exécution prévisionnelle permettrait de dégager une tendance sur l’exercice à partir de laquelle la tutelle doit pouvoir se prononcer lors des instances de gouvernance de ses opérateurs. La Cour prend acte de la nouvelle procédure de pilotage des emplois qui sera déployée en 2025. Concernant les emplois ministériels, l’évolution des logiciels, demandée également par le CBCM, doit être engagée. Il est nécessaire de pouvoir distinguer l’emploi des contractuels afin de piloter cette ressource. | Mise en œuvre en cours |  |
 | 2 | Elaborer et mettre en œuvre des outils d’analyse et de documentation des effets des dépenses fiscales et de leur lien avec les objectifs des politiques culturelles, par un travail interministériel en continu et borner dans le temps les dépenses fiscales rattachées à la mission Culture (ministère de l’économie et des | Conformément à l’article L. 135 D du livre des procédures fiscales, les agents de l'administration des impôts et de l'administration des douanes et droits indirects peuvent communiquer aux agents de l'Institut national de la statistique et des études économiques et aux agents des services statistiques ministériels, dans les limites et conditions prévues par la loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques, les renseignements utiles à l'établissement de statistiques. A cet égard, il est précisé que le secrétariat général du ministère de la Culture comprend un département des études, de la prospective, des statistiques et de la documentation (DEPS DOC) qui a la qualité de service statistique ministériel. Les échanges de données entre la DGFiP et le DEPS DOC sont encadrés par une convention, dont le | La Cour prend acte de difficultés d’obtention de données et d’association aux travaux interministériels La Cour prend acte des réflexions engagées. La Cour incite le ministère à poursuivre les travaux engagés eu égard aux enjeux financiers. L’évaluation du phénomène de dépenses fiscales doit être poursuivie et amplifiée, dans une logique interministérielle accrue impliquant pleinement l’ensemble des | Mise en œuvre en cours |  |
@@ -2084,7 +2084,7 @@ ANNEXES
 <!-- tableau id=p077-t144 pages=77-78 -->
 Annexe n° 4 : dépenses fiscales relevant à titre principal de la mission Culture
 
-| Numéro | Libellé législatif | Chiffrage › 2023 › PLF 2023 › (M€) | Chiffrage › 2024 › PLF 2024 › (M€) | Chiffrage › 2025 › PLF 2025 › (M€) |
+| Numéro | Libellé législatif | Chiffrage › 2023 › PLF 2023 (M€) | Chiffrage › 2024 › PLF 2024 (M€) | Chiffrage › 2025 › PLF 2025 (M€) |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine et non productifs de revenus | 18 | 23 | 28 |
 | 110248 | Réduction d'impôt sur le revenu au titre des travaux de conservation ou de restauration d'objets mobiliers classés monuments historiques | 1 | 1 | 1 |

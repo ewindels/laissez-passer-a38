@@ -1237,7 +1237,7 @@ Le coût de ces taxes aéronautiques est estimé à 0,23 M€, dont 0,16 M€ su
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 287 722 321 |  |  | 288 434 236 |  |
 |  | 133 158 650 |  |  | 133 870 565 |  |
@@ -1651,7 +1651,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p050-t171 pages=50 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Participation de l’État à la lutte contre les feux de forêts | 90 472 947 | \+2 488 747 | \+5 944 860 | 98 906 554 | 99 330 100 |
 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 56 598 571 | \+2 488 745 | \+6 144 277 | 65 231 593 | 65 258 992 |
@@ -2253,7 +2253,7 @@ Le programme "Coordination des moyens de secours" regroupe les dépenses de fonc
 <!-- tableau id=p071-t173 pages=71 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 279 442 186 |  |  | 288 200 659 |  |
 |  | 189 442 186 |  |  | 198 200 659 |  |
@@ -2692,7 +2692,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p081-t596 pages=81 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Préparation et gestion des crises | 9 664 130 | \+4 992 565 | \+3 377 583 | 18 034 278 | 114 927 587 |
 | Coordination des acteurs de la sécurité civile | 146 834 794 | \+1 703 234 | \+5 177 394 | 153 715 422 | 82 000 746 |

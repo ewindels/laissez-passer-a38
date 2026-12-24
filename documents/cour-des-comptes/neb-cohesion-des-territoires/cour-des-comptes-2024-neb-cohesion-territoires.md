@@ -1998,7 +1998,7 @@ S’agissant d’un sujet systémique qui va au-delà du périmètre de la missi
 <!-- tableau id=p082-t318 pages=82 -->
 Tableau n° 16 :  écarts de chiffrage des dépenses fiscales entre PLF
 
-| Document source | Document source |  | Dépenses › fiscales année › N | Prévision | PLF N › Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation | PLF N+2 › Réalisation |
+| Document source | Document source |  | Dépenses fiscales année › N | Prévision | PLF N › Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation | PLF N+2 › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2020 |  |  |  |  |  |  | 14 282 |  |  | 14 247 |
 |  | PLF 2021 | 2021 |  |  |  | 14 641 |  |  | 14 156 |  |  | 15 553 |
@@ -2662,7 +2662,7 @@ de déménagement160. Le Fnal est alimenté par des contributions budgétaires, 
 <!-- tableau id=p103-t220 pages=103 -->
 Tableau n° 24 :  évolution des recettes et des dépenses du Fnal 2022-2024 (en M€)
 
-|  |  |  | 2022 › (exécution) |  | 2023 › (exécution) |  | 2024 › (provisoire)162 |
+|  |  |  | 2022 (exécution) |  | 2023 (exécution) |  | 2024 (provisoire)162 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations | APL | 6 843 |  | 6 948 |  | 7 109 |  |
 | › | ALS | 5 196 |  | 5 335 |  | 5 513 |  |
@@ -2695,7 +2695,7 @@ La consommation des crédits budgétaires affectés au Fnal est en baisse de 1,4
 <!-- tableau id=p104-t323 pages=104 -->
 Tableau n° 25 : focus sur la répartition des financeurs du Fnal 2023-2024
 
-| Financement des différentes aides | M€ | 2023 › M€ | 2023 › % | M€ | 2024 › (provisoire)163 › M€ | 2024 › (provisoire)163 › % |
+| Financement des différentes aides | M€ | 2023 › M€ | 2023 › % | M€ | 2024 (provisoire)163 › M€ | 2024 (provisoire)163 › % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total de la part État |  | 13 282 | 82,2 |  | 13 093 | 81,6 |
 | Total de la part employeurs |  | 2 817 | 17,4 |  | 2 926 | 18,3 |
@@ -2989,7 +2989,7 @@ ANNEXES
 <!-- tableau id=p117-t096 pages=117 -->
 117
 
-| N° | Libellé de la recommandation | Observation de l'administration › de ville durable ». Pour les EPF, 4 % du montant des acquisitions sont consacrés à de l’extension urbaine, la majorité étant consacrée à des opérations de recyclage foncier. DGCL : Dans le programme 147, seules les dépenses de l'ANRU sont qualifiables, le reste des dépenses étant relatives à de l'ingénierie. | Observation de la Cour | Appréciation du degré de mise en œuvre |
+| N° | Libellé de la recommandation | Observation de l'administration de ville durable ». Pour les EPF, 4 % du montant des acquisitions sont consacrés à de l’extension urbaine, la majorité étant consacrée à des opérations de recyclage foncier. DGCL : Dans le programme 147, seules les dépenses de l'ANRU sont qualifiables, le reste des dépenses étant relatives à de l'ingénierie. | Observation de la Cour | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 4 | Procéder à une refonte du FNADT, pour en préciser la vocation, la doctrine d’emploi et les ambitions environnementales (recommandation reformulée) (DGCL, DB). | DB : La direction du Budget partage cette recommandation et souhaite réaliser un bilan sur ce sujet en lien avec la DGCL à l’occasion du rapport annuel de performance de l’exercice 2024. La DB souhaite poursuivre l’effort de verdissement du FNADT afin de réorienter les projets de ce dispositif sur des projets « vert » en lien avec l’aménagement du territoire. » DGCL : L’instruction annuelle du programme 112 reprécise les actions éligibles (appui en ingénierie, en faveur de l’emploi ; de l’attractivité des territoires ; ou présentant un caractère innovant ou expérimental mais reproductible dans le domaine de l’aménagement, du développement durable et de la cohésion des territoires. L'instruction a précisé que le FNADT devra être employé au profit de projets favorables à la transition écologique à hauteur de 15% des crédits au minimum. Une nouvelle instruction sera faite pour 2025. | . Il ne s’agit pas d’une refonte du FNADT mais de l’actualisation annuelle des projets éligibles au financement de ce fonds. L’ambition environnementale reste inchangée. | Non mise en œuvre. |
 | 5 | Maintenir le document de politique transversale « aménagement du territoire », et l’adapter afin de | DB : La direction du Budget partage cette recommandation : le DPT Aménagement du territoire recense les programmes soutenus par l’ANCT, sans | Le DPT aménagement du territoire a bien été maintenu mais ne rend compte que de manière partielle des moyens consacrés aux | Mise en œuvre partielle |
@@ -2999,7 +2999,7 @@ ANNEXES
 <!-- entete-page: 118 COUR DES COMPTES -->
 
 <!-- tableau id=p118-t086 pages=118 -->
-| N° | Libellé de la recommandation › rendre compte des moyens consacrés à chacun des programmes nationaux animés par l’ANCT (recommandation nouvelle) (DGCL, DB). | Observation de l'administration › en faire la synthèse financière. Il gagnerait donc à être enrichi pour disposer d’un suivi national et transversal. DGCL : Le DPT « aménagement du territoire » a été conservé et publié en tant qu’annexe au PLF 2025. | Observation de la Cour › programmes nationaux animés par l’ANCT. | Appréciation du degré de mise en œuvre |
+| N° | Libellé de la recommandation rendre compte des moyens consacrés à chacun des programmes nationaux animés par l’ANCT (recommandation nouvelle) (DGCL, DB). | Observation de l'administration en faire la synthèse financière. Il gagnerait donc à être enrichi pour disposer d’un suivi national et transversal. DGCL : Le DPT « aménagement du territoire » a été conservé et publié en tant qu’annexe au PLF 2025. | Observation de la Cour programmes nationaux animés par l’ANCT. | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 6 | Rebudgétiser le financement des aides à la pierre (recommandation nouvelle (DHUP, DB). | DB : Rebudgétiser le Fnap poserait d’une part des problèmes de prise en compte des restes à payer du fonds, et d’autre part ne correspondrait pas à la vocation d’un financement par ressources extra-budgétaires du Fnap. (…). De l’avis de la direction du Budget, la nécessité d’autonomiser le financement du secteur est toujours aussi prégnante, et le Fnap est justement l’instrument qui doit permettre d’éviter de retourner à un financement des aides à la pierre porté par crédits budgétaires. La logique de financer les aides à la pierre pour les bailleurs par ces derniers, en cohérence avec les objectifs de politique publique de l’État et afin de permettre une meilleure allocation de la ressource entre bailleurs et sur le territoire ne nous semble pas devoir être remise en question. Pour ces raisons, au lieu de rebudgétiser le Fnap, les services de l’État ont fait le choix de modifier de nouveau la règle de gestion du Fnap en 2024, pour mieux prendre en compte les crédits déjà versés par le Fnap et non encore consommés par l’État. | Certes, la modification, de nouveau, de la règle de gestion du Fnap, en 2024, permet de consommer davantage de reports accumulés sur le P135. Cependant, si la trésorerie du Fnap et les reports de crédits accumulés ont permis sans difficulté de couvrir les besoins pour 2024 et permettront d’assurer le financement des actions pour l’année 2025, cela ne devrait plus être le cas après 2025. La question des ressources du Fnap se pose à compter de 2026. La partie la plus importante de ses financements (contribution d’Action Logement) cessant à compter de 2025 et faute de nouvelles recettes clairement identifiées (nature, origine, montant) en dehors du rehaussement de la cotisation des bailleurs sociaux au Fnap à son niveau de droit commun, la Cour reformule sa recommandation dans le sens de la révision du modèle de financement du Fnap à compter de 2026. | Non mise en œuvre |
 <!-- /tableau -->

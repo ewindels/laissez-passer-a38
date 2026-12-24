@@ -144,7 +144,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé |  |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé |  |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réseau routier national |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 895.094.000 |  | 914.594.000 |  | 220 |  |
 | Sécurité routière |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 125.624.000 |  | 122.024.000 |  | 196 |  |
@@ -166,7 +166,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 203 | Réseau routier national | 1.168.152.976 | 895.094.000 | 1.947.900.000 | 944.317.976 | 914.594.000 | 1.942.900.000 |
 | › 01 | Développement des infrastructures routières | 527.159.030 | 246.150.000 | 1.900.000.000 | 321.352.008 | 294.150.000 | 1.900.000.000 |
@@ -215,7 +215,7 @@ Récapitulation des crédits par programme et action
 <!-- pied-page: 8 -->
 
 <!-- tableau id=p008-t077 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 03 Politique et gestion des moyens généraux et de l’immobilier | 252.277.194 | 274.510.731 | 133.050.000 | 245.096.397 | 273.010.731 | 133.050.000 |
 | 04 Politique et gestion des systèmes d’information et des réseaux | 21.713.524 | 10.300.000 |  | 21.713.524 | 10.300.000 |  |
@@ -253,7 +253,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p009-t154 pages=9-10 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 203 | Réseau routier national | 1.168.152.976 | 895.094.000 | 1.947.900.000 | 944.317.976 | 914.594.000 | 1.942.900.000 |
 |  | Titre 2. Dépenses de personnel | 13.688.000 | 14.097.000 |  | 13.688.000 | 14.097.000 |  |
@@ -331,7 +331,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p012-t244 pages=12 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures |  |  |  |  |  |  |
 |  | routières |  | 197.150.000 | 20.000.000 | 29.000.000 | 246.150.000 | 1.900.000.000 |
@@ -346,7 +346,7 @@ Autorisations d’engagement
 <!-- tableau id=p012-t395 pages=12 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures |  |  |  |  |  |  |
 |  | routières |  | 197.150.000 | 80.000.000 | 17.000.000 | 294.150.000 | 1.900.000.000 |
@@ -1215,7 +1215,7 @@ Le montant de la compensation est estimé à 185 M€ pour l’ensemble du rése
 1) Les autorisations d’engagement s’élèvent à 620,228 M€. Le tableau ci-joint décompose les AE, calculées à partir des ratios présentés dans les paragraphes suivants, pour assurer une bonne qualité de service public aux usagers de la route :
 
 <!-- tableau id=p031-t118 pages=31 -->
-| A) Chaussées : préventif et réhabilitation B) Ouvrages d’art -maintenance et réhabilitation -mise en sécurité tunnels C) Aménagements sécurité D) Entretien dépendances, équipements, patrouillage et interventions, Viabilité hivernale E) Remise en état du domaine public(subvention aux collectivités), immobilier, matériel, contentieux | Déterminant de la dépense › au m2 par type de voies pour le préventif au m2 de tablier de ponts et de murs pour la maintenance au km de voies au km par type de voies et profils en travers et au km par zone climatique et type de voies Sans déterminant | Montant total 2006 en AE › 240,010 M€ 91,702 M€ 60,000 M€ 151,702 M€ 52,760 M€ 142,853 M€ 32,903 M€ |
+| A) Chaussées : préventif et réhabilitation B) Ouvrages d’art -maintenance et réhabilitation -mise en sécurité tunnels C) Aménagements sécurité D) Entretien dépendances, équipements, patrouillage et interventions, Viabilité hivernale E) Remise en état du domaine public(subvention aux collectivités), immobilier, matériel, contentieux | Déterminant de la dépense au m2 par type de voies pour le préventif au m2 de tablier de ponts et de murs pour la maintenance au km de voies au km par type de voies et profils en travers et au km par zone climatique et type de voies Sans déterminant | Montant total 2006 en AE › 240,010 M€ 91,702 M€ 60,000 M€ 151,702 M€ 52,760 M€ 142,853 M€ 32,903 M€ |
 | --- | --- | --- |
 | Total général 2006 : |  | 620,228 |
 <!-- /tableau -->
@@ -1450,7 +1450,7 @@ Le montant des crédits prévus en 2006 est de 14,619 M€ en AE et CP. Les cré
 <!-- tableau id=p035-t534 pages=35 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 895.094.000 |  | 681.844.000 |  | 213.250.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 3.625.499.903 |  | 232.750.000 |  | 3.392.749.903 |
@@ -1510,7 +1510,7 @@ Politique technique, action internationale et soutien au programme
 <!-- tableau id=p037-t130 pages=37 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement des infrastructures routières |  |  | 294.150.000 | \+15.331.600 | \+142.804.441 |  | 452.286.041 |
 | Entretien et exploitation |  |  | 591.728.000 | \+7.554.400 | \+1.599.641.360 |  | 2.198.923.760 |
@@ -1592,7 +1592,7 @@ Sur la base de l'enquête réalisée dans les services en 2004, les dépenses de
 <!-- tableau id=p040-t244 pages=40 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au |  |  |  |  |  |  |
 |  | programme | 13.124.000 | 2.450.000 | 7.000.000 | 2.250.000 | 24.824.000 |  |
@@ -1610,7 +1610,7 @@ Autorisations d’engagement
 <!-- tableau id=p040-t438 pages=40 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au |  |  |  |  |  |  |
 |  | programme | 13.124.000 | 2.350.000 | 6.750.000 | 1.900.000 | 24.124.000 |  |
@@ -1967,7 +1967,7 @@ Les blessés hospitalisés : victimes admises comme patients dans un hôpital pl
 <!-- tableau id=p048-t097 pages=48 -->
 Indicateur n° 2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation › non | 2005 › Prévision › non | 2006 › Prévision | 2010 › Cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation non | 2005 › Prévision non | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 90.220 | 81.198 | disponible | disponible | 43 652 | 35 355 |
 <!-- /tableau -->
@@ -2199,7 +2199,7 @@ L'action se traduit par la mise en œuvre et le maintien sur le réseau routier 
 <!-- tableau id=p052-t386 pages=52 -->
 Indicateur n° 1 : Temps perdu dans les encombrements (à réseau et demande de trafic constants, sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Heures X Km | ND |  | ND |  | 820200 |  |
 | Heures X Km | ND |  | ND | ND | 104000 |  |
@@ -2624,7 +2624,7 @@ Ces crédits d’équipement se décomposent en moyens consacrés à la créatio
 <!-- tableau id=p060-t115 pages=60 -->
 Les types de dépenses (en autorisation d’engagement) sont définis dans le tableau ci-joint.
 
-| Investissement Rénovation › Bâtiment › Piste › Investissement construction › Bâtiment | Peinture et toiture › enrobé marquage › Salle ETG Sans salle ETG | 1 piste 1 piste | Coût moyen › 30 000 5 000 › Coût moyen › 2 800/m2 1 480/m2 | Crédits prévus en 2006 › 400 000 € en AE pour 7 projets › 250 000 € en CP › Crédits prévus en 2006 › 7 000 000 € en AE pour 12 projets |
+| Investissement Rénovation › Bâtiment › Piste › Investissement construction › Bâtiment | Peinture et toiture enrobé marquage › Salle ETG Sans salle ETG | 1 piste 1 piste | Coût moyen › 30 000 5 000 › Coût moyen › 2 800/m2 1 480/m2 | Crédits prévus en 2006 › 400 000 € en AE pour 7 projets › 250 000 € en CP › Crédits prévus en 2006 › 7 000 000 € en AE pour 12 projets |
 | --- | --- | --- | --- | --- |
 |  | enrobé | 1 piste | 200 000 | 4 300 000 € en CP |
 | Piste |  |  |  |  |
@@ -2800,7 +2800,7 @@ Crédits de paiement
 <!-- tableau id=p063-t268 pages=63 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 125.624.000 |  | 65.024.000 |  | 60.600.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 83.000.000 |  | 57.000.000 |  | 26.000.000 |
@@ -2868,7 +2868,7 @@ Contrôle automatisé
 <!-- tableau id=p065-t130 pages=65 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Observation, prospective, réglementation et soutien au programme |  |  | 24.124.000 | -13.810.633 | \+43.159.500 |  | 53.472.867 |
 | Démarches interministérielles et communication |  |  | 34.500.000 | \+3.915.658 | \+14.899.434 |  | 53.315.092 |
@@ -2953,7 +2953,7 @@ A l’image de la ventilation interne des crédits, la ventilation par action du
 <!-- tableau id=p068-t244 pages=68 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs |  |  |  |  |  |  |
 |  | et ferroviaires |  | 197.150.000 |  | 2.086.251.000 | 2.283.401.000 | 311.060.000 |
@@ -2973,7 +2973,7 @@ Autorisations d’engagement
 <!-- tableau id=p068-t459 pages=68 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs |  |  |  |  |  |  |
 |  | et ferroviaires |  | 197.150.000 |  | 2.159.601.000 | 2.356.751.000 | 239.700.000 |
@@ -3781,7 +3781,7 @@ L’évolution des parts de marché des  ports autonomes métropolitains dans le
 <!-- tableau id=p088-t107 pages=88 -->
 Indicateur n° 1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | UTI |  |  | 5,2 | 5,2 | 5,2 | 5,2 |
 | UTI |  |  | 9,5 | 9,7 | 9,8 | 9,9 |
@@ -3804,7 +3804,7 @@ Sources des données : direction générale de la mer et des transports – donn
 <!-- tableau id=p088-t461 pages=88 -->
 Indicateur n° 2 : Part des ports autonomes métropolitains français dans le trafic des principaux ports d’Europe occidentale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 17,9 | 17,5 | 17,2 | 17,5 | 17,5 | 18 |
 | % | 7,3 | 7,6 | 7,4 | 7,5 | 7,5 | 7,5 |
@@ -4639,7 +4639,7 @@ Il est prévu un crédit de fonctionnement de 9,11 M€ en AE et CP. Les postes 
 <!-- tableau id=p105-t501 pages=105 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 2.602.786.000 |  | 2.344.631.000 |  | 258.155.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.143.437.544 |  | 326.860.000 |  | 816.577.544 |
@@ -4661,7 +4661,7 @@ Il est prévu un crédit de fonctionnement de 9,11 M€ en AE et CP. Les postes 
 <!-- tableau id=p106-t241 pages=106 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  |  |  | 252.016.000 | 252.016.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -4722,7 +4722,7 @@ Au sein des deux programmes, l’AFITF, instrument financier, est liée au même
 <!-- tableau id=p107-t572 pages=107 -->
 L’AFITF contribue à réaliser les objectifs des programmes « transports terrestres et maritimes » et « réseau routier national », et bénéficie à ce titre d’un financement direct des programmes.
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subvention pour charge de service public |  | - |  |  |  | 394 300 000 | 394 300 000 |
 <!-- /tableau -->
@@ -4819,7 +4819,7 @@ Pour atteindre ces objectifs, l'Etat augmente les ressources de l'établissement
 <!-- tableau id=p109-t535 pages=109 -->
 Financements de l’État
 
-| (en millions d’euros) › Action n° 03 : Investissements de transports fluviaux et maritimes | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| (en millions d’euros) › Action n° 03 : Investissements de transports fluviaux et maritimes | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 35 |  | 32 |  | 54,2 |  |  | 54,2 |  | 54,866 |  | 54,866 |  |
 | Total |  | 35 |  | 32 |  | 54,2 |  |  | 54,2 |  | 54,866 |  | 54,866 |  |
@@ -4943,7 +4943,7 @@ Soutien au programme
 <!-- tableau id=p112-t106 pages=112 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Infrastructures de transports collectifs et ferroviaires |  |  | 2.356.751.000 | \+2.617.367 | \+12.678.738 |  | 2.372.047.105 |
 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  |  | 142.285.000 | \+19.954.946 | \+53.462.237 |  | 215.702.183 |
@@ -5040,7 +5040,7 @@ Les déversements du programme «Conduite et pilotage des politiques d’équipe
 <!-- tableau id=p116-t244 pages=116 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 800.000.000 |  |
 | 02 | Désendettement de la SNCF | 627.200.000 |  |
@@ -5052,7 +5052,7 @@ Autorisations d’engagement
 <!-- tableau id=p116-t366 pages=116 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de RFF | 800.000.000 |  |
 | 02 | Désendettement de la SNCF | 627.200.000 |  |
@@ -5299,7 +5299,7 @@ La subvention versée au SAAD, qui s’ajoute aux versements pris en charge par 
 <!-- tableau id=p124-t160 pages=124 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.427.200.000 |  | 1.427.200.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -5329,7 +5329,7 @@ La subvention versée au SAAD, qui s’ajoute aux versements pris en charge par 
 <!-- tableau id=p126-t244 pages=126 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 6.424.400 | 13.561.000 | 2.173.000 | 22.158.400 | 3.621.756 |
 | 02 | Gens de mer et enseignement |  |  |  |  |  |  |
@@ -5345,7 +5345,7 @@ Autorisations d’engagement
 <!-- tableau id=p126-t413 pages=126 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 6.424.400 | 15.345.000 | 2.173.000 | 23.942.400 | 3.621.701 |
 | 02 | Gens de mer et enseignement |  |  |  |  |  |  |
@@ -5923,7 +5923,7 @@ L’analyse des résultats 2004 est délicate dans la mesure où la méthode de 
 <!-- tableau id=p142-t539 pages=142 -->
 Indicateur n° 1 : Rapport du nombre d’infractions constatées à la pêche / nombre total de contrôles des pêches.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 9.962 | 10.500 | 19.064 | 11.000 | 14.000 | 25.000 |
 | Nombre | 1.280 | 1.365 | 2.227 | 1.480 | 1.890 | 2.500 |
@@ -5939,7 +5939,7 @@ Source des données : Données (DAM) (dispositif de contrôle et de surveillance
 <!-- tableau id=p142-t682 pages=142 -->
 Indicateur n° 2 : Rapport du nombre d’infractions constatées hors pêche / nombre total de contrôles hors pêches.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 2.500 | 2.850 | 1.321 | 2.650 | 2.000 | 2.000 |
 | Nombre | 25.300 | 26.000 | 29.330 | 26.500 | 20.000 | 22.000 |
@@ -5979,7 +5979,7 @@ L’indicateur retenu recense la part des effectifs consacrés à des missions o
 <!-- tableau id=p143-t518 pages=143 -->
 Indicateur n° 1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  | 2.215 | 1.893 | 2054 |  |  |
 | Nombre | 1.089 | 1.089 | 779 | 876 |  |  |
@@ -6028,7 +6028,7 @@ Les deux indicateurs retenus pour apprécier l’amélioration de l’efficacit�
 <!-- tableau id=p144-t312 pages=144 -->
 Indicateur n° 1 : Nombre de navires sous pavillon français
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | navires | 207 |  | 212 | 212 | 225 | 250 |
 | navires | 90 |  | 93 | 92 | 105 | 130 |
@@ -6047,7 +6047,7 @@ Le nouveau registre international français (RIF) créé par la loi du 3 mai 200
 <!-- tableau id=p144-t526 pages=144 -->
 Indicateur n° 2 : Nombre de marins français
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 9740 |  | 10 016 | 10 050 | 10 100 | 10 250 |
 | % | 1 557 |  | 1 622 | 1 590 | 1 650 | 1 790 |
@@ -6101,7 +6101,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p146-t475 pages=146 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  |  | 115 | 114 |  | -1 | 10.820.000 |
 | Catégorie B |  |  | 47 | 47 |  | 0 | 2.294.000 |
@@ -6576,7 +6576,7 @@ Le montant de crédits prévus à ce titre en 2006 est de 800.000 € en AE et 6
 <!-- tableau id=p155-t125 pages=155 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 141.947.400 |  | 127.617.036 |  | 14.330.364 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 15.230.364 |  | 15.230.364 |  | 0 |
@@ -6666,7 +6666,7 @@ Soutien au programme
 <!-- tableau id=p157-t106 pages=157 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité et sûreté maritimes |  |  | 23.942.400 | \+9.247.394 | \+76.403.156 |  | 109.592.950 |
 | Gens de mer et enseignement maritime |  |  | 10.499.000 | \+7.425.822 | \+50.137.262 |  | 68.062.084 |
@@ -6770,7 +6770,7 @@ Les crédits autres que de personnels tiennent compte de clés de ventilation di
 <!-- tableau id=p160-t244 pages=160 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et |  |  |  |  |  |  |
 |  | soutien au programme | 25.608.269 | 17.680.000 | 8.340.000 | 1.640.000 | 53.268.269 |  |
@@ -6787,7 +6787,7 @@ Autorisations d’engagement
 <!-- tableau id=p160-t421 pages=160 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Affaires techniques, prospective et |  |  |  |  |  |  |
 |  | soutien au programme | 25.608.269 | 17.680.000 | 9.240.000 | 1.640.000 | 54.168.269 |  |
@@ -7337,7 +7337,7 @@ Cet indicateur permet d’apprécier la qualité de l’exploitation subventionn
 <!-- tableau id=p173-t356 pages=173 -->
 Indicateur n° 1 : Ratio entre le coût annuel de l’intervention de l’Etat par rapport au gain de temps moyen par passager utilisant les liaisons subventionnées.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | heures |  |  | 1.36 | 1.18 | 1.20 | 1.25 |
 | › M€ |  |  | 15.92 | 19.5 | 18.4 | 25 |
@@ -7980,7 +7980,7 @@ Enfin une enveloppe de 30 000 euros est réservée au suivi du contentieux (acti
 <!-- tableau id=p186-t125 pages=186 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 146.004.563 |  | 141.672.563 |  | 4.332.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 47.681.000 |  | 24.082.000 |  | 23.599.000 |
@@ -8056,7 +8056,7 @@ Autorité de contrôle des nuisances sonores aéroportuaires
 <!-- tableau id=p188-t130 pages=188 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires techniques, prospective et soutien au programme |  |  | 54.168.269 | -10.734.859 | -3.097.022 |  | 40.336.388 |
 | Régulation du transport aérien |  |  | 27.941.090 | \+2.244.561 | \+133.700 |  | 30.319.351 |
@@ -8143,7 +8143,7 @@ La ventilation se fait en ne prenant en compte que les ETP de statut Equipement,
 <!-- tableau id=p192-t244 pages=192 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision |  |  |
 |  | météorologiques | 137.610.947 |  |
@@ -8157,7 +8157,7 @@ Autorisations d’engagement
 <!-- tableau id=p192-t382 pages=192 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision |  |  |
 |  | météorologiques | 137.610.947 |  |
@@ -8395,7 +8395,7 @@ L’objectif est également d’améliorer de façon continue la fiabilité des 
 <!-- tableau id=p199-t375 pages=199 -->
 Indicateur n° 1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | m | 20,7 | 20 | 20,1 | 19 | 18 | 16 |
 | m | 20 | - | 19,6 | - | - | - |
@@ -8426,7 +8426,7 @@ Les données de prévision ne sont pas disponibles pour les autres services mét
 <!-- tableau id=p200-t159 pages=200 -->
 Indicateur n° 2 : Indicateur de productivité
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indice |  |  |  | 100 | 99,7 | 99,1 |
 | Indice |  |  |  | 100 | 100,2 | 100,6 |
@@ -8445,7 +8445,7 @@ La cible correspond à l’année 2008, dernière année du contrat d’objectif
 <!-- tableau id=p200-t422 pages=200 -->
 Indicateur n° 3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux et marine).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | - | - | - | - | 80 | 85 |
 | % | - | - | - | - | 65 | 70 |
@@ -8478,7 +8478,7 @@ L’indicateur retenu porte sur la pertinence des informations données (taux d�
 <!-- tableau id=p201-t170 pages=201 -->
 Indicateur n° 1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 21 | - | 23 | 21 | 20 | 18 |
 | % | 6 | - | 6 | 6 | 5 | 5 |
@@ -8519,7 +8519,7 @@ Le développement de l’utilisation des produits météorologiques peut donc ê
 <!-- tableau id=p202-t097 pages=202 -->
 Indicateur n° 1 : Taux de confiance et de satisfaction des usagers dans les prestations météorologiques.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 75 |  | 78 | 72 | > 70 | 75 |
 | % | 48 |  | 50 | 46 | > 45 | 48 |
@@ -8538,7 +8538,7 @@ Le dernier résultat est issu d’une enquête réalisée par un Institut spéci
 <!-- tableau id=p202-t346 pages=202 -->
 Indicateur n° 2 : Evolution des recettes propres de l’établissement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | m€ | 39,8 | 42,8 | 41,1 | 43,8 | 44,8 | 46,8 |
 | % | \+ 2,8 | \+ 7,5 | \+ 3,2 | \+ 6,5 | \+ 2,3 | \+ 2,2 |
@@ -8574,7 +8574,7 @@ Sans naturellement pouvoir donner un éclairage complet sur le niveau des travau
 <!-- tableau id=p203-t097 pages=203 -->
 Indicateur n° 1 : Nombre de publications de niveau international par les chercheurs de l’établissement public.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  |  |  | 66 | 68 | 70 |
 | Nombre |  |  |  | 54 | 56 | 56 |
@@ -8592,7 +8592,7 @@ La cible correspond à l’année 2008, dernière année du contrat d’objectif
 <!-- tableau id=p203-t297 pages=203 -->
 Indicateur n° 2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 36 | 37 | 41 | 42 | 43 | 45 |
 | Nombre | 3 | 3 | 3 | 3 | 3 | 3 |
@@ -8737,7 +8737,7 @@ La subvention qui augmente de 0,21 M€ couvre donc cette évolution prévisionn
 <!-- tableau id=p206-t241 pages=206 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 155.383.527 |  | 155.383.527 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -8759,7 +8759,7 @@ La subvention qui augmente de 0,21 M€ couvre donc cette évolution prévisionn
 <!-- tableau id=p207-t241 pages=207 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 153.541.035 | 153.541.035 | 155.383.527 | 155.383.527 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -8856,7 +8856,7 @@ Volet performance : il s’identifie directement au volet performance du program
 <!-- tableau id=p209-t094 pages=209 -->
 Financements de l’État
 
-| Action intéressée / nature de la › dépense |  | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement |
+| Action intéressée / nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 1 : Observation et prévision météorologiques | 133 412 498 |  | 133 412 498 |  | 135 979 197 135 979 197 |  |  |  | 137 610 947 137 610 947 |  |  |  |
 | › Subventions pour charges de service public | 133 412 498 |  | 133 412 498 |  | 135 979 197 135 979 197 |  |  |  | 137 610 947 137 610 947 |  |  |  |
@@ -8968,7 +8968,7 @@ Recherche dans le domaine météorologique
 <!-- tableau id=p212-t130 pages=212 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Observation et prévision météorologiques |  |  | 137.610.947 | 0 | \+223.990 |  | 137.834.937 |
 | Recherche dans le domaine météorologique |  |  | 17.772.580 | 0 | \+28.919 |  | 17.801.499 |
@@ -9024,7 +9024,7 @@ En effet, les liens sont étroits entre l’établissement public gestionnaire d
 <!-- tableau id=p214-t244 pages=214-215 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Programmation économique et |  |  |  |  |  |  |
 |  | financière |  | 3.100.000 |  |  | 3.100.000 |  |
@@ -9086,7 +9086,7 @@ Autorisations d’engagement
 <!-- tableau id=p216-t101 pages=216 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Programmation économique et |  |  |  |  |  |  |
 |  | financière |  | 3.100.000 |  |  | 3.100.000 |  |
@@ -9146,7 +9146,7 @@ Crédits de paiement
 <!-- tableau id=p217-t174 pages=217-218 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Programmation économique et |  |  |  |  |  |  |
 |  | financière |  | 270.114 |  |  | 270.114 |  |
@@ -9208,7 +9208,7 @@ Autorisations d’engagement
 <!-- tableau id=p219-t101 pages=219 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Programmation économique et |  |  |  |  |  |  |
 |  | financière |  | 270.114 |  |  | 270.114 |  |
@@ -9864,7 +9864,7 @@ Les indicateurs sur les délais de réponse ne peuvent être mis en œuvre qu’
 <!-- tableau id=p231-t705 pages=231 -->
 Indicateur n° 1 : Délais de réponse aux demandes spécifiques adressées aux directions de soutien, par thématique :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  | 75 | 85 |
 <!-- /tableau -->
@@ -9916,7 +9916,7 @@ La notion d’effectif constant vise par rapport à une base 2006 permet de neut
 <!-- tableau id=p232-t544 pages=232 -->
 Indicateur n° 2 : Taux de satisfaction des services auxquels les services de soutien offrent des prestations, par thématique :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  | 75 | 85 |
 | % |  |  |  |  | 80 | 96 |
@@ -9960,7 +9960,7 @@ L’action de la politique et de la gestion des systèmes d’information et des
 <!-- tableau id=p233-t439 pages=233 -->
 Indicateur n° 1 : Coût de la fonction immobilière rapporté à la surface utile
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | €/su |  |  |  |  | 515 | 515 |
 |  |  |  |  |  |  | 10 (cible |
@@ -9990,7 +9990,7 @@ Le sous-indicateur relatif à la maintenance immobilière en service déconcentr
 <!-- tableau id=p234-t097 pages=234 -->
 Indicateur n° 2 : Frais de gestion par domaine spécifique :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 5 |  | 5 | 5 |
 | € |  |  |  |  | 420 | 400 |
@@ -11604,7 +11604,7 @@ Cette action n’est pas dotée en PLF mais elle est dotée en gestion par trans
 <!-- tableau id=p269-t125 pages=269 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 3.843.631.892 |  | 3.823.200.816 |  | 20.431.076 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 23.000.000 |  | 14.171.076 |  | 8.828.924 |
@@ -11842,7 +11842,7 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 <!-- tableau id=p272-t106 pages=272 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- |
 | Programmation économique et financière | 3.100.000 | \+13.169.265 | -16.269.265 | 0 |
 | Fonction juridique | 2.600.000 | \+3.398.029 | -5.998.029 | 0 |
@@ -11869,7 +11869,7 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 <!-- pied-page: 273 -->
 
 <!-- tableau id=p273-t078 pages=273 -->
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" |  |  |  |  |  |  |  |
 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  |  |  |  |  |  |  |

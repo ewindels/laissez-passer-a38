@@ -735,7 +735,7 @@ En milliards d'euros Source: Poids économique du sport – Édition 2017, INJEP
 <!-- tableau id=p038-t388 pages=38 -->
 F. Évolution des dépenses en faveur du sport des régions et départements
 
-| Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2014 | 2015 › ns ns ns ns ns ns | 2016 › ns ns ns ns ns ns | 2017 › ns ns ns ns ns ns |
+| Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2014 | 2015 ns ns ns ns ns ns | 2016 ns ns ns ns ns ns | 2017 ns ns ns ns ns ns |
 | --- | --- | --- | --- | --- |
 | Total des dépenses (*) |  | -5,7 | -3,0 | 3,1 |
 <!-- /tableau -->

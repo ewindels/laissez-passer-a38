@@ -349,7 +349,7 @@ Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler 
 <!-- tableau id=p017-t211 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 - Prévention, sécurité sanitaire et offre de soins | 477 617 |  | \+80 364 | 557 980 | \+16,8 | 595 333 | -6,3 |
 | › 204_11 - Pilotage de la politique de santé publique | 83 647 |  | \+11 465 | 95 113 | \+13,7 | 102 886 | -7,6 |

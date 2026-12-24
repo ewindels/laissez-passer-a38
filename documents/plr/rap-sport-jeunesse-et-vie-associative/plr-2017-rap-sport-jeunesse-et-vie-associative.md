@@ -409,7 +409,7 @@ La dépense complète (583,6 M€) est inférieure de 19,9 M€ à la prévision
 <!-- tableau id=p019-t163 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 163 – Jeunesse et vie associative | 540 177 |  | \+107 916 | 648 093 | \+20 % | 592 593 | \+9,4 % |
 | 163_01 – Développement de la vie associative | 22 732 |  | \+17 260 | 39 991 | \+75,9 % | 39 076 | \+2,3 % |

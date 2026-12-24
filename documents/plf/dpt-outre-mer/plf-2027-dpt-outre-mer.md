@@ -5570,7 +5570,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible ; so : sa
 <!-- tableau id=p200-t687 pages=200-201 -->
 Tableaux K et L : Nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026
 
-| Effectif au 31/12 › (sauf pour 2026 : au | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2026 › Nouvelle-Calédonie et îles Wallis-et-Futuna | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2026 › Polynésie française | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2026 › La Réunion | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2026 › Saint-Pierre-et-Miquelon | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2026 › Mayotte | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juin 2026 › Total |
+| Effectif au 31/12 (sauf pour 2026 : au | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026 › Nouvelle-Calédonie et îles Wallis-et-Futuna | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026 › Polynésie française | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026 › La Réunion | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026 › Saint-Pierre-et-Miquelon | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026 › Mayotte | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juin 2026 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01/06) |  |  |  |  |  |  |
 | 2010 | 5 170 | 6 782 | 21 222 | 293 | 505 | 33 972 |
@@ -5596,7 +5596,7 @@ Tableaux K et L : Nombre de pensions assorties de l’ITR entre 2010 et le 1er j
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 201 -->
 
 <!-- tableau id=p201-t319 pages=201 -->
-| Effectif au › 31/12 (sauf | Ensemble › Retraites civiles | Ensemble › Retraites militaires | Ensemble › PMI | Ensemble › Total |
+| Effectif au 31/12 (sauf | Ensemble › Retraites civiles | Ensemble › Retraites militaires | Ensemble › PMI | Ensemble › Total |
 | --- | --- | --- | --- | --- |
 | pour 2026 : au |  |  |  |  |
 | 01/06) |  |  |  |  |

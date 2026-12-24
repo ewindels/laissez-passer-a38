@@ -576,7 +576,7 @@ En outre, il est à préciser que le programme 143 « Enseignement technique agr
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p024-t512 pages=24-25 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P139 – Enseignement privé du premier et du second degrés | 7 438 685 | 0 | -63 356 | 7 375 329 | -0,9 % |
 | › P139_01 – Enseignement pré-élémentaire | 468 183 | \+32 091 | \+19 325 | 519 600 | \+11 % |
@@ -9355,7 +9355,7 @@ Ainsi, à compter du PAP 2017, les sous-indicateurs des grands projets informati
 Projets informatiques : Le projet SIRHEN (système d’information des ressources humaines de l’éducation nationale) concerne l’ensemble des personnels gérés par le MENESR, soit plus d’un million d’agents. Le projet OCEAN (système d’information des examens et concours) porte sur l’ensemble des examens, concours et certifications du MENESR. La nouvelle application CYCLADES gérera les candidats tout au long de leur cursus, à compter de leur inscription (soit plus de 2,5 millions de candidats par an). Le projet OP@LE (ex-REFONTE GFC) consiste en la refonte du cadre budgétaire et comptable des EPLE. Le projet OPER@ (ex- SI Paie en EPLE) remplace « GOSPEL » et les autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation. Projets immobiliers :
 
 <!-- tableau id=p278-t308 pages=278 -->
-| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé du projet (M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MENESR | 2008 | 6 | 9 | 27,8 | 27,7 | -0,1 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 12 | 16,5 | 24,4 | 7,9 |

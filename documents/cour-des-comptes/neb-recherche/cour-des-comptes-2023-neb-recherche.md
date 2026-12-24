@@ -738,7 +738,7 @@ D’autres effets sont par ailleurs à mentionner. Il résulte de l’applicatio
 <!-- tableau id=p036-t151 pages=36 -->
 Tableau n° 7 :  exécution des SCSP (catégorie 32), SCI (catégorie 53) et des DFP (catégorie 72) en 2022 et 2023 (M€)
 
-|  |  | AE | 2022 | 2022 › CP | AE | 2023 | 2023 › CP |  | Moyenne d'utilisation de la catégorie 53 › sur l’ensemble des dépenses › d’investissement (SCI + DFP) |
+|  |  | AE | 2022 | 2022 › CP | AE | 2023 | 2023 › CP |  | Moyenne d'utilisation de la catégorie 53 sur l’ensemble des dépenses d’investissement (SCI + DFP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MASA | 142 | 97,9 |  | 93,5 | 96,2 |  | 94,5 | 74 % |  |
 | + | 32 – SCSP | 75,5 |  | 75,5 | 77,7 |  | 77,7 |  |  |
@@ -1461,7 +1461,7 @@ Lancé en 2018 pour une durée d'investissement de cinq années, le plan « Nano
 <!-- tableau id=p068-t185 pages=68 -->
 Tableau n° 21 :  financement et exécution du plan « Nano 2022 »
 
-|  | Source de › financement | Type de fonds |  | Montant › prévisionnel |  | AE effectivement engagées › (2018-2022) |
+|  | Source de financement | Type de fonds |  | Montant prévisionnel |  | AE effectivement engagées (2018-2022) |
 | --- | --- | --- | --- | --- | --- | --- |
 | FII |  | Fonds de concours |  | 125 M€ |  | 125 M€ |
 | › PIA 3 |  | Fonds de concours |  | 368 M€ | 172,9 M€ NB : En parallèle 195,1 M€ d’engagements directs par la Caisse des Dépôts soit 368 M€ au total |  |
@@ -2447,7 +2447,7 @@ ANNEXES
 107
 
 <!-- tableau id=p107-t114 pages=107 -->
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 › mission qui ne l’ont pas encore été (MESR, MEFSIN). | Réponse de l’administration | Analyse de la Cour › dépenses fiscales dont le coût budgétaire est en hausse | Appréciation par la Cour du degré de mise en œuvre |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 mission qui ne l’ont pas encore été (MESR, MEFSIN). | Réponse de l’administration | Analyse de la Cour dépenses fiscales dont le coût budgétaire est en hausse | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
 | 8 | (2018, reformulée 2022) : Rendre compte de l’usage des fonds de la « contribution vie étudiante et de campus » alloués aux opérateurs par la mise en place de comptes d’emploi publiés (MESR). | P231 : Un comité de pilotage partenarial est organisé tout au long de l'année avec les conférences et le réseau des œuvres, afin de suivre l'usage de la CVEC L'enquête relative à l'usage de la CVEC a été simplifiée et recalibrée en adéquation avec la structure budgétaire des opérateurs (cadre GBCP). Des travaux d'amélioration se poursuivre pour fiabiliser les données remontées relatives à l'utilisation de ces crédits. Un séminaire est organisé annuellement pour partager les résultats de l'enquête et identifiée les bonnes pratiques. | Les données fournies améliorent l’information disponible, satisfaisante dans le cadre de l’exercice de la NEB | Mis en œuvre |
 <!-- /tableau -->
@@ -2489,7 +2489,7 @@ Tableau n° 34 : l’analyse a été réalisée depuis une extraction des balanc
 <!-- tableau id=p110-t161 pages=110 -->
 Annexe n° 4 :  liste des 164 opérateurs retenus pour l’analyse des indicateurs financiers
 
-| Dénomination de l’opérateur | Programme › chef de file |
+| Dénomination de l’opérateur | Programme chef de file |
 | --- | --- |
 | ECOLE NATIONALE SUPERIEURE DE FORMATION DE L'ENSEIGNEMENT AGRICOLE | 142 |
 | ECOLE NATIONALE SUPERIEURE DES SCIENCES AGRONOMIQUES DE BORDEAUX AQUITAINE BORDEAUX SCIENCES AGRO | 142 |
@@ -2543,7 +2543,7 @@ ANNEXES
 111
 
 <!-- tableau id=p111-t114 pages=111-112 -->
-| Dénomination de l’opérateur | Programme › chef de file |
+| Dénomination de l’opérateur | Programme chef de file |
 | --- | --- |
 | FUN-MOOC | 150 |
 | IEP LYON | 150 |
@@ -2663,7 +2663,7 @@ ANNEXES
 113
 
 <!-- tableau id=p113-t114 pages=113 -->
-| Dénomination de l’opérateur | Programme › chef de file |
+| Dénomination de l’opérateur | Programme chef de file |
 | --- | --- |
 | CENTRE REGIONAL OEUVRES UNIV SCOLAIRES - LIMOGES | 231 |
 | CENTRE REGIONAL OEUVRES UNIV SCOLAIRES - LYON 7EME | 231 |

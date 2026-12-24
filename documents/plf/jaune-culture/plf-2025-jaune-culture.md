@@ -558,7 +558,7 @@ Chapitre 2. Le ministère des Armées
 <!-- tableau id=p015-t607 pages=15-16 -->
 2.1. Le programme 178 – Préparation et emploi des forces
 
-| (en millions d'euros) | 2023 › (crédits exécutés) › AE | 2023 › (crédits exécutés) › CP | 2024 › (crédits ouverts en LFI) › AE | 2024 › (crédits ouverts en LFI) › CP | 2025 › (prévision PLF) › AE | 2025 › (prévision PLF) › CP |
+| (en millions d'euros) | 2023 (crédits exécutés) › AE | 2023 (crédits exécutés) › CP | 2024 (crédits ouverts en LFI) › AE | 2024 (crédits ouverts en LFI) › CP | 2025 (prévision PLF) › AE | 2025 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 178 – Préparation et emploi des forces | 1,50 | 1,17 | 1,94 | 1,94 | 1,77 | 1,77 |
 | › Patrimoines | 1,26 | 0,94 | 1,64 | 1,64 | 1,45 | 1,45 |
@@ -1777,7 +1777,7 @@ Les crédits d’action sociale et de formation sont reconduits pour l’année 
 <!-- tableau id=p058-t487 pages=58 -->
 4.5. Le programme 180 – Presse et médias
 
-| (en millions d'euros) | 2023 › (crédits exécutés) › AE | 2023 › (crédits exécutés) › CP | 2024 › (crédits ouverts en LFI) › AE | 2024 › (crédits ouverts en LFI) › CP | 2025 › (prévision PLF) › AE | 2025 › (prévision PLF) › CP |
+| (en millions d'euros) | 2023 (crédits exécutés) › AE | 2023 (crédits exécutés) › CP | 2024 (crédits ouverts en LFI) › AE | 2024 (crédits ouverts en LFI) › CP | 2025 (prévision PLF) › AE | 2025 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 180 – Presse et médias | 398,85 | 390,38 | 377,71 | 376,67 | 366,70 | 365,66 |
 | Patrimoines |  |  |  |  |  |  |
@@ -3026,7 +3026,7 @@ programme (630,851M€).
 <!-- tableau id=p094-t569 pages=94-95 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en millions d'euros) | Exécution 2023 › (AE=CP) | LFI 2024 › (AE = CP) | PLF 2025 › (AE = CP) |
+| Organisations internationales › (en millions d'euros) | Exécution 2023 (AE=CP) | LFI 2024 (AE = CP) | PLF 2025 (AE = CP) |
 | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |
 | › International Holocaust Remembrance Alliance (IHRA) | 0,060 | 0,060 | 0,060 |
@@ -3061,7 +3061,7 @@ A ce stade de l’année 2024, 313 000€ ont été alloués à 16 projets cultu
 <!-- tableau id=p095-t529 pages=95-96 -->
 Détail des subventions dans le domaine culturel :
 
-| Associations › en millions d'euros | Exécution 2023 › (AE=CP) | Exécution 2024 › (AE = CP) |
+| Associations en millions d'euros | Exécution 2023 (AE=CP) | Exécution 2024 (AE = CP) |
 | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |
 | EVEIL - Atelier "Identité et diversité culturelle en Europe" | 0,005 | 0,005 |
@@ -3437,7 +3437,7 @@ Chapitre 10. Le ministère de l’Intérieur
 <!-- tableau id=p106-t492 pages=106 -->
 9.1. Le programme 354 – Administration territoriale de l’Etat
 
-| (en millions d'euros) | 2023 › (crédits exécutés) › AE | 2023 › (crédits exécutés) › CP | 2024 › (crédits ouverts en LFI) › AE | 2024 › (crédits ouverts en LFI) › CP | 2025 › (prévision PLF) › AE | 2025 › (prévision PLF) › CP |
+| (en millions d'euros) | 2023 (crédits exécutés) › AE | 2023 (crédits exécutés) › CP | 2024 (crédits ouverts en LFI) › AE | 2024 (crédits ouverts en LFI) › CP | 2025 (prévision PLF) › AE | 2025 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 354 – Administration territoriale | 13,66 | 12,04 | 4,25 | 12,65 | 13,06 | 15,33 |
 | › Patrimoines | 13,66 | 12,04 | 4,25 | 12,65 | 13,06 | 15,33 |
@@ -3774,7 +3774,7 @@ NB : le financement de cette opération, en ce qui concerne le ministère de la 
 <!-- tableau id=p119-t243 pages=119 -->
 Chapitre 12. Le ministère des Outre-mer
 
-| (en millions d'euros) |  | 2023 › (crédits exécutés) › AE | 2023 › (crédits exécutés) › CP | (crédits › AE | 2024 › ouverts en LFI) | ouverts en LFI) › CP | 2025 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) |  | 2023 (crédits exécutés) › AE | 2023 (crédits exécutés) › CP | (crédits › AE | 2024 ouverts en LFI) | ouverts en LFI) › CP | 2025 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Outre-mer |  | 10,63 | 6,96 | 6,92 |  | 5,86 | 2,82 | 1,97 |
 | › | Patrimoines | 5,72 | 3,03 | 3,38 |  | 2,30 | 1,20 | 0,36 |

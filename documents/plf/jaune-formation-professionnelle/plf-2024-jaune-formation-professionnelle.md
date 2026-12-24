@@ -837,7 +837,7 @@ Schéma des PRINCIPAUX flux de transferts entre financeurs
 <!-- tableau id=p045-t565 pages=45 -->
 Tableau A : Transferts entre financeurs en 2022 (en M€)
 
-| Vers › État › De | Régions | Entreprises | Opérateurs de › compétences / France › compétences | Autres publics (Pôle emploi, CDC, CT, associations, …) |
+| Vers › État › De | Régions | Entreprises | Opérateurs de compétences / France compétences | Autres publics (Pôle emploi, CDC, CT, associations, …) |
 | --- | --- | --- | --- | --- |
 | État | 931 | 389 |  | 462 |
 | Régions |  | 0 |  | 283 |
@@ -4479,7 +4479,7 @@ En 2022, 13 % des organismes de formation ont recours à la sous-traitance, une 
 <!-- tableau id=p204-t200 pages=204 -->
 Tableau 3. Recours et activité de sous-traitance des organismes de formation (en %)
 
-|  | Part des organismes sous-traitant une partie de leur activité de formation › 2021 | Part des organismes sous-traitant une partie de leur activité de formation | Part des organismes sous-traitant une partie de leur activité de formation › 2022 (1) | Part des organismes ayant été sous-traitant | Part des organismes ayant été sous-traitant › 2021 | Part des organismes ayant été sous-traitant | Part des organismes ayant été sous-traitant › 2022 (1) |  | Répartition des › formations sous-traitées › selon le statut juridique › du sous-traitant › 2021 | Répartition des › formations sous-traitées › selon le statut juridique › du sous-traitant | Répartition des › formations sous-traitées › selon le statut juridique › du sous-traitant › 2022 (1) |
+|  | Part des organismes sous-traitant une partie de leur activité de formation › 2021 | Part des organismes sous-traitant une partie de leur activité de formation | Part des organismes sous-traitant une partie de leur activité de formation › 2022 (1) | Part des organismes ayant été sous-traitant | Part des organismes ayant été sous-traitant › 2021 | Part des organismes ayant été sous-traitant | Part des organismes ayant été sous-traitant › 2022 (1) |  | Répartition des formations sous-traitées selon le statut juridique du sous-traitant › 2021 | Répartition des formations sous-traitées selon le statut juridique du sous-traitant | Répartition des formations sous-traitées selon le statut juridique du sous-traitant › 2022 (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Individuels | 5,5 17,7 19,6 28,7 | 5,1 17,6 19,2 27,2 |  | 59,3 29,3 22,1 32,6 |  | 64,8 31,9 24,8 34,7 |  | 14,2 61,6 19,7 4,5 |  | 15,3 60,6 20,0 4,1 |  |
 | Privé à but lucratif |  |  |  |  |  |  |  |  |  |  |  |
@@ -4525,7 +4525,7 @@ Les formations visant à obtenir une certification (formations préparant direct
 <!-- tableau id=p206-t115 pages=206 -->
 Tableau 5. Les entrées en formation certifiantes selon la certification préparée en 2022*, y compris apprentis
 
-| Formations visant… › professionnel inscrit au … un diplôme ou titre | Formations dispensées par un organisme de formation… › (en milliers) › Individuels | Formations dispensées par un organisme de formation… › (en milliers) › Privé à but lucratif | Formations dispensées par un organisme de formation… › (en milliers) › Privé à but non lucratif | Formations dispensées par un organisme de formation… › (en milliers) › Public et parapublic | Formations dispensées par un organisme de formation… › (en milliers) › Ensemble |
+| Formations visant… professionnel inscrit au … un diplôme ou titre | Formations dispensées par un organisme de formation… › (en milliers) › Individuels | Formations dispensées par un organisme de formation… › (en milliers) › Privé à but lucratif | Formations dispensées par un organisme de formation… › (en milliers) › Privé à but non lucratif | Formations dispensées par un organisme de formation… › (en milliers) › Public et parapublic | Formations dispensées par un organisme de formation… › (en milliers) › Ensemble |
 | --- | --- | --- | --- | --- | --- |
 | répertoire national des qualifications professionnelles | 514 | 1 817 | 1 299 | 803 | 4 434 |
 | - RNCP |  |  |  |  |  |

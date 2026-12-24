@@ -4305,7 +4305,7 @@ Elles prennent la suite de la révision générale des politiques publiques (RGP
 <!-- tableau id=p186-t381 pages=186 -->
 Tableau n° 46 : économies issues des revues de dépenses (APUC)
 
-| Revue | Économie › en 2016 (M€) |
+| Revue | Économie en 2016 (M€) |
 | --- | --- |
 | APL | 125 |
 | Exonérations sectorielles de cotisations sociales | 75 |

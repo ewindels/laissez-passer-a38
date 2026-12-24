@@ -1902,7 +1902,7 @@ Dans le cadre de son soutien au développement à la parentalité la branche fam
 <!-- tableau id=p055-t117 pages=55 -->
 LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
-| Objectif | Indicateur | Cibles | Producteurs techniques | Responsables › administratifs › portant les › politiques à |
+| Objectif | Indicateur | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | titre principal |
 | › 1 : Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |

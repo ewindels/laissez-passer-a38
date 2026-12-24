@@ -2609,7 +2609,7 @@ Sur ces bases, le prélèvement sur recettes au profit de l’Union européenne 
 <!-- tableau id=p102-t184 pages=102-107 unite="(en milliers d’euros)" -->
 Fonds de concours et attributions de produits
 
-| Mission / Programme | Autorisations › d’engagement › LFI 2026 | Autorisations › d’engagement › PLF 2027 | Crédits de paiement › LFI 2026 | Crédits de paiement › PLF 2027 |
+| Mission / Programme | Autorisations d’engagement › LFI 2026 | Autorisations d’engagement › PLF 2027 | Crédits de paiement › LFI 2026 | Crédits de paiement › PLF 2027 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | 16 916 | 21 416 | 16 916 | 21 416 |
 | › Action de la France en Europe et dans le monde | 14 916 | 19 416 | 14 916 | 19 416 |

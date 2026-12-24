@@ -656,7 +656,7 @@ Les crédits du titre 6 représentent 78,15 % et 90,44 % des crédits consommés
 <!-- tableau id=p025-t357 pages=25 -->
 Répartition des dépenses d’intervention par catégorie
 
-| M€ | M€ › Programme | M€ | M€ › Titre | M€ › Titre |  | Consommation › 2012 › AE | Consommation › 2012 | Consommation › 2012 › CP |  | Consommation › 2013 › AE | Consommation › 2013 | Consommation › 2013 › CP |  | Evolution 2012- › 2013 › AE | Evolution 2012- › 2013 | Evolution 2012- › 2013 › CP |
+| M€ | M€ › Programme | M€ | M€ › Titre | M€ › Titre |  | Consommation › 2012 › AE | Consommation › 2012 | Consommation › 2012 › CP |  | Consommation › 2013 › AE | Consommation › 2013 | Consommation › 2013 › CP |  | Evolution 2012-2013 › AE | Evolution 2012-2013 | Evolution 2012-2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P112 |  | 61 |  | Transferts aux | 0,06 |  | 0,08 |  | 0,22 |  | 0,05 |  | 265,2% |  | -44,5% |  |
 |  |  |  |  | ménages |  |  |  |  |  |  |  |  |  |  |  |  |

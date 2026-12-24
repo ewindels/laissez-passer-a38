@@ -1049,7 +1049,7 @@ Réaliser et publier, dans l’annexe Voies et moyens du projet de loi de financ
 <!-- tableau id=p039-t201 pages=39 -->
 Annexe : reclassement de mesures en exécution
 
-| description › Suppression des exonérations sociales des heures supplémentaires : retour à l’Etat du panier fiscal compensatoire - impact sur la contribution sociale sur | source › LFR2 2012 | classement PLF/LFI › antérieures | classement en exécution › transfert | Impact sur les recettes (M€) |
+| description › Suppression des exonérations sociales des heures supplémentaires : retour à l’Etat du panier fiscal compensatoire - impact sur la contribution sociale sur | source › LFR2 2012 | classement PLF/LFI antérieures | classement en exécution transfert | Impact sur les recettes (M€) |
 | --- | --- | --- | --- | --- |
 | les bénéfices |  |  |  | 976 |
 | Modification des taxes perçues par l’Office français de l’immigration et de l’intégration (OFII). Affectation du produit de ces taxes à l’OFII dans la limite de 122 M€, le produit au-delà de ce montant revenant au budget de l’État. Modification des articles L. 311-13, L. 311-14 et L. 626-1 du code de l’entrée et | LFI 2012 | antérieures | transfert |  |

@@ -576,7 +576,7 @@ Fin 2020, 19 200 apprentis se forment dans la fonction publique, soit une bais
 <!-- tableau id=p021-t210 pages=21 -->
 Effectifs des apprentis par type d’employeur
 
-|  |  | Effectifs | 2020 | Part (en %) | Évolution par rapport › à 2019 (en %) |
+|  |  | Effectifs | 2020 | Part (en %) | Évolution par rapport à 2019 (en %) |
 | --- | --- | --- | --- | --- | --- |
 |  | Ministères | 4 200 |  | 68 | – 10,6 |
 |  | dont Éducation nationale, Enseignement supérieur, Recherche et Innovation | 100 |  | 2 | – 87,5 |

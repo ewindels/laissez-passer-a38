@@ -399,7 +399,7 @@ Cet écart s’explique essentiellement par les facteurs suivants :
 <!-- tableau id=p018-t163 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 180 - Presse | 249 326 |  | \+4 894 | 254 219 | \+2 | 261 326 | -2,7 |
 | › 180_01 - Relations financières avec l'AFP | 126 676 |  | \+129 | 126 805 | \+0,1 | 126 291 | \+0,4 |

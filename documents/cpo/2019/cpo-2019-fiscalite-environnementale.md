@@ -621,7 +621,7 @@ L’essentiel des dépenses fiscales en nombre comme en montant est concentré s
 <!-- tableau id=p027-t206 pages=27 -->
 Tableau n° 2 : Dépenses fiscales et mesures fiscales dérogatoires relatives à l’environnement
 
-|  |  |  | Par impôt et nature de mesure fiscale › dérogatoire | Nombre | Nombre |  | Montant › 2018 (M€) |
+|  |  |  | Par impôt et nature de mesure fiscale dérogatoire | Nombre | Nombre |  | Montant › 2018 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses fiscales |  | Droits de mutation à titre gratuit (DMTG) |  | 1 |  | 7 |  |
 | › |  | Exonération |  | 1 |  | 7 |  |
@@ -2404,7 +2404,7 @@ Hors taxes, la facture moyenne des énergies domestiques est, en revanche, près
 <!-- tableau id=p098-t315 pages=98 -->
 Tableau n° 10 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
 
-|  | Facture › annuelle › moyenne › par › ménage | Facture TTC (en €) | Facture HTT (en €) | Taxes (en €) | Part fiscalité | TVA | Composante carbone | Taxes hors TVA et composante carbone |
+|  | Facture annuelle moyenne par ménage | Facture TTC (en €) | Facture HTT (en €) | Taxes (en €) | Part fiscalité | TVA | Composante carbone | Taxes hors TVA et composante carbone |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Énergies du logement | 1 530 | 1 050 | 480 | 31% | 15% | 4% | 12% |
 |  | Carburant | 1 520 | 590 | 930 | 61% | 17% | 8% | 37% |
@@ -3157,7 +3157,7 @@ Compte tenu de la visée essentiellement budgétaire des accises sur les carbura
 <!-- tableau id=p122-t438 pages=122 -->
 Tableau n° 11 :  Modalités d’utilisation des recettes de la tarification du carbone au sein de 40 pays de l’OCDE et du G20 en 2016
 
-|  | Recettes › totales | Recettes fléchées › Affectation Engagements juridique politiques (%) (%) | Recettes fléchées › Affectation Engagements juridique politiques (%) (%) |  | Recettes › non › fléchées | Type de dépenses fléchées (%) › Réforme › fiscale | Type de dépenses fléchées (%) › Transferts › entre | Type de dépenses fléchées (%) › Transport › s | Type de dépenses fléchées (%) › Environneme › nt énergie | Type de dépenses fléchées (%) › Transferts › ménages | Type de dépenses fléchées (%) › Autre |
+|  | Recettes totales | Recettes fléchées › Affectation Engagements juridique politiques (%) (%) | Recettes fléchées › Affectation Engagements juridique politiques (%) (%) |  | Recettes non fléchées | Type de dépenses fléchées (%) › Réforme fiscale | Type de dépenses fléchées (%) › Transferts entre | Type de dépenses fléchées (%) › Transport s | Type de dépenses fléchées (%) › Environneme nt énergie | Type de dépenses fléchées (%) › Transferts ménages | Type de dépenses fléchées (%) › Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (Md€) |  |  |  | (%) |  | APU |  |  |  |  |
 | Accises |  |  |  | 62 |  | 2,8 | 16,7 | 69,4 | 5,5 | 0 | 5,5 |
@@ -4740,7 +4740,7 @@ La comparaison des montants de compensation selon les différentes modalités fa
 <!-- tableau id=p197-t503 pages=197 -->
 Tableau n° 24 :  Montant de la compensation selon la modalité fondée sur le revenu seul (compensation n° 1)
 
-| En € par › UC par an | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
+| En € par UC par an | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la compensation | 60 | 46 | 33 | 21 | 10 | 0 |
 <!-- /tableau -->
@@ -4758,7 +4758,7 @@ Pour le calcul de la modalité de compensation n° 2 fondée sur le revenu et la
 <!-- tableau id=p198-t206 pages=198 -->
 Tableau n° 25 :  Montant de la compensation selon la modalité fondée sur le revenu et la taille de l’unité urbaine (compensation n° 2)
 
-| En € par UC par an | 1er décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 2e › décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 3e › décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 4e › décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 5e › décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › >5e › décile |
+| En € par UC par an | 1er décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Commune rurale |  | 75,5 |  | 58 |  | 41,5 |  | 26,5 |  | 12,5 |  | 0 |
 | UU < 20 000 habitants | 63 |  | 48 |  | 34,5 |  | 22 |  | 10,5 |  | 0 |  |
@@ -4776,7 +4776,7 @@ Pour le calcul de la compensation n° 3 associant le revenu et la mobilité cont
 <!-- tableau id=p198-t508 pages=198 -->
 Tableau n° 26 : Montant de la compensation selon la modalité fondée sur le revenu et la mobilité routière contrainte (compensation n° 3)
 
-| En € par UC par an | décile de revenu total par unité de consommation › 1er › décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 2e › décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 3e › décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 4e › décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 5e › décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › >5e › décile |
+| En € par UC par an | décile de revenu total par unité de consommation › 1er décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 2e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 3e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 4e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 5e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour tous les ménages |  |  |  |  |  |  |  |  |  |  |  |
 | Compensation de base | 40 |  | 30 |  | 22 |  | 14 |  | 7 |  | 0 |

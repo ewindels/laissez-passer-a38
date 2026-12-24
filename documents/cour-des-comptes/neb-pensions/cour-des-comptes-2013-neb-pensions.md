@@ -887,7 +887,7 @@ Selon les données de la DGFiP, l’ensemble de ces mesures devrait se traduire 
 <!-- tableau id=p038-t191 pages=38 -->
 Tableau n° 14 : Les effets de la réforme de 2010*
 
-| Impact de la réforme de 2010 * › en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Projections actualisées › 2013 | Projections actualisées › 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 |
+| Impact de la réforme de 2010 * en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Projections actualisées › 2013 | Projections actualisées › 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | FPE | 0,05 | 0,40 | 0,85 | 1,32 | 1,81 | 2,32 |
 | Impacts en dépense | 0,11 | -0,08 | -0,37 | -0,67 | -1,01 | -1,36 |

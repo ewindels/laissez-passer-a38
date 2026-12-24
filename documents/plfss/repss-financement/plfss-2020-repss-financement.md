@@ -2616,7 +2616,7 @@ revenus de remplacement
 <!-- pied-page: 70 • Programme "Financement" -->
 
 <!-- tableau id=p072-t060 pages=72 -->
-| Objectif | Indicateurs | Cibles | Producteurs techniques | Responsables › administratifs › portant les › politiques à › titre principal |
+| Objectif | Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- | --- |
 |  |  | Limitation de l’impact pour la Sécurité sociale | DSS | DSS |
 | › | 2-7- Montant des assiettes exemptées de cotisations sociales rapporté à la masse salariale |  |  |  |

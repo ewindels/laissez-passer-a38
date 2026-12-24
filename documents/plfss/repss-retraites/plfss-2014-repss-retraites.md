@@ -2500,7 +2500,7 @@ Proportion d’assurés ayant validé des trimestres l’année même ou l’ann
 <!-- /tableau -->
 
 <!-- tableau id=p089-t504 pages=89 -->
-| Année de validation au titre › de salaires d’un autre régime du chômage de l’invalidité de la maladie aucun trimestre validé | Ensemble › 2007 › 29,1 15,2 17,6 5,7 1 31,4 | Ensemble › 2008 › 31,3 15,2 15,0 5,9 1,1 31,5 | Ensemble › 2009 › 28,2 14,0 15,7 6,7 1,1 34,3 | Ensemble › 2010 › 32,8 14,6 14,7 6,1 1,0 30,8 | Ensemble › 2011 › 31,5 14,7 14,6 5,4 1,1 32,6 | Objectif › Accroissement |
+| Année de validation au titre de salaires d’un autre régime du chômage de l’invalidité de la maladie aucun trimestre validé | Ensemble › 2007 › 29,1 15,2 17,6 5,7 1 31,4 | Ensemble › 2008 › 31,3 15,2 15,0 5,9 1,1 31,5 | Ensemble › 2009 › 28,2 14,0 15,7 6,7 1,1 34,3 | Ensemble › 2010 › 32,8 14,6 14,7 6,1 1,0 30,8 | Ensemble › 2011 › 31,5 14,7 14,6 5,4 1,1 32,6 | Objectif › Accroissement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | 100 | 100 | 100 | 100 | 100 |  |
 <!-- /tableau -->

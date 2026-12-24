@@ -1286,7 +1286,7 @@ Passé de 397 M€ en 2013 à 432 M€ en 2014, puis à 467 M€ en 2015, le co�
 <!-- tableau id=p060-t482 pages=60 -->
 Tableau n° 16 : Évolution du coût des dépenses fiscales de la mission Culture entre 2013 et 2017 en M€
 
-|  | 2013 | 2014 | 2015 | 2016 | 2017 › (estimation) | Evol. 2015- › 2016 | Evol. 2015- › 2016 |
+|  | 2013 | 2014 | 2015 | 2016 | 2017 (estimation) | Evol. 2015-2016 | Evol. 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P-175 | 130 | 161 | 190 | 257 | 187 | 67 | \+35% |
 | P-131 | 134 | 113 | 104 | 105 | 107 | 1 | 0% |

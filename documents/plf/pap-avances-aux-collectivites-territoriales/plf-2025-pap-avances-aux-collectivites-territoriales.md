@@ -184,7 +184,7 @@ La mission « Avances aux collectivités territoriales » retrace :
 ##### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p011-t239 pages=11 lignes=2025|2026|2027 -->
-| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Section : Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution | 2025 |  | 6 000 000 | 6 000 000 | -6 000 000 |
 | + | 2026 |  | 6 000 000 | 6 000 000 | -6 000 000 |
@@ -367,7 +367,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p017-t599 pages=17 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2024 | 6 000 000 |  | 6 000 000 |  |
 | + | PLF 2025 | 6 000 000 |  | 6 000 000 |  |
@@ -696,7 +696,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p029-t152 pages=29 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2024 | 132 894 352 566 |  | 132 894 352 566 |  |
 | + | PLF 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
@@ -979,7 +979,7 @@ Pour 2025 le taux de remboursement en projection pour 2025 devrait être fonctio
 <!-- tableau id=p038-t266 pages=38 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |
@@ -992,7 +992,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p038-t376 pages=38 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |

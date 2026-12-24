@@ -366,7 +366,7 @@ La différence est légère en français et marquée en mathématiques10.
 <!-- tableau id=p025-t490 pages=25 -->
 Sentiment de réussite aux évaluations en 2024 (en %)
 
-|  |  | Sixième | Sixième | Quatrième | Quatrième |  | Seconde › générale et › technologique | Seconde professionnelle | Seconde professionnelle | CAP | CAP |
+|  |  | Sixième | Sixième | Quatrième | Quatrième |  | Seconde générale et technologique | Seconde professionnelle | Seconde professionnelle | CAP | CAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Je pense avoir réussi le test de français / littératie. | Ensemble |  | 75,4 |  | 65,1 |  | 67,0 |  | 47,5 |  | 67,5 |
 | › | Filles |  | 72,7 |  | 62,2 |  | 66,7 |  | 43,2 |  | 63,2 |
@@ -512,7 +512,7 @@ Dans les CPGE scientifiques, la proportion de femmes est encore plus faible : 37
 <!-- tableau id=p029-t602 pages=29 -->
 SVT).
 
-| Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première › générale |
+| Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale | Part de femmes dans les spécialités scientifiques à la rentrée 2024 en première générale |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des enseignants de 1ère générale, dont : |  | 58,9 |  | Ensemble des enseignants de | 49,8 |  |
 |  |  |  |  | maths, physique-chimie et SVT de 1ère générale, dont : |  |  |

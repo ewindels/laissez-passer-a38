@@ -1256,7 +1256,7 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p035-t170 pages=35 -->
-| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le › programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le › programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 – Formations supérieures et recherche universitaire | 5 104 | 4 405 | 167 577 | 36 849 | 204 426 | 5 076 | 4 378 | 167 604 | 39 650 | 207 254 |
 | 231 – Vie étudiante |  |  | 12 833 | 241 | 13 074 |  |  | 12 833 | 160 | 12 993 |
@@ -2457,7 +2457,7 @@ En gestion 2026, est également prévu un transfert en provenance des Services d
 <!-- tableau id=p069-t577 pages=69 unite="(en ETPT)" -->
 EMPLOIS REMUNERES PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2025 › (1) | Effet des › mesures de › périmètre › pour 2026 › (2) | Effet des › mesures de › transfert › pour 2026 › (3) | Effet des › corrections › techniques › pour 2026 › (4) | Impact des › schémas › d’emplois › pour 2026 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2025 sur 2026 | dont impact › des schémas › d'emplois › 2026 sur 2026 | Plafond › demandé › pour 2026 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des › mesures de › périmètre pour 2026 (2) | Effet des › mesures de › transfert pour 2026 (3) | Effet des › corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2025 sur 2026 | dont impact des schémas d'emplois › 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1320 - Enseignants-chercheurs titulaires | 1 232,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1 232,00 |
 | 1321 - Autres enseignants et assimilés | 1 024,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1 024,00 |
@@ -2662,7 +2662,7 @@ Les mesures catégorielles maintenues en 2026 relèvent de l’application de la
 <!-- tableau id=p075-t234 pages=75 -->
 Génération 2015-2020
 
-| Action / Opérateur | Rappel › du montant › contractualisé | Autorisations › d'engagement › réalisées en › 2015-2020 | Crédits › de paiement › réalisés au › 31/12/2025 | Crédits › de paiement › demandés pour › 2026 | CP sur › engagements › à couvrir après 2026 |
+| Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement › réalisés au 31/12/2025 | Crédits de paiement › demandés pour 2026 | CP sur engagements à couvrir après 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 14 Immobilier | 925 440 000 |  | 812 432 461 |  |  |
 | Total | 925 440 000 | 834 660 000 | 812 432 461 |  |  |
@@ -3276,7 +3276,7 @@ Ils permettent aussi le financement des dotations de dévolution des université
 <!-- tableau id=p092-t158 pages=92 -->
 Ventilation de la dépense immobilière :
 
-| Hors titre 2 › (M€) | Dépenses de fonctionnement › Subventions pour charges de service public (Cat.32) › AE | Dépenses de fonctionnement › Subventions pour charges de service public (Cat.32) › CP | Dépenses d’investissement › Dépenses pour immobilisations corporelles de l’État (Cat.51) › AE | Dépenses d’investissement › Dépenses pour immobilisations corporelles de l’État (Cat.51) › CP | Dépenses d’investissement › Subventions pour charge d’investissement (Cat.53) › AE | Dépenses d’investissement › Subventions pour charge d’investissement (Cat.53) › CP | Dépenses d’opérations financières › Dotations en fonds propres (Cat.72) › AE | Dépenses d’opérations financières › Dotations en fonds propres (Cat.72) › CP | TOTAL › AE | TOTAL › CP |
+| Hors titre 2 (M€) | Dépenses de fonctionnement › Subventions pour charges de service public (Cat.32) › AE | Dépenses de fonctionnement › Subventions pour charges de service public (Cat.32) › CP | Dépenses d’investissement › Dépenses pour immobilisations corporelles de l’État (Cat.51) › AE | Dépenses d’investissement › Dépenses pour immobilisations corporelles de l’État (Cat.51) › CP | Dépenses d’investissement › Subventions pour charge d’investissement (Cat.53) › AE | Dépenses d’investissement › Subventions pour charge d’investissement (Cat.53) › CP | Dépenses d’opérations financières › Dotations en fonds propres (Cat.72) › AE | Dépenses d’opérations financières › Dotations en fonds propres (Cat.72) › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Constructions et 1er équipement CPER | - | - | 24,58 | 10,09 | 168,96 | 63,88 | 13,23 | 5,43 | 206,77 | 79,40 |
 | Opérations hors CPER hors PPP et CHUNG | - | - | 3,00 | 8,10 | 13,00 | 13,00 |  | 3,00 | 16,00 | 24,10 |
@@ -3595,7 +3595,7 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS 0,5 M€ de dépenses d’intervention sont
 <!-- tableau id=p101-t188 pages=101-102 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | CAMPUS France (P185) | 2 124 613 | 2 124 613 | 2 124 613 | 2 124 613 |
 | › Subvention pour charges de service public | 1 786 425 | 1 786 425 | 1 786 425 | 1 786 425 |
@@ -3659,7 +3659,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p102-t360 pages=102 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres opérateurs d'enseignement supérieur et de recherche | 37 | 2 719 | 11 088 | 3 659 | 1 | 82 | 37 | 2 719 | 11 088 | 3 756 | 1 | 80 |
 | Communautés d'universités et d'établissements |  | 57 | 978 | 441 |  | 25 |  | 31 | 978 | 551 |  | 16 |
@@ -3765,7 +3765,7 @@ La majorité des contrats de ces établissements s’inscrivent dans le contrat 
 <!-- tableau id=p105-t399 pages=105-106 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P175 Patrimoines | 4 141 | 4 141 | 4 136 | 4 135 |
 | Subvention pour charges de service public | 4 019 | 4 019 | 4 014 | 4 014 |
@@ -3807,7 +3807,7 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p106-t332 pages=106 unite="(en ETPT)" -->
 CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 14 747 | 14 844 |
 | › – sous plafond | 11 088 | 11 088 |
@@ -3848,7 +3848,7 @@ Cette catégorie comprenait en 2025 5 EPSCP dont 4 expérimentaux : Normandie Un
 <!-- tableau id=p107-t376 pages=107 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P150 Formations supérieures et recherche universitaire | 30 205 | 30 205 | 30 707 | 30 707 |
 | Subvention pour charges de service public | 30 205 | 30 205 | 30 707 | 30 707 |
@@ -3940,7 +3940,7 @@ Les principales missions dévolues aux écoles d’ingénieurs sont les suivante
 <!-- tableau id=p109-t243 pages=109 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P150 Formations supérieures et recherche universitaire | 952 232 | 950 638 | 969 411 | 956 038 |
 | Subvention pour charges de service public | 934 702 | 934 702 | 946 722 | 946 722 |
@@ -3972,7 +3972,7 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p110-t162 pages=110 unite="(en ETPT)" -->
 CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 13 338 | 13 693 |
 | › – sous plafond | 9 964 | 9 964 |
@@ -4034,7 +4034,7 @@ Le centre informatique national de l’enseignement supérieur (CINES) qui assur
 <!-- tableau id=p112-t454 pages=112 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P150 Formations supérieures et recherche universitaire | 63 351 | 63 351 | 64 516 | 64 516 |
 | Subvention pour charges de service public | 63 351 | 63 351 | 64 516 | 64 516 |
@@ -4173,7 +4173,7 @@ Au nombre de deux, ces établissements sont régis par les articles L. 715-1 à 
 <!-- tableau id=p115-t142 pages=115 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P206 Sécurité et qualité sanitaires de l'alimentation | 0 | 60 | 400 | 320 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -4225,7 +4225,7 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p116-t162 pages=116 unite="(en ETPT)" -->
 CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 174 380 | 176 660 |
 | › – sous plafond | 145 261 | 145 288 |
@@ -4755,7 +4755,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p133-t222 pages=133 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 603 549 668 |  | 603 549 668 |  |
 | + | PLF 2026 | 617 923 306 |  | 617 923 306 |  |
@@ -4784,7 +4784,7 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p134-t143 pages=134 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 – Dépenses de fonctionnement | LFI 2025 | 603 549 668 | 0 | 603 549 668 | 0 |
 | + | PLF 2026 | 617 923 306 | 0 | 617 923 306 | 0 |
@@ -4997,7 +4997,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p140-t344 pages=140 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- |
 | 95 802 605 | 15 732 500 | 26 726 702 | 26 726 702 | 26 616 701 |
 |  | 0 |  |  |  |
@@ -5376,7 +5376,7 @@ Une enveloppe de 2,9 M€ est allouée au Cnous pour le financement de ses dépe
 <!-- tableau id=p151-t188 pages=151 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Universités et assimilés (P150) | 74 258 651 | 74 258 651 | 62 086 423 | 62 086 423 |
 | › Subvention pour charges de service public | 62 086 423 | 62 086 423 | 62 086 423 | 62 086 423 |
@@ -5406,7 +5406,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p151-t579 pages=151 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réseau des œuvres universitaires et scolaires |  |  | 12 833 | 241 |  | 241 |  |  | 12 833 | 160 |  | 160 |
 | Total ETPT |  |  | 12 833 | 241 |  | 241 |  |  | 12 833 | 160 |  | 160 |
@@ -5520,7 +5520,7 @@ Les opérations du plan de relance ont pris fin en 2023.
 <!-- tableau id=p156-t230 pages=156 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P361 Transmission des savoirs et démocratisation de la culture | 800 | 800 | 800 | 800 |
 | Subvention pour charges de service public | 800 | 800 | 800 | 800 |
@@ -6353,7 +6353,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p180-t222 pages=180 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 6 179 865 581 |  | 6 179 285 578 |  |
 | + | PLF 2026 | 6 214 775 410 | 368 470 | 6 214 641 891 | 368 470 |
@@ -6530,7 +6530,7 @@ En PLF 2026, le programme 172 est concerné par un transfert sortant de 7 emploi
 <!-- tableau id=p185-t234 pages=185 -->
 Génération 2015-2020
 
-| Action / Opérateur | Rappel › du montant › contractualisé | Autorisations › d'engagement › réalisées en › 2015-2020 | Crédits › de paiement › réalisés au › 31/12/2025 | Crédits › de paiement › demandés pour › 2026 | CP sur › engagements › à couvrir après 2026 |
+| Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement › réalisés au 31/12/2025 | Crédits de paiement › demandés pour 2026 | CP sur engagements à couvrir après 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 01 Pilotage et animation | 207 813 200 |  |  |  |  |
 | BRGM - Bureau de recherches géologiques et minières | 3 452 007 |  |  |  |  |
@@ -7561,7 +7561,7 @@ Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CE
 <!-- tableau id=p215-t188 pages=215 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Opérateurs de soutien à l'enseignement supérieur et à la recherche (P150) | 10 305 000 | 10 305 000 | 10 305 000 | 10 305 000 |
 | › Subvention pour charges de service public | 10 305 000 | 10 305 000 | 10 305 000 | 10 305 000 |
@@ -7674,7 +7674,7 @@ Le tableau ci-dessous récapitule la ventilation par actions des crédits du P17
 <!-- tableau id=p220-t169 pages=220 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Académie des technologies |  |  | 9 | 1 |  | 1 |  |  | 9 |  |  |  |
 | ANR - Agence nationale de la recherche |  |  | 355 | 30 |  | 9 |  |  | 355 | 43 |  | 13 |
@@ -7790,7 +7790,7 @@ Participation de l’opérateur aux politiques publiques L’Académie des techn
 <!-- tableau id=p224-t142 pages=224 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 1 357 | 1 357 | 1 357 | 1 357 |
 | Subvention pour charges de service public | 1 357 | 1 357 | 1 357 | 1 357 |
@@ -7889,7 +7889,7 @@ En outre, en tant qu’opérateur chargé de la mise en œuvre du plan « France
 <!-- tableau id=p226-t400 pages=226-227 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 1 469 580 | 1 085 880 | 1 332 050 | 1 038 130 |
 | Subvention pour charges de service public | 39 880 | 39 880 | 40 130 | 40 130 |
@@ -8022,7 +8022,7 @@ Conformément à son COMP, le BRGM continuera à déployer activement sa politiq
 <!-- tableau id=p230-t312 pages=230 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P113 Paysages, eau et biodiversité | 6 590 | 6 590 | 6 123 | 6 123 |
 | Subvention pour charges de service public | 4 569 | 4 569 | 4 569 | 4 569 |
@@ -8126,7 +8126,7 @@ Le CEA s’est fortement impliqué dans la dynamique créée par le plan France 
 <!-- tableau id=p234-t239 pages=234 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P212 Soutien de la politique de la défense | 24 743 | 24 743 | 29 207 | 29 207 |
 | Subvention pour charges de service public | 24 743 | 24 743 | 29 207 | 29 207 |
@@ -8163,7 +8163,7 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p235-t162 pages=235 unite="(en ETPT)" -->
 CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 20 639 | 20 702 |
 | – sous plafond | 17 296 | 17 319 |
@@ -8227,7 +8227,7 @@ Dans le cadre du plan France Relance, le CIRAD a bénéficié d’un budget de 2
 <!-- tableau id=p237-t312 pages=237 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P206 Sécurité et qualité sanitaires de l'alimentation | 1 269 | 1 284 | 1 497 | 1 497 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -8333,7 +8333,7 @@ En matière immobilière, le CNRS poursuivra en 2026 la mise en œuvre des orien
 <!-- tableau id=p240-t192 pages=240 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P113 Paysages, eau et biodiversité | 70 | 70 | 70 | 153 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -8447,7 +8447,7 @@ La force d’un cluster réside aussi dans sa capacité à faciliter les échang
 <!-- tableau id=p243-t396 pages=243 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 2 942 | 2 942 | 2 942 | 2 942 |
 | Subvention pour charges de service public | 2 942 | 2 942 | 2 942 | 2 942 |
@@ -8536,7 +8536,7 @@ Par ailleurs, l’Institut polaire français Paul-Émile Victor (IPEV), l’IFRE
 <!-- tableau id=p245-t572 pages=245-246 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P206 Sécurité et qualité sanitaires de l'alimentation | 2 432 | 2 736 | 3 032 | 3 032 |
 | Subvention pour charges de service public | 0 | 0 | 3 032 | 3 032 |
@@ -8631,7 +8631,7 @@ L’année 2026 sera également celle du bilan du Contrat d’objectifs et de pe
 <!-- tableau id=p249-t192 pages=249 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 19 172 | 19 172 | 19 231 | 19 231 |
 | Subvention pour charges de service public | 19 172 | 19 172 | 19 231 | 19 231 |
@@ -8729,7 +8729,7 @@ Enfin, l’agence de programmes Agralife pilotée par l’INRAE orchestrera le l
 <!-- tableau id=p252-t279 pages=252 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P206 Sécurité et qualité sanitaires de l'alimentation | 634 | 817 | 1 036 | 858 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -8826,7 +8826,7 @@ L’année 2026 sera caractérisée par la poursuite de la mise en œuvre du COM
 <!-- tableau id=p254-t545 pages=254 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 209 963 | 209 963 | 210 831 | 210 831 |
 | Subvention pour charges de service public | 209 963 | 209 963 | 210 831 | 210 831 |
@@ -8929,7 +8929,7 @@ L’année 2026 devrait être l’occasion de la signature d’un nouveau contra
 <!-- tableau id=p258-t377 pages=258 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P206 Sécurité et qualité sanitaires de l'alimentation | 0 | 40 | 0 | 0 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |
@@ -9019,7 +9019,7 @@ Le 30 juin 2025 a été annoncée l’intégration de l’Institut polaire fran�
 <!-- tableau id=p261-t205 pages=261 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 17 201 | 17 201 | 17 201 | 17 201 |
 | Subvention pour charges de service public | 17 201 | 17 201 | 17 201 | 17 201 |
@@ -9087,7 +9087,7 @@ Il a également bénéficié de financements dans le cadre des mesures de prése
 <!-- tableau id=p263-t364 pages=263 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P172 Recherches scientifiques et technologiques pluridisciplinaires | 229 206 | 229 206 | 230 294 | 230 294 |
 | Subvention pour charges de service public | 229 206 | 229 206 | 230 294 | 230 294 |
@@ -9564,7 +9564,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p279-t222 pages=279 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 621 230 736 |  | 621 230 736 |  |
 | + | PLF 2026 | 619 300 609 |  | 619 300 609 |  |
@@ -9888,7 +9888,7 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 <!-- tableau id=p289-t188 pages=289 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Météo-France (P159) | 64 576 250 | 64 576 250 | 65 592 624 | 65 592 624 |
 | › Transferts | 64 576 250 | 64 576 250 | 65 592 624 | 65 592 624 |
@@ -9909,7 +9909,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p289-t464 pages=289 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNES - Centre national d'études spatiales | 2 |  | 2 404 | 270 |  |  | 4 |  | 2 394 |  |  |
 | Total ETPT | 2 |  | 2 404 | 270 |  |  | 4 |  | 2 394 |  |  |
@@ -10010,7 +10010,7 @@ Dans le prolongement des précédents Programmes d’investissement d’avenir (
 <!-- tableau id=p294-t241 pages=294 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P193 Recherche spatiale | 1 759 009 | 1 759 009 | 1 782 087 | 1 782 087 |
 | Subvention pour charges de service public | 621 231 | 621 231 | 619 301 | 619 301 |
@@ -10592,7 +10592,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p310-t222 pages=310 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 1 342 759 026 |  | 1 342 759 026 |  |
 | + | PLF 2026 | 1 427 776 585 |  | 1 427 776 585 |  |
@@ -11014,7 +11014,7 @@ Formation des acteurs de la transition énergétique et écologique : Cette acti
 <!-- tableau id=p324-t188 pages=324 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | CEA - Commissariat à l'énergie atomique et aux énergies alternatives (P172) | 1 131 496 023 | 1 131 496 023 | 1 306 819 909 | 1 306 819 909 |
 | › Subvention pour charges de service public | 1 131 496 023 | 1 131 496 023 | 1 306 819 909 | 1 306 819 909 |
@@ -11031,7 +11031,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p324-t427 pages=324 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IFPEN - IFP Energies Nouvelles |  |  | 1 686 | 100 |  | 35 |  |  | 1 666 | 100 |  | 35 |
 | Total ETPT |  |  | 1 686 | 100 |  | 35 |  |  | 1 666 | 100 |  | 35 |
@@ -11154,7 +11154,7 @@ Autres dispositifs En marge de ces axes principaux, l’IFPEN a bénéficié d�
 <!-- tableau id=p329-t142 pages=329 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P190 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 120 439 | 120 439 | 120 957 | 120 957 |
 | Subvention pour charges de service public | 120 439 | 120 439 | 120 957 | 120 957 |
@@ -11459,7 +11459,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p340-t222 pages=340 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 332 382 021 |  | 332 382 021 |  |
 | + | PLF 2026 | 329 782 865 |  | 329 782 865 |  |
@@ -11634,7 +11634,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p347-t296 pages=347 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 21 800 683 | 4 000 000 |  | 12 627 660 | 3 867 399 | 1 305 624 |
 |  | 0 |  |  |  |  |
@@ -11781,7 +11781,7 @@ Depuis 2019, l’ensemble des projets du FUI sont couverts par le Programme d’
 <!-- tableau id=p351-t188 pages=351 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | IPP - Institut Polytechnique de Paris (P144) | 3 664 291 | 3 664 291 | 2 000 000 | 2 000 000 |
 | › Subvention pour charges de service public | 3 664 291 | 3 664 291 | 2 000 000 | 2 000 000 |
@@ -11817,7 +11817,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p352-t169 pages=352 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | GENES - Groupe des écoles nationales d'économie et statistique |  |  | 197 | 59 |  |  |  |  | 195 | 62 |  |  |
 | Groupe Mines Télécom |  |  | 2 886 | 1 389 |  | 66 |  |  | 2 877 | 1 556 |  | 56 |
@@ -11903,7 +11903,7 @@ Perspectives 2026 Le contrat d’objectifs et de performances 2022-2026 fixe au 
 <!-- tableau id=p354-t428 pages=354 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P192 Recherche et enseignement supérieur en matière économique et industrielle | 24 072 | 24 072 | 24 032 | 24 032 |
 | Subvention pour charges de service public | 23 164 | 23 164 | 23 100 | 23 100 |
@@ -11992,7 +11992,7 @@ L’Institut Mines-Télécom a engagé plusieurs chantiers qui se poursuivront a
 <!-- tableau id=p357-t229 pages=357 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P150 Formations supérieures et recherche universitaire | 480 | 480 | 480 | 480 |
 | Subvention pour charges de service public | 480 | 480 | 480 | 480 |
@@ -12085,7 +12085,7 @@ La participation du LNE au plan de relance s’est poursuivie en 2025, notamment
 <!-- tableau id=p359-t401 pages=359 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P192 Recherche et enseignement supérieur en matière économique et industrielle | 23 019 | 23 019 | 23 019 | 23 019 |
 | Subvention pour charges de service public | 16 138 | 16 138 | 16 138 | 16 138 |
@@ -12109,7 +12109,7 @@ Le niveau de la SCSP qui sera versé au LNE en 2026 est stable par rapport à 20
 <!-- tableau id=p360-t162 pages=360 unite="(en ETPT)" -->
 CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 603 | 598 |
 | › – sous plafond | 280 | 275 |
@@ -12209,7 +12209,7 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 <!-- tableau id=p364-t251 pages=364 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Recherche duale en lutte contre la menace NRBC-E | 4 308 000 | 0 | 4 308 000 | 0 |
@@ -12227,7 +12227,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p364-t415 pages=364 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Recherche duale en lutte contre la menace NRBC-E | 4 308 000 | 0 | 4 308 000 | 0 |
@@ -12248,7 +12248,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p365-t222 pages=365 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 72 656 092 |  | 72 656 092 |  |
 | + | PLF 2026 | 137 249 053 |  | 137 249 053 |  |
@@ -12647,7 +12647,7 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 <!-- tableau id=p374-t186 pages=374 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | CEA - Commissariat à l'énergie atomique et aux énergies alternatives (P172) | 10 808 892 | 10 808 892 | 22 318 031 | 22 318 031 |
 | › Subvention pour charges de service public | 10 808 892 | 10 808 892 | 22 318 031 | 22 318 031 |
@@ -12937,7 +12937,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p384-t222 pages=384 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 260 315 452 |  | 260 315 452 |  |
 | + | PLF 2026 | 269 260 623 |  | 269 260 623 |  |
@@ -13347,7 +13347,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p393-t296 pages=393 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 16 887 429 | 7 031 457 |  | 5 913 578 | 2 956 790 | 985 604 |
 |  | 0 |  |  |  |  |
@@ -13551,7 +13551,7 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p399-t188 pages=399 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Réseau des œuvres universitaires et scolaires (P231) | 34 214 859 | 34 214 859 | 31 816 429 | 31 816 429 |
 | › Subvention pour charges de service public | 0 | 0 | 267 190 | 267 190 |
@@ -13578,7 +13578,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p399-t551 pages=399 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Associations de coordination technique agricole et des industries agroalimentaires |  |  |  |  |  |  |  |  |  |  |  |
 | Ecoles d'enseignement supérieur agricole et vétérinaire |  | 2 802 | 1 137 | 314 |  | 14 |  | 2 810 | 1 127 |  |  |
@@ -13636,7 +13636,7 @@ L’ACTA et l’ACTIA animent les réseaux, respectivement des instituts techniq
 <!-- tableau id=p402-t142 pages=402 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P142 Enseignement supérieur et recherche agricoles | 0 | 0 | 4 790 | 4 790 |
 | Subvention pour charges de service public | 0 | 0 | 704 | 704 |
@@ -13699,7 +13699,7 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 <!-- tableau id=p404-t142 pages=404 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P206 Sécurité et qualité sanitaires de l'alimentation | 3 076 | 3 521 | 3 010 | 3 006 |
 | Subvention pour charges de service public | 0 | 0 | 0 | 0 |

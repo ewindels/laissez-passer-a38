@@ -528,7 +528,7 @@ Au total, selon les estimations du CPO, hors droits de douane, les principaux pr
 <!-- tableau id=p028-t225 pages=28 -->
 Tableau n° 1 : Estimation du rendement des principaux prélèvements obligatoires pour le secteur industriel en 2023
 
-| Prélèvement obligatoire | Rendement en › 2023 (en M€) |
+| Prélèvement obligatoire | Rendement en 2023 (en M€) |
 | --- | --- |
 | Impôts sur les salaires et la main d’œuvre, dont… | 6 583 |
 | Contribution pour la formation professionnelle et l’apprentissage | 2 139 |

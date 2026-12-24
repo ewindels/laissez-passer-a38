@@ -686,7 +686,7 @@ Le poids des déversements sur les actions de politique publique est identique e
 <!-- tableau id=p026-t163 pages=26-27 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 139 - Enseignement privé du premier et du second degrés | 7 255 403 | 0 | \+66 983 | 7 322 386 | \+0,9 | 7 163 428 | \+2,2 |
 | › 139_01 - Enseignement pré-élémentaire | 409 808 | \+29 513 | \+18 756 | 458 076 | \+11,8 | 498 043 | -8 |
@@ -8394,7 +8394,7 @@ Mode de calcul : Cet indicateur a été calculé à partir de données chiffrée
 <!-- tableau id=p226-t138 pages=226 -->
 Projets informatiques :
 
-| Désignation des projets | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | SIRHEN | 2009 | 7 | 12 | 80 | 323,3 | 243,3 |
 | OCEAN (CYCLADES) | 2009 | 7 | 12 | 12,5 | 27,1 | 14,6 |
@@ -8407,7 +8407,7 @@ Le projet SIRHEN (système d’information des ressources humaines de l’éduca
 <!-- tableau id=p226-t366 pages=226 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MENESR | 2008 | 6 | 9 | 27,8 | 27,7 | -0,1 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 12 | 16,5 | 24,4 | 7,9 |

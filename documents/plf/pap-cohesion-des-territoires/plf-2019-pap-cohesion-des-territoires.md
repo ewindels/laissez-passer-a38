@@ -290,7 +290,7 @@ configuration familiale et le type de parc (du point de vue du citoyen)
 <!-- tableau id=p012-t517 pages=12 -->
 Indicateur P135.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le ogement social | Unité | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée › s.o. | 2019 Prévision › s.o. | 2020 Cible › s.o. |
+| 1.1.1 - Pression de la demande sur le ogement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée s.o. | 2019 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 7,2 | 6,8 |
 | En zone B1 | ratio | 3,2 | 3,35 | 2,8 | 3 | 2,8 | 2,4 |
@@ -1747,7 +1747,7 @@ Parmi celles-ci, l’agence nationale pour l’information sur le logement (ANIL
 <!-- tableau id=p062-t162 pages=62 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations › d’engagement | Crédits › de paiement |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses d'intervention | 8 317 400 | 8 317 400 |
 | › Transferts aux autres collectivités | 8 317 400 | 8 317 400 |
@@ -1990,7 +1990,7 @@ Les aides à la pierre accordées par l’État, qu'elles soient ciblées en dir
 <!-- tableau id=p072-t563 pages=72 -->
 (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée › s.o. | 2019 Prévision › s.o. | 2020 Cible › s.o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée s.o. | 2019 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 7,2 | 6,8 |
 | En zone B1 | ratio | 3,2 | 3,35 | 2,8 | 3 | 2,8 | 2,4 |

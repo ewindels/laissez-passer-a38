@@ -225,7 +225,7 @@ Au-delà de la modification des seuils d’étiquettes des petites surfaces, l�
 <!-- tableau id=p004-t440 pages=4 -->
 Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2023, au 1er janvier 2024 et au 1er janvier 2025 selon les caractéristiques du logement
 
-|  | Parc au 1er janvier 2023 › Nombre de passoires › en milliers | Parc au 1er janvier 2023 › Taux de passoires › en % | Parc au 1er janvier 2024 › Nombre de passoires › en milliers | Parc au 1er janvier 2024 › Taux de passoires › en % | Parc au 1er janvier 2025 (avec réforme des petites surfaces) › Nombre de passoires › en milliers | Parc au 1er janvier 2025 (avec réforme des petites surfaces) › Taux de passoires › en % |
+|  | Parc au 1er janvier 2023 › Nombre de passoires en milliers | Parc au 1er janvier 2023 › Taux de passoires en % | Parc au 1er janvier 2024 › Nombre de passoires en milliers | Parc au 1er janvier 2024 › Taux de passoires en % | Parc au 1er janvier 2025 (avec réforme des petites surfaces) › Nombre de passoires en milliers | Parc au 1er janvier 2025 (avec réforme des petites surfaces) › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Résidences principales | 4 751 | 15,7 | 4 242 | 13,9 | 3 915 | 12,7 |
 | dont appartement | 1 800 | 13,4 | 1 601 | 11,7 | 1 349 | 9,7 |
@@ -326,7 +326,7 @@ Le tableau ci-dessous présente l’estimation du nombre et du taux de passoires
 Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2025 avant et après la révision du coefficient de conversion de l'électricité en énergie primaire selon les caractéristiques du logement
 
 <!-- tableau id=p006-t476 pages=6 -->
-|  |  | Avant révision du coefficient (cep = 2,3) › en milliers | Avant révision du coefficient (cep = 2,3) › Nombre de passoires › en milliers | Avant révision du coefficient (cep = 2,3) › en % | Avant révision du coefficient (cep = 2,3) › Taux de passoires › en % | Après révision du coefficient (cep = 1,9) › en milliers | Après révision du coefficient (cep = 1,9) › Nombre de passoires › en milliers | Après révision du coefficient (cep = 1,9) › en % | Après révision du coefficient (cep = 1,9) › Taux de passoires › en % |
+|  |  | Avant révision du coefficient (cep = 2,3) › en milliers | Avant révision du coefficient (cep = 2,3) › Nombre de passoires en milliers | Avant révision du coefficient (cep = 2,3) › en % | Avant révision du coefficient (cep = 2,3) › Taux de passoires en % | Après révision du coefficient (cep = 1,9) › en milliers | Après révision du coefficient (cep = 1,9) › Nombre de passoires en milliers | Après révision du coefficient (cep = 1,9) › en % | Après révision du coefficient (cep = 1,9) › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Résidences principales |  | 3 915 |  | 12,7 |  | 3 221 |  | 10,4 |
 | Tranches de surface |  |  |  |  |  |  |  |  |  |

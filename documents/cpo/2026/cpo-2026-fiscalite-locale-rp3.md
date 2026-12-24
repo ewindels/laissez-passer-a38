@@ -231,7 +231,7 @@ Les autres recettes de fonctionnement progressent en valeur, mais leur poids res
 <!-- tableau id=p011-t347 pages=11 -->
 Tableau 1 : Ventilation des recettes de fonctionnement des collectivités territoriales (en Md€)
 
-| Recettes de fonctionnement | Md€ | 2014 | 2014 › % | 2014 › Points › de PIB | Md€ | 2024 | 2024 › % | 2024 › Points › de PIB |
+| Recettes de fonctionnement | Md€ | 2014 | 2014 › % | 2014 › Points de PIB | Md€ | 2024 | 2024 › % | 2024 › Points de PIB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts et taxes (= fiscalité locale) |  | 125,0 | 57 % | 5,8% |  | 173,7 | 63 % | 5,9% |
 | Concours de l'État |  | 49,3 | 23 % | 2,3% |  | 38,2 | 14 % | 1,3% |

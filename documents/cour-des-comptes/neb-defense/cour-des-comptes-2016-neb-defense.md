@@ -346,7 +346,7 @@ L’opération Sentinelle, qui avait été lancée au lendemain des attentats de
 <!-- tableau id=p018-t419 pages=18 -->
 Tableau n° 2 :  Passage de la LFI 2015 à la LFI 2016
 
-| en Md€ | CP | CP hors › CAS › Pensions | REX | Total › hors CAS › Pensions |
+| en Md€ | CP | CP hors › CAS › Pensions | REX | Total hors CAS › Pensions |
 | --- | --- | --- | --- | --- |
 | LFI 2015 | 36,79 | 29,00 | 2,40 | 31,40 |
 | Trajectoire LPM initiale |  | \+ 1,13 | – 1,15 |  |

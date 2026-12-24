@@ -866,7 +866,7 @@ L’arrêté du 13 mai 2016, pris en application de l’article R. 121-31 du cod
 <!-- tableau id=p032-t480 pages=32 -->
 Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
 
-| En M€ | DEFICIT DE COMPENSATION › restant dû au 31 décembre de l’année N – hors intérêts 2015 | REMBOURSEMENT EN PRINCIPAL › du déficit précité par le compte d’affectation spéciale « Transition énergétique » | PAIEMENT DES INTERETS FUTURS › associés au déficit précité par le budget général |
+| En M€ | DEFICIT DE COMPENSATION restant dû au 31 décembre de l’année N – hors intérêts 2015 | REMBOURSEMENT EN PRINCIPAL du déficit précité par le compte d’affectation spéciale « Transition énergétique » | PAIEMENT DES INTERETS FUTURS associés au déficit précité par le budget général |
 | --- | --- | --- | --- |
 | 2015 | 5 779,8 | 0 |  |
 | 2016 | 5 585,8 | 194,0 | 99,3 |

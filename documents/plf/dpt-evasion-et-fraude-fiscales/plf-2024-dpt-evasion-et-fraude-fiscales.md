@@ -2547,7 +2547,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 <!-- entete-page: PLF 2024 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › 2021 | Apurement a) encaissements b) admissions en non-valeurs › 2022 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) (*) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › 2021 | Apurement a) encaissements b) admissions en non-valeurs › 2022 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2019 | 2 143 | 161 | 1 982 | a) 551 | a) 203 | a) 53 | a) 29 | a) 839 | 42,2 | 923 |
@@ -2567,7 +2567,7 @@ Recouvrement des rappels d’IS et de TS faisant suite à des vérifications (dr
 <!-- tableau id=p081-t413 pages=81 -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2019 à 2022.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › 2021 | Apurement a) encaissements b) admissions en non-valeurs › 2022 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) (*) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › 2021 | Apurement a) encaissements b) admissions en non-valeurs › 2022 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |  | 9 | 10 | 11 |
 | 2019 | 4 354 | 434 | 3 920 | a) 2 654 | a) 345 | a) 36 | a) 247 | a) 3 782 | 83,7 | 566 |

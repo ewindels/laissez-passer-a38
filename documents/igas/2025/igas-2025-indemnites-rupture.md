@@ -361,7 +361,7 @@ Tableau 1 : Synthèse des régimes d’exemptions fiscale et sociales et seuil
 <!-- tableau id=p014-t124 pages=14 -->
 des fonctions de dirigeant ou mandataire social et conditions d’application de la cotisation spécifique
 
-| Personne et situation de rupture | Personne et situation de rupture | Personne et situation de rupture | Exemption fiscale | Exemption fiscale | Exemption de cotisations › sociales | Exemption de cotisations › sociales | Exemption de CSG et CRDS › Montant | Exemption de CSG et CRDS › Plafond et | Contribution › spécifique de › 30 % sur l’assiette |
+| Personne et situation de rupture | Personne et situation de rupture | Personne et situation de rupture | Exemption fiscale | Exemption fiscale | Exemption de cotisations sociales | Exemption de cotisations sociales | Exemption de CSG et CRDS › Montant | Exemption de CSG et CRDS › Plafond et | Contribution spécifique de 30 % sur l’assiette |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | concernée |  |  |  |  |  | Plafond et |  |  | exonérée de |
 |  |  |  | Montant | Plafond | Montant |  |  | seuil de |  |
@@ -592,7 +592,7 @@ Tableau 2 : Chiffrage de la niche sociale et de la dépense fiscale applicable a
 <!-- tableau id=p021-t525 pages=21 -->
 contrat de travail en 2024 selon la mission et selon les administrations (en M€)
 
-| Mode de rupture | Estimations des administrations › Niche › sociale | Estimations des administrations › Coût › fiscal | Estimations des administrations › Total | Estimations de la mission › Niche › sociale | Estimations de la mission › Coût › fiscal | Estimations de la mission › Total |
+| Mode de rupture | Estimations des administrations › Niche sociale | Estimations des administrations › Coût fiscal | Estimations des administrations › Total | Estimations de la mission › Niche sociale | Estimations de la mission › Coût fiscal | Estimations de la mission › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Licenciement | 900 | N.A. | 900 | 1 324 | N.A.31 | 1 324 |
 | Rupture conv. | 100 | 279 | 379 | 985 | 416 | 1 401 |
@@ -1124,7 +1124,7 @@ Tableau 5 : Prélèvement supplémentaire pesant sur la catégorie selon le scé
 <!-- tableau id=p037-t101 pages=37 -->
 mission, en pourcentage des indemnités brutes reçues en 2024
 
-| Catégorie | Montant des › indemnités › brutes › perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité conventionnelle | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution |
+| Catégorie | Montant des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité conventionnelle | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution |
 | --- | --- | --- | --- | --- | --- |
 |  | en 2024 |  |  |  | patronale |
 |  | (en M€) |  |  |  |  |
@@ -2076,7 +2076,7 @@ Tableau 4 : Synthèse des régimes d’exemption et seuils applicables aux ind
 <!-- tableau id=p069-t107 pages=69 -->
 de dirigeant ou mandataire social et conditions d’application de la cotisation spécifique
 
-| Personne et situation de rupture | Personne et situation de rupture | Personne et situation de rupture | Exemption fiscale | Exemption fiscale | Exemption de cotisations › sociales › Montant | Exemption de cotisations › sociales | Exemption de CSG et CRDS › Montant | Exemption de CSG et CRDS › Plafond et seuil de CPE | Contribution › spécifique › de 30 % sur › l’assiette |
+| Personne et situation de rupture | Personne et situation de rupture | Personne et situation de rupture | Exemption fiscale | Exemption fiscale | Exemption de cotisations sociales › Montant | Exemption de cotisations sociales | Exemption de CSG et CRDS › Montant | Exemption de CSG et CRDS › Plafond et seuil de CPE | Contribution spécifique de 30 % sur l’assiette |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | concernée |  |  |  |  |  | Plafond et |  |  | exonérée de |
 |  |  |  | Montant | Plafond |  |  |  |  |  |
@@ -3124,7 +3124,7 @@ Tableau 1 : Évolution du nombre d’affaires introduites aux conseils de prud�
 <!-- tableau id=p110-t242 pages=110 -->
 du nombre de ruptures de CDI entre 2008 et 2023
 
-| Indicateur | Nombre par année › 2008 | Nombre par année › 2017 | Nombre par année › 2023 | Taux d’évolution › 2008- › 2017 | Taux d’évolution › 2017- › 2023 | Taux d’évolution › 2008- › 2023 |
+| Indicateur | Nombre par année › 2008 | Nombre par année › 2017 | Nombre par année › 2023 | Taux d’évolution › 2008-2017 | Taux d’évolution › 2017-2023 | Taux d’évolution › 2008-2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de ruptures de CDI* | 3 011 317 | 3 162 492 | 4 396 012 | 5 % | 39 % | 46 % |
 | Nombre d’affaires introduites aux conseils des prud’hommes** | 202 103 | 127 387 | 124 800 | -37 % | -2 % | -38 % |
@@ -3924,7 +3924,7 @@ Le tableau 6 présente les indemnités perçues par chacun suivant les années d
 <!-- tableau id=p130-t213 pages=130 -->
 Tableau 7 : Montant de l’indemnité perçue pour quatre cas-types
 
-| Ancienneté (années) | Montant de l’indemnité perçue (médiane) › Employé au salaire | Montant de l’indemnité perçue (médiane) › Salarié au salaire | Montant de l’indemnité perçue (médiane) › Cadre au salaire | Montant de › l’indemnité perçue › (troisième quartile) › Cadre |
+| Ancienneté (années) | Montant de l’indemnité perçue (médiane) › Employé au salaire | Montant de l’indemnité perçue (médiane) › Salarié au salaire | Montant de l’indemnité perçue (médiane) › Cadre au salaire | Montant de l’indemnité perçue (troisième quartile) › Cadre |
 | --- | --- | --- | --- | --- |
 |  | moyen | moyen | moyen |  |
 | › |  |  |  | 10 000 € brut |
@@ -3983,7 +3983,7 @@ Pour les quatre cas-types susmentionnés, seul le cadre rémunéré 10 000 € b
 <!-- tableau id=p131-t114 pages=131 -->
 Tableau 8 : Montant de l’assiette assujettie aux cotisations sociales pour quatre cas-types
 
-| Ancienneté (années) | Assiette assujettie aux cotisations sociales › Employé au salaire › moyen › 2 504 € brut › mensuel | Assiette assujettie aux cotisations sociales › Salarié au salaire › moyen › 3 476 € brut › mensuel | Assiette assujettie aux cotisations sociales › Cadre au salaire › moyen › 6 905 € brut › mensuel | Assiette assujettie aux cotisations sociales › Cadre 10 000 € brut mensuel |
+| Ancienneté (années) | Assiette assujettie aux cotisations sociales › Employé au salaire moyen › 2 504 € brut mensuel | Assiette assujettie aux cotisations sociales › Salarié au salaire moyen › 3 476 € brut mensuel | Assiette assujettie aux cotisations sociales › Cadre au salaire moyen › 6 905 € brut mensuel | Assiette assujettie aux cotisations sociales › Cadre 10 000 € brut mensuel |
 | --- | --- | --- | --- | --- |
 | 1 | 0 € | 0 € | 0 € | 0 € |
 | 2 | 0 € | 0 € | 0 € | 0 € |
@@ -4433,7 +4433,7 @@ Source : Insee.
 <!-- tableau id=p146-t305 pages=146 -->
 Tableau 6 : Part des indemnités reçues en 2024 par catégorie socioprofessionnelle
 
-| Catégorie socioprofessionnelle | Part des montants alloués à la catégorie › socioprofessionnelle › Licenciements | Part des montants alloués à la catégorie › socioprofessionnelle › Ruptures › conventionnelles | Part des montants alloués à la catégorie › socioprofessionnelle › Mises à la › retraite | Taux marginal moyen d’imposition |
+| Catégorie socioprofessionnelle | Part des montants alloués à la catégorie socioprofessionnelle › Licenciements | Part des montants alloués à la catégorie socioprofessionnelle › Ruptures conventionnelles | Part des montants alloués à la catégorie socioprofessionnelle › Mises à la retraite | Taux marginal moyen d’imposition |
 | --- | --- | --- | --- | --- |
 | Employés ou ouvriers | 28,8 % | 21,2 % | 16,4 % | 5,4 % |
 | › Professions intermédiaires | 14,7 % | 15,3 % | 13,8 % | 9,9 % |
@@ -4586,7 +4586,7 @@ Tableau 12 : Taux de cotisation avant et après allègements généraux utilisé
 <!-- tableau id=p150-t472 pages=150 -->
 comparés à ceux utilisés par la DSS
 
-| Mode de rupture | Avant allègements généraux › Taux de › cotisation › retenu par › la DSS | Avant allègements généraux › Taux de › cotisation › retenu par la › mission | Après allègements généraux › Taux de › cotisation › retenu par › la DSS | Après allègements généraux › Taux de › cotisation › retenu par la › mission |
+| Mode de rupture | Avant allègements généraux › Taux de cotisation › retenu par la DSS | Avant allègements généraux › Taux de cotisation › retenu par la mission | Après allègements généraux › Taux de cotisation › retenu par la DSS | Après allègements généraux › Taux de cotisation › retenu par la mission |
 | --- | --- | --- | --- | --- |
 | Licenciement | 42 % | 52 % | 37 % | 46 % |
 | › Rupture conventionnelle | 45 % | 60 % | 36 % | 48 % |
@@ -4653,7 +4653,7 @@ Tableau 14 : Application de la contribution spécifique à 40 % sur les indemnit
 <!-- tableau id=p152-t107 pages=152 -->
 conventionnelle et de mise à la retraite sur le périmètre du PLFSS 2024
 
-| Indicateur | Contribution à 30% › Calculs DSS › Rupture › conv. | Contribution à 30% › Calculs DSS › Mise à la › retraite | Contribution à 30% › Calculs Mission › Rupture › conv. | Contribution à 30% › Calculs Mission › Mise à la › retraite | Contribution à 40% › Calculs Mission › Rupture › conv. | Contribution à 40% › Calculs Mission › Mise à la › retraite |
+| Indicateur | Contribution à 30% › Calculs DSS › Rupture conv. | Contribution à 30% › Calculs DSS › Mise à la retraite | Contribution à 30% › Calculs Mission › Rupture conv. | Contribution à 30% › Calculs Mission › Mise à la retraite | Contribution à 40% › Calculs Mission › Rupture conv. | Contribution à 40% › Calculs Mission › Mise à la retraite |
 | --- | --- | --- | --- | --- | --- | --- |
 | Montant des indemnités (A) | 2 576 | 84 | 3 151 | 63 | 3 151 | 63 |
 | Assiette exemptée | 2 205 | 67 | 2 737 | 48 | 2 737 | 67 |
@@ -6175,7 +6175,7 @@ Tableau 34 : Prélèvement supplémentaire pesant sur la catégorie selon le sc�
 <!-- tableau id=p182-t446 pages=182 -->
 la mission, en pourcentage des indemnités brutes reçues en 2024
 
-| Catégorie | Montant des › indemnités › brutes › perçues | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › Contribution patronale |
+| Catégorie | Montant des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution patronale |
 | --- | --- | --- | --- | --- | --- |
 |  | en 2024 | conventionnelle |  |  |  |
 |  | (en M€) |  |  |  |  |
@@ -6200,7 +6200,7 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 <!-- pied-page: - 29 - -->
 
 <!-- tableau id=p183-t101 pages=183 -->
-| Catégorie | Part des › indemnités › brutes › perçues | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en › pourcentage des indemnités brutes reçues en 2024 › Contribution |
+| Catégorie | Part des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution |
 | --- | --- | --- | --- | --- | --- |
 |  |  | conventionnelle |  |  | patronale |
 | › | en 2024 |  |  |  |  |

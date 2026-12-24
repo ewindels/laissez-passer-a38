@@ -26,7 +26,7 @@ errata: []
 <!-- tableau id=p001-t002 feuille="Pespectives éco_vue d'ensemble" plage=B2:J70 -->
 Pespectives éco_vue d'ensemble
 
-| Tableau 1 : Prévisions économiques 2023-2024 › (variations annuelles en volume en % sauf indication contraire) | Tableau 1 : Prévisions économiques 2023-2024 › (variations annuelles en volume en % sauf indication contraire) › 2022 | Tableau 1 : Prévisions économiques 2023-2024 › (variations annuelles en volume en % sauf indication contraire) › 2023 | Tableau 1 : Prévisions économiques 2023-2024 › (variations annuelles en volume en % sauf indication contraire) › 2024 | Tableau 1 : Prévisions économiques 2023-2024 › (variations annuelles en volume en % sauf indication contraire) › Cumul 2019/2024 |  |  |  |  |
+| Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2022 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2023 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2024 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › Cumul 2019/2024 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PIB France* | 2,5 | 1,0 | 1,4 | 3,2 |  |  |  |  |
 | Demande mondiale en biens adressée à la France | 5,5 | −0,5 | 3,0 | 13,9 |  |  |  |  |
@@ -1068,7 +1068,7 @@ RESSOURCES
 <!-- tableau id=p008-t048 feuille="Annexe macro" plage=B48:E59 -->
 Tableau 3 : Capacité de financement
 
-|  | 2022 › en % PIB | 2023 › en % PIB | 2024 › en % PIB |
+|  | 2022 en % PIB | 2023 en % PIB | 2024 en % PIB |
 | --- | --- | --- | --- |
 | CAPACITÉ DE FINANCEMENT DE LA NATION | -3,7 | -1,9 | -1,6 |
 | dont : |  |  |  |
@@ -1195,7 +1195,7 @@ Tableau 8 : Environnement international – principaux chiffres
 <!-- tableau id=p008-t147 feuille="Annexe macro" plage=B147:F165 -->
 Tableau 9 : Environnement international – prévisions de croissance du PIB
 
-|  | 2022 › Niveau * › (Md USD) | 2022 › Variation › annuelle | 2023 › Variation › annuelle | 2024 › Variation › annuelle |
+|  | 2022 › Niveau * (Md USD) | 2022 › Variation annuelle | 2023 › Variation annuelle | 2024 › Variation annuelle |
 | --- | --- | --- | --- | --- |
 | France |  | 2,5 | 1,0 | 1,4 |
 | Royaume-Uni | 3 071 | 4,1 | 0,5 | 0,8 |

@@ -113,7 +113,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Gestion fiscale et financière de l’État et |  | Ministre de l’économie, des finances | 8.308.862.711 |  | 8.100.176.711 |  | 131.541 |  |
 |  | du secteur public local |  | et de l’industrie |  |  |  |  |  |  |
@@ -131,7 +131,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 | Gestion fiscale et financière de l’État et du |  |  |  |  |  |  |
 |  |  | 7.834.159.658 | 8.308.862.711 | 9.277.400 | 7.831.221.658 | 8.100.176.711 | 9.277.400 |
@@ -164,7 +164,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 | Gestion fiscale et financière de l’État et du |  |  |  |  |  |  |
 | › |  | 7.834.159.658 | 8.308.862.711 | 9.277.400 | 7.831.221.658 | 8.100.176.711 | 9.277.400 |
@@ -211,7 +211,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 47.475.608 | 8.440.744 |  |  | 55.916.352 |  |
 | 02 | Fiscalité des PME | 1.714.325.452 |  |  |  | 1.714.325.452 | 1.388.650 |
@@ -236,7 +236,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t516 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 47.475.608 | 8.027.934 |  |  | 55.503.542 |  |
 | 02 | Fiscalité des PME | 1.714.325.452 |  |  |  | 1.714.325.452 | 1.388.650 |
@@ -1022,7 +1022,7 @@ Source des données : Selon les engagements du programme PVFI, les mesures sont 
 <!-- tableau id=p027-t097 pages=27 -->
 Indicateur n° 2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 49,8 |  | 54,1 | 55 | 55-57 | 70** |
 | Nombre | 601 000 |  | 1 275 167 | 3 739 493 * | 6 000 000 à 10 000 000 | 8 000 000 à 15 000 000** |
@@ -1128,7 +1128,7 @@ La mesure des gains de productivité réalisés, quelle que soit leur source (di
 <!-- tableau id=p029-t232 pages=29 -->
 Indicateur n° 1 : Taux d’intervention sur les recettes.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 1,41 | ND | 1,35 | 1,34 | ** | ** |
 | % | 0,96 | ND | 0,92 | 0,91 | 0,90 | 0,89 |
@@ -1189,7 +1189,7 @@ Ce sous indicateur indique la valeur absolue du numérateur du taux d’interven
 <!-- tableau id=p030-t309 pages=30 -->
 Indicateur n° 2 : Taux d’intervention sur les dépenses.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 0,099 | ND | 0,096 | 0,095 * | 0,094 * | ** |
 | % | 0,170 | ND | 0,167 | 0,166 * | 0,163 * | ** |
@@ -1224,7 +1224,7 @@ Ces sous-indicateurs indiquent la valeur absolue du numérateur des deux premier
 <!-- tableau id=p031-t122 pages=31 -->
 Indicateur n° 3 : Indice synthétique de productivité, commun à la DGI et à la DGCP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 102,3 | ND | 105,0 | 107,1 | 109,8 | 115,8* |
 |  | 102,5 | ND | 105,3 | 107,9 | 110,6 | 116,2* |
@@ -1334,7 +1334,7 @@ Le troisième sous-indicateur mesure le délai moyen de paiement par les comptab
 <!-- tableau id=p033-t380 pages=33 -->
 Indicateur n° 1 : Délai de paiement des dépenses publiques.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jours | ND | ND | ND | ND | 35 | 28 |
 | Jours | 6,3 | 7,2 | 4,8 | 4,7 | 4,6 | 4,5 |
@@ -1374,7 +1374,7 @@ Le potentiel ciblé de la dématérialisation est constitué de près de 4600 un
 <!-- tableau id=p034-t378 pages=34 -->
 Indicateur n° 1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | ND | 30 | 35 | 55 |
 | % | ND | ND | ND | 35 | 40 | 55 |
@@ -2552,7 +2552,7 @@ Pour la sous-action Soutien autre que Copernic, les dépenses du titre 5 relève
 <!-- tableau id=p056-t380 pages=56 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 8.308.862.711 |  | 7.934.626.711 |  | 374.236.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 247.194.000 |  | 165.550.000 |  | 81.644.000 |
@@ -2648,7 +2648,7 @@ Soutien
 <!-- tableau id=p059-t136 pages=59 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fiscalité des grandes entreprises |  |  | 55.503.542 | \+20.729.432 | \+2.821.820 |  | 79.054.794 |
 | Fiscalité des PME |  |  | 1.714.325.452 | \+747.784.299 | \+91.136.817 |  | 2.553.246.568 |
@@ -2759,7 +2759,7 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 <!-- tableau id=p062-t244 pages=62 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques |  |  |  |  |  |
 |  | transversales | 161.978.097 | 145.570.000 | 6.000.000 | 313.548.097 |  |
@@ -2776,7 +2776,7 @@ Autorisations d’engagement
 <!-- tableau id=p062-t421 pages=62 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques |  |  |  |  |  |
 |  | transversales | 161.978.097 | 145.570.000 | 8.580.000 | 316.128.097 |  |
@@ -3288,7 +3288,7 @@ La prévision 2005 est en léger retrait par rapport à 2004, année jugée non 
 <!-- tableau id=p074-t382 pages=74 -->
 Indicateur n° 2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 49 | 50 | 51 | 55 |
 | % | 54 | ND | 50 | 50 | 51 | 55 |
@@ -3333,7 +3333,7 @@ Les deux indicateurs du SIRCOM présentent donc l'avantage d'être construits su
 <!-- tableau id=p075-t206 pages=75 -->
 Indicateur n° 3 : Impact de l’activité du médiateur pour l’usager et pour l’administration.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 69 | ND | 78 | 70 | 65 | 55 |
 | % | 58,62 | 63,04 | 68,27 | 75 | 50 | 75 |
@@ -4222,7 +4222,7 @@ L’installation des services sur ce site à compter de juillet 2006 va induire 
 <!-- tableau id=p093-t413 pages=93 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 720.293.531 |  | 700.718.604 |  | 19.574.927 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 19.800.000 |  | 14.680.000 |  | 5.120.000 |
@@ -4354,7 +4354,7 @@ DEVELOPPEMENT
 <!-- tableau id=p096-t130 pages=96 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etat-major, médiation et politiques transversales |  |  | 316.128.097 | \+19.944.598 | -241.010.091 |  | 95.062.604 |
 | Expertise, audit, évaluation et contrôle |  |  | 55.609.565 | \+12.559.916 | 0 |  | 68.169.481 |

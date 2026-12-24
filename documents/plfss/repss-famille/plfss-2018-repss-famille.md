@@ -361,7 +361,7 @@ Sécurité sociale (DSS).
 <!-- tableau id=p013-t113 pages=13 -->
 Effort social en faveur des enfants en France en 2013, en milliards d’euros
 
-| eff › approche haute | ort social - approche basse | effort social - › approche haute |
+| eff approche haute | ort social - approche basse | effort social - approche haute |
 | --- | --- | --- |
 | Prestations familiales des régimes publics | 48,7 |  |
 | Prestations familiales extralégales d'employeurs et prestations des organismes complémentaires | 3,6 |  |
@@ -682,7 +682,7 @@ Le nombre de familles monoparentales, qui ne cesse de croître depuis quarante a
 <!-- tableau id=p021-t130 pages=21 -->
 Bénéficiaires des principales prestations à caractère familial
 
-| Nombre de familles bénéficiaires (en milliers) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Évolution › annuelle › 2015/ › 2016 | Évolution › annuelle › 2009/ › 2016 |
+| Nombre de familles bénéficiaires (en milliers) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Évolution annuelle › 2015/ › 2016 | Évolution annuelle › 2009/ › 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allocations familiales (AF) | 4 898 | 4 918 | 4 952 | 4 973 | 5 007 | 5 038 | 5 032 | 5 041 | 0,2% | 0,4% |
 | Complément familial (CF) | 865 | 863 | 859 | 853 | 858 | 865 | 881 | 889 | 0,9% | 0,4% |
@@ -1780,7 +1780,7 @@ Afin de limiter la perte ou la diminution brutale du versement des prestations a
 <!-- tableau id=p049-t238 pages=49 -->
 Niveau de vie des familles en pourcentage du Smic en fonction de leur revenu salarial et de leur recours au RSA activité
 
-| Revenu salarial › Configuration familiale | Aucun › revenu › salarial | 50% du Smic › Niveau › de vie | 50% du Smic › Dont prime › d’activité | 100% du Smic › Niveau › de vie | 100% du Smic › Dont prime › d’activité | 150% du Smic › Niveau › de vie | 150% du Smic › Dont prime › d’activité | 200% du Smic › Niveau › de vie | 200% du Smic › Dont prime › d’activité |
+| Revenu salarial › Configuration familiale | Aucun revenu salarial | 50% du Smic › Niveau de vie | 50% du Smic › Dont prime d’activité | 100% du Smic › Niveau de vie | 100% du Smic › Dont prime d’activité | 150% du Smic › Niveau de vie | 150% du Smic › Dont prime d’activité | 200% du Smic › Niveau de vie | 200% du Smic › Dont prime d’activité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personne seule | 65% | 90% | 21% | 113% | 12% | 140% | 6% | 184% | 0% |
 | › Famille monoparentale avec un enfant | 74% | 96% | 23% | 115% | 13% | 132% | 4% | 157% | 0% |
@@ -2001,7 +2001,7 @@ Source : CNAF – Sias, 2015, INSEE RP 2012 ● Précisions méthodologiques Sou
 <!-- tableau id=p059-t117 pages=59 -->
 LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
-| Objectif | Indicateur | Cibles | Producteurs techniques | Responsables › administratifs › portant les › politiques à › titre principal |
+| Objectif | Indicateur | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- | --- |
 | 1 : Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |
 | › | 1-1 - Niveau de vie des ménages avant et après impôt sur le | Réduction des écarts de niveau de vie | DREES |  |
@@ -2054,7 +2054,7 @@ Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la
 <!-- tableau id=p061-t206 pages=61 -->
 Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2016 comme suit :
 
-|  | Niveau de vie de référence médian | Avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la › taxe d’habitation | Impact de l’impôt sur le revenu et de la › taxe d’habitation › Impact supplémen-taire du quotient familial | Impact de l’impôt sur le revenu et de la › taxe d’habitation › Impact supplémen-taire de la TH | Niveau de vie de référence médian après impôt | Impact des prestations › Impact des prestations familiales | Impact des prestations | Impact des prestations › Impact › supplémen- › taire des aides | Niveau de vie final médian | Objectif |
+|  | Niveau de vie de référence médian | Avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen-taire du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen-taire de la TH | Niveau de vie de référence médian après impôt | Impact des prestations › Impact des prestations familiales | Impact des prestations | Impact des prestations › Impact supplémen-taire des aides | Niveau de vie final médian | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | au logement, des minima sociaux et de la |  |  |
 |  |  |  |  |  |  |  |  |  | Prime d’activité |  |  |
@@ -2151,7 +2151,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p064-t302 pages=64 -->
 Rapport interdéciles des distributions de niveaux de vie avant et après transferts (D9/D1)
 
-|  | avec 1 enfant | couples | couples › avec 2 enfants | couples | couples › avec3enfants › ou plus | parent isolé | Objectif |
+|  | avec 1 enfant | couples | couples › avec 2 enfants | couples | couples › avec3enfants ou plus | parent isolé | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de vie primaire | 4,0 |  | 4,0 | 7,8 |  | ns | Réduction des écarts de niveau de vie (par configuration familiale) |
 | Après IR sans quotient familial Après IR y.c. quotient familial Après TH | 3,6 3,6 3,6 |  | 3,6 3,6 3,7 | 7,1 7,5 7,4 |  | ns ns ns |  |
@@ -2368,7 +2368,7 @@ Finalité : cet indicateur vise à évaluer dans quelle mesure les allocations l
 Résultats : le taux d’effort médian des ménages après prise en compte de l’allocation logement, ainsi que la réduction du taux d’effort permise par cette prestation, sont fournis dans le tableau ci-dessous.
 
 <!-- tableau id=p071-t190 pages=71 -->
-|  | Taux d'effort net médian › 2015 | Taux d'effort net médian › 2016 | Impact des AL sur le taux d’effort (2016) | % allocataires avec › un loyer réel > loyer plafond (2016)* | Objectif |
+|  | Taux d'effort net médian › 2015 | Taux d'effort net médian › 2016 | Impact des AL sur le taux d’effort (2016) | % allocataires avec un loyer réel > loyer plafond (2016)* | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Configuration familiale |  |  |  |  |  |
 | › Isolés (sans enfant) | 24,9 % | 24,8 % | -53,0 % | 82,6 % |  |
@@ -2444,7 +2444,7 @@ Finalité : améliorer le taux de recouvrement de pensions alimentaires Dans l�
 <!-- tableau id=p074-t078 pages=74 -->
 Nombre et caractéristiques de familles bénéficiaires d’une ASF récupérable en décembre 2016
 
-| Caractéristiques | Répartition selon le sexe du parent gardien (en %) › Femmes | Répartition selon le sexe du parent gardien (en %) › Hommes | Répartition selon l'âge du parent gardien (en %) › Moins de 30 ans | Répartition selon l'âge du parent gardien (en %) › 30-34 ans | Répartition selon l'âge du parent gardien (en %) › 35-39 ans | Répartition selon l'âge du parent gardien (en %) › 40-44 ans | Répartition selon l'âge du parent gardien (en %) › 45 ans et + | Répartition selon le nombre d'enfants à charge (en %) › 1 enfant | Répartition selon le nombre d'enfants à charge (en %) › 2 enfants | Répartition selon le nombre d'enfants à charge (en %) › 3 enfants et + | Nombre › de familles |
+| Caractéristiques | Répartition selon le sexe du parent gardien (en %) › Femmes | Répartition selon le sexe du parent gardien (en %) › Hommes | Répartition selon l'âge du parent gardien (en %) › Moins de 30 ans | Répartition selon l'âge du parent gardien (en %) › 30-34 ans | Répartition selon l'âge du parent gardien (en %) › 35-39 ans | Répartition selon l'âge du parent gardien (en %) › 40-44 ans | Répartition selon l'âge du parent gardien (en %) › 45 ans et + | Répartition selon le nombre d'enfants à charge (en %) › 1 enfant | Répartition selon le nombre d'enfants à charge (en %) › 2 enfants | Répartition selon le nombre d'enfants à charge (en %) › 3 enfants et + | Nombre de familles |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 96,6% | 3,4% | 7,7% | 13,5% | 19,7% | 23,2% | 35,9% | 46,5% | 35,4% | 18,1% | 34 200 |
 <!-- /tableau -->

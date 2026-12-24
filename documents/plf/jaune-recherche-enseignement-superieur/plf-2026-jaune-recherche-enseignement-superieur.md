@@ -2988,7 +2988,7 @@ MESR publiera les données CIR 2023 définitives.
 <!-- tableau id=p090-t159 pages=90 -->
 Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2022
 
-| Type de dépenses déclarées | Type de dépenses déclarées | Nombre de déclarants | Nombre de déclarants |  | Dépenses › déclarées › (en M€) |  | % des › dépens › es |  | Nombre de › bénéficiair › es | Créance (en M€) | Créance (en M€) |  | % de › créanc › e |
+| Type de dépenses déclarées | Type de dépenses déclarées | Nombre de déclarants | Nombre de déclarants |  | Dépenses déclarées › (en M€) |  | % des dépens es |  | Nombre de bénéficiair es | Créance (en M€) | Créance (en M€) |  | % de créanc e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Recherche |  | 19 098 |  | 25 153 |  | 93,1 |  | 16 089 |  | 7 318 |  | 93,0 |
 |  | Innovation |  | 11 030 |  | 1 659 |  | 6,1 |  | 10 688 |  | 500 |  | 6,4 |
@@ -3023,7 +3023,7 @@ Le CIR est une mesure très accessible aux petites et moyennes entreprises puisq
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2026 89 -->
 
 <!-- tableau id=p091-t127 pages=91 -->
-| Catégorie de l’entreprise bénéficiaire › déclarées | Catégorie de l’entreprise bénéficiaire | Nombre d’entreprises bénéficaires CIR-recherche | Nombre d’entreprises bénéficaires CIR-recherche | % des entreprises | % des entreprises | déclarées | Dépenses › déclarées › (en M€) › CIR- › recherche | % des dépenses | % des dépenses | Créance (en M€) CIR-recherche | Créance (en M€) CIR-recherche | % de créance | % de créance | Créance moyenne (en k€) | Créance moyenne (en k€) | Taux moyen CIR-recherche | Taux moyen CIR-recherche |
+| Catégorie de l’entreprise bénéficiaire › déclarées | Catégorie de l’entreprise bénéficiaire | Nombre d’entreprises bénéficaires CIR-recherche | Nombre d’entreprises bénéficaires CIR-recherche | % des entreprises | % des entreprises | déclarées | Dépenses déclarées › (en M€) › CIR-recherche | % des dépenses | % des dépenses | Créance (en M€) CIR-recherche | Créance (en M€) CIR-recherche | % de créance | % de créance | Créance moyenne (en k€) | Créance moyenne (en k€) | Taux moyen CIR-recherche | Taux moyen CIR-recherche |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PME |  | 13 082 |  | 81 % |  | 7 457 |  | 30 % |  | 2 241 |  | 31 % |  | 171 |  | 30 % |
 |  | ETI |  | 2 436 |  | 15 % |  | 6 996 |  | 28 % |  | 2 099 |  | 29 % |  | 861 |  | 30 % |
@@ -3350,7 +3350,7 @@ RH et de structure pour mener les activités de gestion de la propriété intell
 <!-- tableau id=p100-t290 pages=100 -->
 Le tableau ci-après présente les financements versés aux SATT et SATE en 2025 :
 
-|  | Montant (k€) | Financement › P172 › Montant (k€) › SATT | Montant (k€) › SATT | Financement › FNV › Montant (k€) › SATT | Montant (k€) › SATT | Financement › total › Montant (k€) › SATT |
+|  | Montant (k€) | Financement › P172 › Montant (k€) › SATT | Montant (k€) › SATT | Financement › FNV › Montant (k€) › SATT | Montant (k€) › SATT | Financement total › Montant (k€) › SATT |
 | --- | --- | --- | --- | --- | --- | --- |
 | AST |  | 2 600 |  | 2 900 |  | 5 500 |
 | AxLR |  | 2 700 |  | 1 800 |  | 4 500 |
@@ -4734,7 +4734,7 @@ Recherche Data Gouv assure la qualité et l’interopérabilité des données gr
 <!-- tableau id=p146-t264 pages=146 -->
 Trois ans après son lancement, la plateforme a connu un essor significatif :
 
-| • | Plus de › 100 000 fichiers de données partagées en libre accès ; |
+| • | Plus de 100 000 fichiers de données partagées en libre accès ; |
 | --- | --- |
 | • | 2,7 |
 |  | millions de téléchargements ; |
@@ -8633,7 +8633,7 @@ financement initial, elles sont affectées à l’État qui les verse, ce qui me
 <!-- tableau id=p292-t125 pages=292 -->
 Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
 
-| Financeur initial | 2010 | 2010 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024p | 2024p | 2024p › (en millions › d’euros aux › prix 2024) |
+| Financeur initial | 2010 | 2010 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024p | 2024p | 2024p › (en millions d’euros aux prix 2024) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État1 |  | 71,4 % |  | 67,9 % |  | 67,5 % |  | 66,3 % |  | 65,8 % |  | 61,9 % |  | 58,9 % |  | 57,3 % |  | 56,3 % | 25 282,5 |
 | dont MESR |  | 62,9 % |  | 60,9 % |  | 60,2 % |  | 59,2 % |  | 58,8 % |  | 54,4 % |  | 51,0 % |  | 49,9 % |  | 49,5 % | 22 231,3 |
@@ -8843,7 +8843,7 @@ QS) car chaque classement utilise son propre jeu de critères : suivre un seul d
 <!-- tableau id=p298-t638 pages=298 -->
 Valeur en 2020 : 6 établissements classés dans le top 100 de grands classements internationaux
 
-| Regroupements Etablissements- › composantes | Regroupements Etablissements- › composantes | ARWU › août-20 | THE › sept-20 | LEIDEN² › juin-20 | QS › juin-20 |
+| Regroupements Etablissements-composantes | Regroupements Etablissements-composantes | ARWU août-20 | THE sept-20 | LEIDEN² juin-20 | QS juin-20 |
 | --- | --- | --- | --- | --- | --- |
 | Université Paris-Saclay |  | 14 |  | 94 |  |
 | Sorbonne Université |  | 39 | 87 | 89 | 83 |
@@ -8866,7 +8866,7 @@ publication (P).
 <!-- tableau id=p299-t143 pages=299 -->
 Valeur en 2021 : 5 établissements classés dans les grands classements internationaux
 
-| Regroupements | ARWU › août-21 | THE › sept-21 | LEIDEN² › juin-21 | QS › juin-21 |
+| Regroupements | ARWU août-21 | THE sept-21 | LEIDEN² juin-21 | QS juin-21 |
 | --- | --- | --- | --- | --- |
 | Université Paris-Saclay | 13 |  | 88 | 86 |
 | Sorbonne Université | 35 | 88 | 90 | 72 |
@@ -8881,7 +8881,7 @@ Valeur en 2021 : 5 établissements classés dans les grands classements internat
 <!-- tableau id=p299-t285 pages=299 -->
 Valeur en 2022 : 5 établissements classés dans top 100 de grands classements internationaux
 
-| Regroupements | ARWU › août-22 | THE › oct-22 | LEIDEN² › juin-22 | QS › juin-22 |
+| Regroupements | ARWU août-22 | THE oct-22 | LEIDEN² juin-22 | QS juin-22 |
 | --- | --- | --- | --- | --- |
 | Université Paris-Saclay | 16 | 93 |  | 69 |
 | Sorbonne Université | 43 | 90 | 97 | 60 |
@@ -8896,7 +8896,7 @@ Valeur en 2022 : 5 établissements classés dans top 100 de grands classements i
 <!-- tableau id=p299-t422 pages=299 -->
 Valeur en 2023 : 5 établissements classés dans top 100 de grands classements internationaux
 
-| Regroupements | ARWU › août-23 | THE › sept-23 | LEIDEN² › juin-23 | QS › juin-23 |
+| Regroupements | ARWU août-23 | THE sept-23 | LEIDEN² juin-23 | QS juin-23 |
 | --- | --- | --- | --- | --- |
 | Université Paris-Saclay | 15 | 58 |  | 71 |
 | Sorbonne Université | 46 | 75 |  | 59 |
@@ -8913,7 +8913,7 @@ Valeur en 2023 : 5 établissements classés dans top 100 de grands classements i
 <!-- tableau id=p299-t592 pages=299 -->
 Valeur en 2024 : 5 établissements classés dans top 100 de grands classements internationaux
 
-| Regroupements | ARWU › août-24 | THE › oct-24 | LEIDEN² › juil-24 | QS › juin-24 |
+| Regroupements | ARWU août-24 | THE oct-24 | LEIDEN² juil-24 | QS juin-24 |
 | --- | --- | --- | --- | --- |
 | Université Paris-Saclay | 12 | NC |  | 73 |
 | Sorbonne Université | 41 | NC |  | 63 |

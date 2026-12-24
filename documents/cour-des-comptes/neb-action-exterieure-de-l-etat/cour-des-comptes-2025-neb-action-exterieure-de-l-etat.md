@@ -1052,7 +1052,7 @@ A périmètre constant, l’évolution tendancielle est de -1,48 % en AE et -1,2
 <!-- tableau id=p042-t453 pages=42 -->
 Tableau n° 16 :  évolution tendancielle des dépenses de la mission à périmètre courant
 
-| Périmètre › courant | LFI 2024 › AE | LFI 2024 › CP | Courant LFI 2025 › AE | Évolution › CP | Évolution › AE | Évolution › CP |
+| Périmètre courant | LFI 2024 › AE | LFI 2024 › CP | Courant LFI 2025 › AE | Évolution › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AEE. | 3 508 M€ | 3 506 M€ | 3 452 M€* | 3 457 M€ | -1,61 % | -1,41 % |
 | › Mission AEE |  | 2 361 M€ | 2 112 M€ | 2 118 M€ |  |  |
@@ -1066,7 +1066,7 @@ Source : MEAE
 <!-- tableau id=p042-t572 pages=42 -->
 Tableau n° 17 :  évolution tendancielle des dépenses de la mission à périmètre constant
 
-| Périmètre › constant | LFI 2024 › AE | LFI 2024 › CP | Constant LFI 2025 › AE | Constant LFI 2025 › CP | Évolution › AE | Évolution › CP |
+| Périmètre constant | LFI 2024 › AE | LFI 2024 › CP | Constant LFI 2025 › AE | Constant LFI 2025 › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AEE | 3 505 M€ | 3 521 M€ | 3 453 M€ | 3 458 M€ | -1,48% | -1,26% |
 | › Mission AEE HT2 | 2 359 M€ | 2 357 M€ | 2 114 M€ | 2 119 M€ | -10,38% | -10,09% |
@@ -1629,7 +1629,7 @@ Source : MEAE
 <!-- tableau id=p068-t145 pages=68 -->
 Annexe n° 3 : suivi des recommandations formulées en 2024
 
-| N° |  | Recommandation › formulée au sein › de la note › d’exécution › budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre |
+| N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Renforcer la déclinaison opérationnelle des annonces du Président de la République en assortissant le plan d’action d’un budget détaillé et d’un schéma pluriannuel d’affectation des renforts de la mission pour améliorer le taux d’exécution des crédits obtenus. |  | Le MEAE explique que la gouvernance mise en place pour la déclinaison opérationnelle des annonces permet le pilotage des moyens alloués à l’Agenda de la transformation, en articulation avec le processus budgétaire. Celle-ci aurait permis, en 2025 et 2026, malgré les baisses de crédits intervenues à partir de 2024, de préserver les moyens de fonctionnement et d’investissement consacrés à la mise en œuvre de cet Agenda. Un tableau d’avancement des recommandations du rapport Bonnafont, régulièrement mis à jour et des points d’étape, réalisés à l’occasion des comités exécutifs (COMEX) permettant d’arrêter les mesures mises en œuvre permettent d’assurer le suivi de la mise en œuvre des orientations de l’Agenda. Les P105 et P151 sont les plus mobilisés, avec des taux de consommation en hausse, notamment sur les lignes immobiliers, numérique et fonctionnement des postes. En outre, le MEAE mène chaque année un exercice de programmation des effectifs : les 75 créations de postes intervenues en 2025 ont été orientées selon les priorités présidentielles. Par ailleurs, le ministère a entamé fin 2025 des travaux visant à optimiser, dans une approche pluriannuelle, son schéma d’emplois et à favoriser les redéploiements d’effectifs en tenant compte des priorités géographiques et politiques qui ont été fixées par le président de la République. | Le ministère indique qu’il a entamé fin 2025 des travaux visant à optimiser, dans une approche pluriannuelle, son schéma d’emplois et à favoriser les redéploiements d’effectifs. Il indique également qu’un tableau d’avancement des recommandations du rapport Bonnafont, à l’origine de l’Agenda de la transformation, serait régulièrement mis à jour. Sur ce dernier point, malgré nos demandes, le ministère n’a pas été en mesure de fournir un document stratégique relatif au suivi des recommandations du rapport Bonnafont, ni un document déterminant les modalités de répartition des postes. | Non mise en œuvre |  |
 <!-- /tableau -->

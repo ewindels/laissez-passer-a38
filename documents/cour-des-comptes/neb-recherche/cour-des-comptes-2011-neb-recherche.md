@@ -1489,7 +1489,7 @@ Dotations attribuées
 <!-- tableau id=p070-t221 pages=70 -->
 Annexe 3 : Masse salariale des établissements passés aux RCE
 
-| Etablissement | dotation crédits masse salariale (Notification définitive › 2011) (*) | Masse salariale sous plafond Etat consommée › à fin 2011 | Ecart Dotation / Consommation › Montant | Ecart Dotation / Consommation › % |
+| Etablissement | dotation crédits masse salariale (Notification définitive › 2011) (*) | Masse salariale sous plafond Etat consommée à fin 2011 | Ecart Dotation / Consommation › Montant | Ecart Dotation / Consommation › % |
 | --- | --- | --- | --- | --- |
 | 830 : Aix-Marseille II | 163 586 215 | 160 446 522 | 3 139 693 | 1,9% |
 | 831 : Cergy-Pontoise | 101 959 824 | 102 169 426 | -209 602 | -0,2% |

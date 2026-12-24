@@ -2042,7 +2042,7 @@ Source : DHUP.
 <!-- tableau id=p098-t160 pages=98 -->
 Annexe n° 7 :  Liste des dépenses fiscales majeures rattachées à la mission ETL en 2017 (coût supérieur à 100 M€)
 
-| Déensefiscale › p | Imôt › p | Libellé | Programme - rattachement › à titre principal | PLF 2018 › Exécution 2016 | PLF 2018 › Prévision 2017 | PLF 2018 › Prévision 2018 | PLF 2017 › Prévision 2017 |
+| Déensefiscale p | Imôt p | Libellé | Programme - rattachement à titre principal | PLF 2018 › Exécution 2016 | PLF 2018 › Prévision 2017 | PLF 2018 › Prévision 2018 | PLF 2017 › Prévision 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110247 | IR | Crédit d'impôt sur le revenu au titre des intérêts d'emprunt supportés à raison de l'acquisition ou de la construction de l'habitation principale | 135 - Urbanisme, territoires et amélioration de l'habitat | 414 | 147 | 100 | 200 |
 | › |  | Réduction d'impôt sur le revenu au titre des investissements locatifs |  |  |  |  |  |

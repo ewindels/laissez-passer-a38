@@ -2903,7 +2903,7 @@ Enfin, l’augmentation des crédits du FUH se double d’un effort renouvelé s
 <!-- tableau id=p092-t385 pages=92 -->
 Les crédits alloués au FUH en 2020 seront ventilés sur les priorités géographiques et thématique suivantes :
 
-| Zone géographique | Proposition PLF 2020 | Commentaires › 1°/ Syrie : Au Nord-est, aide humanitaire dans les camps et actions de stabilisation pour › éviter la résurgence de Daech ; au Nord-ouest, réponse humanitaire dans le contexte de › l’offensive du régime à Idlib; soutien à la société civile et contre-influence. › 2°/ Maintien de l’effort sur l’Irak : soutien au processus de stabilisation notamment afin de |
+| Zone géographique | Proposition PLF 2020 | Commentaires › 1°/ Syrie : Au Nord-est, aide humanitaire dans les camps et actions de stabilisation pour éviter la résurgence de Daech ; au Nord-ouest, réponse humanitaire dans le contexte de l’offensive du régime à Idlib; soutien à la société civile et contre-influence. › 2°/ Maintien de l’effort sur l’Irak : soutien au processus de stabilisation notamment afin de |
 | --- | --- | --- |
 |  |  | lutter contre la résurgence de Daech. |
 |  |  | 3°/ Réponse humanitaire au Yémen : aide d’urgence dans les secteurs prioritaires (santé, |

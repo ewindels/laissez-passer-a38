@@ -1414,7 +1414,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p043-t407 pages=43 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/2023 |  | 20 591 |  | 20 591 |  |  |  |  |
 | 09/2023 |  | 12 201 |  | 12 201 |  |  |  |  |
@@ -2370,7 +2370,7 @@ Dans le premier degré, le circuit de la dépense des projets pédagogiques peut
 <!-- tableau id=p068-t199 pages=68 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ecoles d'architecture - Ecoles nationales supérieures d'architecture (P361) | 1 500 | 1 500 |  |  | 1 500 | 1 500 |
 | › Transferts | 1 500 | 1 500 |  |  | 1 500 | 1 500 |
@@ -3417,7 +3417,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p093-t686 pages=93-94 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 | 228 740 | 484 691 | 228 740 | 484 691 |  |  |  |  |
 | 03/2023 |  | 2 800 |  | 2 800 |  |  |  |  |
@@ -4841,7 +4841,7 @@ Les dépenses d’intervention, soit 35 905 796 € en CP, correspondent exclusi
 <!-- tableau id=p128-t199 pages=128-129 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 550 000 | 550 000 |  |  | 550 000 | 550 000 |
 | › Subventions pour charges de service public | 550 000 | 550 000 |  |  | 550 000 | 550 000 |
@@ -5457,7 +5457,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p147-t419 pages=147 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 449 020 |  | 449 020 |  |  |  |  |
 | 03/2023 |  | 833 086 |  | 833 086 |  |  |  |  |
@@ -5807,7 +5807,7 @@ Globalement, compte tenu d’entrées plus dynamiques, le solde des entrées et 
 <!-- tableau id=p156-t349 pages=156 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 79 607,89 | 72 942,00 | \+6,70 | \+14 065,00 | -4 078,36 | \+1 563,66 | \+115,33 | \+1 448,33 |
 | Total | 79 607,89 | 72 942,00 | \+6,70 | \+14 065,00 | -4 078,36 | \+1 563,66 | \+115,33 | \+1 448,33 |
@@ -6800,7 +6800,7 @@ Les modalités de mise en œuvre, des dispositions contenues à l’article 17 d
 <!-- tableau id=p181-t199 pages=181 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 74 987 138 | 74 987 138 |  |  | 60 004 467 | 60 004 467 |
 | › Transferts | 74 987 138 | 74 987 138 |  |  | 60 004 467 | 60 004 467 |
@@ -7661,7 +7661,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p202-t432 pages=202 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 |  | 5 000 000 |  | 5 000 000 |  |  |  |  |
 | 20/11/2023 |  | 10 000 000 |  | 10 000 000 |  |  |  |  |
@@ -7864,7 +7864,7 @@ Globalement, les entrées réalisées sont supérieures de 3 397 ETP aux prévis
 <!-- tableau id=p207-t492 pages=207 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 133 461,00 | 131 359,00 | 0,00 | 0,00 | -59,00 | -556,00 | -567,33 | \+11,33 |
 | Total | 133 461,00 | 131 359,00 | 0,00 | 0,00 | -59,00 | -556,00 | -567,33 | \+11,33 |
@@ -9297,7 +9297,7 @@ Dans le présent document, l’indicateur des grands projets informatiques intè
 <!-- tableau id=p243-t570 pages=243 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé du projet (M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 18 | 16,5 | 40 | 23,5 |
 | Rectorat de Créteil | 2019 | 6 | 6 | 80,5 | 91,72 | 11,22 |
@@ -9651,7 +9651,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p252-t175 pages=252 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 369 158 |  | 369 158 |  |  |  |  |
 | 03/2023 |  | 252 208 |  | 252 208 |  |  |  |  |
@@ -9673,7 +9673,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p252-t454 pages=252 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 460 116 |  | 460 116 |  |  |  |  |
 | 03/2023 |  | 65 165 |  | 65 165 |  |  |  |  |
@@ -9742,7 +9742,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p253-t650 pages=253 -->
 DÉCRETS D'ANNULATION DE FDC OU DE ADP
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/07/2023 |  |  |  |  |  | 33 627 602 |  | 33 627 602 |
 | 09/12/2023 |  |  |  |  |  | 20 907 063 |  | 20 907 063 |
@@ -10457,7 +10457,7 @@ La trajectoire pluriannuelle se décompose désormais en deux chantiers majeurs 
 <!-- tableau id=p271-t393 pages=271 unite="(en millions d’euros)" -->
 Coût détaillé par nature
 
-|  | 2021 › et années › précédentes | 2021 › et années › précédentes | 2022 › Exécution | 2022 › Exécution | 2023 › Prévision | 2023 › Prévision | 2023 › Exécution | 2023 › Exécution | 2024 › Prévision | 2024 › Prévision | 2025 › et années › suivantes | 2025 › et années › suivantes | Total | Total |
+|  | 2021 et années précédentes | 2021 et années précédentes | 2022 › Exécution | 2022 › Exécution | 2023 › Prévision | 2023 › Prévision | 2023 › Exécution | 2023 › Exécution | 2024 › Prévision | 2024 › Prévision | 2025 et années suivantes | 2025 et années suivantes | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | CP | AE | AE | CP | CP | AE | CP | AE | CP | AE | CP | AE | CP |
 | Hors titre 2 | 69,34 | 61,45 | 32,21 | 36,52 | 35,79 | 36,02 | 34,35 | 37,73 | 33,16 | 34,57 | 25,49 | 24,27 | 194,55 | 194,55 |
@@ -10534,7 +10534,7 @@ Le chiffrage figurant dans le panorama des grands projets informatiques de l’�
 Á partir de l’exercice 2025, les projets de la nouvelle trajectoire SIRH (2020-2025) seront achevés et entreront donc dans une phase de maintenance opérationnelle. Le projet majeur de la trajectoire « enseignante » vise à assurer le remplacement des applications cœurs SIRH de gestion des populations enseignantes des 1er et 2d degrés (plus d’un million d’agents géré dans les logiciels « historiques » EPP & AGAPE). Elle vise par ailleurs à réurbaniser la totalité des applications « satellite » (en particulier celles du mouvement) afin de rationaliser le parc applicatif et créer un parcours « agent » cohérent et unifié autour du portail « Colibris – Mon Portail RH » et de l’application mobile eColibris. Plus généralement, l’objectif est d’outiller l’ensemble des processus de gestion sans rupture de la chaîne. À l’issue de cette trajectoire, le ministère sera en mesure d’assurer le décomissionnement des applications « historiques ». Coût détaillé par nature (en millions d’euros)
 
 <!-- tableau id=p273-t443 pages=273 -->
-|  | 2022 › et années › précédentes | 2022 › et années › précédentes | 2023 › Exécution | 2023 › Exécution | 2023 › Prévision | 2023 › Prévision | 2024 › Prévision | 2024 › Prévision | 2025 › et années › suivantes | 2025 › et années › suivantes | Total | Total |
+|  | 2022 et années précédentes | 2022 et années précédentes | 2023 › Exécution | 2023 › Exécution | 2023 › Prévision | 2023 › Prévision | 2024 › Prévision | 2024 › Prévision | 2025 et années suivantes | 2025 et années suivantes | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP |
 | Hors titre 2 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 201,46 | 201,46 | 201,46 | 201,46 |
@@ -12428,7 +12428,7 @@ ACTION 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, d
 <!-- tableau id=p319-t199 pages=319-320 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 25 000 | 25 000 |  |  | 25 000 | 25 000 |
 | › Subventions pour charges de service public | 25 000 | 25 000 |  |  | 25 000 | 25 000 |
@@ -12504,7 +12504,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p320-t642 pages=320-321 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | 0 | 91 | 7 | 0 | 3 | 0 |
 | + | 0 | 115 | 0 | 0 | 0 | 0 |
@@ -12860,7 +12860,7 @@ L’établissement maîtrise ses coûts de fonctionnement courant, notamment gr�
 <!-- tableau id=p328-t165 pages=328 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 88 |  |  | 52 | 107 |
 | › Transferts |  | 88 |  |  | 52 | 107 |
@@ -13125,7 +13125,7 @@ La rationalisation des fonctions support du CNED repose sur plusieurs leviers :
 <!-- tableau id=p333-t244 pages=333 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 2 |  |  |  |  |
 | › Transferts |  | 2 |  |  |  |  |
@@ -13424,7 +13424,7 @@ L’établissement maîtrise ses coûts de fonctionnement courant, notamment gr�
 <!-- tableau id=p339-t229 pages=339 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P214 – Soutien de la politique de l'éducation nationale | 22 874 | 22 874 | 22 227 | 22 227 | 22 088 | 22 088 |
 | › Subventions pour charges de service public | 22 874 | 22 874 | 22 227 | 22 227 | 22 088 | 22 088 |
@@ -13686,7 +13686,7 @@ Réseau Canopé continue sa démarche de rationalisation des fonctions supports,
 <!-- tableau id=p344-t440 pages=344-345 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence | 40 | 52 |  |  | 50 | 55 |
 | › Transferts | 40 | 52 |  |  | 50 | 55 |
@@ -14575,7 +14575,7 @@ Le programme 143 a réalisé un schéma d’emplois de +65 ETP en dépassement d
 <!-- tableau id=p368-t718 pages=368 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 15 215,00 | 15 210,00 | -2,00 | \+18,00 | -21,48 | \+61,48 | \+16,47 | \+45,01 |
 | Total | 15 215,00 | 15 210,00 | -2,00 | \+18,00 | -21,48 | \+61,48 | \+16,47 | \+45,01 |
@@ -15332,7 +15332,7 @@ Actions structurelles : Ces actions recouvrent essentiellement :
 <!-- tableau id=p388-t199 pages=388 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | FranceAgriMer (P149) | 375 000 | 375 000 |  |  | 371 686 | 371 686 |
 | › Transferts | 375 000 | 375 000 |  |  | 371 686 | 371 686 |

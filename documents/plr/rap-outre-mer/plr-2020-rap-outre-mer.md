@@ -3951,7 +3951,7 @@ Les engagements 2020 ont porté principalement sur :
 <!-- tableau id=p105-t490 pages=105 -->
 Contrat de développement de Nouvelle-Calédonie 2017 – 2022 : AE = 54,9 M€ CP = 40,5 M€
 
-| PERIMETRES | Montant Part P 123 avant avenants › (avant 2019) | Montant Part P 123 après avenants (à partir de 2020) | 2020 › Engagé 2020 | 2020 › Mandaté 2020 | 2017-2020 › Montant total engagé au 31/12/20 | 2017-2020 › Montant total mandaté au 31/12/20 | 2017-2020 › Taux engagé | 2017-2020 › Taux de couverture des engagements |
+| PERIMETRES | Montant Part P 123 avant avenants (avant 2019) | Montant Part P 123 après avenants (à partir de 2020) | 2020 › Engagé 2020 | 2020 › Mandaté 2020 | 2017-2020 › Montant total engagé au 31/12/20 | 2017-2020 › Montant total mandaté au 31/12/20 | 2017-2020 › Taux engagé | 2017-2020 › Taux de couverture des engagements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nord | 126,9 | 209,4 | 11,2 | 13,4 | 68,8 | 35,8 | 33 % | 52 % |
 | Sud | 125,9 | 259,7 | 21,6 | 16,1 | 98,1 | 58,1 | 38 % | 59 % |

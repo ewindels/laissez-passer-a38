@@ -457,7 +457,7 @@ Elles concernent essentiellement le programme 169 Lien entre la nation et son ar
 <!-- tableau id=p030-t272 pages=30 -->
 Tableau n° 2 : les dépenses fiscales rattachées à la mission anciens combattants
 
-| Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | prog. | Prévision 2020 › (M€) | Bénéficiaires (ménages) | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage |
+| Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | prog. | Prévision 2020 (M€) | Bénéficiaires (ménages) | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100101 | Déduction des versements effectués en vue de la retraite mutualiste du combattant | 169 | 44 | 181 042 | Non borné | Impôt sur le revenu (déductions) | Bonne | Reconstitution de base taxable à partir de données autres que fiscales |
 | 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 74 ans titulaires de la carte du combattant | 169 | 540 | 900 714 | Non borné | Impôt sur le revenu (demi-parts suppl.) | Très bonne | Simulation |
@@ -593,7 +593,7 @@ Agencé autour de trois axes stratégiques (réussir la transformation de l’in
 <!-- tableau id=p036-t214 pages=36 -->
 Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (destinataires : SGA et SGG) : S’assurer que les éléments permettant de reconstituer les dépenses afférentes à chaque dispositif pour le programme 169 sont présentés dans les documents budgétaires annexés aux lois de finances. (nouvelle) | Le volet Justification au premier euro des projets annuels de performances requiert la présentation des principales mesures de l’année mises en perspective des montants inscrits en LFI précédente. | Le volet Justification au premier euro présente les informations financières et le nombre de bénéficiaires des dispositifs d’intervention suivant l’action ou sous-action de rattachement. Les informations sur les dispositifs en faveur des rapatriés pourraient être davantage précisés notamment le nombre total de bénéficiaires de l’aide de solidarité destinée aux enfants d’anciens harkis, financée par la mobilisation de la trésorerie de l’opérateur prestataire. Le ministère des armées pourra procéder à cette amélioration sans qu’il y ait besoin de réitérer la recommandation | Totalement mise en œuvre |  |
 <!-- /tableau -->

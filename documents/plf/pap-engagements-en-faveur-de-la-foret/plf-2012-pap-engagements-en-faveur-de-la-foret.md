@@ -370,7 +370,7 @@ ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et e
 <!-- tableau id=p021-t173 pages=21 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 30 000 000 |  |  | 30 000 000 |  |
 |  | 30 000 000 |  |  | 30 000 000 |  |
@@ -500,7 +500,7 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- tableau id=p027-t254 pages=27 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) | 0 |  |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 0 |  |
@@ -512,7 +512,7 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- tableau id=p027-t408 pages=27 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) | 0 |  |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 0 |  |
@@ -529,7 +529,7 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- tableau id=p028-t255 pages=28 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) | 15 000 000 |  |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 60 000 000 |  |
@@ -541,7 +541,7 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- tableau id=p028-t409 pages=28 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) | 15 000 000 |  |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 60 000 000 |  |
@@ -645,7 +645,7 @@ Les projets qui auraient dû être financés par cette action concernaient plus 
 <!-- tableau id=p034-t173 pages=34 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 75 000 000 |  |  | 75 000 000 |  |
 |  | 75 000 000 |  |  | 75 000 000 |  |

@@ -424,7 +424,7 @@ Précision méthodologique : le périmètre retenu ici est celui des compensatio
 <!-- tableau id=p016-t252 pages=16 -->
 Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
 
-| Pgm |  | Dispositif |  | Exécutio › n 2018 | LFI 2019 | LFI 2019 | PLF 2020 | PLF 2020 |
+| Pgm |  | Dispositif |  | Exécutio n 2018 | LFI 2019 | LFI 2019 | PLF 2020 | PLF 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Solidarité insertion et égalité des chances |  |  | 16 014 |  | 19 973 |  | 21 591 |
 | 157 |  | Allocation adulte handicapé (AAH) | 9 690 |  | 10 285 |  | 10 563 |  |
@@ -808,7 +808,7 @@ est rectifié de +3 703 441,37 €. Les montants retracés dans le tableau ci-de
 <!-- tableau id=p032-t116 pages=32-34 -->
 Tableau 16 : État semestriel par dispositif actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2018
 
-| DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2017 actualisée au 30/06/2018 › (a) | Versements pour 2017 et antérieurs › (b) | Coût total de la mesure en 2018 › [c] | Versements de l'Etat pour 2018 comptabilisés entre le 1er janvier et le 31 décembre 2018 › (d) | Situation nette au 31 décembre 2018 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2019 › (g)=(e+f) |
+| DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2017 actualisée au 30/06/2018 (a) | Versements pour 2017 et antérieurs (b) | Coût total de la mesure en 2018 › [c] | Versements de l'Etat pour 2018 comptabilisés entre le 1er janvier et le 31 décembre 2018 (d) | Situation nette au 31 décembre 2018 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2019 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS | s | 836 095 255,35 € | 48 544 192,54 € | 34 366 929 699,87 € | 34 254 221 452,98 € | 900 259 309,70 € | 0,00 € | 900 259 309,70 € |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | -77 711 019,11 € | 41 055 127,90 € | 6 575 954 786,57 € | 6 299 159 222,12 € | 158 029 417,44 € | 3 703 441,37 € | 161 732 858,81 € |

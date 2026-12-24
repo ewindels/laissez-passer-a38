@@ -833,7 +833,7 @@ L’option pour le PFL était exercée de manière expresse et irrévocable au p
 <!-- tableau id=p040-t460 pages=40 -->
 Tableau 3 – Taux du PFL selon la durée du contrat
 
-| Durée du contrat | Taux du PFL › Contrats souscrits entre le 1er janvier 1983 › et le 31 décembre 1989 | Taux du PFL › Contrats souscrits › à compter du 1er janvier 1990 |
+| Durée du contrat | Taux du PFL › Contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989 | Taux du PFL › Contrats souscrits à compter du 1er janvier 1990 |
 | --- | --- | --- |
 | 0 à 2 ans | 45 % |  |
 | › |  | 35 % |
@@ -1446,7 +1446,7 @@ Les foyers gagnants au PFU et à l’IFI ne se recoupent qu’en partie. Parmi l
 <!-- tableau id=p066-t191 pages=66 -->
 Tableau 10 – Caractéristiques des foyers à hauts revenus mobiliers en 2018
 
-| Caractéristiques observées en 2018 | Caractéristiques observées en 2018 |  | Foyers à hauts revenus › financiers › Revenus › des capitaux › mobiliers | Foyers à hauts revenus › financiers | Foyers à hauts revenus › financiers › Revenus › des capitaux › mobiliers | Ensemble des contribuables de 2018 |
+| Caractéristiques observées en 2018 | Caractéristiques observées en 2018 |  | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Foyers à hauts revenus financiers | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Ensemble des contribuables de 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | > 10 000 € |  | > 100 000 € |  |
 |  |  |  | en 2018 |  | en 2018 |  |
@@ -1496,7 +1496,7 @@ Tableau 11 – Caractéristiques des foyers contribuables à l’ISF en 2017,
 <!-- tableau id=p068-t141 pages=68 -->
 contribuables ou non à l’IFI en 2018
 
-| Caractéristiques observées en 2018 | Caractéristiques observées en 2018 | Total | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers › assujettis à l’IFI › en 2018 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers › non assujettis › à l’IFI en 2018 |  | Ensemble › des › contribuables › de 2018 |
+| Caractéristiques observées en 2018 | Caractéristiques observées en 2018 | Total | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers assujettis à l’IFI en 2018 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers non assujettis à l’IFI en 2018 |  | Ensemble des contribuables de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de foyers fiscaux (% total des foyers) |  | 324 000 |  | 106 0000 |  | 218 000 |  | 38 000 000 |  |
 |  |  | 0,85 % |  | 0,28 % |  | 0,57 % |  | 100 % |  |
@@ -3475,7 +3475,7 @@ Chaque ligne du tableau correspond à une fraction des foyers fiscaux : pour fai
 <!-- tableau id=p126-t127 pages=126 -->
 Tableau 16 – Distribution de revenu en 2016
 
-| Fractile | Nombre de foyers › au-delà | Revenu fiscal (en euros) › Seuil | Revenu fiscal (en euros) › Moy. au-delà | Revenu économique (en euros) › Seuil | Revenu économique (en euros) › Moy. au-delà |
+| Fractile | Nombre de foyers au-delà | Revenu fiscal (en euros) › Seuil | Revenu fiscal (en euros) › Moy. au-delà | Revenu économique (en euros) › Seuil | Revenu économique (en euros) › Moy. au-delà |
 | --- | --- | --- | --- | --- | --- |
 | P0 | 37 833 500 | - | 26 457 | - | 33 778 |
 | P50 | 18 916 700 | 18 800 | 43 100 | 22 000 | 56 400 |
@@ -3793,7 +3793,7 @@ Deuxième enseignement : en matière de revenus, le constat est inverse : les fo
 <!-- tableau id=p138-t209 pages=138 -->
 Tableau 17 – Répartition des foyers plafonnés par tranche de patrimoine
 
-| Tranche de patrimoine taxable à l’ISF (en millions d’euros) | Nombre de foyers plafonnés |  | Proportion › de foyers › plafonnés › parmi les › contribuables |  | Part › de chaque › tranche › dans › le total du | Patrimoine moyen en année de RFR** | 1er quartile | Distribution du RFR** | Distribution du RFR** › Médiane | Distribution du RFR** › 3e quartile |
+| Tranche de patrimoine taxable à l’ISF (en millions d’euros) | Nombre de foyers plafonnés |  | Proportion de foyers plafonnés parmi les contribuables |  | Part de chaque tranche dans le total du | Patrimoine moyen en année de RFR** | 1er quartile | Distribution du RFR** | Distribution du RFR** › Médiane | Distribution du RFR** › 3e quartile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | ISF |  | nombre de |  |  |  |  |  |
 |  |  |  | de la tranche |  | plafonnés |  |  |  |  |  |
@@ -7756,7 +7756,7 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 <!-- tableau id=p288-t141 pages=288 -->
 Tableau A2 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant que les dividendes
 
-| Niveau de revenu | Composition du TEI | Données | Calcul du TEI › (dividendes › uniquement |
+| Niveau de revenu | Composition du TEI | Données | Calcul du TEI (dividendes uniquement |
 | --- | --- | --- | --- |
 | 1 fois salaire moyen annuel | Dividendes | 39 971 | 20,27 % = (1 230 + 6 875)/39 971 |
 | › | Impôt sur revenu (TMI = 11 %) | 1 230 |  |

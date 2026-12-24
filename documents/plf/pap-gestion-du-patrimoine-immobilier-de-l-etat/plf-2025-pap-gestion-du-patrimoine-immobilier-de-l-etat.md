@@ -295,7 +295,7 @@ DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p016-t169 pages=16 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2024 | 340 000 000 |  |  | 340 000 000 |  |  |
 | + | PLF 2025 | 340 000 000 |  |  | 340 000 000 |  |  |
@@ -362,7 +362,7 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- tableau id=p021-t266 pages=21 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |
@@ -375,7 +375,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p021-t376 pages=21 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2024 |  |
 | PLF 2025 |  |

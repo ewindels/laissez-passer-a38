@@ -2855,7 +2855,7 @@ ANNEXES
 <!-- tableau id=p155-t176 pages=155 -->
 155
 
-| Texte › LFI 2020 | impôt / taxe › (contributions indirectes) › Taxe intérieure de consommations sur les produits énergétiques (TICPE) – 2024, report à 2025 par LFI 2023 › Taxe spéciale de consommation (TSC) – 2024, report à 2025 par LFI 2023 | partage des missions après transfert › transféré à la DGFiP › DGDDI conserve l’agrément des opérateurs, le cautionnement ; déclaration et paiement auprès de la DGFiP ; contrôles partagés par les deux directions › idem | enjeu financier › 31,2 Md€ en 2021 › 533 M€ en 2021 | changements des formalités à l'occasion du transfert › une nouvelle application de déclaration est prévue, resterait gérée par la Douane › idem | date du transfert › 2025 |
+| Texte › LFI 2020 | impôt / taxe (contributions indirectes) › Taxe intérieure de consommations sur les produits énergétiques (TICPE) – 2024, report à 2025 par LFI 2023 › Taxe spéciale de consommation (TSC) – 2024, report à 2025 par LFI 2023 | partage des missions après transfert transféré à la DGFiP › DGDDI conserve l’agrément des opérateurs, le cautionnement ; déclaration et paiement auprès de la DGFiP ; contrôles partagés par les deux directions idem | enjeu financier › 31,2 Md€ en 2021 › 533 M€ en 2021 | changements des formalités à l'occasion du transfert une nouvelle application de déclaration est prévue, resterait gérée par la Douane idem | date du transfert › 2025 |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2020 | Taxe incitative relative à l’incorporation de biocarburants (TIRIB) – 2024, report à 2025 par LFI 2023 | idem | 1 M€ | idem | 2025 |
 <!-- /tableau -->

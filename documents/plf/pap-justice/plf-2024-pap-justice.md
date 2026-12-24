@@ -4208,7 +4208,7 @@ Le nombre prévisionnel d’apprentis est fixé à 184 pour l’année scolaire 
 <!-- tableau id=p115-t492 pages=115 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (ETP) |  | 43 395 |
 | Effectifs gérants | 973 | 2,24 % |
@@ -6935,7 +6935,7 @@ Les crédits rattachés à cette action comprennent le financement d’établi
 <!-- tableau id=p188-t481 pages=188 -->
 Les crédits hors titre 2 de l’action 1 sont répartis par titre et par brique de budgétisation comme suit :
 
-| Titres et briques de budgétisation | AE › demandés en 2024 | CP › demandés en 2024 |
+| Titres et briques de budgétisation | AE demandés en 2024 | CP demandés en 2024 |
 | --- | --- | --- |
 | T3 | 81 441 459 | 69 123 527 |
 | dont immobilier dépenses de l’occupant | 44 558 744 | 32 731 748 |
@@ -7077,7 +7077,7 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 <!-- tableau id=p192-t414 pages=192 -->
 LFI 2023 avec amendement n° II-679 (revalorisation salariale du secteur social et médico-social)
 
-|  | Coût budgétaire (par place et par jour) › Volume › places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
+|  | Coût budgétaire (par place et par jour) › Volume places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 460 | 85 325 859 | 85 325 859 | 508 |
 | Centres éducatifs renforcés | 335 | 54 432 127 | 54 432 127 | 445 |
@@ -7100,7 +7100,7 @@ LFI 2023 avec amendement n° II-679 (revalorisation salariale du secteur social
 <!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 <!-- tableau id=p193-t128 pages=193 -->
-| Prévision des charges rattachées à l’exercice 2024 | Prévision des charges rattachées à l’exercice 2024 › Coût budgétaire (par place et par jour) › Volume › nombre de places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
+| Prévision des charges rattachées à l’exercice 2024 | Prévision des charges rattachées à l’exercice 2024 › Coût budgétaire (par place et par jour) › Volume nombre de places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 460 | 87 324 818 | 87 324 818 | 520 |
 | Centres éducatifs renforcés | 318 | 53 251 407 | 53 251 407 | 459 |
@@ -7211,7 +7211,7 @@ L’enveloppe de crédits demandée pour 2024 augmente de 50 % en AE (+9,5 M�
 <!-- tableau id=p195-t609 pages=195 -->
 Le tableau ci-dessous détaille les crédits hors titre 2 de l’action 3 par titre et par brique de budgétisation :
 
-| Titres et briques de budgétisation | AE › demandés en 2024 | CP › demandés en 2024 |
+| Titres et briques de budgétisation | AE demandés en 2024 | CP demandés en 2024 |
 | --- | --- | --- |
 | T3 | 21 479 648 | 19 488 400 |
 | dont immobilier dépenses de l’occupant | 11 674 560 | 9 849 301 |
@@ -7359,7 +7359,7 @@ L’ENPJJ assure enfin une politique éditoriale avec plusieurs revues spéciali
 <!-- tableau id=p198-t598 pages=198 -->
 Le tableau ci-dessous détaille les crédits hors titre 2 de l’action 4 par titre et par brique de budgétisation :
 
-| Titres et briques de budgétisation | AE › demandés en 2024 | CP › demandés en 2024 |
+| Titres et briques de budgétisation | AE demandés en 2024 | CP demandés en 2024 |
 | --- | --- | --- |
 | T3 | 11 619 444 | 11 711 300 |
 | dont immobilier dépenses de l’occupant | 3 303 171 | 3 364 861 |

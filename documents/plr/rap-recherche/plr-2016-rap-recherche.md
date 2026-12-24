@@ -838,7 +838,7 @@ Au RAP 2016, les dépenses complètes du programme sont inférieures de 4 % aux 
 <!-- tableau id=p030-t431 pages=30-31 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 142 - Enseignement supérieur et recherche agricoles | 323 963 | 0 | \+3 724 | 327 687 | \+1,1 | 333 705 | -1,8 |
 | › 142_01 - Enseignement supérieur | 290 501 | -86 213 | -6 254 | 198 034 | -31,8 | 198 485 | -0,2 |
@@ -1979,7 +1979,7 @@ Les équipes de recherche des pays de l'Union et des pays associés se coordonne
 <!-- tableau id=p061-t130 pages=61 -->
 Historique des valeurs de l'indicateur :
 
-| Participations | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Participations | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 1,59 | 1,54 | 1,49 | 1,46 | 1,54 | 1,45 | -9 |
 | Nombre de participations des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 114 | 157 | 208 | 193 | 220 | 256 | 125 |
@@ -1987,7 +1987,7 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- tableau id=p061-t340 pages=61 -->
-| Coordination | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Coordination | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 2,03 | 2,36 | 2,36 | 2,3 | 2,4 | 2,3 | 12 |
 | Nombre de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 24 | 40 | 61 | 55 | 63 | 75 | 213 |
@@ -4085,7 +4085,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p112-t189 pages=112 -->
 VENTILATION DE LA DÉPENSE IMMOBILIÈRE
 
-|  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL › exécution 2016 › AE | TOTAL › exécution 2016 › CP |
+|  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL exécution 2016 › AE | TOTAL exécution 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Constructions et 1er équipement CPER | 16,66 | 13,22 | 15,90 | 43,96 | 1,18 | 0,95 | 141,93 | 86,72 | 175,69 | 144,84 |
 | Opérations hors CPER hors PPP | 0,51 | 0,95 | 0,78 | 1,05 |  |  | 3,65 | 3,76 | 4,94 | 5,76 |
@@ -8352,7 +8352,7 @@ Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalis�
 <!-- tableau id=p216-t705 pages=216 -->
 (du point de vue du contribuable)
 
-| Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche | Unité › ratio | 2014 Réalisation › >=1 | 2015 Réalisation › >=1 | 2016 Prévision PAP 2016 › >=1 | 2016 Prévision actualisée PAP 2017 › >=1 | 2016 Réalisation › >=1 | 2017 Cible PAP 2016 › >=1 |
+| Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche | Unité ratio | 2014 Réalisation › >=1 | 2015 Réalisation › >=1 | 2016 Prévision PAP 2016 › >=1 | 2016 Prévision actualisée PAP 2017 › >=1 | 2016 Réalisation › >=1 | 2017 Cible PAP 2016 › >=1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance de l'intensité en R&D des secteurs marchands | % | 1,9 | >=0 | >=0 | >=0 | >=0 | >=0 |
 <!-- /tableau -->
@@ -20561,7 +20561,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p517-t513 pages=517 -->
 AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectatio n sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommati on / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectatio n sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 180 074 745 | 0 | 0 | 172 274 745 | -7 800 000 | 180 074 745 | 0 | 166 665 873 | -13 408 872 |
 | Total |  | 180 074 745 | 0 | 0 | 172 274 745 | -7 800 000 | 180 074 745 | 0 | 166 665 873 | -13 408 872 |
@@ -20734,7 +20734,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p521-t298 pages=521 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consomma tion › (3) | CP › Ecart Consomma tion / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consomma tion (3) | CP › Ecart Consomma tion / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 7 630 000 | 0 | 0 | 7 630 000 | 0 | 7 630 000 | 0 | 7 363 909 | -266 091 |
 | Total |  | 7 630 000 | 0 | 0 | 7 630 000 | 0 | 7 630 000 | 0 | 7 363 909 | -266 091 |
@@ -20804,7 +20804,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p522-t678 pages=522 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 6 299 000 | 0 | 0 | 6 299 000 | 0 | 6 299 000 | 0 | 5 810 339 | -488 661 |
 | Total |  | 6 299 000 | 0 | 0 | 6 299 000 | 0 | 6 299 000 | 0 | 5 810 339 | -488 661 |
@@ -20903,7 +20903,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p525-t176 pages=525 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2016 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 152 756 714 | 0 | 0 | 144 956 714 | -7 800 000 | 152 756 714 | 0 | 140 536 177 | -12 220 537 |
 | Total |  | 152 756 714 | 0 | 0 | 144 956 714 | -7 800 000 | 152 756 714 | 0 | 140 536 177 | -12 220 537 |
@@ -20983,7 +20983,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p527-t176 pages=527 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNÉE 2016 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consom-mation › (3) | CP › Ecart Consom-mation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consom-mation (3) | CP › Ecart Consom-mation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 13 389 031 | 0 | 0 | 13 389 031 | 0 | 13 389 031 | 0 | 12 955 448 | -433 583 |
 | Total |  | 13 389 031 | 0 | 0 | 13 389 031 | 0 | 13 389 031 | 0 | 12 955 448 | -433 583 |

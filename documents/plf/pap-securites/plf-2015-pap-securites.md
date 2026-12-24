@@ -1127,7 +1127,7 @@ L’augmentation des crédits de paiement du PLF 2015 par rapport à la LFI 2014
 <!-- tableau id=p038-t143 pages=38 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Personnels administratifs | 12 805 |  | 177 |  | -83 | 12 899 | 652 844 440 |
@@ -1160,7 +1160,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs | 964 | 415 | 7,6 | 928 | 492 |  | 7,7 | -36 |
 | Personnels techniques | 201 | 77 | 6,8 | 332 | 189 |  | 6,1 | 131 |
@@ -1532,7 +1532,7 @@ Dans le cadre de sa reprise de maîtrise d’œuvre, la composante alphanumériq
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 15,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
 <!-- tableau id=p047-t582 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 5,1 | 0 | 0 | 0 | 0 | 0 |  | 5,1 |
 | + | 0,1 | 0 | 0,1 | 0,1 | 0,1 | 4,8 |  | 5,1 |
@@ -1550,7 +1550,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 <!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p048-t113 pages=48 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 0 | 0 | 0 |  | 5 |
 | + | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 4,6 |  | 5 |
@@ -1565,7 +1565,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 61,7 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p048-t321 pages=48 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 33,9 | 0 | 0 | 0 | 0 | 0,1 |  | 34 |
 | + | 7,6 | 1,6 | 1,6 | 1,7 | 1,8 | 19,7 |  | 34 |
@@ -1583,7 +1583,7 @@ L’opération de Montereau, dont le coût global est de 17 M€ TTC, correspond
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
 <!-- tableau id=p049-t113 pages=49 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 40,2 | 0 | 0 | 0 | 0 | 0,1 |  | 40,3 |
 | + | 7,7 | 1,8 | 1,9 | 2 | 2 | 24,9 |  | 40,3 |
@@ -1598,7 +1598,7 @@ L’opération de Montereau, dont le coût global est de 17 M€ TTC, correspond
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² de SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p049-t346 pages=49 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 8,5 | 0 | 0 | 0 | 0 | 0 |  | 8,5 |
 | + | 2 | 0,4 | 0,4 | 0,4 | 0,5 | 4,8 |  | 8,5 |
@@ -1613,7 +1613,7 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
 <!-- tableau id=p049-t579 pages=49 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 24,5 | 0 | 0 | 0 | 0 | 0 |  | 24,5 |
 | + | 0,8 | 0,1 | 0,2 | 0,2 | 0,2 | 23 |  | 24,5 |
@@ -1660,7 +1660,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2014
 <!-- tableau id=p051-t313 pages=51 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 804 563 919 | 183 440 590 | 114 310 000 | 43 964 218 | 462 849 111 |
 |  | 0 |  |  |  |
@@ -2003,7 +2003,7 @@ Crédits de paiement
 <!-- tableau id=p063-t410 pages=63 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ENSPolice - Ecole nationale supérieure de la police |  | 287 285 | 1 1 | 0 0 |  | 307 307 | 1 1 | 0 0 |  |  |  |  |
@@ -2377,7 +2377,7 @@ A l’intérieur du programme, les déversements internes sont matérialisés pa
 <!-- tableau id=p072-t157 pages=72 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre public et protection de la souveraineté | 1 145 223 | \+271 980 | \+61 963 | 1 479 166 | \+29,2 % |
 | 02 - Sécurité et paix publiques | 3 091 869 | \+717 626 | \+101 704 | 3 911 199 | \+26,5 % |
@@ -3418,7 +3418,7 @@ Pour réhabiliter le parc immobilier de la gendarmerie nationale, malgré un con
 <!-- tableau id=p101-t143 pages=101 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Personnels administratifs | 2 011 |  | -101 |  | -162 | 1 748 | 81 021 739 |
@@ -3733,7 +3733,7 @@ Partenaire : CENTOR 36 SNC
 <!-- tableau id=p108-t456 pages=108 unite="(en millions d’euros)" -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 37 | 0,6 | 0,6 | 0,6 | 0,6 | 16,9 |  | 56,4 |
 | + | 2,4 | 0,7 | 0,8 | 0,9 | 0,9 | 50,6 |  | 56,4 |
@@ -3763,7 +3763,7 @@ Modification du contrat  le contrat n’a pas été modifié depuis sa signature
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 109 -->
 
 <!-- tableau id=p109-t113 pages=109 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 36,6 | 0 | 0 | 0 | 0 | 2,5 |  | 39,1 |
 | + | 3,1 | 0,8 | 0,9 | 0,9 | 0,9 | 32,4 |  | 39,1 |
@@ -3790,7 +3790,7 @@ Partenaire : SAS CLAUDE DECAEN
 <!-- tableau id=p109-t479 pages=109 unite="(en millions d’euros)" -->
 Modification du contrat   Le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 68,4 | 0 | 0 | 0 | 0 | 5,2 |  | 73,6 |
 | + | 3,6 | 1,5 | 1,6 | 1,6 | 1,7 | 63,5 |  | 73,6 |
@@ -3822,7 +3822,7 @@ Partenaire : SATHONAY CAMP SEVICES SAS
 <!-- tableau id=p110-t198 pages=110 unite="(en millions d’euros)" -->
 Modification du contrat   Le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 185,2 | 0 | 0 | 0 | 0 | 53 |  | 238,2 |
 | + | 5,8 | 4,8 | 5 | 5,1 | 5,3 | 212,3 |  | 238,2 |
@@ -3849,7 +3849,7 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 <!-- tableau id=p110-t605 pages=110 unite="(en millions d’euros)" -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 21,3 | 0 | 0 | 0 | 0,2 | 6,4 |  | 27,8 |
 | + | 0,9 | 0,5 | 0,5 | 0,6 | 0,6 | 24,8 |  | 27,8 |
@@ -3879,7 +3879,7 @@ Partenaire : SA HLM ERILIA
 <!-- tableau id=p111-t362 pages=111 unite="(en millions d’euros)" -->
 Modification du contrat   le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 | 2016 | 2017 | 2018 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 48,3 | 0 | 0,1 | 0,4 | 0,4 | 17,2 |  | 66,4 |
 | + | 0 | 0 | 0,3 | 1,2 | 1,2 | 63,7 |  | 66,4 |
@@ -3907,7 +3907,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p112-t313 pages=112 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 602 691 378 | 203 379 156 | 21 923 382 | 11 056 286 | 366 332 554 |
 |  | 0 |  |  |  |
@@ -3923,7 +3923,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p112-t535 pages=112 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 82,7 % | 13,9 % | 1,7 % | 1,7 % |
 <!-- /tableau -->
@@ -4233,7 +4233,7 @@ La flèche rouge épaisse « entrante » formalise ici les déversements dont b�
 <!-- tableau id=p121-t157 pages=121 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre et sécurité publics | 3 191 536 | \+1 197 955 | \+99 957 | 4 489 447 | \+40,7 % |
 | 02 - Sécurité routière | 767 433 | \+302 624 | \+24 302 | 1 094 358 | \+42,6 % |
@@ -4710,7 +4710,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p134-t313 pages=134 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 9 103 911 | 9 103 911 | 0 | 0 | 0 |
 |  | 0 |  |  |  |
@@ -4726,7 +4726,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p134-t535 pages=134 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 79,7 % | 20,3 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -5078,7 +5078,7 @@ A l’intérieur du programme, les déversements internes sont matérialisés pa
 Premier ministre et 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action du programme 207. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p144-t206 pages=144 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 3 304 | -66 245 | \+69 640 | 6 699 | \+102,7 % |
 | 02 - Démarches interministérielles et communication | 20 068 | \+2 950 | \+22 795 | 45 813 | \+128,3 % |
@@ -5521,7 +5521,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p158-t254 pages=158 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 784 505 | 16 220 142 | 1 434 350 | 3 098 139 |  | 28 537 136 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 56 788 061 | 26 562 848 |  |  | 238 213 649 | 250 000 |
@@ -5535,7 +5535,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p158-t443 pages=158 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 784 505 | 15 670 897 | 7 134 350 | 3 098 139 |  | 33 687 891 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 85 873 503 | 17 498 502 |  |  | 258 234 745 | 250 000 |
@@ -5554,7 +5554,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p159-t255 pages=159 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 482 971 | 11 850 638 | 820 000 | 3 377 251 |  | 23 530 860 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 148 817 942 | 262 745 802 | 15 931 967 |  |  | 427 495 711 | 213 500 |
@@ -5568,7 +5568,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p159-t444 pages=159 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 482 971 | 11 850 638 | 7 932 256 | 3 377 251 |  | 30 643 116 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 148 817 942 | 95 745 802 | 15 267 764 |  |  | 259 831 508 | 213 500 |
@@ -5684,7 +5684,7 @@ Par lettre de mission en date du 19 septembre 2013 du directeur général de la 
 - le développement d’outils de visualisation des situations de crise, et d’anticipation : géo localisation des moyens mobilisés (territoriaux ou nationaux), intégration des données relatives aux phénomènes en cours et aux modélisations de leurs évolutions, partage des données d’information géographique … - la mise en place de capacités de projection (structures modulaires transportables). Les dépenses relatives au maintien en condition opérationnelle des avions de la sécurité civile évoluent également en 2015 par rapport aux montants inscrits en LFI 2014 : la DGSCGC avait en effet conclu un accord cadre à ce titre, dont l'exécution pour une première tranche ferme de 6 années a débuté le 1er octobre 2008. A l'approche de ce terme, l’évaluation menée a incité la direction à engager une procédure de dialogue compétitif pour l’ensemble de la flotte, hors Dash 8. Cette procédure doit s'achever par la notification du marché à la fin du mois d'octobre 2014. Le nouveau marché devrait permettre d’assurer la mise à niveau et la modernisation de la flotte tout en maîtrisant les coûts. Les dépenses de carburant aéronautique augmentent en revanche de 2 M€ en 2015 par rapport aux montants inscrits en LFI 2014. Il s'agit d'une prévision qui corrige la sous-dotation de ce poste au vu des dépenses exécutées en 2013, tout en prenant en compte la poursuite de la maîtrise du nombre des heures de vol. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p163-t467 pages=163 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Personnels administratifs | 123 |  | -4 |  | -1 | 118 | 7 884 542 |
@@ -5717,7 +5717,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p164-t137 pages=164 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs | 3 | 2 | 6 | 1 |  |  | 6 | -2 |
 | Personnels techniques | 12 | 10 | 5,9 | 4 |  |  | 5,9 | -8 |
@@ -6450,7 +6450,7 @@ En effet, l’activité des programmes 176 « Police nationale » de la mission 
 <!-- tableau id=p185-t157 pages=185 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention et gestion de crises | 33 688 | \+5 343 | \+766 | 39 796 | \+18,1 % |
 | 12 - Préparation et interventions spécialisées des moyens nationaux | 258 485 | \+1 170 | \+13 305 | 272 960 | \+5,6 % |

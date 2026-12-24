@@ -5908,7 +5908,7 @@ La pension majorée de référence a ainsi augmenté de 100 € par mois au 1er 
 <!-- tableau id=p310-t455 pages=310 -->
 Tableau n° 31 : pension liquidée au 1er septembre 2023 après une carrière complète de non-salarié agricole cotisée sur la base des assiettes minimales, avant et après revalorisation de la pension majorée de référence (en € par mois)
 
-| Durée › de la carrière comme chef › d’exploitation | 15ans › (nonéligible › au CD-RCO) › Avant | 15ans › (nonéligible › au CD-RCO) › Après | 27ans › Avant | 27ans › Après | 42 ans › (carrière complète) › Avant | 42 ans › (carrière complète) › Après |
+| Durée de la carrière comme chef d’exploitation | 15ans (nonéligible au CD-RCO) › Avant | 15ans (nonéligible au CD-RCO) › Après | 27ans › Avant | 27ans › Après | 42 ans (carrière complète) › Avant | 42 ans (carrière complète) › Après |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pension totale avant minima | 458 € | 458 € | 619 € | 619 € | 655 € | 655 € |
 | › Pension majorée de référence | 379 € | 479 € | 238 € | 338 € | 212 € | 312 € |

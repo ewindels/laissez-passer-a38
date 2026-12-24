@@ -95,7 +95,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Prévention des risques et lutte contre les |  | Ministre de l’écologie et du développement | 141 089 740 |  | 133 441 440 |  |  |  |
 |  | pollutions |  | durable |  |  |  |  |  |  |
@@ -110,7 +110,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 181 | Prévention des risques et lutte contre les pollutions | 177 220 497 | 141 089 740 | 2 348 500 | 173 112 997 | 133 441 440 | 47 348 500 |
 | › 01 | Prévention des risques technologiques et des pollutions | 70 901 725 | 61 920 000 |  | 67 670 560 | 63 920 000 |  |
@@ -1557,7 +1557,7 @@ Le système de mesure de la performance des réalisations de l'ADEME sera détai
 <!-- tableau id=p058-t628 pages=58 unite="(En milliers  d’euros)" -->
 FINANCEMENT DE L’ÉTAT
 
-| Action intéressée › ou nature de la dépense | Exécution 2005 | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 | Exécution 2005 › Crédits › de paiement | LFI 2006 | LFI 2006 › Autorisations › d’engagement | LFI 2006 | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 | PLF 2007 › Crédits › de paiement |
+| Action intéressée ou nature de la dépense | Exécution 2005 | Exécution 2005 › Autorisations d’engagement | Exécution 2005 | Exécution 2005 › Crédits de paiement | LFI 2006 | LFI 2006 › Autorisations d’engagement | LFI 2006 | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 |  | 41 815 |  | 39 525 | 7 000 |  | 18 500 |  | En 2007, la dotation budgétaire de l'ADEME est supprimée au profit de l'affectation à l'établissement de la totalité des produits de la TICGN et de la taxe sur les véhicules les plus polluants. |  |  |
 | › Subventions pour charges de service public | 41 815 |  | 39 525 |  | 7 000 |  | 18 500 |  |  |  |  |
@@ -1948,7 +1948,7 @@ TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 <!-- tableau id=p066-t171 pages=66 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévention des risques technologiques et des pollutions | 63 920 000 |  |  |  | \+159 272 881 |  | \+223 192 881 |  | \+203 333 122 |  |
 | Prévention des risques naturels | 29 410 000 |  |  |  | \+14 477 756 |  | \+43 887 756 |  | \+13 754 212 |  |
@@ -2544,7 +2544,7 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 <!-- tableau id=p091-t221 pages=91 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques |  | 41 996 000 | 41 996 000 |  | 36 686 800 | 36 686 800 |
 | 02 | Gouvernance dans le domaine de l’eau |  | 6 867 000 | 6 867 000 |  | 6 807 000 | 6 807 000 |
@@ -3642,7 +3642,7 @@ POLITIIQUES D’EQUIPEMENT
 <!-- tableau id=p119-t158 pages=119 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Préservation du bon état écologique de l’eau et des milieux aquatiques | 38 188 300 |  |  |  | \+101 374 729 |  | \+139 563 029 |  | \+117 550 972 |  |
 | Gouvernance dans le domaine de l’eau | 6 807 000 |  |  |  | \+11 150 984 |  | \+17 957 984 |  | \+21 377 617 |  |
@@ -4979,7 +4979,7 @@ ET DES POLLUTIONS
 <!-- tableau id=p162-t168 pages=162 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement durable | 19 652 289 |  | \+12 877 252 |  | -243 203 |  | \+32 286 338 |  | \+21 871 081 |  |
 | Connaissance environnementale | 3 080 992 |  | \+11 233 632 |  |  |  | \+14 314 624 |  | \+14 224 827 |  |

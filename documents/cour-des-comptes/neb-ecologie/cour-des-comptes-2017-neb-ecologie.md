@@ -668,7 +668,7 @@ Le taux de consommation des CP du programme 181 procède essentiellement d’un 
 <!-- tableau id=p036-t241 pages=36 -->
 Tableau n° 4 : Comparaison LPFP – Exécution 2017
 
-| En CP (M€) | Total › mission › 2017 |
+| En CP (M€) | Total mission › 2017 |
 | --- | --- |
 | Norme LPFP (a) | 7 862,15 |
 | Périmètre et transferts 2016 & 2017 (b) | -6,65 |

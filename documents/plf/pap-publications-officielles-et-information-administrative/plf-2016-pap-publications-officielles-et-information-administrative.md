@@ -307,7 +307,7 @@ Compte tenu de ce qui précède, les recettes attendues en 2016 sont de 197 M �
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t247 pages=14 -->
-| Programme |  |  | Crédits | Crédits › Autorisations › d’engagement |  |  |  | Crédits › de paiement | de paiement | Emplois | Emplois › ETPT | (*) |  |  |  |
+| Programme |  |  | Crédits | Crédits › Autorisations d’engagement |  |  |  | Crédits de paiement | de paiement | Emplois | Emplois › ETPT | (*) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Édition et diffusion |  |  |  | 70 444 570 |  |  |  | 58 253 501 |  |  |  |  |  |  |  |
 | Pilotage et ressources humaines |  |  |  | 122 338 725 |  |  |  | 123 525 802 |  |  |  |  | 785 |  |  |
@@ -441,7 +441,7 @@ Le programme 623 bénéficie quant à lui des déversements du programme 624 et 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p019-t258 pages=19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P623 – Édition et diffusion | 58 254 | 0 | \+98 314 | 156 567 | \+168,8 % |
 | › P623_01 – Diffusion légale | 7 500 | \+3 931 | \+24 854 | 36 285 | \+383,8 % |

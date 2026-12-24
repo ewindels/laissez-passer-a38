@@ -1881,7 +1881,7 @@ MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
 <!-- tableau id=p084-t219 pages=84 unite="(en euros)" -->
 Annexe n° 3 :  Les décrets de transfert et de virement
 
-| Référence du décret › Décret n° 2018- | Nature | Motif › transfert à destination du programme 302 Facilitation et sécurisation des échanges de la | Programme | T2 | HT2 |
+| Référence du décret › Décret n° 2018- | Nature | Motif transfert à destination du programme 302 Facilitation et sécurisation des échanges de la | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
 | 641 du 20 juillet 2018 | transfert | mission Gestion des finances publiques et des ressources humaines : facturation de prestations d'hébergement informatique | 214 |  | -331 883 |
 | Décret n° 2018-663 du 26 juillet 2018 | transfert | transfert en provenance du programme 148 Fonction publique de la mission Gestion des finances publiques et des ressources humaines destiné au financement de l'apprentissage dans la fonction publique | 140 |  | 1 147 917 |
@@ -2124,7 +2124,7 @@ Tableau n° 36 : Objectifs et indicateurs représentatifs de la mission dans le 
 <!-- tableau id=p094-t223 pages=94 -->
 Tableau n° 37 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2018
 
-| Objectif › Objectif MEC.1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire | Indicateurs dits « représentatifs » de la mission › Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun – enseignement privé › Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun dans l'enseignement public | Référence (PAP 2018) › P139.1.2 › P141.1.1 | Réalisation 2016 › non renseigné | Cible 2020 (PAP 2018) › non renseigné |
+| Objectif › Objectif MEC.1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire | Indicateurs dits « représentatifs » de la mission › Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun – enseignement privé › Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun dans l'enseignement public | Référence (PAP 2018) › P139.1.2 › P141.1.1 | Réalisation 2016 non renseigné | Cible 2020 (PAP 2018) non renseigné |
 | --- | --- | --- | --- | --- |
 | Objectif MEC.2 Conduire le maximum de jeunes aux compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants | Taux d'accès au diplôme national du brevet (DNB) | MEC.2.1 Indicateur de mission. | 84,5 | 89 |
 | › | Taux d'accès au baccalauréat | MEC.2.2 Indicateur de mission | 78,8 | 82 |

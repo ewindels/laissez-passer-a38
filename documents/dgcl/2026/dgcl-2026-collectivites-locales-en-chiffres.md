@@ -1963,7 +1963,7 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 <!-- tableau id=p042-t096 pages=42 -->
 Les dépenses(a) des administrations publiques en 2024 (en milliards d’euros)
 
-|  | Administrations › publiques › centrales | Administrations › publiques › locales | Administrations › de sécurité › sociale | Ensemble des › administrations › publiques(b) |
+|  | Administrations › publiques › centrales | Administrations › publiques › locales | Administrations › de sécurité sociale | Ensemble des administrations publiques(b) |
 | --- | --- | --- | --- | --- |
 | Total des dépenses | 670,3 | 329,7 | 778,4 | 1 671,8 |
 | Services généraux | 160,0 | 62,9 | 7,9 | 181,1 |
@@ -1987,7 +1987,7 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020 (à la différen
 <!-- tableau id=p042-t334 pages=42 -->
 Poids relatif des dépenses par fonction en 2024 (en %)
 
-|  | Administrations › publiques › centrales | Administrations › publiques › locales | Administrations › de sécurité › sociale | Ensemble des › administrations › publiques |
+|  | Administrations › publiques › centrales | Administrations › publiques › locales | Administrations › de sécurité sociale | Ensemble des administrations publiques |
 | --- | --- | --- | --- | --- |
 | Total des dépenses | 100,0 | 100,0 | 100,0 | 100,0 |
 | Services généraux | 23,9 | 19,1 | 1,0 | 10,8 |
@@ -5475,7 +5475,7 @@ EQTP concernent les agents sur toute l’année.
 <!-- tableau id=p114-t086 pages=114 -->
 Salaires nets mensuels moyens en équivalent temps plein en 2024
 
-|  | Effectifs en équivalent temps › plein annualisés › Volume total (en milliers) | Effectifs en équivalent temps › plein annualisés › Répartition (en %) | Salaires nets › moyens (en euros) | Évolution des salaires nets › moyens › en euros en euros courants constants (en %) (en %) |
+|  | Effectifs en équivalent temps plein annualisés › Volume total (en milliers) | Effectifs en équivalent temps plein annualisés › Répartition (en %) | Salaires nets moyens (en euros) | Évolution des salaires nets moyens en euros en euros courants constants (en %) (en %) |
 | --- | --- | --- | --- | --- |
 | Ensemble | 1 775,9 | 100,0 | 2 317 | 3,3 1,3 |
 | Fonctionnaires | 1 342,5 | 75,6 | 2 383 | 3,4 1,4 |
@@ -5503,7 +5503,7 @@ Salaires nets mensuels moyens en équivalent temps plein en 2024
 <!-- tableau id=p114-t375 pages=114 -->
 Rémunérations nettes mensuelles moyennes des personnes en place en équivalent temps plein en 2024
 
-|  | Effectifs en équivalent temps plein annualisés(a) › Volume total (en milliers) | Effectifs en équivalent temps plein annualisés(a) › Répartition (en %) | RMPP(b) nette › moyenne 2024 (en euros) | Évolution de la RMPP nette moyenne › en euros courants (en %) | Évolution de la RMPP nette moyenne › en euros constants (en %) |
+|  | Effectifs en équivalent temps plein annualisés(a) › Volume total (en milliers) | Effectifs en équivalent temps plein annualisés(a) › Répartition (en %) | RMPP(b) nette moyenne 2024 (en euros) | Évolution de la RMPP nette moyenne › en euros courants (en %) | Évolution de la RMPP nette moyenne › en euros constants (en %) |
 | --- | --- | --- | --- | --- | --- |
 | Ensemble | 1 217,1 | 100,0 | 2 390 | 4,3 | 2,2 |
 | Fonctionnaires | 1 039,0 | 85,4 | 2 414 | 4,2 | 2,1 |

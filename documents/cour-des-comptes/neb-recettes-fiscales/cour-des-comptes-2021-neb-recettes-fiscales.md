@@ -1907,7 +1907,7 @@ Source : documents budgétaires, synthèse Cour des comptes
 <!-- tableau id=p075-t238 pages=75 -->
 Tableau n° 28 : prévision et exécution des autres recettes fiscales en 2021 (Md€)
 
-| Exéc. › 2020 | PLF › 2021 | LFI › 2021 | LFR › I | LFR › II | Exéc. Écart à En % › 2021 | Exéc. Écart à En % › la LFI |  | Écart En à la › % LFR2 |  | Écart 2021 › /2020 | En % › /2020 |
+| Exéc. › 2020 | PLF › 2021 | LFI › 2021 | LFR › I | LFR › II | Exéc. Écart à En % › 2021 | Exéc. Écart à En % › la LFI |  | Écart En à la % LFR2 |  | Écart 2021 › /2020 | En % › /2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25,0 | 51,2 | 51,1 | 51,1 | 54,8 | 56,9 | 5,8 | 11% | 2,1 | 4 % | 31,9 | 128% |
 <!-- /tableau -->
@@ -1955,7 +1955,7 @@ En revanche, les recettes des taxes intérieures sur les consommations finales d
 <!-- tableau id=p077-t210 pages=77 -->
 Tableau n° 30 : impôts dont le produit a été touché par la crise sanitaire (en Md€ sauf indication contraire)
 
-| Libellé | 2020 | 2021 | Évolution › En › Md€ | Évolution › En % |
+| Libellé | 2020 | 2021 | Évolution › En Md€ | Évolution › En % |
 | --- | --- | --- | --- | --- |
 | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 0,8 | 1,0 | 0,2 | 30,5 % |
 | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 3,2 | 5,2 | 2,0 | 60,4 % |

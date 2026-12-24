@@ -436,7 +436,7 @@ Concernant la restitution des revenus sur les titres grecs détenus au titre du 
 <!-- tableau id=p024-t186 pages=24 -->
 ACTION N° 01
 
-| Versement de la France à la Grèce au titre de la restitution à cet État des revenus › Banque de France sur les titres grecs détenus en compte › (y.c. FDC et ADP) | Versement de la France à la Grèce au titre de la restitution à cet État des revenus › Banque de France sur les titres grecs détenus en compte › Prévision LFI › Titre 2 Autres titres | Versement de la France à la Grèce au titre de la restitution à cet État des revenus › propre › Total | Versement de la France à la Grèce au titre de la restitution à cet État des revenus › Réalisation › Titre 2 | perçus par la › Autres titres | Total |
+| Versement de la France à la Grèce au titre de la restitution à cet État des revenus › Banque de France sur les titres grecs détenus en compte › (y.c. FDC et ADP) | Versement de la France à la Grèce au titre de la restitution à cet État des revenus › Banque de France sur les titres grecs détenus en compte › Prévision LFI › Titre 2 Autres titres | Versement de la France à la Grèce au titre de la restitution à cet État des revenus › propre › Total | Versement de la France à la Grèce au titre de la restitution à cet État des revenus › Réalisation › Titre 2 | perçus par la Autres titres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement Crédits de paiement | 123 500 000 | 123 500 000 |  |  |  |
 <!-- /tableau -->

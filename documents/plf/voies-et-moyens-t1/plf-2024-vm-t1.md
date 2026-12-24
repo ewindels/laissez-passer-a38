@@ -3085,7 +3085,7 @@ Secteur social
 <!-- entete-page: 118 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p118-t128 pages=118 -->
-| Catégorie juridique Bénéficiaire / Taxe - Contribution exceptionnelle des organismes complémentaires en santé aux dépenses › liées à la gestion de l'épidémie de Covid-19 Art. 3 et 10 du PLFSS 2021 | Exécution 2022 Néant | Prévision 2023 Néant | Prévision 2024 Néant |
+| Catégorie juridique Bénéficiaire / Taxe - Contribution exceptionnelle des organismes complémentaires en santé aux dépenses liées à la gestion de l'épidémie de Covid-19 Art. 3 et 10 du PLFSS 2021 | Exécution 2022 Néant | Prévision 2023 Néant | Prévision 2024 Néant |
 | --- | --- | --- | --- |
 | - Droit de licence sur la rémunération des débitants de tabacs Art. L. 568 du CGI et art. L.131-8 du Code de la sécurité sociale | 369 331 | 369 331 | 364 506 |
 | Organisme mutualiste | Néant | Néant | Néant |

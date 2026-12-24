@@ -588,7 +588,7 @@ Or, au fur et à mesure de l’envolée du coût de la mesure (entre 2012 et 201
 <!-- tableau id=p024-t245 pages=24 -->
 Tableau n° 4 :  Contributions prévisionnelles au financement de la R2F
 
-| En M€ (hors frais de › gestion) | 2012 › PLF | 2012 › Annexe financière | 2013 › PLF | 2013 › Annexe financière | 2014 › PLF | 2014 › Annexe financière | 2015 › PLF | 2015 › Annexe financière |
+| En M€ (hors frais de gestion) | 2012 › PLF | 2012 › Annexe financière | 2013 › PLF | 2013 › Annexe financière | 2014 › PLF | 2014 › Annexe financière | 2015 › PLF | 2015 › Annexe financière |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution Etat | 38 |  | 51 |  | 70,59 |  | 80 | 100 |
 | Contribution FPSPP | 38 | 9 | 85 | 118,5 | 84,11 | 113 | 132 | 100 |
@@ -864,7 +864,7 @@ Les reliquats sur les exercices antérieurs sont importants, comme le montre le 
 <!-- tableau id=p033-t327 pages=33 -->
 Tableau n° 10 :  Contribution du FSE à l’assistance technique
 
-| En M€ | Crédits ouverts 2014 (AE / CP) | Crédits ouverts 2015 (AE / CP) | AE | Reliquats sur exercices › antérieurs en 2015 | Reliquats sur exercices › antérieurs en 2015 › CP |
+| En M€ | Crédits ouverts 2014 (AE / CP) | Crédits ouverts 2015 (AE / CP) | AE | Reliquats sur exercices antérieurs en 2015 | Reliquats sur exercices antérieurs en 2015 › CP |
 | --- | --- | --- | --- | --- | --- |
 | FSE-AT | 16,84 | 6,45 |  | 15,71 | 27,76 |
 <!-- /tableau -->
@@ -1177,7 +1177,7 @@ Les dépenses de fonctionnement hors personnel (catégorie 31) sont en augmentat
 <!-- tableau id=p044-t194 pages=44 -->
 Tableau n° 16 :  Evolution des dépenses de fonctionnement hors personnel
 
-| En M€ (en CP) | 2012 › exécution | 2013 › exécution | 2014 › exécution | 2015 › LFI | 2015 › exécution |
+| En M€ (en CP) | 2012 exécution | 2013 exécution | 2014 exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- | --- |
 | A périmètre courant | 139,09 | 131,66 | 88,71 | 121,97 | 93,30 |
 | A périmètre constant | 139,09 | 131,66 | 129,78 | 121,97 | 131,58 |
@@ -1194,7 +1194,7 @@ Pour mesurer les efforts de réduction des dépenses, il convient de neutraliser
 <!-- tableau id=p044-t426 pages=44 -->
 Tableau n° 17 :  Evolution des dépenses de fonctionnement (hors personnel et hors FSE)
 
-| En M€ (en CP) | 2012 › exécution | 2013 › exécution | 2014 › exécution | 2015 › exécution |
+| En M€ (en CP) | 2012 exécution | 2013 exécution | 2014 exécution | 2015 exécution |
 | --- | --- | --- | --- | --- |
 | A périmètre courant | 129,70 | 119,87 | 76,18 | 74,28 |
 | A périmètre constant | 129,70 | 119,87 | 117,24 | 112,56 |
@@ -1310,7 +1310,7 @@ En 2015, les dépenses d’intervention ont progressé de 19,5 % (+ 1,576 Md€)
 <!-- tableau id=p048-t194 pages=48 -->
 Tableau n° 21 :  Evolution des dépenses d’intervention par type de dépenses
 
-| En M€ | 2012 › exécution | 2013 › exécution | 2014 › exécution | 2015 › LFI | 2015 › exécution |
+| En M€ | 2012 exécution | 2013 exécution | 2014 exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 4 598,80 | 4 893,26 | 3 697,19 | 4 294,40 | 4 427,17 |
 | Dépenses discrétionnaires | 3 257,64 | 3 147,44 | 4 374,06 | 4 582,35 | 5 220,82 |
@@ -2191,7 +2191,7 @@ Les dépenses d’investissement représentent chaque année une très faible pa
 <!-- tableau id=p078-t592 pages=78 -->
 Tableau n° 36 :  Evolution des dépenses d’investissement
 
-| En Md€ | 2013 › exécution | 2014 › exécution | 2015 › LFI | 2015 › exécution |
+| En Md€ | 2013 exécution | 2014 exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- |
 | AE | 0,005 | 0,004 | 0,000 | 0,003 |
 | CP | 0,005 | 0,004 | 0,000 | 0,004 |
@@ -2226,7 +2226,7 @@ Les trois principaux opérateurs rattachés à la mission sont Pôle emploi, le 
 <!-- tableau id=p080-t206 pages=80 -->
 Tableau n° 37 : Opérateurs bénéficiaires de crédits de la mission Travail et emploi (LFI 2015)
 
-| CP en M€ |  | Programme › de › rattachement | Subventions de fonctionnement | Subventions de fonctionnement | Transferts |  | Observations |
+| CP en M€ |  | Programme de rattachement | Subventions de fonctionnement | Subventions de fonctionnement | Transferts |  | Observations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ASP* | 102 |  | 43,36 |  | 3 617,50 |  | Tutelle principale : ministère chargé de l’agriculture |
 | + | 103 |  |  |  | 173,82 |  |  |

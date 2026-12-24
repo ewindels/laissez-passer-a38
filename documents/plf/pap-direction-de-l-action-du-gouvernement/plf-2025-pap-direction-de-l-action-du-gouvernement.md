@@ -522,7 +522,7 @@ Les ETPT évoluent à la hausse de 15,67 ETPT, du fait d’une promotion à 70 �
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p018-t169 pages=18 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 – Coordination du travail gouvernemental | LFI 2024 | 881 693 809 |  | 37 572 397 | 917 433 848 |  | 37 572 397 |
 | + | PLF 2025 | 909 249 251 | \+3,13 % | 57 282 000 | 924 329 528 | \+0,75 % | 57 282 000 |
@@ -1639,7 +1639,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p046-t331 pages=46 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 293 331 006 |  | 293 331 006 |  |
 | + | PLF 2025 | 300 025 769 |  | 300 025 769 |  |
@@ -1998,7 +1998,7 @@ Au titre de la participation à l’effort de maîtrise des dépenses publiques,
 <!-- tableau id=p055-t367 pages=55 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 3 173,00 | 3 221,00 | \+43,00 | 0,00 | -23,00 | \+28,00 | \+47,00 | -19,00 |
 | Total | 3 173,00 | 3 221,00 | \+43,00 | 0,00 | -23,00 | \+28,00 | \+47,00 | -19,00 |
@@ -3417,7 +3417,7 @@ Les principales activités de l’INSP sont détaillées dans le volet Opérateu
 <!-- tableau id=p095-t199 pages=95 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Grande Chancellerie de la Légion d'Honneur (P129) | 31 037 854 | 31 037 854 | 31 500 000 | 31 500 000 |
 | › Subvention pour charges de service public | 27 800 995 | 27 800 995 | 28 506 693 | 28 506 693 |
@@ -3440,7 +3440,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p095-t529 pages=95 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Grande Chancellerie de la Légion d'Honneur | 5 |  | 363 |  |  |  | 3 |  | 363 |  |  |  |
 | IHEDN - Institut des hautes études de Défense nationale | 14 |  | 71 | 4 |  | 4 | 15 |  | 66 | 2 |  | 2 |
@@ -3549,7 +3549,7 @@ Des projets technologiques ont été mis en place en 2024 pour prendre en compte
 <!-- tableau id=p098-t603 pages=98 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 31 038 | 31 038 | 31 500 | 31 500 |
 | Subvention pour charges de service public | 27 801 | 27 801 | 28 507 | 28 507 |
@@ -3630,7 +3630,7 @@ S’agissant du volet européen et international, l’objectif est de renforcer 
 <!-- tableau id=p100-t534 pages=100 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 7 865 | 7 865 | 7 565 | 7 565 |
 | Subvention pour charges de service public | 7 865 | 7 865 | 7 565 | 7 565 |
@@ -3717,7 +3717,7 @@ Après la suppression des affectations directes dans les grands corps, après la
 <!-- tableau id=p102-t414 pages=102 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 40 137 | 40 137 | 40 630 | 40 630 |
 | Subvention pour charges de service public | 40 137 | 40 137 | 40 630 | 40 630 |
@@ -3739,7 +3739,7 @@ L’écart entre le montant des autres financements de l’État indiqué dans l
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
 <!-- tableau id=p103-t172 pages=103 unite="(en ETPT)" -->
-|  | LFI 2024 › (1) | PLF 2025 |
+|  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 470 | 470 |
 | › – sous plafond | 455 | 455 |
@@ -3771,7 +3771,7 @@ L’année 2024 a été marquée par l’élection d’un nouveau président de 
 <!-- tableau id=p104-t217 pages=104 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 2 907 | 2 907 | 2 907 | 2 907 |
 | Subvention pour charges de service public | 2 907 | 2 907 | 2 907 | 2 907 |
@@ -5010,7 +5010,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p133-t380 pages=133 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 63 729 867 |  | 63 729 867 |  |
 | + | PLF 2025 | 68 055 039 |  | 68 055 039 |  |
@@ -5162,7 +5162,7 @@ Le schéma d’emplois de l’ARCOM est nul.
 <!-- tableau id=p138-t193 pages=138 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 731,00 | 753,00 | 0,00 | 0,00 | 0,00 | \+22,00 | \+13,00 | \+9,00 |
 | Total | 731,00 | 753,00 | 0,00 | 0,00 | 0,00 | \+22,00 | \+13,00 | \+9,00 |

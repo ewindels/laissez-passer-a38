@@ -3096,7 +3096,7 @@ Tableaux des effectifs au 31/12/2025 pour URACTI, GNVAC et agents de contrôle d
 Source : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de contrôle des unités territoriales, dont RUC inspectant Poids des ETPT consacrés à la LTI : évaluation sommaire basée sur le poids des suites à intervention relevant de la LTI – valeur indicative Masse salariale avec CAS : source DRH base 31/12/2025
 
 <!-- tableau id=p137-t268 pages=137 -->
-| Effectifs URACTI | 2025 › eff.phys | ETPT | poids des ETPT consacrés à LTI (100 %) | masse salariale (avec CAS) consacrée à LTI |
+| Effectifs URACTI | 2025 eff.phys | ETPT | poids des ETPT consacrés à LTI (100 %) | masse salariale (avec CAS) consacrée à LTI |
 | --- | --- | --- | --- | --- |
 | TOTAL | 111,00 | 102,20 | 102,20 | 9 091 957,11 |
 | Source : DGT (enquête flash | effectifs), effectifs au 31/12/2025, agents de contrôle des unités régionales URACTI, dont RUC inspectant |  |  |  |

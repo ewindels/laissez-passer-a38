@@ -653,7 +653,7 @@ Les dépenses publiques françaises (58,3 % du PIB) en 2022 sont supérieures de
 <!-- tableau id=p033-t301 pages=33 -->
 Tableau n° 5 : dépenses publiques de la France par rapport à la moyenne de la zone euro ainsi qu’aux principaux pays européens (en % du PIB, en 2022)
 
-|  | Dépenses publiques | Dépenses de › protection › sociale | Dépenses publiques › de retraite › (hors invalidité) | Écart à la moyenne zone euro › En % du PIB national | Écart à la moyenne zone euro › En Md€ |
+|  | Dépenses publiques | Dépenses de protection sociale | Dépenses publiques de retraite (hors invalidité) | Écart à la moyenne zone euro › En % du PIB national | Écart à la moyenne zone euro › En Md€ |
 | --- | --- | --- | --- | --- | --- |
 | Zone Euro | 50,2 % | 19,9 % | 11,0 % |  |  |
 | Allemagne | 49,5 % | 20,4 % | 9,7 % | - 1,3 | - 51,4 Md€ |
@@ -741,7 +741,7 @@ Des nombreuses études ont cependant essayé d’isoler un lien de causalité en
 <!-- tableau id=p038-t165 pages=38 -->
 Tableau n° 6 : effet à court terme des réformes visant à augmenter l’âge minimal de départ à la retraite ou l’âge permettant de bénéficier d’une pré-retraite, selon différentes études économiques, en points de pourcentage
 
-|  | Probabilité d'être… › … en retraite | Probabilité d'être… › … en emploi | Probabilité d'être… › … au chômage | Probabilité d'être… › … dans une autre › situation (invalidité, › maladie, inactivité) |
+|  | Probabilité d'être… › … en retraite | Probabilité d'être… › … en emploi | Probabilité d'être… › … au chômage | Probabilité d'être… › … dans une autre situation (invalidité, maladie, inactivité) |
 | --- | --- | --- | --- | --- |
 | Allemagne (60→ 63 ans) |  |  |  |  |
 | › Femmes57 | - 25 | \+ 14 | \+ 5 | \+ 6 |

@@ -526,7 +526,7 @@ Les dépenses d'intervention, d'un montant d’environ 8 Md€ en CP en  LFI 201
 <!-- tableau id=p022-t275 pages=22 -->
 Après une forte diminution des dépenses d'intervention entre 2010 et 2012, de l’ordre de 30 %, malgré la dégradation du contexte économique, une remontée a été amorcée en 2013 (+ 2%).
 
-| Dépenses › d'intervention | 2009 › CP | 2010 › CP | 2011 › CP | 2012 › CP | 2013 › CP |
+| Dépenses d'intervention | 2009 › CP | 2010 › CP | 2011 › CP | 2012 › CP | 2013 › CP |
 | --- | --- | --- | --- | --- | --- |
 | P 102 | 4 764 149 323 | 5 801 952 185 | 4 695 618 684 | 4 121 049 853 | 4 214 797 706 |
 | P 103 | 6 555 326 759 | 5 815 662 180 | 4 561 234 010 | 3 730 123 703 | 3 654 943 687 |

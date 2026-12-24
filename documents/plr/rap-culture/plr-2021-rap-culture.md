@@ -2356,7 +2356,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p065-t491 pages=65 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | CAPA - Cité de l'architecture et du patrimoine | 11 | 123 | 2 | 2 | 0 | 0 |
 | + | 12 | 130 | 0 | 0 | 0 | 0 |
@@ -2391,7 +2391,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- entete-page: 66 Patrimoines Programme n° 175 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation2021 › MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | ETPT rémunéréspar › ce programme ou d'autres › programmes 57 61 58 | ETPT rémunérés par les opérateurs › sous plafond * › 61 61 59 | ETPT rémunérés par les opérateurs › hors plafond › 18 13 5 0 0 0 18 14 4 | ETPT rémunérés par les opérateurs › dont contrats aidés › 18 13 5 0 0 0 18 14 4 | ETPT rémunérés par les opérateurs › dont apprentis › 18 13 5 0 0 0 18 14 4 | ETPT rémunérés › par d'autres collectivités › 0 0 0 |
+| Opérateur › Réalisation 2020 Prévision 2021 Réalisation2021 › MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | ETPT rémunéréspar ce programme ou d'autres programmes 57 61 58 | ETPT rémunérés par les opérateurs › sous plafond * › 61 61 59 | ETPT rémunérés par les opérateurs › hors plafond › 18 13 5 0 0 0 18 14 4 | ETPT rémunérés par les opérateurs › dont contrats aidés › 18 13 5 0 0 0 18 14 4 | ETPT rémunérés par les opérateurs › dont apprentis › 18 13 5 0 0 0 18 14 4 | ETPT rémunérés par d'autres collectivités › 0 0 0 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Musée d'Orsay et musée de l'Orangerie | 13 | 596 | 19 | 1 | 14 | 0 |
 | + | 12 | 664 | 0 | 0 | 0 | 0 |
@@ -9084,7 +9084,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p226-t312 pages=226 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CND - Centre national de la danse | Réalisation 2020 | 0 | 96 | 9 | 1 | 0 | 0 |
 | + | Prévision 2021 | 0 | 99 | 0 | 0 | 0 | 0 |
@@ -13476,7 +13476,7 @@ Après correction des erreurs d’imputation, le montant réel des dépenses des
 <!-- tableau id=p320-t513 pages=320 -->
 La répartition de ces crédits est la suivante :
 
-| Subventions pour charges de service public (cat. 32) › en € | LFI 2021 › AE=CP | Exécution 2021 › AE | Exécution 2021 › CP |
+| Subventions pour charges de service public (cat. 32) en € | LFI 2021 › AE=CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- |
 | Écoles nationales supérieures d'architecture | 47 542 098 | 47 629 133 | 47 629 056 |
 | École du Louvre | 1 590 181 | 1 589 601 | 1 589 601 |
@@ -13555,7 +13555,7 @@ Après retraitements des erreurs d’imputations, le montant des dépenses de tr
 <!-- tableau id=p322-t442 pages=322 -->
 La répartition de ces crédits est la suivante :
 
-| Dépenses d'intervention de catégorie 61 › en € | LFI 2021 › AE=CP | Exécution 2021 › AE | Exécution 2021 › CP |
+| Dépenses d'intervention de catégorie 61 en € | LFI 2021 › AE=CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- |
 | Bourses sur critères sociaux (y compris aide au mérite) | 25 056 222 | 36 340 000 | 36 340 000 |
 | Frais de gestion CNOUS | 450 127 | 658 647 | 658 647 |
@@ -13584,7 +13584,7 @@ Après correction des erreurs d’imputation, le montant réel des dépenses d�
 <!-- tableau id=p323-t284 pages=323 -->
 La répartition de ces crédits est la suivante :
 
-| Dépenses d'intervention hors bourses › en € | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP |
+| Dépenses d'intervention hors bourses en € | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- | --- |
 | Dépenses d'intervention déconcentrées en fonctionnement | 49 120 174 | 48 967 714 | 47 335 657 | 46 212 923 |
 | › Arts plastiques | 15 610 000 | 15 610 000 | 17 277 230 | 17 277 230 |
@@ -13707,7 +13707,7 @@ L’année 2021 étant la première année d’existence du nouveau programme 36
 <!-- tableau id=p326-t140 pages=326 -->
 0,49 M€ en AE=CP ont été exécutés par erreur en catégorie 31 alors qu’il s’agissait de dépenses d’intervention :
 
-| Erreurs d'imputation cat. 31 à ré-imputer en T6 › en € | Exécution 2021 › AE | Exécution 2021 › CP |
+| Erreurs d'imputation cat. 31 à ré-imputer en T6 en € | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- |
 | Pratiques artistiques & culturelles en temps scolaire | 24 711 | 16 846 |
 | Pratiques artistiques & culturelles hors temps scolaire | 5 524 | 4 300 |
@@ -13733,7 +13733,7 @@ L’année 2021 étant la première année d’existence du nouveau programme 36
 <!-- tableau id=p326-t491 pages=326 -->
 3,8 M€ en AE=CP ont été exécutés par erreur en catégorie 32 :
 
-| Erreurs d'imputation cat. 32 à ré-imputer en T6 › en € | Exécution 2021 › AE | Exécution 2021 › CP |
+| Erreurs d'imputation cat. 32 à ré-imputer en T6 en € | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- |
 | Nuit de la lecture 2022 - CNL | 400 000 | 400 000 |
 | Total au titre de l'éducation artistique et culturelle des enfants et des jeunes | 400 000 | 400 000 |
@@ -13765,7 +13765,7 @@ Après correction des erreurs d’imputation aucune dépense n’a été exécut
 Après correction des erreurs d’imputation, le montant réel des dépenses des crédits versés au titre de la subvention de fonctionnement s’élève à 5,12 M€ en AE=CP.  La répartition de ces crédits est la suivante :
 
 <!-- tableau id=p327-t180 pages=327 -->
-| Subventions pour charges de service public (cat. 32) › en € | LFI 2021 › AE=CP | Exécution 2021 › AE | Exécution 2021 › CP |
+| Subventions pour charges de service public (cat. 32) en € | LFI 2021 › AE=CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- |
 | Gratuité d'accès des enseignants aux établissements culturels patrimoniaux | 4 000 000 | 3 839 999 | 3 839 999 |
 | Fonds de sécurisation des sites | - | 1 282 691 | 1 282 691 |
@@ -13791,7 +13791,7 @@ Après correction des erreurs d’imputation, le montant réel des dépenses d�
 <!-- tableau id=p327-t625 pages=327-328 -->
 La répartition de ces crédits est la suivante :
 
-| Dépenses d'intervention de l'action 2 › (M€) | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP |
+| Dépenses d'intervention de l'action 2 (M€) | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- | --- |
 | Pratiques artistiques et culturelles en temps scolaire | 24 541 667 | 24 541 667 | 24 555 470 | 24 546 096 |
 | Pratiques artistiques et culturelles hors temps scolaire | 14 091 667 | 14 091 667 | 25 573 528 | 25 598 721 |
@@ -14432,7 +14432,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p344-t676 pages=344 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome | 0 | 44 | 0 | 0 | 0 | 0 |
 | + | 0 | 47 | 0 | 0 | 0 | 0 |
@@ -14448,7 +14448,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- entete-page: PLR 2021 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 345 -->
 
 <!-- tableau id=p345-t114 pages=345 -->
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation2021 | ETPT rémunéréspar › ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur › Réalisation 2020 Prévision 2021 Réalisation2021 | ETPT rémunéréspar ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | programmes 17 | 40 | 2 | 0 | 0 | 0 |
 | CNSMD Lyon - Conservatoire national supérieur de musique et de danse de | 0 | 202 | 1 | 0 | 0 | 0 |
@@ -18608,7 +18608,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p441-t321 pages=441 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | Réalisation 2020 | 0 | 114 | 3 | 3 | 0 | 0 |
 | + | Prévision 2021 | 0 | 125 | 4 | 0 | 4 | 0 |

@@ -2372,7 +2372,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p069-t189 pages=69 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFA - Agence française de l'adoption | Réalisation 2020 | 0 | 24 | 9 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 30 | 15 | 0 | 0 | 0 |
@@ -3398,7 +3398,7 @@ Données CNAF – rupture de série en 2016
 <!-- tableau id=p099-t684 pages=99 -->
 Le tableau ci-dessous détaille l’évolution du nombre d’allocataires au 31 décembre, ainsi que le montant moyen d’AAH versée :
 
-| Déterminants de dépenses | 2012 › (constaté) | 2013 › (constaté) | 2014 › (constaté) | 2015 › (constaté) | 2016 › (constaté) | 2017 › (constaté) | 2018 › (constaté) | 2019 › (constaté) | 2020 › (constaté) | 2021 › Prévisions * |
+| Déterminants de dépenses | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (constaté) | 2016 (constaté) | 2017 (constaté) | 2018 (constaté) | 2019 (constaté) | 2020 (constaté) | 2021 › Prévisions * |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au 31/12 | 973 900 | 1 000 200 | 1 024 200 | 1 044 600 | 1 066 100 | 1 102 800 | 1 135 100 | 1 201 004 | 1 226 843 | 1 252 000 |
 | Montant moyen mensuel de l'allocation | 637 | 655 | 664 | 678 | 682 | 683 | 685 | 731 | 757 | 752 |
@@ -7185,7 +7185,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p190-t583 pages=190 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ARS - Agences régionales de santé | Réalisation 2020 | 0 | 8 029 | 95 | 47 | 45 | 0 |
 | + | Prévision 2021 | 0 | 8 473 | 0 | 0 | 0 | 0 |

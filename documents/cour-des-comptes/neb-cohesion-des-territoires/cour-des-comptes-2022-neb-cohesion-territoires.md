@@ -2274,7 +2274,7 @@ D’après les comptes financiers 2021, les cinq opérateurs de la mission ont p
 <!-- tableau id=p081-t432 pages=81 -->
 Tableau n° 22 : prévisions d’exécution financière 2022 des cinq opérateurs
 
-| Prévision exécution 2022 | Prévision exécution 2022 | ANCT › (BR2) | CGLLS › (BR2) | Anah › (BR2) | Fnap › (BR1) | Ancols › (BI) | TOTAL |
+| Prévision exécution 2022 | Prévision exécution 2022 | ANCT (BR2) | CGLLS (BR2) | Anah (BR2) | Fnap (BR1) | Ancols (BI) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ressources (En M€) |  | 131,3 | 436,9 | 2 627,8 | 696,8 | 17,8 | 3 910,6 |
 | › Financement budgétaire |  | 118,8 | 0,0 | 2 137,6 | 0,9 | 0,0 | 2 257,0 |
@@ -2408,7 +2408,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 <!-- tableau id=p085-t119 pages=85 -->
 Tableau n° 24 : budget de la CGLLS
 
-| Ressources (En M€) | Ressources (En M€) |  | Compte › financier › 2021 | Budget initial 2022 | Budget initial 2022 |  | Budget › rectificatif › 1 2022 |  | Budget › rectificatif › 2 2022 |
+| Ressources (En M€) | Ressources (En M€) |  | Compte financier › 2021 | Budget initial 2022 | Budget initial 2022 |  | Budget rectificatif › 1 2022 |  | Budget rectificatif › 2 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Recettes globalisées |  | 437,96 |  | 454,44 |  | 441,04 |  | 436,87 |
 |  | Subvention pour charges de service public |  |  |  |  |  |  |  |  |
@@ -2906,7 +2906,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 <!-- tableau id=p099-t119 pages=99 -->
 Tableau n° 30 : évolution des recettes et dépenses du Fnal 2021-2023
 
-| En M€ | En M€ | En M€ |  | 2021 › (exécution) |  | 2022 (exécution) | 2023 › (prévisions) |
+| En M€ | En M€ | En M€ |  | 2021 (exécution) |  | 2022 (exécution) | 2023 (prévisions) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations |  | APL |  | 6 892 |  | 6 843 | 7 227 |
 | › |  | ALS |  | 5 166 |  | 5 196 | 5 190 |
@@ -2932,7 +2932,7 @@ S’agissant des recettes du Fnal, les contributions employeurs augmentent de 2,
 <!-- tableau id=p099-t550 pages=99 -->
 Tableau n° 31 : répartition des financeurs du Fnal 2018-2023
 
-| Financement des › différentes aides | 2018 › M€ | 2018 › % | 2019 › M€ | 2019 › % | 2020 › M€ | 2020 › % | 2021 › M€ | 2021 › % | 2022 › M€ | 2022 › % | 2023 (prévision) › M€ | 2023 (prévision) › % |
+| Financement des différentes aides | 2018 › M€ | 2018 › % | 2019 › M€ | 2019 › % | 2020 › M€ | 2020 › % | 2021 › M€ | 2021 › % | 2022 › M€ | 2022 › % | 2023 (prévision) › M€ | 2023 (prévision) › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total part État | 14333 | 83,1 | 14059 | 82,7 | 13880 | 81,6 | 12427 | 77 | 13070 | 82,5 | 13362 | 81,9 |
 | Total part Employeurs (hors PEEC) | 2757 | 16 | 2772 | 16,3 | 2477 | 14,6 | 2600 | 16,1 | 2709 | 17,1 | 2887 | 17,7 |
@@ -3270,7 +3270,7 @@ Il est à noter que l’Insee, la DGFiP, le CGDD et la DHUP participent à l’�
 <!-- tableau id=p116-t153 pages=116 -->
 Annexe n° 5 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
-| N° |  | Recommandation › formulée au sein › de la note › d’exécution › budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | (DB) : Appliquer aux crédits du programme 177 destinés au financement des structures d’hébergement d’urgence et de logement adapté un taux de réserve de 0,5 %. (Recommandation renouvelée) |  | DB : Les dépenses du programme 177 sont considérées comme des dépenses discrétionnaires et non comme des dépenses « de guichet » car les gestionnaires disposent des leviers suivants : dimensionnement et composition du parc d’hébergement d’urgence, priorisation ou recentrage des interventions, mobilisation de ressources existantes en dehors du budget de l’État, amélioration de la productivité des structures financées par l’État. Contrairement aux dépenses dites « de guichet », l’accès à l’hébergement d’urgence est soumis à des événements imprévisibles comme des crises migratoires et des chocs sanitaires, rendant indispensable de conserver des marges de précaution en gestion. Ceci est d’autant plus nécessaire que le budget est construit sur une projection pluriannuelle du nombre de places. Une telle projection ne permettant pas d’anticiper les événements nécessitant des mises à l’abri d’urgence, il apparaît pertinent de conserver une réserve de précaution pour y faire face. | Bien que n’étant pas qualifiées formellement de dépenses obligatoires, les actions financées par le programme 177 s’y apparentent très largement, compte-tenu du caractère inconditionnel de l’hébergement d’urgence. La Cour recommande à nouveau que le taux de mise en réserve sur l’ensemble des crédits de l’action 12 soit identique à celui appliqué aux programmes portant essentiellement des prestations sociales (0,5 %), et ce d’autant plus que le pilotage du programme est désormais normalisé et que l’enveloppe de la programmation initiale est respectée. Une mise en réserve réduite permettrait de gagner des marges de discussion avec les opérateurs et d’alléger les charges de gestion. | Non mise en œuvre |  |
 <!-- /tableau -->

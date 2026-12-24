@@ -694,7 +694,7 @@ Tableau 4 : Estimations relatives à la modulation de la prise en charge des NPE
 <!-- tableau id=p027-t101 pages=27 -->
 l’enseignement supérieur
 
-| Scénario de modulation | Part › de NPEC qui › seraient en › baisse | Part de › contrats dont › le NPEC serait › en baisse | Gain de la modulation de la › prise en charge › Niveau 6 | Gain de la modulation de la › prise en charge › Niveau 7 | Gain de la modulation de la › prise en charge › Total |
+| Scénario de modulation | Part de NPEC qui seraient en baisse | Part de contrats dont le NPEC serait en baisse | Gain de la modulation de la prise en charge › Niveau 6 | Gain de la modulation de la prise en charge › Niveau 7 | Gain de la modulation de la prise en charge › Total |
 | --- | --- | --- | --- | --- | --- |
 | Financement socle à hauteur de 90 % du NPEC pour les diplômes de niveau 7 | 40 % | 18 % | - | 220 M€ | 220 M€ |
 | › Financement socle à hauteur de 90 % du NPEC pour les diplômes de niveau 6 et 7 | 71 % | 35 % | 180 M€ | 220 M€ | 400 M€ |
@@ -2067,7 +2067,7 @@ Tableau 9 : Répartition des dossiers traités par l’agence des services de pa
 <!-- tableau id=p067-t464 pages=67 -->
 diplôme de 2020 à 2023, et estimation du montant d’aide versé
 
-| Niveau de diplôme | Nombre de dossiers › traités par l’agence › des services paiement | Prime à l’embauche pondérée en euros | Montant total estimé › en millions d’euros |
+| Niveau de diplôme | Nombre de dossiers traités par l’agence des services paiement | Prime à l’embauche pondérée en euros | Montant total estimé en millions d’euros |
 | --- | --- | --- | --- |
 | Niveau 3 | 646 999 | 4 500 | 2 912 |
 | Niveau 4 | 403 020 |  | 1 814 |
@@ -2499,7 +2499,7 @@ Tableau 22 : Restes à charge des employeurs d’apprentis bénéficiaires de l�
 <!-- tableau id=p077-t415 pages=77 -->
 première année
 
-| Niveau de diplôme | Taille d’entreprise | Montant mensuel du reste à charge, la › première année, en euros |
+| Niveau de diplôme | Taille d’entreprise | Montant mensuel du reste à charge, la première année, en euros |
 | --- | --- | --- |
 | Niveau3 | Moins de 250 salariés | 351 |
 |  | Plus de 250 salariés | 389 |
@@ -3457,7 +3457,7 @@ Tableau 3 : NPEC moyens et NPEC moyens pondérés par les effectifs, par niveau 
 <!-- tableau id=p104-t493 pages=104 -->
 diplôme (en €)
 
-| Niveau de › diplôme | NPEC du référentiel d’août 2023 › Moyen | NPEC du référentiel d’août 2023 › Moyen pondéré | NPEC en vigueur › Moyen | NPEC en vigueur › Moyen pondéré |
+| Niveau de diplôme | NPEC du référentiel d’août 2023 › Moyen | NPEC du référentiel d’août 2023 › Moyen pondéré | NPEC en vigueur › Moyen | NPEC en vigueur › Moyen pondéré |
 | --- | --- | --- | --- | --- |
 | Niveau 3 | 7 530 | 7 153 | 7 098 | 6 630 |
 | Niveau 4 | 8 514 | 8 210 | 8 096 | 7 699 |
@@ -3733,7 +3733,7 @@ Comme l’a signalé la précédente mission Igas-IGF, le calibrage du socle pri
 <!-- pied-page: - 19 - -->
 
 <!-- tableau id=p111-t101 pages=111 -->
-| Scénario de modulation | Part › de NPEC qui › seraient en › baisse | Part de › contrats dont › le NPEC serait › en baisse | Gain de la modulation de la › prise en charge › Niveau 6 | Gain de la modulation de la › prise en charge › Niveau 7 | Gain de la modulation de la › prise en charge › Total |
+| Scénario de modulation | Part de NPEC qui seraient en baisse | Part de contrats dont le NPEC serait en baisse | Gain de la modulation de la prise en charge › Niveau 6 | Gain de la modulation de la prise en charge › Niveau 7 | Gain de la modulation de la prise en charge › Total |
 | --- | --- | --- | --- | --- | --- |
 | Financement socle à hauteur de 90 % du NPEC pour les diplômes de niveau 7 | 40 % | 18 % | - | 220 M€ | 220 M€ |
 | › Financement socle à hauteur de 90 % du NPEC pour les diplômes de niveau 6 et 7 | 71 % | 35 % | 180 M€ | 220 M€ | 400 M€ |
@@ -3886,7 +3886,7 @@ L’article L. 6222-27 du code du travail ouvre la possibilité de rémunérer l
 <!-- tableau id=p120-t165 pages=120 -->
 Tableau 2 : Estimation de la masse salariale totale des apprentis en 2023
 
-| Masse salariale moyenne › annuelle par apprenti en › euros | Stock d’apprentis | Masse salariale totale en › euros |
+| Masse salariale moyenne annuelle par apprenti en euros | Stock d’apprentis | Masse salariale totale en euros |
 | --- | --- | --- |
 | 12 630 | 1 023 202 | 12 923 084 524 |
 <!-- /tableau -->
@@ -4184,7 +4184,7 @@ L’ensemble des hypothèses est présenté en tableau 5.
 <!-- pied-page: - 7 - -->
 
 <!-- tableau id=p125-t101 pages=125 -->
-| Age de › l’apprenti | Hypothèse › retenue | Rémunération en % du SMIC | Rémunération en % du SMIC | Taux moyen › d’imposition › appliqué par › la DLF | Nombre concerné | Masse salariale en millions | Dépense › fiscale › évaluée › en › millions |
+| Age de l’apprenti | Hypothèse retenue | Rémunération en % du SMIC | Rémunération en % du SMIC | Taux moyen d’imposition appliqué par la DLF | Nombre concerné | Masse salariale en millions | Dépense fiscale évaluée en millions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | d’euros |
 | Moins de 18 ans | Taux moyen d’imposition (TMI) des contribuables ayant un enfant entre 15 et 18 ans non-scolarisé en collège ou lycée | 1ère année | 27 % | 5,1 % | 138 229 | 900 | 42 |
@@ -4237,7 +4237,7 @@ La suppression de cette dépense fiscale est susceptible de générer une écono
 <!-- tableau id=p126-t396 pages=126 -->
 Tableau 7 : Estimation de dépense fiscale par la mission
 
-| Estimations de › masse salariale › totale en › millions › d’euros | Estimation de taux de rattachement au foyer fiscal parental | Taux moyens d’impositions (TMI) utilisés | Taux moyens d’impositions (TMI) utilisés | Estimation › de la dépense › fiscale en › millions › d’euros |
+| Estimations de masse salariale totale en millions d’euros | Estimation de taux de rattachement au foyer fiscal parental | Taux moyens d’impositions (TMI) utilisés | Taux moyens d’impositions (TMI) utilisés | Estimation de la dépense fiscale en millions d’euros |
 | --- | --- | --- | --- | --- |
 |  |  |  | 5,12 % 11,44 % 2,50 % |  |
 |  |  | Contribuables ayant au moins un enfant entre 15 et 18 ans non-scolarisé en collège ou lycée |  |  |
@@ -4728,7 +4728,7 @@ Seuls 5 % de la masse salariale des apprentis excède le seuil de 0,79 SMIC, alo
 <!-- tableau id=p137-t266 pages=137 -->
 Tableau 20 : Ventilation de la masse salariale totale par rapport au seuil d’exonération
 
-| Ventilation de la masse › salariale | Masse salariale totale en millions d’euros | Part en pourcentage |
+| Ventilation de la masse salariale | Masse salariale totale en millions d’euros | Part en pourcentage |
 | --- | --- | --- |
 | Total | 12 923 | 100 % |
 | Masse salariale supérieure à | 646 |  |
@@ -5184,7 +5184,7 @@ Tableau 1 : Évolution des taux de contributions à l’apprentissage depuis 197
 <!-- tableau id=p152-t480 pages=152 -->
 masse salariale)
 
-| Date › d’effet | Taux de la taxe d’apprentissage › Métropole et Outre-mer | Taux de la taxe d’apprentissage › Alsace-Moselle | Taux de la contribution au › développement de l’apprentissage (CDA) |
+| Date d’effet | Taux de la taxe d’apprentissage › Métropole et Outre-mer | Taux de la taxe d’apprentissage › Alsace-Moselle | Taux de la contribution au développement de l’apprentissage (CDA) |
 | --- | --- | --- | --- |
 | 1972 | 0,50 | - | - |
 | 1977 | 0,60 | - | - |
@@ -5212,7 +5212,7 @@ Tableau 2 : Évolution des taux de contributions à l’apprentissage depuis 197
 <!-- tableau id=p153-t101 pages=153 -->
 masse salariale)
 
-| Date › d’effet | Taux de la cotisation supplémentaire | Taux maximal de la contribution supplémentaire à › l'apprentissage (CSA) hors Alsace-Moselle › Entreprises de 250 à › moins de 2000 salariés | Taux maximal de la contribution supplémentaire à › l'apprentissage (CSA) hors Alsace-Moselle › Entreprises de 2 000 salariés › et plus |
+| Date d’effet | Taux de la cotisation supplémentaire | Taux maximal de la contribution supplémentaire à l'apprentissage (CSA) hors Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux maximal de la contribution supplémentaire à l'apprentissage (CSA) hors Alsace-Moselle › Entreprises de 2 000 salariés et plus |
 | --- | --- | --- | --- |
 | 1972 | - | - | - |
 | 1977 | 0,10 | - | - |
@@ -5230,7 +5230,7 @@ Sources : Code général des impôts et code du travail sur la période 1972-202
 <!-- tableau id=p153-t317 pages=153 -->
 Tableau 3 : Taux de CSA appliqué aux entreprises au régime général en fonction du nombre d’alternants par rapport à leur effectif moyen annuel depuis 2014 (en % de la masse salariale)
 
-| Pourcentage d’alternants | Taux de la CSA hors › Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux de la CSA hors › Alsace-Moselle › Entreprises › de 2 000 › salariés et | Taux de la CSA en Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux de la CSA en Alsace-Moselle › Entreprises de 2 000 salariés et plus |
+| Pourcentage d’alternants | Taux de la CSA hors › Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux de la CSA hors › Alsace-Moselle › Entreprises de 2 000 salariés et | Taux de la CSA en Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux de la CSA en Alsace-Moselle › Entreprises de 2 000 salariés et plus |
 | --- | --- | --- | --- | --- |
 |  |  | plus |  |  |
 | Moins de 1 % | 0,40 | 0,60 | 0,208 | 0,312 |
@@ -5373,7 +5373,7 @@ Plus récemment, la loi n° 2014-1655 du 29 décembre 2014 de finances rectifica
 <!-- tableau id=p156-t287 pages=156 -->
 Tableau 6 : Évolution des taux de contributions à la formation professionnelle depuis 1972
 
-| Date d’effet | Taux de contribution à la formation professionnelle (en % de la masse salariale) › Moins de › 10 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › Moins de › 11 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › De 10 à › 19 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › 20 salariés › et plus | Taux de contribution à la formation professionnelle (en % de la masse salariale) › 11 salariés et plus | Taux de › contribution › spécifique sur les › CDD (en % de la › masse salariale |
+| Date d’effet | Taux de contribution à la formation professionnelle (en % de la masse salariale) › Moins de › 10 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › Moins de › 11 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › De 10 à 19 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › 20 salariés et plus | Taux de contribution à la formation professionnelle (en % de la masse salariale) › 11 salariés et plus | Taux de contribution spécifique sur les CDD (en % de la masse salariale |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | des CDD) |
 | 1972 | - | - | 0,80 | 0,80 | - | - |
@@ -7649,7 +7649,7 @@ Toutefois, la rémunération perçue ne peut être inférieure à un montant ég
 <!-- tableau id=p226-t321 pages=226 -->
 Tableau 2 : Modalités de prise en charge de la rémunération d’un bénéficiaire de PTP
 
-| Salaire de › référence › Durée du PTP | Inférieur ou égal à 2 › SMIC › < 1 an ou 1200h | Inférieur ou égal à 2 › SMIC › Au-delà | Supérieur à 2 SMIC › < 1 an ou 1200h › 90 % (plancher | Supérieur à 2 SMIC › Au-delà › 60 % (plancher |
+| Salaire de référence › Durée du PTP | Inférieur ou égal à 2 › SMIC › < 1 an ou 1200h | Inférieur ou égal à 2 › SMIC › Au-delà | Supérieur à 2 SMIC › < 1 an ou 1200h › 90 % (plancher | Supérieur à 2 SMIC › Au-delà › 60 % (plancher |
 | --- | --- | --- | --- | --- |
 | Prise en charge | 100 % | 100 % |  |  |
 | › |  |  | à 2 SMIC) | à 2 SMIC) |
@@ -9947,7 +9947,7 @@ d’emploi
 <!-- tableau id=p288-t101 pages=288 -->
 Tableau 11 : Domaines de formations CPF les plus demandés en 2023 par les demandeurs
 
-| Formation | Nombre de › dossiers validés › (en milliers) | Part de › l'ensemble |
+| Formation | Nombre de dossiers validés › (en milliers) | Part de l'ensemble |
 | --- | --- | --- |
 | Permis B | 99,2 | 21,8 % |
 | Bilan de compétences | 24,0 | 5,3 % |

@@ -361,7 +361,7 @@ Le programme 138 enregistre une variation de -9,1 % et le programme 123 une vari
 <!-- tableau id=p017-t163 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 123 - Conditions de vie outre-mer | 653 438 |  | \+9 847 | 663 285 | \+1,5 | 710 643 | -6,7 |
 | › 123_01 - Logement | 216 456 |  | \+1 140 | 217 596 | \+0,5 | 235 756 | -7,7 |

@@ -1851,7 +1851,7 @@ Source : Cour des Comptes d’après données de la Cnam
 <!-- tableau id=p099-t161 pages=99 -->
 Annexe n° 7 : essai de simulation du nombre de patients supplémentaires dans le secteur des audioprothèses
 
-|  | Réalisé › Ventes | Réalisé › Nombre de patients | Simulé avec application du taux de croissance › des ventes 2010-2018 et du nombre d'aides › auditives par patient de 2018 › Ventes | Simulé avec application du taux de croissance › des ventes 2010-2018 et du nombre d'aides › auditives par patient de 2018 › Nombre de patients |
+|  | Réalisé › Ventes | Réalisé › Nombre de patients | Simulé avec application du taux de croissance des ventes 2010-2018 et du nombre d'aides auditives par patient de 2018 › Ventes | Simulé avec application du taux de croissance des ventes 2010-2018 et du nombre d'aides auditives par patient de 2018 › Nombre de patients |
 | --- | --- | --- | --- | --- |
 | 2018 | 807 910 | 444 232 | 807 910 | 444 232 |
 | 2019 | 828 063 | 446 708 | 866 448 | 476 420 |
@@ -1962,7 +1962,7 @@ Si on fait l’hypothèse (cf. annexe n°7), d’une hausse des volumes d’audi
 <!-- tableau id=p102-t553 pages=102 -->
 pour les audioprothèses
 
-| Effet total 2019-2021 (a+b) › (a) Effet volume 2019-2021 : hausse du recours (c x d) | 346 M € › 46 M € |  |  |  |
+| Effet total 2019-2021 (a+b) (a) Effet volume 2019-2021 : hausse du recours (c x d) | 346 M € › 46 M € |  |  |  |
 | --- | --- | --- | --- | --- |
 | (c) hausse du volume liée au 100 % santé | 381 392 |  |  |  |
 | (d) remboursement AMO avant réforme = 60 % BRSS 2018 | 119,8 € |  |  |  |

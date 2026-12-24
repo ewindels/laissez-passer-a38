@@ -746,7 +746,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p027-t175 pages=27 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 28 797 |  | 28 797 |  |  |  |  |
 | 03/2023 |  | 63 724 |  | 63 724 |  |  |  |  |
@@ -768,7 +768,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p027-t454 pages=27 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 1 000 000 |  | 1 000 000 |  |  |  |  |
 | 03/2023 |  | 13 000 |  | 13 000 |  |  |  |  |
@@ -1056,7 +1056,7 @@ La réserve de précaution était de 93 755 470 € en AE et 93 358 435 € en C
 <!-- tableau id=p035-t424 pages=35-36 -->
 BILAN DU PROGRAMME PAR ACTION ET NATURE DE DÉPENSES
 
-| Action | Intitulé de l’action | Titre | Cat. › Budg. | LFI 2023 | LFI 2023 | Consommation Chorus › 31/12/2023 | Consommation Chorus › 31/12/2023 | Retraits › d’engagemen › t au 31/12 | Consommation corrigée des › retraits d’engagement sur › années › antérieures -31/12/2023 | Consommation corrigée des › retraits d’engagement sur › années › antérieures -31/12/2023 |
+| Action | Intitulé de l’action | Titre | Cat. › Budg. | LFI 2023 | LFI 2023 | Consommation Chorus › 31/12/2023 | Consommation Chorus › 31/12/2023 | Retraits d’engagemen t au 31/12 | Consommation corrigée des retraits d’engagement sur années antérieures -31/12/2023 | Consommation corrigée des retraits d’engagement sur années antérieures -31/12/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | AE | CP | AE | CP | AE | AE | CP |
 | › 0138-01 | Soutien aux entreprises | 6 | 62 | 1 413 179 003 | 1 413 179 003 | 1 816 212 341 | 1 816 212 341 | 0 | 1 816 212 341 | 1 816 212 341 |
@@ -2083,7 +2083,7 @@ ESS France Outre-mer (0,62 M€ en AE et 0,5 M€ en CP) : L’économie sociale
 <!-- tableau id=p065-t199 pages=65 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CAMPUS France (P185) | 255 000 | 255 000 |  |  |  |  |
 | › Transferts | 255 000 | 255 000 |  |  |  |  |
@@ -2123,7 +2123,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p066-t180 pages=66 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | LADOM - L'agence de l'Outre-mer pour la mobilité | 0 | 125 | 13 | 13 | 0 | 8 |
 | + | 0 | 127 | 15 | 15 | 0 | 8 |
@@ -2213,7 +2213,7 @@ LADOM pourra ainsi recentrer ses missions sur la continuité territoriale en se 
 <!-- tableau id=p069-t229 pages=69 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P138 – Emploi outre-mer | 24 058 | 22 723 | 30 991 | 25 767 | 25 353 | 20 363 |
 | › Subventions pour charges de service public | 7 330 | 7 330 | 7 447 | 7 447 | 7 309 | 7 309 |
@@ -2735,7 +2735,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p082-t387 pages=82 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/2023 |  | 39 339 |  | 39 339 |  |  |  |  |
 | 05/2023 |  | 480 000 |  | 480 000 |  |  |  |  |
@@ -3016,7 +3016,7 @@ Ces divers dispositifs sont destinés à ne pas faire peser une charge trop impo
 <!-- tableau id=p092-t254 pages=92 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Logement | Prévision LFI |  | 242 870 100 | 242 870 100 |  | 183 763 765 | 183 763 765 |
 | + | Consommation |  | 197 976 057 | 197 976 057 |  | 176 949 981 | 176 949 981 |
@@ -3182,7 +3182,7 @@ Le tableau ci-après présente les dépenses pour lesquels le dégel a été ré
 <!-- tableau id=p096-t214 pages=96-97 -->
 BILAN DU PROGRAMME PAR ACTION ET NATURE DE DÉPENSES
 
-| Action | Intitulé de l’action | Titre | Cat. › Budg. | LFI 2023 | LFI 2023 | Consommation Chorus › 31/12/2023 | Consommation Chorus › 31/12/2023 | Retraits › d’engagemen › t au 31/12 | Consommation corrigée des › retraits d’engagement sur › années › antérieures -31/12/2023 | Consommation corrigée des › retraits d’engagement sur › années › antérieures -31/12/2023 |
+| Action | Intitulé de l’action | Titre | Cat. › Budg. | LFI 2023 | LFI 2023 | Consommation Chorus › 31/12/2023 | Consommation Chorus › 31/12/2023 | Retraits d’engagemen t au 31/12 | Consommation corrigée des retraits d’engagement sur années antérieures -31/12/2023 | Consommation corrigée des retraits d’engagement sur années antérieures -31/12/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | AE | CP | AE | CP | AE | AE | CP |
 | › 0123-01 | Logement | 3 | 31 | 0 | 0 | 3 424 484 | 3 703 039 | -518 102 | 3 942 585 | 3 703 039 |
@@ -4766,7 +4766,7 @@ Néanmoins, l’AFD communique annuellement un bilan des projets financés par K
 <!-- tableau id=p142-t199 pages=142-143 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) | 219 592 | 199 900 |  |  | 25 000 |  |
 | › Transferts | 219 592 | 199 900 |  |  | 25 000 |  |

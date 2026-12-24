@@ -377,7 +377,7 @@ La multiplication des fonds ad hoc et temporaires n’est toutefois pas dénuée
 <!-- tableau id=p023-t194 pages=23 -->
 Tableau n° 3 : Gouvernance des procédures d’appels à projets
 
-| Programme | Structure de pilotage et de sélection des appels à projets | AE | Crédits votés en › LFI 2019 › AE | Crédits votés en › LFI 2019 › CP |
+| Programme | Structure de pilotage et de sélection des appels à projets | AE | Crédits votés en LFI 2019 › AE | Crédits votés en LFI 2019 › CP |
 | --- | --- | --- | --- | --- |
 | P 348 – Rénovation des cités administratives et autres sites | Une équipe projet DIE-P348 instruit les dossiers et coordonne les équipes régionales. La CNIP identifie les projets lauréats. |  | 900 M€ | 100 M€ |
 | › P 349 – Fonds pour la transformation de l'action publique | Un secrétariat du fonds, composé notamment de la DITP, de la DB et de la DINSIC, anime les appels à projets et pré-instruit les dossiers. Un comité de pilotage, composé notamment du ministre de l’action et des comptes publics et du secrétaire d’État au numérique, identifie les projets lauréats. |  | 245 M€ | 160 M€ |

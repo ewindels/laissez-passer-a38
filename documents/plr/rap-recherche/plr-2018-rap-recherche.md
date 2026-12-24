@@ -2868,7 +2868,7 @@ Exécution 2008-2018 (en millions d’euros)
 <!-- tableau id=p083-t501 pages=83 -->
 CPER 2007-2014
 
-| Action / Opérateur › 14 - Immobilier 17 - Recherche Total CPER 2015-2020 › Action / Opérateur | Rappel du AE engagées au › montant contractualisé 31/12/2018 › 1 952 850 000 138 900 000 2 091 750 000 Prévision 2018 › Rappel du Autorisations | Rappel du AE engagées au › montant contractualisé 31/12/2018 › 1 511 700 000 98 100 000 1 609 800 000 › Crédits | Prévision 2018 | Prévision 2018 › Crédits › de paiement › 46 480 000 46 480 000 Consommation 2018 › Autorisations |  | Consommation 2018 Consommation 2007-2018 › Crédits › de paiement de paiement › 46 460 000 1 511 700 000 98 100 000 46 460 000 1 609 800 000 Consommation 2015- 2018 › Crédits Autorisations | Consommation 2018 Consommation 2007-2018 › Crédits › de paiement de paiement › 46 460 000 1 511 700 000 98 100 000 46 460 000 1 609 800 000 Consommation 2015- 2018 › Crédits |
+| Action / Opérateur › 14 - Immobilier 17 - Recherche Total CPER 2015-2020 › Action / Opérateur | Rappel du AE engagées au montant contractualisé 31/12/2018 › 1 952 850 000 138 900 000 2 091 750 000 Prévision 2018 › Rappel du Autorisations | Rappel du AE engagées au montant contractualisé 31/12/2018 › 1 511 700 000 98 100 000 1 609 800 000 › Crédits | Prévision 2018 | Prévision 2018 › Crédits de paiement › 46 480 000 46 480 000 Consommation 2018 › Autorisations |  | Consommation 2018 Consommation 2007-2018 › Crédits de paiement de paiement › 46 460 000 1 511 700 000 98 100 000 46 460 000 1 609 800 000 Consommation 2015- 2018 › Crédits Autorisations | Consommation 2018 Consommation 2007-2018 › Crédits de paiement de paiement › 46 460 000 1 511 700 000 98 100 000 46 460 000 1 609 800 000 Consommation 2015- 2018 › Crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | montant d’engagement contractualisé | de paiement |  | d’engagement | de paiement d’engagement |  | de paiement |
 | 14 - Immobilier | 933 730 000 156 000 000 | 120 000 000 |  | 137 670 000 |  | 74 580 000 553 890 000 | 163 980 000 |
@@ -18986,7 +18986,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p489-t299 pages=489 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2018 (EN €)
 
-| Niv. | Description | AE › Prévision LFI › (1) | AE › Prévision FdC / ADP PLF › (2) | AE › Affectation sur TF › (3) | AE › Eng hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI › (1) | CP › Prévision FdC / ADP PLF › (2) | CP › Conso › (3) | CP › Écart Conso / Prévision LFI › (4)=(3)-(1)-(2) |
+| Niv. | Description | AE › Prévision LFI (1) | AE › Prévision FdC / ADP PLF (2) | AE › Affectation sur TF (3) | AE › Eng hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI (1) | CP › Prévision FdC / ADP PLF (2) | CP › Conso (3) | CP › Écart Conso / Prévision LFI (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | RD en sciences du vivant | 7 940 000 | 0 | 0 | 7 826 424 | -113 576 | 7 940 000 | 0 | 7 826 424 | -113 576 |
 <!-- /tableau -->
@@ -19063,7 +19063,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p490-t670 pages=490 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2018 (EN €)
 
-| Niv. | Description | AE › Prévision LFI › (1) | AE › Prévision FdC / ADP PLF › (2) | AE › Affectation sur TF › (3) | AE › Eng hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI › (1) | CP › Prévision FdC / ADP PLF › (2) | CP › Conso › (3) | CP › Écart Conso / Prévision LFI › (4)=(3)-(1)-(2) |
+| Niv. | Description | AE › Prévision LFI (1) | AE › Prévision FdC / ADP PLF (2) | AE › Affectation sur TF (3) | AE › Eng hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI (1) | CP › Prévision FdC / ADP PLF (2) | CP › Conso (3) | CP › Écart Conso / Prévision LFI (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | RD en sciences et techniques de l'information et de la communication | 6 698 031 | 0 | 0 | 8 494 626 | 1 796 595 | 6 698 031 | 0 | 8 494 626 | 1 796 595 |
 <!-- /tableau -->
@@ -19169,7 +19169,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p493-t434 pages=493 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2018 (EN €)
 
-| Niv. | Description | AE › Prévision LFI › (1) | AE › Prévision FdC / ADP PLF › (2) | AE › Affectation sur TF › (3) | AE › Eng hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI › (1) | CP › Prévision FdC / ADP PLF › (2) | CP › Conso › (3) | CP › Écart Conso / Prévision LFI › (4)=(3)-(1)-(2) |
+| Niv. | Description | AE › Prévision LFI (1) | AE › Prévision FdC / ADP PLF (2) | AE › Affectation sur TF (3) | AE › Eng hors TF (4) | AE › Écart Utilisation / Prévision LFI (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI (1) | CP › Prévision FdC / ADP PLF (2) | CP › Conso (3) | CP › Écart Conso / Prévision LFI (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale dans le domaine aérospatial | 152 201 136 | 0 | 0 | 145 827 802 | -6 373 334 | 152 201 136 | 0 | 145 827 802 | -6 373 334 |
 <!-- /tableau -->
@@ -19235,7 +19235,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p494-t678 pages=494 -->
 AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2018 (EN €)
 
-| Niv. | Description | AE › Prévision LFI › (1) | AE › Prévision FdC / ADP PLF › (2) | AE › Affectation sur TF › (3) | AE › Eng hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI › (1) | CP › Prévision FdC / ADP PLF › (2) | CP › Conso › (3) | CP › Écart Conso / Prévision LFI › (4)=(3)-(1)-(2) |
+| Niv. | Description | AE › Prévision LFI (1) | AE › Prévision FdC / ADP PLF (2) | AE › Affectation sur TF (3) | AE › Eng hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5)=(3)+(4)-(1)-(2) | CP › Prévision LFI (1) | CP › Prévision FdC / ADP PLF (2) | CP › Conso (3) | CP › Écart Conso / Prévision LFI (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Autres recherches et développements technologiques duaux | 12 680 000 | 0 | 0 | 12 531 804 | -148 196 | 12 680 000 | 0 | 12 531 804 | -148 196 |
 <!-- /tableau -->

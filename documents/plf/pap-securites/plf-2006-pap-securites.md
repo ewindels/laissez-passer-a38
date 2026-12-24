@@ -114,7 +114,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Police nationale |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 8.611.930.547 |  | 7.999.453.278 |  | 147.588 |  |
 |  | Gendarmerie nationale |  | Ministre de la défense |  | 6.760.568.167 |  | 6.669.009.167 |  | 100.691 |
@@ -130,7 +130,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 | Police nationale | 7.941.455.189 | 8.611.930.547 | 15.403.650 | 7.939.343.846 | 7.999.453.278 | 15.403.650 |
 | › 01 | Ordre public et protection de la souveraineté | 852.854.272 | 922.041.647 | 9.400.000 | 851.939.152 | 922.041.647 | 9.400.000 |
@@ -156,7 +156,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 | Police nationale | 7.941.455.189 | 8.611.930.547 | 15.403.650 | 7.939.343.846 | 7.999.453.278 | 15.403.650 |
 |  | Titre 2. Dépenses de personnel | 6.854.901.352 | 6.889.010.478 |  | 6.854.901.352 | 6.889.010.478 |  |
@@ -199,7 +199,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la |  |  |  |  |  |  |
 |  | souveraineté | 824.772.722 | 81.035.975 | 16.232.950 |  | 922.041.647 | 9.400.000 |
@@ -218,7 +218,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t442 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la |  |  |  |  |  |  |
 |  | souveraineté | 824.772.722 | 81.035.975 | 16.232.950 |  | 922.041.647 | 9.400.000 |
@@ -418,7 +418,7 @@ Les deux indicateurs retenus (évolution du nombre de crimes et délits et taux 
 <!-- tableau id=p015-t593 pages=15 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés en zone Police
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 2 834 555 |  | 2 757 599 | 2 674 800 |  | - |
 | % | -3,31 |  | -2,71 | -3,00 | [-1,00 à - 4,00%] | - |
@@ -453,7 +453,7 @@ La délinquance de voie publique regroupe des infractions diverses (en particuli
 <!-- tableau id=p016-t316 pages=16 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 1 532 364 |  | 1 419 289 | 1 362 091 |  | - |
 | % | -8,66 |  | -7,38 | -4,03 | [-2,00 à - 5,00%] | - |
@@ -476,7 +476,7 @@ L’évolution globale de l’insécurité routière est mesurée par l’indica
 <!-- tableau id=p017-t097 pages=17 -->
 Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 62 484 |  | 55 764 | 54 956 |  | - |
 | nombre | 61 434 |  | 54 388 | 53 600 |  |  |
@@ -900,7 +900,7 @@ La généralisation de la main courante informatisée (MCI) à l’ensemble des 
 <!-- tableau id=p025-t333 pages=25 -->
 Indicateur n° 2 : Nombre d’éloignements effectifs.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 11 692 | 16 000 | 15 660 | 23 000 | 25 000 | \+ |
 | nombre | 10 686 |  | 15 526 |  |  | \+ |
@@ -948,7 +948,7 @@ L’indicateur relatif aux aidants (au sens de l’article L 622-1 du CESEDA : e
 <!-- tableau id=p026-t322 pages=26 -->
 Indicateur n° 1 : Nombre d’interpellations d’"aidants".
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 1 393 | 1 462 | 1 892 | 1 987 | 2 000 | \+ |
 | nombre | 325 |  | 297 | 300 | 300 | \+ |
@@ -1019,7 +1019,7 @@ Le taux d’élucidation est présenté globalement et, pour tenir compte de sa 
 <!-- tableau id=p027-t521 pages=27 -->
 Indicateur n° 1 : Taux d’élucidation des grandes catégories de la délinquance et de l’indicateur de la violence contre les personnes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 26,20 |  | 29,15 | 30,00 | 30,40 | \+ |
 | % | 11,29 |  | 12,11 | 12,46 | 12,63 | \+ |
@@ -1165,7 +1165,7 @@ Sources des données : DAPN/STSI et DSIC (SG).
 <!-- tableau id=p030-t364 pages=30 -->
 Indicateur n° 3 : Taux d’indisponibilité des véhicules de la Police Nationale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 8,00 | 8,00 | 7,06 | 7,00 | 6,95 | 6,50 |
 | % | 2,70 | 2,70 | 1,87 | 1,75 | 1,50 | 1,00 |
@@ -2246,7 +2246,7 @@ La contribution au budget spécial de la préfecture de police s'élève globale
 <!-- tableau id=p050-t257 pages=50 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 8.611.930.547 |  | 7.842.178.278 |  | 769.752.269 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 342.920.000 |  | 157.275.000 |  | 185.645.000 |
@@ -2268,7 +2268,7 @@ La contribution au budget spécial de la préfecture de police s'élève globale
 <!-- tableau id=p051-t241 pages=51 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 1.824.339 | 1.824.339 | 7.407.662 | 7.407.662 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -2320,7 +2320,7 @@ L’ENSP fait partie de la mission “ sécurité ” et est rattachée à l’a
 <!-- tableau id=p052-t165 pages=52 -->
 Financements de l’État
 
-| Action intéressée / nature de la › dépense › Action n° 06 : | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Action intéressée / nature de la dépense › Action n° 06 : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 1 914 901 |  | 1 914 901 | 1 824 339 |  |  | 1 824 339 |  | 2 116 339 |  | 2 116 339 |  |
 | Total |  | 1 914 901 |  | 1 914 901 | 1 824 339 |  |  | 1 824 339 |  | 2 116 339 |  | 2 116 339 |  |
@@ -2473,7 +2473,7 @@ CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 <!-- tableau id=p054-t106 pages=54 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté |  |  | 922.041.647 | \+175.292.260 | \+38.577.110 |  | 1.135.911.017 |
 | Sécurité et paix publiques |  |  | 2.649.299.476 | \+549.663.275 | \+89.370.616 |  | 3.288.333.367 |
@@ -2621,7 +2621,7 @@ Après application du schéma et des règles de déversement analytique du progr
 <!-- tableau id=p058-t244 pages=58 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2.734.890.300 |  |  | 2.734.890.300 | 483.000 |
 | 02 | Sécurité routière | 689.167.214 |  |  | 689.167.214 | 0 |
@@ -2637,7 +2637,7 @@ Autorisations d’engagement
 <!-- tableau id=p058-t413 pages=58 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2.734.890.300 |  |  | 2.734.890.300 | 483.000 |
 | 02 | Sécurité routière | 689.167.214 |  |  | 689.167.214 | 0 |
@@ -2817,7 +2817,7 @@ Le premier objectif OS1 est de réduire la délinquance globale.
 <!-- tableau id=p064-t284 pages=64 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › entre 1013293 et | 2006 › cible › entre 1013293 et |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 1013293 et | 2006 › cible entre 1013293 et |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  |  | 1067843 | 1023528 | 982587 | 982587 |
 |  |  |  |  |  | entre -1 et - | entre -1 et - |
@@ -2855,7 +2855,7 @@ Le deuxième objectif OS2 est de réduire la délinquance de voie publique .
 <!-- tableau id=p064-t669 pages=64 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés en DVP
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › entre 472481 et | 2006 › cible › entre 472481 et |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 472481 et | 2006 › cible entre 472481 et |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  |  | 510347 | 482123 | 458017 | 458017 |
 |  |  |  |  |  | entre - 2 et - | entre - 2 et - |
@@ -2885,7 +2885,7 @@ Le troisième objectif OS3 est de réduire les Accidents-tués-blessés (ATB).
 <!-- tableau id=p065-t254 pages=65 -->
 Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › entre 26991 | 2006 › cible › entre 26991 |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 26991 | 2006 › cible entre 26991 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  |  | 28639 | 27127 | et 26313 | et 26313 |
 |  |  |  |  |  | entre 3940 | entre 3940 |
@@ -2973,7 +2973,7 @@ Choix des indicateurs : traduire l’efficacité de l’activité de la gendarme
 <!-- tableau id=p067-t097 pages=67 -->
 Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › entre 1,02 | 2006 › Cible › entre 1,02 |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 1,02 | 2006 › Cible entre 1,02 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indice |  |  | 1,16 | 1,1 | et 1,05 | et 1,05 |
 <!-- /tableau -->
@@ -2999,7 +2999,7 @@ L’indicateur est supérieur à un pour que l’action de la surveillance gén�
 <!-- tableau id=p067-t440 pages=67 -->
 Indicateur n° 2 : Taux de criminalité de voie publique
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › entre 16,76 | 2006 › Cible › entre 16,76 |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 16,76 | 2006 › Cible entre 16,76 |
 | --- | --- | --- | --- | --- | --- | --- |
 | °/oo |  |  | 18,15 | 17 | et 16,25 | et 16,25 |
 <!-- /tableau -->
@@ -3046,7 +3046,7 @@ Interventions diurnes Interventions nocturnes Cet indicateur mesure le temps d�
 <!-- tableau id=p068-t330 pages=68 -->
 Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de l’unité
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › entre 63,50 | 2006 › Cible › entre 63,50 |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 63,50 | 2006 › Cible entre 63,50 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 63,10 | 63,62 | et 64 | et 64 |
 <!-- /tableau -->
@@ -3556,7 +3556,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p078-t483 pages=78 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  |  | 37 | 36 |  | -1 |  | 2.560.620 |
 | Catégorie B (personnels civils titulaires et non titulaires) |  |  | 138 | 126 |  | -12 |  | 6.611.822 |
@@ -4153,7 +4153,7 @@ Crédits demandés pour 2006
 <!-- tableau id=p091-t336 pages=91 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 6.760.568.167 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -4205,7 +4205,7 @@ Exercice des missions militaires
 <!-- tableau id=p093-t136 pages=93 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ordre et sécurité publics |  |  | 2.734.890.300 | \+956.551.998 | \+448.981.418 |  | 4.140.423.716 |
 | Sécurité routière |  |  | 689.167.214 | \+243.485.963 | \+114.942.959 |  | 1.047.596.136 |

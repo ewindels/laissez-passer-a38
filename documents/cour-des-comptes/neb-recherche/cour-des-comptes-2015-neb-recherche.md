@@ -2176,7 +2176,7 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- tableau id=p087-t212 pages=87 -->
 Tableau n° 20 : Chiffrage des différentes dépenses fiscales rattachées à la MIRES (en M€)
 
-| n° | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rattachement à titre principal |  |  |  |  |  |  |  |  |
 | › 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers | 142 | nc | nc | nc | nc | nc | nc |
@@ -2192,7 +2192,7 @@ Tableau n° 20 : Chiffrage des différentes dépenses fiscales rattachées à la
 <!-- tableau id=p088-t177 pages=88 -->
 COUR DES COMPTES
 
-| n° | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 300208 | Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public | 172 | 5 | 5 | 5 | 5 | 5 | 5 |
 | 110218 | Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation | 192 | 95 | 54 | 32 | 29 | 30 | 30 |
@@ -2207,7 +2207,7 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- tableau id=p089-t177 pages=89 -->
 89
 
-| n° | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 160103 | Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance | 192 | ε | ε | ε | ε | ε | ε |
 | 200310 | Crédit d'impôt en faveur de l'innovation | 192 | so | so | - | 68 | 70 | 70 |
@@ -2224,7 +2224,7 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- tableau id=p090-t177 pages=90 -->
 COUR DES COMPTES
 
-| n° | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 230604 | Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes (existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2016) et les jeunes entreprises universitaires | 192 | 18 | 20 | 13 | 10 | 10 | 10 |
 | 300207 | Exonération des sociétés unipersonnelles d'investissement à risque (SUIR) | 192 | ε | ε | ε | ε | ε | ε |
@@ -2240,7 +2240,7 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- tableau id=p091-t177 pages=91 -->
 91
 
-| n° | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 120132 | Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires | 231 | 210 | 220 | 240 | 275 | 280 | 280 |
 | sous-total principales |  |  | 4452 | 4584 | 4403 | 6085 | 6062 | 6051 |
@@ -2260,7 +2260,7 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- tableau id=p092-t177 pages=92 -->
 COUR DES COMPTES
 
-| n° | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 730207 | Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 231 | 840 | 675 | 830 | 768 | 773 | 789 |
 | 120109 | Exonération du salaire des apprentis et des gratifications versées aux stagiaires dans le cadre des conventions de stage signées à compter du 1er septembre 2015 | 231 | 275 | 305 | 335 | 350 | 355 | 375 |
@@ -2275,7 +2275,7 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 93
 
 <!-- tableau id=p093-t196 pages=93 -->
-| n° |  | Intitulé | Prog. | 2011 › chiffrage 2013 | 2012 › chiffrage 2014 | 2013 › chiffrage 2015 | 2014 › chiffrage 2016 | 2015 › chiffrage 2016 | 2016 › chiffrage 2016 |
+| n° |  | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Total |  | 7407 | 7552 | 7715 | 9463 | 9485 | 9495 |
 |  |  | Dispositifs éteints |  |  |  |  |  |  |  |

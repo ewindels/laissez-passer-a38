@@ -283,7 +283,7 @@ Le produit des quatre impôts de l’État au plus fort rendement (TVA, IR, IS e
 <!-- tableau id=p011-t194 pages=11 -->
 Tableau n° 4 : Recettes fiscales nettes en 2019
 
-|  | LFI | Exéc. | Écart › En › Md€ | Écart › En % |
+|  | LFI | Exéc. | Écart › En Md€ | Écart › En % |
 | --- | --- | --- | --- | --- |
 | Impôt sur le revenu | 70,4 | 71,7 | 1,3 | 1,9% |
 | Impôt sur les sociétés | 31,4 | 33,5 | 2,0 | 6,4% |
@@ -369,7 +369,7 @@ Si la révision du produit des quatre principaux impôts explique une partie (3,
 <!-- tableau id=p014-t206 pages=14 -->
 Tableau n° 5 : Révisions entre LFI et exécution des autres recettes fiscales nettes
 
-|  | LFI | Exéc. | Écart › En › Md€ | Écart › En % |
+|  | LFI | Exéc. | Écart › En Md€ | Écart › En % |
 | --- | --- | --- | --- | --- |
 | Autres impôts directs sur rôle (1201) | 3,4 | 3,2 | -0,2 | -6,3 % |
 | Retenues à la source sur RCM (1402) | 4,2 | 4,7 | 0,5 | 11,5 % |

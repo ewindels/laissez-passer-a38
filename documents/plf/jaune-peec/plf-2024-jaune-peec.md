@@ -209,7 +209,7 @@ Il faut ajouter à ces ressources le recours à l’emprunt obligataire à parti
 <!-- tableau id=p008-t639 pages=8 -->
 Soit un total de ressources de près de 19,1 Md€ contre 24 Md€ d’emplois sur la même période, ce qui explique la diminution de la trésorerie d’ALS de 2018 à 2022.
 
-| Trésorerie au › 31/12 (en Md€) | 2017 | 2017 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 |
+| Trésorerie au 31/12 (en Md€) | 2017 | 2017 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action Logement | 3,62 |  | 4,01 | 5,61 |  | 4,21 |  | 2,61 |  | 2,80 |  |
 | Services |  |  |  |  |  |  |  |  |  |  |  |
@@ -297,7 +297,7 @@ Le NPNRU mobilise 14,1 Md€ de financements de l’ANRU représentant 12 Md€ 
 A la suite de la nouvelle hausse de 2 Md€ du montant du NPNRU annoncée par le Premier ministre fin janvier 2021, portant le programme à 12 Md€ en équivalent-subvention, l’avenant du 15 février 2021 a abondé de 1,4 Md€ en subventions la contribution d’Action Logement au programme. Les modalités de cette augmentation ont été précisées par la signature le 10 juillet 2021, en présence du Premier ministre, d’un avenant à la convention tripartite entre l’État, l’ANRU et Action Logement. Les contreparties obtenues par Action Logement ont également été revues à la hausse : elles sont de l’ordre de 22 000 logements en terrains et droits à construire, et 41 000 droits de réservation de logements locatifs sociaux conventionnés avec l’ANRU.
 
 <!-- tableau id=p011-t522 pages=11 -->
-| Engagements › d'Action › Logement › (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 | Avancement vs. objectifs (%) | Avancement vs. objectifs (%) |
+| Engagements d'Action › Logement (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 | Avancement vs. objectifs (%) | Avancement vs. objectifs (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
 | Prêts |  | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |

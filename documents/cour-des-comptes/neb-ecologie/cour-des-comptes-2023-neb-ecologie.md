@@ -1760,7 +1760,7 @@ En 2023, 51 % des CP ouverts sur le programme 203 sont financés sur fonds de co
 <!-- tableau id=p065-t323 pages=65 -->
 Tableau n° 20 :  consommations sur les sous actions fonds de concours et principaux contributeurs (M€)
 
-| Ss. action | Ss. Action libellé | Exécution › AE | Exécution › CP |  | Principaux › contributeurs › AFIT France/Autres |
+| Ss. action | Ss. Action libellé | Exécution › AE | Exécution › CP |  | Principaux contributeurs › AFIT France/Autres |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Routes - Développement | 560,0 | 699,8 |  | (notamment collectivités territoriales) |
 | 04-01 | Régénération routière | 663,2 | 647,2 | AFIT France |  |

@@ -1238,7 +1238,7 @@ Pour plus de détails sur l’avancement des grands travaux, cf. annexe 7.
 <!-- tableau id=p051-t388 pages=51 -->
 Tableau n° 17 : Programmation des grands travaux (>20 M€ HT)
 
-| Opération | Prog. | Année début | Année fin | Coût global en M€ | Coût MC (hors EP) |  | Exécuté avant › 2020 › AE | Exécuté avant › 2020 | Exécuté avant › 2020 › CP | Exécuté 2020 | Exécuté 2020 › AE | Exécuté 2020 | Exécuté 2020 › CP |  | Crédits restant à › mobiliser après 2020 › AE | Crédits restant à › mobiliser après 2020 | Crédits restant à › mobiliser après 2020 › CP |
+| Opération | Prog. | Année début | Année fin | Coût global en M€ | Coût MC (hors EP) |  | Exécuté avant › 2020 › AE | Exécuté avant › 2020 | Exécuté avant › 2020 › CP | Exécuté 2020 | Exécuté 2020 › AE | Exécuté 2020 | Exécuté 2020 › CP |  | Crédits restant à mobiliser après 2020 › AE | Crédits restant à mobiliser après 2020 | Crédits restant à mobiliser après 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Restauration et aménagement de Villers- | 175 | 2018 | 2022 | 110,00 | 155,00 | 55,00 |  | 20,80 |  |  |  | 13,50 |  | 100,00 |  | 120,70 |  |
 | Cotterêts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1837,7 +1837,7 @@ L’Établissement Public chargé de la conservation et de Restauration de la ca
 <!-- tableau id=p081-t206 pages=81 -->
 Tableau n° 23 : Évolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
 
-| Tous opérateurs de › la mission | Exécution › 2015 | Exécution › 2016 | Exécution › 2017 | Exécution › 2018 | Exécution › 2019 | Exécution › 2020 | variation › 20/19 | variation › 20/15 |
+| Tous opérateurs de la mission | Exécution › 2015 | Exécution › 2016 | Exécution › 2017 | Exécution › 2018 | Exécution › 2019 | Exécution › 2020 | variation › 20/19 | variation › 20/15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SCSP (cat.32) | 712,34 | 816,54 | 807,65 | 803,14 | 824,62 | 952,00 | 15,4% | 33,6% |
 | Dotation en fonds propres (cat. 72) | 127,65 | 148,44 | 164,76 | 194,69 | 161,02 | 171,01 | 6,2% | 34,0% |
@@ -2188,7 +2188,7 @@ Annexe n° 3 : Programmation et exécution des crédits en 2020
 <!-- tableau id=p099-t202 pages=99 -->
 Annexe n° 4 : Mouvements de transferts du titre 2
 
-| Gestion 2020 | Gestion 2020 | T2 › AE=CP | T2 › AE=CP | T2 › AE=CP | T2 › AE=CP | AE=CP | Dont T2 › hors CAS › AE=CP | Don › t T2 CAS › AE= › CP | Justification |  |
+| Gestion 2020 | Gestion 2020 | T2 › AE=CP | T2 › AE=CP | T2 › AE=CP | T2 › AE=CP | AE=CP | Dont T2 hors CAS › AE=CP | Don t T2 CAS › AE= › CP | Justification |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | LFI |  | 661 067 751 € |  | 661 067 751 € |  | 467 129 832 € | 193 937 919 € |  |  |
 | › Réserve de précaution |  |  | -3 301 206 € |  | -3 301 206 € |  | -2 331 516 € | -969 690 € |  |  |

@@ -320,7 +320,7 @@ Les tableaux ci-dessous comprennent également le montant et le taux de consomma
 <!-- tableau id=p019-t388 pages=19 -->
 Tableau n° 4 : Montant total des AE contre le terrorisme, ouvertes et consommées
 
-| En M€ › Programme | En M€ › Programme | Plan | AE › LFI 2016 | AE › LFI 2016 | AE › Reports › 2015 | AE › Total › 2016 | M€ | Consommation au › 31/12/2016 › M€ | Consommation au › 31/12/2016 › Taux (%) | Consommation au › 31/12/2016 › Taux (%) |
+| En M€ › Programme | En M€ › Programme | Plan | AE › LFI 2016 | AE › LFI 2016 | AE › Reports › 2015 | AE › Total › 2016 | M€ | Consommation au 31/12/2016 › M€ | Consommation au 31/12/2016 › Taux (%) | Consommation au 31/12/2016 › Taux (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 101 | PLAT 2 |  | 5,00 |  | 5,00 |  | 2,00 |  |  |
 |  | Total 101 |  |  | 5,00 |  | 5,00 |  | 2,00 |  | 40 % |
@@ -351,7 +351,7 @@ Source : Cour des comptes selon les données du ministère de la justice
 <!-- tableau id=p020-t211 pages=20 -->
 Tableau n° 5 : Montant total des CP contre le terrorisme, ouverts et consommés
 
-| En M€ | En M€ › Programme |  | Plan | CP | CP › LFI 2016 | CP › M€ | CP › M€ | Consommation au › 31/12/2016 › M€ | Consommation au › 31/12/2016 › Taux (%) |
+| En M€ | En M€ › Programme |  | Plan | CP | CP › LFI 2016 | CP › M€ | CP › M€ | Consommation au 31/12/2016 › M€ | Consommation au 31/12/2016 › Taux (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 101 | PLAT 2 |  |  | 5,00 |  | 5,00 | 2,00 |  |
 |  | Total 101 |  |  |  | 5,00 |  | 5,00 | 2,00 | 40 % |
@@ -650,7 +650,7 @@ L’examen des reports de crédits de paiement en fin d’exercice et des charge
 <!-- tableau id=p031-t490 pages=31 -->
 Tableau n° 10 : Evolution des reports de CP entre 2015 et 2016
 
-| Reports « entrants » de CP de › l’année n-1 sur l’année n |  | 2015 (M€) |  | 2016 (M€) |  | Évolution (M€) |
+| Reports « entrants » de CP de l’année n-1 sur l’année n |  | 2015 (M€) |  | 2016 (M€) |  | Évolution (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 50,8 |  | 58 |  | \+ 7,2 M€ |  |
 <!-- /tableau -->

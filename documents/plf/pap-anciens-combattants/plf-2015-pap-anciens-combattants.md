@@ -860,7 +860,7 @@ soutien interne fourni (déversement interne) au sein du programme observé.
 <!-- tableau id=p031-t157 pages=31 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Journée défense et citoyenneté | 19 050 |  | \+116 199 | 135 249 | \+610 % |
 | 02 - Politique de mémoire | 22 753 |  |  | 22 753 | 0 % |
@@ -1568,7 +1568,7 @@ La durée minimale exigée de mariage et de soins prodiguée de manière constan
 <!-- tableau id=p053-t227 pages=53 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Niveau | Description | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | Unité d’oeuvre | Volume › (effectif moyen) | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | Unité d’oeuvre | Volume (effectif moyen) | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Pensions militaires d’invalidité et des victimes de guerre | 1 295 550 000 | 1 295 550 000 | Nombre de pensionnés (effectif moyen) | 247 228 | 5 240 |
 |  | Total | 1 295 550 000 | 1 295 550 000 |  |  |  |
@@ -1671,7 +1671,7 @@ Les articles L.115 et L.118 du code des pensions militaires d’invalidité et d
 <!-- tableau id=p055-t547 pages=55 -->
 Aspects financiers : Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Soins médicaux gratuits | 35 100 000 | 35 100 000 | Nombre de bénéficiaires | 57 382 | 612 |
 | Activité | Appareillage des mutilés | 7 500 000 | 7 500 000 | Nombre de bénéficiaires | 7 825 | 958 |
@@ -1746,7 +1746,7 @@ Cette sous-action concerne la prise en charge par l’État des réductions sur 
 <!-- tableau id=p057-t466 pages=57 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Compensation des dispositifs de réduction des tarifs de transport SNCF | 3 474 830 | 3 474 830 | Nombre de bénéficiaires | 45 566 | 76 |
 |  | Total |  |  |  |  |  |
@@ -1782,7 +1782,7 @@ La sous-action 23 a vocation à financer la section « Invalides de guerre » du
 <!-- tableau id=p058-t286 pages=58 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Remboursement à la CNAMTS des prestations versées | 94 600 000 | 94 600 000 | Nombre de bénéficiaires | ND | ND |
 |  | Total | 94 600 000 | 94 600 000 |  |  |  |
@@ -1885,7 +1885,7 @@ Cette sous-action permet le financement des majorations légales et spécifiques
 <!-- tableau id=p060-t425 pages=60 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Majoration des rentes mutualistes | 258 300 000 | 258 300 000 | Nombre de bénéficiaires | 380 631 | 679 |
 |  | Total | 258 300 000 | 258 300 000 |  |  |  |
@@ -1925,7 +1925,7 @@ Cette sous-action concerne le versement de subventions de fonctionnement à des 
 <!-- tableau id=p061-t375 pages=61 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions aux associations | 260 000 | 260 000 | Nombre d’associations bénéficiaires | 50 | 5 200 |
 |  | Total | 260 000 | 260 000 |  |  |  |
@@ -1949,7 +1949,7 @@ Deux dispositifs sont pris en charge sur cette sous-action :
 <!-- tableau id=p062-t188 pages=62 -->
 Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Indemnités, pécules et frais de voyages sur les tombes | 110 000 | 110 000 |  |  |  |
 |  | - dont allocations diverses | 3 000 | 3 000 | Nombre de bénéficiaires | 35 | 85,7 |
@@ -1976,7 +1976,7 @@ L’augmentation de 1,5 M€ du budget d’action sociale de l’ONAC-VG pour 20
 <!-- tableau id=p062-t583 pages=62 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions pour œuvres sociales – hors effort de R & T (ONACVG) | 23 400 000 | 23 400 000 | Nombre de bénéficiaires | 55 000 | 425,45 |
 |  | Total | 23 400 000 | 23 400 000 |  |  |  |
@@ -2008,7 +2008,7 @@ Une dotation en fonds propres pour l’investissement dans un logiciel comptable
 <!-- tableau id=p063-t373 pages=63 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions de fonctionnement | 57 353 582 | 57 353 582 | Opérateur de l’Etat | 1 | 57 353 582 |
 | OB | Subventions d’investissement | 350 000 | 350 000 | Opérateur de l’Etat | 1 | 350 000 |
@@ -2035,7 +2035,7 @@ Cette sous-action finance la subvention pour charge de service public allouée �
 <!-- tableau id=p064-t187 pages=64 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions de fonctionnement | 12 089 143 | 12 089 143 | Opérateur de l’Etat | 1 | 12 089 143 |
 | OB | Subventions d’investissement | 0 | 0 | Opérateur de l’Etat | 1 | 0 |
@@ -2102,7 +2102,7 @@ En 2015, l’allocation de reconnaissance est revalorisée forfaitairement pour 
 <!-- tableau id=p065-t568 pages=65 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2015 › AE | Prévision de crédits 2015 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Réparation rapatriés | 1 960 000 | 1 960 000 | - | - | - |
 | OB | Reconnaissance rapatriés | 17 200 000 | 17 200 000 | Nombre de rentes | 6200 | 2774 |
@@ -2166,7 +2166,7 @@ Les subventions pour charges de service public financent les salaires et charges
 <!-- tableau id=p067-t562 pages=67 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › INI - Institution nationale des Invalides |  | 438 438 | 2 2 |  |  | 441 436 | 1 1 |  |  |  |  |  |
@@ -2451,7 +2451,7 @@ soutien interne fourni (déversement interne) au sein du programme observé.
 <!-- tableau id=p076-t157 pages=76 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Administration de la dette viagère | 2 080 250 |  | \+325 | 2 080 575 | \+0 % |
 | 02 - Gestion des droits liés aux pensions militaires d’invalidité | 146 605 |  |  | 146 605 | 0 % |
@@ -2614,7 +2614,7 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 <!-- tableau id=p083-t254 pages=83 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 666 024 | 501 875 | 43 579 020 | 45 746 919 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 295 667 | 54 208 463 | 54 504 130 |  |
@@ -2626,7 +2626,7 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 <!-- tableau id=p083-t432 pages=83 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 666 024 | 806 375 | 43 579 020 | 46 051 419 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 295 667 | 54 208 463 | 54 504 130 |  |
@@ -2643,7 +2643,7 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 <!-- tableau id=p084-t255 pages=84 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 625 236 | 1 412 457 | 48 289 197 | 51 326 890 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 302 438 | 52 986 669 | 53 289 107 |  |
@@ -2655,7 +2655,7 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 <!-- tableau id=p084-t433 pages=84 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 625 236 | 812 457 | 48 289 197 | 50 726 890 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 302 438 | 52 986 669 | 53 289 107 |  |
@@ -2773,7 +2773,7 @@ en euros
 <!-- tableau id=p088-t143 pages=88 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A | 4 |  |  | 3 | 0 | 7 | 330 933 |
@@ -3211,7 +3211,7 @@ Le programme 158 bénéficie d’une partie des déversements des différentes a
 <!-- tableau id=p100-t157 pages=100 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 46 051 |  | \+407 | 46 458 | \+0,9 % |
 | 02 - Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 54 504 |  |  | 54 504 | 0 % |

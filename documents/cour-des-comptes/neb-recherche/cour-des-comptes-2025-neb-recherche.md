@@ -2984,7 +2984,7 @@ Les délais impartis n’ont pas permis une analyse plus fine ni un contrôle in
 <!-- tableau id=p108-t161 pages=108 -->
 Annexe n° 3 :  liste des opérateurs retenus pour l’analyse des indicateurs financiers
 
-|  | Programme › budgétaire | Opérateur |
+|  | Programme budgétaire | Opérateur |
 | --- | --- | --- |
 | 142 |  | Ecole nationale du génie de l'eau et de l'environnement de Strasbourg |
 |  |  | Ecole nationale supérieure de formation de l'enseignement agricole |

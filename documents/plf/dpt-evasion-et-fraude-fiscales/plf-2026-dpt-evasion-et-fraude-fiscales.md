@@ -1557,7 +1557,7 @@ Dans un contexte de stabilisation de l’activité économique, les agents des s
 <!-- tableau id=p075-t500 pages=75-76 -->
 Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en M€).
 
-| Par tranche de rappels › (droits nets en k€) | Directions › Départementales de Finances Publiques › nombre | Directions › Départementales de Finances Publiques › Montant | DIRCOFI › nombre | DIRCOFI › Montant | I › Directions nationales › nombre | I › Directions nationales › montant | Total › nombre | Total › montant |
+| Par tranche de rappels (droits nets en k€) | Directions › Départementales de Finances Publiques › nombre | Directions › Départementales de Finances Publiques › Montant | DIRCOFI › nombre | DIRCOFI › Montant | I › Directions nationales › nombre | I › Directions nationales › montant | Total › nombre | Total › montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu : |  |  |  |  |  |  |  |  |
 | ¨ Inférieur à zéro (1) | 129 | -748 | 15 | -122 | 9 | -690 | 153 | -1 560 |
@@ -3604,7 +3604,7 @@ Les statistiques ont été produites à partir des données saisies dans Cassiop
 <!-- tableau id=p148-t508 pages=148 -->
 [4] : Ordonnance pénale
 
-| E21 - Fraude fiscale | Affairesenre istréesau › g parquet | Affaires jugées au fond › Jugements devant › le TC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › CRPC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › Ordonnances pénales | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › TOTAL |
+| E21 - Fraude fiscale | Affairesenre istréesau g parquet | Affaires jugées au fond › Jugements devant le TC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › CRPC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › Ordonnances pénales | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2020 | 1945 |  | 257 | 47 | 1 | 305 |
 | 2021 | 2390 |  | 455 | 84 | 1 | 540 |

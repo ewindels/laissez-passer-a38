@@ -821,7 +821,7 @@ Comme en 2024, l’exercice 2025 est marqué par une forte sous-exécution de l�
 <!-- tableau id=p032-t546 pages=32-33 -->
 Tableau n° 8 : évolution des crédits disponibles et consommés du programme 206
 
-|  | Crédits LFI › AE | Crédits LFI › CP | AE | Crédits › ouverts › AE | Crédits › ouverts › CP | AE | Crédits › consommés › AE | Crédits › consommés › CP |
+|  | Crédits LFI › AE | Crédits LFI › CP | AE | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Santé, qualité et protection des végétaux | 34,5 | 34,3 |  | 31,6 | 31,3 |  | 29,2 | 29,5 |
 | Santé et protection des animaux | 122,9 | 122,9 |  | 211,3 | 233,1 |  | 207,5 | 206,2 |

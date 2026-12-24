@@ -5871,7 +5871,7 @@ Présentation des crédits budgétaires concourant à la politique transversale
 <!-- tableau id=p190-t146 pages=190 -->
 Prévention en santé 2022 - Présentation des crédits et des programmes concourant à la politique transversale : Con- tribution du programme 190.
 
-| Numéro et intitulé de › l’action | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
+| Numéro et intitulé de l’action | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | TOTAL en € | 2 663 361 | 2 663 361 | 2 663 361 | 2 663 361 | 3 010 000 | 3 010 000 |
 <!-- /tableau -->
@@ -7657,7 +7657,7 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- pied-page: PLF 2022 : Prévention en santé − page 257 sur 334 -->
 
 <!-- tableau id=p257-t065 pages=257-262 -->
-| DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) | Intitulé des actions › concourant à la politique transver- › sale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
+| DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transver-sale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | pie (CRAtb) et équipes multidisci- |  |  |  |  |  |  |  |  |
 | › |  | plinaires en antibiothérapie (EMA) |  |  |  |  |  |  |  |  |
@@ -8033,7 +8033,7 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- pied-page: PLF 2022 : Prévention en santé − page 275 sur 334 -->
 
 <!-- tableau id=p275-t065 pages=275 -->
-| DAC ou OP dépendant de l'AC suivante › MSS - Ministère des | Nom de l'entité (DAC ou OP) › d'Assurance Maladie / Agences régionales en Santé › DSS - CCMSA - CAISSE CENTRALE DE LA | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE › Parcours de Prévention | Thématique Santé › LUTTE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD › ASSURANCE |
+| DAC ou OP dépendant de l'AC suivante › MSS - Ministère des | Nom de l'entité (DAC ou OP) d'Assurance Maladie / Agences régionales en Santé › DSS - CCMSA - CAISSE CENTRALE DE LA | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE › Parcours de Prévention | Thématique Santé › LUTTE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD › ASSURANCE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solidarités et de la Santé | MUTUALITE SOCIALE AGRICOLE | pour les personnes en situation de précarité | CONTRE LES INEGALITES | 251 330 € | 145 358 € | NSP | NSP | NSP | NSP | MALADIE / ONDAM / FIR |
 | › MSS - Ministère des | DSS - CCMSA - CAISSE CENTRALE DE LA |  | LUTTE |  |  |  |  |  |  | ASSURANCE |
@@ -8275,7 +8275,7 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- pied-page: PLF 2022 : Prévention en santé − page 286 sur 334 -->
 
 <!-- tableau id=p286-t043 pages=286 -->
-| CP - LFI 2021 › quettes de lignes | Étiquettes de colonnes › DETERMINANT DE SANTE / ENVIRONNEMENT | LUTTE CONTRE LES INEGALITES | OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES | PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) | RISQUE, VEILLE ET SECURITE SANITAIRE | PERINATALITE, NA ISSANCE ET ENFANCE | BIEN VIEILLIR | Total général |
+| CP - LFI 2021 quettes de lignes | Étiquettes de colonnes › DETERMINANT DE SANTE / ENVIRONNEMENT | LUTTE CONTRE LES INEGALITES | OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES | PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) | RISQUE, VEILLE ET SECURITE SANITAIRE | PERINATALITE, NA ISSANCE ET ENFANCE | BIEN VIEILLIR | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P212 |  |  | 20 220 368,39 € |  |  |  |  | 20 220 368,39 € |
 | › P214 |  |  | 13 400 518,00 € |  | - € |  |  | 13 400 518,00 € |
@@ -8298,7 +8298,7 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 <!-- tableau id=p287-t079 pages=287-323 -->
 \9. Tableau de synthèse globale, toute source de financement confondu
 
-| DAC ou OP dépendant de l'AC suivante | Nom de l'entité › (DAC ou OP) | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE | Thématiques Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
+| DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE | Thématiques Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MSS - Ministère des Solidarités et de la Santé | DSS - CNRACL - | Soutien direct aux em-ployeurs territoriaux et hospitaliers | RISQUE, VEILLE ET SECURITE SANITAIRE | ° | ° | 13 200 000 € | 13 200 000 € | 13 200 000 € | 13 200 000 € |  |
 | › | Caisse Nationale de |  |  |  |  |  |  |  |  | ASSURANCE |

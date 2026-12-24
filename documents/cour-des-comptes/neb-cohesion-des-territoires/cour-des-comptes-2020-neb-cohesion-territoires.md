@@ -2734,7 +2734,7 @@ L’État a versé en 2020 une subvention de 25 M€, portant sa participation c
 <!-- tableau id=p118-t216 pages=118 -->
 Annexe n° 6 : Sources de financement (en €) de l’action 10 – Guyane du programme 162 (PLF 2021)
 
-|  | Ministère › pilote | Programmes contributeurs | PLF 2021 - › AE | PLF 2021 - › CP |
+|  | Ministère pilote | Programmes contributeurs | PLF 2021 - › AE | PLF 2021 - › CP |
 | --- | --- | --- | --- | --- |
 | MTES |  | OFB (office français de la biodiversité) | 2 800 000 | 2 000 000 |
 | MTES |  | AFITF | 94 000 000 | 9 000 000 |
@@ -2800,7 +2800,7 @@ Les 110 M€ de crédits en 2018 et 2019 et 85 M€ en 2020 du programme Habiter
 <!-- tableau id=p121-t310 pages=121-122 -->
 Tableau n° 30 : Crédits mobilisés en faveur de la transition écologique (2018-2020)
 
-|  |  | Exécution. 2018 | Crédits budgétaires › (CP en M€) | Crédits budgétaires › (CP en M€) › Exécution 2019 | Crédits budgétaires › (CP en M€) › Exécution 2020 (prov.) |
+|  |  | Exécution. 2018 | Crédits budgétaires (CP en M€) | Crédits budgétaires (CP en M€) › Exécution 2019 | Crédits budgétaires (CP en M€) › Exécution 2020 (prov.) |
 | --- | --- | --- | --- | --- | --- |
 | Chapitre 1 L'énergie et le climat | 1-2 Le bâtiment | 123,44 |  | 122,70 | 98,08 |
 |  | 1-3 L'agriculture et la forêt | 0,19 |  | 0,15 | 0,16 |

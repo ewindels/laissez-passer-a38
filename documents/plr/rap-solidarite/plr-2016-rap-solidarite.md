@@ -500,7 +500,7 @@ Il convient de rappeler que seule la moitié des dépenses du programme 124 a é
 <!-- tableau id=p019-t500 pages=19-20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | 1 477 826 |  | -772 720 | 705 106 | -52,3 | 750 871 | -6,1 |
 | › 124_10 - Fonctionnement des services | 24 275 |  | -21 865 | 2 409 | -90,1 | 2 880 | -16,3 |
@@ -3235,7 +3235,7 @@ Le nombre de bénéficiaires, au 31 décembre 2016, est estimé à 1 089 300 (no
 <!-- tableau id=p105-t152 pages=105 -->
 Le tableau ci-dessous détaille l’évolution du nombre d’allocataires en moyenne annuelle, ainsi que le montant moyen d’AAH versée :
 
-| Déterminants de dépenses | 2011 › (constaté) | 2012 › (constaté) | 2013 › (constaté) | 2014 › (constaté | 2015 › (constaté) | 2016 › (prévision DREES - 09/03/2017) | 2017 › (prévision DREES - 09/03/2017) |
+| Déterminants de dépenses | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté | 2015 (constaté) | 2016 (prévision DREES - 09/03/2017) | 2017 (prévision DREES - 09/03/2017) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au 31/12 | 956 589 | 96 957 | 1 023 300 | 1 041 775 | 1 063 323 | 1 089 300 | 1 113 000 |
 | Montant moyen mensuel de l'allocation | 596 | 622 | 640 | 653 | 666 | 668 | 675 |

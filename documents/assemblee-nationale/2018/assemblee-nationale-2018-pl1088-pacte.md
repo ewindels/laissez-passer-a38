@@ -8867,7 +8867,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 10 -->
 
 <!-- tableau id=p250-t073 pages=250 -->
-| Article | Objet de l’article | Consultations obligatoires › (CNNC) | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires (CNNC) | Consultations facultatives |
 | --- | --- | --- | --- |
 | 7 | Adaptation de la gouvernance de Business France dans le cadre de la réforme du dispositif d'accompagnement à l'export | Comité d’entreprise de Business France | Président du CA de Business France Pascal Cagni |
 | 10 | Accompagnement de la réforme territoriale de l'ordre des experts comptables |  | Conseil supérieur de l’ordre des experts-comptables |
@@ -8883,7 +8883,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 11 -->
 
 <!-- tableau id=p251-t073 pages=251 -->
-| Article | Objet de l’article | Consultations obligatoires › mutualité (CSM) | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires mutualité (CSM) | Consultations facultatives |
 | --- | --- | --- | --- |
 | 22 | Simplification de l’accès des entreprises aux marchés financiers |  | Autorité des marchés financiers ; Direction des Affaires civiles et du Sceau |
 | 23 | Renforcement de l’attractivité de la Place de Paris | Comité consultatif de la législation et de la règlementation financière | Autorité des marchés financiers ; Autorité de contrôle prudentiel et de résolution ; Banque de France ; Haut comité juridique de Place ; associations représentatives de la Place financière ; consultation publique 2018 |
@@ -8921,7 +8921,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 13 -->
 
 <!-- tableau id=p253-t073 pages=253 -->
-| Article | Objet de l’article | Consultations obligatoires › la négociation collective (CNNC) Caisses de Sécurité Sociale : Agence centrale des organismes de sécurité sociale (ACOSS) Caisse nationale d’assurance vieillesse (CNAV) | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires la négociation collective (CNNC) Caisses de Sécurité Sociale : Agence centrale des organismes de sécurité sociale (ACOSS) Caisse nationale d’assurance vieillesse (CNAV) | Consultations facultatives |
 | --- | --- | --- | --- |
 | 58 | Favoriser le développement et l’appropriation des plans d’épargne salariale | Conseil d’orientation de la participation, de l’intéressement, de l’épargne salariale et de l’actionnariat salarié (COPIESAS) Commission nationale de la négociation collective (CNNC) |  |
 | 59 | Stimuler l’actionnariat salarié dans les entreprises privées | Conseil d’orientation de la participation, de l’intéressement, de l’épargne salariale et de l’actionnariat salarié (COPIESAS) Commission nationale de la négociation collective (CNNC) Caisses de Sécurité Sociale : Agence centrale des organismes de sécurité sociale (ACOSS) Caisse nationale d’assurance vieillesse (CNAV) |  |
@@ -8936,7 +8936,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 14 -->
 
 <!-- tableau id=p254-t073 pages=254 -->
-| Article | Objet de l’article › décembre 2017 | Consultations obligatoires › Comité consultatif de la législation et de la réglementation financières | Consultations facultatives |
+| Article | Objet de l’article décembre 2017 | Consultations obligatoires › Comité consultatif de la législation et de la réglementation financières | Consultations facultatives |
 | --- | --- | --- | --- |
 | 69 | Transposition du « paquet Marques » |  | Praticiens de la propriété industrielle |
 | 70 | Possibilité de procéder à une réévaluation comptable des immobilisations corporelles des grands ports maritimes relevant de l’État et des ports autonomes de Paris et de Strasbourg |  | Ports et Union des ports de France |
@@ -8967,7 +8967,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 16 -->
 
 <!-- tableau id=p256-t073 pages=256 -->
-| Article | Objet de l’article › experts comptables | Texte d’ d’application | Administration compétente › Finances publique (DGFiP) |
+| Article | Objet de l’article experts comptables | Texte d’ d’application | Administration compétente › Finances publique (DGFiP) |
 | --- | --- | --- | --- |
 | 11 | Radiation des fichiers, registres et répertoires des entrepreneurs individuels ayant réalisé pendant deux années civiles consécutives un chiffre d’affaires nul | Décret en Conseil d’Etat Décret | DGE DSS DACS DGFIP |
 | 15 | Rétablissement professionnel et liquidation judiciaire simplifiée | Décret | DACS DG Trésor |
@@ -8988,7 +8988,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 17 -->
 
 <!-- tableau id=p257-t073 pages=257 -->
-| Article | Objet de l’article › dépôts et consignations | Texte d’ d’application | Administration compétente |
+| Article | Objet de l’article dépôts et consignations | Texte d’ d’application | Administration compétente |
 | --- | --- | --- | --- |
 | 40 | Création d’une demande provisoire de brevet et modernisation du certificat d’utilité | Décret en Conseil d’Etat | Direction générale des entreprises (DGE) |
 | 41 | Chercheurs entrepreneurs – gestion des brevets détenus entre personnes publiques investies d’une mission de recherche | Décret en Conseil d’Etat Décret | Ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation. DGE |
@@ -11075,7 +11075,7 @@ Concernant le nouveau dispositif visant à atténuer le passage des seuils, l’
 <!-- pied-page: 110 -->
 
 <!-- tableau id=p350-t073 pages=350 -->
-|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 et › suivantes |
+|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 et suivantes |
 | --- | --- | --- | --- | --- | --- | --- |
 | Versement transport | 0 | 0 | 0 | -15 | -45 | -30 |
 | PEEC (effort construction) | 0 | 0 | 0 | -5 | -10 | -10 |
@@ -19122,7 +19122,7 @@ Dans le cas d’une mise en place concomitante d’un accord d’intéressement 
 <!-- tableau id=p731-t400 pages=731 -->
 Tableau 1 : État des lieux de la diffusion des dispositifs dans les entreprises de moins de 50 salariés en 2013
 
-| Taille | Nb de › salariés (en › milliers) | Nb de salariés › couverts par au › moins un › dispositif (en › milliers) | Montant › global versé › (en M€, hors › forfait social) | Nb de › salariés › bénéficiaires › d'une prime › (en milliers) | Montant moyen de › prime versée par › salarié (abondement › inclus) en euros |
+| Taille | Nb de salariés (en milliers) | Nb de salariés couverts par au moins un dispositif (en milliers) | Montant global versé (en M€, hors forfait social) | Nb de salariés bénéficiaires d'une prime › (en milliers) | Montant moyen de prime versée par salarié (abondement inclus) en euros |
 | --- | --- | --- | --- | --- | --- |
 | De 1 à 9 salariés | 2 993 | 305 | 522 | 218 | 2 394 |
 | De 10 à 49 salariés | 3 428 | 712 | 928 | 482 | 1 925 |
@@ -20368,7 +20368,7 @@ Nombre et principales caractéristiques des sociétés françaises par forme jur
 <!-- pied-page: 550 -->
 
 <!-- tableau id=p790-t073 pages=790 -->
-|  |  | (SAS ou › SASU). › La société › européenne › (SE). | contrepartie, ses titres ne peuvent être cotés. › Elle comporte de nombreux emprunts à la SA et quelques-uns à la SAS et à la SARL. | < 50 |
+|  |  | (SAS ou SASU). › La société européenne (SE). | contrepartie, ses titres ne peuvent être cotés. › Elle comporte de nombreux emprunts à la SA et quelques-uns à la SAS et à la SARL. | < 50 |
 | --- | --- | --- | --- | --- |
 | Mixité par le recours à deux types de risques dans la même société | La société en commandite par actions (SCA) |  | Les associés commandités sont assimilés à des associés en nom et reçoivent dans la société un pouvoir très important (ils se réservent la gestion). Les associés commanditaires sont actionnaires, et ne courent qu'un risque limité à leur apport. Ils ne doivent pas s'immiscer dans la gestion de la société et ne font qu’élire un conseil de surveillance. | 465 |
 |  | La société en commandite simple (SCS) |  | Les associés commandités ont le même rôle que dans les SCA, et les associés commanditaires sont ici porteurs de parts. | 911 |
@@ -21166,7 +21166,7 @@ La directive n’offre pas d’option de transposition en ce qui concerne son ch
 <!-- pied-page: 589 -->
 
 <!-- tableau id=p829-t073 pages=829 -->
-|  |  | Droit français › « Politiq › ue de › vote » | Droit français › « Art. 173, VI » | Directive 2017-828 | Commenta ire |
+|  |  | Droit français › « Politiq ue de vote » | Droit français › « Art. 173, VI » | Directive 2017-828 | Commenta ire |
 | --- | --- | --- | --- | --- | --- |
 | Contenu de la politique | Comply or explain |  | Comply or explain | Comply or explain | - |
 | › | Les sociétés concernées : - exercen t les droits attachés aux titres détenus dans l'intérêt exclusif des actionn aires ou des porteurs de parts, et - rendent compte de leurs pratique s en matière d'exerci ce des droits de vote. |  | L’art. L.533-22-1 précise que doivent être pris en compte dans la politique d'investissement : - des critères relatifs au respect d'objectifs ESG et - les moyens mis en œuvre pour contribuer à la transition énergétique et écologique. Doit être indiquée la manière d’exercer les droits de vote attachés aux instruments financiers résultant de ces choix. L’art. D.533-16-1 détaille ces informations, et prévoit notamment : « ii. Mise en œuvre d'une stratégie d'engagement auprès des émetteurs : | a) La politique d’engagement décrit la manière dont est intégré cet engagement dans la stratégie d’investissement. Cette politique décrit : - la manière dont est assuré le suivi des sociétés sur des questions pertinentes, y compris la stratégie, les performances financières et non financières, le risque, la structure du capital, l’impact social et environnemental et la gouvernance ; - le dialogue avec les sociétés détenues, - l’exercice des droits de vote et d’autres droits attachés aux | La politique de vote française prévue par l’article L. 533-22 est très détaillée dans le RG AMF (art. 319-21 et suiv. du RG AMF). Le contenu demandé par l’art. 173, VI est très détaillé mais ne concerne qu’une perspective « ESG », et non une perspective d’engagement actionnarial général. Les deux dispositifs ne se recoupent donc réellement que sur la partie |
@@ -21223,7 +21223,7 @@ En outre, la directive demande à ce que le compte-rendu annuel public de la mis
 <!-- pied-page: 593 -->
 
 <!-- tableau id=p833-t073 pages=833 -->
-|  |  | Droit › français | Directive 2017-828 | Commentaire |
+|  |  | Droit français | Directive 2017-828 | Commentaire |
 | --- | --- | --- | --- | --- |
 | Stratégie d’investisse ment des investisseurs institutionne ls | - |  | Les investisseurs institutionnels rendent publiques la manière dont les principaux éléments de leur stratégie d’investissement en actions sont compatibles avec le profil et la durée de leurs engagements, en particulier de leurs engagements à long terme, et la manière dont ils contribuent aux performances de leurs actifs à moyen et à long terme. | Le droit français devra intégrer ce reporting |
 | › Publicité des accords avec un gestionnaire d’actifs | - |  | Lorsqu’un gestionnaire d’actifs investit au nom d’un investisseur institutionnel, publicité des informations suivantes : |  |
@@ -21452,7 +21452,7 @@ Description des dispositions nouvelles
 <!-- pied-page: 605 -->
 
 <!-- tableau id=p845-t076 pages=845 -->
-|  |  | de leurs raisons d’agir ainsi. Lorsque les › conseillers en vote appliquent un code de › conduite mais qu’ils s’écartent d’une de ses › recommandations, ils précisent les parties › dont ils s’écartent, fournissent une | & Analysis. › Ce code a été élaboré par le › Best practice principles Group, › présidé par le Dr. Dirk Zetzsche, |
+|  |  | de leurs raisons d’agir ainsi. Lorsque les conseillers en vote appliquent un code de conduite mais qu’ils s’écartent d’une de ses recommandations, ils précisent les parties dont ils s’écartent, fournissent une | & Analysis. › Ce code a été élaboré par le Best practice principles Group, présidé par le Dr. Dirk Zetzsche, |
 | --- | --- | --- | --- |
 |  |  | explication à cet égard et indiquent, le cas | LL.M. (Toronto), et composé des |
 |  |  | échéant, les mesures de remplacement | agences de conseil en vote |
@@ -21867,7 +21867,7 @@ Tableau comparatif du droit français et de la directive
 <!-- tableau id=p868-t134 pages=868 -->
 Tableau comparatif du droit français et de la directive
 
-| Informations à transmettre | Cf ci-dessous | Droit français › Cf ci-dessous | (i) La transmission concerne les informations que la société est tenue de fournir à l’actionnaire, pour permettre à celui-ci d’exercer les droits découlant de ses actions, et qui sont adressées à tous les détenteurs d’actions de cette classe; ou alors la transmission d’un lien internet vers ces informations. (ii) Elle concerne également, pour les intermédiaires vers la société, les instructions des actionnaires, et les informations que donnent ceux-ci en ce qui concerne l’exercice des droits découlant de leurs actions. | Disposition de la directive › (i) La transmission concerne les informations que la société est tenue de fournir à l’actionnaire, pour permettre à celui-ci d’exercer les droits découlant de ses actions, et qui sont adressées à tous les détenteurs d’actions de cette classe; ou alors la transmission d’un lien internet vers ces informations. (ii) Elle concerne également, pour les intermédiaires vers la société, les instructions des actionnaires, et les informations que donnent ceux-ci en ce qui concerne l’exercice des droits découlant de leurs actions. | Des actes d’exécution sont attendus sur ces points. Le droit français ne prévoit pas d’obligation de communication dans les sociétés cotées en l’absence de sollicitation de l’actionnaire, mais simplement une mise sur internet des informations. | Commentaire › Des actes d’exécution sont attendus sur ces points. Le droit français ne prévoit pas d’obligation de communication dans les sociétés cotées en l’absence de sollicitation de l’actionnaire, mais simplement une mise sur internet des informations. |
+| Informations à transmettre | Cf ci-dessous | Droit français › Cf ci-dessous | (i) La transmission concerne les informations que la société est tenue de fournir à l’actionnaire, pour permettre à celui-ci d’exercer les droits découlant de ses actions, et qui sont adressées à tous les détenteurs d’actions de cette classe; ou alors la transmission d’un lien internet vers ces informations. (ii) Elle concerne également, pour les intermédiaires vers la société, les instructions des actionnaires, et les informations que donnent ceux-ci en ce qui concerne l’exercice des droits découlant de leurs actions. | Disposition de la directive (i) La transmission concerne les informations que la société est tenue de fournir à l’actionnaire, pour permettre à celui-ci d’exercer les droits découlant de ses actions, et qui sont adressées à tous les détenteurs d’actions de cette classe; ou alors la transmission d’un lien internet vers ces informations. (ii) Elle concerne également, pour les intermédiaires vers la société, les instructions des actionnaires, et les informations que donnent ceux-ci en ce qui concerne l’exercice des droits découlant de leurs actions. | Des actes d’exécution sont attendus sur ces points. Le droit français ne prévoit pas d’obligation de communication dans les sociétés cotées en l’absence de sollicitation de l’actionnaire, mais simplement une mise sur internet des informations. | Commentaire › Des actes d’exécution sont attendus sur ces points. Le droit français ne prévoit pas d’obligation de communication dans les sociétés cotées en l’absence de sollicitation de l’actionnaire, mais simplement une mise sur internet des informations. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Personne à qui transmettre | - |  | Un intermédiaire (s’il y en a plusieurs, les intermédiaires assurent la transmission entre eux). |  |  |  |
 | › Manière de les transmettre |  | - | « standardisée et en temps utile » et « sans retard » |  | Le droit français ne prévoit pas de forme d’envoi particulière. |  |
@@ -21881,7 +21881,7 @@ Tableau comparatif du droit français et de la directive
 <!-- pied-page: 629 -->
 
 <!-- tableau id=p869-t073 pages=869 -->
-| Obligations des intermédiaires vis-à-vis du vote | Droit français › Pour les actionnaires résidents, la possibilité de vote à distance à autorise l’intermédiaire habilité à établir une procuration ou de faire parvenir un formulaire de vote à la société. Le rôle des intermédiaires n’est pas encadré dans le code de commerce. Pour les non-résidents, le rôle de l’intermédiaire inscrit est davantage encadré (L. 228-3-2). | Disposition de la directive › a) L’intermédiaire prend les mesures nécessaires pour que l’actionnaire ou un tiers désigné par l’actionnaire puisse exercer les droits lui-même; et/ou b) L’intermédiaire exerce les droits découlant des actions sur autorisation et instruction explicites de l’actionnaire et dans l’intérêt de l’actionnaire. | Commentaire › Des actes d’exécution sont attendus sur ces points. |
+| Obligations des intermédiaires vis-à-vis du vote | Droit français › Pour les actionnaires résidents, la possibilité de vote à distance à autorise l’intermédiaire habilité à établir une procuration ou de faire parvenir un formulaire de vote à la société. Le rôle des intermédiaires n’est pas encadré dans le code de commerce. Pour les non-résidents, le rôle de l’intermédiaire inscrit est davantage encadré (L. 228-3-2). | Disposition de la directive a) L’intermédiaire prend les mesures nécessaires pour que l’actionnaire ou un tiers désigné par l’actionnaire puisse exercer les droits lui-même; et/ou b) L’intermédiaire exerce les droits découlant des actions sur autorisation et instruction explicites de l’actionnaire et dans l’intérêt de l’actionnaire. | Commentaire › Des actes d’exécution sont attendus sur ces points. |
 | --- | --- | --- | --- |
 | Confirmation et prise en compte des votes | - | Obligation d’envoyer une confirmation de vote à la personne ayant voté. Si c’est un intermédiaire, (i) elle doit être transmise sans retard et (ii) elle est disponible sur demande pour l’actionnaire (au maximum après trois mois). Après l’assemblée générale, l’actionnaire doit pouvoir obtenir, au moins sur demande, une confirmation que son vote a bien été enregistré et pris en compte par la société. | - |
 <!-- /tableau -->

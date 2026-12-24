@@ -1055,7 +1055,7 @@ Les écarts positifs entre la prévision et la consommation s’élèvent respec
 <!-- tableau id=p031-t266 pages=31 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENTS (EN M€)
 
-| Niveau | Description | Prévision LFI › (1) | Prévision FdC/AdP du PLF › (2) | Engagemen t hors TF › (3) | Écart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | Prévision LFI › (1) | Prévision FdC/AdP du PLF › (2) | Consommation › (3) | Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | Prévision LFI (1) | Prévision FdC/AdP du PLF (2) | Engagemen t hors TF (3) | Écart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | Prévision LFI (1) | Prévision FdC/AdP du PLF (2) | Consommation (3) | Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | JDC | 15,961 | 0 | 11,133 | - 4,827 | 15,946 | 0 | 10,738 | - 5,208 |
 | OS | SMV | 2,5 | 1,3 | 4,613 | 0,813 | 2,5 | 1,3 | 3,892 | 0,092 |
@@ -2039,7 +2039,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- tableau id=p060-t652 pages=60 -->
 SYNTHESE ACTION 01
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Reconnaissance | 1 571 889 714 | 0 |  |  |  |  |  |  |
 | OS | et réparation |  |  | 1 609 331 447 | 37 441 733 | 1 571 889 714 | 0 | 1 609 331 447 | 37 441 733 |
@@ -2207,7 +2207,7 @@ Le rythme d’attribution constaté pour l’année 2020 ramène, à ce stade, l
 <!-- tableau id=p064-t373 pages=64 -->
 SYNTHÈSE ACTION 01
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Reconnaissance | 1 571 889 714 | 0 |  |  |  |  |  |  |
 | OS | et réparation |  |  | 1 609 331 447 | 37 441 733 | 1 571 889 714 | 0 | 1 609 331 447 | 37 441 733 |
@@ -2507,7 +2507,7 @@ Année LFI Évolution % Dépenses d'exercice * Évolution % Dépenses exécutée
 <!-- tableau id=p070-t489 pages=70 -->
 SYNTHÈSE ACTION 02
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/AdP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/AdP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/AdP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/AdP du PLF (2) | CP › Consommation (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Reconnaissance et | 121 022 613 |  |  | 0 118 479 199 | - 2 693 414 | 121 022 613 |  |  |  |
 | OS | réparation |  | 150 000 |  |  |  |  | 150 000 | 118 474 992 | - 2 697 621 |
@@ -2983,7 +2983,7 @@ L’écart entre l’exécution et la programmation LFI s’explique par la non 
 <!-- tableau id=p078-t627 pages=78 -->
 SYNTHÈSE ACTION 03
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 311 741 802 | 0 |  | 314 294 121 | 2 552 319 | 325 441 802 | 0 | 327 446 121 | 2 004 319 |
 <!-- /tableau -->
@@ -3064,7 +3064,7 @@ Une subvention de 0,563 M€, non programmée en LFI et financée par décret d
 <!-- tableau id=p080-t481 pages=80 -->
 SYNTHÈSE ACTION 07
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/AdP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/AdP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/AdP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/AdP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 18 622 944 | 0 |  | 19 561 933 | 938 989 | 18 622 944 | 0 | 19 561 933 | 938 989 |
 <!-- /tableau -->

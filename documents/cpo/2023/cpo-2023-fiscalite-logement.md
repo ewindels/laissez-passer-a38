@@ -2045,7 +2045,7 @@ Enfin, les différents statuts d’occupation des logements pourraient être ég
 <!-- tableau id=p111-t339 pages=111 -->
 Tableau n° 6 : Imposition des régimes de location vide et meublée au titre des revenus locatifs
 
-| Régime | Location vide › Micro-foncier (loyers inférieurs à 15 000 € par an) ou foncier réel | Location meublée › Loueur en meublé non › professionnel (LMNP) ›  régime micro-BIC : › chiffre d’affaires | Location meublée › Loueur en meublé professionnel (LMP) › Régime réel (normal ou simplifié) |
+| Régime | Location vide › Micro-foncier (loyers inférieurs à 15 000 € par an) ou foncier réel | Location meublée › Loueur en meublé non professionnel (LMNP) ›  régime micro-BIC : chiffre d’affaires | Location meublée › Loueur en meublé professionnel (LMP) › Régime réel (normal ou simplifié) |
 | --- | --- | --- | --- |
 |  |  | inférieur à 77 700 € |  |
 | › |  | (logements) ou 188 |  |

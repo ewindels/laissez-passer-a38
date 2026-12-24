@@ -1318,7 +1318,7 @@ Pour le calcul de l’indicateur relatif à l’année de soins N, on a utilisé
 <!-- tableau id=p046-t161 pages=46 -->
 Programme « maladie » - Partie I Données de cadrage Indicateur n° 10 : Revenu annuel libéral moyen net de charges des médecins
 
-|  | Revenus en euros courants › 2006 | Revenus en euros courants › 2007 | Revenus en euros courants › 2008 (p) | Taux de croissance › entre 2006 et 2007 › en euros courants | Taux de croissance › entre 2006 et 2007 › en euros constants | Taux de croissance › entre 2007 et 2008 (p) › en euros courants | Taux de croissance › entre 2007 et 2008 (p) › en euros constants | Taux de croissance › annuel moyen 2002-2007 › en euros constants | Taux de croissance › annuel moyen 2002-2008 (p) › en euros constants |
+|  | Revenus en euros courants › 2006 | Revenus en euros courants › 2007 | Revenus en euros courants › 2008 (p) | Taux de croissance › entre 2006 et 2007 › en euros courants | Taux de croissance › entre 2006 et 2007 › en euros constants | Taux de croissance › entre 2007 et 2008 (p) › en euros courants | Taux de croissance › entre 2007 et 2008 (p) › en euros constants | Taux de croissance › annuel moyen 2002-2007 en euros constants | Taux de croissance › annuel moyen 2002-2008 (p) en euros constants |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Radiologue | 213 310 | 216 920 | 216 170 | 1,7 | 0,2 | -0,3 | -3,1 | 0,1 | -0,4 |
 | Anesthésiste | 172 120 | 173 240 | 183 340 | 0,6 | -0,8 | 5,8 | 2,9 | 3,0 | 3,0 |
@@ -2737,7 +2737,7 @@ Indicateur n° 3-5 : Participation des fournisseurs de soins à la démarche qua
 Le tableau ci-dessous reprend donc les données publiées dans le programme de qualité et d’efficience « Maladie » annexé au projet de loi de financement de la sécurité sociale pour 2008, qui font état d’une proportion d’environ 15 % de médecins engagés dans la démarche d’évaluation des pratiques professionnelles en 2006.
 
 <!-- tableau id=p119-t135 pages=119 -->
-| Nombre de médecins engagés dans une démarche EPP (y compris accréditation) | 2006 › environ 30 000 | Objectif › 2012 |
+| Nombre de médecins engagés dans une démarche EPP (y compris accréditation) | 2006 environ 30 000 | Objectif › 2012 |
 | --- | --- | --- |
 | Nombre total de médecins | 207 000 |  |
 | Proportion de médecins engagés dans une démarche EPP (y compris accréditation) | 14,5 % |  |

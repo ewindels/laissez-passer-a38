@@ -23,7 +23,7 @@ errata:
   tableau: p201-t164
   cellule:
   - Total
-  - CP › LFI › (1)
+  - CP › LFI (1)
   imprime: 108 584 352
   correct: 108 584 172
   motif: total incohérent
@@ -31,7 +31,7 @@ errata:
   tableau: p201-t164
   cellule:
   - Total
-  - CP › Écart Consommatio n / Prévisions › (3) = (2) - (1)
+  - CP › Écart Consommatio n / Prévisions (3) = (2) - (1)
   imprime: 10 045 161
   correct: 10 045 341
   motif: total incohérent
@@ -960,7 +960,7 @@ Les revues critiques de définition (RCD) visant à se doter des moyens de prote
 <!-- tableau id=p030-t626 pages=30-31 -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action › ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
+| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 – Recherche et exploitation du renseignement intéressant la sécurité | 233 559 206 | 242 313 789 | 356 400 |  | 476 229 395 |  | 476 549 395 |
 | + | 290 667 451 | 336 647 552 | 473 255 |  | 627 788 258 |  |  |
@@ -1105,7 +1105,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p033-t537 pages=33 -->
 ARRETES DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 184 707 |  | 184 707 |  |  |  |  |
 | 06/2024 |  | 25 575 |  | 25 575 |  |  |  |  |
@@ -1123,7 +1123,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p034-t136 pages=34 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04/2024 |  | 500 000 |  | 500 000 |  |  |  |  |
 | 12/2024 |  | 171 986 |  | 171 986 |  |  |  |  |
@@ -1168,7 +1168,7 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- tableau id=p034-t664 pages=34 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  |  |  |  |  | 12 976 921 |  | 19 775 653 |
 | 26/06/2024 |  | 78 909 938 |  | 78 909 938 |  |  |  |  |
@@ -1185,7 +1185,7 @@ DECRETS DE TRANSFERT
 <!-- tableau id=p035-t136 pages=35 -->
 DECRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  | 5 451 033 |  | 5 451 033 |  |  |  |  |
 | 26/06/2024 |  |  |  |  |  | 392 000 |  | 392 000 |
@@ -1263,7 +1263,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p037-t140 pages=37 -->
 AUTORISATION D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2024 (EN M€)
 
-| Nivea u | Description | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Affectation sur TF › (3) | Engagement hors TF › (4) | Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommatio n › (3) | Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Affectation sur TF (3) | Engagement hors TF (4) | Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommatio n (3) | Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 14 955 691 | 0 | 0 | 12 274 600 | -2 681 091 | 14 955 691 | 0 | 12 251 799 | -2 703 892 |
 | OS | Dissuasion (DIS) | 333 960 000 | 0 | 0 | 331 762 014 | -2 197 986 | 227 950 000 | 0 | 180 424 223 | -47 525 777 |
@@ -1462,7 +1462,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p043-t576 pages=43-44 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 179 830 897 | 290 376 838 | 233 559 206 | 290 667 451 |
 | Dépenses de fonctionnement autres que celles de personnel | 179 830 897 | 290 412 838 | 233 559 206 | 290 667 451 |
@@ -1549,7 +1549,7 @@ L’OS « Activités opérationnelles » (AOP) porte les crédits d’alimentati
 <!-- tableau id=p045-t386 pages=45 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Alimentation | 314 367 | 0 | 334 590 | 20 223 | 314 367 | 0 | 335 491 | 21 124 |
 | OB | Déplacements et transports | 12 537 568 | 0 | 10 210 739 | -2 326 829 | 12 537 568 | 0 | 10 167 847 | -2 369 721 |
@@ -1576,7 +1576,7 @@ L’OS « fonctionnement et activités spécifiques » (FAS) supporte les dépen
 <!-- tableau id=p046-t136 pages=46 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 2 870 218 | 0 | 2 914 084 | 43 866 | 2 870 218 | 0 | 2 914 084 | 43 866 |
 | OB | Fonctionnement courant | 15 455 327 | 0 | 22 601 643 | 7 146 316 | 15 455 327 | 0 | 19 932 629 | 4 477 302 |
@@ -1605,7 +1605,7 @@ L’OS « Renseignement » se compose des investissements concourant aux activit
 <!-- tableau id=p047-t177 pages=47 -->
 AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2024 (EN €)
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Conso. › (3) | CP › Écart Conso. / Prévisions › (4) = (3) - (1) -(2) |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Conso. (3) | CP › Écart Conso. / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Appui au renseignement | 293 492 388 | 300 000 | 185 197 756 | 119 769 875 | 11 175 243 | 196 600 274 | 300 000 | 230 756 965 | 33 856 691 |
 | OB | Renseignemen t | 157 095 241 | 0 | 0 | 225 596 696 | 68 501 455 | 170 259 726 | 0 | 284 079 064 | 113 819 338 |
@@ -1685,7 +1685,7 @@ L’OS AOP comprend les crédits de fonctionnement liés aux déplacements des p
 <!-- tableau id=p049-t136 pages=49 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Déplacement s et transports | 592 574 | 0 | 0 | -592 574 | 592 574 | 0 | 0 | -592 574 |
 | Total |  | 592 574 | 0 | 0 | -592 574 | 592 574 | 0 | 0 | -592 574 |
@@ -1706,7 +1706,7 @@ L’OS FAS supporte les dépenses de fonctionnement courant directement liées �
 <!-- tableau id=p049-t512 pages=49 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 589 468 | 0 | 463 522 | -125 946 | 589 468 | 0 | 537 116 | -52 352 |
 | OB | Fonctionnemen t courant | 877 695 | 0 | 428 179 | -449 516 | 877 695 | 0 | 447 590 | -430 106 |
@@ -1746,7 +1746,7 @@ La mission de la DRSD « Renseigner pour protéger » se traduit par un caractè
 <!-- tableau id=p050-t546 pages=50 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2024 (EN M€)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | LFI › (1) | CP | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | LFI (1) | CP | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Enquêtes - Contrôles - Sécurisation | 4 037 668 | 0 | 0 | 3 869 507 | -168 161 |  | 4 037 668 | 0 | 3 896 353 | -141 315 |
 | OB | Matériels transport | 533 186 | 20 000 | 0 | 555 988 | 2 802 |  | 533 186 | 20 000 | 1 131 565 | 578 379 |
@@ -1797,7 +1797,7 @@ La surconsommation de 0,9 M€ en AE (+7 %) et de 3,4 M€ (+30 %) s’explique 
 <!-- tableau id=p051-t606 pages=51 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 13 444 509 | 0 | 0 | 10 545 329 | -2 899 180 | 13 444 509 | 0 | 10 503 338 | -2 941 171 |
 | OS | Fonctionnemen t et activités spécifiques (FAS) | 48 724 886 | 0 | 0 | 58 229 696 | 9 504 810 | 48 724 886 | 0 | 56 571 470 | 7 846 584 |
@@ -1889,7 +1889,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p053-t335 pages=53 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 1 483 873 943 | 1 218 179 851 | 1 317 514 734 | 1 180 399 636 |
 | Dépenses de fonctionnement autres que celles de personnel | 1 177 941 980 | 902 076 496 | 1 011 582 771 | 864 296 281 |
@@ -1958,7 +1958,7 @@ L’OS « Prospective et préparation de l’avenir » couvre les crédits dédi
 <!-- tableau id=p055-t177 pages=55 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT 2024 (EN M€)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) -(2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPS | 9 477 363 | 0 | 7 204 248 | -2 273 115 | 9 017 363 | 0 | 8 574 046 | -443 317 |
 | OB | Programme personnalité d’avenir post-doctorat | 0 | 0 | 77 734 | 77 734 | 260 000 | 0 | 139 000 | -121 000 |
@@ -2104,7 +2104,7 @@ Ce sont des recherches et études appliquées rattachées à la satisfaction d�
 <!-- tableau id=p058-t496 pages=58 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | CP › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | CP › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Aeronautique et missiles | 198 760 072 | 0 | 109 220 532 | -89 539 540 | 243 933 236 | 0 | 223 121 383 | -20 811 853 |
 | OB | Information et renseignemen t (hors espace) | 176 945 065 | 0 | 120 534 488 | -56 410 577 | 125 278 899 | 0 | 124 891 929 | -386 970 |
@@ -2204,7 +2204,7 @@ Les études amont de l’opération stratégique « Dissuasion » concernent la 
 <!-- tableau id=p061-t670 pages=61 -->
 \2. ASPECTS FINANCIERS
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) -(2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Dissuasion | 327 920 000 | 0 | 325 542 852 | -2 377 148 | 221 910 000 | 0 | 177 318 481 | -44 591 519 |
 | Total |  | 327 920 000 | 0 | 325 542 852 | -2 377 148 | 221 910 000 | 0 | 177 318 481 | -44 591 519 |
@@ -2260,7 +2260,7 @@ La part de la sous-action n° 4 supportée par l’opération stratégique « Fo
 <!-- tableau id=p063-t177 pages=63 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN M€)
 
-| Niveau Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions OB et transferts | 393 015 043 | 0 | 380 103 882 | -12 911 161 | 393 015 043 | 0 | 380 103 882 | -12 911 161 |
 | Total | 393 015 043 | 0 | 380 103 882 | -12 911 161 | 393 015 043 | 0 | 380 103 882 | -12 911 161 |
@@ -2283,7 +2283,7 @@ Cette OB présente une sous-consommation de 12,9 M€ en AE et en CP. Cet écart
 <!-- tableau id=p063-t441 pages=63 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Dissuasion (DIS) | 333 960 000 | 0 | 0 | 331 762 014 | -2 197 986 | 227 950 000 | 0 | 180 424 223 | -47 525 777 |
 | OS | Fonctionnemen t et activités spécifiques (FAS) | 393 015 043 | 0 | 0 | 380 103 882 | -12 911 161 | 393 015 043 | 0 | 380 103 882 | -12 911 161 |
@@ -2361,7 +2361,7 @@ Les crédits de l’OS AOP couvrent principalement les dépenses de déplacement
 <!-- tableau id=p065-t190 pages=65 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN M€)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Déplacements et transports | 1 511 182 | 0 | 1 729 271 | 218 089 | 1 511 182 | 0 | 1 748 461 | 237 279 |
 | Total |  | 1 511 182 | 0 | 1 729 271 | 218 089 | 1 511 182 | 0 | 1 748 461 | 237 279 |
@@ -2388,7 +2388,7 @@ Les crédits de l’OS FAS comprennent notamment :
 <!-- tableau id=p065-t582 pages=65 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN M€)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) -(2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 436 800 | 0 | 74 523 | -362 277 | 436 800 | 0 | 74 523 | -362 277 |
 | OB | Relations internationales | 32 582 684 | 0 | 43 801 199 | 11 218 515 | 32 582 684 | 0 | 43 872 682 | 11 289 998 |
@@ -2417,7 +2417,7 @@ Les crédits de cette opération stratégique financent la contribution aux acti
 <!-- tableau id=p066-t515 pages=66 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Accords internationaux | 1 300 000 | 0 | 908 537 | -391 463 | 1 300 000 | 0 | 732 816 | -567 184 |
 | Total |  | 1 300 000 | 0 | 908 537 | -391 463 | 1 300 000 | 0 | 732 816 | -567 184 |
@@ -2435,7 +2435,7 @@ En 2024, les ressources allouées ont permis de financer les actions françaises
 <!-- tableau id=p067-t164 pages=67 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 1 511 182 | 0 | 0 | 1 729 271 | 218 089 | 1 511 182 | 0 | 1 748 461 | 237 279 |
 | OS | Fonctionnemen t et activités spécifiques (FAS) | 41 385 007 | 0 | 0 | 52 271 669 | 10 886 662 | 41 385 007 | 0 | 52 692 442 | 11 307 435 |
@@ -2504,7 +2504,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p069-t199 pages=69-70 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne (P144) | 22 354 507 | 21 354 188 | 21 025 843 | 21 025 843 | 21 801 926 | 23 395 006 |
 | › Subventions pour charges de service public | 16 984 916 | 16 984 916 | 17 435 977 | 17 435 977 | 18 046 815 | 18 046 815 |
@@ -2601,7 +2601,7 @@ En ce qui concerne les montants de SCI réalisés en 2024, plusieurs ajustements
 <!-- tableau id=p071-t296 pages=71 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENSTA Bretagne - Ecole nationale supérieure de techniques avancées | 0 | 183 | 71 | 0 | 0 | 0 |
 | + | 0 | 183 | 70 | 0 | 0 | 0 |
@@ -2716,7 +2716,7 @@ Cette fusion fait suite à des travaux lancés en 2022 ayant pour ambition de cr
 <!-- tableau id=p074-t267 pages=74 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  |  |  |  |  | 2 |
 | › Transferts |  |  |  |  |  | 2 |
@@ -2975,7 +2975,7 @@ Cette fusion fait suite à des travaux lancés en 2022 ayant pour ambition de cr
 <!-- tableau id=p080-t165 pages=80 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 5 | 5 |  |  | 5 | 5 |
 | › Transferts | 5 | 5 |  |  | 5 | 5 |
@@ -3217,7 +3217,7 @@ En 2024, L’Institut Supérieur de l’Aéronautique et de l’Espace (ISAE SUP
 <!-- tableau id=p085-t331 pages=85-86 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P105 – Action de la France en Europe et dans le monde |  |  |  |  |  | 23 |
 | › Transferts |  |  |  |  |  | 23 |
@@ -3479,7 +3479,7 @@ En termes de prises de commande, l’année 2024 établit un nouveau record à 1
 <!-- tableau id=p091-t165 pages=91 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P144 – Environnement et prospective de la politique de défense | 123 357 | 124 306 | 146 831 | 146 831 | 130 348 | 130 967 |
 | › Subventions pour charges de service public | 119 461 | 119 461 | 117 496 | 117 496 | 121 336 | 121 336 |
@@ -3720,7 +3720,7 @@ Enfin, l’École polytechnique a entamé, à l’initiative du Gouvernement, un
 <!-- tableau id=p096-t451 pages=96-97 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 5 | 5 |  |  | 5 | 5 |
 | › Transferts | 5 | 5 |  |  | 5 | 5 |
@@ -3990,7 +3990,7 @@ Enfin la fusion des ENSTA Paris et Bretagne opérée au 1er janvier 2025 intègr
 <!-- tableau id=p102-t605 pages=102-103 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P144 – Environnement et prospective de la politique de défense | 3 569 | 3 569 | 4 405 | 4 405 | 4 569 | 4 569 |
 | › Subventions pour charges de service public | 3 569 | 3 569 | 4 405 | 4 405 | 4 569 | 4 569 |
@@ -5251,7 +5251,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p131-t537 pages=131 -->
 ARRETES DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 16 080 949 |  | 16 080 949 |  |  |  |  |
 | 02/2024 |  | 39 188 366 |  | 39 188 366 |  |  |  |  |
@@ -5277,7 +5277,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p132-t136 pages=132 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 1 675 946 |  | 1 675 946 |  |  |  |  |
 | 02/2024 |  | 938 405 |  | 938 405 |  |  |  |  |
@@ -5322,7 +5322,7 @@ ARRETES DE REPORT DE FDC
 <!-- tableau id=p132-t686 pages=132 -->
 ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/01/2024 |  |  |  | 1 144 000 000 |  |  |  |  |
 | 13/03/2024 |  | 1 649 110 649 |  | 7 700 646 |  |  |  |  |
@@ -5348,7 +5348,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p133-t264 pages=133 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  |  |  |  |  | 6 638 657 |  | 6 627 372 |
 | 23/11/2024 |  |  |  |  |  | 9 946 |  | 9 946 |
@@ -5361,7 +5361,7 @@ DECRETS DE TRANSFERT
 <!-- tableau id=p133-t420 pages=133 -->
 DECRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  |  |  |  |  | 6 941 142 |  | 45 117 850 |
 | 26/06/2024 |  | 392 000 |  | 392 000 |  |  |  |  |
@@ -5432,7 +5432,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 <!-- tableau id=p135-t254 pages=135-136 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Planification des moyens et conduite des opérations | Prévision LFI |  | 1 120 137 726 | 1 120 137 726 |  | 1 034 836 502 | 1 034 836 502 |
 | + | Consommation |  | 1 308 899 526 | 1 308 899 526 |  | 1 192 093 062 | 1 192 093 062 |
@@ -5519,7 +5519,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 <!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t615 pages=136 -->
-| Niveau | Description | Code | AE (M€) › Prévision LFI › (1) | AE (M€) › Prévision FDC/ADP › (2) | AE (M€) › Affectation sur TF › (3) | AE (M€) › Engagement hors TF › (4) | AE (M€) › Écart Consommation / Prévision LFI › (5) = (3) + (4) - (1) - (2) |
+| Niveau | Description | Code | AE (M€) › Prévision LFI (1) | AE (M€) › Prévision FDC/ADP (2) | AE (M€) › Affectation sur TF (3) | AE (M€) › Engagement hors TF (4) | AE (M€) › Écart Consommation / Prévision LFI (5) = (3) + (4) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | AOP | 1 959 637 368 | 264 315 167 | 0 | 2 306 944 914 | 82 992 379 |
 | OS | Dissuasion (DIS) | DIS | 577 426 965 | 0 | 0 | 380 608 891 | -196 818 074 |
@@ -5543,7 +5543,7 @@ OS Surcoûts liés aux missions intérieures (MISSINT) MISSINT 30 000 000 0 0 38
 <!-- tableau id=p137-t226 pages=137 -->
 Total 16 569 476 955 415 329 970 10 243 880 16 646 117 121 -328 445 924
 
-| Niveau | Description | Code | CP (M€) › Prévision LFI › (1) | CP (M€) › Prévision FDC/ADP › (2) | CP (M€) › Consommation › (3) | CP (M€) › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | Code | CP (M€) › Prévision LFI (1) | CP (M€) › Prévision FDC/ADP (2) | CP (M€) › Consommation (3) | CP (M€) › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | AOP | 1 728 285 218 | 264 315 167 | 2 216 525 554 | 223 925 169 |
 | OS | Dissuasion (DIS) | DIS | 867 085 232 | 0 | 853 747 384 | -13 337 848 |
@@ -5816,7 +5816,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p144-t608 pages=144-145 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 427 125 891 | 671 975 497 | 396 403 657 | 595 853 736 |
 | Dépenses de fonctionnement autres que celles de personnel | 427 125 891 | 671 975 497 | 396 403 657 | 595 853 736 |
@@ -5901,7 +5901,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p146-t373 pages=146 -->
 OPÉRATION STRATÉGIQUE : AOP
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2 ) | AE › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2 ) | AE › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 24 645 067 | - | 28 138 825 | 3 493 758 | 25 804 873 | - | 29 245 864 | 3 440 991 |
 | OB | Déplacement s et transports | 63 140 392 | - | 88 929 209 | 25 788 817 | 60 264 350 | - | 81 851 660 | 21 587 310 |
@@ -5917,7 +5917,7 @@ OB « Déplacements et transports » Les écarts entre LFI et exécution sont de
 <!-- tableau id=p146-t697 pages=146-147 -->
 OPÉRATION STRATÉGIQUE : FAS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Relations bilatérales et États-majors interalliés | 223 312 625 | - | 334 124 772 | 110 812 147 | 167 250 716 | - | 333 207 579 | 165 956 863 |
 |  | Communicatio n et relations publiques | 3 834 407 | - | 5 757 214 | 1 922 807 | 2 736 293 | - | 5 416 044 | 2 679 751 |
@@ -5966,7 +5966,7 @@ Description AE CP
 <!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t114 pages=148 -->
-| Nivea u › OP | EAC-AFAT | LFI › (1) | Prévision FDC/AD P du PAP › (2) | Engagements hors TF › (3) | Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | LFI › (1) | Prévision FDC/AD P du PAP › (2) | Consommatio n › (3) | Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u › OP | EAC-AFAT | LFI (1) | Prévision FDC/AD P du PAP (2) | Engagements hors TF (3) | Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | LFI (1) | Prévision FDC/AD P du PAP (2) | Consommatio n (3) | Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC-AFAIA | 269 384 397 |  | 212 902 794 | -56 481 603 | 262 840 634 |  | 197 903 472 | -64 937 162 |
 | Total |  | 269 384 397 |  | 212 902 794 | -56 481 603 | 262 840 634 |  | 197 903 472 | -64 937 162 |
@@ -6016,7 +6016,7 @@ L’agrégat fonctionnement est constitué de deux opérations stratégiques : a
 <!-- tableau id=p149-t294 pages=149 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| OS | OB | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommation › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| OS | OB | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommation (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AOP | Activités et entraînement des forces | 2 775 179 | - | 2 259 015 | -516 164 | 2 526 677 | - | 1 732 320 | -794 357 |
 |  | Déplacements et transports | 3 250 000 | - | 1 879 509 | -1 370 491 | 3 380 031 | - | 1 919 748 | -1 460 283 |
@@ -6051,7 +6051,7 @@ Cette OS regroupe l’ensemble des dépenses liées aux acquisitions et à l’e
 <!-- tableau id=p150-t140 pages=150 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Renseignemen t d’intérêt militaire | 62 884 893 | - | - | 66 461 877 | 3 576 984 | 58 541 658 | - | 57 550 181 | -991 477 |
 <!-- /tableau -->
@@ -6116,7 +6116,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p151-t383 pages=151 -->
 OPÉRATION STRATÉGIQUE : AOP
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | - | - | 3 682 | 3 682 | - | - | 758 328 | 758 328 |
 | OB | Déplacements et transports | 5 210 383 | - | 5 143 751 | -66 632 | 5 193 812 | - | 5 161 191 | -32 621 |
@@ -6129,7 +6129,7 @@ OPÉRATION STRATÉGIQUE : AOP
 <!-- tableau id=p151-t593 pages=151 -->
 OPÉRATION STRATÉGIQUE : FAS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 30 596 | - | 155 884 | 125 288 | 30 000 | - | 156 868 | 126 868 |
 | OB | Communication et relations publiques | 449 800 | - | 916 339 | 466 539 | 449 800 | - | 971 056 | 521 256 |
@@ -6166,7 +6166,7 @@ Les crédits liés à cette opération stratégique permettent à la DIRISI d’
 <!-- tableau id=p152-t622 pages=152-153 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommation./ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagemen t sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommation./ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Délivrer SIC | 29 291 543 | - | - | - | 34 445 797 | 5 154 254 | 28 109 783 | - | 36 956 388 | 8 846 605 |
 | OB | DIRISI – Restructurations | 99 381 011 | - | - | - | 110 103 088 | 10 722 077 | 96 283 457 | - | 105 559 675 | 9 276 218 |
@@ -6228,7 +6228,7 @@ Cette opération stratégique permet le maintien en condition opérationnelle de
 <!-- tableau id=p154-t418 pages=154 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM des SIC | 116 697 669 | - | - | 120 910 034 | 4 212 365 | 110 770 000 | - | 104 233 576 | -6 536 424 |
 <!-- /tableau -->
@@ -6265,7 +6265,7 @@ Au titre de l’exercice budgétaire 2024, les principales mesures concernent la
 <!-- tableau id=p155-t243 pages=155 -->
 Cette opération stratégique permet la réalisation d’infrastructures opérationnelles techniques SIC et celles d’un système de sécurité. 2. ASPECTS FINANCIERS
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Préparation opérationnelle des fonctions de cdt et rens | 14 149 623 | - | 17 098 977 | 2 949 354 | 19 944 757 | - | 19 088 302 | -856 455 |
 | OB | Réalisation des infrastructures des bases de défense | 9 600 000 | - | 8 613 907 | -986 093 | 8 707 710 | - | 9 566 889 | 859 179 |
@@ -6281,7 +6281,7 @@ La surconsommation de 2,9 M€ en AE sur l’OB « Préparation opérationnelle 
 <!-- tableau id=p155-t548 pages=155 -->
 SYNTHÈSE ACTION 1
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 101 393 023 | - | - | 129 118 641 | 27 725 618 | 99 394 549 | 0 | 122 194 149 | 22 799 600 |
 | OS | Équipements d’accompagnemen t (EAC) | 575 883 733 | - | - | 630 148 369 | 54 264 636 | 558 004 292 | 0 | 530 582 412 | -27 421 880 |
@@ -6361,7 +6361,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p157-t197 pages=157 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 2 425 738 339 | 2 979 613 660 | 1 904 084 374 | 2 496 564 664 |
 | Dépenses de fonctionnement autres que celles de personnel | 2 425 738 339 | 2 979 614 513 | 1 904 084 374 | 2 496 565 517 |
@@ -6425,7 +6425,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p158-t536 pages=158 -->
 OPÉRATION STRATÉGIQUE : AOP
 
-| OS | OB | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | LFI › (1) | CP | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| OS | OB | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | LFI (1) | CP | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AOP | Activités et entraînement des forces | 95 883 991 | - | 261 425 255 | 165 541 264 | 89 158 350 |  | - | 246 351 736 | 157 193 386 |
 | › | Déplacements et transports | 60 472 757 | - | 18 845 427 | -41 627 330 | 56 230 986 |  | - | 16 747 111 | -39 483 875 |
@@ -6461,7 +6461,7 @@ Les dépenses de carburants opérationnels en 2024 sont supérieures à la prév
 <!-- tableau id=p159-t460 pages=159 -->
 OPÉRATION STRATÉGIQUE : FAS
 
-| OS | OB | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| OS | OB | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mobilité des personnels | 50 459 406 | - | 54 457 101 | 3 997 695 | 47 466 332 | - | 53 369 838 | 5 903 506 |
 |  | Subventions et transferts | 4 900 000 | - | 4 989 548 | 89 548 | 4 900 000 | - | 4 386 066 | -513 934 |
@@ -6495,7 +6495,7 @@ Les dépenses d’équipement sont réparties entre trois opérations stratégiq
 Les crédits d’EPM permettent l’acquisition de rechanges, la contractualisation des marchés de soutien nécessaires à la maintenance des équipements et la constitution de stocks indispensables au soutien des engagements opérationnels actuels et futurs tant sur le territoire national qu’en opérations extérieures (OPEX) ou en mission opérationnelle (MISSOPS), ainsi qu’à la réalisation des activités de préparation opérationnelle. Ils couvrent trois milieux différents et complémentaires : terrestre (EPM-T), aérien (EPM-A) et naval (EPM-N). 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p160-t486 pages=160-161 -->
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements sur TF | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommat./ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements sur TF | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommat./ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu terrestre | 8 500 000 |  |  | 9 268 | -8 490 732 | 8 159 289 |  | 2 013 300 | -6 145 989 |
 | OB | EPM matériel terrestre (hors LECLERC) | 666 055 684 | 2 000 000 |  | 800 427 748 | 132 372 064 | 571 540 828 | 2 000 000 | 758 725 012 | 185 184 184 |
@@ -6630,7 +6630,7 @@ Cette opération stratégique a vocation à réaliser les infrastructures spéci
 <!-- tableau id=p163-t154 pages=163 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommat./ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommat./ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Préparation opérationnelle des fonctions de cdt et rens | - | - | - | - | 1 305 747 | 1 305 747 | 3 047 000 | - | 3 781 195 | 734 195 |
 | OB | Préparation opérationnelle du milieu aéroportuaire | 3 858 000 | - | - | - | 4 548 962 | 690 962 | 945 450 | - | 2 102 482 | 1 157 032 |
@@ -6683,7 +6683,7 @@ L’écart constaté résulte d’un remboursement de formations effectuées dan
 <!-- tableau id=p164-t423 pages=164 -->
 SYNTHÈSE ACTION 2
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t sur TF | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t sur TF | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 227 877 575 | - | - | - | 367 627 522 | 139 749 947 | 216 910 163 | 0 | 350 457 219 | 133 547 056 |
 | OS | Équipements d’accompagnemen t (EAC) | 378 255 905 | 2 970 000 | - | -41 929 | 505 524 639 | 124 298 734 | 261 022 079 | 2 970 000 | 462 608 763 | 198 616 684 |
@@ -6872,7 +6872,7 @@ L’OS FAS regroupe les ressources nécessaires à la gestion et à la formation
 <!-- tableau id=p168-t654 pages=168 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| OS | OB | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| OS | OB | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AOP | Activités et entraînement des forces | 68 722 239 | 3 800 000 | 92 727 061 | 20 204 822 | 80 298 651 | 3 800 000 | 105 900 379 | 21 801 728 |
 | › | Systèmes d’information et de commandement | 5 093 726 | - | 13 534 354 | 8 440 628 | 7 318 607 | - | 10 430 897 | 3 112 290 |
@@ -6969,7 +6969,7 @@ L’OS « Dissuasion » intègre également les opérations d’entretien des in
 <!-- tableau id=p171-t205 pages=171 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM flotte navale | 347 455 765 | - | - | - | 165 029 062 | -182 426 703 | 522 905 232 | - | 502 738 832 | -20 166 400 |
 | OB | Entretien des infrastructures de dissuasion | 180 150 000 | - | - | 3 233 700 | 167 446 366 | -12 703 634 | 179 900 000 | - | 163 173 840 | -16 726 160 |
@@ -7002,7 +7002,7 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 <!-- tableau id=p172-t154 pages=172 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu naval | 9 963 608 | 3 000 000 | - | - | 1 530 509 | -11 433 099 | 3 008 456 | 3 000 000 | 8 490 257 | 2 481 801 |
 | OB | EPM flotte navale (hors FREMM et porte-avions) | 1 496 054 122 | 7 000 000 | - | - | 1 452 629 151 | -50 424 971 | 701 597 331 | 7 000 000 | 827 543 703 | 118 946 372 |
@@ -7070,7 +7070,7 @@ L’opération stratégique « EAC » regroupe l’ensemble des dépenses liées
 <!-- tableau id=p174-t140 pages=174 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | Prévision FDC/ADP du PAP › (2) | Consommatio n › (3) | Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | Prévision FDC/ADP du PAP (2) | Consommatio n (3) | Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC-AFAM | 236 579 617 | 1 700 000 | - | -166 104 | 227 868 891 | -10 410 726 | 237 197 353 | 1 700 000 | 237 115 854 | -1 781 499 |
 | Total |  | 236 579 617 | 1 700 000 | 0 | -166 104 | 227 868 891 | -10 410 726 | 237 197 353 | 1 700 000 | 237 115 854 | -1 781 499 |
@@ -7087,7 +7087,7 @@ L’opération stratégique INFRA regroupe les ressources destinées à l’ense
 <!-- tableau id=p174-t418 pages=174 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Préparation opérationnelle des fonctions de cdt et rens | 4 302 181 | - | - | - | 6 144 776 | 1 842 595 | 7 316 910 | - | 6 382 663 | -934 247 |
 | OB | Maintien et soutien des sites | 41 245 253 | - | - | - | 42 528 996 | 1 283 743 | 56 142 698 | - | 37 458 444 | -18 684 254 |
@@ -7140,7 +7140,7 @@ La LFI 2024 intégrait le règlement d’un contentieux administratif consécuti
 <!-- tableau id=p176-t136 pages=176 -->
 SYNTHÈSE ACTION 3
 
-| Nivea u | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t sur TF | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t sur TF | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 322 754 021 | 4 800 000 | - | - | 362 429 923 | 34 875 902 | 336 514 704 | 4 800 000 | 371 634 883 | 30 320 179 |
 | OS | Dissuasion (DIS) | 527 605 765 | - | - | 3 233 700 | 332 475 428 | -195 130 337 | 702 805 232 | - | 665 912 672 | -36 892 560 |
@@ -7158,7 +7158,7 @@ SYNTHÈSE ACTION 3
 <!-- tableau id=p176-t438 pages=176 -->
 DIS
 
-| Nivea › u › OB Nivea u | Opérations › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › t 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 |
+| Nivea u › OB Nivea u | Opérations fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2023 affectation AE 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › t 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 | AEANE Retrait sur Affectations Engagemen AEANE TOTAL › fin 2024 › Entretien des infrastructures 8 742 046 138 805 0 8 603 240 3 233 700 5 369 540 de dissuasion AEAN Retrait sur Affectations Engagemen AEANE fin Opérations E fin TOTAL affectation AE 2024 t 2024 2024 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM flottes de l’aéronautiqu e navale | 0 | 2 749 236 | 0 | -2 749 236 | 0 | -2 749 236 |
 | OB | EPM flotte navale | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -7253,7 +7253,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p178-t322 pages=178 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 4 704 555 510 | 3 894 227 478 | 3 391 890 126 | 3 551 242 140 |
 | Dépenses de fonctionnement autres que celles de personnel | 4 675 518 809 | 3 865 517 900 | 3 362 853 425 | 3 528 274 478 |
@@ -7292,7 +7292,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t113 pages=179 -->
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 504 796 417 661 100 528 |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 504 796 417 661 100 528 |
 | --- | --- | --- | --- | --- |
 | 04.02 – Commandement et activités centralisées des forces aériennes |  | 43 028 |  |  |
 | 04.03 – Activités des forces aériennes |  | 504 796 |  |  |
@@ -7328,7 +7328,7 @@ L’opération stratégique FAS regroupe les ressources destinées au soutien sp
 <!-- tableau id=p180-t177 pages=180 -->
 OPÉRATION STRATÉGIQUE AOP
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 336 778 046 | 87 900 000 | 177 531 763 | -247 146 283 | 128 664 277 | 87 900 000 | 163 698 419 | -52 865 858 |
 | OB | Alimentation | 2 179 153 | - | 3 128 097 | 948 944 | 1 424 850 | - | 3 127 766 | 1 702 916 |
@@ -7365,7 +7365,7 @@ CARBURANTS OPERATIONNELS :
 <!-- tableau id=p181-t224 pages=181 -->
 OPERATION STRATEGIQUE : FAS
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 17 151 348 | - | 16 958 449 | -192 899 | 16 815 048 | - | 16 996 481 | 181 433 |
 | OB | Subventions et transferts | 29 376 224 | - | 29 030 427 | -345 797 | 29 376 224 | - | 23 288 511 | -6 087 713 |
@@ -7396,7 +7396,7 @@ La sous-exécution en de 1,9 M€ en AE et de 4,1 M€ en CP s’explique notamm
 <!-- tableau id=p182-t257 pages=182 -->
 Cette opération stratégique regroupe les crédits consacrés à l’entretien programmé des matériels des forces aériennes stratégiques (Rafale, MRTT, C135). 2. ASPECTS FINANCIERS
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart utilisation/ prévision › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n /prévision › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart utilisation/ prévision (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n /prévision (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM des flottes aéronautiques | 45 474 000 | - | - | 44 509 876 | -964 124 | 160 100 000 | - | 184 278 551 | 24 178 551 |
 | OB | Entretien des infrastructures de dissuasion | 4 347 200 | - | - | 3 623 586 | -723 614 | 4 180 000 | - | 3 556 161 | -623 839 |
@@ -7420,7 +7420,7 @@ Cette opération stratégique regroupe les crédits consacrés à l’entretien 
 <!-- tableau id=p182-t649 pages=182-183 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements sur TF | AE › Engagement hors TF › (3) | AE › Écart utilisation/ prévision › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n /prévision › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements sur TF | AE › Engagement hors TF (3) | AE › Écart utilisation/ prévision (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n /prévision (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu aérien | 7 032 315 | - | - | 2 548 336 | -4 483 979 | 6 210 254 | - | 1 828 733 | -4 381 521 |
 | OB | EPM flottes aériennes : hors RAFALE | 3 012 225 655 | 48 300 000 | -14 592 | 2 657 838 395 | -402 687 260 | 1 490 778 554 | 48 300 000 | 1 582 405 723 | 43 327 169 |
@@ -7475,7 +7475,7 @@ L’opération stratégique « EAC » regroupe les crédits destinés à l’acq
 <!-- tableau id=p184-t218 pages=184 -->
 \2. ASPECTS FINANCIERS
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart utilisation/ prévision › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n /prévision › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart utilisation/ prévision (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n /prévision (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC - AFAA | 271 358 420 | - | - | 238 589 439 | -32 768 981 | 241 255 437 | - | 240 014 919 | -1 240 518 |
 | Total |  | 271 358 420 | - | - | 238 589 439 | -32 768 981 | 241 255 437 | - | 240 014 919 | -1 240 518 |
@@ -7502,7 +7502,7 @@ L’opération stratégique « INFRA » recouvre les dépenses pour la construct
 <!-- tableau id=p184-t600 pages=184-185 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Préparation opérationnelle des fonctions de cdt et rens | 38 027 438 | - | - | 1 443 950 | -21 187 | -38 048 625 | 36 624 999 | - | 30 086 786 | -6 538 213 |
 | OB | Maintien et soutien des sites | 20 688 652 | - | - | - | 48 527 452 | 27 838 800 | 19 925 661 | - | 49 197 964 | 29 272 303 |
@@ -7556,7 +7556,7 @@ Cet écart s’explique principalement par la non-réalisation de contrats expor
 <!-- tableau id=p186-t136 pages=186 -->
 SYNTHESE ACTION 4
 
-| Nivea u | Description | Code | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagements sur TF | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommatio n › (3) |
+| Nivea u | Description | Code | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommatio n (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | AOP | 812 463 083 | 92 400 000 | - | - | 656 661 572 | -248 201 511 | 591 286 062 | 92 400 000 | 640 476 892 |
 | OS | Dissuasion (DIS) | DIS | 49 821 200 | - | - | - | 48 133 463 | -1 687 737 | 164 280 000 | 0 | 187 834 712 |
@@ -7687,7 +7687,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p188-t282 pages=188 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 3 259 696 910 | 3 545 257 236 | 2 641 677 719 | 2 919 891 150 |
 | Dépenses de fonctionnement autres que celles de personnel | 3 259 696 910 | 3 545 154 167 | 2 641 677 719 | 2 919 787 740 |
@@ -7769,7 +7769,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p190-t127 pages=190 -->
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation N › (3) | AE › Engagement sur TF | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation N (3) | AE › Engagement sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Préparation opérationnelle de la fonction santé | 50 999 139 | - | 5 057 823 | 3 803 984 | 34 395 071 | -11 546 245 |
 | OB | Maintien et soutien des sites | 4 059 511 | - | - | - | 1 191 761 | -2 867 750 |
@@ -7777,7 +7777,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p190-t276 pages=190 -->
-| Niveau | Description | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Préparation opérationnelle de la fonction santé | 61 754 209 | - | 33 038 667 | -28 715 542 |
 | OB | Maintien et soutien des sites | 3 909 798 | - | 3 198 737 | -711 061 |
@@ -7865,7 +7865,7 @@ Niveau Description AE
 <!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p192-t117 pages=192 -->
-|  |  | LFI › (1) | Prévision FDC/ADP du PAP › (2) | Engagements hors TF › (3) | Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) |
+|  |  | LFI (1) | Prévision FDC/ADP du PAP (2) | Engagements hors TF (3) | Écart Utilisation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 12 067 872 | - | 12 194 675 | 126 803 |
 | OB | Alimentation | 1 664 534 | - | 4 387 993 | 2 723 459 |
@@ -7918,7 +7918,7 @@ L’OS FAS regroupe les activités support du fonctionnement des établissements
 <!-- tableau id=p193-t413 pages=193 -->
 Autorisations d’engagement et crédits de paiement (en €).
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 46 451 | 2 076 306 | 2 469 893 | 347 136 |
 | OB | Communication et relations publiques | - | 681 917 | 1 898 627 | 1 216 710 |
@@ -7933,7 +7933,7 @@ Autorisations d’engagement et crédits de paiement (en €).
 <!-- /tableau -->
 
 <!-- tableau id=p193-t643 pages=193-194 -->
-| Niveau | Description | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 2 577 | 2 076 306 | 2 425 126 | 346 243 |
 | OB | Communication et relations publiques | - | 681 917 | 1 792 163 | 1 110 246 |
@@ -7978,14 +7978,14 @@ Cette opération stratégique, composée d’une seule opération budgétaire, s
 <!-- tableau id=p195-t181 pages=195 -->
 Autorisations d’engagement et crédits de paiement (en €).
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements hors TF › (4) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien santé - Équipement | 101 052 224 | - | - | 97 262 976 | -3 789 248 |
 | Total |  | 101 052 224 | - | - | 97 262 976 | - 3 789 248 |
 <!-- /tableau -->
 
 <!-- tableau id=p195-t284 pages=195 -->
-| Niveau | Description | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Soutien santé - Équipement | 89 979 938 | - | 94 362 283 | 4 382 345 |
 | Total |  | 89 979 938 | - | 94 362 283 | 4 382 345 |
@@ -8086,7 +8086,7 @@ OB Alimentation La sous-exécution de 0,8 M€ en CP s’explique par un retard 
 <!-- tableau id=p197-t350 pages=197 -->
 OPERATION STRATEGIQUE FAS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4)=(3)-(1)-(2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3)-(1)-(2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4)=(3)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Mobilité des personnels | 7 346 816 |  | 8 085 972 | 739 156 | 7 056 279 |  | 5 152 258 | -1 904 021 |
 | OB | Communication et relations publiques | 2 308 974 |  | 2 884 106 | 575 132 | 2 308 974 |  | 2 626 616 | 317 642 |
@@ -8134,7 +8134,7 @@ Cette OS recouvre les crédits destinés au maintien en condition (MeC) de l’i
 <!-- tableau id=p198-t570 pages=198 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Engagemen t hors TF › (2) | AE › Écart utilisation/ prévision › (3) = (2) - (1 ) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommatio n /prévision › (3) = (2) - (1) |
+| Nivea u | Description | AE › LFI (1) | AE › Engagemen t hors TF (2) | AE › Écart utilisation/ prévision (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommatio n /prévision (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Maintien et soutien des sites | 454 462 126 | 704 186 724 | 249 724 598 | 348 400 000 | 440 854 556 | 92 454 556 |
 | OB | Réalisation des infrastructures bases de défense | 41 256 874 | 23 832 357 | -17 424 517 | 40 000 000 | 23 980 133 | -16 019 867 |
@@ -8226,7 +8226,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p200-t383 pages=200 -->
 OPERATION STRATEGIQUE : AOP
 
-| Nivea u | Description | AE › LFI › (1) | AE › Engagements hors TF › (2) | AE › Écart Utilisation / Prévisions › (3) = (2) - (1 ) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommatio n / Prévisions › (3) = (2) - (1) |
+| Nivea u | Description | AE › LFI (1) | AE › Engagements hors TF (2) | AE › Écart Utilisation / Prévisions (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommatio n / Prévisions (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces |  |  | 7 |  |  |  |
 | + |  |  | 7 080 | 0 |  | 7 080 | 7 080 |
@@ -8258,7 +8258,7 @@ Les dépenses budgétaires imputées sur cette activité - frais de déplacement
 <!-- tableau id=p201-t164 pages=201 -->
 OPERATION STRATEGIQUE FAS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Engagements hors TF › (2) | AE › Écart Utilisation / Prévisions › (3) = (2) - (1) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommatio n / Prévisions › (3) = (2) - (1) |
+| Nivea u | Description | AE › LFI (1) | AE › Engagements hors TF (2) | AE › Écart Utilisation / Prévisions (3) = (2) - (1) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommatio n / Prévisions (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publique s | 440 800 | 461 878 | 21 078 | 373 353 | 494 197 | 120 844 |
 | OB | Compensatrice ferroviaire | 102 890 836 | 100 543 716 | -2 347 120 | 100 578 150 | 109 676 334 | 9 098 184 |
@@ -8296,7 +8296,7 @@ Il permet également le financement des dépenses d’investissement et de mise 
 <!-- tableau id=p202-t207 pages=202 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Engagemen t hors TF › (2) | AE › Écart utilisation/ prévision › (3) = (2) - (1 ) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommatio n /prévision › (3) = (2) - (1) |
+| Nivea u | Description | AE › LFI (1) | AE › Engagemen t hors TF (2) | AE › Écart utilisation/ prévision (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommatio n /prévision (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien pétrolier | 1 000 000 | 1 115 291 | 115 291 | 717 701 | 799 839 | 82 138 |
 | OB | Applicatifs métiers soutien | 45 721 872 | 49 019 395 | 3 297 523 | 46 539 104 | 45 190 254 | -1 348 850 |
@@ -8336,7 +8336,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p203-t190 pages=203 -->
 OPERATION STRATEGIQUE : AOP
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4)=(3)-(1)-(2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4)=(3)-(1)-(2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4)=(3)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien munitions - Activités | 10 141 138 | 300 000 | 18 217 534 | 7 776 396 | 9 707 286 | 300 000 | 17 084 148 | 7 076 862 |
 | OB | Déplacements et transports | 870 100 | - | 1 315 909 | 445 809 | 870 100 | - | 1 320 260 | 450 160 |
@@ -8352,7 +8352,7 @@ La maîtrise des risques au travers des études de sécurité au travail et envi
 <!-- tableau id=p203-t514 pages=203 -->
 OPERATION STRATEGIQUE : FAS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4)=(3)-(1)-(2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4)=(3)-(1)-(2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4)=(3)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien des Ressources Humaines | - | - | 1 890 | - | - | - | 1 890 | - |
 | Total |  | - | - | 1 890 | - | - | - | 1 890 | - |
@@ -8374,7 +8374,7 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 <!-- tableau id=p204-t140 pages=204 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Engagemen t hors TF › (2) | AE › Écart utilisation/ prévision › (3) = (2) - (1 ) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommation /prévision › (3) = (2) - (1) |
+| Nivea u | Description | AE › LFI (1) | AE › Engagemen t hors TF (2) | AE › Écart utilisation/ prévision (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommation /prévision (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlemen t des munitions | 6 173 870 | 5 446 899 | -726 971 | 5 819 859 | 935 256 | • 4 884 603 |
 <!-- /tableau -->
@@ -8394,7 +8394,7 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 <!-- tableau id=p204-t494 pages=204 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description › Achat et | AE › LFI › (1) | AE › Engagement hors TF › (2) | AE › Écart utilisation/ prévision › (3) = (2) - (1) | CP › LFI › (1) | CP › Consommation › (2) | CP › Écart Consommation /prévision › (3) = (2) - (1) |
+| Niveau | Description › Achat et | AE › LFI (1) | AE › Engagement hors TF (2) | AE › Écart utilisation/ prévision (3) = (2) - (1) | CP › LFI (1) | CP › Consommation (2) | CP › Écart Consommation /prévision (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | entretien de |  |  |  | 4 739 | 3 260 | -1 47 |
 | OB |  | 4 888 353 | 3 497 865 | -1 390 488 |  |  |  |
@@ -8468,7 +8468,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p206-t255 pages=206 -->
 OPÉRATION STRATÉGIQUE AOP
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4)=(3)-(1)-(2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4)=(3)-(1)-(2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4)=(3)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Activités et entraînement des forces | 6 352 003 | - | 7 079 987 | 727 984 | 6 101 841 | - | 7 571 548 | 1 469 707 |
 | OB | Déplacement s et transports | 40 502 964 | - | 46 446 510 | 5 943 546 | 38 907 642 | - | 39 729 803 | 822 161 |
@@ -8487,7 +8487,7 @@ OB « Alimentation » La sur-exécution de 76,2 M€ en AE et de 42,2 M€ en CP
 <!-- tableau id=p206-t625 pages=206 -->
 OPERATION STRATEGIQUE : FAS
 
-| Nivea u | Description | AE › LFI › (1) | AE › Engagements hors TF › (2) | AE › Écart Utilisation / Prévisions › (3) = (2) - (1 ) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommatio n / Prévisions › (3) = (2) - (1) |
+| Nivea u | Description | AE › LFI (1) | AE › Engagements hors TF (2) | AE › Écart Utilisation / Prévisions (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommatio n / Prévisions (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publique s | 1 218 721 | 2 668 502 | 1 449 781 | 1 170 487 | 2 907 964 | 1 737 477 |
 | OB | Prestations intellectuelles | 1 137 877 | 335 814 | -802 063 | 1 092 843 | 315 007 | -777 836 |
@@ -8522,7 +8522,7 @@ L’OS EPP recouvre les dépenses relatives à l’habillement du personnel mili
 <!-- tableau id=p207-t558 pages=207 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagemen t hors TF › (3) | AE › Écart utilisation/ prévision › (4)=(3)-(1)-(2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n /prévision › (4)=(3)-(1)-(2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engagemen t hors TF (3) | AE › Écart utilisation/ prévision (4)=(3)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n /prévision (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien collectif | 56 441 771 | 95 583 | 116 667 568 | 60 129 944 | 55 456 575 | 95 853 | 116 508 021 | 60 955 593 |
 | OB | Soutien individuel - Service courant | 74 233 709 | - | 101 860 959 | 27 627 250 | 71 295 826 | - | 100 779 218 | 29 483 392 |
@@ -8553,7 +8553,7 @@ L’OS EAC recouvre à titre principal les dépenses relatives à l’acquisitio
 <!-- tableau id=p208-t544 pages=208 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagemen t hors TF › (3) | AE › Écart utilisation/ prévision › (5)=(3)-(1)-(2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n /prévision › (4)=(3)-(1)-(2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagemen t hors TF (3) | AE › Écart utilisation/ prévision (5)=(3)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n /prévision (4)=(3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Applicatifs métiers soutien | 32 942 156 | - | 24 964 213 | -7 977 943 | 31 866 856 | - | 12 444 471 | -19 422 385 |
 | OB | Achat et entretien de véhicules spécialisés | 66 411 394 | 2 552 820 | 110 511 753 | 41 547 539 | 63 778 734 | 2 552 820 | 57 704 740 | -8 626 814 |
@@ -8598,7 +8598,7 @@ La sous-action 89 est destinée à financer les travaux d’infrastructure (cons
 <!-- tableau id=p209-t603 pages=209-210 -->
 \2. ASPECTS FINANCIERS
 
-| Nivea u | Description | AE › LF[ÉTACM1 ] I › (1) | AE › Engagemen t hors TF › (2) | AE › Écart utilisation/ prévision › (3) = (2) - (1 ) | CP › LFI › (1) | CP › Consommatio n › (2) | CP › Écart Consommatio n /prévision › (3) = (2) - (1) |
+| Nivea u | Description | AE › LF[ÉTACM1 ] I (1) | AE › Engagemen t hors TF (2) | AE › Écart utilisation/ prévision (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommatio n /prévision (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Réalisation des infrastructures bases de défense | 124 813 835 | 98 118 185 | -26 695 650 | 88 894 176 | 100 380 901 | 11 486 725 |
 | OB | Préparation opérationnelle des fonctions de commandemen t et de renseignement | 4 706 000 | 5 748 993 | 1 042 993 | 28 188 203 | 26 142 575 | -2 045 628 |
@@ -8636,7 +8636,7 @@ La sous-exécution de 5,8 M€ en CP s’explique par le report pour des raisons
 <!-- tableau id=p211-t164 pages=211 -->
 SYNTHESE ACTION 5
 
-| Ni Descrip ve tion au | Code | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectatio n sur TF › (3) | AE › Engagem ent sur TF | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommati on / Prévision LFI › (4) = (3) - (1) - (2) |
+| Ni Descrip ve tion au | Code | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectatio n sur TF (3) | AE › Engagem ent sur TF | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité s opérati OS onnelle s (AOP) | AOP | 495 149 666 | 167 115 167 | - | - | 791 107 255 | 128 842 422 | 484 179 740 | 167 115 167 | 731 762 412 | 80 467 505 |
 | Équipe ments d’acco OS mpagn ement (EAC) | EAC | 252 030 999 | 2 552 820 | - | - | 286 996 232 | 32 412 413 | 237 631 755 | 2 552 820 | 214 607 485 | -25 577 090 |
@@ -8740,7 +8740,7 @@ Les flux de soutien des OPEX en phase stabilisée (flux d’entretien) sont assu
 <!-- tableau id=p214-t246 pages=214 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Actions civilo-militaires | 8 000 000 | - | 4 381 463 | -3 618 537 |
 | OB | Externalisation | 100 000 000 | - | 71 273 866 | -28 726 134 |
@@ -8753,7 +8753,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p214-t424 pages=214 -->
-| Niveau | Description | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écarts Consommation/ prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OB | Actions civilo-militaires | 8 000 000 | - | 5 080 669 | -2 919 331 |
 | OB | Externalisation | 100 000 000 | - | 71 148 025 | -28 851 975 |
@@ -8934,7 +8934,7 @@ Cette OB (37,3 M€ en CP) porte les dépenses d’alimentation, de déplacement
 <!-- tableau id=p218-t327 pages=218 -->
 Cette OB a porté en 2024 des dépenses pour un montant de 0,1 M€ 2. ASPECTS FINANCIERS
 
-| Niveau | Description | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | Engagement hors TF › (4) | Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) |
+| Niveau | Description | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | Engagement hors TF (4) | Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OS | MISSINT | 30 000 000 | 0 | 0 | 38 800 206 | 8 800 206 |
 |  |  |  |  | CP |  |  |
@@ -9162,7 +9162,7 @@ Pour l’École navale, le niveau de SCSP a été légèrement revu afin de comp
 <!-- tableau id=p223-t180 pages=223 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ecole de l'air et de l'espace | 1 | 282 | 9 | 0 | 0 | 0 |
 | + | 1 | 300 | 21 | 0 | 3 | 0 |
@@ -10136,7 +10136,7 @@ La progression constatée par rapport à 2023 doit être considérée comme exce
 <!-- tableau id=p248-t244 pages=248-251 -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action › ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
+| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière |  | 99 540 060 | 537 899 215 |  |  | 637 439 275 |  | 637 439 275 |
 | + | 642 | 1 281 752 918 | 291 160 832 | -1 005 155 217 |  | 567 759 176 |  |  |
@@ -10333,7 +10333,7 @@ La progression constatée par rapport à 2023 doit être considérée comme exce
 <!-- tableau id=p252-t136 pages=252-255 -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action › ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
+| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière |  | 69 038 947 | 542 500 048 |  |  | 611 538 995 |  | 611 538 995 |
 | + | 642 | 389 921 151 | 335 513 456 | 3 832 497 |  | 729 267 746 |  |  |
@@ -10537,7 +10537,7 @@ La progression constatée par rapport à 2023 doit être considérée comme exce
 <!-- tableau id=p256-t175 pages=256-259 -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action › ou de la sous-action › PrévisionLFI2023 › Consommation 2023 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action › PrévisionLFI2023 › Consommation 2023 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière |  | 103 791 937 | 645 431 204 | 6 417 000 |  | 755 640 141 |  | 772 240 141 |
 | + |  | -729 361 496 | 272 553 508 | 1 030 420 016 |  |  |  | 573 612 028 |
@@ -10971,7 +10971,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p265-t136 pages=265 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 87 129 |  | 87 129 |  |  |  |  |
 | 02/2024 |  | 1 527 052 |  | 1 527 052 |  |  |  |  |
@@ -11014,7 +11014,7 @@ ARRETES DE REPORT DE FDC
 <!-- tableau id=p265-t659 pages=265 -->
 ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/01/2024 |  |  |  | 60 000 000 |  |  |  |  |
 | 13/03/2024 |  | 45 564 830 |  | 107 956 |  |  |  |  |
@@ -11052,7 +11052,7 @@ DECRETS DE TRANSFERT
 <!-- tableau id=p266-t407 pages=266 -->
 DECRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  | 1 067 581 |  | 77 244 289 |  |  |  |  |
 | 22/11/2024 |  |  |  | 1 850 844 |  | 7 543 044 |  |  |
@@ -11123,7 +11123,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 <!-- tableau id=p268-t254 pages=268-271 -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière |  | 637 439 275 | 637 439 275 |  | 611 538 995 | 611 538 995 |
 | + | 642 | 567 758 533 | 567 759 176 | 642 | 729 267 104 | 729 267 746 |
@@ -11316,7 +11316,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 <!-- tableau id=p271-t555 pages=271 -->
 AUTORISATION ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNE 2024 (EN M€)
 
-| Niveau | Description | Prévision LFI › (1) › Prévision LFI | Prévision FdC/ADP du PLF › (2) › Prévision FdC/ADP du PLF | Affectation sur TF › (3) › Affectation sur TF | Engagement hors TF › (4) › Consommatio n d’AE | Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) › Écart Utilisation / Prévision LFI | Prévision LFI › (1) › Prévision LFI | Prévision FdC/ADP du PLF › (2) › Prévision FdC/ADP du PLF | Consommatio n › (3) › Consommatio n en CP | Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) › Écart Consommation / Prévision LFI |
+| Niveau | Description | Prévision LFI (1) › Prévision LFI | Prévision FdC/ADP du PLF (2) › Prévision FdC/ADP du PLF | Affectation sur TF (3) › Affectation sur TF | Engagement hors TF (4) › Consommatio n d’AE | Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) › Écart Utilisation / Prévision LFI | Prévision LFI (1) › Prévision LFI | Prévision FdC/ADP du PLF (2) › Prévision FdC/ADP du PLF | Consommatio n (3) › Consommatio n en CP | Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) › Écart Consommation / Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Dissuasion (DIS) | 4 790 000 | 0 | 0 | 4 277 883 | -512 117 | 4 790 000 | 0 | 4 277 883 | -512 117 |
 | OS | Équipements d’accompagnement (EAC) | 186 440 000 | 0 | 0 | 166 118 020 | -20 321 980 | 150 478 695 | 0 | 147 413 612 | -3 065 083 |
@@ -11804,7 +11804,7 @@ En 2024, la dépense T2 chômage s’est élevée à 136,0 M€ pour un effectif
 <!-- tableau id=p284-t137 pages=284 -->
 RÉFÉRENTIEL D’OPÉRATIONS BUDGÉTAIRES
 
-| OPÉRATION › STRATÉGIQUE (OS) | OPÉRATION PROGRAMMÉE › (OP) | OPÉRATION › BUDGÉTAIRE (OB) | LFI 2024 | RAP 2024 |
+| OPÉRATION › STRATÉGIQUE (OS) | OPÉRATION PROGRAMMÉE (OP) | OPÉRATION › BUDGÉTAIRE (OB) | LFI 2024 | RAP 2024 |
 | --- | --- | --- | --- | --- |
 | Masse salariale socle - hors CAS pensions | Socle - personnels civils |  | 3 190 934 722 | 3 213 798 948 |
 | › | Socle - personnels militaires |  | 9 502 619 120 | 9 731 593 211 |
@@ -12509,7 +12509,7 @@ Financement : Les ressources nécessaires au financement de la redevance, dans l
 <!-- tableau id=p300-t391 pages=300 -->
 Échéancier des paiements associés aux engagements antérieurs à 2024 et réalisés en 2024, par titre.
 
-| AE | 2022 et années › précédentes › Prévision | 2022 et années › précédentes › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2024 › Exécution | 2025 › Prévision | 2026 › Prévision | 2027 et années › suivantes › Prévision | TOTAL |
+| AE | 2022 et années précédentes › Prévision | 2022 et années précédentes › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2024 › Exécution | 2025 › Prévision | 2026 › Prévision | 2027 et années suivantes › Prévision | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CP |  |  |  |  |  |  |  |  |  |  |
 | › Investisseme nt | 1 130 108 9 70 | 1 104 142 4 00 | 12 238 608 | 10 860 288 | 11 129 001 | 3 981 701 | 8 640 058 | 5 000 000 |  | 1 132 624 4 47 |
@@ -12602,7 +12602,7 @@ L’OS FAS comprend les opérations budgétaires (OB) consacrées aux crédits m
 <!-- tableau id=p302-t671 pages=302-303 -->
 Autorisations d’engagement et des crédits de paiement (en €) :
 
-| Niveau | Description | AE › LFI › (1) | Prévision FDC/ADP du PAP › (2) | Engagements hors TF › (3) | Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | Prévision FDC/ADP du PAP › (2) | Consommation › (3) | Écart Consommation / Prévisions › (4) = (3) - (1) -(2) |
+| Niveau | Description | AE › LFI (1) | Prévision FDC/ADP du PAP (2) | Engagements hors TF (3) | Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | Prévision FDC/ADP du PAP (2) | Consommation (3) | Écart Consommation / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 1 668 871 | 0 | 1 154 719 | -514 152 | 1 478 871 | 0 | 1 295 139 | -183 732 |
 | OB | Communication institutionnelle | 257 879 | 0 | 715 899 | 458 020 | 257 879 | 0 | 247 240 | -10 639 |
@@ -12651,7 +12651,7 @@ L’intégralité des dépenses d’infrastructure de l’action 04 « politique
 <!-- tableau id=p304-t230 pages=304 -->
 Autorisations d’engagement et des crédits de paiement (en €) :
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Affectation sur TF › (3) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Réaliser les infrastructures des bases de défense | 299 032 215 | 0 | 0 | 236 676 732 | -62 355 483 | 207 571 180 | 0 | 247 525 288 | 39 954 108 |
 | OB | Soutenir les familles | 94 185 064 | 0 | 650 000 | 63 302 923 | -30 232 141 | 241 659 066 | 0 | 238 607 484 | -3 051 582 |
@@ -12692,7 +12692,7 @@ COÛTS SYNTHÉTIQUES
 <!-- tableau id=p305-t300 pages=305 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Fonctionnement et activités spécifiques (FAS) | 14 716 060 | 0 | 0 | 14 470 461 | -245 599 | 14 173 525 | 0 | 14 090 175 | -83 350 |
 | OS | Infrastructures de Défense (INFRA) | 622 723 215 | 0 | 650 000 | 560 710 292 | -61 362 923 | 597 365 470 | 0 | 715 719 281 | 118 353 811 |
@@ -12830,7 +12830,7 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence 
 <!-- tableau id=p308-t453 pages=308-309 -->
 Autorisations d’engagement et des crédits de paiement (en €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Achat public | 1 668 460 | 0 | 0 | 1 600 884 | -67 576 | 1 347 924 | 0 | 1 758 134 | 410 210 |
 | ACT | Acquisition Matériels Serveurs et Stockage | 2 785 000 | 0 | 0 | 1 117 370 | -1 667 630 | 2 163 408 | 0 | 1 064 621 | -1 098 787 |
@@ -12933,7 +12933,7 @@ coûts synthétiques
 <!-- tableau id=p311-t258 pages=311 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Équipements d’accompagnement (EAC) | 186 440 000 | 0 | 0 | 166 118 020 | -20 321 980 | 150 478 695 |  | 0 147 413 612 | -3 065 083 |
 | Total |  | 186 440 000 | 0 | 0 | 166 118 020 | -20 321 980 | 150 478 695 |  | 0 147 413 612 | -3 065 083 |
@@ -13043,7 +13043,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p313-t322 pages=313 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 207 464 579 | 195 177 497 | 198 404 194 | 179 096 265 |
 | Dépenses de fonctionnement autres que celles de personnel | 207 464 579 | 195 177 497 | 198 404 194 | 179 096 265 |
@@ -13088,7 +13088,7 @@ La principale mesure concerne l’effort financier de financement de formations 
 <!-- tableau id=p314-t318 pages=314 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) -(2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Accompagnement de la reconversion | 35 363 943 | 0 | 25 987 179 | -9 376 764 | 33 571 529 | 0 | 26 262 256 | -7 309 273 |
 | OB | Fonctionnement courant | 1 030 322 | 0 | 951 369 | -78 953 | 1 030 322 | 0 | 823 874 | -206 448 |
@@ -13140,7 +13140,7 @@ Les principales mesures de l’année 2024 concernent la poursuite du plan d’a
 <!-- tableau id=p315-t658 pages=315-316 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) -(2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Action Sociale - Accpmt RH en faveur du handicap | 837 210 | 0 | 2 036 323 | 1 199 113 | 837 210 | 0 | 1 521 730 | 684 520 |
 | › OB | Action sociale - Prestations interministérielles | 5 580 000 | 0 | 9 223 660 | 3 643 660 | 5 580 000 | 0 | 7 605 317 | 2 025 317 |
@@ -13209,7 +13209,7 @@ Les principales mesures de l’année concernent les dispositions du plan market
 <!-- tableau id=p318-t217 pages=318 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 1 495 000 | 0 | 1 247 950 | -247 050 | 1 530 532 | 0 | 598 662 | -931 870 |
 | OB | Formation et instruction | 32 193 887 | 0 | 31 765 482 | -428 405 | 24 664 300 | 0 | 23 536 175 | -1 128 125 |
@@ -13231,7 +13231,7 @@ COÛTS SYNTHÉTIQUES
 <!-- tableau id=p318-t589 pages=318 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Fonctionnemen t et activités spécifiques (FAS) | 207 504 579 | 0 | 0 | 203 405 190 | -4 099 389 | 198 444 194 | 0 | 184 763 860 | -13 680 334 |
 | Total |  | 207 504 579 | 0 | 0 | 203 405 190 | -4 099 389 | 198 444 194 | 0 | 184 763 860 | -13 680 334 |
@@ -13303,7 +13303,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p320-t322 pages=320 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 41 711 768 | 38 110 599 | 42 361 013 | 38 791 790 |
 | Dépenses de fonctionnement autres que celles de personnel | 7 652 034 | 5 746 744 | 8 301 279 | 6 427 935 |
@@ -13365,7 +13365,7 @@ Les dépenses de l’OS FAS comprennent principalement les subventions pour char
 <!-- tableau id=p321-t624 pages=321 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Patrimoine et actions culturelles | 2 661 279 | 0 | 860 702 | -1 800 577 | 2 661 279 | 0 | 954 424 | -1 706 855 |
 | OB | Subventions et transferts | 64 500 292 | 0 | 36 738 837 | -27 761 455 | 70 542 787 | 0 | 43 583 483 | -26 959 304 |
@@ -13433,7 +13433,7 @@ Les dépenses de l’OS FAS comprennent :
 <!-- tableau id=p323-t307 pages=323 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Déplacements et transports | 126 522 | 0 | 130 405 | 3 883 | 125 770 | 0 | 130 405 | 4 635 |
 | OB | Fonctionnement courant | 129 000 | 0 | 59 043 | -69 957 | 129 000 | 0 | 65 227 | -63 773 |
@@ -13462,7 +13462,7 @@ La surconsommation de crédits en AE (0,9 M€) est due à l’acquisition de pr
 <!-- tableau id=p324-t209 pages=324 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Fonctionnemen t et activités spécifiques (FAS) | 72 152 326 | 0 | 0 | 43 343 833 | -28 808 493 | 78 844 066 | 0 | 50 233 253 | -28 610 813 |
 | Total |  | 72 152 326 | 0 | 0 | 43 343 833 | -28 808 493 | 78 844 066 | 0 | 50 233 253 | -28 610 813 |
@@ -13524,7 +13524,7 @@ L’opération stratégique « Fonction et activités stratégiques » (FAS) por
 <!-- tableau id=p325-t470 pages=325 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Accompagnement de la reconversion | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | OB | Accompagnement de la réorientation professionnelle | 10 000 | 0 | 0 | -10 000 | 10 000 | 0 | 0 | -10 000 |
@@ -13606,7 +13606,7 @@ La surconsommation en AE (1,4 M€) s’explique par l’engagement de frais de 
 <!-- tableau id=p328-t219 pages=328 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Fonctionnement et activités spécifiques (FAS) | 6 188 818 | 0 | 0 | 6 699 456 | 510 638 | 5 948 662 | 0 | 4 646 363 | -1 302 299 |
 | OS | Infrastructures de Défense (INFRA) | 4 700 000 | 0 | 0 | 6 051 774 | 1 351 774 | 4 848 807 | 0 | 7 866 502 | 3 017 695 |
@@ -13702,7 +13702,7 @@ L’année 2024 a été marquée par la poursuite des travaux de réhabilitation
 <!-- tableau id=p330-t190 pages=330 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Alimentation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | OB | Accompagnement des restructurations | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -13769,7 +13769,7 @@ L’opération stratégique « Dissuasion » comprend les crédits des études e
 <!-- tableau id=p332-t181 pages=332 -->
 Autorisations d’engagement et des crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévisions › (4) = (3) - (1) - (2) |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Études du DSND | 400 000 | 0 | 0 | -400 000 | 400 000 | 0 | 0 | -400 000 |
 | OB | Subventions de fonctionnement | 4 390 000 | 0 | 4 277 883 | -112 117 | 4 390 000 | 0 | 4 277 883 | -112 117 |
@@ -13789,7 +13789,7 @@ COÛTS SYNTHÉTIQUES
 <!-- tableau id=p332-t450 pages=332 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Dissuasion (DIS) | 4 790 000 | 0 | 0 | 4 277 883 | -512 117 | 4 790 000 | 0 | 4 277 883 | -512 117 |
 | OS | Fonctionnemen t et activités spécifiques (FAS) | 355 735 631 | 0 | 0 | 343 653 439 | -12 082 192 | 373 995 039 | 0 | 361 571 474 | -12 423 565 |
@@ -13887,7 +13887,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p334-t573 pages=334 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 709 227 618 | 725 751 748 | 709 227 618 | 725 751 748 |
 | Rémunérations d’activité | 456 046 239 | 471 462 819 | 456 046 239 | 471 462 819 |
@@ -13933,7 +13933,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p335-t582 pages=335 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 26 131 873 | 26 416 465 | 26 131 873 | 26 416 465 |
 | Rémunérations d’activité | 15 569 402 | 16 517 808 | 15 569 402 | 16 517 808 |
@@ -13980,7 +13980,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p336-t527 pages=336 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 73 896 249 | 96 349 633 | 73 896 249 | 96 349 633 |
 | Rémunérations d’activité | 50 932 795 | 73 553 776 | 50 932 795 | 73 553 776 |
@@ -14029,7 +14029,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p337-t537 pages=337 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 2 413 571 628 | 2 313 134 121 | 2 413 571 628 | 2 313 134 121 |
 | Rémunérations d’activité | 629 793 196 | 608 163 048 | 629 793 196 | 608 163 048 |
@@ -14138,7 +14138,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p340-t322 pages=340 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 8 078 410 503 | 8 042 705 596 | 8 078 410 503 | 8 042 705 596 |
 | Rémunérations d’activité | 4 232 581 966 | 4 286 879 917 | 4 232 581 966 | 4 286 879 917 |
@@ -14346,7 +14346,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p345-t322 pages=345 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 200 000 000 | 253 564 931 | 200 000 000 | 253 564 931 |
 | Rémunérations d’activité | 199 800 000 | 253 411 297 | 199 800 000 | 253 411 297 |
@@ -14525,7 +14525,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p349-t322 pages=349 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 52 523 568 | 24 888 473 | 52 523 568 | 24 888 473 |
 | Rémunérations d’activité | 48 636 533 | 22 104 819 | 48 636 533 | 22 104 819 |
@@ -14577,7 +14577,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p350-t322 pages=350 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 396 900 004 | 415 784 520 | 396 900 004 | 415 784 520 |
 | Rémunérations d’activité | 239 883 069 | 255 785 495 | 239 883 069 | 255 785 495 |
@@ -14779,7 +14779,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p355-t184 pages=355 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ECPAD - Etablissement de communication et de production audiovisuelle de la défense (P212) | 25 980 988 | 24 480 989 | 24 872 370 | 23 952 370 | 22 790 957 | 22 881 557 |
 | › Subventions pour charges de service public | 20 328 585 | 20 328 586 | 21 252 370 | 21 252 370 | 20 830 057 | 20 830 057 |
@@ -14843,7 +14843,7 @@ L’année 2024 a été marquée par une baisse des versements sur les subventio
 <!-- tableau id=p356-t387 pages=356 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ECPAD - Etablissement de communication et de production audiovisuelle de la défense | 0 | 243 | 5 | 0 | 5 | 0 |
 | + | 0 | 254 | 1 | 0 | 1 | 0 |
@@ -14922,7 +14922,7 @@ Les points marquants de la gestion 2024 sont les suivants :
 <!-- tableau id=p358-t429 pages=358 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P212 – Soutien de la politique de la défense | 25 981 | 24 481 | 24 872 | 23 952 | 22 791 | 22 882 |
 | › Subventions pour charges de service public | 20 329 | 20 329 | 21 252 | 21 252 | 20 830 | 20 830 |
@@ -15156,7 +15156,7 @@ La livraison d’un nouveau bâtiment de réserve constitue l’aboutissement d�
 <!-- tableau id=p363-t165 pages=363 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P212 – Soutien de la politique de la défense | 20 945 | 20 945 | 23 951 | 23 951 | 11 479 | 11 479 |
 | › Subventions pour charges de service public | 7 783 | 7 783 | 11 444 | 11 444 | 10 679 | 10 679 |
@@ -15854,7 +15854,7 @@ Le COP 2025-2029 a été validé à l’occasion du Conseil d’administration d
 <!-- tableau id=p378-t165 pages=378 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P212 – Soutien de la politique de la défense | 46 147 | 45 517 | 52 050 | 48 434 | 47 285 | 45 469 |
 | › Subventions pour charges de service public | 45 154 | 45 154 | 46 079 | 46 079 | 45 288 | 45 288 |
@@ -17160,7 +17160,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p405-t175 pages=405 -->
 ARRETES DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 410 892 |  | 410 892 |  |  |  |  |
 | 02/2024 |  | 879 520 |  | 879 520 |  |  |  |  |
@@ -17183,7 +17183,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p405-t468 pages=405 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2024 |  | 22 504 549 |  | 17 000 000 |  |  |  |  |
 | 06/2024 |  | 18 000 000 |  | 18 000 000 |  |  |  |  |
@@ -17225,7 +17225,7 @@ ARRETES DE REPORT DE FDC
 <!-- tableau id=p406-t264 pages=406 -->
 ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/01/2024 |  |  |  | 371 000 000 |  |  |  |  |
 | 13/03/2024 |  | 258 975 244 |  | 96 044 |  |  |  |  |
@@ -17237,7 +17237,7 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- tableau id=p406-t407 pages=406 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  | 2 175 000 |  | 3 465 000 |  |  |  |  |
 | 28/11/2024 |  | 95 513 |  | 525 513 |  |  |  |  |
@@ -17292,7 +17292,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p408-t254 pages=408-411 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | Prévision LFI |  | 3 679 047 282 | 3 679 047 282 |  | 5 279 277 069 | 5 279 277 069 |
 | + | Consommation |  | 3 714 106 921 | 3 714 106 921 |  | 5 146 703 185 | 5 146 703 185 |
@@ -17489,7 +17489,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p412-t154 pages=412 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2024 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 15 980 000 | 1 790 000 | 0 | 22 347 276 | 4 577 276 |
 | OS | Autres opérations d’Armement (AOA) | 1 491 922 831 | 0 | 0 | 1 410 628 037 | -81 294 794 |
@@ -17503,7 +17503,7 @@ AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2024 (EN €)
 <!-- /tableau -->
 
 <!-- tableau id=p412-t374 pages=412 -->
-| Niveau | Description | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- |
 | OS | Activités opérationnelles (AOP) | 11 803 432 | 1 790 000 | 19 457 969 | 5 864 537 |
 | OS | Autres opérations d’Armement (AOA) | 1 446 365 786 | 0 | 1 451 598 329 | 5 232 543 |
@@ -18623,7 +18623,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- entete-page: 438 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p438-t113 pages=438 -->
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 1 947 276 5 449 738 16 383 858 48 554 670 15 870 934 21 523 724 7 382 856 81 455 787 13 283 567 20 572 318 25 421 969 24 802 640 93 098 527 177 595 492 1 000 000 62 250 695 3 435 120 2 590 544 |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 1 947 276 5 449 738 16 383 858 48 554 670 15 870 934 21 523 724 7 382 856 81 455 787 13 283 567 20 572 318 25 421 969 24 802 640 93 098 527 177 595 492 1 000 000 62 250 695 3 435 120 2 590 544 |
 | --- | --- | --- | --- | --- |
 | 07.27 – Commander et conduire - Géographie numérique |  | -12 737 653 |  |  |
 | 07.28 – Commander et conduire - Autres opérations |  | 35 472 038 |  |  |
@@ -19365,7 +19365,7 @@ Simulation massive : l’organisation industrielle sera connue lors du lancement
 <!-- tableau id=p454-t468 pages=454 -->
 4.1 - Calendrier
 
-| Opérations › Drones de contact | Événements › Lancement en réalisation du premier incrément › Lancement du stade de réalisation › 1re capacité au CENZUB | PLF › 2024 › décembre 2016 | PLR › Juillet 2024 › Décembre 2016 | Écart en mois |
+| Opérations › Drones de contact | Événements › Lancement en réalisation du premier incrément › Lancement du stade de réalisation › 1re capacité au CENZUB | PLF › 2024 décembre 2016 | PLR › Juillet 2024 › Décembre 2016 | Écart en mois |
 | --- | --- | --- | --- | --- |
 | CERBERE | permettant d’entraîner 1 SGTIA sur 1/3 du camp | décembre 2020 | Décembre 2020 | - |
 |  | Composante CENZUB | 2026 | 2026 | - |
@@ -19534,7 +19534,7 @@ La majorité des travaux logiciels est assurée par un groupement industriel (co
 <!-- tableau id=p458-t273 pages=458 -->
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
-| Opérations › SIA v1 | Événements › Lancement du stade de réalisation › Livraison du STC IA | PLF › avril 2012 › décembre 2013 | PLR › avril 2012 › décembre 2013 | Écart en mois |
+| Opérations › SIA v1 | Événements › Lancement du stade de réalisation › Livraison du STC IA | PLF avril 2012 décembre 2013 | PLR avril 2012 décembre 2013 | Écart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison d’un premier niveau de capacité (SIA Terre NC1) | Mai 2020 | Juin 2020 | 1 |
 |  | Livraison du SIA V1 | juin 2019 | juin 2019 |  |
@@ -20163,7 +20163,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p473-t140 pages=473 -->
 4.1 – Calendrier
 
-| Opérations › DESCARTES Étape 1 › DESCARTES Étape 2 Incrément 1 | Événements › Décision de lancement du stade d’orientation › Décision de lancement du stade d’élaboration › Décision de lancement du stade de réalisation › Lancement en réalisation | PLF › novembre 2010 › juin 2014 › novembre 2015 › avril 2023 | PLR › novembre 2010 › juin 2014 › novembre 2015 › avril 2023 | Écart en mois |
+| Opérations › DESCARTES Étape 1 › DESCARTES Étape 2 Incrément 1 | Événements › Décision de lancement du stade d’orientation › Décision de lancement du stade d’élaboration › Décision de lancement du stade de réalisation › Lancement en réalisation | PLF novembre 2010 juin 2014 novembre 2015 avril 2023 | PLR novembre 2010 juin 2014 novembre 2015 avril 2023 | Écart en mois |
 | --- | --- | --- | --- | --- |
 | DESCARTES Étape 2 Incrément 2 | Lancement en réalisation | 2024 | 2025 | 12 |
 | INFRA DESCARTES Étape 1 | Décision de lancement du stade de réalisation | juillet 2015 | juillet 2015 |  |
@@ -21310,7 +21310,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p497-t207 pages=497 -->
 4.1 - Calendrier
 
-| Opérations › SDT › MALE REAPER | Évènements › Lancement du stade d’orientation du SDT › Lancement du stade d’élaboration du SDT › Lancement de la réalisation › Commande d’un système de drones MALE Reaper | PLF › 2012 › 2014 › février 2016 › août 2013 | PLR › 2012 › août 2014 › février 2016 › août 2013 | Écart en mois |
+| Opérations › SDT › MALE REAPER | Évènements › Lancement du stade d’orientation du SDT › Lancement du stade d’élaboration du SDT › Lancement de la réalisation › Commande d’un système de drones MALE Reaper | PLF › 2012 › 2014 février 2016 août 2013 | PLR › 2012 août 2014 février 2016 août 2013 | Écart en mois |
 | --- | --- | --- | --- | --- |
 |  | Commande de systèmes supplémentaires de drones MALE Reaper | 2015-2016 | 2015-2016 |  |
 | › MALE EUROPEEN | Lancement de la réalisation | décembre 2021 | décembre 2021 |  |
@@ -21975,7 +21975,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p512-t540 pages=512-513 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 103 349 968 | 630 428 940 | 192 186 588 | 263 960 281 |
 | Dépenses de fonctionnement autres que celles de personnel | 103 349 968 | 630 428 940 | 192 186 588 | 263 960 281 |
@@ -24805,7 +24805,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p573-t140 pages=573 -->
 4.1 - Calendrier
 
-| Opérations › EXOCET | Événements › Commande de 40 kits d’adaptation pour AM39 Block 2 Mod 2 › Commande de la transformation de 45 MM40 Block 2 en MM40 Block 3 et de 7 kits d’adaptation ’Block 3’ pour ITL 50 › Premières livraisons de munitions MM40 Block 3 › Commande de 35 MM40 Block 3c * | PLF › octobre 2009 › décembre 2008 › décembre 2010 › décembre 2011 | PLR › octobre 2009 › décembre 2008 › décembre 2010 › décembre 2011 | Écart en mois |
+| Opérations › EXOCET | Événements › Commande de 40 kits d’adaptation pour AM39 Block 2 Mod 2 › Commande de la transformation de 45 MM40 Block 2 en MM40 Block 3 et de 7 kits d’adaptation ’Block 3’ pour ITL 50 › Premières livraisons de munitions MM40 Block 3 › Commande de 35 MM40 Block 3c * | PLF octobre 2009 décembre 2008 décembre 2010 décembre 2011 | PLR octobre 2009 décembre 2008 décembre 2010 décembre 2011 | Écart en mois |
 | --- | --- | --- | --- | --- |
 |  | Commande de 40 kits SM39 Block 2 Mod 2 | novembre 2013 | novembre 2013 |  |
 |  | Livraison de la 1re munition MM40 Block 3c | décembre 2023 | décembre 2023 |  |
@@ -26066,7 +26066,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p601-t413 pages=601 -->
 4.1 - Calendrier
 
-| Opérations › SLAMF | Événements › Lancement de la réalisation du prototype › Lancement du stade d’élaboration de l’étape 1 › Lancement de la réalisation de l’étape 1 | PLF › 2016 › octobre 2020 | PLR › 2016 › octobre 2020 | Écart en mois |
+| Opérations › SLAMF | Événements › Lancement de la réalisation du prototype › Lancement du stade d’élaboration de l’étape 1 › Lancement de la réalisation de l’étape 1 | PLF › 2016 octobre 2020 | PLR › 2016 octobre 2020 | Écart en mois |
 | --- | --- | --- | --- | --- |
 |  | Lancement de la réalisation de l’étape 2 | 2024 | 2025 | 12 |
 | › Infra SLAMF | Lancement de la réalisation de l’ensemble 1 de l’étape 1 | novembre 2021 | novembre 2021 |  |
@@ -26374,7 +26374,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p607-t609 pages=607 -->
 4.1 – Calendrier
 
-| Opérations › FTI | Événements › Lancement du stade de réalisation | PLF › avril 2017 | PLR › avril 2017 | Écart en mois |
+| Opérations › FTI | Événements › Lancement du stade de réalisation | PLF avril 2017 | PLR avril 2017 | Écart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison de la 1re frégate | 2024 | 2025 | 12 |
 |  | Livraison de la 5e frégate | 2032 | 2032 |  |
@@ -27393,7 +27393,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p630-t312 pages=630 -->
 4.1 - Calendrier
 
-| Opérations › CINABRE | Événements › Identification biologique : Livraison initiale pour test › Identification biologique : Livraison coupe du monde de rugby › Identification biologique : Livraison JO | PLF › mars 2022 › 2023 › 2024 | PLR › Mars 2022 › Juin 2023 › Juin 2024 | Écart en mois |
+| Opérations › CINABRE | Événements › Identification biologique : Livraison initiale pour test › Identification biologique : Livraison coupe du monde de rugby › Identification biologique : Livraison JO | PLF mars 2022 › 2023 › 2024 | PLR › Mars 2022 › Juin 2023 › Juin 2024 | Écart en mois |
 | --- | --- | --- | --- | --- |
 |  | AMM CMM 1 | 2023 | 2027 | 48 |
 |  | AMM CMM 2 à 3 | 2024 | 2025 | 18 |
@@ -27908,7 +27908,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p641-t527 pages=641-642 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 232 618 820 | 274 213 928 | 214 671 407 | 273 680 502 |
 | Dépenses de fonctionnement autres que celles de personnel | 232 618 820 | 274 213 928 | 214 671 407 | 273 680 502 |
@@ -28239,7 +28239,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p649-t527 pages=649 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement |  | 48 864 624 |  | 32 660 995 |
 | Dépenses de fonctionnement autres que celles de personnel |  | 48 864 624 |  | 32 660 995 |
@@ -28480,7 +28480,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p655-t199 pages=655 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne (P144) | 22 400 | 22 400 |  |  | 15 600 | 5 200 |
 | › Transferts | 22 400 | 22 400 |  |  | 15 600 | 5 200 |
@@ -28509,7 +28509,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 <!-- tableau id=p655-t624 pages=655 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 0 | 4 853 | 0 | 0 | 0 | 0 |
 |  | 0 | 4 942 | 0 | 0 | 0 | 0 |

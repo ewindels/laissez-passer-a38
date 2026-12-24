@@ -3672,7 +3672,7 @@ Le Président, Signé : RICHARD FERRAND
 <!-- tableau id=p147-t241 pages=147 unite="(En milliards d’euros)" -->
 I. – Situation patrimoniale de la sécurité sociale au 31 décembre 2017
 
-| Actif | Actif | 2017 › (net) | 2016 › (net) | Passif | Passif | 2017 | 2017 | 2016 | 2016 |
+| Actif | Actif | 2017 (net) | 2016 (net) | Passif | Passif | 2017 | 2017 | 2016 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Immobilisations | 7,4 | 7,0 |  | Capitaux propres |  | -88,5 |  | -101,4 |
 |  | Immobilisations non financières ..... | 5,0 | 4,5 |  | Dotations |  | 23,7 |  | 25,9 |

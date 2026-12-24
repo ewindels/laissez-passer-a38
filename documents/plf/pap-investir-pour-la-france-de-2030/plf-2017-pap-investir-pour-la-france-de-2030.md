@@ -1018,7 +1018,7 @@ Source des données : SISE et INSEE
 <!-- tableau id=p035-t171 pages=35 -->
 (du point de vue du citoyen)
 
-| Evolution annuelle de la valeur ajoutée des | Unité › % | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision › sans objet | 2020 Cible › supérieure à |
+| Evolution annuelle de la valeur ajoutée des | Unité › % | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision sans objet | 2020 Cible supérieure à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SATT |  |  |  |  |  |  | 5 % |
 <!-- /tableau -->
@@ -1702,7 +1702,7 @@ Le taux de numérisation des entreprises françaises est aujourd’hui de 35 %.
 <!-- tableau id=p054-t292 pages=54 -->
 (du point de vue du citoyen)
 
-| Ecart entre le taux de croissance de la | Unité › points | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision › sans objet | 2020 Cible › supérieur à |
+| Ecart entre le taux de croissance de la | Unité points | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision sans objet | 2020 Cible supérieur à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | valeur ajoutée des éco-activités soutenues par le PIA et le taux de croissance de la valeur ajoutée des éco-activités des entreprises françaises |  |  |  |  |  |  | 0,5 % |
 <!-- /tableau -->

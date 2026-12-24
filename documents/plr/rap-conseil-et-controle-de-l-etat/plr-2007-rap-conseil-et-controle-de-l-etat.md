@@ -378,7 +378,7 @@ Conseil d’Etat.
 <!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI 2006 | 21 164 316 | 0 | 0 |  | 21 164 316 | 21 187 183 |
 | + |  | Consommation 2006 | 20 290 086 |  |  |  |  | 20 290 086 |
@@ -404,7 +404,7 @@ Conseil d’Etat.
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI 2006 | 21 164 316 | 0 | 0 |  | 21 164 316 | 21 187 183 |
 | + |  | Consommation 2006 | 20 290 086 |  |  |  |  | 20 290 086 |
@@ -586,7 +586,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil d’État | 19 396 596 | 19 396 596 | 28 382 209 | 19 562 771 | 30 844 183 |
 | 02 | Fonction juridictionnelle : cours administratives d’appel | 44 027 987 | 43 489 413 | 50 985 532 | 44 074 435 | 51 247 085 |
@@ -731,7 +731,7 @@ Les délais prévisibles moyens de jugement des affaires en stock constatés en 
 <!-- tableau id=p027-t221 pages=27 -->
 (du point de vue de l’usager)
 
-| Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › (du point de vue de l’usager) › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › (du point de vue de l’usager) | Unité › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › Unité › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › Unité | 2005 Réalisation › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2005 Réalisation › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2005 Réalisation | 2006 Réalisation › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2006 Réalisation › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2006 Réalisation | 2007 Prévision PAP 2007 › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2007 Prévision PAP 2007 › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2007 Prévision mi 2007 › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2007 Prévision mi 2007 | 2007 Réalisation › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2007 Réalisation › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2007 Réalisation | 2007 Cible PAP 2007 › <20 › 2007 Cible PAP 2007 › <15 › 2007 Cible PAP 2007 |
+| Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. (du point de vue de l’usager) › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. (du point de vue de l’usager) | Unité › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › Unité › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › Unité | 2005 Réalisation › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2005 Réalisation › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2005 Réalisation | 2006 Réalisation › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2006 Réalisation › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2006 Réalisation | 2007 Prévision PAP 2007 › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2007 Prévision PAP 2007 › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2007 Prévision mi 2007 › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2007 Prévision mi 2007 | 2007 Réalisation › Taux d’annulation par les cours % 23,4 16,8 <20 <17 15,8 administratives d’appel des jugements des tribunaux administratifs. INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. › 2007 Réalisation › Taux d’annulation par le Conseil d’Etat des % 15,4 12,5 <15 < 15 10 arrêts des cours administratives d’appel. INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. › 2007 Réalisation | 2007 Cible PAP 2007 › <20 › 2007 Cible PAP 2007 › <15 › 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. | % | 8,8 | 10,7 | <15 | 13 | 18 | <15 |
 <!-- /tableau -->
@@ -972,7 +972,7 @@ Le montant total des prestations sociales et allocations diverses prises en char
 <!-- tableau id=p035-t173 pages=35 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 257 148 143 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |
@@ -1346,7 +1346,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p044-t518 pages=44 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Fonction juridictionnelle : Conseil d’État | 19 396 596 | \+8 985 613 | 28 382 209 | -1 411 327 | -718 833 |
 | Fonction juridictionnelle : cours administratives d’appel | 43 489 413 | \+7 496 119 | 50 985 532 | -1 962 056 | \+4 409 329 |
@@ -1375,7 +1375,7 @@ L’action soutien du programme « Conseil d’Etat et autres juridictions admin
 Les écarts entre la prévision établie dans le cadre de la LFI 2007 et la dépense complète sont dus, pour l’essentiel, à une exécution des dépenses directes de personnel inférieure à la prévision et, dans une moindre mesure, à une redistribution des crédits de fonctionnement et d’investissement entre les actions « soutien » et « fonction juridictionnelle des cours administratives d’appel », d’une part, et l’action « fonction juridictionnelle des tribunaux administratifs », d’autre part. Par ailleurs, les ajustements de crédits entre actions précités, combinés aux écarts entre les ETPT réalisés et les ETPT prévus par action (cf. ci-dessus), ont entraîné un déversement moins important de l’action « soutien » vers les actions de politique publique, à l’exception des actions « fonction études, expertise et services rendus aux administrations de l’Etat et de collectivités » et « fonction juridictionnelle des tribunaux administratifs ». DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p045-t437 pages=45 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Fonction juridictionnelle : Conseil d’État | 28 382 209 |  | 28 382 209 | -1 411 327 | -718 833 |
 | Fonction juridictionnelle : cours administratives d’appel | 50 985 532 |  | 50 985 532 | -1 962 056 | \+4 409 329 |
@@ -1514,7 +1514,7 @@ L’année 2007 a illustré la capacité du Conseil économique et social à par
 <!-- tableau id=p054-t255 pages=54 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |
@@ -1529,7 +1529,7 @@ L’année 2007 a illustré la capacité du Conseil économique et social à par
 <!-- tableau id=p054-t395 pages=54 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |
@@ -1604,7 +1604,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p057-t236 pages=57 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 35 896 589 | 35 896 589 | 35 896 589 |  |  |
 | Totaux |  | 35 896 589 | 35 896 589 | 35 896 589 |  |  |
@@ -2009,7 +2009,7 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- tableau id=p071-t255 pages=71 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2006 | 39 075 997 |  |  |  | 39 075 997 | 39 075 997 |
 | + |  | Consommation 2006 | 37 302 389 |  |  |  |  | 37 302 389 |
@@ -2028,7 +2028,7 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- tableau id=p071-t470 pages=71 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2006 | 39 075 997 |  |  |  | 39 075 997 | 39 075 997 |
 | + |  | Consommation 2006 | 37 302 389 |  |  |  |  | 37 302 389 |
@@ -2198,7 +2198,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p076-t236 pages=76 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | 37 709 907 | 37 709 907 | 52 529 684 | 37 709 907 | 54 168 618 |
 | 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 80 082 519 | 80 082 519 | 105 799 191 | 80 082 519 | 108 643 224 |
@@ -2405,7 +2405,7 @@ Le montant des crédits inscrits en loi de finances initiales s’élevait à 25
 <!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p084-t517 pages=84 -->
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + | 676 | 721 |  | 680 | -41 | 88 093 899 |
 | Catégorie A | 300 | 311 |  | 304 | -7 | 21 019 286 |
@@ -2721,7 +2721,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p094-t493 pages=94 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Contrôle externe et indépendant des comptes publics | 37 709 907 | \+14 819 777 | 52 529 684 | -1 066 476 | \+2 030 539 |
 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 80 082 519 | \+25 716 672 | 105 799 191 | -654 283 | \+8 421 092 |
@@ -2750,7 +2750,7 @@ Les 1 771 ETPT réalisés en 2007 se répartissent comme suit :
 La comparaison entre les dépenses complètes effectives des actions de politique publique et les prévisions établies dans le cadre de la LFI 2007 font apparaître un poids de l’ « action soutien » un peu moins élevé, pour un montant de l’ordre de 2,47 M€, en raison principalement de la sous-consommation de la masse salariale. La répartition des ETPT entre les actions de politique publique s’approche de celle prévue dans la LFI 2007, compte tenu de la nouvelle mission de certification des comptes combinés des branches du régime général de la Sécurité Sociale, confiée à la Cour des Comptes. La dépense complète de l’action 1, prévue en 2007 était de 53,6 M€, la réalisation est de 52,53€. La dépense complète de l’action 2, prévue en 2007 était de 106,19 M€, la réalisation est de 105,80€. La dépense complète de l’action 3, prévue en 2007 était de 24,71 M€, la réalisation est de 14,84. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p095-t339 pages=95 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Contrôle externe et indépendant des comptes publics | 52 529 684 |  | 52 529 684 | -1 066 476 | \+2 030 539 |
 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 105 799 191 |  | 105 799 191 | -654 283 | \+8 421 092 |

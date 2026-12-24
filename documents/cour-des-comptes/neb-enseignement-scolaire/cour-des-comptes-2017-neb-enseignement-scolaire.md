@@ -1364,7 +1364,7 @@ Face aux priorités affichées, les indicateurs du niveau mission illustrent ég
 <!-- tableau id=p050-t418 pages=50 -->
 Tableau n° 28 : Indicateurs " représentatifs " de la mission
 
-| Objectif › Objectif MEC.1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire | Indic a te urs dits « re pré s e nta tifs » de la m is s io n › Proportion d’élèves maîtrisant, en fin de sixième, les pri,ncipales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun – enseignement privé › Proportion d’élèves maîtrisant, en fin de sixième, les pri,ncipales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun dans l'enseignement public | R é fé re nc e (P A P 2 017) › P139.1.2 › P141.1.1 | R é a lis a tio n 2 0 16 › non renseigné | C ible 20 17 (P A P 2 017) › non renseigné |
+| Objectif › Objectif MEC.1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire | Indic a te urs dits « re pré s e nta tifs » de la m is s io n › Proportion d’élèves maîtrisant, en fin de sixième, les pri,ncipales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun – enseignement privé › Proportion d’élèves maîtrisant, en fin de sixième, les pri,ncipales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun dans l'enseignement public | R é fé re nc e (P A P 2 017) › P139.1.2 › P141.1.1 | R é a lis a tio n 2 0 16 non renseigné | C ible 20 17 (P A P 2 017) non renseigné |
 | --- | --- | --- | --- | --- |
 | Objectif MEC.2 Conduire le maximum de jeunes aux compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants | Taux d'accès au diplôme national du brevet (DNB) | MEC.2.1 Indicateur de mission. | 84,5 | 86 |
 | › | Taux d'accès au baccalauréat | MEC.2.2 Indicateur de mission | 78,8 | 80 |
@@ -1511,7 +1511,7 @@ Recommandation n°6  - nouvelle :  renseigner annuellement les indicateurs LOLF,
 <!-- tableau id=p059-t203 pages=59 unite="(en euros)" -->
 Annexe n° 1 : Mouvements administratifs en gestion
 
-| Référence du décret › Décret n°2017- | Nature | Motif › transfert de crédits en provenance du programme 123 Conditions de vie outre-mer au titre des | Programme | T2 | HT2 |
+| Référence du décret › Décret n°2017- | Nature | Motif transfert de crédits en provenance du programme 123 Conditions de vie outre-mer au titre des | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
 | janvier 2017 112 du 31 | transfert | opérations de construction des lycées de Nouvelle-Calédonie et des établissements scolaires du second degré de Mayotte | 214 |  | 76 879 900 |
 | › Décret n°2017- |  | transfert de 16 ETPT à destination du programme 218 conduite et pilotage des politiques économiques et financières e la mission |  |  |  |

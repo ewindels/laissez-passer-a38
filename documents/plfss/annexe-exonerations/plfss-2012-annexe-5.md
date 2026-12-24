@@ -1051,7 +1051,7 @@ Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 <!-- /tableau -->
 
 <!-- tableau id=p031-t290 pages=31 -->
-| En millions d'euros › n° de fiche | En millions d'euros › (2) MESURES D'EXONERATION COMPENSEES | 2010 › Coût * › (2) MESURES D'EXONERATION COMPENSEES | 2011 › Coût * › (2) MESURES D'EXONERATION COMPENSEES | 2011 › Evolution 2011/2010 › (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût * › (2) MESURES D'EXONERATION COMPENSEES | 2012 › Evolution 2012/2011 › (2) MESURES D'EXONERATION COMPENSEES |
+| En millions d'euros › n° de fiche | En millions d'euros › (2) MESURES D'EXONERATION COMPENSEES | 2010 › Coût * (2) MESURES D'EXONERATION COMPENSEES | 2011 › Coût * (2) MESURES D'EXONERATION COMPENSEES | 2011 › Evolution 2011/2010 (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût * (2) MESURES D'EXONERATION COMPENSEES | 2012 › Evolution 2012/2011 (2) MESURES D'EXONERATION COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | Exonérations des heures supplémentaires et complémentaires | 3 189 | 3 361 | 5% | 3 462 | 3% |
 |  | Sous-total Exonérations des heures supplémentaires et complémentaires | 3 189 | 3 361 | 5% | 3 462 | 3% |
@@ -1093,7 +1093,7 @@ Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 <!-- pied-page: 28 -->
 
 <!-- tableau id=p032-t094 pages=32 -->
-| En millions d'euros › n° de fiche › 5 7 75 9 10 11 15 20 24 30 76 75 75 51 | En millions d'euros › (3) MESURES D'EXONERATION NON COMPENSEES › Stagiaires en entreprises Contrat unique d'insertion sous forme de contrat d'accompagnement dans l'emploi Contrat d'avenir Associations intermédiaires Aide à domicile employée par un particulier fragile Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles Contrat d'insertion par l'activité en outre-mer Arbitres et juges sportifs Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) (y compris partie non compensée du cumul Auto-entrepr Contrat emploi consolidé (CEC) Convention de reclassement personnalisé Contrat de transition professionnelle Contrat de sécurisation professionnelle | 2010 › Coût * › (3) MESURES D'EXONERATION NON COMPENSEES › 94 896 28 79 856 718 45 3 33 219 0,40 78 14 | 2011 › Coût * › (3) MESURES D'EXONERATION NON COMPENSEES › 96 836 3 81 877 739 40 3 34 245 0,14 62 15 2 | 2011 › Evolution 2011/2010 › (3) MESURES D'EXONERATION NON COMPENSEES › 3% -7% -90% 3% 2% 3% -10% -10% 2% 12% -65% -20% 5% | 2012 › Coût * › (3) MESURES D'EXONERATION NON COMPENSEES › 99 896 3 82 913 780 38 2 34 255 0,02 21 5 43 | 2012 › Evolution 2012/2011 › (3) MESURES D'EXONERATION NON COMPENSEES › 3% 7% 0% 2% 4% 6% -5% -15% 2% 4% -83% -67% -65% ++ |
+| En millions d'euros › n° de fiche › 5 7 75 9 10 11 15 20 24 30 76 75 75 51 | En millions d'euros › (3) MESURES D'EXONERATION NON COMPENSEES › Stagiaires en entreprises Contrat unique d'insertion sous forme de contrat d'accompagnement dans l'emploi Contrat d'avenir Associations intermédiaires Aide à domicile employée par un particulier fragile Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles Contrat d'insertion par l'activité en outre-mer Arbitres et juges sportifs Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) (y compris partie non compensée du cumul Auto-entrepr Contrat emploi consolidé (CEC) Convention de reclassement personnalisé Contrat de transition professionnelle Contrat de sécurisation professionnelle | 2010 › Coût * (3) MESURES D'EXONERATION NON COMPENSEES › 94 896 28 79 856 718 45 3 33 219 0,40 78 14 | 2011 › Coût * (3) MESURES D'EXONERATION NON COMPENSEES › 96 836 3 81 877 739 40 3 34 245 0,14 62 15 2 | 2011 › Evolution 2011/2010 (3) MESURES D'EXONERATION NON COMPENSEES › 3% -7% -90% 3% 2% 3% -10% -10% 2% 12% -65% -20% 5% | 2012 › Coût * (3) MESURES D'EXONERATION NON COMPENSEES › 99 896 3 82 913 780 38 2 34 255 0,02 21 5 43 | 2012 › Evolution 2012/2011 (3) MESURES D'EXONERATION NON COMPENSEES › 3% 7% 0% 2% 4% 6% -5% -15% 2% 4% -83% -67% -65% ++ |
 | --- | --- | --- | --- | --- | --- | --- |
 | TOTALEXONERATIONSNONCOMPENSEES (3) |  | 3061 | 3032 | -1% | 3 171 | 5% |
 
@@ -1101,7 +1101,7 @@ Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 <!-- /tableau -->
 
 <!-- tableau id=p032-t271 pages=32 -->
-| En milliards d'euros › n° de fiche | En milliards d'euros › (4) MESURES D'EXEMPTION D'ASSIETTE | Mesures soumises à contribution › (4) MESURES D'EXEMPTION D'ASSIETTE | 2 0 Asssiette exemptée › (4) MESURES D'EXEMPTION D'ASSIETTE | 1 0 Cotisations équivalentes › (4) MESURES D'EXEMPTION D'ASSIETTE | 2011 Asssiette exemptée › (4) MESURES D'EXEMPTION D'ASSIETTE | 2011 Cotisations équivalentes › (4) MESURES D'EXEMPTION D'ASSIETTE | 2 0 Asssiette exemptée › (4) MESURES D'EXEMPTION D'ASSIETTE | 0 1 2 Cotisations équivalentes › (4) MESURES D'EXEMPTION D'ASSIETTE |
+| En milliards d'euros › n° de fiche | En milliards d'euros › (4) MESURES D'EXEMPTION D'ASSIETTE | Mesures soumises à contribution (4) MESURES D'EXEMPTION D'ASSIETTE | 2 0 Asssiette exemptée (4) MESURES D'EXEMPTION D'ASSIETTE | 1 0 Cotisations équivalentes (4) MESURES D'EXEMPTION D'ASSIETTE | 2011 Asssiette exemptée (4) MESURES D'EXEMPTION D'ASSIETTE | 2011 Cotisations équivalentes (4) MESURES D'EXEMPTION D'ASSIETTE | 2 0 Asssiette exemptée (4) MESURES D'EXEMPTION D'ASSIETTE | 0 1 2 Cotisations équivalentes (4) MESURES D'EXEMPTION D'ASSIETTE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | I. Participation financière et actionnariat salarié |  | 16,1 | 2,8 | 17,4 | 2,8 | 18,3 | 2,8 |
 | › 35 34 36 37 | Participation aux résultats de l'entreprise et supplément de réserve spéciale de participation Intéressement, intéressement de projet et supplément d'intéressement Plan d’épargne en entreprises (PEE) Stock options | CSG / CRDS / FS CSG / CRDS / FS CSG / CRDS / FS C spé. | 6 , 6 6 , 3 1 , 3 1 , 8 |  | 7 , 0 6 , 7 1 , 4 2 , 3 |  | 7 , 0 6 , 7 1 , 4 3 , 2 |  |
@@ -9147,7 +9147,7 @@ Tableau 3 : Compensation 2010-2012 : crédits budgétaires et recettes fisca
 <!-- tableau id=p264-t119 pages=264 -->
 Tableau 3 : Compensation 2010-2012 : crédits budgétaires et recettes fiscales
 
-| En millions › n° de fiche | d’euros › MESURES ET LEUR IMPUTATION BUDGÉTAIRE* | 2010 EXÉCUTION | 2011 LFI/LFR | 2012 PLF |
+| En millions n° de fiche | d’euros › MESURES ET LEUR IMPUTATION BUDGÉTAIRE* | 2010 EXÉCUTION | 2011 LFI/LFR | 2012 PLF |
 | --- | --- | --- | --- | --- |
 | Mission « Transports" |  |  |  |  |
 | Programme « Sécurité et affaires maritimes" (n°205) |  |  |  |  |

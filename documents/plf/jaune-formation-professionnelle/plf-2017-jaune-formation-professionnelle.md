@@ -879,7 +879,7 @@ La participation de l’État dans la rémunération des stagiaires de la format
 Enfin, en 2014, la dépense de l’État en faveur des actifs occupés du secteur privé augmente suite à la hausse du financement en direction des GRETA (groupements d’établissements de l’éducation nationale qui organisent des formations pour adultes) et des crédits dédiés au public qualifié de « post-scolaire »12. Outre son intervention directe dans la formation continue, l’État a également transféré des crédits en direction aussi bien des entreprises13 que des régions ou encore de Pôle emploi. (Tableau B, encadré 3). Ainsi, dans le cadre de la convention État-Pôle Emploi relative à la mise en œuvre du plan 100 000 formations prioritaires pour l’emploi, l’État a versé 50 M€ à Pôle Emploi. Tableau 4. Dépense de l’État par public bénéficiaire en 2014
 
 <!-- tableau id=p030-t333 pages=30 -->
-| En millions d'euros | En millions d'euros | En millions d'euros |  | Montant › des › dépenses › en 2013 |  | Montant › des › dépenses › en 2014 | Structure 2014 | Structure 2014 › (en %) | Évolution 2013/2014 | Évolution 2013/2014 › (en %) |
+| En millions d'euros | En millions d'euros | En millions d'euros |  | Montant des dépenses en 2013 |  | Montant des dépenses en 2014 | Structure 2014 | Structure 2014 › (en %) | Évolution 2013/2014 | Évolution 2013/2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes |  |  |  | 2 263 |  | 2 109 |  | 35,1 |  | -6,8 |
 | Dont : |  | apprentissage |  | 2 196 |  | 2 043 |  | 34,0 |  | -7,0 |
@@ -1735,7 +1735,7 @@ Données provisoires 2015- Source DGEFP-SDPFC
 <!-- tableau id=p056-t131 pages=56 -->
 Activité 2015 des organismes collecteurs paritaires agréés sur la collecte légale (source : ESF 2015)
 
-| Sections |  | Plan 50 à › moins de | Plan 10 à 49 | Plan < 10 | Professionnalisation | CPF | CIF-CDI | CIF-CDD |
+| Sections |  | Plan 50 à moins de | Plan 10 à 49 | Plan < 10 | Professionnalisation | CPF | CIF-CDI | CIF-CDD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 300 |  |  |  |  |  |  |
 | Nombre d’Opca concernés |  | 20 | 20 | 20 | 20 | 20 |  | 34 |
@@ -1813,7 +1813,7 @@ La loi du 5 mars 2014 a permis la mise en place d’un nouveau système de verse
 L’instauration de la collecte unique par la loi du 5 mars 2014 a supprimé la mission de collecte pour les FONGECIF et les AGECIF. En effet ces organismes reçoivent désormais les fonds dédiés au congé individuel de formation des OPCA par l’intermédiaire du Fonds paritaire de sécurisation des parcours professionnels (FPSPP) qui leur répartit cette part de collecte. Auparavant la collecte était égale à 0,20 % de la masse salariale brut annuelle des entreprises de vingt salariés et plus. Désormais, les entreprises de plus de 10 salariés contribuent aussi au CIF pour 0,15 % de leur masse salariale. La part dévolue au CIF se décompose comme suit : 0,15 % de la masse salariale brute annuelle pour les entreprises de 10 à moins de 50 salariés et 0,2 % pour les entreprises de 50 salariés et plus. Pour l‘année 2015, les 20 OPCA  ont reçu 818 M€ destinée au financement du congé individuel de formation, de bilan de compétences et de validation des acquis de l'expérience soit une hausse de 4,6 % par rapport à 2014. L’évolution de l’activité Le montant des fonds collectés connait une hausse assez importante après une baisse en 2014. Evolution En millions €
 
 <!-- tableau id=p059-t368 pages=59 -->
-|  | 2012 |  | 2013 |  | 2014 |  | 2015 | Evolution › 2014/2015 › en % |
+|  | 2012 |  | 2013 |  | 2014 |  | 2015 | Evolution › 2014/2015 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonds collectés (M d’€) |  | 758 |  | 783 |  | 782 | 818 | 4,60 % |
 | Actions financées (M d’€) |  | 736 |  | 751 |  | 738 | 714 | -3,25 % |
@@ -2756,7 +2756,7 @@ Source : Dares-base de données issu du système Extrapro de gestion informatis�
 <!-- entete-page: PLF 2017 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
-| Les bénéficiaires de contrats de professionnalisation | Les bénéficiaires de contrats de professionnalisation › 2014 › T o tal | 2014 › dont jeunes de moins de 26 ans | 2015 › T o tal | 2015 › dont jeunes de moins de 26 ans | Evolution des effectifs (en %) › 2014/2015 › T o tal | Evolution des effectifs (en %) › 2014/2015 › do nt jeunes de mo ins de 26 ans |
+| Les bénéficiaires de contrats de professionnalisation | Les bénéficiaires de contrats de professionnalisation › 2014 › T o tal | 2014 dont jeunes de moins de 26 ans | 2015 › T o tal | 2015 › dont jeunes de moins de 26 ans | Evolution des effectifs (en %) › 2014/2015 › T o tal | Evolution des effectifs (en %) › 2014/2015 › do nt jeunes de mo ins de 26 ans |
 | --- | --- | --- | --- | --- | --- | --- |
 | Flux de nouveaux contrats | 176 385 | 135 537 | 185 961 | 142 126 | 5,4 | 4,9 |
 | Sexe |  |  |  |  |  |  |
@@ -3117,7 +3117,7 @@ L’établissement dispose d’un siège national et de 18 centres implantés da
 <!-- tableau id=p098-t154 pages=98 -->
 Evolution des résultats depuis 2014 : le tableau ci-dessous présente les indicateurs de performance du nouveau COP (résultats disponibles pour les années 2014 et 2015 et cibles 2016 – 2017)
 
-| Orientations › stratégiques | Indicateurs de › performance | Résultats 2014 | Cibles › 2015 | Résultats › à fin 2015 | Cibles › 2016 | Cibles › 2017 |
+| Orientations stratégiques | Indicateurs de performance | Résultats 2014 | Cibles › 2015 | Résultats à fin 2015 | Cibles › 2016 | Cibles › 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Améliorer les résultats | Taux d'occupation | 89 % | 90 % | 90 % | 90 % | 90 % |
 |  | Taux de volontaires |  |  |  |  |  |

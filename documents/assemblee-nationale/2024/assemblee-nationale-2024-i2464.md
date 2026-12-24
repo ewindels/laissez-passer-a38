@@ -962,7 +962,7 @@ https://assnat.fr/2AEabX.
 <!-- tableau id=p045-t152 pages=45-47 -->
 ANNEXE 1 : ÉTAT DE L’APPLICATION DE LA LOI AU 1ER AVRIL 2024
 
-| Article | N° › initial | Dispositif | Mesures réglementaires › d’application et rapports prévus | Mesures publiées ou › calendrier prévisionnel › de publication |
+| Article | N° initial | Dispositif | Mesures réglementaires d’application et rapports prévus | Mesures publiées ou calendrier prévisionnel de publication |
 | --- | --- | --- | --- | --- |
 | CHAPITRE IER : Favoriser le dialogue territorial et renforcer la gouvernance décentralisée (art. 1er à 2) |  |  |  |  |
 | › 1er | 1 | – allongement des délais d’intégration des objectifs de réduction de l’artificialisation dans les documents de planification et |  | Le décret n° 2023-1097 du 27 novembre 2023 et une circulaire du 31 janvier 2024 ont apporté des informations sur la |

@@ -451,7 +451,7 @@ Les programmes 114, 117, 336 et 338 ne comportent pas d’engagements non soldé
 <!-- tableau id=p017-t504 pages=17 -->
 Tableau n° 3 :  restes à payer des programmes de la mission
 
-| Programmes | Restes à payer (en M€) › Au 31/12/2021 | Restes à payer (en M€) › Au › 31/12/2022 | Restes à payer (en M€) › Au 31/12/2023 |
+| Programmes | Restes à payer (en M€) › Au 31/12/2021 | Restes à payer (en M€) › Au 31/12/2022 | Restes à payer (en M€) › Au 31/12/2023 |
 | --- | --- | --- | --- |
 | P.145 – Épargne | 0,13 | 0,13 | 0,11 |
 | P.344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 1 396 | 1 221 | 1 043 |
@@ -528,7 +528,7 @@ L’impact sur l’environnement des dépenses rattachées à la mission « Enga
 <!-- tableau id=p019-t496 pages=19 -->
 Tableau n° 4 :  répartition des dépenses de la mission en fonction des cotations (en M€)
 
-| Montants › cotés | Prévisions pour 2023 (PLF 2023) › Crédits budgétaires | Prévisions pour 2023 (PLF 2023) › Dépenses fiscales | Retraitements de la LFI 2023 (PLF 2024) › Crédits budgétaires | Retraitements de la LFI 2023 (PLF 2024) › Dépenses fiscales |
+| Montants cotés | Prévisions pour 2023 (PLF 2023) › Crédits budgétaires | Prévisions pour 2023 (PLF 2023) › Dépenses fiscales | Retraitements de la LFI 2023 (PLF 2024) › Crédits budgétaires | Retraitements de la LFI 2023 (PLF 2024) › Dépenses fiscales |
 | --- | --- | --- | --- | --- |
 | Favorables | 59,11 | 161,00 | 0,0 | 98,45 |
 | Neutres | 2 777,80 | 5 628,00 | 59,21 | 5 570,45 |
@@ -862,7 +862,7 @@ Concernant le « fonds de garantie pour les contrats d'électricité et de gaz �
 <!-- tableau id=p034-t275 pages=34 -->
 Tableau n° 9 :  garanties émises par l’État en réponse à la crise de la covid 19 (en M€)
 
-| Dispositifs | Maximal garanti |  | Nominal sur › lequel portent les › garanties | Nominal Fin 2022 | Nominal Fin 2023 | Appels et dépenses budgétaires en 2023 |
+| Dispositifs | Maximal garanti |  | Nominal sur lequel portent les garanties | Nominal Fin 2022 | Nominal Fin 2023 | Appels et dépenses budgétaires en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 3 - Financement des entreprises et industrie |  |  |  |  |  |  |
 | PGE Résilience | 300 000 | 144 500 au 30 septembre 2023 |  | 400 | n.c.* | 0 |
@@ -1239,7 +1239,7 @@ ANNEXES
 <!-- tableau id=p051-t144 pages=51 -->
 Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (direction générale du Trésor, direction du budget) : Proposer pour le projet de loi de finances pour 2024 des indicateurs de performance des programmes de la mission Engagements financiers de l’État plus opérationnels et réalistes (recommandation nouvelle). | D’après les réponses obtenues aux questionnaires envoyés dans le cadre de l’instruction, les nouveaux indicateurs mis en place en 2022 et 2023 complètent la panoplie des indicateurs existants dans les programmes 145 et 114. Ces indicateurs ne peuvent être réduits à un indicateur synthétique en raison de l’hétérogénéité des garanties octroyées dans le cadre du programme 114 entre les quatre différentes actions (agriculture et environnement ; domaine social, logement santé ; financement des entreprises et industrie ; développement international). La direction du budget a toutefois proposé en 2023 la création d’un nouvel indicateur. | La réponse de l’administration est étayée mais la recommandation de la Cour ne portait pas sur la nécessité de créer un indicateur synthétique pour le programme 114. La proposition de la direction du budget est reprise cette année dans le corps du rapport. La recommandation de la Cour est reconduite. | Refus de mise en œuvre |  |
 <!-- /tableau -->

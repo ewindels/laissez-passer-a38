@@ -1085,7 +1085,7 @@ Par ailleurs, l’Afrique subsaharienne reste la priorité géographique premiè
 <!-- tableau id=p048-t605 pages=48-49 -->
 Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2024)
 
-| Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne › (ASS) |
+| Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
 | Association internationale de développement (Banque Mondiale) | 2024 | ND | 71 % |
 | + | 2023 | 52,7 % | 75 % |

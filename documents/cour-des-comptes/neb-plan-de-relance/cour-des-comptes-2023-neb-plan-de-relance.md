@@ -728,7 +728,7 @@ opérateurs engendre dans les faits une perte d’informations et de précision,
 <!-- tableau id=p031-t189 pages=31 -->
 Tableau n° 10 :  liste des quinze premiers bénéficiaires du PNRR en décembre 2023
 
-| Bénéficiaire | Montant reçu en › M€ |
+| Bénéficiaire | Montant reçu en M€ |
 | --- | --- |
 | ASP | 15 147,67 |
 | Bpifrance | 1 764,95 |
@@ -1373,7 +1373,7 @@ Le projet annuel de performance pour 2024 évaluait à 730 M€ le niveau des AE
 <!-- tableau id=p054-t490 pages=54 -->
 Tableau n° 23 :  évolution entre 2022 et 2023 des CP nouveaux nécessaires (en M€)
 
-| AE non couvertes par des CP au 31 décembre | AE non couvertes par des CP au 31 décembre | Estimation des CP nécessaires au-delà de 2025 sur AE ouvertes antérieurement à 2023 |  | Estimation des CP › nécessaires au-delà › de 2026 sur AE › ouvertes › antérieurement à |
+| AE non couvertes par des CP au 31 décembre | AE non couvertes par des CP au 31 décembre | Estimation des CP nécessaires au-delà de 2025 sur AE ouvertes antérieurement à 2023 |  | Estimation des CP nécessaires au-delà de 2026 sur AE ouvertes antérieurement à |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | 2024 |
 | 2022 | 2023 | 2022 | 2023 |  |
@@ -1565,7 +1565,7 @@ La prépondérance du dispositif et son maintien au sein de la mission Plan de r
 <!-- tableau id=p061-t292 pages=61 -->
 Tableau n° 29 :  répartition des aides exceptionnelles aux contrats d’apprentissage et de professionnalisation entre les programmes 103 et 364
 
-| 2023 | LFI 2023 › AE | LFI 2023 › CP | AE | Crédits exécutés sur les › programmes › budgétaires | Crédits exécutés sur les › programmes › budgétaires › CP |
+| 2023 | LFI 2023 › AE | LFI 2023 › CP | AE | Crédits exécutés sur les programmes budgétaires | Crédits exécutés sur les programmes budgétaires › CP |
 | --- | --- | --- | --- | --- | --- |
 | Aide exceptionnelle aux contrats d'apprentissage | 1 723,05 | 3 242,34 |  | 3 477,4 | 3 713,74 |
 | dont P103 | 1 723,05 | 3 115,62 |  | 3 477,40 | 3 277,87 |
@@ -1997,7 +1997,7 @@ Si le comité clôt ses travaux à travers ce rapport final, France Stratégies 
 <!-- tableau id=p080-t133 pages=80 -->
 Annexe n° 4 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Etablir, pour la clôture de l’exercice 2023, un rapport de synthèse sur l’exécution réelle des crédits de la mission par les ministères et les opérateurs, précisant les modalités de reprise des crédits en cas de sous-consommation (direction du budget). | S’agissant des crédits gérés par les opérateurs, la direction du budget indique que dans le cadre de la campagne du rapport annuel de performance 2023, un tableau ad hoc relatif à la situation 2023 des opérateurs relance sera constitué. Le RAP 2022 ne mentionne cependant que les crédits de la mission alloués aux opérateurs et non le niveau d’exécution de ces crédits par ces mêmes opérateurs. S’agissant des crédits transférés, la DB indique consolider, dans la perspective de l’élaboration du RAP 2023, les données d’exécution en 2023 sur les crédits transférés vers les programmes de droit commun, quelle que soit leur date de transfert. | Les éléments fournis par la DB témoignent des efforts de consolidation mais ne répondent que partiellement à la recommandation de la Cour, faute de dispositif de suivi de l’exécution du plan consolidant l’exécution des crédits de la mission, l’exécution des crédits relance transférés et l’exécution des crédits versés aux opérateurs. | Non mise en œuvre |  |
 | 2 | Dans le cadre de la préparation du projet de loi de finances pour 2024, analyser les dispositifs et mesures portés par la mission Plan de relance, afin d’identifier ceux qui doivent encore être financés par des crédits relance, ceux destinés à intégrer le périmètre des programmes de droit commun et ceux qu’il convient d’abandonner (direction du budget). | « (…)il convient de distinguer deux volets distincts d’analyse, et au sein de ceux-ci de distinguer l’analyse et la mise en œuvre opérationnelle : - Au cours de la budgétisation 2024, de manière classique et telle qu’évoquée lors des échanges de l’an dernier sur la NEB, l’analyse de l’opportunité de prolonger des dispositifs exécutés sur la mission ou non, d’éteindre certains, ou d’en prolonger d’autres sur des vecteurs de « droit commun » au sein de la trajectoire de chaque ministère concerné a bien été conduite ; - Un autre volet d’analyse a concerné l’opportunité de maintenir sur le vecteur « mission « Plan de relance » » l’exécution de dispositifs engagés mais non finalisés, plutôt que de basculer sur des programmes de droit commun. La conclusion de cette analyse a été que, au regard du nombre de dispositifs encore ouverts, d’engagements non finalisés, et des volumes de CP restant à décaisser, une bascule sur des vecteurs de droit commun était inopportune (enjeux de soclage de crédits, de traçabilité, de suivi, d’ampleur des opérations techniques de natures à retarder l’exécution). Ainsi, dans cette seconde phase, plus opérationnelle et uniquement pertinente dès lors que l’exécution était plus avancée, un travail plus fin a été mené en fin de gestion 2023 à l’échelle de la mission Plan de relance, avec un détail par | Si la mobilisation des RPROG dans ce travail a été variable, force est de constater que des démarches sont engagées en ce sens. Les opérations de préparation de la fermeture de la mission vont obliger à systématiser et amplifier ces mesures de nettoyage et de préparation des bascules. | Mise en œuvre totalement |  |

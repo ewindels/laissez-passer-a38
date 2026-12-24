@@ -2386,7 +2386,7 @@ Les dépenses allouées à la formation professionnelle continue se décomposent
 <!-- tableau id=p087-t509 pages=87-88 -->
 Tableau 3. Dépenses des régions en faveur de la formation professionnelle continue en 2025 (en M€)
 
-| Région | Fonctionnement* › Total | Fonctionnement* › En faveur des PRE ** | Fonctionnement* › Dont délégatio ns à France Travail*** | Fonctionnement* › En faveur des actifs occupés | Fonctionnement* › Autres dépense s **** | Rémuné ration des stagiaire s | Investi sseme nt ***** | Ensembl › e de la › formati › on |
+| Région | Fonctionnement* › Total | Fonctionnement* › En faveur des PRE ** | Fonctionnement* › Dont délégatio ns à France Travail*** | Fonctionnement* › En faveur des actifs occupés | Fonctionnement* › Autres dépense s **** | Rémuné ration des stagiaire s | Investi sseme nt ***** | Ensembl e de la formati on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | professi onnelle continu e |
 | Auvergne-Rhône- |  |  |  |  |  |  |  |  |
@@ -2448,7 +2448,7 @@ Au sein des formations destinées aux personnes en recherche d’emploi, on dist
 En 2025, les dépenses de fonctionnement des Régions en faveur des personnes en recherche d’emploi concernent majoritairement des formations certifiantes (65,9 %) (tableau 4) ; viennent ensuite les formations d’insertion sociale et professionnelle (27,4 %) puis les formations professionnalisantes (6,7 %). Tableau 4. Répartition par type de formation des dépenses de fonctionnement pour la formation professionnelle continue des personnes en recherche d’emploi en 2025
 
 <!-- tableau id=p089-t179 pages=89 -->
-| Région | Région | Montant des › dépenses de › fonctionnemen › t en faveur des › PRE | Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations › d'insertion › sociale et › professionnel | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Ensemble | Répartition par type de formation (en %) › Ensemble |
+| Région | Région | Montant des dépenses de fonctionnemen t en faveur des PRE | Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnel | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Formations professionnalisant es | Répartition par type de formation (en %) › Ensemble | Répartition par type de formation (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | (en M€) |  |  | le |  |  |  |  |
 | Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  | 72,3 |  | 42,3 | 49,1 |  | 8,6 |  | 100 |
@@ -2659,7 +2659,7 @@ Tableau 5. Accès des salariés du privé à la formation professionnelle, selon
 <!-- tableau id=p095-t413 pages=95 -->
 Tableau 6. Accès des salariés à la formation professionnelle selon le secteur d’activité en 2025 (p)
 
-| Agriculture | Taux d'accès annuel à la formation* (en %) › ns | Nombre moyen d'heures de formation dans l’année par salarié formé (en heures / an) › ns | Nombre moyen d'heures de formation dans l'année par salarié (en heures/an) › ns |
+| Agriculture | Taux d'accès annuel à la formation* (en %) ns | Nombre moyen d'heures de formation dans l’année par salarié formé (en heures / an) ns | Nombre moyen d'heures de formation dans l'année par salarié (en heures/an) ns |
 | --- | --- | --- | --- |
 | Industrie | 56,3 | 26,3 | 14,8 |
 | Construction | 32,3 | 27,5 | 8,9 |
@@ -4685,7 +4685,7 @@ En outre, le taux de réussite global (validation totale et partielle) est de 85
 Champ : candidats recevables, présentés et reçus à une certification délivrée par un ministère. Lecture : entre 2024 et 2025, le nombre de candidats recevables hors MESR est passé de 58 952 à 45 432. Nombre de candidats à la VAE recevables, présentés et reçus selon le ministère certificateur de 2023 à 2025 (hors MESR)
 
 <!-- tableau id=p163-t163 pages=163 -->
-|  | Nombre de candidats recevables | Nombre de candidats recevables › 2023 | Nombre de candidats recevables › 2024 | Nombre de candidats recevables › 2025 | Nombre de candidats présentés | Nombre de candidats présentés › 2023 | Nombre de candidats présentés › 2024 | Nombre de candidats présentés › 2025 | Nombre de › candidats reçus › (validation totale) › 2023 | Nombre de › candidats reçus › (validation totale) › 2024 | Nombre de › candidats reçus › (validation totale) › 2025 |
+|  | Nombre de candidats recevables | Nombre de candidats recevables › 2023 | Nombre de candidats recevables › 2024 | Nombre de candidats recevables › 2025 | Nombre de candidats présentés | Nombre de candidats présentés › 2023 | Nombre de candidats présentés › 2024 | Nombre de candidats présentés › 2025 | Nombre de candidats reçus (validation totale) › 2023 | Nombre de candidats reçus (validation totale) › 2024 | Nombre de candidats reçus (validation totale) › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Education nationale (CAP au BTS) |  | 22 655 | 28 253 | 21 760 |  | 14 277 | 16 178 | 19 260 | 9 737 | 11 040 | 12 880 |
 | Agriculture |  | 885 | 972 | 930 |  | 498 | 596 | 660 | 381 | 468 | 483 |
@@ -5686,7 +5686,7 @@ A fin juillet 2026, 38 organismes certificateurs sont autorisés ou accrédités
 <!-- tableau id=p195-t450 pages=195 -->
 Le nombre d’organismes certifiés depuis mi-2022 est en augmentation sur 2026, après un plateau de 2023 à 2025 :
 
-| Années | Nombre › d’organismes certifiés | Certification par catégorie d’actions › Action de formation | Certification par catégorie d’actions › Bilan de compétences | Certification par catégorie d’actions › Validation des acquis de l’expérience | Certification par catégorie d’actions › Action de formation par apprentissage |
+| Années | Nombre d’organismes certifiés | Certification par catégorie d’actions › Action de formation | Certification par catégorie d’actions › Bilan de compétences | Certification par catégorie d’actions › Validation des acquis de l’expérience | Certification par catégorie d’actions › Action de formation par apprentissage |
 | --- | --- | --- | --- | --- | --- |
 | mi-2022 | 40 214 | 39 420 | 3 735 | 2 706 | 3 238 |
 | mi-2023 | 44 912 | 44 024 | 4 422 | 2 833 | 3 659 |

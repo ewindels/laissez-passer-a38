@@ -502,7 +502,7 @@ Si l’Etat est créditeur vis-à-vis de la CNAM-AT, il présente une dette de 7
 <!-- tableau id=p016-t086 pages=16 -->
 Tableau 1 - Situation arrêtée au 30 juin 2014 au titre des exercices 2013 et antérieurs, par caisse ou régime (en M€)
 
-| NOM DU REGIME | Situation nette au 31 décembre 2013 › (a) | Versements effectués entre le 1er janvier et le 30 juin 2014 et se rattachant aux exercices 2013 et antérieurs › (b) | Situation au 30 juin 2014 › (c)=(a-b) |
+| NOM DU REGIME | Situation nette au 31 décembre 2013 (a) | Versements effectués entre le 1er janvier et le 30 juin 2014 et se rattachant aux exercices 2013 et antérieurs (b) | Situation au 30 juin 2014 (c)=(a-b) |
 | --- | --- | --- | --- |
 | CNAMTS AM | 8,0 | -5,8 | 13,8 |
 | CNAMTS AT | -35,4 | -0,9 | -34,5 |
@@ -582,7 +582,7 @@ Les dispositifs présentant une dette de l’Etat sont principalement les suivan
 <!-- tableau id=p018-t086 pages=18-20 -->
 Tableau 2 - Situation arrêtée au 30 juin 2014 au titre des exercices 2013 et antérieurs, par nature de dispositif (en M€)
 
-| DISPOSITIFS | P r o g r a m m e s | Situation nette au 31 décembre 2013 › (a) | Versements effectués entre le 1er janvier et le 30 juin 2014 et se rattachant aux exercices 2013 et antérieurs › (b) | Situation au 30 juin 2014 › (c)=(a-b) |
+| DISPOSITIFS | P r o g r a m m e s | Situation nette au 31 décembre 2013 (a) | Versements effectués entre le 1er janvier et le 30 juin 2014 et se rattachant aux exercices 2013 et antérieurs (b) | Situation au 30 juin 2014 (c)=(a-b) |
 | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | 306,0 | 87,2 | 218,8 |
 | 2/ EXONERATIONS COMPENSEES PAR DES CREDITS BUDGETAIRES |  | 64,7 | -35,4 | 100,1 |

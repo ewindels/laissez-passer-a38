@@ -4286,7 +4286,7 @@ Afin de compenser au régime général cette charge financière, le projet de lo
 <!-- tableau id=p129-t226 pages=129 unite="En millions d'euros" -->
 Tableau 1 : Coût des exonérations - Synthèse par dispositif
 
-| En millions d'euros › n° de fiche | DISPOSITIFS | 2005 › Coût * | 2006 › Coût * | 2006 › Evolution 2006/2005 | 2007 › Coût * | 2007 › Evolution 2007/2006 |
+| En millions d'euros n° de fiche | DISPOSITIFS | 2005 › Coût * | 2006 › Coût * | 2006 › Evolution 2006/2005 | 2007 › Coût * | 2007 › Evolution 2007/2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | MESURES COMPENSEES EXISTANTES AU 31/12/2005 |  |  |  |  |  |
 |  | ALLEGEMENTS GENERAUX |  |  |  |  |  |
@@ -4344,7 +4344,7 @@ Source : données des régimes pour 2005 et 2006 - Prévision du gouvernement po
 <!-- tableau id=p130-t140 pages=130 unite="En millions d'euros" -->
 Tableau 1 : Coût des exonérations - Synthèse par dispositif
 
-| En millions d'euros › n° de fiche | DISPOSITIFS | 2005 › Coût * | 2006 › Coût * | 2006 › Evolution 2006/2005 | 2007 › Coût * | 2007 › Evolution 2007/2006 |
+| En millions d'euros n° de fiche | DISPOSITIFS | 2005 › Coût * | 2006 › Coût * | 2006 › Evolution 2006/2005 | 2007 › Coût * | 2007 › Evolution 2007/2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | MESURES NOUVELLES 2006-2007 |  |  |  |  |  |
 | › 14/15/16 | Plan de développement des services à la personne |  | 292 |  | 160 | -45% |

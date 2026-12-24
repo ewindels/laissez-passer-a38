@@ -5389,7 +5389,7 @@ LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL 
 <!-- tableau id=p291-t213 pages=291 -->
 Tableau n° 27 : indus mis en recouvrement et remboursés en 2023 (en Md€)
 
-| Branche | Prestations versées (flux) | Au cours de l’exercice (flux) › Indus mis en › recouvrement | Au cours de l’exercice (flux) › Indus › recouvrés | Au 31 décembre › (stock) › Restes à recouvrer (valeur brute) | Au 31 décembre › (stock) › Restes › à recouvrer › (valeur |
+| Branche | Prestations versées (flux) | Au cours de l’exercice (flux) › Indus mis en recouvrement | Au cours de l’exercice (flux) › Indus recouvrés | Au 31 décembre (stock) › Restes à recouvrer (valeur brute) | Au 31 décembre (stock) › Restes à recouvrer (valeur |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | nette) |
 | Maladie / AT-MP | 135 | 6,2 | 5,7 | 1,3 | 0,5 |

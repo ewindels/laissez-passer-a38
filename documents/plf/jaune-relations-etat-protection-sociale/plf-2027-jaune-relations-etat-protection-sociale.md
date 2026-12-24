@@ -979,7 +979,7 @@ Exemple de lecture : En base 100 en 2017, le coût de l’exonération LODEOM s'
 <!-- tableau id=p041-t081 pages=41-45 -->
 Tableau 17 : État des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2025
 
-| DISPOSITIFS | r o g r a m m | Situation nette au 31/12/2024 › (a) | Versements pour 2024 et antérieurs › (b) | Versements de l'Etat pour 2025 comptabilisés entre le 1er janvier et le 31 décembre 2025 › (d) | Situation nette au 31 décembre 2025 › [e]=(a-b)+(c-d) |
+| DISPOSITIFS | r o g r a m m | Situation nette au 31/12/2024 (a) | Versements pour 2024 et antérieurs (b) | Versements de l'Etat pour 2025 comptabilisés entre le 1er janvier et le 31 décembre 2025 (d) | Situation nette au 31 décembre 2025 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS | e | 249 500 224,03 € | -16 185 052,60 € | 45 173 398 754,04 € | 683 369 679,58 € |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | 660 078 072,97 € | 145 338 663,83 € | 6 375 505 951,58 € | 1 095 235 799,93 € |

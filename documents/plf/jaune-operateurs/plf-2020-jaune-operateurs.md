@@ -31807,7 +31807,7 @@ ETABLISSEMENT PUBLIC DE LA CITÉ DE LA MUSIQUE - PHILHARMONIE DE PARIS
 <!-- tableau id=p581-t173 pages=581 -->
 EVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
 
-| Date › m² SUB* (en millions) | Au 31/12/2015 › 32,01 M | Au 31/12/2016 › 30,74 M | Au 31/12/2017 › 34,82 M | Au 31/12/2018 › 31,19 M |
+| Date m² SUB* (en millions) | Au 31/12/2015 › 32,01 M | Au 31/12/2016 › 30,74 M | Au 31/12/2017 › 34,82 M | Au 31/12/2018 › 31,19 M |
 | --- | --- | --- | --- | --- |
 | Variation n-1 / n | - 4,2 % | - 3,9 % | \+ 13,3 % | - 10,4 % |
 <!-- /tableau -->

@@ -744,7 +744,7 @@ LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETO
 <!-- tableau id=p043-t220 pages=43 -->
 En Md€
 
-| Hypothèses d’écart de › production › Solde du régime général et du FSV (en point de PIB) | Gouvernement › 2015 › -10,8 (-0,5) | Gouvernement › 2016 › -7,8 (-0,3) | Commission européenne › 2015 › -10,8 (-0,5) | Commission européenne › 2016 › -7,8 (-0,3) |
+| Hypothèses d’écart de production › Solde du régime général et du FSV (en point de PIB) | Gouvernement › 2015 › -10,8 (-0,5) | Gouvernement › 2016 › -7,8 (-0,3) | Commission européenne › 2015 › -10,8 (-0,5) | Commission européenne › 2016 › -7,8 (-0,3) |
 | --- | --- | --- | --- | --- |
 | Recettes* | 361,0 | 365,0 | 361,0 | 365,0 |
 | Écart de production | -2,7 % | -2,8 % | -1,4 % | -1,3 % |
@@ -952,7 +952,7 @@ Les dépenses du régime général et du FSV ont été minorées en 2016 de 5,1 
 <!-- tableau id=p050-t494 pages=50 -->
 En Md€
 
-| Intégration financière de l’ensemble des régimes d’assurance maladie (pour mémoire) | Prévu en LFSS 2016 › (+22,7) | Réalisé |
+| Intégration financière de l’ensemble des régimes d’assurance maladie (pour mémoire) | Prévu en LFSS 2016 (+22,7) | Réalisé |
 | --- | --- | --- |
 | Compensation des mesures du Pacte de responsabilité : | -5,0 | -4,8 |
 | › Financement par l’État des allocations logement à caractère familial (ALF) | -4,6 | -4,4 |
@@ -996,7 +996,7 @@ Par rapport à un exercice 2015 pro forma retraité de cet effet, les produits n
 <!-- tableau id=p052-t280 pages=52 -->
 En Md€
 
-|  | 2015 | Variation 2015 en % | 2015 pro-forma | 2016 | 2016 hors produit de CSG | Variation › 2016 › en › montant* | Variation* 2016 en % |
+|  | 2015 | Variation 2015 en % | 2015 pro-forma | 2016 | 2016 hors produit de CSG | Variation › 2016 en montant* | Variation* 2016 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges nettes, dont | 173,2 | \+2,9 | 195,9 | 199,4 | 199,4 | \+3,5 | \+1,8 |
 | › Prestations sociales nettes | 159,1 | \+2,5 | 183,4 | 187,0 | 187,0 | \+3,6 | \+2,0 |
@@ -1328,7 +1328,7 @@ Le déficit du FSV a diminué de 0,3 Md€ en 2016, pour s’établir à 3,6 Md�
 <!-- tableau id=p062-t383 pages=62 -->
 En Md€
 
-|  | 2015 | Variation › 2015 › en % | 2016 | Variation › 2016 › en montant | Variation › 2016 › en % |
+|  | 2015 | Variation › 2015 en % | 2016 | Variation › 2016 › en montant | Variation › 2016 › en % |
 | --- | --- | --- | --- | --- | --- |
 | Charges nettes Dont | 20,5 | -0,5 | 20,3 | -0,2 | -1,0 |
 | › Transferts des régimes de base avec les fonds | 20,1 | -0,7 | 19,8 | -0,2 | -1,1 |
@@ -1521,7 +1521,7 @@ L’impact net positif des mesures nouvelles reflète pour l’essentiel les aug
 <!-- tableau id=p068-t375 pages=68 -->
 En Md€
 
-| Intitulé de la mesure | Intitulé de la mesure |  | Impact sur les › recettes nettes › consolidées |
+| Intitulé de la mesure | Intitulé de la mesure |  | Impact sur les recettes nettes consolidées |
 | --- | --- | --- | --- |
 |  | Mesures à compenser liées au pacte et aux autres réductions de charges sociales | -2,5 |  |
 | › Baisse des cotisations famille |  |  | -0,9 |
@@ -2294,7 +2294,7 @@ Dans la partie rectificative pour 2016 du projet de loi de financement pour 2017
 <!-- tableau id=p100-t469 pages=100 -->
 En M€
 
-|  | Objectif 2016 (LFSS 2016) | Évolution en % | Objectif 2016 › révisé › (LFSS 2017) | Évolution en % | Variation LFSS 2017/2016 |
+|  | Objectif 2016 (LFSS 2016) | Évolution en % | Objectif 2016 révisé (LFSS 2017) | Évolution en % | Variation LFSS 2017/2016 |
 | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 84 308 | \+1,7 | 84 553 | \+1,8 | \+245 |
 | Établissements de santé | 77 920 | \+1,8 | 77 947 | \+2,0 | \+26 |
@@ -2487,7 +2487,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : EN 2016, UN OBJECTIF 
 <!-- tableau id=p107-t236 pages=107 -->
 En M€
 
-|  | Soins de › ville › Tarif « B » des actes de biologie | Établissements de santé › Coefficient prudentiel | Établissements de santé › Dotations (DAF et MIGAC) | Établissements de santé › FMESPP | Établissements médico-sociaux | FIR | Autres › prises en › charge | Total ONDAM |
+|  | Soins de ville › Tarif « B » des actes de biologie | Établissements de santé › Coefficient prudentiel | Établissements de santé › Dotations (DAF et MIGAC) | Établissements de santé › FMESPP | Établissements médico-sociaux | FIR | Autres prises en charge | Total ONDAM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mises en réserve | - | -211 | -96 | -45 | -111 | -40 | -30 | -533 |
 | Gels complémentaires | - | - | - | - | -60 | - | - | -60 |
@@ -3422,7 +3422,7 @@ Le tableau ci-après synthétise les opinions exprimées par les auditeurs :
 <!-- tableau id=p145-t420 pages=145 -->
 Tableau n° 52 : la certification (ou audit contractuel) des états financiers 2016 des régimes obligatoires de base de sécurité sociale et du FSV78
 
-|  | Branches du régime général | Autres régimes | En % des › charges › brutes › 2016 |
+|  | Branches du régime général | Autres régimes | En % des charges brutes › 2016 |
 | --- | --- | --- | --- |
 | Certification sans réserve (ou audit contractuel sans observation) | - | 21 régimes | 8,3 |
 | Absence de réserve (acte de certification des comptes de l’État) | - | Régime des pensions des agents de l’État | 9,3 |
@@ -6134,7 +6134,7 @@ Par ailleurs, les tarifs des séjours de chirurgie sont fortement croissants en 
 <!-- tableau id=p264-t210 pages=264 -->
 Tableau n° 62 : variation comparée de la volumétrie des séjours chirurgicaux de niveaux de sévérité 1 et 4 (2008-2015)
 
-| Spécialités chirurgicales | Niveau 1 | 2008 | 2008 › Niveau 4 | Niveau 1 | 2015 › Niveau 1 | 2015 › Niveau 4 | Variation du › nombre de › séjours de › niveau 1 |  | Variation du › nombre de › séjours de › niveau 4 |
+| Spécialités chirurgicales | Niveau 1 | 2008 | 2008 › Niveau 4 | Niveau 1 | 2015 › Niveau 1 | 2015 › Niveau 4 | Variation du nombre de séjours de niveau 1 |  | Variation du nombre de séjours de niveau 4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chirurgie esthétique et de confort |  | 100 % | 0,0 % |  | 100 % | 0,0 % | \+32,4 % | SO |  |
 | Chirurgie pédiatrique |  | 94,8 % | 0,7 % |  | 88,5 % | 1,6 % | -27,7 % |  | \+78,2 % |
@@ -6203,7 +6203,7 @@ Le taux de recours à la chirurgie202 est fortement hétérogène d’un départ
 <!-- tableau id=p266-t358 pages=266 -->
 Tableau n° 63 : amplitude des taux de recours départementaux pour dix gestes chirurgicaux en 2015 (pour 1 000 habitants)
 
-| Geste chirurgical | Départements présentant le › taux de recours le plus › faible › Département | Départements présentant le › taux de recours le plus › faible › Taux | Départements › présentant le taux de › recours le plus élevé › Département | Départements › présentant le taux de › recours le plus élevé › Taux | Rapport |
+| Geste chirurgical | Départements présentant le taux de recours le plus faible › Département | Départements présentant le taux de recours le plus faible › Taux | Départements présentant le taux de recours le plus élevé › Département | Départements présentant le taux de recours le plus élevé › Taux | Rapport |
 | --- | --- | --- | --- | --- | --- |
 | Chirurgie bariatrique | Puy-de-Dôme Hautes-Pyrénées Creuse Haute-Corse Eure-et Loir Paris | 0,24 | Oise | 1,39 | 5,8 |
 | Amygdalectomie |  | 0,38 | Gironde | 1,53 | 4,0 |
@@ -12323,7 +12323,7 @@ LES ÉTABLISSEMENTS DE SANTÉ ET MÉDICO-SOCIAUX DU RÉGIME GÉNÉRAL D’ASSURA
 <!-- tableau id=p557-t226 pages=557 -->
 En €
 
-| Métier |  | Convention › collective |  | Coût annuel selon l'ancienneté › Aucune | Coût annuel selon l'ancienneté | Coût annuel selon l'ancienneté › 10 ans | Coût annuel selon l'ancienneté › 20 ans | Coût annuel selon l'ancienneté | Coût annuel selon l'ancienneté › 30 ans |
+| Métier |  | Convention collective |  | Coût annuel selon l'ancienneté › Aucune | Coût annuel selon l'ancienneté | Coût annuel selon l'ancienneté › 10 ans | Coût annuel selon l'ancienneté › 20 ans | Coût annuel selon l'ancienneté | Coût annuel selon l'ancienneté › 30 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Infirmier | UCANSS |  | 49 848 |  | 59 002 |  | 68 156 | 77 637 |  |
 | › | FEHAP |  | 40 505 |  | 44 555 |  | 48 606 | 52 656 |  |

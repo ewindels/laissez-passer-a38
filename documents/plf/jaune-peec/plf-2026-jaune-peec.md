@@ -242,7 +242,7 @@ Ces ressources ont été renforcées par le recours à l’emprunt obligataire �
 En effet, le financement des activités d’Action Logement Services (ALS) au titre du Plan d’Investissement Volontaire (PIV) de 2019 et du Plan de relance de 2021 repose sur le recours d’ALS à de la dette externe, levée sur les marchés financiers pour un montant estimé initialement à 11,3 Md€ sur la période 2018-2027. Un premier programme d’émission obligataire d’ALS de 6,2 Md€ a été mis en place lors de la conclusion du PIV et a été intégralement réalisé sur la période 2019-2023.
 
 <!-- tableau id=p011-t396 pages=11 -->
-| Emprunts (M€) | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul › 2018- › 2022 | 2023 |
+| Emprunts (M€) | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul › 2018-2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | EMTN | 0 | 1 000 | 0 | 2 000 | 2000 | 5 000 | 1 200 |
 <!-- /tableau -->
@@ -250,7 +250,7 @@ En effet, le financement des activités d’Action Logement Services (ALS) au ti
 Avec le recours à l’emprunt, le total des ressources de la période 2018-2022 s’élève à près de 19,5 Md€, contre 24 Md€ d’emplois sur la même période, ce qui explique la diminution de la trésorerie d’ALS de 2018 à 2022.
 
 <!-- tableau id=p011-t535 pages=11 -->
-| Trésorerie au › 31/12 (en Md€) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+| Trésorerie au 31/12 (en Md€) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action | 3,62 | 4,01 | 5,61 | 4,21 | 2,61 | 2,80 |
 | Logement |  |  |  |  |  |  |
@@ -476,7 +476,7 @@ En 2024, Action Logement a également émis 500 M€ d’émissions obligataires
 Les emplois réalisés en 2024 s’élèvent à 3,3 Md€, un niveau globalement stable par rapport à l’année 2023. Le volume d’engagement pour 2024 est cohérent avec les objectifs de la convention quinquennale 2023-2027, atteignant 110% des enveloppes prévisionnelles pour l’année.
 
 <!-- tableau id=p018-t324 pages=18 -->
-| Montants en M€ | Montants en M€ | Montants en M€ | 2023 | 2024 | 2024 |  | Objectif › indicatif › 2024 (CQ) |  | Atteinte des › objectifs › 2024 |
+| Montants en M€ | Montants en M€ | Montants en M€ | 2023 | 2024 | 2024 |  | Objectif indicatif › 2024 (CQ) |  | Atteinte des objectifs › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Politiques nationales | ANRU (Subventions) |  | 324 | 400 |  | 400 |  | 100% |  |
 | › | ANRU (Prêts) |  | 350 | 600 |  | 450 |  | 133% |  |
@@ -553,7 +553,7 @@ Pour sa première année de mise à œuvre, la garantie « Logement intermédiai
 A fin 2024, après deux années d’exécution de la convention quinquennale 2023-2027, 46% des emplois prévus dans la convention ont d’ores et déjà été engagés par ALS, dont 2,5 Md€ à destination des politiques publiques nationales, 2,5 Md€ à destination des personnes morales et 1,7 Md€ de financements aux personnes physiques.
 
 <!-- tableau id=p021-t196 pages=21 -->
-| Montants en M€ | Montants en M€ | Montants en M€ | 2023 | 2024 | 2024 | Cumulé 2023-2024 | Cumulé 2023-2024 |  | Etat › d'avancement › CQ à fin 2024 |
+| Montants en M€ | Montants en M€ | Montants en M€ | 2023 | 2024 | 2024 | Cumulé 2023-2024 | Cumulé 2023-2024 |  | Etat d'avancement › CQ à fin 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Politiques nationales | ANRU (Subventions) |  | 324 | 400 |  | 724 |  | 33% |  |
 | › | ANRU (Prêts) |  | 350 | 600 |  | 950 |  | 59% |  |
@@ -616,7 +616,7 @@ Ainsi, sur l’ensemble du NPNRU, Action Logement s’engage à apporter 10,1 Md
 La convention quinquennale 2018-2022 et ses avenants prévoyaient le financement de la rénovation urbaine par Action Logement au titre du PNRU et du NPNRU. Les objectifs contractualisés ont été atteints.
 
 <!-- tableau id=p023-t288 pages=23 -->
-| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018- › 2022 |  | Avancement › vs. objectifs › (%) |
+| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018-2022 |  | Avancement vs. objectifs (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
 |  | Prêts (valeur nominale) | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |  |
@@ -628,7 +628,7 @@ Source : Rapport AL d’exécution de la convention quinquennale au titre des pr
 Concernant le NPNRU uniquement, la convention 2023-2027 prévoit une contribution totale d’Action Logement de 3,8 Md€, dont 2,2 Md€ en subventions sur la période, sur sa contribution globale de 10,1 Md€ de concours financiers. Une convention tripartite ente l’État, Action Logement et l’ANRU précise ces engagements, elle a été signée le 28 juin 2024. En contrepartie du financement issu de la PEEC, Action Logement obtient des droits de réservation sur les futurs logements ainsi que des terrains ou des droits à construire dans les quartiers au profit de l’AFL et des filiales ESH du groupe.
 
 <!-- tableau id=p023-t536 pages=23 -->
-| Engagements › d'AL (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
+| Engagements d'AL (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions |  | 324 |  | 400 |  | 400 |  | 530 |  | 546 | 2 200 |
 | Prêts |  | 350 |  | 450 |  | 280 |  | 260 |  | 260 | 1 600 |
@@ -641,7 +641,7 @@ La première année d’exécution de la convention quinquennale 2023-2027 a mar
 <!-- pied-page: 22 -->
 
 <!-- tableau id=p024-t079 pages=24 -->
-| Montants en M€ | Montants en M€ | 2023 | 2023 | 2024 | 2024 | Objectif indicatif 2024 (CQ) | Objectif indicatif 2024 (CQ) | Atteinte › des › objectifs › 2024 |
+| Montants en M€ | Montants en M€ | 2023 | 2023 | 2024 | 2024 | Objectif indicatif 2024 (CQ) | Objectif indicatif 2024 (CQ) | Atteinte des objectifs › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Subventions |  | 324 |  | 400 |  | 400 | 100% |
 |  | Prêts |  | 350 |  | 600 |  | 450 | 133% |

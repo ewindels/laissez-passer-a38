@@ -14276,7 +14276,7 @@ Compte tenu des plafonds fixés à compter de 2019, la hausse des crédits de pa
 <!-- tableau id=p578-t099 pages=578 unite="(en millions d’euros)" -->
 MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 
-| Compensation | Compensation › Taxe foncière sur les › propriétés bâties (TFPB) › Exonération de longue durée relative aux constructions | Alinéa 2018 III de l’article 16 › A à E › A (§ 6 et 7) | Alinéa prévoyant le taux de minoration 2018 › A (§ 7) | Minorée depuis | Montant de la compensation d’exonération › 2007 | Montant de la compensation d’exonération › 2012 | Montant de la compensation d’exonération › 2013 | Montant de la compensation d’exonération › 2014 | Montant de la compensation d’exonération › 2015 | Montant de la compensation d’exonération › 2016 | Montant de la compensation d’exonération › 2017 | Montant de la compensation d’exonération › 2018 |
+| Compensation | Compensation › Taxe foncière sur les propriétés bâties (TFPB) › Exonération de longue durée relative aux constructions | Alinéa 2018 III de l’article 16 › A à E › A (§ 6 et 7) | Alinéa prévoyant le taux de minoration 2018 › A (§ 7) | Minorée depuis | Montant de la compensation d’exonération › 2007 | Montant de la compensation d’exonération › 2012 | Montant de la compensation d’exonération › 2013 | Montant de la compensation d’exonération › 2014 | Montant de la compensation d’exonération › 2015 | Montant de la compensation d’exonération › 2016 | Montant de la compensation d’exonération › 2017 | Montant de la compensation d’exonération › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | neuves sociaux et de quinze ans pour logements sociaux l’acquisition de logements de |  |  | 2009 | 5 | 30 | 37 | 40 | 34 | 37 | 14 | 14 |
 | › Abattement de 30 % dans les QPV |  | B (§ 8 à 12) | B (§ 10 et 12) | 2009 | 94 | 103 | 89 | 71 | 47 | 105 | 66 | 70 |
@@ -14295,7 +14295,7 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 <!-- p. 579 -->
 
 <!-- tableau id=p579-t056 pages=579 -->
-| Compensation | Compensation › Taxe foncière sur les › propriétés non bâties › (TFPNB) | Alinéa 2018 III de l’article 16 › F | Alinéa prévoyant le taux de minoration 2018 | Minorée depuis | Montant de la compensation d’exonération › 2007 | Montant de la compensation d’exonération › 2012 | Montant de la compensation d’exonération › 2013 | Montant de la compensation d’exonération › 2014 | Montant de la compensation d’exonération › 2015 | Montant de la compensation d’exonération › 2016 | Montant de la compensation d’exonération › 2017 | Montant de la compensation d’exonération › 2018 |
+| Compensation | Compensation › Taxe foncière sur les propriétés non bâties (TFPNB) | Alinéa 2018 III de l’article 16 › F | Alinéa prévoyant le taux de minoration 2018 | Minorée depuis | Montant de la compensation d’exonération › 2007 | Montant de la compensation d’exonération › 2012 | Montant de la compensation d’exonération › 2013 | Montant de la compensation d’exonération › 2014 | Montant de la compensation d’exonération › 2015 | Montant de la compensation d’exonération › 2016 | Montant de la compensation d’exonération › 2017 | Montant de la compensation d’exonération › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Exonération des terrains plantés en bois |  | F (§ 21 et 22) | F (§ 22) | 2009 | 7 | 6 | 5 | 4 | 3 | 3 | 1 | 1 |
 | Exonération des terrains situés dans un site « Natura 2000 » |  |  |  | 2009 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |

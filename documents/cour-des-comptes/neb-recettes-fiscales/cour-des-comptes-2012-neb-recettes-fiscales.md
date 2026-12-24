@@ -1284,7 +1284,7 @@ Comme indiqué plus haut, l’exercice 2012 a été marqué par une forte baisse
 <!-- tableau id=p047-t338 pages=47 -->
 Tableau n°4 : Dividendes et recettes assimilées
 
-|  | en M€ d'euros | 2010 › exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
+|  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dividendes et recettes assimilées | 7 881 | 7 901 | 7 769 | 6 367 |  | 4 642 |
 | 2110 2111 2116 2199 | Produits des participations de l'Etat dans des entreprises financières Contribution de la Caisse des dépôts représentative de l'impôt sur les sociétés Produits des participations de l'Etat dans des entreprises non financières et bénéfices des établissements publics non financiers26 Autres dividendes et recettes assimilées | 3 284 511 4 085 1 | 3 329 372 4 200 0 | 2 808 545 4 416 0 | 1 496 375 4 496 0 |  |  |
@@ -1482,7 +1482,7 @@ En dehors des dividendes et recettes assimilées (4,6 Md€ en exécution), les 
 <!-- tableau id=p054-t417 pages=54 -->
 Tableau n°9 : Produits du domaine de l’Etat
 
-|  | en M€ d'euros | 2010 › exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
+|  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Produits du domaine de l'Etat | 1 769 | 1 845 | 1 722 | 2 946 |  | 3 201 |
 | 2201 2202 2203 2204 2209 2211 2212 2299 | Revenus du domaine public non militaire autres revenus du domaine public revenus du domaine privé redevances d'usage des fréquences radioélectriques paiement par les administrations de leurs loyers budgétaires produit de la cession d'éléments du patrimoine immobilier de l'Etat31 autres produits de cessions d'actifs autres revenus du Domaine | 224 75 41 275 1 096 45 0 13 | 260 60 42 256 1 131 60 1 35 | 188 145 61 177 1 085 52 0 14 | 230 175 72 1 248 1 134 65 1 21 |  | 235 |
@@ -1549,7 +1549,7 @@ La recommandation de la Cour, qui vise à appréhender la réalité des recettes
 <!-- tableau id=p057-t234 pages=57 -->
 Tableau n°10 : Produit de la vente de biens et services
 
-|  | en M€ d'euros | 2010 › exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
+|  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Produit de la vente de biens et services | 1 143 | 1 289 | 1 191 | 1 239 |  | 1 156 |
 | 2301 2302 2303 2304 2305 2306 2399 | Remboursement par l'Union européenne des frais d'assiette et de perception des impôts et taxes perçus au profit de son budget Frais d'assiette et de recouvrement des impôts sur rôle établis au profit des collectivités territoriales Autres frais d'assiette et de recouvrement Rémunération des prestations assurées par les services du Trésor Public au titre de la collecte de l'épargne Produits de la vente de divers biens Produits de la vente de divers services Autres recettes diverses | 494 0 432 82 2 120 13 | 463 0 518 80 3 205 20 | 519 0 494 96 1 65 16 | 581 0 503 77 3 60 15 |  |  |
@@ -1580,7 +1580,7 @@ Le montant porté sur cette ligne au stade de la LFI découlait directement des 
 <!-- tableau id=p058-t246 pages=58 -->
 Tableau n°11 : Remboursement et intérêts des prêts, avances et autres immobilisations financières
 
-|  | en M€ d'euros | 2010 › exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
+|  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Remboursement et intérêts des prêts, avances et autres immobilisations financières | 957 | 1 114 | 1 223 | 1 233 |  |  |
 |  |  |  |  |  |  |  | 663 |
@@ -1623,7 +1623,7 @@ Les recettes provenant des amendes, sanctions, pénalités et frais de poursuite
 <!-- tableau id=p059-t439 pages=59 -->
 Tableau n°12 : Amendes, sanctions, pénalités et frais de poursuites
 
-|  | en M€ d'euros | 2010 › exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
+|  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Amendes, sanctions, pénalités et frais de poursuites | 2 038 | 1 246 | 1 053 | 1 225 |  |  |
 |  |  |  |  |  |  |  | 1 293 |
@@ -1661,7 +1661,7 @@ Les recettes classées en catégorie « Divers » ont été supérieures (3 154 
 <!-- tableau id=p060-t487 pages=60-61 -->
 Tableau n°13 : « Divers »
 
-|  | en M€ d'euros | 2010 › exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
+|  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Divers | 4 370 | 3 478 | 3 421 | 2 847 | 3 155 |
 | › 2601 | Reversements de Natixis | 0 | 0 | 220 | 0 | 100 |

@@ -6541,7 +6541,7 @@ f) Le V, dans sa rédaction résultant du e du présent 6°, et le VI sont 
 <!-- tableau id=p150-t605 pages=150 -->
 «
 
-| Energie › Énergie issue des matières premières avancées, autres que | Coefficient multiplicatif | Seuil pour les essences › différence entre le | Seuil pour les gazoles › différence entre le | Seuil pour les carburéacteurs |
+| Energie › Énergie issue des matières premières avancées, autres que | Coefficient multiplicatif | Seuil pour les essences différence entre le | Seuil pour les gazoles différence entre le | Seuil pour les carburéacteurs |
 | --- | --- | --- | --- | --- |
 | le tallol, contenues dans les produits inclus dans l’assiette | 2 | pourcentage cible fixé au IV et 7 % | pourcentage cible fixé au IV et 7 % | aucun |
 | Énergie issue des graisses et huiles usagées contenus dans les produits inclus dans l’assiette | 2 | 0,2 % | seuil prévu au C pour les mêmes matières | aucun |
@@ -13316,7 +13316,7 @@ La mesure envisagée n’a pas d’incidence sur la jeunesse.
 <!-- tableau id=p309-t338 pages=309 -->
 En 2021 : économie de 1 milliard d’euros sur le budget général du fait d’une moindre dépense du programme 109 au FNAL
 
-|  | 2021 |  | 2022 |  | 2023 | 2024 |  | Coût pérenne › ou économie pérenne (-) |
+|  | 2021 |  | 2022 |  | 2023 | 2024 |  | Coût pérenne ou économie pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |  |  |  |
 | › Dépenses de personnel (AE=CP) [1] |  |  |  |  |  |  |  |  |

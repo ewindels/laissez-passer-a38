@@ -285,7 +285,7 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 <!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t097 pages=12 -->
-| Emplois (en M€) |  | Année | Année | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 |  | Exécution › cumulée (%) › (objectif › indicatif : › 80%) |
+| Emplois (en M€) |  | Année | Année | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 |  | Exécution cumulée (%) (objectif indicatif : › 80%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes physiques |  | NCQ |  | 655 | 560 |  | 659 |  | 1142 |  | 3 016 |  | 4387 |  | 69% |  |
 | › |  | Accession Travaux |  | 388 | 301 |  | 356 |  | 796 |  | 1 841 |  | 2715 |  | 68% |  |
@@ -335,7 +335,7 @@ Le NPNRU mobilise 14,1 Md€ de financements de l’ANRU représentant 12 Md€ 
 A la suite de la nouvelle hausse de 2 Md€ du montant du NPNRU annoncée par le Premier ministre fin janvier 2021, portant le programme à 12 Md€ en équivalent-subvention, l’avenant du 15 février 2021 a abondé de 1,4 Md€ en subventions la contribution d’Action Logement au programme. Les modalités de cette augmentation ont été précisées par la signature le 10 juillet 2021, en présence du Premier ministre, d’un avenant à la convention tripartite entre l’État, l’ANRU et Action Logement.
 
 <!-- tableau id=p013-t511 pages=13 -->
-| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul › 2018- › 2021 | Objectif › 2018- › 2022 | prorata › d'exécutio › n (%) |
+| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul › 2018-2021 | Objectif › 2018-2022 | prorata d'exécutio n (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Subventions |  | 476 |  | 475 |  | 445 |  | 390 | 1 786 | 2 110 | 106% |
 |  | Prêts |  | 12 |  | 45 |  | 184 |  | 258 | 499 | 779 | 80% |

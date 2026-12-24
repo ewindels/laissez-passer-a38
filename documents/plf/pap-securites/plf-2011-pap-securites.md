@@ -1366,7 +1366,7 @@ La ligne « autres » comprend les remboursements perçus au titre du recrutemen
 <!-- tableau id=p047-t135 pages=47 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée › (1) | Coût de sortie (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Personnels administratifs | 27 114 | 29 795 |
 | Personnels techniques | 25 867 | 32 757 |
@@ -1582,7 +1582,7 @@ Le dispositif de lecture automatique des plaques d’immatriculation (LAPI) perm
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). Cette construction d’une surface de 8.383 m2 de surface hors œuvre nette (SHON) doit être livrée dans le courant du 2ème trimestre 2011. La convention cadre a été signée en 2006.
 
 <!-- tableau id=p052-t672 pages=52 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
 | + | 0 | 0 | 0 | 0 | 1 | 23 | 24 |
@@ -1602,7 +1602,7 @@ Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 13,88 M€. Cette opération d’une surface de 675 m2 de surface hors œuvre nette doit être livrée dans le courant du 1er trimestre 2011. La convention cadre a été signée en 2006.
 
 <!-- tableau id=p053-t183 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
@@ -1619,7 +1619,7 @@ Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cette construction d’une surface de 1.700 M2 de surface hors œuvre nette, pour un montant total de 11,6 M€, doit être livrée dans le courant du 2ème trimestre 2011. La convention cadre a été signée en 2007.
 
 <!-- tableau id=p053-t410 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
@@ -1720,7 +1720,7 @@ En raison du périmètre élargi en 2010 des emprises de la police nationale pri
 <!-- tableau id=p057-t173 pages=57 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 9 067 980 079 |  |  | 8 763 795 780 |  |
 |  | 1 350 210 296 |  |  | 1 046 025 997 |  |
@@ -2097,7 +2097,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p068-t405 pages=68 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2412,7 +2412,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p075-t171 pages=75 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 229 163 994 | \+192 600 895 | \+52 497 276 | 1 474 262 165 | 1 351 272 306 |
 | Sécurité et paix publiques | 2 921 695 149 | \+487 745 164 | \+81 207 285 | 3 490 647 598 | 3 444 467 142 |
@@ -3661,7 +3661,7 @@ Le budget de la gendarmerie est adossé à loi d’orientation et de programmati
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de logements (194 logements et 30 hébergements pour les gendarmes adjoints volontaires) au profit du groupement de gendarmerie départementale, de ses unités subordonnées et d’un escadron de gendarmerie mobile à Châteauroux (36). Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 99,73 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
 <!-- tableau id=p116-t474 pages=116 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
 | + | 0 | 0 | 0 | 0 | 0 | 34 | 34 |
@@ -3679,7 +3679,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 117 -->
 
 <!-- tableau id=p117-t123 pages=117 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 36 | 0 | 0 | 0 | 0 | -4 | 32 |
 | + | 0 | 1 | 1 | 1 | 1 | 28 | 32 |
@@ -3694,7 +3694,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de locaux de service et techniques et de logements (162 logements et 60 hébergements pour les gendarmes adjoints volontaires) au profit de la région de gendarmerie, du groupement de gendarmerie départementale et de ses unités subordonnées à Caen (14). Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 165,30 M€ courants. Mise à disposition du bien immobilier : mai 2011.
 
 <!-- tableau id=p117-t393 pages=117 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 68 | 0 | 0 | 0 | 0 | -7 | 61 |
 | + | 0 | 0 | 2 | 2 | 2 | 55 | 61 |
@@ -3709,7 +3709,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 Libellé du contrat : conception, financement, construction, entretien et maintenance du siège de la Direction Générale de la Gendarmerie Nationale à Issy-les-Moulineaux (92). Date de signature des documents contractuels : 19 décembre 2008. Durée du contrat : 32 ans et 4 mois à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 455,39 M€ courants. Mise à disposition du bien immobilier : octobre 2011.
 
 <!-- tableau id=p117-t639 pages=117 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 158 | 3 | 0 | 0 | 0 | 0 | 161 |
 | + | 0 | 0 | 0 | 2 | 3 | 156 | 161 |
@@ -3729,7 +3729,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Il comprendra une zone de bureaux, une zone de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), une zone de logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et une zone de locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 451,08 M€ courants. Mise à disposition du bien immobilier : juillet 2012.
 
 <!-- tableau id=p118-t296 pages=118 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 158 | 2 | 0 | 0 | 0 | 0 | 160 |
 | + | 0 | 0 | 0 | 7 | 2 | 151 | 160 |
@@ -3744,7 +3744,7 @@ La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartie
 Cette opération porte sur le financement, la conception, la construction, l’entretien et la maintenance d’une caserne de gendarmerie nationale comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), une zone de bureaux et une zone de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil). Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 50,62 M€ courants. Mise à disposition du bien immobilier : 2013.
 
 <!-- tableau id=p118-t615 pages=118 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 › (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
 | + | 0 | 0 | 0 | 0 | 0 | 21 | 21 |
@@ -3762,7 +3762,7 @@ Cette opération porte sur le financement, la conception, la construction, l’e
 <!-- tableau id=p119-t173 pages=119 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 7 802 797 332 |  |  | 7 653 905 400 |  |
 |  | 1 435 936 355 |  |  | 1 287 044 423 |  |
@@ -4121,7 +4121,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’INTÉRIEUR
 <!-- tableau id=p130-t171 pages=130 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Ordre et sécurité publics | 3 004 469 222 | \+1 161 699 917 | \+81 807 856 | 4 247 976 995 | 4 319 052 587 |
 | Sécurité routière | 800 145 575 | \+309 471 004 | \+21 793 201 | 1 131 409 780 | 1 133 888 840 |

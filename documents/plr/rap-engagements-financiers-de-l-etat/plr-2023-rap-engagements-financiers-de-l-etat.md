@@ -537,7 +537,7 @@ Cet indicateur n’est pas significatif (mention ND) lorsque le nombre de journ�
 <!-- tableau id=p019-t658 pages=19 -->
 (du point de vue du contribuable)
 
-| Rémunération des prêts de liquidité, des | Unité › % | 2021 Réalisation › €STR + | 2022 Réalisation › €STR + | 2023 Cible › €STR | 2023 Réalisation › €STR + 0,035% | Atteinte de la cible › cible atteinte | 2024 Cible › €STR |
+| Rémunération des prêts de liquidité, des | Unité › % | 2021 Réalisation › €STR + | 2022 Réalisation › €STR + | 2023 Cible › €STR | 2023 Réalisation › €STR + 0,035% | Atteinte de la cible cible atteinte | 2024 Cible › €STR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | opérations de pensions livrées (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’État d’un montant équivalent) et des autres placements de trésorerie de l’État |  | 0,08% | 0,10% |  |  |  |  |
 <!-- /tableau -->
@@ -1760,7 +1760,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p056-t254 pages=56 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Agriculture et environnement | Prévision LFI |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
 | + | Consommation |  |  | 0 |  |  | 0 |
@@ -2051,7 +2051,7 @@ ACTION 04 – Développement international de l'économie française
 <!-- tableau id=p064-t346 pages=64 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement |  | 115 508 450 |  | 115 508 450 |
 | Dépenses de fonctionnement autres que celles de personnel |  | 115 508 450 |  | 115 508 450 |
@@ -3665,7 +3665,7 @@ En conséquence, l’ASP disposera au 1er janvier 2024 d’un solde de trésorer
 <!-- tableau id=p122-t199 pages=122 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) |  | 175 009 317 |  |  |  | 178 396 802 |
 | › Transferts |  | 175 009 317 |  |  |  | 178 396 802 |

@@ -2007,7 +2007,7 @@ L’objectif pour 2008 est qu’il n’y ait plus d’établissement en classes 
 <!-- tableau id=p093-t097 pages=93 -->
 La distribution par catégorie d'établissements figure dans le tableau ci-dessous.
 
-| Catégorie d'établissements* / classes | ICALIN 2006 › A (%) | ICALIN 2006 › B (%) | ICALIN 2006 › C (%) | ICALIN 2006 › D (%) | ICALIN 2006 › E (%) | ICALIN 2006 › F (%) | Effectif › (n) |
+| Catégorie d'établissements* / classes | ICALIN 2006 › A (%) | ICALIN 2006 › B (%) | ICALIN 2006 › C (%) | ICALIN 2006 › D (%) | ICALIN 2006 › E (%) | ICALIN 2006 › F (%) | Effectif (n) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 44,6 | 47,3 | 8,1 | 0,0 | 0,0 | 0,0 | 74 |
 | CH de moins de 300 lits ou places | 61,2 | 23,5 | 13,1 | 1,2 | 0,6 | 0,3 | 327 |
@@ -2103,7 +2103,7 @@ Finalité : l'évaluation des pratiques professionnelles (EPP) a pour but l'amé
 Le tableau ci-dessous reprend donc les données publiées dans le programme de qualité et d’efficience « Maladie » annexé au projet de loi de financement de la sécurité sociale pour 2008, qui font état d’une proportion d’environ 15 % de médecins engagés dans la démarche d’évaluation des pratiques professionnelles en 2006.
 
 <!-- tableau id=p097-t135 pages=97 -->
-| Nombre de médecins engagés dans une démarche EPP (y compris accréditation) | 2006 › environ 30 000 | Objectif › 2012 |
+| Nombre de médecins engagés dans une démarche EPP (y compris accréditation) | 2006 environ 30 000 | Objectif › 2012 |
 | --- | --- | --- |
 | Nombre total de médecins | 207 000 |  |
 | Proportion de médecins engagés dans une démarche EPP (y compris accréditation) | 14,5 % |  |
@@ -2215,7 +2215,7 @@ Objectif 4 : Renforcer l’efficience du système de soins et développer la ma�
 Finalité : la France a longtemps affiché, en matière de génériques, un retard prononcé qu’une politique volontariste, amorcée en 1999, a permis de combler. Les génériques représentent désormais près d’une boîte sur cinq contre une boîte sur vingt en 2000. Après le droit de substitution accordé aux pharmaciens en 1999, l’accord relatif à la fixation d’objectifs de délivrance de spécialités génériques, signé le 6 janvier 2006 entre l’Union nationale des caisses d’assurance maladie (UNCAM) et les syndicats représentatifs des pharmaciens d’officines, a constitué un puissant catalyseur du développement des génériques. Le troisième avenant à cet accord a fixé un objectif de substitution pour 2008 de 82,9 % en volume, dans le répertoire en vigueur à fin juin 2008. A un tel niveau de substitution, l’enjeu se situe davantage aujourd’hui, dans le développement des prescriptions dans le répertoire afin de modérer l’effet de structure, c’est-à-dire le glissement de la consommation vers des produits plus coûteux, bien que l’utilisation de génériques constitue un gisement d’économies important pour l’assurance maladie. Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
 <!-- tableau id=p102-t388 pages=102 -->
-|  | 2004 › au 30 juin | 2005 › au 30 juin | 2006 › au 30 juin | 2006 › au 31 déc. | 2007 › au 30 juin | 2007 › au 30 juin | 2007 › au 31 déc. | 2008 › au 30 juin | 2008 › au 31 déc. |
+|  | 2004 au 30 juin | 2005 au 30 juin | 2006 › au 30 juin | 2006 › au 31 déc. | 2007 › au 30 juin | 2007 › au 30 juin | 2007 › au 31 déc. | 2008 › au 30 juin | 2008 › au 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif conventionnel | n.d. | n.d. | 66,0 % | 70,0 % |  | - | 80 %* | - | 82,9 % |
 | › Part des génériques dans le répertoire | 59,6 % | 61,9 % | 67,2 % | 70,0 % |  | 75,4 % | 81,7 % | 81,4 % |  |
@@ -2413,7 +2413,7 @@ Source : DHOS.
 <!-- tableau id=p112-t488 pages=112 -->
 Distribution nationale par classe : ICATB 2006
 
-| Catégorie d'établissements / classes | ICATB 2006 › A (%) | ICATB 2006 › B (%) | ICATB 2006 › C (%) | ICATB 2006 › D (%) | ICATB 2006 › E (%) | ICATB 2006 › F (%) | Effectif › (n) |
+| Catégorie d'établissements / classes | ICATB 2006 › A (%) | ICATB 2006 › B (%) | ICATB 2006 › C (%) | ICATB 2006 › D (%) | ICATB 2006 › E (%) | ICATB 2006 › F (%) | Effectif (n) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 28,4 | 6,8 | 40,5 | 16,2 | 8,1 | 0,0 | 74 |
 | CH de moins de 300 lits ou places | 11,9 | 20,5 | 36,7 | 20,8 | 9,8 | 0,3 | 327 |
@@ -2603,7 +2603,7 @@ médicalisée.
 Finalité : la mise en œuvre d’une politique de maîtrise médicalisée des dépenses d’assurance maladie constitue l’un des enjeux de la loi du 13 août 2004 et trouve une des ses applications dans la possibilité de conclure des accords d’amélioration des pratiques hospitalières. Des accords cadres nationaux sont conclus entre les Ministres chargés de la santé et de la sécurité sociale, l’Union nationale des caisses d’assurance maladie et les fédérations représentatives des établissements. Leur déclinaison en accords locaux permet une démarche contractuelle entre l’établissement et l’agence régionale de l’hospitalisation (ARH), voire aussi l’Union régionale des caisses d’assurance maladie si ces accords portent sur les prescriptions hospitalières exécutées en ville. Ces accords peuvent prévoir que les établissements de santé bénéficient du reversement d’une partie des dépenses évitées dans la limite d’un plafond de 50 %. Les thèmes de ces accords répondent à une double exigence : intérêt en termes d’amélioration des pratiques hospitalières et en termes d’économies réalisables par l’assurance maladie. La proportion d’établissements concernés ayant signé des accords locaux ou des accords d’initiative locale traduit l’implication des acteurs de terrain dans ces démarches. Résultats : la proportion d’établissements engagés dans une démarche contractuelle de maîtrise médicalisée est présentée dans le tableau suivant :
 
 <!-- tableau id=p120-t391 pages=120 -->
-| Nombre de thèmes | 1er trimestre 2007 › P1 › antibiotiques | 1er trimestre 2007 › P2 › transport | 31 décembre 2007 › P1 › antibiotiques | 31 décembre 2007 › P2 › transport | Objectif |
+| Nombre de thèmes | 1er trimestre 2007 › P1 antibiotiques | 1er trimestre 2007 › P2 transport | 31 décembre 2007 › P1 antibiotiques | 31 décembre 2007 › P2 transport | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements signataires | 315 | 5 | 488 | 284 |  |
 | Nombre d'établissements concernés | 650 | n.d. | 733 | 725 | augmentation |

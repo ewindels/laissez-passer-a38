@@ -317,7 +317,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p021-t254 pages=21 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien (nouveau) | 199 000 000 | 289 000 000 | 488 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 112 000 000 | 112 000 000 |  |
@@ -330,7 +330,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p021-t408 pages=21 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien (nouveau) | 107 000 000 | 358 000 000 | 465 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 135 000 000 | 135 000 000 |  |

@@ -340,7 +340,7 @@ De manière générale sur l’ensemble de la mission, les écarts observés ent
 <!-- tableau id=p016-t211 pages=16 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 - Concours financiers aux collectivités territoriales et à leurs groupements | 2 451 572 |  |  | 2 451 572 | 0 | 2 532 038 | -3,2 |
 | › 119_01 - Soutien aux projets des communes et groupements de communes | 646 817 |  |  | 646 817 | 0 | 699 180 | -7,5 |

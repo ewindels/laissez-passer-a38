@@ -1455,7 +1455,7 @@ L’indicateur 1.2 mesure le taux de réponse positive du SIAO aux demandeurs d�
 <!-- tableau id=p067-t354 pages=67 -->
 Taux de réponse positive des SIAO aux demandes d’hébergement et de logement (indicateur 1.2)
 
-|  | Objectif n°1: améliorer la › qualité de l'offre de › services pour les › personnes les plus › vulnérables. | 2016 | 2017 | 2018 | 2018 | 2019 |
+|  | Objectif n°1: améliorer la qualité de l'offre de services pour les personnes les plus vulnérables. | 2016 | 2017 | 2018 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur 1.2. Taux de réponse positive du SIAO aux demandeurs d'hébergement et de logement |  |  |  |  |  |  |
 | Taux de réponse positive du SIAO aux demandeurs d'hébergement |  | 20 | 19 | 22 | 34 | 45,2 |
@@ -1687,7 +1687,7 @@ Compte-tenu des importantes annulations de crédits opérées en cours d’exerc
 <!-- tableau id=p078-t206 pages=78 -->
 Évolution de la consommation des crédits selon les principales composantes du P112, entre 2018 et 2019 (en M€)
 
-|  |  |  | En › M€ |  | Exécution › 2018 |  | Exécution 2019 |
+|  |  |  | En M€ |  | Exécution › 2018 |  | Exécution 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | CPER/Contrats de convergence et de transition/Pactes |  | AE |  | 119,6 |  | 120,3 |
 |  |  |  | CP |  | 107,6 |  | 108,6 |
@@ -2812,7 +2812,7 @@ Le FNAL a pour objet une gestion partenariale des aides au logement avec les org
 <!-- tableau id=p128-t288 pages=128 -->
 Répartition des financeurs du FNAL 2016-2019
 
-|  | Financement des › différentes aides | M€ | 2016 › M€ | 2016 › % | M€ | 2017 | 2017 › % | M€ | 2018 › M€ | 2018 › % | M€ | 2019 › M€ | 2019 › % |
+|  | Financement des différentes aides | M€ | 2016 › M€ | 2016 › % | M€ | 2017 | 2017 › % | M€ | 2018 › M€ | 2018 › % | M€ | 2019 › M€ | 2019 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total de la part État |  | 15338 |  | 82,37 | 15501 |  | 84,36 | 14 333 |  | 83,10 | 14059 |  | 82,7 |
 | Total de la part Employeurs (hors PEEC) |  |  | 3138 | 16,85 |  | 2714 | 14,77 |  | 2757 | 15,98 |  | 2772 | 16,30 |

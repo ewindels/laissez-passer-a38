@@ -12174,7 +12174,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE) (ex- SI Paie en
 <!-- tableau id=p324-t134 pages=324 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 15 | 16,5 | 58 | 41,5 |
 | Regroupement des services du rectorat de l’académie de Nancy-Metz et du service départemental de Meurthe et Moselle | 2011 | 5 | 11 | 21 | 33,35 | 12,35 |
@@ -14090,7 +14090,7 @@ Les trois premiers projets ont reçu un avis favorable de la DINUM (procédure �
 <!-- tableau id=p367-t456 pages=367 -->
 COÛT ET DURÉE DU PROJET
 
-|  | 2018 › et années › précédentes › AE | 2018 › et années › précédentes › CP | 2019 › Exécution › AE | 2019 › Exécution › CP | 2020 › Exécution › AE | 2020 › Exécution › CP | 2021 › Prévision › AE | 2021 › Prévision › CP | 2022 › Prévision › AE | 2022 › Prévision › CP | 2023 › et années › suivantes › AE | 2023 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2018 et années précédentes › AE | 2018 et années précédentes › CP | 2019 › Exécution › AE | 2019 › Exécution › CP | 2020 › Exécution › AE | 2020 › Exécution › CP | 2021 › Prévision › AE | 2021 › Prévision › CP | 2022 › Prévision › AE | 2022 › Prévision › CP | 2023 et années suivantes › AE | 2023 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 |  |  | 3,61 | 2,40 | 30,74 | 32,85 | 35,05 | 31,05 | 29,03 | 35,02 | 58,96 | 56,07 | 157,39 | 157,39 |
 | Titre 2 |  |  |  |  | 12,90 | 12,90 | 12,90 | 12,90 | 6,45 | 6,45 | 6,25 | 6,25 | 38,50 | 38,50 |

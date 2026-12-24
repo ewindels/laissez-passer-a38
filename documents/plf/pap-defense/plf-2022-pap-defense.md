@@ -13360,7 +13360,7 @@ Les travaux liés aux infrastructures sont confiés au Service d’Infrastructur
 <!-- tableau id=p330-t222 pages=330 -->
 III - CALENDRIER - DATES CLÉS
 
-| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration | Dates › avril 2013 › août 2012 › août 2015 | Références initiales › avril 2013 › août 2012 › décembre 2014 |
+| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration | Dates avril 2013 août 2012 août 2015 | Références initiales avril 2013 août 2012 décembre 2014 |
 | --- | --- | --- | --- |
 |  | Lancement du stade de réalisation | décembre 2018 | - |
 | › TRANSAERO | Lancement du stade d’orientation | août 2015 | août 2014 |
@@ -14866,7 +14866,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p357-t487 pages=357 -->
 4.1 – Calendrier
 
-| Opérations › DESCARTES Etape 1 › DESCARTES Etape 2 Incrément 1 | Événements › Décision de lancement du stade d’orientation › Décision de lancement du stade d’élaboration › Décision de lancement du stade de réalisation › Lancement en réalisation | Références initiales › 2010 › novembre 2013 › novembre 2015 › 2022 | Actuelles › novembre 2010 › juin 2014 › novembre 2015 › septembre 2022 |
+| Opérations › DESCARTES Etape 1 › DESCARTES Etape 2 Incrément 1 | Événements › Décision de lancement du stade d’orientation › Décision de lancement du stade d’élaboration › Décision de lancement du stade de réalisation › Lancement en réalisation | Références initiales › 2010 novembre 2013 novembre 2015 › 2022 | Actuelles novembre 2010 juin 2014 novembre 2015 septembre 2022 |
 | --- | --- | --- | --- |
 | INFRA DESCARTES | Décision de lancement du stade de réalisation | - | juillet 2015 |
 <!-- /tableau -->
@@ -18023,7 +18023,7 @@ Un ensemble n°3 est en préparation pour couvrir les besoins liés à l’accue
 <!-- tableau id=p415-t460 pages=415 -->
 II – CIBLE
 
-| Matériels | Initiale | Actuelle | Raison de la modification › acquisition de trois avions A330- |
+| Matériels | Initiale | Actuelle | Raison de la modification acquisition de trois avions A330- |
 | --- | --- | --- | --- |
 | MRTT | 12 | 15 | 200 (dont 2 d’occasion) qui pourront être transformés ultérieurement en MRTT |
 <!-- /tableau -->
@@ -19139,7 +19139,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p436-t278 pages=436 -->
 4.1 - Calendrier
 
-| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates › mars 2005 › avril 2013 › décembre 2015 › novembre 2015 | Références initiales › 2009 › Novembre 2015 |
+| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates mars 2005 avril 2013 décembre 2015 novembre 2015 | Références initiales › 2009 › Novembre 2015 |
 | --- | --- | --- | --- |
 | TIGRE Standard 3 | Lancement du stade d’orientation | avril 2015 | Avril 2015 |
 | › | Lancement du stade d’élaboration | mai 2018 | - |

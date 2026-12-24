@@ -285,7 +285,7 @@ configuration familiale et le type de parc (du point de vue du citoyen)
 <!-- tableau id=p013-t303 pages=13 -->
 Indicateur P135.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée PAP › s.o. | 2018 Réalisation › s.o | 2020 Cible PAP 2018 › s.o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée PAP s.o. | 2018 Réalisation s.o | 2020 Cible PAP 2018 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 8.64 | 6,8 |
 | En zone B1 | ratio | 3,2 | 3,35 | 2,8 | 3 | 3.66 | 2,4 |
@@ -2241,7 +2241,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- /tableau -->
 
 <!-- tableau id=p077-t320 pages=77 -->
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée PAP 2019 › s.o. | 2018 Réalisation › s.o | 2020 Cible PAP 2018 › s.o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée PAP 2019 s.o. | 2018 Réalisation s.o | 2020 Cible PAP 2018 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 8.64 | 6,8 |
 | En zone B1 | ratio | 3,2 | 3,35 | 2,8 | 3 | 3.66 | 2,4 |

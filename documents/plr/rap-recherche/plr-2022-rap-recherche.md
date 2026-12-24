@@ -4462,7 +4462,7 @@ ACTION 14 – Immobilier
 Le tableau ci-dessus présente la réalisation de l’action 14 en prenant en compte les erreurs d’imputation détectées en gestion. Ainsi, les éléments suivants intègrent les données retraitées des erreurs d’imputation.
 
 <!-- tableau id=p108-t152 pages=108 -->
-| (M€) | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL › exécution 2022 › AE | TOTAL › exécution 2022 › CP |
+| (M€) | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL exécution 2022 › AE | TOTAL exécution 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Constructions et 1er équipement CPER | 1,64 | 2,84 | 36,30 | 39,53 | 3,23 | 3,96 | 65,21 | 99,37 | 106,37 | 145,70 |
 | Opérations hors CPER hors PPP | 7,48 | 5,30 | 0,31 | 0,38 | 1,00 | 0 | 32,23 | 28,94 | 41,02 | 34,62 |
@@ -22563,7 +22563,7 @@ L’ensemble des tableaux ci-dessous présentent les montants prévus et consomm
 <!-- tableau id=p546-t627 pages=546 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2022 (EN €)
 
-| Niveau | Description | AE › Prévision LFI au titre du Plan de relance de l’économie › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF au titre du Plan de relance de l’économie › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du Plan de relance de l’économie › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n au titre du Plan de relance de l’économie › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI au titre du Plan de relance de l’économie (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF au titre du Plan de relance de l’économie (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du Plan de relance de l’économie (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n au titre du Plan de relance de l’économie (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 140 019 16 7 | - | - | 140 019 16 7 | 0 | 140 019 16 7 | - | 140 019 167 | - |
 | Total |  | 140 019 16 7 | - | - | 140 019 16 7 | 0 | 140 019 16 7 | - | 140 019 167 | - |
@@ -22697,7 +22697,7 @@ Pour le volet NRBC-E :
 <!-- tableau id=p550-t172 pages=550 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
-| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engageme nt hors TF au titre du plan de relance de l’économie › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n au titre du plan de relance de l’économie › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engageme nt hors TF au titre du plan de relance de l’économie (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n au titre du plan de relance de l’économie (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences du vivant | 5 700 000 | 0 | 0 | 5 700 000 | 0 | 5 700 000 | 0 | 5 700 000 | 0 |
 | Total |  | 5 700 000 | 0 | 0 | 5 700 000 | 0 | 5 700 000 | 0 | 5 700 000 | 0 |
@@ -22771,7 +22771,7 @@ Les principaux résultats dans le domaine des composants, des technologies quant
 <!-- tableau id=p551-t608 pages=551 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
-| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF au titre du plan de relance de l’économie › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n au titre du plan de relance de l’économie › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF au titre du plan de relance de l’économie (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n au titre du plan de relance de l’économie (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences et techniques de l’information et de la communication | 4 850 000 | 0 | 0 | 4 850 000 | 0 | 4 850 000 | 0 | 4 850 000 | 0 |
 | Total |  | 4 850 000 | 0 | 0 | 4 850 000 | 0 | 4 850 000 | 0 | 4 850 000 | 0 |
@@ -22861,7 +22861,7 @@ Par ailleurs, un grand nombre d’études de R&T dans le domaine des systèmes o
 <!-- tableau id=p554-t172 pages=554 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
-| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF au titre du plan de relance de l’économie › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n au titre du plan de relance de l’économie › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF au titre du plan de relance de l’économie (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n au titre du plan de relance de l’économie (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale dans le domaine aérospatial | 118 701 13 6 | 0 | 0 | 118 701 13 6 | 0 | 118 701 13 6 | 0 | 118 701 136 | 0 |
 | Total |  | 118 701 13 6 | 0 | 0 | 118 701 13 6 | 0 | 118 701 13 6 | 0 | 118 701 136 | 0 |
@@ -22934,7 +22934,7 @@ Pour le volet NRBC-E, les faits marquants sont les suivants :
 <!-- tableau id=p555-t598 pages=555 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
-| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF au titre du plan de relance de l’économie › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie › (1) | Prévision FdC/ADP du PLF › (2) | Consommatio n au titre du plan de relance de l’économie › (3) | Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI au titre du plan de relance de l’économie (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF au titre du plan de relance de l’économie (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI au titre du plan de relance de l’économie (1) | Prévision FdC/ADP du PLF (2) | Consommatio n au titre du plan de relance de l’économie (3) | Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Autres recherches et développements technologiques duaux | 10 768 03 1 | 0 | 0 | 10 768 031 | 0 | 10 768 03 1 | 0 | 10 768 031 | 0 |
 | Total |  | 10 768 03 1 | 0 | 0 | 10 768 031 | 0 | 10 768 03 1 | 0 | 10 768 031 | 0 |

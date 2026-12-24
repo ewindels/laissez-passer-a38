@@ -1666,7 +1666,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p045-t407 pages=45 -->
 ARRETES DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 207 722 |  | 207 722 |  |  |  |  |
 | 02/2025 |  | 9 709 |  | 9 709 |  |  |  |  |
@@ -1688,7 +1688,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p045-t686 pages=45-46 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2025 |  | 50 688 |  | 50 688 |  |  |  |  |
 | 03/2025 |  | 734 807 |  | 734 807 |  |  |  |  |
@@ -1743,7 +1743,7 @@ DECRETS D'ANNULATION
 <!-- tableau id=p046-t669 pages=46 -->
 DECRETS D'ANNULATION DE FDC OU DE ADP
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16/07/2025 |  |  |  |  |  | 483 200 |  | 483 200 |
 | 20/01/2026 |  |  |  |  |  | 30 829 |  | 30 829 |
@@ -1758,7 +1758,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p047-t136 pages=47 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 | 5 213 810 |  | 5 213 810 |  |  | 5 116 629 |  | 5 116 629 |
 | 25/11/2025 | 66 214 |  | 66 214 |  |  |  |  |  |
@@ -3266,7 +3266,7 @@ La consommation en CP est également supérieure à celle observée en 2024 (+15
 <!-- tableau id=p083-t199 pages=83 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés (P354) | 25 189 599 | 25 189 599 | 30 500 000 | 30 500 000 | 32 229 727 | 32 229 727 |
 | › Subventions pour charges de service public | 131 761 | 131 761 |  |  |  |  |
@@ -3291,7 +3291,7 @@ Aussi, une subvention pour charge d’investissement de 3 M€ a été versée �
 <!-- tableau id=p083-t640 pages=83 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés | 0 | 148 | 7 | 0 | 7 | 0 |
 | + | 0 | 163 | 8 | 0 | 8 | 0 |
@@ -3386,7 +3386,7 @@ L’ANTS contribue à la réalisation de l’objectif du programme 354 « Admini
 <!-- tableau id=p086-t297 pages=86 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P354 – Administration territoriale de l'État | 25 190 | 25 190 | 30 500 | 30 500 | 32 230 | 32 230 |
 | › Subventions pour charges de service public | 132 | 132 |  |  |  |  |
@@ -3841,7 +3841,7 @@ L’indicateur « délai moyen du remboursement de la propagande électorale » 
 <!-- tableau id=p098-t322 pages=98 -->
 (du point de vue du citoyen)
 
-| 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale | Unité › jours | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible › donnée non renseignée | 2026 Cible › Non déterminé › Sans objet |
+| 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale | Unité jours | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible donnée non renseignée | 2026 Cible › Non déterminé › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.1.3. - Sénatoriales - Délai moyen du remboursement de la propagande électorale | jours | 14,87 | Sans objet | Sans objet | Sans objet | donnée non renseignée | Non déterminé |
 | 3.1.4. - Européennes - Délai moyen du remboursement de la propagande électorale | jours | Sans objet | 42,14 | Sans objet | Sans objet | donnée non renseignée | Sans objet |
@@ -3905,7 +3905,7 @@ Le délai de 80,86 jours constitue donc une moyenne haute.
 <!-- tableau id=p100-t178 pages=100 -->
 (du point de vue du citoyen)
 
-| 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité › jours | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2026 Cible › Non déterminé › Sans objet |
+| 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité jours | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2026 Cible › Non déterminé › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.2.3. - Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours | 107,01 | Sans objet | Sans objet | Sans objet | donnée non renseignée | Non déterminé |
 | 3.2.4. - Européennes - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours | Sans objet | 123,43 | Sans objet | Sans objet | cible atteinte | Sans objet |
@@ -4283,7 +4283,7 @@ Pour les autres actions du programme, les personnels sont rattachés aux program
 <!-- tableau id=p109-t177 pages=109 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 54,00 | 51,25 | 0,00 | 0,00 | -2,92 | 0,00 | 0,00 | 0,00 |
 | Total | 54,00 | 51,25 | 0,00 | 0,00 | -2,92 | 0,00 | 0,00 | 0,00 |
@@ -5336,7 +5336,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p137-t175 pages=137 -->
 ARRETES DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 7 414 |  | 7 414 |  |  |  |  |
 | 02/2025 |  | 40 502 |  | 40 502 |  |  |  |  |
@@ -5412,7 +5412,7 @@ DECRETS D'ANNULATION
 <!-- tableau id=p138-t393 pages=138 -->
 DECRETS D'ANNULATION DE FDC OU DE ADP
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16/07/2025 |  |  |  |  |  | 12 596 241 |  | 12 596 241 |
 | 20/01/2026 |  |  |  |  |  | 7 258 522 |  | 7 258 522 |
@@ -7089,7 +7089,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p182-t199 pages=182 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNAPS - Conseil national des activités privées de sécurité (P216) | 19 628 617 | 19 628 617 | 18 316 777 | 18 316 777 | 19 141 775 | 19 141 775 |
 | › Subventions pour charges de service public | 17 245 117 | 17 245 117 | 18 016 777 | 18 016 777 | 18 158 275 | 18 158 275 |
@@ -7161,7 +7161,7 @@ Au final, l’ACMOSS a reçu du P216 un montant de subvention de 55 818 791 € 
 <!-- tableau id=p184-t180 pages=184 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNAPS - Conseil national des activités privées de sécurité | 0 | 220 | 0 | 0 | 0 | 0 |
 | + | 0 | 217 | 0 | 0 | 0 | 0 |

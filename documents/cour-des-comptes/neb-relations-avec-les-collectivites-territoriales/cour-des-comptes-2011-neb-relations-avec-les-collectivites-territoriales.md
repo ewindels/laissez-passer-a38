@@ -197,7 +197,7 @@ Aperçu général de l'exécution 2011 (CP) en M€
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 13 -->
 
 <!-- tableau id=p013-t173 pages=13 -->
-| Programmes › communes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
+| Programmes communes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- |
 | concours financiers aux n° 120 départements | 491,71 | 498,70 | 473,18 |
 | concours financiers aux n° 121 régions | 894,68 | 902,09 | 899,28 |

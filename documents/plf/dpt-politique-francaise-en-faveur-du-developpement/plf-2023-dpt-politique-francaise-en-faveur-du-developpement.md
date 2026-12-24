@@ -3391,7 +3391,7 @@ S’agissant de la ventilation géographique des engagements de l’AFD (octrois
 <!-- entete-page: 116 Politique française en faveur du développement DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p116-t114 pages=116 -->
-| Programme d’activité 2022 (8) › Trois OCEANS | Dons projet (Subv 209) | FEXTE | ABG | Conv. de dettes (dont › C2D) | Prêts conces. (9) | Prêts non conces. et garan. | Autres mandats spécifique s(5) | ONG (10) | Participation (11) | Total | % | Coû t État des prêts › (12) | % | Effort fin. Total (7) › (12) | % |
+| Programme d’activité 2022 (8) › Trois OCEANS | Dons projet (Subv 209) | FEXTE | ABG | Conv. de dettes (dont › C2D) | Prêts conces. (9) | Prêts non conces. et garan. | Autres mandats spécifique s(5) | ONG (10) | Participation (11) | Total | % | Coû t État des prêts (12) | % | Effort fin. Total (7) (12) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (OCN) | 99 | 3 | 4 | 0 | 310 | 49 | 0 | - | - | 472 | 5 % | - | - | - | - |
 | Non géographisés (MPE) | 83 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 115 | 1 % | - | - | - | - |

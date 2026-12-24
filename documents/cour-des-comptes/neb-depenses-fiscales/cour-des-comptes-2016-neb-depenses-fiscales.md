@@ -832,7 +832,7 @@ Mesures nouvelles
 <!-- tableau id=p039-t490 pages=39 -->
 Méthode de chiffrage
 
-| Dépense › n° 130201 › n° 300210 | Impôt › IR › IS | Dispositif › Déduction réparations / amélioration › Exonération SPPICAV | Écart › 600 (610*) › 321 (323*) |
+| Dépense n° 130201 n° 300210 | Impôt › IR › IS | Dispositif › Déduction réparations / amélioration › Exonération SPPICAV | Écart › 600 (610*) › 321 (323*) |
 | --- | --- | --- | --- |
 | n° 980101 à n° 980105 | TTF | désormais non chiffré | 535 |
 <!-- /tableau -->

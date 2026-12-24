@@ -2163,7 +2163,7 @@ Les crédits de titre 3 de l’action 05 s’élèvent à 207,01 M€ en AE et 
 <!-- tableau id=p058-t577 pages=58 -->
 Le tableau ci-dessous détaille l’évolution de l’action 05 par nature de dépenses :
 
-| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 16,01 | 15,97 | 13,83 | 13,75 | -2,22 |
 | 26,51 | 26,61 | 24,20 | 24,22 | -2,39 |
@@ -2204,7 +2204,7 @@ Formation et concours 3 %
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 59 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
-| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 30,14 | 30,16 | 29,75 | 29,67 | -0,49 |
 | 13,43 | 13,41 | 14,75 | 14,67 | 1,26 |
@@ -2259,7 +2259,7 @@ Le poste « action sociale » progresse compte tenu de la montée en charge du
 Les crédits d’investissement concernent principalement le renouvellement du parc automobile et des équipements téléphoniques et informatiques. Ils représentent 23,18 M€ en AE et 23,08 M€ en CP, soit 10,1 % des crédits HT2 de l'action 5.
 
 <!-- tableau id=p059-t623 pages=59 -->
-| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 7,81 | 7,81 | 7,71 | 7,68 | -0,12 |
 | 1,53 | 1,50 | 1,53 | 1,50 | 0,00 |
@@ -2416,7 +2416,7 @@ Les crédits de l’action 6 concernant l'État occupant s’élèvent 245,58 M
 <!-- tableau id=p062-t354 pages=62 -->
 Le tableau ci-dessous détaille l’évolution des dépenses par activité :
 
-| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 221,90 | 94,79 | 83,03 | 87,39 | -7,40 |
 | 1,21 | 1,21 | 1,20 | 1,19 | -0,02 |
@@ -2512,7 +2512,7 @@ Les crédits de l’action 6 concernant l'État propriétaire s’élèvent 55,9
 <!-- tableau id=p063-t504 pages=63 -->
 Le tableau ci-dessous détaille l’évolution des crédits par nature de dépense :
 
-| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 6,10 | 11,31 | 8,22 | 8,02 | -3,29 |
 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -2570,7 +2570,7 @@ Travaux 15 %
 <!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
-| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP › (valeur) |
+| LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
 | --- | --- | --- | --- | --- |
 | 0,75 | 0,73 | 2,26 | 0,84 | 0,11 |
 | 3,50 | 3,27 | 5,98 | 4,75 | 1,48 |

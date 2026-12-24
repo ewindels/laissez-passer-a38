@@ -182,7 +182,7 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
 <!-- tableau id=p010-t206 pages=10 -->
-| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables › administratifs › portant les › politiques à › titre principal | Page |
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables administratifs portant les politiques à titre principal | Page |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |  |  |
 | › | 1-1 - Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale | Réduction des écarts de niveau de vie | DREES | DSS |  | 46 |
@@ -221,7 +221,7 @@ recours au congé de paternité tion
 <!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t071 pages=12 -->
-| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteur s techniques |  | Responsables › administratifs › portant les › politiques à › titre principal | Page |
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteur s techniques |  | Responsables administratifs portant les politiques à titre principal | Page |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4 - Garantir la viabilité financière de la branche famille | Soutenabilité financière |  |  |  |  |  |
 | › | 4-1 - Taux d'adéquation des dépenses avec les recettes de la CNAF | Equilibre | DSS | DSS |  | 82 |
@@ -884,7 +884,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p050-t391 pages=50 -->
 Rapport inter-déciles des distributions de niveaux de vie avant et après transferts
 
-|  | avec 1 enfant | couples › avec 2 enfants | avec 3 enfants ou plus | parent isolé › avec 1 enfant | parent isolé › avec 2 enfants ou plus | Objectif |
+|  | avec 1 enfant | couples avec 2 enfants | avec 3 enfants ou plus | parent isolé › avec 1 enfant | parent isolé › avec 2 enfants ou plus | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de vie primaire | 3,5 | 3,9 | 6,2 | 12,1 | 82,0 |  |
 | Après IR sans quotient familial | 3,2 | 3,6 | 5,6 | 11,2 | 72,7 |  |
@@ -963,7 +963,7 @@ Les aides au logement ont un impact non négligeable sur le taux de pauvreté de
 Objectif n° 2 : aider les familles vulnérables Indicateur n° 2-4 : Taux d’effort médian des ménages titulaires d’une allocation logement, en fonction de la configuration familiale et du type de parc Finalité : cet indicateur vise à apprécier dans quelle mesure les allocations logement compensent les écarts d’effort financier pour le logement créés par les différences de structures familiales ou de type de parc. Résultats : le taux d’effort médian des ménages après prise en compte de l’allocation logement, ainsi que la réduction du taux d’effort permise par cette prestation, sont fournis dans le tableau ci-dessous :
 
 <!-- tableau id=p056-t229 pages=56 -->
-| Configuration familiale | taux d'effort net médian › 2009 | taux d'effort net médian › 2010 | Impact des AL sur le taux Objectif › d’effort (2010) |
+| Configuration familiale | taux d'effort net médian › 2009 | taux d'effort net médian › 2010 | Impact des AL sur le taux Objectif d’effort (2010) |
 | --- | --- | --- | --- |
 | Isolés (sans enfant) | 24,8% | 25,7% | -51% |
 | Familles monoparentales |  |  |  |
@@ -1002,7 +1002,7 @@ Source : CNAF - FILEAS au 31 décembre 2010. Champ : ménages du parc locatif ou
 Objectif n° 3 : Concilier vie familiale et vie professionnelle Indicateur n° 3-1 : Indicateur sur l’offre en modes de garde 1er sous-indicateur : évolution de la capacité théorique d'accueil par les modes de garde formels pour 100 enfants de moins de 6 ans Finalité : l’indicateur cherche à mesurer la capacité théorique d’accueil (ou offre d’accueil) en modes de garde formels (c'est-à-dire réalisée par des personnes extérieures à l’entourage, accueil collectif, crèches familiales, crèches parentales, assistants maternels, salariés à domicile, écoles préélémentaires) pour les enfants âgés de moins de six ans. L’un des objectifs européens des lignes directrices intégrées pour la croissance et l’emploi est de permettre à davantage de femmes de rejoindre le marché du travail. Afin de permettre cette conciliation entre vie familiale et vie professionnelle, un objectif en matière de garde d’enfants est proposé dans le chapitre emploi. Il est prévu de rendre les structures de garde disponibles pour au moins 90 % des enfants âgés de trois à six ans à l’âge de la scolarité obligatoire, et pour au moins un tiers des enfants de moins de trois ans. Résultats : la capacité théorique d’accueil par les modes de garde formels est présentée pour des enfants âgés de moins de 3 ans et pour des enfants âgés de 3 à 6 ans (âge de la scolarisation obligatoire en France) ;
 
 <!-- tableau id=p058-t352 pages=58 -->
-| Nombre de places d'accueil pour 100 enfants | Ancienne série › 2002 2004 | Ancienne série › 2005 | Ancienne série › 2006 | Nouvelle série › 2006 | Nouvelle série › 2007 | Nouvelle série › 2008 | Nouvelle série › 2009 | Objectif 2010 › (Union › européenne) * | Objectif 2011 › (France) |
+| Nombre de places d'accueil pour 100 enfants | Ancienne série › 2002 2004 | Ancienne série › 2005 | Ancienne série › 2006 | Nouvelle série › 2006 | Nouvelle série › 2007 | Nouvelle série › 2008 | Nouvelle série › 2009 | Objectif 2010 (Union européenne) * | Objectif 2011 (France) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | de moins de 3 ans (hors jardins d'enfants) | 41,0 43,0 | 44,6 |  |  |  |  |  |  |  |
 |  |  |  | 44,9 | 48,8 | 48,7 | 48,9 | 49,8 | 33 | 50 |
@@ -1387,7 +1387,7 @@ Objectif n° 3 : Concilier vie familiale et vie professionnelle Indicateur n° 3
 <!-- tableau id=p078-t276 pages=78 -->
 En %
 
-|  | Proportion de sortants travaillant1 juste avant2 l’entrée dans le CLCA › CLCA taux plein | Proportion de sortants travaillant1 juste avant2 l’entrée dans le CLCA › CLCA taux réduit | Proportion de sortants travaillant1 juste avant2 l’entrée dans le CLCA › Tous CLCA (1) | Proportion de sortants travaillant1 quelques mois3 après leur sortie d’un CLCA › CLCA taux plein | Proportion de sortants travaillant1 quelques mois3 après leur sortie d’un CLCA › CLCA taux réduit | Proportion de sortants travaillant1 quelques mois3 après leur sortie d’un CLCA › Tous CLCA (2) | Ecart entre les bénéficiaires d’un CLCA travaillant avant et après › (1)-(2) | Objectif |
+|  | Proportion de sortants travaillant1 juste avant2 l’entrée dans le CLCA › CLCA taux plein | Proportion de sortants travaillant1 juste avant2 l’entrée dans le CLCA › CLCA taux réduit | Proportion de sortants travaillant1 juste avant2 l’entrée dans le CLCA › Tous CLCA (1) | Proportion de sortants travaillant1 quelques mois3 après leur sortie d’un CLCA › CLCA taux plein | Proportion de sortants travaillant1 quelques mois3 après leur sortie d’un CLCA › CLCA taux réduit | Proportion de sortants travaillant1 quelques mois3 après leur sortie d’un CLCA › Tous CLCA (2) | Ecart entre les bénéficiaires d’un CLCA travaillant avant et après (1)-(2) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 enfant | 83 | 98 | 89 | 80 | 97 | 87 | 2 points | 0 point |
 | 2 enfants | 70 | 93 | 82 | 61 | 96 | 78 | 5 points |  |

@@ -1059,7 +1059,7 @@ Source des données : SISE et INSEE
 <!-- tableau id=p037-t171 pages=37 -->
 (du point de vue du citoyen)
 
-| Evolution annuelle de la valeur ajoutée des | Unité › % | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 › sans objet | 2017 Prévision actualisée › sans objet | 2018 Prévision › supérieur à | 2020 Cible › supérieur à |
+| Evolution annuelle de la valeur ajoutée des | Unité › % | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 sans objet | 2017 Prévision actualisée sans objet | 2018 Prévision supérieur à | 2020 Cible supérieur à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SATT |  |  |  |  |  | 2% | 5% |
 <!-- /tableau -->
@@ -1744,7 +1744,7 @@ Source des données : digital score board de la CE, sous composante integration 
 <!-- tableau id=p056-t454 pages=56 -->
 (du point de vue du citoyen)
 
-| Ecart entre le taux de croissance de la | Unité › points | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 › sans objet | 2017 Prévision actualisée › sans objet | 2018 Prévision › supérieur à | 2020 Cible › supérieur à |
+| Ecart entre le taux de croissance de la | Unité points | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 sans objet | 2017 Prévision actualisée sans objet | 2018 Prévision supérieur à | 2020 Cible supérieur à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | valeur ajoutée des éco-activités soutenues par le PIA et le taux de croissance de la valeur ajoutée des éco-activités des entreprises françaises |  |  |  |  |  | 0,2% | 0,5% |
 <!-- /tableau -->

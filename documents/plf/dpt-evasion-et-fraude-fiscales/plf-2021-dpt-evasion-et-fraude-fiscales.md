@@ -2389,7 +2389,7 @@ RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR L
 <!-- tableau id=p070-t178 pages=70 unite="(Montants en M€)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2016 à 2019.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | › 2016 | 2 560 | 153 | 2 407 | a) 727 | a) 200 | a) 42 | a) 33 | a) 1 002 | 41,6 | 1 037 |
@@ -2409,7 +2409,7 @@ RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DR
 <!-- tableau id=p070-t520 pages=70 unite="(Montants en M€)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2016 à 2019.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2016 | 3 696 | 1 101 | 2 595 | a) 1461 | a) 288 | a) 121 | a) 198 | a) 2 068 | 79,7 | 435 |
@@ -4241,7 +4241,7 @@ Source : SG-SDSE tables statistiques du Casier judiciaire national des personne
 <!-- tableau id=p112-t131 pages=112 -->
 Tableau : Peines prononcées en matière de fraude fiscale
 
-| Année | Condamnations (infraction › principale) | Do nt › fer › me › (tou t ou part ie) | Taux de prononcé › de › l’emprison › nement ferme | Dont sursis total | Quantum emprisonn › ement › ferme › (mois) | Amendes prononcée › s | Dont amende › ferme | Dont amende › sursis total | Montant moyen des › amendes › fermes › (€) | Contrainte pénale | Mesures de › substitutio › n | Dispense de peine |
+| Année | Condamnations (infraction principale) | Do nt fer me (tou t ou part ie) | Taux de prononcé de l’emprison nement ferme | Dont sursis total | Quantum emprisonn ement ferme (mois) | Amendes prononcée s | Dont amende › ferme | Dont amende › sursis total | Montant moyen des amendes fermes (€) | Contrainte pénale | Mesures de substitutio n | Dispense de peine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2013 | 685 | 127 | 18,5% | 490 | 10,9 | 201 | 187 | 14 | 11380 | 0 | 19 | 13 |
 | 2014 | 669 | 124 | 18,5% | 481 | 10,9 | 198 | 182 | 16 | 10885 | 0 | 9 | 7 |

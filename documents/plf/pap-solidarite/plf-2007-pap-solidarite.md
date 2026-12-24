@@ -149,7 +149,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-12 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 177 | Prévention de l’exclusion et insertion des personnes vulnérables (libellé modifié) | 1 010 040 386 | 1 054 310 377 |  | 1 010 008 601 | 1 051 530 377 |  |
 | › 01 | Prévention de l’exclusion | 60 025 174 | 60 008 274 |  | 60 025 174 | 60 008 274 |  |
@@ -201,7 +201,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p013-t170 pages=13 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 177 / Prévention de l’exclusion et insertion des personnes vulnérables | 1 010 040 386 | 1 054 310 377 |  | 1 010 008 601 | 1 051 530 377 |  |
 | (libellé modifié) |  |  |  |  |  |  |
@@ -1061,7 +1061,7 @@ Précisions méthodologiques : Indicateur devant faire l’objet d’une approba
 <!-- tableau id=p047-t221 pages=47 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 60 008 274 | 60 008 274 |  | 60 008 274 | 60 008 274 |
 | 02 | Actions en faveur des plus vulnérables |  | 784 361 675 | 784 361 675 |  | 784 361 675 | 784 361 675 |
@@ -1473,7 +1473,7 @@ Action en faveur de l’innovation, de l’expérimentation et de l’économie 
 <!-- tableau id=p061-t171 pages=61 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévention de l’exclusion | 60 008 274 |  |  |  | \+30 198 491 |  | \+90 206 765 |  | \+72 200 676 |  |
 | Actions en faveur des plus vulnérables | 784 361 675 |  |  |  | \+106 378 284 |  | \+890 739 959 |  | \+894 144 531 |  |
@@ -2029,7 +2029,7 @@ Précisions méthodologiques : le nombre de réclamations en cours de traitement
 <!-- tableau id=p085-t221 pages=85 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Population et participation à la régulation des migrations |  | 14 633 277 | 14 633 277 |  | 14 633 277 | 14 633 277 |
 | 02 | Prise en charge sociale des demandeurs d’asile |  | 243 972 511 | 243 972 511 |  | 243 972 511 | 243 972 511 |
@@ -2039,7 +2039,7 @@ Précisions méthodologiques : le nombre de réclamations en cours de traitement
 <!-- /tableau -->
 
 <!-- tableau id=p085-t392 pages=85 -->
-| DÉPENSES DE PERSONNEL › Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| DÉPENSES DE PERSONNEL › Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs |  | 58 |  | 65 |  | \+7 | 3 502 974 |
 | B administratifs |  | 5 |  | 5 |  | 0 | 202 017 |
@@ -2653,7 +2653,7 @@ POLITIQUES DE L ’EMPLOI  ET DU TRAVAIL
 <!-- tableau id=p108-t168 pages=108 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Population et participation à la régulation des migrations | 14 848 583 |  |  |  | \+17 175 626 |  | \+32 024 209 |  | \+13 793 832 |  |
 | Prise en charge sociale des demandeurs d’asile | 247 072 919 |  |  |  | \+10 448 010 |  | \+257 520 929 |  | \+344 737 249 |  |
@@ -3223,7 +3223,7 @@ Précisions méthodologiques : Pour le calcul du ratio, les mesures de tutelles 
 <!-- tableau id=p131-t221 pages=131 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accompagnement des familles dans leur rôle de parents |  | 25 375 505 | 25 375 505 |  | 25 375 505 | 25 375 505 |
 | 02 | Soutien en faveur des familles monoparentales |  | 917 000 000 | 917 000 000 |  | 917 000 000 | 917 000 000 |
@@ -3518,7 +3518,7 @@ Protection des enfants et des familles
 <!-- tableau id=p141-t168 pages=141 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accompagnement des familles dans leur rôle de parents | 25 375 505 |  |  |  | \+9 798 266 |  | \+35 173 771 |  | \+19 975 425 |  |
 | Soutien en faveur des familles monoparentales | 917 000 000 |  |  |  | \+1 319 077 |  | \+918 319 077 |  | \+875 225 000 |  |
@@ -4573,7 +4573,7 @@ Pilotage du programme
 <!-- tableau id=p178-t168 pages=178 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évaluation et orientation personnalisée des personnes handicapées | 13 824 470 |  |  |  | \+105 173 350 |  | \+118 997 820 |  | \+9 722 231 |  |
 | Incitation à l’activité professionnelle | 2 272 300 000 |  |  |  | \+6 290 313 |  | \+2 278 590 313 |  | \+2 311 282 485 |  |
@@ -4948,7 +4948,7 @@ INDICATEUR 2.2 : Dépense totale et complémentaire moyenne comparée entre un b
 Précisions méthodologiques : comparaison entre l’évolution des deux niveaux et mesure de l’écart ● Sources des données : CNAMTS. ● Explication sur la construction de l’indicateur : La CNAMTS n’est pas en mesure actuellement de donner les informations demandées sur les écarts entre la moyenne des bénéficiaires de la CMUc et la moyenne des bénéficiaires du régime général, au niveau de la dépense totale et au niveau de la dépense complémentaire. Les seules indications disponibles concernent les écarts au niveau de la part des dépenses prises en charge par l’assurance maladie, dans le régime général, entre bénéficiaires et non bénéficiaires de la CMUc, pour les hommes et pour les femmes. Les écarts, à âge et sexe équivalent, sont les suivants (lecture : les dépenses d’un bénéficiaire de la CMUc sont supérieures, en moyenne d’ensemble, de 35 % à celles d’un non bénéficiaire de la CMUc) :
 
 <!-- tableau id=p194-t628 pages=194 -->
-|  | unités | 2005 › réalisation | 2007 › prévision | 2008 › cible |
+|  | unités | 2005 réalisation | 2007 prévision | 2008 cible |
 | --- | --- | --- | --- | --- |
 | dépense assurance maladie RG – écart moyenne d’ensemble | % | 35 | 32 | 30 |
 | dépense d’assurance maladie RG – écart hommes | % | 39 |  |  |
@@ -5045,7 +5045,7 @@ Précisions méthodologiques : suivi mensuel de l'évolution des délais de paie
 <!-- tableau id=p197-t221 pages=197 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire |  | 114 660 000 | 114 660 000 |  | 114 660 000 | 114 660 000 |
 | 02 | Aide médicale de l’Etat |  | 233 480 000 | 233 480 000 |  | 233 480 000 | 233 480 000 |
@@ -5327,7 +5327,7 @@ Fonds d’indemnisation des victimes de l’amiante
 <!-- tableau id=p206-t168 pages=206 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accès à la protection maladie complémentaire | 114 660 000 |  |  |  | \+3 338 147 |  | \+117 998 147 |  | \+328 478 637 |  |
 | Aide médicale de l’Etat | 233 480 000 |  |  |  | \+2 433 025 |  | \+235 913 025 |  | \+237 738 946 |  |
@@ -6259,7 +6259,7 @@ Soutien du programme égalité entre les hommes et les femmes
 <!-- tableau id=p237-t184 pages=237 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accès des femmes aux responsabilités et à la prise de décision | 881 164 |  | \+966 667 |  | \+36 094 |  | \+1 883 925 |  | \+1 434 780 |  |
 | Égalité professionnelle | 5 944 494 |  | \+5 155 556 |  | \+288 748 |  | \+11 388 798 |  | \+8 246 208 |  |
@@ -6938,7 +6938,7 @@ Précisions méthodologiques : Les coûts d’exploitation concernent les dépen
 <!-- tableau id=p259-t221 pages=259 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major de l’administration sanitaire et sociale | 37 590 844 | 25 244 125 | 62 834 969 | 37 590 844 | 25 244 125 | 62 834 969 |
 | 02 | Statistiques, études et recherche | 18 593 833 | 14 445 809 | 33 039 642 | 18 593 833 | 14 445 809 | 33 039 642 |
@@ -7939,7 +7939,7 @@ VEILLE ET SÉCURITÉ SANITAIRES
 <!-- tableau id=p285-t158 pages=285 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État-major de l’administration sanitaire et sociale | 62 834 969 |  | \+13 461 485 |  | -8 355 259 |  | \+67 941 195 |  | 0 |  |
 | Statistiques, études et recherche | 33 320 642 |  | \+8 614 009 |  | -41 934 651 |  | 0 |  | 0 |  |

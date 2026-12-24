@@ -822,7 +822,7 @@ Par ailleurs, le programme 363 a décaissé près de 120 M€ de CP en 2022 pour
 <!-- tableau id=p030-t428 pages=30 -->
 Tableau n° 13 :  exécution des crédits d’investissement
 
-| En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Taux d’exécution des CP ouverts en › LFI |
+| En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 186,32 | 184,88 | 315,44 | 284,51 | 319,80 | 248,56 | 87,36% |
 | P 176 | 200,93 | 185,25 | 583,51 | 351,01 | 575,59 | 334,92 | 95,42% |
@@ -1588,7 +1588,7 @@ Le projet annuel de performance pour 2023 recense six dépenses fiscales pour un
 <!-- tableau id=p061-t459 pages=61 -->
 Tableau n° 27 : évolution des dépenses fiscales de la mission
 
-| P 176 et 152 › P161 | Nature › Exonération de droits de mutation des successions des › personnels décédés dans l’accomplissement de leur mission | N° › 52012 2 › 52011 6 | Fondeme nt › CGI art.796-I-9° › CGI art.796-I-8° | 2017 › ns | 2018 › ns | 2019 › ns | 2020 › ns | 2021 › ns | 2022 › ns |
+| P 176 et 152 › P161 | Nature › Exonération de droits de mutation des successions des personnels décédés dans l’accomplissement de leur mission | N° › 52012 2 › 52011 6 | Fondeme nt › CGI art.796-I-9° › CGI art.796-I-8° | 2017 ns | 2018 ns | 2019 ns | 2020 ns | 2021 ns | 2022 ns |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Exonération d’impôt sur le |  | CGI art 81-29° | 55 M€ | 56 M€ | 64 M€ | 67 M€ | 66 M€ | 66 M€ |
 | › P161 | revenu des vacations et des avantages retraites servies aux sapeurs-pompiers volontaires | 12012 |  |  |  |  |  |  |  |
@@ -1812,7 +1812,7 @@ La Cour formule la recommandation suivante :
 <!-- tableau id=p072-t173 pages=72 -->
 Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
-| N° |  | Recommandation › formulée au titre de la › note d’exécution › budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | (DGPN, DGGN) : Œuvrer pour respecter pleinement le seuil de 1% fixé à l’article 11 de la loi de programmation des finances publiques 2018-2022 et pour prévenir toute dégradation de cet écart. |  |  | Pour le P176, | L’écart augmente de nouveau après deux années de réduction. Une vigilance accrue doit s’exercer pour le combler. | Mise en œuvre partielle. |
 |  |  |  |  | « Structurellement, le plafond d’autorisation d’emplois ministériel |  |  |
@@ -1834,7 +1834,7 @@ ANNEXES
 73
 
 <!-- tableau id=p073-t114 pages=73 -->
-| N° |  | Recommandation › formulée au titre de la › note d’exécution › budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › une baisse des effectifs | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › une baisse des effectifs | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | réels. En LFI 2021, 2022 et 2023, les modalités de calcul de l'abattement induites par l'article 11 ont conduit à ne pas appliquer d'abattement, la vacance sous plafond constatée respectant la marge normée par l’ article 11. Au global, il convient de souligner que la vacance sous plafond d |  |  |
 |  |  |  |  | ’emplois du programme « Police nationale » se résorbe |  |  |
@@ -1860,7 +1860,7 @@ ANNEXES
 <!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t114 pages=74 -->
-| N° |  | Recommandation › formulée au titre de la › note d’exécution › budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › dispositions, 43 ETP sont | Analyse de la Cour › de France, de l’ Assemblée des départements de France et de la Caisse nationale du gendarme. Même si ces mesures semblent marginales rapportées aux effectifs de la mission Sécurités, elles ne sont pas régulières au regard des principes découlant de la LOLF. | Appréciation par la Cour du degré de mise en œuvre |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › dispositions, 43 ETP sont | Analyse de la Cour de France, de l’ Assemblée des départements de France et de la Caisse nationale du gendarme. Même si ces mesures semblent marginales rapportées aux effectifs de la mission Sécurités, elles ne sont pas régulières au regard des principes découlant de la LOLF. | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | concernés par des conventions d’ affectation temporaire gratuites. La gratuité peut être décidée au cas par cas, si et seulement si l’ affectation contribue à la performance du P152, ou/et est croisée avec une affectation gratuite sur le |  |  |
 |  |  |  |  | P152, ou/et se substitue à une formation, en permettant au militaire d |  |  |
@@ -1921,7 +1921,7 @@ ANNEXES
 77
 
 <!-- tableau id=p077-t114 pages=77 -->
-| N° |  | Recommandation › formulée au titre de la › note d’exécution › budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › déterminée à hauteur de | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › déterminée à hauteur de | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 76,2 M€ soit 71,3 M€, réserve de précaution |  |  |
 |  |  |  |  | déduite de 4,9 M€, afin de poursuivre et d’ amplifier la politique de déstockage avant les Jeux |  |  |

@@ -1589,7 +1589,7 @@ Au total, le parc généraliste d’hébergement comportait 162 621 places au 30
 <!-- tableau id=p050-t154 pages=50 -->
 Au 30 juin 2020, les capacités du parc d'accueil, d'hébergement et d'insertion (AHI) se décomposaient comme suit :
 
-| Capacité d'accueil › (en nombre de places)* | Au 30 juin 2020 | Au 30 juin 2019 | Ecart 2020/2019 › En places | Ecart 2020/2019 › En % |
+| Capacité d'accueil (en nombre de places)* | Au 30 juin 2020 | Au 30 juin 2019 | Ecart 2020/2019 › En places | Ecart 2020/2019 › En % |
 | --- | --- | --- | --- | --- |
 | Hébergement hors CHRS | 58 103 | 56 651 | 1 452 | 3 % |
 | Hôtel | 58 031 | 49 418 | 8 613 | 17 % |

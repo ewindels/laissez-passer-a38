@@ -750,7 +750,7 @@ La prestation de compensation (PCH) possède la particularité d’être compos�
 <!-- tableau id=p025-t196 pages=25 -->
 Répartition au sein de la prestation, en nombre d’éléments attribués
 
-|  | Éléments de la PCH | Répartition des éléments › de la PCH attribués – en % |
+|  | Éléments de la PCH | Répartition des éléments de la PCH attribués – en % |
 | --- | --- | --- |
 | Aides humaines |  | 41,9 % |
 | › Aides techniques |  | 23,4 % |

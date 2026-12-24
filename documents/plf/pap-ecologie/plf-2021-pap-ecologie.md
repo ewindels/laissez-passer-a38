@@ -10157,7 +10157,7 @@ L’intégralité des emplois de l’ASN sont inscrits sur l’action 9.
 <!-- tableau id=p290-t178 pages=290 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs partiellement gérés › (inclus dans le plafond d'emplois) |
+| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs partiellement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (ETP ou effectifs physiques) |  | 444 |
 | Effectifs gérants | 9 | 2,03 % |

@@ -1189,7 +1189,7 @@ ANNEXES
 <!-- tableau id=p052-t153 pages=52 -->
 Annexe n° 2. des taux réduits de TVA, non considérés comme des dépenses fiscales
 
-| Taux réduits de TVA non considérés comme des dépenses fiscales | Coût 2022 › (M€) |
+| Taux réduits de TVA non considérés comme des dépenses fiscales | Coût 2022 (M€) |
 | --- | --- |
 | Taux de 2,1 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins | 3 219 |
 | Taux de 2,1 % applicable à l'audiovisuel public (préalable à la suppression de la contribution à l’audiovisuel public par la LFR n° 2022-1157 du 16 août 2022) | 761 |
@@ -1216,7 +1216,7 @@ ANNEXES
 53
 
 <!-- tableau id=p053-t114 pages=53 -->
-| Taux réduits de TVA non considérés comme des dépenses fiscales › des caniveaux et voies publiques lorsqu'elles se rattachent au service public de voirie communale | Coût 2022 › (M€) |
+| Taux réduits de TVA non considérés comme des dépenses fiscales des caniveaux et voies publiques lorsqu'elles se rattachent au service public de voirie communale | Coût 2022 (M€) |
 | --- | --- |
 | Taux réduit dans les DOM (2,1 %) sur les travaux de construction de logements évolutifs sociaux, financés dans les conditions prévues par arrêté interministériel en application des articles L. 301-1 et L. 301-2 du code de la construction et de l'habitation et facturés aux personnes physiques accédant directement à la propriété à titre de résidence principale et qui concourent à la production ou à la livraison d'immeubles au sens du I de l'article 257 du CGI. | nc |
 | Taux réduit dans les DOM (2,1%) sur les ventes de logements évolutifs sociaux mentionnés au a du 296 ter et qui entrent dans le champ d'application du I de l'article 257, lorsque l'acquéreur bénéficie pour cette acquisition des aides de l'État dans les conditions prévues par l'arrêté | nc |

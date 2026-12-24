@@ -1963,7 +1963,7 @@ Source : Cour des comptes d’après DGOM
 <!-- tableau id=p094-t194 pages=94 -->
 Tableau n°33 : Variation de consommation en 2021 sur le programme 123
 
-|  | Budget initial | Budget initial | Budget Rectificatif | Budget Rectificatif | Consommation Finale | Consommation Finale | Évolution en › % par rapport |
+|  | Budget initial | Budget initial | Budget Rectificatif | Budget Rectificatif | Consommation Finale | Consommation Finale | Évolution en % par rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 123 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | au budget initial |
@@ -2283,7 +2283,7 @@ Source : Cour des comptes d’après données DGOM et Chorus
 <!-- tableau id=p109-t454 pages=109 -->
 Exécution des crédits du Plan de relance sur le volet engagements contractualisés (en M€)
 
-| Territoires | Enveloppe › ouverte › AE | Enveloppe › ouverte | Enveloppe › ouverte › CP | Exécution 2021 › DGOM › AE | Exécution 2021 › DGOM › CP |
+| Territoires | Enveloppe ouverte › AE | Enveloppe ouverte | Enveloppe ouverte › CP | Exécution 2021 › DGOM › AE | Exécution 2021 › DGOM › CP |
 | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | 2,90 |  | 0,26 | 2,90 | 0,26 |
 | Martinique | 2,60 |  | 0,39 | 2,62 | 0,34 |

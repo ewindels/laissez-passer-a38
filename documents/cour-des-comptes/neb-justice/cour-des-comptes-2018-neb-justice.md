@@ -1352,7 +1352,7 @@ MISSION JUSTICE
 <!-- tableau id=p065-t220 pages=65 -->
 Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation par › la Cour du degré › de mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Conformément à l’article 8 de la LOLF, prévoir que les autorisations d’engagement correspondant aux opérations immobilières financées en partenariat public-privé (PPP) couvrent, au plus tard à la livraison, l’intégralité de l’engagement de l’État, investissements et loyers de financement et d’exploitation | Comme indiqué les années précédentes, les modalités de couverture des engagements du ministère de la justice correspondant aux opérations immobilières financées en PPP sont conformes à l’arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ce recueil précise notamment, s’agissant des règles de consommation des AE et des CP des (AOT-LOA et contrat de partenariat) : « Les modalités de couverture des engagements du ministère de la justice correspondant aux opérations immobilières financées en PPP sont conformes à l’arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’Etat pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique ». | Refus |  |
 <!-- /tableau -->

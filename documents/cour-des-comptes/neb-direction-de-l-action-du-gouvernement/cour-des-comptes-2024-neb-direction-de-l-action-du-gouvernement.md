@@ -241,7 +241,7 @@ Source : Cour des comptes d’après LFI pour 2024
 <!-- tableau id=p014-t201 pages=14 -->
 Tableau n° 2 :  de la LFI 2023 à la LFI 2024 (en CP, en €)
 
-| en CP, en M€ | Programmes | LFI 2023 |  | Mesures de › périmètre › et de › transfert | Tendanciel | Mesures nouvelles | LFI 2024 |
+| en CP, en M€ | Programmes | LFI 2023 |  | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 hors CAS pensions | 129 | 244,0 | 0,7 |  | 7,8 | 5,6 | 258,1 |
 | + | 308 | 54,7 | 0,3 |  | 2,5 | 1,5 | 59,0 |

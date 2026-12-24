@@ -442,7 +442,7 @@ Aucune évolution méthodologique n’est à noter entre le PLF, la LFI et le RA
 <!-- tableau id=p019-t446 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 131 - Création | 748 554 |  | \+73 023 | 821 578 | \+9,8 | 823 128 | -0,2 |
 | › 131_01 - Soutien à la création, à la production et à la diffusion du spectacle vivant | 680 615 |  | \+24 062 | 704 677 | \+3,5 | 702 085 | \+0,4 |

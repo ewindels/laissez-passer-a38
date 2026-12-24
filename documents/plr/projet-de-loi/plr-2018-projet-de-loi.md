@@ -1016,7 +1016,7 @@ Les données d’exécution disponibles ont permis au Gouvernement d’annoncer,
 La norme de dépenses pilotables a finalement été sous-exécutée de 1,4 Md€ en 2018 par rapport à l’objectif fixé en loi de finances initiale (0,8 Md€ sous l’objectif fixé en LFR), compte tenu de l’absence de crise ou d’aléa macro-budgétaire nécessitant de mobiliser la totalité de la réserve de précaution.
 
 <!-- tableau id=p038-t410 pages=38 -->
-| en M€ › (hors fonds de concours et attributions de produits) | LFI 2018 | Exécution 2018 | Ecart à la LFI |
+| en M€ (hors fonds de concours et attributions de produits) | LFI 2018 | Exécution 2018 | Ecart à la LFI |
 | --- | --- | --- | --- |
 | Crédits budgétaires sous norme | 241 342 | 240 268 | – 1 074 |
 | Dépenses de personnel hors CAS pensions (T2 HCAS) | 86 970 | 86 910 | – 61 |
@@ -1046,7 +1046,7 @@ Sur le périmètre plus large des dépenses totales de l’État (ODETE), le Gou
 Les sur-exécutions par rapport à la LFI concernent principalement le prélèvement sur recettes au profit de l’Union européenne (0,7 Md€) et la charge de la dette (0,3 Md€, du fait notamment de l’impact de l’inflation sur la charge des titres indexés).
 
 <!-- tableau id=p039-t189 pages=39 -->
-| en M€ › (hors fonds de concours et attributions de produits) | LFI 2018 | Exécution 2018 | Ecart à la LFI |
+| en M€ (hors fonds de concours et attributions de produits) | LFI 2018 | Exécution 2018 | Ecart à la LFI |
 | --- | --- | --- | --- |
 | Norme de dépenses pilotables | 257 891 | 256 521 | – 1 370 |
 | Investissements d'avenir | 1 080 | 1 113 | \+ 34 |

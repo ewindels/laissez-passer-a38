@@ -641,7 +641,7 @@ En ce qui concerne le programme 143 « Enseignement technique agricole », les �
 <!-- tableau id=p025-t163 pages=25-26 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 - Enseignement scolaire public du premier degré | 19 874 905 | 0 | \+702 282 | 20 577 187 | \+3,5 | 20 471 045 | \+0,5 |
 | › 140_01 - Enseignement pré-élémentaire | 5 123 229 | \+804 974 | \+221 162 | 6 149 365 | \+20 | 6 066 822 | \+1,4 |
@@ -5233,7 +5233,7 @@ Plusieurs mouvements de fongibilité asymétrique pour un montant total de 604 6
 <!-- tableau id=p149-t162 pages=149 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation |  | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation |  | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  |  | 3 |  |  |  | 4 |  | 5 |  | 5 - (3 + 4) |  |
 | Enseignants stagiaires |  |  |  |  |  | 222 |  |  | 303 |  |  |  |  | 364 |  | \+61 | 13 622 258 |
@@ -9085,7 +9085,7 @@ Sur le hors titre 2,la réserve a été dégelée le 23 novembre à hauteur de 4
 <!-- tableau id=p248-t322 pages=248 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  | 3 |  |  | 4 |  | 5 |  | 5 - (3 + 4) |  |
 | Enseignants du 1er degré |  |  |  |  |  | 34 |  | 37 |  |  |  | 37 |  | 0 | 2 332 542 |
@@ -12107,7 +12107,7 @@ Des mouvements de fongibilité ont été opérés abondant les crédits hors tit
 <!-- tableau id=p318-t148 pages=318 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation Écart à › LFI + LFR 2015 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation Écart à LFI + LFR 2015 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  | 3 |  |  | 4 |  | 5 5 - (3 + 4) |  |
 | A administratifs |  |  | \+1 |  | 622 |  | 607 |  |  |  | 604 -3 | 59 251 215 |

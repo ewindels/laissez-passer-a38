@@ -2553,7 +2553,7 @@ L’exemple numérique présenté ci-dessous considère deux chaînes de product
 <!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p137-t177 pages=137 -->
-| Entreprise 1 › CI TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC | Aucune Entreprise 2 entreprise exonérée éxonérée › 0 0 0 0 100 100 100 100 20 20 120 120 | Écarts › 0 0 0 0 0 0 | Double › taxation de la VA de l'entreprise 1 |
+| Entreprise 1 › CI TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC | Aucune Entreprise 2 entreprise exonérée éxonérée › 0 0 0 0 100 100 100 100 20 20 120 120 | Écarts › 0 0 0 0 0 0 | Double taxation de la VA de l'entreprise 1 |
 | --- | --- | --- | --- |
 | Entreprise 2 |  |  |  |
 | CI HT TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC | 100 100 0 20 50 50 150 170 30 0 180 170 | 0 20 0 20 -30 -10 | TVA sur TVA (répercussion des rémanences de l'entreprise 2 dansson rix |

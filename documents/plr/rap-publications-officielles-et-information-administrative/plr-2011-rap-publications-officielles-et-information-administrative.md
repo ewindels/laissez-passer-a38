@@ -658,7 +658,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p026-t274 pages=26 -->
 ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2011 |  | 6 005 492 |  | 2 047 012 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -683,7 +683,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale | 32 734 562 | 32 378 193 | 32 378 193 |  |  |
 | 02 | Edition et information administrative | 60 568 657 | 65 110 315 | 65 110 315 |  |  |
@@ -896,7 +896,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p035-t264 pages=35 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -973,7 +973,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p037-t137 pages=37 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2010 retraitée | 30,2 |
 | › | Exécution 2010 hors CAS Pensions | 29,7 |
@@ -1239,7 +1239,7 @@ Les crédits consommés en achats et services extérieurs se montent en 2011 à 
 <!-- tableau id=p043-t147 pages=43 -->
 ACTION n° 02 : Edition et information administrative
 
-| (y.c. FDC et ADP) | Prévision LFI › Dépenses › de personnel | Prévision LFI › Autres › dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres › dépenses | Réalisation › Total |
+| (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 25 408 775 | 38 083 632 | 63 492 407 | 25 703 302 | 34 865 355 | 60 568 657 |
 | Crédits de paiement | 25 408 775 | 48 352 271 | 73 761 046 | 25 703 302 | 39 407 013 | 65 110 315 |
@@ -1702,7 +1702,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p054-t274 pages=54 -->
 ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2011 |  | 2 997 274 |  | 1 560 503 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -1727,7 +1727,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques | 72 212 611 | 73 185 608 | 73 185 608 |  |  |
 | 02 | Promotion et distribution des publications | 9 607 301 | 9 479 957 | 9 479 957 |  |  |
@@ -1869,7 +1869,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p060-t264 pages=60 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -1892,7 +1892,7 @@ Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 20
 <!-- tableau id=p060-t634 pages=60 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes du ministère | Mois moyen › des entrées | Schéma › d’emplois du programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 1 | 1 | 3 | 1 |  |  | 2 | -1 |
 | Catégorie B | 2 |  | 6 | 2 |  |  | 10 | -1 |
@@ -2144,7 +2144,7 @@ Le montant total des engagements non couverts par des paiements au 31/12/2011 s�
 <!-- tableau id=p067-t204 pages=67 -->
 ACTION n° 01 : Pilotage, modernisation et activités numériques
 
-| (y.c. FDC et ADP) | Prévision LFI › Dépenses › de personnel | Prévision LFI › Autres › dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres › dépenses | Réalisation › Total |
+| (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 35 875 923 | 38 367 510 | 74 243 433 | 35 222 776 | 36 989 835 | 72 212 611 |
 | Crédits de paiement | 35 875 923 | 38 445 656 | 74 321 579 | 35 222 776 | 37 962 832 | 73 185 608 |
@@ -2362,7 +2362,7 @@ TOTAUX : 5 307 949,98 6 515 683,29 6 532 909,95
 <!-- tableau id=p069-t491 pages=69 -->
 ACTION n° 02 : Promotion et distribution des publications
 
-| (y.c. FDC et ADP) | Prévision LFI › Dépenses › de personnel | Prévision LFI › Autres › dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres › dépenses | Réalisation › Total |
+| (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 5 979 545 | 4 105 808 | 10 085 353 | 6 409 689 | 3 197 612 | 9 607 301 |
 | Crédits de paiement | 5 979 545 | 4 105 808 | 10 085 353 | 6 409 689 | 3 070 268 | 9 479 957 |

@@ -269,7 +269,7 @@ Les mesures de périmètre ont un impact négatif sur les recettes non fiscales 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
 <!-- tableau id=p011-t200 pages=11-12 unite="(En milliers d’euros)" -->
-|  | Mesure de › périmètre | Mesure de transfert › Collectivités › territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
+|  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 287 253 | -72 680 |  | -291 000 | -76 427 |
 | Impôt sur le revenu | 1 140 000 |  |  |  | 1 140 000 |
@@ -372,7 +372,7 @@ Les mesures de périmètre ont un impact négatif sur les recettes non fiscales 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
 <!-- tableau id=p014-t198 pages=14 unite="(En millions d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 325 919 | 346 270 | 345 235 | 12 736 | -23 263 | 1 902 | -76 | 336 534 |
 | › 1 Impôt sur le revenu | 55 057 | 54 677 | 55 485 | 2 269 | 575 | 70 | 1 140 | 59 539 |
@@ -415,7 +415,7 @@ Les mesures de périmètre ont un impact négatif sur les recettes non fiscales 
 ### IMPÔT SUR LE REVENU
 
 <!-- tableau id=p017-t198 pages=17 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu | 55 057 000 | 54 677 000 | 55 485 000 | 2 269 091 | 574 909 | 70 000 | 1 140 000 | 59 539 000 |
 | 1101 Impôt sur le revenu | 55 057 000 | 54 677 000 | 55 485 000 | 2 269 091 | 574 909 | 70 000 | 1 140 000 | 59 539 000 |
@@ -680,7 +680,7 @@ des communes par zone pris en application de la loi de mobilisation pour le loge
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
 <!-- tableau id=p025-t198 pages=25 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d’émission de rôles | 6 742 000 | 8 422 000 | 7 863 040 | 42 366 | -1 873 176 |  |  | 6 032 230 |
 | 1201 Autres impôts directs perçus par voie d’émission de rôles | 6 742 000 | 8 422 000 | 7 863 040 | 42 366 | -1 873 176 |  |  | 6 032 230 |
@@ -744,7 +744,7 @@ En 2011, les autres impôts directs perçus par voie d’émission de rôles son
 ### IMPÔT SUR LES SOCIÉTÉS
 
 <!-- tableau id=p027-t198 pages=27 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur les sociétés | 49 476 195 | 50 400 000 | 52 140 000 | 3 623 957 | 436 043 | 200 000 | 254 218 | 56 654 218 |
 | 1301 Impôt sur les sociétés | 49 476 195 | 50 400 000 | 52 140 000 | 3 623 957 | 436 043 | 200 000 | 254 218 | 56 654 218 |
@@ -931,7 +931,7 @@ U.
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
 <!-- tableau id=p034-t198 pages=34 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées | 13 505 016 | 25 530 090 | 26 269 851 | 1 120 511 | -17 626 769 | 532 000 | 0 | 10 295 593 |
 | 1401 Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu | 418 650 | 460 000 | 460 000 | 16 100 | 43 000 |  |  | 519 100 |
@@ -1192,7 +1192,7 @@ En 2011, une taxe de risque systémique sur les banques est instaurée et affect
 ### TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS
 
 <!-- tableau id=p040-t198 pages=40 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure sur les produits pétroliers | 14 902 419 | 14 498 143 | 14 212 030 | 159 340 | -11 000 | 0 | -205 525 | 14 154 845 |
 | 1501 Taxe intérieure sur les produits pétroliers | 14 902 419 | 14 498 143 | 14 212 030 | 159 340 | -11 000 | 0 | -205 525 | 14 154 845 |
@@ -1278,7 +1278,7 @@ Le produit de la TIPP (hors transfert de recettes et mesure de périmètre du PL
 ### TAXE SUR LA VALEUR AJOUTÉE
 
 <!-- tableau id=p042-t198 pages=42 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la valeur ajoutée | 168 113 621 | 170 990 051 | 170 457 000 | 4 786 597 | 17 403 | 1 100 000 | -1 304 784 | 175 056 216 |
 | 1601 Taxe sur la valeur ajoutée | 168 113 621 | 170 990 051 | 170 457 000 | 4 786 597 | 17 403 | 1 100 000 | -1 304 784 | 175 056 216 |
@@ -1367,7 +1367,7 @@ Mesures de la loi de modernisation de l’économie
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
 <!-- tableau id=p045-t212 pages=45-46 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 18 122 774 | 21 752 554 | 18 808 099 | 734 077 | -4 779 940 | 0 | 39 664 | 14 801 900 |
 | 1701 Mutations à titre onéreux de créances, rentes, prix d’offices | 316 008 | 260 000 | 388 690 | 25 265 |  |  |  | 413 955 |
@@ -1780,7 +1780,7 @@ hasard
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 <!-- tableau id=p055-t198 pages=55 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 Remboursements et dégrèvements d’impôts d’État | 93 868 880 | 78 267 550 | 74 503 013 | -534 643 | -3 167 814 | 224 000 | 0 | 71 024 556 |
 | 11 Remboursements et restitutions liés à la mécanique de l’impôt | 67 282 823 | 59 162 705 | 57 239 153 | -2 135 153 | -35 039 |  |  | 55 068 961 |
@@ -2270,7 +2270,7 @@ Autres dégrèvements : 01
 <!-- tableau id=p069-t186 pages=69 unite="(En milliers d’euros)" -->
 TABLEAU RÉCAPITULATIF
 
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées | 5 287 947 | 6 868 000 | 7 889 000 | -287 079 | 0 | 299 079 | 7 901 000 |
 | 2 Produits du domaine de l’État | 1 256 849 | 1 849 000 | 1 856 000 | -16 500 | 0 | 5 500 | 1 845 000 |
@@ -2334,7 +2334,7 @@ Le produit de la ligne 26 «Divers» diminue de -0,8 Md€, la hausse des prél�
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
 <!-- tableau id=p072-t198 pages=72 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 5 287 947 | 6 868 000 | 7 889 000 | -287 079 | 0 | 299 079 | 7 901 000 |
 | 2110 Produits des participations de l’État dans des entreprises financières | 1 945 214 | 2 577 000 | 3 281 000 | -62 079 | 0 | 110 079 | 3 329 000 |
@@ -2406,7 +2406,7 @@ Pour 2011, les recettes retracées sur cette ligne devraient s’établir à 4 2
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
 <!-- tableau id=p074-t198 pages=74 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l’État | 1 256 849 | 1 849 000 | 1 856 000 | -16 500 | 0 | 5 500 | 1 845 000 |
 | 2201 Revenus du domaine public non militaire | 197 252 | 260 000 | 260 000 | 0 |  |  | 260 000 |
@@ -2520,7 +2520,7 @@ En 2011, une prévision de recette d’un même montant est retenue.
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
 <!-- tableau id=p078-t198 pages=78 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 4 920 570 | 1 154 000 | 1 261 000 | 28 000 |  |  | 1 289 000 |
 | 2301 Remboursement par l’Union européenne des frais d’assiette et de perception des impôts et taxes perçus au profit de son budget | 417 777 | 337 000 | 437 000 | 26 000 |  |  | 463 000 |
@@ -2604,7 +2604,7 @@ Effet de l'évolution spontanée 6 000
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
 <!-- tableau id=p081-t212 pages=81 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 1 886 989 | 886 000 | 1 072 000 | 42 000 |  |  | 1 114 000 |
 | 2401 Intérêts des prêts à des banques et à des Etats étrangers | 459 689 | 140 000 | 302 000 | 212 000 |  |  | 514 000 |
@@ -2728,7 +2728,7 @@ La prévision pour 2010 est maintenue au montant de 30 M€ prévu en LFI et est
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
 <!-- tableau id=p085-t198 pages=85 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 786 532 | 1 886 000 | 2 271 000 | -385 003 | 0 | -640 000 | 1 245 997 |
 | 2501 Produits des amendes de la police de la circulation et du stationnement routiers | 598 159 | 640 000 | 640 000 | 0 | 0 | -199 183 | 440 817 |
@@ -2832,7 +2832,7 @@ Pour prendre en compte les incidences de ces mesures, le montant prévu pour 201
 ### DIVERS
 
 <!-- tableau id=p088-t198 pages=88 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 4 313 320 | 2 392 000 | 4 256 000 | -778 000 |  |  | 3 478 000 |
 | 2601 Reversements de Natixis | 0 | 0 | 0 | 0 |  |  | 0 |
@@ -3100,7 +3100,7 @@ Effet de l'évolution spontanée -983 000
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
 <!-- tableau id=p097-t212 pages=97-98 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 56 203 788 | 85 880 473 | 85 387 306 | -32 482 852 |  | 0 | 2 286 706 | 55 191 160 |
 | 3101 Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement | 40 896 531 | 41 090 500 | 41 090 500 | 219 297 |  | 0 | -44 940 | 41 264 857 |
@@ -3537,7 +3537,7 @@ Le montant ouvert en projet de loi de finances initiale pour 2011 s’élève à
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE
 
 <!-- tableau id=p108-t212 pages=108 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2009 | Évaluations › initiales › pour 2010 | Évaluations › révisées › pour 2010 | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2010 › et proposées pour 2011 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2011 |
+| Désignation des recettes | Exécution › 2009 | Évaluations › initiales pour 2010 | Évaluations › révisées pour 2010 | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2010 et proposées pour 2011 › Mesures de périmètre et de transfert | Évaluations proposées pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit de l’Union européenne | 19 995 945 | 18 153 000 | 17 888 973 | 346 521 |  |  |  | 18 235 494 |
 | 3201 Prélèvement sur les recettes de l’État au profit du budget de l’Union européenne | 19 995 945 | 18 153 000 | 17 888 973 | 346 521 |  |  |  | 18 235 494 |
@@ -4442,7 +4442,7 @@ Environ 40 % des rectifications provient de la vérification de grandes entrepri
 <!-- tableau id=p162-t165 pages=162 -->
 Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros) :
 
-| Par tranche de rappels (droits nets) | Directions locales › nombre Montant |  | DIRCOFI › nombre Montant |  | Directions nationales › nombre montant |  | Total › nombre montant |  |
+| Par tranche de rappels (droits nets) | Directions locales nombre Montant |  | DIRCOFI nombre Montant |  | Directions nationales nombre montant |  | Total nombre montant |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu : |  |  |  |  |  |  |  |  |
 | › ♦ Inférieur à zéro (1) |  | -1 531 |  | -366 |  | -2 |  | -1 899 |
@@ -4901,7 +4901,7 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 <!-- tableau id=p172-t283 pages=172 unite="(Montants en millions €)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2006 à 2009.
 
-| Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2006 | 2 759 | 241 | 2 518 | a) 701 b) 562 | a) 216 b) 260 | a) 37 b) 166 | a) 19 b) 104 | a) 973 b) 1 092 | 38,6 | 453 |
@@ -4921,7 +4921,7 @@ Au 31 décembre 2009, les sommes prises en charge au cours de cette même année
 <!-- tableau id=p172-t602 pages=172 -->
 Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2006 à 2009.
 
-| Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2006 | 2 590 | 330 | 2 260 | a) 1 083 b) 101 | a) 144 b) 145 | a) 18 b) 97 | 26 46 | 1 271 389 | 56,2 | 600 |

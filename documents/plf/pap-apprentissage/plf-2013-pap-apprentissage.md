@@ -246,7 +246,7 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- tableau id=p015-t254 pages=15 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 250 000 000 |  |
@@ -259,7 +259,7 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- tableau id=p015-t416 pages=15 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 200 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 250 000 000 |  |
@@ -611,7 +611,7 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 <!-- tableau id=p026-t254 pages=26 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -623,7 +623,7 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 <!-- tableau id=p026-t416 pages=26 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -640,7 +640,7 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 <!-- tableau id=p027-t255 pages=27 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -652,7 +652,7 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 <!-- tableau id=p027-t417 pages=27 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | 355 000 000 |  |
 | 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | 5 000 000 |  |
@@ -710,7 +710,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t303 pages=30 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures › à 2013 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
 | 31/12/2012 |  |  |  |  |
 |  | 0 |  |  |  |
@@ -938,7 +938,7 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 <!-- tableau id=p037-t254 pages=37 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 900 000 | 4 000 000 | 4 900 000 |  |
@@ -951,7 +951,7 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 <!-- tableau id=p037-t437 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 900 000 | 4 000 000 | 4 900 000 |  |
@@ -969,7 +969,7 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 <!-- tableau id=p038-t255 pages=38 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 5 000 000 |  | 5 000 000 |  |
@@ -981,7 +981,7 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 <!-- tableau id=p038-t417 pages=38 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % |  | 10 000 000 | 10 000 000 |  |
 | 02 | Actions nationales de communication et de promotion de l’apprentissage | 5 000 000 |  | 5 000 000 |  |

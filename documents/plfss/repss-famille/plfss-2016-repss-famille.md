@@ -1538,7 +1538,7 @@ En l’absence d’enfant âgé de moins de 3 ans, les gains à l’emploi calcu
 <!-- tableau id=p051-t085 pages=51 -->
 Niveau de vie des familles en pourcentage du SMIC en fonction de leur revenu salarial et de leur recours au RSA activité
 
-| Revenu salarial › Configuration familiale | Aucun revenu salarial | 50% du SMIC › sans › RSA | 50% du SMIC › avec › RSA act. | 100% du SMIC › sans › RSA act. | 100% du SMIC › avec › RSA act. | 150% du SMIC › sans RSA act. | 150% du SMIC › avec › RSA | 200% du SMIC › sans RSA › act. | 200% du SMIC › avec RSA › act. |
+| Revenu salarial › Configuration familiale | Aucun revenu salarial | 50% du SMIC › sans RSA | 50% du SMIC › avec RSA act. | 100% du SMIC › sans RSA act. | 100% du SMIC › avec RSA act. | 150% du SMIC › sans RSA act. | 150% du SMIC › avec RSA | 200% du SMIC › sans RSA act. | 200% du SMIC › avec RSA act. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | act. |  |  |  |  | act. |  |  |
 | › Personne seule | 64% | 74% | 91% | 107% | 107% | 140% | n. e. | 184% | n. e. |
@@ -1604,7 +1604,7 @@ Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la
 <!-- tableau id=p056-t206 pages=56 -->
 Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2014 comme suit :
 
-|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Avant prise › en compte | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact › supplémen- | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact › supplémen- | Ni d | Ni d › veau e vie de › référence › médian |  | Impact des prestations › Impact des | Impact des prestations | Impact des prestations › Impact › supplémen- › taire des aides | Niveau de vie final médian | Objectif |
+|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Avant prise en compte | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen- | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémen- | Ni d | Ni d › veau e vie de référence médian |  | Impact des prestations › Impact des | Impact des prestations | Impact des prestations › Impact supplémen-taire des aides | Niveau de vie final médian | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | du |  | taire du |  | taire de la |  | après |  | prestations |  | au logement, |  |  |
 |  |  |  | quotient |  | quotient |  | PPE et de la |  | impôt |  | familiales |  | des minima |  |  |
@@ -1703,7 +1703,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p059-t314 pages=59 -->
 Rapport inter-déciles des distributions de niveaux de vie avant et après transferts (D9/D1)
 
-|  | couples | couples › avec 1 enfant | couples | couples › avec 2 › enfants | couples | couples › avec 3 enfants › ou plus |  | parent isolé | Objectif |
+|  | couples | couples › avec 1 enfant | couples | couples › avec 2 enfants | couples | couples › avec 3 enfants ou plus |  | parent isolé | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de vie primaire | 3,7 |  | 4,3 |  | 8,1 |  | 268,6 |  |  |
 | Après IR sans quotient familial Après IR y.c. quotient familial Après PPE et TH | 3,3 3,4 3,4 |  | 3,8 3,9 3,9 |  | 7,2 7,7 7,4 |  | 255,8 259,9 254,9 |  |  |
@@ -2007,7 +2007,7 @@ La deuxième partie vise à prendre en compte l’impact des disparitions de pla
 Ainsi, au total pour les deux premières années de la COG, la variation du nombre de solutions d'accueil par création nette de places physiques en équipement relevant de la prestation de service unique est de 18 600 : 8 700 en 2013 et 9 900 en 2014. Comme la cible fixée est de 66 000 places nettes créées à horizon de 2017 dont 27 700 pour les années 2013-2014, le taux de réalisation de cette cible est de 67 %.
 
 <!-- tableau id=p069-t429 pages=69 -->
-|  | Décomposition de la création nette de › solutions d'accueil en EAJE |  | 2009 à › 2012 |  | 2013 |  | 2014 (p) |  | Taux de › réalisation › 2013-2014 (p) | Objectif › 2013-2014 | Objectif › 2013-2017 |
+|  | Décomposition de la création nette de solutions d'accueil en EAJE |  | 2009 à 2012 |  | 2013 |  | 2014 (p) |  | Taux de réalisation › 2013-2014 (p) | Objectif › 2013-2014 | Objectif › 2013-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Variation du nombre de solutions d'accueil par création nette de places physiques en équipement relevant de la prestation de service unique |  | 28 000 |  | 8 700 |  | 9 900 |  | 67% | 27 700 | 66 000 |
 |  | Créations brutes de places physiques |  | 43 700 |  | 13 700 |  | 14 300 |  |  |  |  |

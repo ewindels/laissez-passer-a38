@@ -2950,7 +2950,7 @@ La place du SSR dans le parcours de soins mérité d’être mieux définie, not
 <!-- tableau id=p143-t188 pages=143 -->
 Tableau n° 10 : taux de taxation, montants perçus et affectations des contributions sur les boissons sucrées et édulcorées
 
-|  | Année de › taxation | Taux de taxation | Montant perçu › sucrées | Montant perçu › édulcorées |  | Affectation des › contributions |
+|  | Année de taxation | Taux de taxation | Montant perçu › sucrées | Montant perçu › édulcorées |  | Affectation des contributions |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2012 |  | 7,16€/hl | 265 087 258 € | 58 420 156 € | pour moitié à la CNAMTS |  |
 | 2013 |  | 7,31€/hl | 306 345 025 € | 60 279 432 € | 2° de l’article L. 722-8 code rural |  |

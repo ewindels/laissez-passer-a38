@@ -468,7 +468,7 @@ L’utilisation systématique d’une mesure de fongibilité asymétrique pour g
 <!-- tableau id=p023-t272 pages=23 -->
 Tableau n° 5 : Exécution budgétaire en AE/CP
 
-|  | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles › (a) | Autorisations d'engagement (AE) en M€ › Crédits › consommés (b) |
+|  | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 22 542,64 | 22 568,18 | 22 549,13 |
 | 141 | 2nd degré public | 33 193,17 | 33 241,83 | 33 203,50 |
@@ -481,7 +481,7 @@ Tableau n° 5 : Exécution budgétaire en AE/CP
 <!-- /tableau -->
 
 <!-- tableau id=p023-t398 pages=23 -->
-|  | Programmes | Crédits de › LFI | Crédits disponibles | paiement (CP) en M€ › Crédits disponibles › (a) | paiement (CP) en M€ › Crédits › consommés (b) |
+|  | Programmes | Crédits de LFI | Crédits disponibles | paiement (CP) en M€ › Crédits disponibles (a) | paiement (CP) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 22 542,64 |  | 22 568,68 | 22 549,35 |
 | 141 | 2nd degré public | 33 193,17 |  | 33 243,06 | 33 204,04 |
