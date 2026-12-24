@@ -1004,7 +1004,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p040-t274 pages=40 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 100101 Déduction des versements effectués en vue de la retraite mutualiste du combattant
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 44 | 44 | 44 |
 <!-- /tableau -->
@@ -1027,7 +1027,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p040-t470 pages=40 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 100102 Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine et non productifs de revenus
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -1050,7 +1050,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p040-t657 pages=40 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 100105 Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -1076,7 +1076,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t158 pages=41 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 100114 Déduction des travaux de grosses réparations supportés par les nus-propriétaires dans le cas de démembrements de propriété consécutifs à une succession ou une donation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 13 | 3 | - |
 <!-- /tableau -->
@@ -1101,7 +1101,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t357 pages=41 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 100201 Abattement en faveur des personnes âgées ou invalides de condition modeste
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 369 | 385 | 393 |
 <!-- /tableau -->
@@ -1124,7 +1124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t545 pages=41 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 100202 Abattement en faveur des contribuables ayant des enfants mariés ou chargés de famille rattachés à leur foyer fiscal
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 4 | 4 |
 <!-- /tableau -->
@@ -1154,7 +1154,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t181 pages=42 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110102 Demi-part supplémentaire pour les contribuables vivant seuls ayant eu à titre exclusif ou principal, en vivant seuls, la charge d'enfants pendant au moins cinq ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 600 | 610 | 615 |
 <!-- /tableau -->
@@ -1177,7 +1177,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t369 pages=42 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110103 Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 74 ans titulaires de la carte du combattant
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 560 | 540 | 540 |
 <!-- /tableau -->
@@ -1200,7 +1200,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t556 pages=42 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110104 Demi-part supplémentaire pour les contribuables invalides
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 433 | 450 | 450 |
 <!-- /tableau -->
@@ -1226,7 +1226,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t133 pages=43 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110107 Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 115 | 110 | 110 |
 <!-- /tableau -->
@@ -1249,7 +1249,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t330 pages=43 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110109 Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 146 | 150 | 150 |
 <!-- /tableau -->
@@ -1272,7 +1272,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t518 pages=43 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110110 Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 670 | 650 | 650 |
 <!-- /tableau -->
@@ -1297,7 +1297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t717 pages=43 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110201 Réduction d'impôt au titre des dons
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 518 | 1 500 | 1 500 |
 <!-- /tableau -->
@@ -1326,7 +1326,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t217 pages=44 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110202 Crédit d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés et aux associations professionnelles nationales de militaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 152 | 152 | 152 |
 <!-- /tableau -->
@@ -1349,7 +1349,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t396 pages=44 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110203 Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 184 | 1 200 | 1 200 |
 <!-- /tableau -->
@@ -1372,7 +1372,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t574 pages=44 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110205 Réduction d'impôt au titre des primes des contrats de rente survie et des contrats d'épargne handicap
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -1398,7 +1398,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t160 pages=45 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110210 Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2020, dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises.
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 94 | 70 | 72 |
 <!-- /tableau -->
@@ -1421,7 +1421,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t339 pages=45 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110211 Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 80 | 89 | 90 |
 <!-- /tableau -->
@@ -1444,7 +1444,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t535 pages=45 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110213 Réduction d'impôt au titre des frais de dépendance et d'hébergement pour les personnes dépendantes accueillies en établissement spécialisé
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 325 | 302 | 315 |
 <!-- /tableau -->
@@ -1467,7 +1467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t714 pages=45 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110215 Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 173 | 173 | 175 |
 <!-- /tableau -->
@@ -1496,7 +1496,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t217 pages=46 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110216 Réduction d'impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME [européennes]
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 58 | 50 | 51 |
 <!-- /tableau -->
@@ -1519,7 +1519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t396 pages=46 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110218 Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation (FCPI)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 43 | 31 | 32 |
 <!-- /tableau -->
@@ -1542,7 +1542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t582 pages=46 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110221 Réduction d'impôt au titre des investissements dans le secteur du tourisme
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | - |
 <!-- /tableau -->
@@ -1568,7 +1568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t133 pages=47 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110222 Crédit d'impôt pour la transition énergétique
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 948 | 1 135 | 1 100 |
 <!-- /tableau -->
@@ -1591,7 +1591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t321 pages=47 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110223 Réduction d'impôt au titre de la prestation compensatoire versée sous forme d'argent ou d'attributions de biens ou de droits ou sous forme de capital se substituant à des rentes
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 54 | 48 | 49 |
 <!-- /tableau -->
@@ -1614,7 +1614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t509 pages=47 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110224 Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 352 | 313 | 313 |
 <!-- /tableau -->
@@ -1637,7 +1637,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t697 pages=47 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110226 Réduction d'impôt sur le revenu pour investissements et cotisations d'assurance de bois et forêts jusqu'au 31 décembre 2020
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -1666,7 +1666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t201 pages=48 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110228 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 24 | 15 | 15 |
 <!-- /tableau -->
@@ -1689,7 +1689,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t389 pages=48 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110229 Réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1712,7 +1712,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t568 pages=48 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110236 Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 64 | 50 | 52 |
 <!-- /tableau -->
@@ -1738,7 +1738,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t142 pages=49 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110238 Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1761,7 +1761,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t330 pages=49 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110239 Réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1784,7 +1784,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t517 pages=49 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110240 Crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 18 | 18 | 18 |
 <!-- /tableau -->
@@ -1807,7 +1807,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t722 pages=49 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110241 Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1836,7 +1836,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t216 pages=50 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110242 Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 165 | 160 | 160 |
 <!-- /tableau -->
@@ -1859,7 +1859,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t413 pages=50 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110244 Réduction d'impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2020, au capital de sociétés anonymes agréées ayant pour seule activité le financement d’oeuvres cinématographiques ou audiovisuelles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 29 | 29 | 29 |
 <!-- /tableau -->
@@ -1882,7 +1882,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t601 pages=50 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110245 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) investis dans les entreprises corses
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 35 | 21 | 22 |
 <!-- /tableau -->
@@ -1908,7 +1908,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t142 pages=51 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110246 Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017: pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 725 | 4 945 | 5 175 |
 <!-- /tableau -->
@@ -1931,7 +1931,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t330 pages=51 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110247 Crédit d'impôt sur le revenu au titre des intérêts d'emprunt supportés à raison de l'acquisition ou de la construction de l'habitation principale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 48 | 5 | ε |
 <!-- /tableau -->
@@ -1954,7 +1954,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t518 pages=51 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110248 Réduction d'impôt sur le revenu au titre des travaux de conservation ou de restauration d'objets mobiliers classés monuments historiques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -1977,7 +1977,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t715 pages=51 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110249 Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 31 | 26 | 26 |
 <!-- /tableau -->
@@ -2006,7 +2006,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t217 pages=52 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110250 Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 178 | 156 | 157 |
 <!-- /tableau -->
@@ -2029,7 +2029,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t414 pages=52 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110251 Réduction d'impôt sur le revenu en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans les zones présentant un déséquilibre entre l'offre et la demande de logements (sous conditions de loyer) : Dispositif SCELLIER
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 748 | 700 | 700 |
 <!-- /tableau -->
@@ -2052,7 +2052,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t630 pages=52 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110252 Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 374 | 350 | 350 |
 <!-- /tableau -->
@@ -2078,7 +2078,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t142 pages=53 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110256 Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 148 | 68 | 70 |
 <!-- /tableau -->
@@ -2101,7 +2101,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t330 pages=53 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110257 Réduction d'impôt sur le revenu au titre des dépenses réalisées sur certains espaces naturels en vue du maintien et de la protection du patrimoine naturel
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2124,7 +2124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t518 pages=53 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110258 Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER OUTRE-MER
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -2147,7 +2147,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t715 pages=53 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110259 Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 17 | 17 | 17 |
 <!-- /tableau -->
@@ -2176,7 +2176,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t217 pages=54 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110260 Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité investis dans des sociétés qui exercent leurs activités dans les départements et collectivités d’outre-mer (FIPOM)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 8 | 6 | 6 |
 <!-- /tableau -->
@@ -2199,7 +2199,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t396 pages=54 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110261 Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 555 | 784 | 1 009 |
 <!-- /tableau -->
@@ -2222,7 +2222,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t584 pages=54 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110262 Crédit d'impôt sur le revenu pour travaux forestiers et rémunérations versées pour la réalisation de contrats de gestion de bois et forêts jusqu'au 31 décembre 2020
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 | 4 | 4 |
 <!-- /tableau -->
@@ -2248,7 +2248,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t133 pages=55 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110263 Réduction d'impôt accordée au titre des souscriptions en numéraire au capital d'entreprises de presse
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2271,7 +2271,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t321 pages=55 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110264 Réduction d’impôt sur le revenu au titre des travaux de réhabilitation effectués dans une résidence de tourisme classée
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2294,7 +2294,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t500 pages=55 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110265 Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | 2 |
 <!-- /tableau -->
@@ -2322,7 +2322,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t174 pages=56 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110302 Réduction, dans la limite d’un certain montant, pour les contribuables des départements d’outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane et à Mayotte) et de la retenue à la source sur les traitements, salaires, pensions et rentes viagères, servis à des personnes domiciliées fiscalement hors de France lorsque ces revenus proviennent de ces départements (8 % et 14,4 % au lieu de 12 % et 20 %)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 428 | 362 | 362 |
 <!-- /tableau -->
@@ -2345,7 +2345,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t370 pages=56 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110307 Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2368,7 +2368,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t572 pages=56 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 110308 Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -2398,7 +2398,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t181 pages=57 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120101 Exonération du salaire différé de l'héritier d'un exploitant agricole ayant cessé de participer directement et gratuitement à l'exploitation avant le 1er juillet 2014
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2421,7 +2421,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t368 pages=57 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120104 Exonération du traitement attaché à la légion d'honneur et à la médaille militaire
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2444,7 +2444,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t556 pages=57 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120108 Exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement, volontaire ou par défaut, aux plans d'épargne salariale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 740 | 1 785 | 1 785 |
 <!-- /tableau -->
@@ -2467,7 +2467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t744 pages=57 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120109 Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 465 | 470 | 470 |
 <!-- /tableau -->
@@ -2496,7 +2496,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t237 pages=58 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120111 Exonération de la participation des employeurs au financement des titres-restaurant
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 390 | 400 | 400 |
 <!-- /tableau -->
@@ -2519,7 +2519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t425 pages=58 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120112 Exonération de la contribution patronale et de la participation financière du comité d'entreprise et des organismes à caractère social au financement des chèques vacances
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -2542,7 +2542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t613 pages=58 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120113 Exonération partielle de la prise en charge par l'employeur, une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 145 | 145 | 145 |
 <!-- /tableau -->
@@ -2568,7 +2568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t133 pages=59 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120116 Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -2591,7 +2591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t321 pages=59 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120117 Exonération totale pour les prestations et rentes viagères servies aux victimes d'accidents du travail et de maladies professionnelles et à hauteur de 50 % pour les indemnités temporaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 415 | 430 | 450 |
 <!-- /tableau -->
@@ -2614,7 +2614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t509 pages=59 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120121 Exonération des primes et indemnités versées par l'Etat aux agents publics et aux salariés dans le cadre de la délocalisation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -2637,7 +2637,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t687 pages=59 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120123 Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 56 | 56 | 56 |
 <!-- /tableau -->
@@ -2666,7 +2666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p060-t178 pages=60 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120124 Exonération totale ou partielle des sommes versées aux salariés détachés à l'étranger
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 139 | 139 | 139 |
 <!-- /tableau -->
@@ -2689,7 +2689,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p060-t394 pages=60 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120126 Exonération de la retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie (harkis) et à leurs veuves ainsi que de l'allocation viagère servie aux conjoints et ex-conjoints, survivants de harkis, moghaznis et personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 170 | 165 | 160 |
 <!-- /tableau -->
@@ -2712,7 +2712,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p060-t590 pages=60 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120127 Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 74 | 77 | 81 |
 <!-- /tableau -->
@@ -2738,7 +2738,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t133 pages=61 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120128 Exonération de la rente viagère lorsqu'un PEA ou un PEP se dénoue après 8 ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2761,7 +2761,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t321 pages=61 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120129 Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (art. L. 5141-2 du code du travail)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2785,7 +2785,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t542 pages=61 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120131 Exonération temporaire des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l'exercice d'une activité professionnelle en France (primes d'impatriation), de la fraction de leur rémunération correspondant à l'activité exercée à l'étranger et de la rémunération des salariés et dirigeants de la Chambre de commerce internationale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 173 | 177 | 178 |
 <!-- /tableau -->
@@ -2808,7 +2808,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t730 pages=61 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120132 Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 332 | 335 | 335 |
 <!-- /tableau -->
@@ -2837,7 +2837,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t222 pages=62 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120133 Exonération des indemnités versées aux victimes de l'amiante
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -2860,7 +2860,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t410 pages=62 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120134 Exonération de l'aide financière versée par l'employeur ou par le comité d'entreprise en faveur des salariés afin de financer des services à la personne
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 28 | 28 | 28 |
 <!-- /tableau -->
@@ -2883,7 +2883,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t608 pages=62 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120137 Exonération d'impôt sur le revenu de l'avantage correspondant à la remise gratuite par l'employeur aux salariés de matériels informatiques (et logiciels liés) entièrement amortis, dans la limite d'un prix de revient global annuel de 2 000 €
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | - | - |
 <!-- /tableau -->
@@ -2909,7 +2909,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t142 pages=63 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120138 Exonération sous plafond des indemnités reçues par les salariés en cas de rupture conventionnelle du contrat de travail (ou dispositifs assimilés)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 300 | 315 | 320 |
 <!-- /tableau -->
@@ -2932,7 +2932,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t330 pages=63 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120139 Exonération des sommes correspondant à des jours de congés non-pris ou prélevées sur un compte épargne-temps (CET) pour alimenter un PERCO, dans la limite de dix jours par an
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -2955,7 +2955,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t509 pages=63 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120140 Exonération du pécule modulable d'incitation au départ des militaires
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 | 4 | 3 |
 <!-- /tableau -->
@@ -2978,7 +2978,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t697 pages=63 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120141 Exonération de l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3007,7 +3007,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t212 pages=64 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120142 Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d'hospitalisation ou d'hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3030,7 +3030,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t390 pages=64 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120143 Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3053,7 +3053,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t595 pages=64 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120144 Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 27 | 31 | 28 |
 <!-- /tableau -->
@@ -3079,7 +3079,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t142 pages=65 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120145 Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 11 | 12 |
 <!-- /tableau -->
@@ -3102,7 +3102,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t330 pages=65 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120146 Exonération de l’impôt sur le revenu dans une limite annuelle égale à 5 000 € des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | 1 030 | 1 880 |
 <!-- /tableau -->
@@ -3127,7 +3127,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t529 pages=65 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120201 Exonération de l'allocation logement et de l'aide personnalisée au logement
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 63 | 60 | 60 |
 <!-- /tableau -->
@@ -3150,7 +3150,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t726 pages=65 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120202 Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, de la prestation d'accueil du jeune enfant
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 902 | 1 916 | 1 916 |
 <!-- /tableau -->
@@ -3179,7 +3179,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t222 pages=66 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120203 Exonération des allocations, indemnités et prestations d'assistance et d'assurance
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -3202,7 +3202,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t401 pages=66 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120204 Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 420 | 430 | 440 |
 <!-- /tableau -->
@@ -3225,7 +3225,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t580 pages=66 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120205 Exonération de l'allocation personnalisée d'autonomie (APA)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 118 | 118 | 118 |
 <!-- /tableau -->
@@ -3251,7 +3251,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t142 pages=67 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120206 Exonération de la prestation de compensation servie aux personnes handicapées en application de l'article L. 245-1 du code de l'action sociale et des familles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 77 | 80 | 80 |
 <!-- /tableau -->
@@ -3274,7 +3274,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t321 pages=67 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120207 Exonération de la prime forfaitaire pour reprise d'activité prévue à l'article L.5425-3 du code du travail
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | - | - |
 <!-- /tableau -->
@@ -3299,7 +3299,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t529 pages=67 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120301 Déduction des intérêts d'emprunt contractés par les salariés et les gérants de sociétés pour souscrire au capital d'une société nouvelle qui les emploie
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3322,7 +3322,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t717 pages=67 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120306 Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | - | - |
 <!-- /tableau -->
@@ -3353,7 +3353,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t228 pages=68 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120401 Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 376 | 4 383 | 4 515 |
 <!-- /tableau -->
@@ -3376,7 +3376,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t425 pages=68 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120402 Abattements des articles 150-0 D ou 150-0 D ter du CGI au gain d'acquisition d'actions gratuites dont l'autorisation d'attribution par l'assemblée générale intervient du 8 août 2015 au 31 décembre 2017 et abattement de 50 % (ou le cas échéant de l’article 150-0 D ter) lorsque cette autorisation d’attribution intervient à compter du 1er janvier 2018.
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 7 | nc |
 <!-- /tableau -->
@@ -3401,7 +3401,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t633 pages=68 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120501 Régime spécial d'imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants et L. 423-1 et suivants du code de l'action sociale et des familles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 300 | 300 | 300 |
 <!-- /tableau -->
@@ -3427,7 +3427,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t142 pages=69 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120503 Imposition, sous certaines conditions, aux taux forfaitaires de 41%, 30 % ou 18 % des gains de levée d'options de souscription ou d'achat d'actions attribuées avant le 28 septembre 2012
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 63 | nc | nc |
 <!-- /tableau -->
@@ -3450,7 +3450,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t356 pages=69 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120504 Imposition au taux forfaitaire de 19 % des gains nets provenant de la cession des titres souscrits en exercice des bons de parts de créateur d'entreprise attribués jusqu’au 31 décembre 2017 et au taux forfaitaire de 12,8 %, après application le cas échéant de l’abattement de l’article 150-0 D ter du CGI, pour les bons attribués à compter du 1er janvier 2018.
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 32 | nc | nc |
 <!-- /tableau -->
@@ -3473,7 +3473,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t552 pages=69 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120506 Imposition au taux forfaitaire de 30 % de l'avantage (« gain d'acquisition ») résultant de l'attribution d'actions gratuites avant le 28 septembre 2012
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 31 | nc | nc |
 <!-- /tableau -->
@@ -3499,7 +3499,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t151 pages=70 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120507 Etalement sur quatre ans de l'imposition du montant des droits transférés d'un compte épargne-temps vers un plan d'épargne pour la retraite collectif (PERCO) ou d'un plan d'épargne entreprise investi en titres de l'entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3522,7 +3522,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t356 pages=70 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120508 Prélèvement libératoire, sur option, au taux de 7,5% sur les prestations de retraite servies sous forme de capital à compter de 2011. Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire avant 2011
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 148 | 129 | 132 |
 <!-- /tableau -->
@@ -3545,7 +3545,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t552 pages=70 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 120509 Etalement sur quatre ans de l'imposition du montant des primes versées par l'Etat aux sportifs médaillés aux Jeux olympiques et paralympiques et à leur guide
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  | ε | ε |
 <!-- /tableau -->
@@ -3575,7 +3575,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t181 pages=71 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130101 Exonération d’impôt sur le revenu au titre des revenus fonciers pour les associés personnes physiques des SCI d’accession progressive à la propriété
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3600,7 +3600,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t380 pages=71 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130201 Déduction des dépenses de réparations et d'amélioration
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 840 | nc | nc |
 <!-- /tableau -->
@@ -3623,7 +3623,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t576 pages=71 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130203 Déduction spécifique sur les revenus des logements loués sous conditions de loyer et de ressources du locataire : Dispositif BESSON ancien
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 41 | nc | nc |
 <!-- /tableau -->
@@ -3649,7 +3649,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t142 pages=72 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130204 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 44 | 44 | 44 |
 <!-- /tableau -->
@@ -3672,7 +3672,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t338 pages=72 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130207 Modalités dérogatoires de prise en charge, à l'exclusion des intérêts d'emprunt, des dépenses des restauration immobilière des monuments historiques et assimilés - Dispositif "Ancien Malraux"
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | - | - |
 <!-- /tableau -->
@@ -3695,7 +3695,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t534 pages=72 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130208 Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 192 | nc | - |
 <!-- /tableau -->
@@ -3718,7 +3718,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t739 pages=72 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130209 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 1er janvier 1999) pour les investissements réalisés jusqu'au 3 avril 2003 : Dispositif BESSON neuf
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 5 | - |
 <!-- /tableau -->
@@ -3747,7 +3747,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t254 pages=73 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130211 Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu'en 2009 et SCELLIER ZRR à compter de 2009
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -3770,7 +3770,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t441 pages=73 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130213 Déduction des dépenses d'amélioration afférentes aux propriétés non bâties
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3793,7 +3793,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t637 pages=73 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130214 Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 51 | 51 | 51 |
 <!-- /tableau -->
@@ -3819,7 +3819,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t142 pages=74 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130215 Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH : Dispositif BORLOO ancien
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 62 | 62 | 62 |
 <!-- /tableau -->
@@ -3842,7 +3842,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t338 pages=74 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130217 Déduction des intérêts d'emprunt supportés par les nus-propriétaires de logements dont l'usufruit est détenu temporairement par un bailleur social (opérations "d'usufruit locatif social")
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -3865,7 +3865,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t534 pages=74 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130218 Déduction spécifique sur les revenus fonciers des logements donnés en location dans le cadre d’une convention ANAH : dispositif COSSE
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 25 | 38 |
 <!-- /tableau -->
@@ -3893,7 +3893,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t165 pages=75 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 130302 Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine (immeubles bâtis)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 62 | 62 | 62 |
 <!-- /tableau -->
@@ -3921,7 +3921,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t452 pages=75 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140101 Exonération des intérêts et primes versés dans le cadre de l'épargne logement
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 854 | 437 | 441 |
 <!-- /tableau -->
@@ -3944,7 +3944,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t631 pages=75 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140102 Exonération des intérêts des livrets A
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 277 | 153 | 163 |
 <!-- /tableau -->
@@ -3970,7 +3970,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t133 pages=76 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140103 Exonération des intérêts des livrets bleus
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 30 | 16 | 16 |
 <!-- /tableau -->
@@ -3993,7 +3993,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t312 pages=76 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140104 Exonération des intérêts des livrets de développement durable
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 127 | 69 | 72 |
 <!-- /tableau -->
@@ -4016,7 +4016,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t490 pages=76 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140105 Exonération des intérêts des livrets d'épargne populaire
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 30 | 16 | 15 |
 <!-- /tableau -->
@@ -4039,7 +4039,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t669 pages=76 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140106 Exonération des intérêts des livrets jeune
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 11 | 5 | 5 |
 <!-- /tableau -->
@@ -4068,7 +4068,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t173 pages=77 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140107 Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4091,7 +4091,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t352 pages=77 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140109 Exonération des revenus provenant de l'épargne salariale (participation et plan d'épargne salariale)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 300 | 290 | 290 |
 <!-- /tableau -->
@@ -4114,7 +4114,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t530 pages=77 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140110 Exonération des intérêts des livrets d'épargne entreprise
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -4137,7 +4137,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t709 pages=77 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140117 Exonération des dividendes capitalisés sur un plan d'épargne en actions
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 165 | nc | nc |
 <!-- /tableau -->
@@ -4166,7 +4166,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t217 pages=78 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140119 Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 596 | 1 464 | 1 466 |
 <!-- /tableau -->
@@ -4189,7 +4189,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t405 pages=78 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140120 Exonération des produits attachés à certains contrats d'assurance investis en actions ouverts avant le 1er janvier 2014
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4212,7 +4212,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t593 pages=78 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140121 Exonération du prélèvement libératoire pour les produits des emprunts contractés hors de France et pour les intérêts des obligations et des titres de créances négociables souscrits par un non-résident
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4238,7 +4238,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t142 pages=79 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140122 Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 17 | 7 | 7 |
 <!-- /tableau -->
@@ -4261,7 +4261,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t321 pages=79 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140123 Exonération des produits des plans d'épargne populaire
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 252 | 91 | 89 |
 <!-- /tableau -->
@@ -4284,7 +4284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t509 pages=79 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140124 Exonération des dividendes perçus par l'associé unique d'une société unipersonnelle d'investissement à risque (SUIR)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4307,7 +4307,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t695 pages=79 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140125 Exonération des intérêts des prêts familiaux
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | - | - |
 <!-- /tableau -->
@@ -4336,7 +4336,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t202 pages=80 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140126 Exonération temporaire à hauteur de 50 % des revenus de capitaux mobiliers perçus à l'étranger par des personnes physiques impatriées
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -4359,7 +4359,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t390 pages=80 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140127 Exonération des intérêts des sommes inscrites sur un compte épargne d'assurance pour la forêt (CEAF) ouverts jusqu'au 31 décembre 2013
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  |  |
 <!-- /tableau -->
@@ -4384,7 +4384,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t597 pages=80 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140308 Barème progressif à l'impôt sur le revenu ou prélèvement forfaitaire libératoire
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4410,7 +4410,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t142 pages=81 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 140309 Mécanisme d’imputation de la perte en capital subie en cas de non-remboursement de prêts participatifs ou de minibons exclusivement sur les intérêts d’autres prêts participatifs ou d’autres minibons
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 2 |
 <!-- /tableau -->
@@ -4437,7 +4437,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t424 pages=81 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150114 Exonération de la première cession d'un logement en France par des personnes physiques non résidentes de France, ressortissantes d'un Etat membre de l'Espace économique européen (EEE), dans la limite de 150 000 € de plus-value nette imposable
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4460,7 +4460,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t612 pages=81 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150117 Exonération des plus-values de cession réalisées par des titulaires de pensions de vieillesse ou de la carte « mobilité inclusion » portant la mention « invalidité », sous conditions de revenus et de patrimoine
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4486,7 +4486,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t151 pages=82 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150118 Exonération des plus-values immobilières au titre des cessions d’immeubles au profit d’organismes en charge du logement social ou, sous conditions, à tout cessionnaire prenant l’engagement de construire des logements sociaux, réalisées du 1er janvier 2014 au 31 décembre 2020
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4509,7 +4509,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t348 pages=82 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150119 Exonération des plus-values immobilières au titre des cessions d'immeubles au profit des collectivités territoriales ou de certains établissements publics et sociétés en vue de leur cession par ceux-ci à des organismes en charge du logement social, réalisées du 1er janvier 2014 au 31 décembre 2020
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4532,7 +4532,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t546 pages=82 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150120 Exonération des plus-values immobilières au titre de la première cession d'un logement sous condition de remploi par le cédant d'une fraction du prix de cession à l'acquisition ou la construction d'un logement affecté à son habitation principale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -4555,7 +4555,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t733 pages=82 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150121 Exonération des plus-values immobilières réalisées par les personnes âgées ou handicapées à l'occasion de la cession de leur ancienne résidence principale avant leur entrée dans un établissement médicalisé
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4586,7 +4586,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t261 pages=83 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150201 Abattements exceptionnels de 25% ou de 30% applicables, sous conditions, aux plus-values de cession de biens immobiliers bâtis destinés à la démolition en vue de la reconstruction de logements réalisées du 1er septembre 2014 au 31 décembre 2017
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 20 | - | - |
 <!-- /tableau -->
@@ -4609,7 +4609,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t457 pages=83 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150203 Abattement exceptionnel de 30% applicable, sous conditions, aux plus-values de cession de terrains à bâtir, réalisées du 1er septembre 2014 au 31 décembre 2017
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 30 | - | - |
 <!-- /tableau -->
@@ -4632,7 +4632,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t654 pages=83 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150209 Abattement exceptionnel de 70% ou de 85% applicable, sous conditions, aux plus-values de cession de terrains à bâtir ou d'immeubles bâtis destinés à la démolition, en vue de la construction de logements, en zones A et A bis, réalisées du 1er janvier 2018 au 31 décembre 2022
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4660,7 +4660,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t188 pages=84 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150403 Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité en cas de vente aux musées bénéficiaires de l'appellation "musée de France" ou aux services d'archives et bibliothèques de l'Etat, d'une collectivité territoriale ou d'une autre personne publique
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4683,7 +4683,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t376 pages=84 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150405 Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets d'art, de collection et d'antiquité réalisées par des non-résidents
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4706,7 +4706,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t563 pages=84 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150406 Exonération temporaire des plus-values de cession d'un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l'habitation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4734,7 +4734,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t159 pages=85 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150515 Abattement fixe applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 387 | 130 | nc |
 <!-- /tableau -->
@@ -4757,7 +4757,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t347 pages=85 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150518 Abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d'une PME
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 239 | 134 | 120 |
 <!-- /tableau -->
@@ -4782,7 +4782,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t564 pages=85 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150701 Exonération des gains réalisés lors des cessions à titre onéreux de titres acquis dans le cadre des dispositifs d'épargne salariale (participation aux résultats de l'entreprise, plan d'épargne entreprise, actionnariat salarié régi par la loi du 27 décembre 1973)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 125 | 125 | nc |
 <!-- /tableau -->
@@ -4805,7 +4805,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t752 pages=85 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150704 Exonération des gains retirés d'opérations de bourse effectuées par les clubs d'investissement durant leur existence. Création d'un régime simplifié d'imposition
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4834,7 +4834,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t237 pages=86 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150705 Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4857,7 +4857,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t425 pages=86 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150706 Exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4880,7 +4880,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t622 pages=86 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150707 Exonération des gains de cessions de valeurs mobilières et des profits réalisés par les non-résidents sur les marchés à terme d’instruments financiers et d’options négociables, sur les bons d’option et sur les parts de fonds communs d’intervention sur les marchés à terme d’instruments financiers
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4906,7 +4906,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t142 pages=87 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150708 Exonération ou imposition à taux réduit des gains de cession de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 75 | nc | nc |
 <!-- /tableau -->
@@ -4929,7 +4929,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t330 pages=87 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150710 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4952,7 +4952,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t518 pages=87 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150712 Exonération temporaire à hauteur de 50 % des gains nets de cession de valeurs mobilières et de droits sociaux détenus à l'étranger par des personnes physiques impatriées
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | 3 | 3 |
 <!-- /tableau -->
@@ -4975,7 +4975,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t706 pages=87 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 150713 Mécanisme de report d'imposition optionnel de la plus-value de cession à titre onéreux des titres d'organismes de placements collectifs "monétaires" en cas de versement du prix dans un PEA-PME
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | nc | nc |
 <!-- /tableau -->
@@ -5008,7 +5008,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t278 pages=88 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160103 Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5033,7 +5033,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t494 pages=88 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160201 Exonération des sommes perçues dans le cadre de l'attribution du prix Nobel ou de récompenses internationales de niveau équivalent au prix Nobel dans les domaines littéraire, artistique ou scientifique
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5056,7 +5056,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t682 pages=88 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160204 Exonération d'impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 26 | 26 | 26 |
 <!-- /tableau -->
@@ -5085,7 +5085,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t188 pages=89 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160205 Exonération, dans la limite de 14,5 % d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 22 | 22 | 22 |
 <!-- /tableau -->
@@ -5108,7 +5108,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t385 pages=89 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160206 Exonération des suppléments de rétrocession d'honoraires versés aux personnes domiciliées en France qui exercent une activité libérale comme collaborateurs de professionnels libéraux au titre de leur séjour dans un autre Etat
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -5133,7 +5133,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t584 pages=89 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160301 Déduction forfaitaire au titre du groupe III déclarée par les médecins conventionnés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -5159,7 +5159,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t133 pages=90 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
@@ -5182,7 +5182,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t321 pages=90 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160303 Déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5207,7 +5207,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t520 pages=90 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 160406 Abattement de 50 % sur le bénéfice imposable des jeunes artistes de la création plastique
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5237,7 +5237,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t172 pages=91 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170103 Déduction spécifique à l'investissement
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 87 | - | - |
 <!-- /tableau -->
@@ -5260,7 +5260,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t359 pages=91 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170105 Déduction pour aléas
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 12 | - | - |
 <!-- /tableau -->
@@ -5283,7 +5283,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t545 pages=91 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170106 Déduction de précaution
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | 90 | 120 |
 <!-- /tableau -->
@@ -5308,7 +5308,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t752 pages=91 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170201 Abattement sur les bénéfices réalisés par les jeunes agriculteurs
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 38 | 42 | 32 |
 <!-- /tableau -->
@@ -5339,7 +5339,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t274 pages=92 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170306 Rattachement du revenu exceptionnel d'un exploitant agricole soumis à un régime réel d'imposition par fractions égales, aux résultats de l'exercice de sa réalisation et des six exercices suivants
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 30 | nc | nc |
 <!-- /tableau -->
@@ -5362,7 +5362,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t486 pages=92 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170307 Report d'imposition de l'indemnité destinée à couvrir les dommages causés aux récoltes par des évènements climatiques à l'exercice de constatation de cette perte
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5385,7 +5385,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t692 pages=92 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 170308 Exclusion temporaire du revenu imposable des bénéfices provenant de l'exploitation de terrains auparavant non cultivés affectés à des cultures agréées pour la détermination du revenu imposable afférent aux exploitations agricoles situées dans les DOM
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5418,7 +5418,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t273 pages=93 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 180101 Exonération de l'aide spéciale compensatrice (ou pécule de départ), allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -5441,7 +5441,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t461 pages=93 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 180102 Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5464,7 +5464,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t640 pages=93 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 180105 Exonération des produits de la vente d'électricité issue de l'énergie radiative du soleil
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5492,7 +5492,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t156 pages=94 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 180309 Imputation sur le revenu global des déficits commerciaux supportés par les loueurs en meublé qui réalisent un montant de recettes annuelles excédant 23 000 € et le montant de leurs autres revenus d'activité
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | nc | nc |
 <!-- /tableau -->
@@ -5519,7 +5519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t460 pages=94 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 190208 Exonération des plus-values professionnelles en cas de cession à titre onéreux d'une entreprise individuelle ou d'une activité par une société de personnes ou en cas de cessation d'un office d'avoué dans le cadre du départ à la retraite du cédant ou de l'associé de la société cédante
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 106 | 77 | nc |
 <!-- /tableau -->
@@ -5542,7 +5542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t638 pages=94 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 190211 Exonérations des sommes perçues dans le cadre de l'attribution du prix "French Tech Ticket"
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5568,7 +5568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t142 pages=95 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 190212 Exonérations des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 18 | nc | nc |
 <!-- /tableau -->
@@ -5600,7 +5600,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t296 pages=96 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200214 Amortissements accélérés des robots acquis par des PME
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
@@ -5623,7 +5623,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t483 pages=96 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200215 Amortissement accéléré sur 24 mois des équipements de fabrication additive(imprimantes 3D)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | - |
 <!-- /tableau -->
@@ -5646,7 +5646,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t679 pages=96 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200216 Majoration du taux d’amortissement dégressif pour certains matériels des entreprises de première transformation du bois
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | - | - |
 <!-- /tableau -->
@@ -5675,7 +5675,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t196 pages=97 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200217 Amortissement exceptionnel des bâtiments d'élevage et des matériels et installations destinés au stockage des effluents d'élevage égal à 40% du prix de revient des biens réparti linéairement sur cinq ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 | 8 | 8 |
 <!-- /tableau -->
@@ -5700,7 +5700,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t411 pages=97 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200302 Crédit d'impôt en faveur de la recherche
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 200 | 6 500 | 6 500 |
 <!-- /tableau -->
@@ -5723,7 +5723,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t598 pages=97 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200307 Application du taux réduit d'imposition aux répartitions d'actifs effectuées par des fonds communs de placement à risques (FCPR) dont le portefeuille est composé de manière prépondérante de titres de sociétés non cotées
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5749,7 +5749,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t133 pages=98 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200310 Crédit d'impôt en faveur de l'innovation
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 190 | 195 | 200 |
 <!-- /tableau -->
@@ -5774,7 +5774,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t349 pages=98 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200403 Déduction exceptionnelle de 40% en faveur des entreprises investissant dans des équipements de réfrigération et de traitement de l’air utilisant des fluides autres que les hydrofluorocarbures (HFC)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
@@ -5797,7 +5797,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t545 pages=98 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200405 Déduction exceptionnelle en faveur de l’investissement des PME de commerce de détail de gazole non routier dans des installations de stockage, matériels de manutention et de distribution de gazole
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -5823,7 +5823,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t142 pages=99 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200401 Déduction exceptionnelle de 40% du prix de revient de certains biens limitativement énumérés, pratiquée sur la durée normale d'utilisation du bien
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 750 | 740 | 715 |
 <!-- /tableau -->
@@ -5846,7 +5846,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t347 pages=99 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200402 Déduction exceptionnelle de 40 % en faveur des acquisitions, réalisées entre le 1er janvier 2016 et jusqu’au 31 décembre 2021, de véhicules de 3,5 tonnes et plus fonctionnant au gaz naturel ou au biométhane, ou exclusivement au carburant ED95
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 8 | 13 | 26 |
 <!-- /tableau -->
@@ -5869,7 +5869,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t543 pages=99 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 200404 Déduction exceptionnelle en faveur de l’investissement des entreprises utilisatrices d’engins fonctionnant au GNR dans l’acquisition de matériels fonctionnant avec des carburants alternatifs
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -5899,7 +5899,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t185 pages=100 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210102 Amortissement exceptionnel des logiciels acquis par les entreprises
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 12 | ε | - |
 <!-- /tableau -->
@@ -5924,7 +5924,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t384 pages=100 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210203 Déduction sur cinq ans du prix d'acquisition des oeuvres originales d'artistes vivants
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -5949,7 +5949,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t590 pages=100 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210326 Taxation au taux de 10% des revenus issus de certains actifs de propriété industrielle
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
@@ -5975,7 +5975,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t133 pages=101 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210305 Crédit d'impôt pour investissement en Corse
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 82 | 100 | nc |
 <!-- /tableau -->
@@ -5998,7 +5998,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t312 pages=101 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210306 Réduction de l'impôt au titre des sommes consacrées par les entreprises à l'achat d'un trésor national
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  |  |
 <!-- /tableau -->
@@ -6021,7 +6021,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t500 pages=101 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210307 Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d'une catastrophe naturelle ou d'un événement ayant des conséquences dommageables
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6044,7 +6044,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t678 pages=101 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210308 Crédit d'impôt famille
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 110 | 115 | nc |
 <!-- /tableau -->
@@ -6073,7 +6073,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t164 pages=102 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210309 Réduction d'impôt au titre des dons faits par les entreprises à des oeuvres ou organismes d'intérêt général
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 817 | nc | nc |
 <!-- /tableau -->
@@ -6096,7 +6096,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t343 pages=102 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210311 Crédit d'impôt en faveur de l'apprentissage
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 198 | 180 | - |
 <!-- /tableau -->
@@ -6119,7 +6119,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t521 pages=102 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210312 Crédit d'impôt pour dépenses de prospection commerciale
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 26 | - | - |
 <!-- /tableau -->
@@ -6142,7 +6142,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t700 pages=102 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210313 Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+"
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 899 | 1 062 | 1 284 |
 <!-- /tableau -->
@@ -6171,7 +6171,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t201 pages=103 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210315 Crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 52 | 52 | 52 |
 <!-- /tableau -->
@@ -6194,7 +6194,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t380 pages=103 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210316 Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 37 | 54 | 54 |
 <!-- /tableau -->
@@ -6217,7 +6217,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t567 pages=103 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210318 Crédit d'impôt en faveur des métiers d'art
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -6240,7 +6240,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t745 pages=103 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210320 Crédit d'impôt en faveur de l'intéressement
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | - | - |
 <!-- /tableau -->
@@ -6269,7 +6269,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t237 pages=104 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210321 Crédit d'impôt "Eco prêt à taux zéro"
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 46 | 39 | 35 |
 <!-- /tableau -->
@@ -6292,7 +6292,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t425 pages=104 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210322 Abattement applicable aux bénéfices des entreprises provenant d'exploitations situées dans les départements d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 64 | 64 | 68 |
 <!-- /tableau -->
@@ -6315,7 +6315,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t604 pages=104 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210323 Exonération des plus-values de cession d'un droit de surélévation
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | - | - |
 <!-- /tableau -->
@@ -6341,7 +6341,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t133 pages=105 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210324 Crédit d'impôt en faveur de la compétitivité et de l'emploi
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 19 414 | 19 178 | 9 019 |
 <!-- /tableau -->
@@ -6364,7 +6364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t321 pages=105 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 210325 Crédit d'impôt à raison des investissements productifs réalisés dans les départements d'outre-mer avant le 31 décembre 2025
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 110 | 110 | nc |
 <!-- /tableau -->
@@ -6391,7 +6391,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t607 pages=105 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 220101 Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 28 | 25 | 15 |
 <!-- /tableau -->
@@ -6417,7 +6417,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t151 pages=106 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 220102 Exonération plafonnée à 50 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine de troisième génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur entre le 1er janvier 2006 et le 31 décembre 2020
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 175 | 176 | 183 |
 <!-- /tableau -->
@@ -6440,7 +6440,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t339 pages=106 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 220104 Exonération d'impôt sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises entre le 1er janvier 2011 et le 31 décembre 2020
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 144 | 146 | 151 |
 <!-- /tableau -->
@@ -6463,7 +6463,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t527 pages=106 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 220105 Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | 1 | - |
 <!-- /tableau -->
@@ -6493,7 +6493,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t185 pages=107 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230102 Déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielles
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | 3 | 16 |
 <!-- /tableau -->
@@ -6516,7 +6516,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t372 pages=107 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230103 Déduction exceptionnelle en faveur des navires, bateaux ou équipements répondant à des enjeux écologiques
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | 2 |
 <!-- /tableau -->
@@ -6539,7 +6539,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t558 pages=107 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230101 Déduction des versements à fonds perdus effectués en faveur de certains organismes de construction
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6567,7 +6567,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t147 pages=108 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230202 Crédit d'impôt pour adhésion à un groupement de prévention agréé
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -6590,7 +6590,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t326 pages=108 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230203 Crédit d'impôt en faveur des maîtres-restaurateurs
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 4 | 3 |
 <!-- /tableau -->
@@ -6615,7 +6615,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t534 pages=108 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230303 Majoration de la base de calcul des amortissements des immobilisations acquises au moyen de primes de développement régional, de développement artisanal ou d'aménagement du territoire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -6640,7 +6640,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t732 pages=108 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230403 Déduction spéciale prévue en faveur des entreprises de presse
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6669,7 +6669,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t232 pages=109 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230408 Provision pour aides à l'installation consenties par les entreprises à leurs salariés sous forme de prêts ou de souscription au capital de l'entreprise créée
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  | - | - |
 <!-- /tableau -->
@@ -6692,7 +6692,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t420 pages=109 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230409 Provision pour investissement des sommes excédant l'obligation légale de la participation et portées à la réserve spéciale de participation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | nc | nc |
 <!-- /tableau -->
@@ -6715,7 +6715,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t608 pages=109 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230410 Provision pour charges exceptionnelles ou pour risques afférents aux opérations d'assurance crédit des entreprises d'assurance et de réassurance
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6741,7 +6741,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t133 pages=110 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230411 Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | nc | nc |
 <!-- /tableau -->
@@ -6766,7 +6766,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t341 pages=110 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230504 Exonération des plus-values de cession : - d'actions ou de parts de sociétés agréées pour la recherche scientifique ou technique ; - de titres de sociétés financières d'innovation conventionnées
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | - |
 <!-- /tableau -->
@@ -6789,7 +6789,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t553 pages=110 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230507 Taxation au taux réduit de 6 % libératoire de l'impôt sur le revenu ou de 8 % libératoire de l'impôt sur les sociétés, des plus-values réalisées à l'occasion d'apports à un groupement forestier
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -6815,7 +6815,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t142 pages=111 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230509 Etalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | ε | - |
 <!-- /tableau -->
@@ -6838,7 +6838,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t329 pages=111 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230510 Exonération des plus-values de cession de bateaux affectés au transport fluvial de marchandises
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6863,7 +6863,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t537 pages=111 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230601 Application du taux réduit d'imposition aux distributions d'actifs effectués, directement ou indirectement, par certaines sociétés de capital-risque
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6886,7 +6886,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t734 pages=111 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230602 Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 2007 et le 31 décembre 2020 dans les zones d'aide à finalité régionale ou qui se sont créées entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones de revitalisation rurale et de redynamisation urbaine
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 89 | 90 | 94 |
 <!-- /tableau -->
@@ -6915,7 +6915,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t232 pages=112 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230604 Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes (existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2019) et les jeunes entreprises universitaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 13 | 13 | 14 |
 <!-- /tableau -->
@@ -6938,7 +6938,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t418 pages=112 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230605 Exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -6961,7 +6961,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t606 pages=112 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230606 Exonération d'impôt sur les bénéfices pour les entreprises qui exercent ou créent entre le 1er janvier 2007 et le 31 décembre 2017 une activité dans les bassins d'emploi à redynamiser
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 | 6 | 7 |
 <!-- /tableau -->
@@ -6987,7 +6987,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t151 pages=113 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230607 Exonération des bénéfices réalisés en France et des revenus de source française versés ou perçus par des organismes chargés de l'organisation en France d'une compétition sportive internationale et de leurs filiales, directement liés à l'organisation de la compétition sportive internationale.
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7010,7 +7010,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t339 pages=113 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230608 Exonération d'impôt sur les bénéfices dans les bassins urbains à dynamiser pour les entreprises créées entre le 1er janvier 2018 et le 31 décembre 2020
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | 1 | 1 |
 <!-- /tableau -->
@@ -7033,7 +7033,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t527 pages=113 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 230609 Exonération d’impôt sur les bénéfices dans les zones de développement prioritaire pour les entreprises créées entre le 1er janvier 2019 et le 31 décembre 2020
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | 1 |
 <!-- /tableau -->
@@ -7065,7 +7065,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t302 pages=114 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300101 Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d'entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 125 | 140 | 140 |
 <!-- /tableau -->
@@ -7088,7 +7088,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t489 pages=114 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300102 Exonération des organismes d'HLM et des offices publics d'aménagement et de construction (OPAC)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 250 | 1 240 | 1 160 |
 <!-- /tableau -->
@@ -7111,7 +7111,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t677 pages=114 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300106 Exonération des sociétés immobilières pour le commerce et l'industrie et des sociétés agréées pour le financement des télécommunications
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7140,7 +7140,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t173 pages=115 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300109 Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7163,7 +7163,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t352 pages=115 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300110 Exonération des unions d'économie sociale
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -7187,7 +7187,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t554 pages=115 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300111 Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées entre le 1er juillet 2007 et le 31 décembre 2020 pour reprendre une entreprise ou des établissements industriels en difficulté
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -7215,7 +7215,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t156 pages=116 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300201 Exonération des revenus patrimoniaux des établissements publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7238,7 +7238,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t335 pages=116 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300203 Exonération des sociétés de capital-risque (SCR)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 150 | 180 | nc |
 <!-- /tableau -->
@@ -7261,7 +7261,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t523 pages=116 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300204 Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7284,7 +7284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t729 pages=116 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300205 Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7313,7 +7313,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t259 pages=117 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300206 Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d'immeubles, de la sous-location des immeubles pris en crédit bail ou dont la jouissance a été conférée à titre temporaire par l'Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 520 | nc | nc |
 <!-- /tableau -->
@@ -7336,7 +7336,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t438 pages=117 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300207 Exonération des sociétés unipersonnelles d'investissement à risque (SUIR)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -7359,7 +7359,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t652 pages=117 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300208 Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7385,7 +7385,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t149 pages=118 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300209 Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -7408,7 +7408,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t328 pages=118 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300210 Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 650 | nc | nc |
 <!-- /tableau -->
@@ -7431,7 +7431,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t516 pages=118 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300211 Exonération en matière d'impôt sur les sociétés des revenus patrimoniaux perçus par les fondations reconnues d'utilité publique et les fonds de dotation au titre des activités non lucratives
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 97 | 97 | 97 |
 <!-- /tableau -->
@@ -7456,7 +7456,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t724 pages=118 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 300303 Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7489,7 +7489,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t305 pages=119 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 310204 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de parts de sociétés d'épargne forestière
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7514,7 +7514,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t566 pages=119 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320105 Taxation à un taux réduit des produits de titres de créances négociables sur un marché réglementé, perçus par des organismes sans but lucratif
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -7540,7 +7540,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t142 pages=120 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320108 Taxation à un taux réduit de certains revenus de capitaux mobiliers perçus par les caisses de retraite et de prévoyance
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | - |
 <!-- /tableau -->
@@ -7563,7 +7563,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t330 pages=120 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320113 Déduction des investissements productifs réalisés dans les départements et collectivités d'outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 67 | 65 | nc |
 <!-- /tableau -->
@@ -7586,7 +7586,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t536 pages=120 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320115 Non-assujettissement à l'impôt sur les sociétés des résultats des activités des associations conventionnées (art. L. 5132-7 du code du travail) et des associations de services aux personnes agréées (art. L. 7232-1 du code du travail) ou autorisées (art. L. 313-1 du code de l'action sociale et des familles) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -7609,7 +7609,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t733 pages=120 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320116 Franchise d'impôt sur les sociétés pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 € (limite indexée, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7638,7 +7638,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t232 pages=121 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320118 Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 7 | nc |
 <!-- /tableau -->
@@ -7661,7 +7661,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t410 pages=121 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320119 Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 32 | nc | nc |
 <!-- /tableau -->
@@ -7684,7 +7684,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t597 pages=121 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320121 Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 169 | nc | nc |
 <!-- /tableau -->
@@ -7710,7 +7710,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t142 pages=122 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320122 Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -7733,7 +7733,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t329 pages=122 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320128 Crédit d'impôt pour la production phonographique
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 11 | nc | nc |
 <!-- /tableau -->
@@ -7756,7 +7756,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t508 pages=122 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320129 Crédit d'impôt pour dépenses de production d'oeuvres audiovisuelles
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 90 | nc | nc |
 <!-- /tableau -->
@@ -7779,7 +7779,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t686 pages=122 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320134 Crédit d'impôt pour le rachat des entreprises par les salariés
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7808,7 +7808,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t178 pages=123 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320135 Crédit d'impôt pour les entreprises de création de jeux vidéos
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 19 | nc | nc |
 <!-- /tableau -->
@@ -7831,7 +7831,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t366 pages=123 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320136 Crédit d'impôt à raison des investissements effectués dans le secteur du logement social dans les départements d'outre-mer avant le 31 décembre 2025
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 70 | nc | nc |
 <!-- /tableau -->
@@ -7854,7 +7854,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t554 pages=123 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320138 Déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d'intérêt collectif
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 4 | 4 |
 <!-- /tableau -->
@@ -7877,7 +7877,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t742 pages=123 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320139 Taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 387 | 566 | - |
 <!-- /tableau -->
@@ -7906,7 +7906,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t254 pages=124 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320140 Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutive
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 53 | nc | nc |
 <!-- /tableau -->
@@ -7929,7 +7929,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t452 pages=124 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320141 Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit de certaines sociétés, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux d’habitation ou à y construire de tels locaux dans un délai de 4 ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -7952,7 +7952,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t630 pages=124 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320142 Crédit d'impôt pour dépenses de production de spectacles vivants
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 15 | nc | nc |
 <!-- /tableau -->
@@ -7978,7 +7978,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t133 pages=125 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 320143 Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8008,7 +8008,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t302 pages=126 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 430101 Exonération des retenues à la source prévues aux c et b du I de l'article 182 B du CGI et à l'article 119 bis du CGI à raison des bénéfices réalisés en France et des revenus de source française versés ou perçus par des organismes chargés de l'organisation en France d'une compétition sportive internationale et de leurs filiales, directement liés à l'organisation de la compétition sportive internationale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8035,7 +8035,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t575 pages=126 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 440101 Exonération des immeubles affectés à l'activité professionnelle principale du redevable ou à l’activité opérationnelle de l’entreprise dans laquelle le redevable exerce son activité professionnelle principale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8061,7 +8061,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t142 pages=127 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 440102 Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 33 | 39 | nc |
 <!-- /tableau -->
@@ -8084,7 +8084,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t347 pages=127 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 440103 Limitation de l'imposition à l'IFI à raison des seuls biens situés en France des personnes qui n'ont pas été fiscalement domiciliées en France au cours des cinq années civiles précédant celle au cours de laquelle elles ont élu domicile en France
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -8107,7 +8107,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t535 pages=127 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 440104 Exonération en faveur des petits porteurs détenant moins de 5% du capital ou des droits de vote d'une société d'investissements immobiliers cotée (SIIC)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8135,7 +8135,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t147 pages=128 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 440201 Réduction d'impôt au titre de certains dons
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 77 | 99 | nc |
 <!-- /tableau -->
@@ -8165,7 +8165,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t273 pages=129 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 500101 Exonération de droits d'enregistrement et de timbre des sociétés coopératives agricoles de céréales, d'insémination artificielle et d'utilisation de matériel agricole
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8188,7 +8188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t460 pages=129 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 500102 Réduction de 50 % des tarifs des droits d'enregistrement et de timbre en Guyane
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -8213,7 +8213,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t713 pages=129 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 510101 Exonération des mutations à titre gratuit ou onéreux portant sur des oeuvres d'art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'Etat
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  | ε |
 <!-- /tableau -->
@@ -8246,7 +8246,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t312 pages=130 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520104 Exonération des mutations en faveur de certaines collectivités locales, de certains organismes, établissements publics ou d'utilité publique, ou de personnes morales ou d'organismes étrangers situés dans un Etat membre de l'Union européenne ou partie à l'Espace économique européen dont les objectifs et caractéristiques sont similaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8269,7 +8269,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t500 pages=130 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520105 Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  | ε | ε |
 <!-- /tableau -->
@@ -8292,7 +8292,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t697 pages=130 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520107 Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8321,7 +8321,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t202 pages=131 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520108 Exonération de droits de mutation pour les successions des victimes d'opérations militaires ou d'actes de terrorisme
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8344,7 +8344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t417 pages=131 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520109 Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -8367,7 +8367,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t613 pages=131 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520110 Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
@@ -8393,7 +8393,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t142 pages=132 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520111 Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de défense des animaux
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8416,7 +8416,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t338 pages=132 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520112 Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -8439,7 +8439,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t535 pages=132 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520114 Abattement sur la part nette de l'héritier à concurrence du montant des dons effectués au profit de fondations, de certaines associations, de certains organismes reconnus d'utilité publique, des organismes mentionnés à l'article 794 du C.G.I., de l'Etat et de ses établissements publics
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8462,7 +8462,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t714 pages=132 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520116 Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8491,7 +8491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t235 pages=133 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520118 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 9 | 9 | 9 |
 <!-- /tableau -->
@@ -8514,7 +8514,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t423 pages=133 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520121 Exonération au bénéfice du donataire des dons ouvrant droit, pour le donateur, à la réduction d'impôt sur la fortune immobilière
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 70 | 90 | 90 |
 <!-- /tableau -->
@@ -8537,7 +8537,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t611 pages=133 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520122 Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l'accomplissement de leur mission
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8563,7 +8563,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t151 pages=134 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520123 Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d'une parcelle cadastrale, pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8586,7 +8586,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t367 pages=134 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520125 Exonération temporaire de DMTG, sous conditions, des donations entre vifs réalisées en pleine propriété d’immeubles neufs à usage d’habitation, pour lesquels un permis de construire a été obtenu entre le 1er septembre 2014 et le 31 décembre 2016, constatées par un acte authentique signé au plus tard dans les trois ans suivant l'obtention du permis, dans la limite d'un plafond variable en fonction du lien de parenté et d'un plafond global de 100 000 € par donateur
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8609,7 +8609,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t564 pages=134 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520126 Exonération partielle de droits de mutation à titre gratuit des immeubles et droits immobiliers, à concurrence de 50 % de leur valeur, à raison de la première transmission à titre gratuit postérieure à la reconstitution des titres de propriété y afférents et régulièrement constatés entre le 1er octobre 2014 et la 31 décembre 2027
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8635,7 +8635,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t151 pages=135 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520127 Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8658,7 +8658,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t339 pages=135 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520128 Exonération temporaire de certaines mutations portant sur les immeubles et les droits immobiliers situés à Mayotte réalisées entre le 1er janvier 2018 et le 31 décembre 2025
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8683,7 +8683,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t547 pages=135 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520201 Abattement effectué sur l'actif taxable aux droits de mutation revenant à tout héritier, légataire ou donataire handicapé physique ou mental
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -8706,7 +8706,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t735 pages=135 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520209 Abattement de 300 000 € sur la valeur du fonds ou de la clientèle d’une entreprise individuelle ou de parts ou actions de société pour la liquidation des droits de mutation à titre gratuit en cas de donations aux salariés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -8737,7 +8737,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t242 pages=136 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520302 Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8762,7 +8762,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t458 pages=136 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520401 Déduction de l'actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8785,7 +8785,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t656 pages=136 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520402 Déduction de l'actif successoral des frais de reconstitution de titres de propriété d'immeubles ou de droits immobiliers pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8811,7 +8811,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t168 pages=137 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 520403 Déduction de la valeur déclarée d'immeubles ou de droits immobiliers transmis par donation, des frais de reconstitution des titres de propriété y afférents engagés dans les vingt-quatre mois précédant la donation et mis à la charge du donateur par le notaire, sous condition de reconstitution des titres de propriété.
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8838,7 +8838,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t468 pages=137 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530101 Exonération des transferts de biens de toute nature opérés entre organismes HLM, sociétés de crédit immobilier ou leurs unions, sociétés d'économie mixte exerçant une activité de construction ou de gestion dans le secteur du logement social au sens de l'article L. 411-1 du code de la construction et de l'habitation et organismes bénéficiant de l’agrément maîtrise d’ouvrage (article L. 365-2 du code de la construction et de l’habitation) en matière de droit proportionnel
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8861,7 +8861,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t666 pages=137 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530102 Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8892,7 +8892,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t184 pages=138 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530202 Exonération des acquisitions d'actions de sociétés d'économie mixte par les collectivités locales
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8915,7 +8915,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t372 pages=138 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530203 Exonération des cessions de parts de fonds communs de placement à risques, de certains fonds professionnels spécialisés, de fonds professionnels de capital investissement et de sociétés de libre partenariat
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -8938,7 +8938,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t560 pages=138 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530206 Exonération du droit budgétaire de 2 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -8964,7 +8964,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t151 pages=139 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530207 Application du droit d'enregistrement de 3% (0,1% à compter du 1er août 2012) pour les actes et conventions conclues à compter du 6 août 2008 sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -8987,7 +8987,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t330 pages=139 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530208 Exonération des cessions réalisées par les SAFER
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9010,7 +9010,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t526 pages=139 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530211 Exonération de droit d'enregistrement pour les acquisitions de droits sociaux effectués par une société créée en vue de racheter une autre société
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9033,7 +9033,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t723 pages=139 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 530212 Application d'un abattement de 300 000 € sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d'une entreprise individuelle ou de parts ou actions d'une société
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9064,7 +9064,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t292 pages=140 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 540102 Exonération de droit d'enregistrement et de taxe de publicité foncière des cessions effectuées par une personne publique et des actes de notoriété et décisions judiciaires constatant l'usucapion réalisés, au profit de propriétaires irréguliers de biens immeubles situés à Mayotte, du 1er janvier 2018 au 31 décembre 2025
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9089,7 +9089,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t536 pages=140 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 550102 Exonération du droit de 2,50% sur les actes de partage des copropriétés
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9112,7 +9112,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t714 pages=140 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 550103 Exonération des droits d'enregistrement pour les actes portant changement de régime matrimonial
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 32 | 32 | - |
 <!-- /tableau -->
@@ -9141,7 +9141,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t226 pages=141 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 550104 Exonération du droit de partage de 2,5 % pour les actes de partage de succession et les licitations de biens héréditaires survenus entre le 1er janvier 2017 et le 31 décembre 2027 à hauteur de la valeur des immeubles situés en Corse
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9164,7 +9164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t414 pages=141 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 550105 Exonération du droit de partage de 2,5% à hauteur de la valeur des immeubles situés à Mayotte pour les partages de succession et les licitations de biens héréditaires établis entre le 1er janvier 2018 et le 31 décembre 2025
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9191,7 +9191,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t686 pages=141 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 570101 Exonération, sous certaines conditions, du droit proportionnel ou progressif dû : - pour les apports purs et simples faits à une personne morale passible de l'impôt sur les sociétés par une personne non passible de cet impôt ; - lorsqu'une personne morale non passible de l'impôt sur les sociétés devient passible de cet impôt
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9220,7 +9220,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t188 pages=142 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 570102 Exonération du droit proportionnel ou progressif de mutation sur les apports à titre onéreux d'entreprises individuelles faits à des sociétés passibles de l'impôt sur les sociétés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 16 | 16 | 16 |
 <!-- /tableau -->
@@ -9246,7 +9246,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t410 pages=142 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 570202 Droit fixe applicable à certaines opérations concernant les sociétés transparentes et les sociétés civiles immobilières régies par l'article L. 443-6-2 et suivants du code de la construction et de l'habitation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
@@ -9269,7 +9269,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t598 pages=142 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 570204 Enregistrement gratis des constitutions et dissolutions : - de sociétés de bains-douches et organismes de jardins familiaux ; - de sociétés coopératives artisanales ; - de sociétés mutualistes
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9297,7 +9297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t161 pages=143 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 580102 Suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -9320,7 +9320,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t358 pages=143 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 580103 Application d'un abattement d'assiette proportionnel de 20% aux contrats d'assurance-vie en unités de compte dénommés "vie-génération" dont les actifs sont investis en partie dans le logement social ou intermédiaire, l'économie sociale et solidaire, le capital-risque ou dans des entreprises de taille intermédiaire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9350,7 +9350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t273 pages=144 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 700102 Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9375,7 +9375,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t526 pages=144 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710101 Exonération des transports maritimes de personnes et de marchandises dans la limite de chacun des départements de la Guadeloupe, de la Martinique et de la Réunion
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9398,7 +9398,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t722 pages=144 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710102 Exonération de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 180 | 180 | 180 |
 <!-- /tableau -->
@@ -9427,7 +9427,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t217 pages=145 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710103 Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 070 | 2 130 | 2 185 |
 <!-- /tableau -->
@@ -9451,7 +9451,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t420 pages=145 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710104 Régime particulier des départements de la Guadeloupe, de la Martinique et de la Réunion. Déductibilité de la taxe afférente à certains produits exonérés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 100 | - | - |
 <!-- /tableau -->
@@ -9474,7 +9474,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t598 pages=145 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710105 Non applicabilité provisoire de la TVA en Guyane et Mayotte
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -9500,7 +9500,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t133 pages=146 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710106 Exonérations de TVA relatives à la mise en valeur agricole de terres dans les DOM
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9523,7 +9523,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t312 pages=146 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 710107 Exonération de TVA des ventes et importations de riz à la Réunion
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9550,7 +9550,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t585 pages=146 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720106 Exonération des associations intermédiaires conventionnées, visées à l'article L. 5132-7 du code du travail dont la gestion est désintéressée
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 90 | 90 | 90 |
 <!-- /tableau -->
@@ -9576,7 +9576,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t142 pages=147 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720107 Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 550 | 490 | 480 |
 <!-- /tableau -->
@@ -9599,7 +9599,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t339 pages=147 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720108 Exonération des prestations de services et des livraisons de biens qui leur sont étroitement liées, effectuées dans le cadre de la garde d'enfants par les établissements visés aux deux premiers alinéas de l'article L. 2324-1 du code de la santé publique et assurant l'accueil des enfants de moins de trois ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -9624,7 +9624,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t547 pages=147 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720201 Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 6 |
 <!-- /tableau -->
@@ -9647,7 +9647,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t743 pages=147 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720202 Exonération de la fourniture d'eau dans les communes ou groupements de communes de moins de 3 000 habitants, avec faculté de renoncer à l'exonération
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  |  |
 <!-- /tableau -->
@@ -9676,7 +9676,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t237 pages=148 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720203 Exonération des publications des collectivités publiques et des organismes à but non lucratif
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9699,7 +9699,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t416 pages=148 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 720206 Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -9726,7 +9726,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t698 pages=148 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730212 Taux de 10% applicable aux éléments constitutifs des aliments pour le bétail, aux engrais, aux amendements calcaires et produits phytopharmaceutiques utilisables en agriculture biologique et aux matières fertilisantes ou supports de culture d'origine organique agricole
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 24 | 24 | 24 |
 <!-- /tableau -->
@@ -9755,7 +9755,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t220 pages=149 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730213 Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétiques soumis au taux de 5,5 % en application de l’article 278-0 bis A, portant sur les logements achevés depuis plus de deux ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 300 | 3 400 | 3 500 |
 <!-- /tableau -->
@@ -9779,7 +9779,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t487 pages=149 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730214 Taux de 10% pour les services d'aide à la personne fournis à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d'une dérogation à la condition d'activité exclusive selon l'article L. 7232-1-2 du code du travail, par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1-1 du même code, et dont la liste est fixée par décret et taux de 5,5% pour les prestations de services exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées et des personnes âgées dépendantes qui sont dans l'incapacité de les accomplir, fournies par des associations, des entreprises ou des organismes déclarés en application de l'article L.7232-1-1 du même code, dont la liste est fixée par décret, à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d'une dérogation à la condition d’activité exclusive selon l'article L.7232-1-2 du même code
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 246 | 249 | 250 |
 <!-- /tableau -->
@@ -9802,7 +9802,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t702 pages=149 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730216 Taux de 5,5% pour certaines opérations relatives à l’accession sociale à la propriété à usage de résidence principale : livraisons de logements dans le cadre de la location-accession, livraisons d’immeubles et travaux réalisés en application d’un contrat unique de construction de logement dans certains quartiers ciblés par la politique de la ville ou à leur proximité, certaines opérations destinées à la conclusion d’un bail réel solidaire et apports aux sociétés civiles immobilières d’accession progressive à la propriété
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 460 | nc | nc |
 <!-- /tableau -->
@@ -9832,7 +9832,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t208 pages=150 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730218 Taux de 5,5% pour la fourniture par réseaux d'énergie d'origine renouvelable
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 67 | 67 | 67 |
 <!-- /tableau -->
@@ -9855,7 +9855,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t386 pages=150 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730227 Création : Taux de 5,5 % pour certaines opérations relatives aux logements médico-sociaux
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9878,7 +9878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t593 pages=150 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730228 Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de 10 % applicable aux livraisons d’œuvres d’art effectuées à titre occasionnel par les personnes qui les ont utilisées pour les besoins de leurs exploitations et chez qui elles ont ouvert droit à déduction de la TVA
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9904,7 +9904,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t142 pages=151 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730230 Taux de 10 % applicable aux foires, salons, expositions autorisés, jeux et manèges forains et visites de parcs à décors animés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 220 | 220 | 225 |
 <!-- /tableau -->
@@ -9927,7 +9927,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t321 pages=151 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730233 Taux de 10 % applicable aux abonnements souscrits pour recevoir des services de télévision
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 340 | 350 | 360 |
 <!-- /tableau -->
@@ -9950,7 +9950,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t500 pages=151 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730205 Taux de 10% pour la fourniture de logements dans les hôtels
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 820 | 850 | 870 |
 <!-- /tableau -->
@@ -9974,7 +9974,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t693 pages=151 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730206 Taux de 10% applicable à la fourniture de logements dans les terrains de camping classés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 207 | 213 | 219 |
 <!-- /tableau -->
@@ -10003,7 +10003,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t206 pages=152 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730207 Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 909 | 937 | 963 |
 <!-- /tableau -->
@@ -10026,7 +10026,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t385 pages=152 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730208 Taux de 10% pour les prestations de soins dispensées par les établissements thermaux autorisés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 31 | 32 | 33 |
 <!-- /tableau -->
@@ -10049,7 +10049,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t564 pages=152 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730210 Taux de 10 % pour certaines opérations relatives aux logements locatifs sociaux
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 950 | nc | nc |
 <!-- /tableau -->
@@ -10076,7 +10076,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t133 pages=153 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730221 Taux de 10% applicable aux ventes à consommer sur place, à l'exception des ventes de boissons alcooliques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 892 | 2 982 | 3 062 |
 <!-- /tableau -->
@@ -10099,7 +10099,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t348 pages=153 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730222 Taux de 10% de TVA applicable pour les ventes et les livraisons à soi-même aux investisseurs dits « institutionnels » de logements locatifs intermédiaires situés dans des zones caractérisées par un déséquilibre important entre l’offre et la demande de logement , lorsqu’ils répondent à des critères de mixité avec des logements locatifs sociaux, ainsi que pour les livraisons de logements locatifs intermédiaires à l’association foncière logement, ou aux sociétés qu’elle contrôle, lorsqu’ils sont situés dans des quartiers ciblés de la politique de la ville ou à leur proximité
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 45 | 70 | 70 |
 <!-- /tableau -->
@@ -10122,7 +10122,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t536 pages=153 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730223 Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 150 | 1 200 | 1 250 |
 <!-- /tableau -->
@@ -10146,7 +10146,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t730 pages=153 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730224 Taux de 5,5 % des droits d’entrée aux réunions sportives
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 90 | 92 | 94 |
 <!-- /tableau -->
@@ -10175,7 +10175,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t232 pages=154 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 65 | 65 | 65 |
 <!-- /tableau -->
@@ -10198,7 +10198,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t420 pages=154 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730229 Taux de 10 % sur les droits d’entrée pour la visite des parcs botaniques, musées, monuments, grottes, sites et expositions culturelles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 46 | 47 | 48 |
 <!-- /tableau -->
@@ -10221,7 +10221,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t608 pages=154 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730231 Taux de 5,5 % applicable aux théâtres, cirques, concerts, spectacles de variété, sur les droits d’entrée dans les salles de cinéma et des parcs zoologiques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 475 | 486 | 501 |
 <!-- /tableau -->
@@ -10247,7 +10247,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t133 pages=155 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730232 Taux de 10 % applicable aux livraisons de bois de chauffage et produits de bois assimilés
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 134 | 138 | 142 |
 <!-- /tableau -->
@@ -10270,7 +10270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t347 pages=155 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730226 Taux de 5,5 % aux prestations de collecte, de tri et de traitement des déchets mentionnées aux articles L. 2224-13 et L. 2224-14 du code général des collectivités territoriales, portant sur des matériaux ayant fait l'objet d'un contrat conclu entre une commune ou un établissement public de coopération intercommunale et un organisme ou une entreprise agréé au titre de l'article L. 541-2 du code de l'environnement
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | - |
 <!-- /tableau -->
@@ -10295,7 +10295,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t546 pages=155 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730301 Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 78 | 80 | 82 |
 <!-- /tableau -->
@@ -10319,7 +10319,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t748 pages=155 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730302 Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 11 | 11 |
 <!-- /tableau -->
@@ -10349,7 +10349,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t268 pages=156 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730305 Taux de 2,10 % applicable aux publications de presse
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 190 | 170 | 170 |
 <!-- /tableau -->
@@ -10372,7 +10372,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t447 pages=156 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730306 Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 200 | 210 | 215 |
 <!-- /tableau -->
@@ -10396,7 +10396,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t658 pages=156 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 730307 Taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 30 | 30 | nc |
 <!-- /tableau -->
@@ -10424,7 +10424,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t213 pages=157 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 740102 Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 14 | 15 | 15 |
 <!-- /tableau -->
@@ -10448,7 +10448,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t416 pages=157 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 740103 Franchise en base pour les auteurs et les interprètes des oeuvres de l'esprit dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -10472,7 +10472,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t628 pages=157 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 740105 Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas un seuil de chiffre d'affaires, indexé, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année (61 145 € pour 2017)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 175 | 175 | 175 |
 <!-- /tableau -->
@@ -10504,7 +10504,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t298 pages=158 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800103 Tarif réduit de taxe intérieure de consommation (remboursement) pour les carburants utilisés par les taxis
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 45 | 58 | 58 |
 <!-- /tableau -->
@@ -10527,7 +10527,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t495 pages=158 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800108 Exonération de taxes intérieures de consommation pour 10 ans pour les livraisons de fioul lourd d'une teneur en soufre supérieure à 1% utilisé dans des installations de cogénération équipées de dispositifs de désulfuration des fumées
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10550,7 +10550,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t691 pages=158 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800111 Exonération de taxe intérieure de consommation pour les huiles végétales pures utilisées comme carburant agricole ou pour l'avitaillement des navires de pêche professionnelle
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10579,7 +10579,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t212 pages=159 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800114 Exonération de taxe intérieure de consommation sur le charbon pour les entreprises de valorisation de la biomasse dont les achats de combustibles et d'électricité utilisés pour cette valorisation représentent au moins 3 % de leur chiffre d'affaires
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 32 | 32 | 32 |
 <!-- /tableau -->
@@ -10602,7 +10602,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t400 pages=159 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800117 Exonération de la taxe intérieure de consommation pour les produits énergétiques utilisés comme carburant ou combustible pour le transport de marchandises sur les voies navigables intérieures.
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 45 | 45 | 48 |
 <!-- /tableau -->
@@ -10625,7 +10625,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t604 pages=159 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800118 Exonération de taxe intérieure de consommation pour les produits suivants à usage combustible : gaz de houille, gaz à l’eau, gaz pauvre et gaz similaires, biogaz
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10651,7 +10651,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t151 pages=160 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800119 Exonération de taxe intérieure de consommation pour les carburants destinés aux moteurs d'avions et de navires lorsqu'ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 27 | 27 | 27 |
 <!-- /tableau -->
@@ -10676,7 +10676,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t359 pages=160 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800201 Tarif réduit de taxe intérieure de consommation du gazole non routier autre que celui utilisé pour les usages agricoles
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 250 | 1 250 | 1 000 |
 <!-- /tableau -->
@@ -10699,7 +10699,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t563 pages=160 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800203 Tarif réduit de taxe intérieure de consommation pour le gaz de pétrole liquéfié (butane, propane) utilisé comme carburant non routier
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 75 | 75 | 75 |
 <!-- /tableau -->
@@ -10725,7 +10725,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t151 pages=161 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800209 Tarif réduit de taxe intérieure de consommation (remboursement) pour le gazole utilisé pour les engins à l’arrêt équipant les véhicules de transport de marchandises et les véhicules à usages spéciaux (dépanneuses, camions-grues…)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10748,7 +10748,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t356 pages=161 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800210 Tarif réduit de taxe intérieure de consommation pour les produits énergétiques utilisés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 903 | 903 | 903 |
 <!-- /tableau -->
@@ -10771,7 +10771,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t554 pages=161 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800211 Tarif réduit de taxe intérieure de consommation pour les produits énergétiques utilisés dans les installations grandes consommatrices d’énergie exerçant une activité considérée comme exposée à un risque important de fuite carbone
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 49 | 49 | 49 |
 <!-- /tableau -->
@@ -10794,7 +10794,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t741 pages=161 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800212 Tarif réduit de taxe intérieure de consommation pour l'E10, carburant essence pouvant contenir jusqu’à 10 % d’éthanol
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 90 | 90 | 90 |
 <!-- /tableau -->
@@ -10823,7 +10823,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p162-t246 pages=162 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800214 Tarif réduit de taxe intérieure sur la consommation pour le carburant ED95, carburant diesel comportant entre 90 % et 95 % d’éthanol
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10846,7 +10846,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p162-t444 pages=162 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800219 Tarif réduit pour le gaz naturel consommé pour déshydrater les légumes et plantes aromatiques, autres que les pommes de terres, les champignons et les truffes, par les entreprises pour lesquelles cette consommation est supérieure à 800 wattheures par euro de valeur ajoutée
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -10869,7 +10869,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p162-t639 pages=162 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800215 Taux réduit de taxe intérieure sur la consommation pour le B100, carburant diesel synthétisé à partir d'acides gras
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10895,7 +10895,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t142 pages=163 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800216 Tarif réduit de taxe intérieure sur la consommation pour l'E85, carburant essence comprenant entre 65 % et 85 % d'éthanol
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -10918,7 +10918,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t321 pages=163 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800217 Tarif réduit de taxe intérieure de consommation du gaz naturel utilisé dans les véhicules routiers (GNV)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10943,7 +10943,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t529 pages=163 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800302 Tarif réduit de taxe intérieure sur la consommation pour l’essence E5 (essences SP98 et SP95) commercialisée en Corse
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10968,7 +10968,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t737 pages=163 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800401 Exclusion des départements d'outre-mer du champ d'application de la taxe intérieure de consommation applicable aux carburants
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 534 | 1 534 | 1 534 |
 <!-- /tableau -->
@@ -10997,7 +10997,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t240 pages=164 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800403 Remboursement d'une fraction de taxe intérieure de consommation sur le gazole utilisé par certains véhicules routiers
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 143 | 1 553 | nc |
 <!-- /tableau -->
@@ -11020,7 +11020,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t428 pages=164 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800404 Tarif réduit de taxe intérieure de consommation (remboursement) pour le gazole utilisé comme carburant des véhicules de transport public collectif de voyageurs
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 168 | 219 | 219 |
 <!-- /tableau -->
@@ -11043,7 +11043,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t616 pages=164 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 800405 Tarif réduit de taxe intérieure de consommation (remboursement) pour le gazole non routier, le fioul lourd, le gaz naturel et le gaz de pétrole liquéfié utilisés par les exploitants agricoles
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 984 | 1 057 | 1 057 |
 <!-- /tableau -->
@@ -11073,7 +11073,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t181 pages=165 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 820201 Tarif réduit pour l’électricité consommée par les installations industrielles électro-intensives exposées à un risque important de fuite de carbone en raison des coûts des émissions indirectes
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 210 | 210 | 210 |
 <!-- /tableau -->
@@ -11096,7 +11096,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t378 pages=165 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 820205 Tarif réduit pour la consommation d’électricité par les exploitants d'aérodromes ouverts à la circulation aérienne publique, dont la consommation totale d'électricité est strictement supérieure à 222 wattheures par euro de valeur ajoutée, pour les besoins de cette exploitation
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | 5 | 5 |
 <!-- /tableau -->
@@ -11119,7 +11119,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t566 pages=165 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 820204 Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 198 | 198 | 198 |
 <!-- /tableau -->
@@ -11145,7 +11145,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t151 pages=166 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 820206 Tarif réduit pour l’électricité consommée par un centre de stockage de données numériques, pour la fraction des quantités annuelles excédant un gigawattheure, lorsque la consommation totale d'électricité de ce centre est égale ou supérieure à 1 kilowattheure par euro de valeur ajoutée
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -11168,7 +11168,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t330 pages=166 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 820202 Tarif réduit pour l’électricité consommée par les installations hyperélectro-intensives
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 75 | 75 | 75 |
 <!-- /tableau -->
@@ -11191,7 +11191,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t527 pages=166 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 820203 Tarif réduit pour l’électricité consommée soit sur des sites industriels électro-intensifs où sont exploitées des installations industrielles et pour l’électricité consommée soit par des entreprises industrielles électro-intensives exploitant des installations industrielles
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 035 | 1 035 | 1 035 |
 <!-- /tableau -->
@@ -11223,7 +11223,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t306 pages=167 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 920101 Exonération de taxe sur la publicité télévisée sur les messages passés pour le compte d'oeuvres d'utilité publique à l'occasion de grandes campagnes nationales
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11248,7 +11248,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t523 pages=167 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 920201 Application d'une assiette réduite pour le calcul de la taxe sur la publicité diffusée par les chaînes de télévision, pour les éditeurs de services de télévision dont l'audience quotidienne réalisée en dehors de la France métropolitaine est supérieure à 90 % de leur audience totale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11273,7 +11273,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t740 pages=167 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 920301 Exclusion de l’assiette de la taxe sur les services fournis par les opérateurs de communications électroniques (TOCÉ) des dotations aux amortissements afférents aux matériels et équipements acquis pour les besoins des infrastructures et des réseaux de communications électroniques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11304,7 +11304,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t311 pages=168 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 950101 Dégrèvement en faveur des personnes de condition modeste
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 604 | 545 | 549 |
 <!-- /tableau -->
@@ -11327,7 +11327,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t489 pages=168 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 950102 Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis"
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 15 | 12 | 10 |
 <!-- /tableau -->
@@ -11350,7 +11350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t686 pages=168 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 950103 Dégrèvement de contribution pour l'audiovisuel public en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -11381,7 +11381,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t253 pages=169 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 970101 Exonération de la taxe applicable aux voitures particulières les plus polluantes pour les véhicules à carrosserie "Handicap" et pour les véhicules acquis par les personnes titulaires de la carte d'invalidité
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11408,7 +11408,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t537 pages=169 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 990101 Déductibilité des contributions ou dons de toute nature versés aux associations agréées de surveillance de la qualité de l’air
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11436,7 +11436,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t156 pages=170 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 990201 Tarif réduit pour la réception de résidus à haut pouvoir calorifique issus des opérations de tri performantes dans une installation de valorisation énergétique dont le rendement excède 0,7
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | - |
 <!-- /tableau -->
@@ -11468,7 +11468,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t293 pages=171 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040101 Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11491,7 +11491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t481 pages=171 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040105 Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 1996 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11514,7 +11514,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t668 pages=171 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040106 Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 2003 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11543,7 +11543,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t192 pages=172 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040107 Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -11566,7 +11566,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t389 pages=172 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040108 Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 22 | 23 | 23 |
 <!-- /tableau -->
@@ -11589,7 +11589,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t595 pages=172 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040109 Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendus entre le 1er janvier 2015 et le 31 décembre 2022 dans un QPV peuvent être exonérés de CFE en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -11615,7 +11615,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p173-t151 pages=173 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040110 Exonération de cotisation sur la valeur ajoutée en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits au Conseil supérieur des messageries de presse et revêtent la qualité de diffuseurs de presse spécialistes
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | 4 | nc |
 <!-- /tableau -->
@@ -11638,7 +11638,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p173-t339 pages=173 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040111 Exonération en faveur des établissements créés entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser pouvant bénéficier de l'exonération de CFE
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - |  | 1 |
 <!-- /tableau -->
@@ -11661,7 +11661,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p173-t527 pages=173 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 040112 Exonération en faveur des établissements créés entre le 1er janvier 2019 et le 31 décembre 2020 dans une zone de développement prioritaire pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -11691,7 +11691,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t172 pages=174 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050101 Exonération en faveur des personnes âgées ou de condition modeste
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 26 | 28 | 28 |
 <!-- /tableau -->
@@ -11714,7 +11714,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t351 pages=174 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050102 Exonération en faveur des immeubles à caractère social
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 16 | 18 | 18 |
 <!-- /tableau -->
@@ -11737,7 +11737,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t538 pages=174 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050106 Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 67 | 68 | 68 |
 <!-- /tableau -->
@@ -11760,7 +11760,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t717 pages=174 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050107 Abattement en faveur des immeubles anti-sismiques des départements d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  |  |
 <!-- /tableau -->
@@ -11789,7 +11789,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p175-t226 pages=175 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050108 Exonération des immeubles situés en zones franches urbaines (ZFU), rattachés entre le 1er janvier 2006 et le 31 décembre 2014, à un établissement implanté en ZFU pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  | - |
 <!-- /tableau -->
@@ -11812,7 +11812,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p175-t405 pages=175 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050109 Abattement sur la base d'imposition des établissements situés dans les départements d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -11835,7 +11835,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p175-t593 pages=175 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050110 Exonération des immeubles situés dans un quartier prioritaire de la politique de la ville (QPV) et rattachés à un établissement implanté dans un QPV pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 3 | 4 | 4 |
 <!-- /tableau -->
@@ -11861,7 +11861,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t142 pages=176 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050111 Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -11884,7 +11884,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t330 pages=176 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050112 Exonération des immeubles situés dans une zone de développement prioritaire (ZDP) et rattachés à un établissement implanté dans une ZDP pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -11909,7 +11909,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t529 pages=176 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050201 Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 38 | 39 | 40 |
 <!-- /tableau -->
@@ -11932,7 +11932,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t707 pages=176 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050202 Dépenses pour faciliter l'accessibilité pour personnes handicapées
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 90 | nc | nc |
 <!-- /tableau -->
@@ -11961,7 +11961,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t193 pages=177 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050203 Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11984,7 +11984,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t381 pages=177 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 050204 Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 92 | nc | nc |
 <!-- /tableau -->
@@ -12011,7 +12011,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t645 pages=177 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060102 Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20 %
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 108 | 107 | 107 |
 <!-- /tableau -->
@@ -12037,7 +12037,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t149 pages=178 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060103 Exonération en faveur des terrains plantés en bois
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -12060,7 +12060,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t336 pages=178 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060104 Exonération totale en faveur des terres agricoles situées en Corse
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -12083,7 +12083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t523 pages=178 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060105 Exonération en faveur des zones humides
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  | nc |
 <!-- /tableau -->
@@ -12106,7 +12106,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t701 pages=178 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060106 Exonération en faveur des parcelles NATURA 2000
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -12135,7 +12135,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t202 pages=179 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060107 Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un département d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  |  |
 <!-- /tableau -->
@@ -12158,7 +12158,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t381 pages=179 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060108 Exonération partielle des terres agricoles situées dans les départements d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 8 | 9 | 9 |
 <!-- /tableau -->
@@ -12183,7 +12183,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t580 pages=179 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060201 Pertes de récoltes ou de bétail
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 95 | nc | nc |
 <!-- /tableau -->
@@ -12209,7 +12209,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t133 pages=180 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060202 Association foncière pastorale
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12232,7 +12232,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t320 pages=180 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 060203 Dégrèvement d'office jeunes agriculteurs
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -12259,7 +12259,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t592 pages=180 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 070101 Exonération en faveur des personnes âgées, handicapées ou de condition modeste
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 1 729 | 1 838 | 1 799 |
 <!-- /tableau -->
@@ -12287,7 +12287,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p181-t156 pages=181 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 070201 Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 71 | 75 | 78 |
 <!-- /tableau -->
@@ -12310,7 +12310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p181-t344 pages=181 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 070203 Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d'un projet conventionné au titre du programme ANRU
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 38 | 40 | 41 |
 <!-- /tableau -->
@@ -12333,7 +12333,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p181-t532 pages=181 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 070204 Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -12363,7 +12363,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t172 pages=182 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090108 Abattement sur la base nette imposable des établissements situés dans les départements d'outre-mer
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 15 | 17 | 17 |
 <!-- /tableau -->
@@ -12386,7 +12386,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t360 pages=182 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090109 Exonération en faveur des établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendus entre le 1er janvier 2015 et le 31 décembre 2022 dans un QPV
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -12409,7 +12409,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t548 pages=182 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090113 Exonération de CFE en faveur des établissements créés entre le 1er janvier 2019 et le 31 décembre 2020 dans une zone de développement prioritaire
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | - | 1 |
 <!-- /tableau -->
@@ -12432,7 +12432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t726 pages=182 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090101 Exonération en faveur de certaines opérations réalisées dans les ZRR
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12461,7 +12461,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p183-t232 pages=183 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090104 Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -12484,7 +12484,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p183-t418 pages=183 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090105 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 1996
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12507,7 +12507,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p183-t597 pages=183 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090106 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 2003
 
-| Réalisation › 2018 | 2019 | Prévision › 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12533,7 +12533,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p184-t151 pages=184 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090107 Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12556,7 +12556,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p184-t348 pages=184 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090110 Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits au Conseil supérieur des messageries de presse et revêtent la qualité de diffuseurs de presse spécialistes
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | 4 | 5 | 5 |
 <!-- /tableau -->
@@ -12579,7 +12579,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p184-t536 pages=184 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090111 Exonération en faveur des établissements créés entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser (BUD)
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -12602,7 +12602,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p184-t715 pages=184 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090112 Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 | - | 152 | nc |
 <!-- /tableau -->
@@ -12633,7 +12633,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p185-t228 pages=185 unite="millions d'euros" titre="Impact budgétaire     (en millions d'euros)" -->
 090201 Crédit d'impôt pour les micro entreprises implantées en zone de restructuration de la défense
 
-| Réalisation › 2018 | Prévision › 2019 | 2020 |
+| Réalisation › 2018 | Prévision › 2019 | Prévision › 2020 |
 | --- | --- | --- |
 |  |  | nc |
 <!-- /tableau -->
